@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: Celebration, MDNA, Rebel Heart and selected tour details. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: W.E., Super Bowl, Madame X, 2022–26 releases and tours. Comprehensive expansion, factual and semantic review and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22685",
+    "last": "music_22715",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -9400,6 +9400,666 @@
         "Source: https://drownedmadonna.com/home-videos/rebel-heart-tour"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22686",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who portrayed Wallis Simpson in Madonna's film W.E.?",
+      "answers": [
+        "Keira Knightley",
+        "Emily Blunt",
+        "Andrea Riseborough",
+        "Abbie Cornish"
+      ],
+      "correctAnswer": "Andrea Riseborough",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22687",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played Edward VIII in Madonna's film W.E.?",
+      "answers": [
+        "Guy Pearce",
+        "James D'Arcy",
+        "Colin Firth",
+        "James McAvoy"
+      ],
+      "correctAnswer": "James D'Arcy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22688",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna recording won the Golden Globe for Best Original Song in 2012?",
+      "answers": [
+        "Masterpiece",
+        "Give Me All Your Luvin'",
+        "Girl Gone Wild",
+        "Turn Up the Radio"
+      ],
+      "correctAnswer": "Masterpiece",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://goldenglobes.com/photo-gallery/press-room-2012/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22689",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which singer joined Madonna for Like a Prayer at the 2012 Super Bowl halftime show?",
+      "answers": [
+        "Usher",
+        "Bruno Mars",
+        "Akon",
+        "Cee Lo Green"
+      ],
+      "correctAnswer": "Cee Lo Green",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live performances",
+        "Source: https://www.nfl.com/news/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22690",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "At which stadium did Madonna perform at the Super Bowl in February 2012?",
+      "answers": [
+        "Rose Bowl",
+        "Superdome",
+        "Lucas Oil Stadium",
+        "MetLife Stadium"
+      ],
+      "correctAnswer": "Lucas Oil Stadium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live performances",
+        "Source: https://www.nfl.com/photos/the-best-of-super-bowl-halftime-performances-09000d5d82bb12f0"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22691",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer shares credits with Madonna on Dark Ballet from Madame X?",
+      "answers": [
+        "Patrick Leonard",
+        "Mirwais Ahmadzaï",
+        "William Orbit",
+        "Stuart Price"
+      ],
+      "correctAnswer": "Mirwais Ahmadzaï",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/madame-x"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22692",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Colombian singer appears on both Medellín and Bitch I'm Loca on Madame X?",
+      "answers": [
+        "Maluma",
+        "J Balvin",
+        "Juanes",
+        "Carlos Vives"
+      ],
+      "correctAnswer": "Maluma",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/products/madame-x"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22693",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which rapper appears on Madonna's 2019 song Future?",
+      "answers": [
+        "Offset",
+        "Takeoff",
+        "Nas",
+        "Quavo"
+      ],
+      "correctAnswer": "Quavo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/products/madame-x"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22694",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which singer features on Madonna's Crave?",
+      "answers": [
+        "Jason Derulo",
+        "Bruno Mars",
+        "Swae Lee",
+        "The Weeknd"
+      ],
+      "correctAnswer": "Swae Lee",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/products/madame-x"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22695",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Brazilian singer features on Madonna's Faz Gostoso?",
+      "answers": [
+        "Gloria Groove",
+        "Anitta",
+        "Ludmilla",
+        "Ivete Sangalo"
+      ],
+      "correctAnswer": "Anitta",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/products/madame-x"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22696",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two tracks are included on the 15-track deluxe Madame X but omitted from its 13-track standard edition?",
+      "answers": [
+        "Extreme Occident and Looking for Mercy",
+        "Dark Ballet and God Control",
+        "Crave and Crazy",
+        "Future and Batuka"
+      ],
+      "correctAnswer": "Extreme Occident and Looking for Mercy",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Regional releases",
+        "Source: https://www.madonna.com/products/madame-x"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22697",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer is credited as executive producer throughout the Madame X album?",
+      "answers": [
+        "Stuart Price",
+        "Dallas Austin",
+        "David Foster",
+        "Mike Dean"
+      ],
+      "correctAnswer": "Mike Dean",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/madame-x"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22698",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which Portuguese city was the 2021 Madame X concert film recorded?",
+      "answers": [
+        "Faro",
+        "Coimbra",
+        "Lisbon",
+        "Porto"
+      ],
+      "correctAnswer": "Lisbon",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22699",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which streaming service premiered Madonna's Madame X concert film in the United States in October 2021?",
+      "answers": [
+        "Apple TV+",
+        "Paramount+",
+        "Netflix",
+        "Disney+"
+      ],
+      "correctAnswer": "Paramount+",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22700",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Billboard chart achievement inspired Madonna's 2022 collection Finally Enough Love: 50 Number Ones?",
+      "answers": [
+        "50 Dance Club Songs number ones",
+        "50 Hot 100 number ones",
+        "50 Billboard 200 number ones",
+        "50 Adult Contemporary number ones"
+      ],
+      "correctAnswer": "50 Dance Club Songs number ones",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Compilations",
+        "Source: https://www.madonna.com/products/finally-enough-love-50-number-ones"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22701",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many vinyl records make up the 2023 Rainbow Edition of Finally Enough Love: 50 Number Ones?",
+      "answers": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Reissues",
+        "Source: https://www.madonna.com/blogs/news/finally-enough-love-the-rainbow-edition"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22702",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which London venue hosted the launch of Madonna's Celebration Tour in October 2023?",
+      "answers": [
+        "Royal Albert Hall",
+        "The London Palladium",
+        "The O2",
+        "Wembley Stadium"
+      ],
+      "correctAnswer": "The O2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22703",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "On which Brazilian beach did Madonna conclude her Celebration Tour in May 2024?",
+      "answers": [
+        "Barra da Tijuca",
+        "Copacabana",
+        "Ipanema",
+        "Leblon"
+      ],
+      "correctAnswer": "Copacabana",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22704",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna studio album inspired the 2025 remix project Veronica Electronica?",
+      "answers": [
+        "Ray of Light",
+        "Music",
+        "Erotica",
+        "American Life"
+      ],
+      "correctAnswer": "Ray of Light",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remix albums",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22705",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which previously unreleased demo closes Veronica Electronica?",
+      "answers": [
+        "Has to Be",
+        "Time Stood Still",
+        "Your Honesty",
+        "Gone, Gone, Gone"
+      ],
+      "correctAnswer": "Gone, Gone, Gone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Rarities",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22706",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which songwriter co-produced the demo Gone, Gone, Gone with Madonna?",
+      "answers": [
+        "Shep Pettibone",
+        "David Foster",
+        "Rick Nowels",
+        "Stephen Bray"
+      ],
+      "correctAnswer": "Rick Nowels",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22707",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which record label released Madonna's Confessions II in July 2026?",
+      "answers": [
+        "Geffen",
+        "Warner Records",
+        "Interscope",
+        "Sire"
+      ],
+      "correctAnswer": "Warner Records",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Record labels",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22708",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer reunited with Madonna for Confessions II?",
+      "answers": [
+        "Stuart Price",
+        "Patrick Leonard",
+        "William Orbit",
+        "Nile Rodgers"
+      ],
+      "correctAnswer": "Stuart Price",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.officialcharts.com/chart-news/madonna-confessions-2-album-when-release-date-tracklist-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22709",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which singer duets with Madonna on Bring Your Love from Confessions II?",
+      "answers": [
+        "Dua Lipa",
+        "Ariana Grande",
+        "Miley Cyrus",
+        "Sabrina Carpenter"
+      ],
+      "correctAnswer": "Sabrina Carpenter",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22710",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Colombian artist appears on Read My Lips from Confessions II?",
+      "answers": [
+        "J Balvin",
+        "Juanes",
+        "Feid",
+        "Maluma"
+      ],
+      "correctAnswer": "Feid",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22711",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track opens the 16-track edition of Madonna's Confessions II?",
+      "answers": [
+        "Good for the Soul",
+        "I Feel So Free",
+        "Danceteria",
+        "Love Sensation"
+      ],
+      "correctAnswer": "I Feel So Free",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22712",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Official Albums Chart peak of Confessions II in 2026?",
+      "answers": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22713",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which artist is credited with additional production on I Feel So Free from Confessions II?",
+      "answers": [
+        "Honey Dijon",
+        "Diplo",
+        "Tainy",
+        "Arca"
+      ],
+      "correctAnswer": "Arca",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/confessions-ii"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22714",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which mastering engineer is credited on Read My Lips and Everything from Confessions II?",
+      "answers": [
+        "Tim Young",
+        "Bob Ludwig",
+        "Ruairí O'Flaherty",
+        "Ted Jensen"
+      ],
+      "correctAnswer": "Ruairí O'Flaherty",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/confessions-ii"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22715",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Abbey Road engineer is credited with cutting the vinyl master of Everything from Confessions II?",
+      "answers": [
+        "Alan Parsons",
+        "Miles Showell",
+        "Geoff Emerick",
+        "Ken Scott"
+      ],
+      "correctAnswer": "Miles Showell",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/confessions-ii"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -9735,12 +10395,32 @@
         "https://drownedmadonna.com/home-videos/rebel-heart-tour"
       ],
       "notes": "Retrieved official artist press releases, contemporary MDNA credits, MusicBrainz release credits, DrownedMadonna and Universal Music Canada. Searched local 103550-record archive question and correctAnswer fields for Madonna, MDNA, Rebel Heart, Girl Gone Wild, Turn Up the Radio, Masterpiece, Ghosttown, Celebration Tour, Living for Love, Devil Pray, W.E. and Give Me All Your Luvin. Reviewed returned hits; none reproduce new facts. Other aliases and full semantic and exact comparisons remain open. Internal normalised wording, ID uniqueness and four-option structure validated. Final corroboration and broader staging allocation checks outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "W.E., Super Bowl, Madame X, 2022–26 releases",
+      "sources": [
+        "https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release",
+        "https://goldenglobes.com/photo-gallery/press-room-2012/",
+        "https://www.nfl.com/news/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb",
+        "https://www.nfl.com/photos/the-best-of-super-bowl-halftime-performances-09000d5d82bb12f0",
+        "https://www.madonna.com/products/madame-x",
+        "https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today",
+        "https://www.madonna.com/products/finally-enough-love-50-number-ones",
+        "https://www.madonna.com/blogs/news/finally-enough-love-the-rainbow-edition",
+        "https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
+        "https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+        "https://www.madonna.com/products/confessions-ii",
+        "https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "https://www.officialcharts.com/chart-news/madonna-confessions-2-album-when-release-date-tracklist-tour/"
+      ],
+      "notes": "Official discography and announcements, Golden Globes, NFL and Official Charts source extracts reviewed on 6 December. Local archive bank.json read (103550 records), question and correctAnswer keyword screen for Madonna, Madame X, Medellin, Batuka, Faz Gostoso, Crave, God Control, Dark Ballet, Extreme Occident, Looking for Mercy, I Don't Search I Find, Finally Enough Love, Veronica Electronica, Celebration Tour, Super Bowl XLVI, Wallis Simpson and Masterpiece; existing Madame X artist-identification fact not reused. Other title aliases and full bank semantic and exact checks remain outstanding. Normalised staging wording, IDs and answer structure validated. December 11 Celebration reissue not treated as already released."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Expand 2009–2017 singles, remixes, W.E., Super Bowl performance, MDNA and Rebel Heart touring and additional personnel; then Madame X, Celebration Tour and 2026 releases. Earlier gaps remain open.",
+    "Deepen 2009–2026 singles, remixes, W.E., tours, awards and current Confessions II album credits; then revisit earlier chronology, missing-word titles, rarities and collaborations. Final factual and full semantic review remains open.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
