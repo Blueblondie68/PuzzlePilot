@@ -1,0 +1,611 @@
+{
+  "artist": "Madonna",
+  "proposedPack": 842,
+  "status": "Initial written staging only. Pack number provisionally reserved: absent from 6 Dec master ZIP and no quiz_pack842.js found on master or five other checked audit branches. No live connection. Full staging reservation and semantic validation outstanding.",
+  "originalPacks": [
+    20,
+    21,
+    22,
+    54,
+    83,
+    144,
+    145,
+    146,
+    147,
+    158,
+    159,
+    710,
+    796,
+    800,
+    814,
+    821,
+    974
+  ],
+  "originalIndexedCount": 31,
+  "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
+  "proposedIds": {
+    "first": "music_22260",
+    "last": "music_22284",
+    "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
+  },
+  "questions": [
+    {
+      "id": "music_22260",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which band did Madonna form with Dan Gilroy before her solo career?",
+      "answers": [
+        "Breakfast Club",
+        "Tom Tom Club",
+        "The Waitresses",
+        "The Go-Go's"
+      ],
+      "correctAnswer": "Breakfast Club",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Early career",
+        "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22261",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which drummer formed the band Emmy with Madonna in 1980?",
+      "answers": [
+        "Tony Thompson",
+        "Steve Ferrone",
+        "Jeff Porcaro",
+        "Stephen Bray"
+      ],
+      "correctAnswer": "Stephen Bray",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Early career",
+        "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22262",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which record label signed Madonna in 1982?",
+      "answers": [
+        "A&M",
+        "Chrysalis",
+        "Sire",
+        "Island"
+      ],
+      "correctAnswer": "Sire",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Early career",
+        "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22263",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was Madonna's first commercially released single?",
+      "answers": [
+        "Lucky Star",
+        "Everybody",
+        "Holiday",
+        "Burning Up"
+      ],
+      "correctAnswer": "Everybody",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Singles",
+        "Source: https://www.madonna.com/products/everybody"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22264",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who produced Madonna's debut single Everybody?",
+      "answers": [
+        "Mark Kamins",
+        "Patrick Leonard",
+        "Nile Rodgers",
+        "Stephen Bray"
+      ],
+      "correctAnswer": "Mark Kamins",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22265",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which year was Madonna's debut studio album released?",
+      "answers": [
+        "1981",
+        "1984",
+        "1985",
+        "1983"
+      ],
+      "correctAnswer": "1983",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Albums",
+        "Source: https://www.madonna.com/products/madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22266",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was the principal producer of Madonna's debut studio album?",
+      "answers": [
+        "Patrick Leonard",
+        "William Orbit",
+        "Reggie Lucas",
+        "Nile Rodgers"
+      ],
+      "correctAnswer": "Reggie Lucas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22267",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song shared the original US double-sided 12-inch release with Burning Up?",
+      "answers": [
+        "Borderline",
+        "Physical Attraction",
+        "Think of Me",
+        "I Know It"
+      ],
+      "correctAnswer": "Physical Attraction",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Singles",
+        "Source: https://www.madonna.com/products/madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22268",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which of Madonna's singles was her first US Hot 100 hit?",
+      "answers": [
+        "Holiday",
+        "Everybody",
+        "Lucky Star",
+        "Borderline"
+      ],
+      "correctAnswer": "Holiday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/holiday"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22269",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who produced Madonna's single Holiday?",
+      "answers": [
+        "Mark Kamins",
+        "Nile Rodgers",
+        "Patrick Leonard",
+        "John 'Jellybean' Benitez"
+      ],
+      "correctAnswer": "John 'Jellybean' Benitez",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/holiday"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22270",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which member of Madonna's family danced in the Everybody music video?",
+      "answers": [
+        "Martin Ciccone",
+        "Paula Ciccone",
+        "Christopher Ciccone",
+        "Anthony Ciccone"
+      ],
+      "correctAnswer": "Christopher Ciccone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/everybody"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22271",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which director began a series of collaborations with Madonna by directing the Borderline video?",
+      "answers": [
+        "Mark Romanek",
+        "Mary Lambert",
+        "David Fincher",
+        "Herb Ritts"
+      ],
+      "correctAnswer": "Mary Lambert",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/borderline"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22272",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Under what alternative title was Madonna's debut album reissued in some territories?",
+      "answers": [
+        "The First Album",
+        "The Early Years",
+        "The Beginning",
+        "The Dance Album"
+      ],
+      "correctAnswer": "The First Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Reissues",
+        "Source: https://musicbrainz.org/release/b9072913-2f3f-4865-8581-9722d7d50219"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22273",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Holiday on its first chart run in 1984?",
+      "answers": [
+        "2",
+        "4",
+        "10",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22274",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Lucky Star on its 1984 chart run?",
+      "answers": [
+        "9",
+        "22",
+        "14",
+        "5"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22275",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Borderline on its 1986 reissue?",
+      "answers": [
+        "12",
+        "2",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22276",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who produced Madonna's second studio album, Like a Virgin?",
+      "answers": [
+        "Nile Rodgers",
+        "Reggie Lucas",
+        "Quincy Jones",
+        "Trevor Horn"
+      ],
+      "correctAnswer": "Nile Rodgers",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/like-a-virgin"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22277",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which songwriting partnership wrote Madonna's single Like a Virgin?",
+      "answers": [
+        "Stock and Aitken",
+        "Barry Mann and Cynthia Weil",
+        "Bernard Edwards and Nile Rodgers",
+        "Billy Steinberg and Tom Kelly"
+      ],
+      "correctAnswer": "Billy Steinberg and Tom Kelly",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonna.com/products/remixed-and-revisited-ep"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22278",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which Italian city was part of Madonna's Like a Virgin music video filmed?",
+      "answers": [
+        "Florence",
+        "Naples",
+        "Venice",
+        "Rome"
+      ],
+      "correctAnswer": "Venice",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/single-like-a-virgin"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22279",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which film inspired the visual treatment of Madonna's Material Girl music video?",
+      "answers": [
+        "How to Marry a Millionaire",
+        "Gentlemen Prefer Blondes",
+        "The Seven Year Itch",
+        "Some Like It Hot"
+      ],
+      "correctAnswer": "Gentlemen Prefer Blondes",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/material-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22280",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song's film performance inspired Madonna's Material Girl music video?",
+      "answers": [
+        "Diamonds Are a Girl's Best Friend",
+        "My Heart Belongs to Daddy",
+        "I Wanna Be Loved by You",
+        "Heat Wave"
+      ],
+      "correctAnswer": "Diamonds Are a Girl's Best Friend",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/material-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22281",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which of these Madonna album tracks appears on the original Like a Virgin rather than her debut album?",
+      "answers": [
+        "Think of Me",
+        "Physical Attraction",
+        "I Know It",
+        "Shoo-Bee-Doo"
+      ],
+      "correctAnswer": "Shoo-Bee-Doo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://www.madonna.com/products/like-a-virgin"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22282",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna single was her first UK No. 1?",
+      "answers": [
+        "Material Girl",
+        "Crazy for You",
+        "Into the Groove",
+        "Like a Virgin"
+      ],
+      "correctAnswer": "Into the Groove",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22283",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Gambler in 1985?",
+      "answers": [
+        "10",
+        "4",
+        "2",
+        "6"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22284",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Crazy for You on its original 1985 run?",
+      "answers": [
+        "2",
+        "1",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "verification": [
+    {
+      "date": "2026-12-06",
+      "scope": "Early bands, debut album and singles through 1985",
+      "sources": [
+        "https://www.allmusic.com/artist/madonna-mn0000237205/biography",
+        "https://www.biography.com/musicians/madonna",
+        "https://www.madonna.com/products/madonna",
+        "https://www.madonna.com/products/everybody",
+        "https://www.madonna.com/products/holiday",
+        "https://www.madonna.com/products/borderline",
+        "https://www.madonna.com/products/like-a-virgin",
+        "https://www.madonna.com/products/material-girl",
+        "https://www.madonna.com/products/single-like-a-virgin",
+        "https://www.madonna.com/products/remixed-and-revisited-ep",
+        "https://www.officialcharts.com/artist/28948/madonna/",
+        "https://musicbrainz.org/release/b9072913-2f3f-4865-8581-9722d7d50219"
+      ],
+      "notes": "Official artist discography and Official Charts plus AllMusic biography. Targeted review of early-career archive matches only; not exhaustive semantic clearance. Four distinct answers per record, one correct, unique candidate questions, sequential provisional IDs."
+    }
+  ],
+  "outstanding": [
+    "Verify pack reservation and IDs against all written staging files and current branch heads",
+    "Full bank normalised and semantic comparison of drafted questions",
+    "Continue early era: detailed songwriting, personnel, original singles/B-sides and remixes; Vision Quest, Desperately Seeking Susan, Virgin Tour",
+    "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
+    "Pictures handled separately; final factual review and full bank validation before approval"
+  ]
+}
