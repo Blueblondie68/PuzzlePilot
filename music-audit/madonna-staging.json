@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: 1986–87 film, tour and remix expansion; Like a Prayer started. Provisional pack and IDs; full semantic and staging clearance outstanding. No live connection.",
+  "status": "Written staging: Like a Prayer album, chart, video and campaign expansion. Full semantic and staging allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22382",
+    "last": "music_22406",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -2734,6 +2734,534 @@
         "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22383",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many weeks did Madonna's Like a Prayer spend at number one in the UK Singles Chart in 1989?",
+      "answers": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22384",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was Madonna's UK Singles Chart peak with Express Yourself in 1989?",
+      "answers": [
+        "2",
+        "3",
+        "8",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22385",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Cherish in 1989?",
+      "answers": [
+        "5",
+        "7",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22386",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Dear Jessie?",
+      "answers": [
+        "9",
+        "5",
+        "2",
+        "3"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22387",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna single from Like a Prayer reached the UK Top 20 in 1996 rather than in 1989?",
+      "answers": [
+        "Oh Father",
+        "Cherish",
+        "Dear Jessie",
+        "Express Yourself"
+      ],
+      "correctAnswer": "Oh Father",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22388",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two songs on Madonna's Like a Prayer album were co-written by Stephen Bray?",
+      "answers": [
+        "Cherish and Dear Jessie",
+        "Oh Father and Promise to Try",
+        "Spanish Eyes and Till Death Do Us Part",
+        "Express Yourself and Keep It Together"
+      ],
+      "correctAnswer": "Express Yourself and Keep It Together",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22389",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna song on Like a Prayer deals with the death of her mother?",
+      "answers": [
+        "Cherish",
+        "Express Yourself",
+        "Promise to Try",
+        "Dear Jessie"
+      ],
+      "correctAnswer": "Promise to Try",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22390",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna album track explores her relationship with her father?",
+      "answers": [
+        "Cherish",
+        "Oh Father",
+        "Love Song",
+        "Spanish Eyes"
+      ],
+      "correctAnswer": "Oh Father",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22391",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which gospel choir is credited on Madonna's Like a Prayer album?",
+      "answers": [
+        "Andraé Crouch Choir",
+        "London Community Gospel Choir",
+        "Harlem Gospel Choir",
+        "Edwin Hawkins Singers"
+      ],
+      "correctAnswer": "Andraé Crouch Choir",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22392",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which musician played bass on Like a Prayer and was also a long-time touring bassist for Pink Floyd?",
+      "answers": [
+        "Tony Levin",
+        "John McVie",
+        "John Deacon",
+        "Guy Pratt"
+      ],
+      "correctAnswer": "Guy Pratt",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22393",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which musician is credited with cello on Madonna's Like a Prayer album?",
+      "answers": [
+        "Jacqueline du Pré",
+        "Yo-Yo Ma",
+        "Larry Corbett",
+        "David Darling"
+      ],
+      "correctAnswer": "Larry Corbett",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22394",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who arranged the horn parts on Madonna's Like a Prayer album?",
+      "answers": [
+        "Tom Scott",
+        "Chuck Findley",
+        "Jerry Hey",
+        "Quincy Jones"
+      ],
+      "correctAnswer": "Chuck Findley",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22395",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who engineered and mixed Madonna's Like a Prayer album?",
+      "answers": [
+        "Bill Bottrell",
+        "Jason Corsaro",
+        "Michael Verdick",
+        "Bob Clearmountain"
+      ],
+      "correctAnswer": "Bill Bottrell",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22396",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who mastered Madonna's original Like a Prayer album?",
+      "answers": [
+        "Bernie Grundman",
+        "George Marino",
+        "Ted Jensen",
+        "Bob Ludwig"
+      ],
+      "correctAnswer": "Bob Ludwig",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22397",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was responsible for the art direction of Madonna's Like a Prayer album?",
+      "answers": [
+        "Storm Thorgerson",
+        "Roger Dean",
+        "Jeri Heiden",
+        "Peter Saville"
+      ],
+      "correctAnswer": "Jeri Heiden",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Artwork",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22398",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who designed the logo credited on Madonna's Like a Prayer album?",
+      "answers": [
+        "Jamie Reid",
+        "Margo Chase",
+        "Paula Scher",
+        "Neville Brody"
+      ],
+      "correctAnswer": "Margo Chase",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Artwork",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22399",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which soft drink brand used Madonna's Like a Prayer in a 1989 television advert?",
+      "answers": [
+        "Pepsi",
+        "Coca-Cola",
+        "Sprite",
+        "7 Up"
+      ],
+      "correctAnswer": "Pepsi",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Advertising",
+        "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22400",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the title of Madonna's 1989 Pepsi commercial?",
+      "answers": [
+        "The Choice of a New Generation",
+        "Simply the Best",
+        "The Real Thing",
+        "Make a Wish"
+      ],
+      "correctAnswer": "Make a Wish",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Advertising",
+        "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22401",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Like a Prayer music video?",
+      "answers": [
+        "Herb Ritts",
+        "James Foley",
+        "Mary Lambert",
+        "David Fincher"
+      ],
+      "correctAnswer": "Mary Lambert",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22402",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which award did Madonna's Like a Prayer music video win at the 1989 MTV Video Music Awards?",
+      "answers": [
+        "Best Choreography",
+        "Viewer's Choice",
+        "Video of the Year",
+        "Best New Artist"
+      ],
+      "correctAnswer": "Viewer's Choice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://drownedmadonna.com/videos/like-a-prayer"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22403",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which classic Fritz Lang film inspired Madonna's Express Yourself music video?",
+      "answers": [
+        "Metropolis",
+        "M",
+        "Destiny",
+        "Dr Mabuse the Gambler"
+      ],
+      "correctAnswer": "Metropolis",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/Madonna_videography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22404",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Express Yourself music video?",
+      "answers": [
+        "Mary Lambert",
+        "Herb Ritts",
+        "Mark Romanek",
+        "David Fincher"
+      ],
+      "correctAnswer": "David Fincher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/Madonna_videography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22405",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which photographer directed Madonna's Cherish music video?",
+      "answers": [
+        "Annie Leibovitz",
+        "David LaChapelle",
+        "Herb Ritts",
+        "Steven Meisel"
+      ],
+      "correctAnswer": "Herb Ritts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://en.wikipedia.org/wiki/Madonna_videography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22406",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song did Madonna perform to open the 1989 MTV Video Music Awards?",
+      "answers": [
+        "Oh Father",
+        "Express Yourself",
+        "Like a Prayer",
+        "Cherish"
+      ],
+      "correctAnswer": "Express Yourself",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live performances",
+        "Source: https://www.youtube.com/watch?v=pehMBaHgpWE"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -2828,12 +3356,27 @@
         "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762"
       ],
       "notes": "AFI film credits, Michael Kamen official catalogue, published tour and remix discography and Rock Hall catalogue consulted. Reviewed targeted question/correct-answer keyword hits from the 103550-record archive; unrelated titles and artist-identification questions excluded from new wording. No duplicate facts identified within those hits. Internal normalized wording and four distinct answers checked. Full archive exact comparison and broader staging semantic review outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Like a Prayer album credits, UK chart history, 1989 advertising campaign and videos",
+      "sources": [
+        "https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+        "https://www.madonna.com/products/like-a-prayer",
+        "https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
+        "https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "https://drownedmadonna.com/videos/like-a-prayer",
+        "https://en.wikipedia.org/wiki/Madonna_videography",
+        "https://www.youtube.com/watch?v=pehMBaHgpWE"
+      ],
+      "notes": "Web source extracts consulted: Sessiondays liner credits, Official Charts retrospective, contemporary Los Angeles Times report, Rolling Stone video retrospective, DrownedMadonna and videography. Targeted search of question and correct answer text in the 103550-question archive for Madonna and Like a Prayer track titles reviewed; existing artist-identification facts not reused. Internal normalised wording and answer structure checked. Additional aliases/credits, full exact comparison and cross-staging semantic review outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue Like a Prayer: album tracks, original credits, UK and US chart history, videos, awards, Pepsi campaign; revisit early details during full factual review.",
+    "Complete Like a Prayer single versions, remaining album tracks and awards, then Dick Tracy and I'm Breathless.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
