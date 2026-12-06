@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 451 supported per cumulative recorded review, 77 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 478 supported per cumulative recorded review, 50 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -10247,7 +10247,8 @@
         "Madonna",
         "Artist: Madonna",
         "Album tracks",
-        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.madonna.com/products/confessions-ii"
       ],
       "dailyEligible": true
     },
@@ -10269,7 +10270,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-confession-ii-number-1-album-sienna-spiro-biggest-british-debut-of-the-year/"
       ],
       "dailyEligible": true
     },
@@ -10541,7 +10543,7 @@
       "id": "music_22725",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which two older recordings appeared on Madonna's original UK Dear Jessie 12-inch single?",
+      "question": "Which two tracks accompanied Madonna's Dear Jessie on its original UK 12-inch single (W2668T)?",
       "answers": [
         "Cherish and Like a Virgin",
         "Stay and Angel",
@@ -10577,7 +10579,8 @@
         "Madonna",
         "Artist: Madonna",
         "Remixes",
-        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+        "Source: https://www.45cat.com/12single/artist/madonna/uk",
+        "Source: https://www.madonna.com/products/single-hanky-panky"
       ],
       "dailyEligible": true
     },
@@ -10622,7 +10625,8 @@
         "Artist: Madonna",
         "UK charts",
         "Source: https://www.officialcharts.com/node/397279/",
-        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Source: https://www.officialcharts.com/songs/madonna-borderline/"
       ],
       "dailyEligible": true
     },
@@ -10644,7 +10648,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/node/397279/"
+        "Source: https://www.officialcharts.com/node/397279/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-number-one-singles-sales-revealed-__3750/"
       ],
       "dailyEligible": true
     },
@@ -10688,7 +10693,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/node/397279/"
+        "Source: https://www.officialcharts.com/node/397279/",
+        "Source: https://www.officialcharts.com/songs/madonna-holiday-1991/"
       ],
       "dailyEligible": true
     },
@@ -10732,7 +10738,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/node/397279/"
+        "Source: https://www.officialcharts.com/node/397279/",
+        "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-30-years-since-madonna-s-first-top-10-hit__4712/"
       ],
       "dailyEligible": true
     },
@@ -10754,7 +10761,9 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://sessiondays.com/2018/03/05/1986-nick-kamen-time-break-heart-uk5/"
+        "Source: https://sessiondays.com/2018/03/05/1986-nick-kamen-time-break-heart-uk5/",
+        "Source: https://musicbrainz.org/release/f020c2a0-09b6-49aa-b74a-4cebf6f40430",
+        "Source: https://www.vogue.com/article/nick-kamen-model-and-musician-obituary"
       ],
       "dailyEligible": true
     },
@@ -10776,7 +10785,9 @@
         "Madonna",
         "Artist: Madonna",
         "Rarities",
-        "Source: https://drownedmadonna.com/unreleased/just-a-dream"
+        "Source: https://drownedmadonna.com/unreleased/just-a-dream",
+        "Source: https://drownedmadonna.com/unreleased",
+        "Source: https://en.wikipedia.org/wiki/Just_a_Dream_%28Donna_de_Lory_song%29"
       ],
       "dailyEligible": true
     },
@@ -10798,7 +10809,8 @@
         "Madonna",
         "Artist: Madonna",
         "Rarities",
-        "Source: https://drownedmadonna.com/unreleased/warning-signs"
+        "Source: https://drownedmadonna.com/unreleased/warning-signs",
+        "Source: https://drownedmadonna.com/unreleased"
       ],
       "dailyEligible": true
     },
@@ -12639,12 +12651,35 @@
         "https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica"
       ],
       "notes": "Reviewed film distributor cast synopsis, Golden Globes archive, NFL contemporary account and photographs, official Madame X credits and release announcement, Qobuz and MusicBrainz credits, Paramount press release, official chart milestone announcement and Rhino vinyl announcement, official tour announcement and actual finale reporting, Veronica Electronica track listing, official Confessions II credits and Official Charts release record. Clarified Dark Ballet question to limit choices (retail metadata also credits Mike Dean) and removed the overbroad throughout wording from executive producer question. All 25 underlying answers supported and retained. Earlier 426 carried forward as recorded, not independently rechecked. Internal ID, answer structure and normalised question uniqueness passed; full semantic and allocation checks outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22711–music_22737 (27 records)",
+      "sources": [
+        "https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "https://www.madonna.com/products/confessions-ii",
+        "https://www.officialcharts.com/chart-news/madonna-confession-ii-number-1-album-sienna-spiro-biggest-british-debut-of-the-year/",
+        "https://www.45cat.com/12single/artist/madonna/uk",
+        "https://www.madonna.com/products/single-hanky-panky",
+        "https://www.officialcharts.com/songs/madonna-borderline/",
+        "https://www.officialcharts.com/chart-news/madonna-s-official-number-one-singles-sales-revealed-__3750/",
+        "https://www.officialcharts.com/chart-news/madonna-into-the-groove-number-1-single/",
+        "https://www.officialcharts.com/songs/madonna-holiday-1991/",
+        "https://www.officialcharts.com/node/397279/",
+        "https://www.officialcharts.com/chart-news/official-charts-flashback-30-years-since-madonna-s-first-top-10-hit__4712/",
+        "https://musicbrainz.org/release/f020c2a0-09b6-49aa-b74a-4cebf6f40430",
+        "https://www.vogue.com/article/nick-kamen-model-and-musician-obituary",
+        "https://drownedmadonna.com/unreleased",
+        "https://en.wikipedia.org/wiki/Just_a_Dream_%28Donna_de_Lory_song%29",
+        "https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "notes": "Opened official Confessions II track list and technical credits, Official Charts album and single records, 45cat UK vinyl and CD listings with catalogue numbers, artist's Hanky Panky release page search result, DrownedMadonna demo index, MusicBrainz Nick Kamen release and Vogue obituary search results. All 27 answers supported. Sessiondays page failed to open, so corroborated Nick Kamen credits elsewhere. Clarified Dear Jessie question by removing older-recordings qualifier and specifying catalogue number. Earlier 451 carried forward as recorded, not independently rechecked. All 528 IDs, normalised prompt uniqueness and four-option answer structures passed; full semantic and allocation checks remain pending."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: 451/528 supported per cumulative recorded review. Resume music_22711; 77 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: 478/528 supported per cumulative recorded review. Resume music_22738; 50 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
