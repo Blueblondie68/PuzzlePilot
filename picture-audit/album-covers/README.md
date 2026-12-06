@@ -494,3 +494,16 @@ The Evanescence and Everything Everything group shots were too wide. The Faithle
 | Franz Ferdinand | musicpic_00302 | [Asset and credits](../franz-ferdinand/attribution.md) |
 
 The Fleetwood Mac publicity image and Fergie government portrait remain held pending a verified UK reuse basis.
+
+## Gabrielle through Geri Halliwell
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Gabrielle | musicpic_00303 | [Asset and credits](../gabrielle/attribution.md) |
+| Garbage | musicpic_00304 | [Asset and credits](../garbage/attribution.md) |
+| Gary Barlow | musicpic_00305 | [Asset and credits](../gary-barlow/attribution.md) |
+| Gary Numan | musicpic_00306 | [Asset and credits](../gary-numan/attribution.md) |
+| George Ezra | musicpic_00307 | [Asset and credits](../george-ezra/attribution.md) |
+| Geri Halliwell | musicpic_00308 | [Asset and credits](../geri-halliwell/attribution.md) |
+
+The George Michael 25 Live frame was too soft at quiz size. The archival Houston photo remains a lead pending a verified reuse grant. Freddie Mercury already has staged picture coverage.
