@@ -13,7 +13,7 @@
   "originalSearchNote": "Latest available ZIP: 103550 records at 164f161; current master 190b663 adds 1205. ZIP direct question/answer search found five relevant existing records, three indexed plus Buggles and Queen associations. Pack 844 absent on direct checks of master and six other branches; full staging reservation review pending.",
   "proposedIds": {
     "first": "music_22788",
-    "last": "music_22860",
+    "last": "music_22878",
     "status": "Provisional following Madonna music_22787; cross-branch allocation and exact/semantic comparison outstanding"
   },
   "questions": [
@@ -1622,6 +1622,402 @@
         "Source: https://www.officialcharts.com/artist/26652/seal/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22861",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "In which year did Seal reunite with Trevor Horn for the album 7?",
+      "answers": [
+        "2015",
+        "2011",
+        "2013",
+        "2017"
+      ],
+      "correctAnswer": "2015",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://wmg.jp/seal/discography/16213"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22862",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song opens Seal's 2015 album 7?",
+      "answers": [
+        "Padded Cell",
+        "Monascow",
+        "Do You Ever",
+        "Daylight Saving"
+      ],
+      "correctAnswer": "Daylight Saving",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://wmg.jp/seal/discography/16213"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22863",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song closes the standard edition of Seal's album 7?",
+      "answers": [
+        "Let Yourself",
+        "The Big Love Has Died",
+        "Love",
+        "Half a Heart"
+      ],
+      "correctAnswer": "Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://wmg.jp/seal/discography/16213"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22864",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which UK specialist album chart did Seal's album 7 top?",
+      "answers": [
+        "Official Country Artists Albums Chart",
+        "Official Hip Hop and R&B Albums Chart",
+        "Official Classical Albums Chart",
+        "Official Dance Albums Chart"
+      ],
+      "correctAnswer": "Official Hip Hop and R&B Albums Chart",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/albums/seal-7/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22865",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which label issued Seal's 2017 album Standards in the UK?",
+      "answers": [
+        "Decca",
+        "ZTT",
+        "Mute",
+        "Island"
+      ],
+      "correctAnswer": "Decca",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Record labels",
+        "Source: https://www.officialcharts.com/albums/seal-standards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22866",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who produced Seal's album Standards?",
+      "answers": [
+        "Trevor Horn",
+        "David Foster",
+        "Stuart Price",
+        "Nick Patrick"
+      ],
+      "correctAnswer": "Nick Patrick",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/standards-seal/0060256700868"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22867",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "At which Los Angeles studios was most of Seal's Standards recorded?",
+      "answers": [
+        "Ocean Way",
+        "EastWest Studios",
+        "Capitol Studios",
+        "Sunset Sound"
+      ],
+      "correctAnswer": "Capitol Studios",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Recording studios",
+        "Source: https://www.qobuz.com/us-en/album/standards-seal/0060256702251"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22868",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which bassist who previously played with Ella Fitzgerald worked on Seal's Standards?",
+      "answers": [
+        "John Patitucci",
+        "Chuck Berghofer",
+        "Nathan East",
+        "Tony Levin"
+      ],
+      "correctAnswer": "Chuck Berghofer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Musicians",
+        "Source: https://music.apple.com/us/album/standards/1440908131"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22869",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which pianist who had worked with Frank Sinatra contributed to Seal's Standards?",
+      "answers": [
+        "Randy Waldman",
+        "David Paich",
+        "Herbie Hancock",
+        "Bob James"
+      ],
+      "correctAnswer": "Randy Waldman",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Musicians",
+        "Source: https://music.apple.com/us/album/standards/1440908131"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22870",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song opens the album Standards?",
+      "answers": [
+        "Autumn Leaves",
+        "My Funny Valentine",
+        "Smile",
+        "Luck Be a Lady"
+      ],
+      "correctAnswer": "Luck Be a Lady",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://shop.decca.com/products/standards-deluxe-edition-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22871",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which of these Christmas songs appears on the deluxe edition of Standards?",
+      "answers": [
+        "Winter Wonderland",
+        "Have Yourself a Merry Little Christmas",
+        "Let It Snow, Let It Snow, Let It Snow",
+        "White Christmas"
+      ],
+      "correctAnswer": "Let It Snow, Let It Snow, Let It Snow",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Christmas music",
+        "Source: https://shop.decca.com/products/standards-deluxe-edition-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22872",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "How many tracks appear on the 2017 deluxe CD of Standards listed by Decca?",
+      "answers": [
+        "16",
+        "14",
+        "11",
+        "12"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Reissues",
+        "Source: https://shop.decca.com/products/standards-deluxe-edition-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22873",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which recording did Seal pair with All I Know Is Now on his February 2025 single?",
+      "answers": [
+        "Kiss from a Rose (Seal's Version)",
+        "Crazy (Seal's Version)",
+        "Killer (Seal's Version)",
+        "Love's Divine (Seal's Version)"
+      ],
+      "correctAnswer": "Kiss from a Rose (Seal's Version)",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Singles",
+        "Source: https://www.qobuz.com/gb-en/album/all-i-know-is-now-kiss-from-a-rose-seals-version-seal/eqlvzh52un3jc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22874",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who produced Seal's 2025 single All I Know Is Now?",
+      "answers": [
+        "Stuart Price",
+        "Nick Patrick",
+        "David Foster",
+        "Trevor Horn"
+      ],
+      "correctAnswer": "Trevor Horn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/all-i-know-is-now-kiss-from-a-rose-seals-version-seal/eqlvzh52un3jc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22875",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What title was given to Seal's anniversary concert film released in February 2026?",
+      "answers": [
+        "Standards Live",
+        "The Voice of Seal",
+        "Purpose",
+        "Gratitude"
+      ],
+      "correctAnswer": "Purpose",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Concert films",
+        "Source: https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22876",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Las Vegas theatre hosted the concert filmed for Seal's 2026 release Purpose?",
+      "answers": [
+        "Sphere",
+        "The Venetian Theatre",
+        "The Colosseum at Caesars Palace",
+        "Dolby Live"
+      ],
+      "correctAnswer": "The Venetian Theatre",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Tours",
+        "Source: https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22877",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "In which year was the concert featured in Seal's film Purpose filmed?",
+      "answers": [
+        "2024",
+        "2022",
+        "2023",
+        "2025"
+      ],
+      "correctAnswer": "2024",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Concert films",
+        "Source: https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22878",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song concludes the ten-track concert programme listed by Mercury Studios for Purpose?",
+      "answers": [
+        "Crazy",
+        "Killer",
+        "Kiss from a Rose",
+        "Love's Divine"
+      ],
+      "correctAnswer": "Love's Divine",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Live recordings",
+        "Source: https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -1661,6 +2057,22 @@
         "https://www.officialcharts.com/artist/26652/seal/"
       ],
       "notes": "22 new questions based on retrieved track listings and individual credits. Official Charts physical albums peak explicitly distinguished from main album chart. Earlier batch factual and full cross-bank review outstanding. New prompts and options structurally checked."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "7, Standards, 2025 single and 2026 Purpose concert film",
+      "sources": [
+        "https://wmg.jp/seal/discography/16213",
+        "https://shop.decca.com/products/standards-deluxe-edition-cd",
+        "https://www.qobuz.com/us-en/album/standards-seal/0060256700868",
+        "https://music.apple.com/us/album/standards/1440908131",
+        "https://www.qobuz.com/us-en/album/standards-seal/0060256702251",
+        "https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd",
+        "https://www.qobuz.com/gb-en/album/all-i-know-is-now-kiss-from-a-rose-seals-version-seal/eqlvzh52un3jc",
+        "https://www.officialcharts.com/albums/seal-7/",
+        "https://www.officialcharts.com/albums/seal-standards/"
+      ],
+      "notes": "18 new candidate questions corroborated against retrieved Warner Music Japan, Decca, Mercury Studios, Official Charts and digital release credits. Two candidate prompts omitted for overlap or insufficient corroboration. Full cross-bank review and earlier factual recheck outstanding."
     }
   ],
   "outstanding": [
