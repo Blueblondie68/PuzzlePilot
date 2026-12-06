@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: Bedtime Stories samples, Something to Remember and initial Evita. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: Evita chart, cast, recording and anniversary release expansion. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22524",
+    "last": "music_22540",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -5858,6 +5858,358 @@
         "Source: https://goldenglobes.com/film/evita/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22525",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Official Albums Chart peak of the soundtrack to Madonna's 1996 film Evita?",
+      "answers": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/evita"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22526",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's You Must Love Me?",
+      "answers": [
+        "3",
+        "7",
+        "18",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/evita"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22527",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's You Must Love Me?",
+      "answers": [
+        "8",
+        "3",
+        "18",
+        "10"
+      ],
+      "correctAnswer": "18",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/evita"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22528",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Don't Cry for Me Argentina?",
+      "answers": [
+        "10",
+        "3",
+        "1",
+        "7"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/evita"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22529",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Don't Cry for Me Argentina?",
+      "answers": [
+        "8",
+        "3",
+        "10",
+        "18"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/evita"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22530",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Another Suitcase in Another Hall?",
+      "answers": [
+        "3",
+        "10",
+        "12",
+        "7"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/evita"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22531",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two remixers collaborated with Madonna on the Miami Mix of Don't Cry for Me Argentina?",
+      "answers": [
+        "William Orbit and Marius de Vries",
+        "Steve Thompson and Michael Barbiero",
+        "Pablo Flores and Javier Garza",
+        "Shep Pettibone and Junior Vasquez"
+      ],
+      "correctAnswer": "Pablo Flores and Javier Garza",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.madonna.com/products/another-suitcase-in-another-hall"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22532",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna in the 1996 film Evita?",
+      "answers": [
+        "Warren Beatty",
+        "Alan Parker",
+        "James Foley",
+        "Abel Ferrara"
+      ],
+      "correctAnswer": "Alan Parker",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://alanparker.com/film/evita/making"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22533",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played Che opposite Madonna in Evita?",
+      "answers": [
+        "Antonio Banderas",
+        "Jonathan Pryce",
+        "Jimmy Nail",
+        "Aidan Quinn"
+      ],
+      "correctAnswer": "Antonio Banderas",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://mlvc.co.uk/evita-soundtrack-record/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22534",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played Juan Perón opposite Madonna in Evita?",
+      "answers": [
+        "Antonio Banderas",
+        "Jimmy Nail",
+        "Bob Hoskins",
+        "Jonathan Pryce"
+      ],
+      "correctAnswer": "Jonathan Pryce",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://mlvc.co.uk/evita-soundtrack-record/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22535",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "At which Wembley recording studios did the initial Evita soundtrack sessions take place?",
+      "answers": [
+        "Trident Studios",
+        "Air Studios",
+        "CTS Studios",
+        "Abbey Road Studios"
+      ],
+      "correctAnswer": "CTS Studios",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Recording studios",
+        "Source: https://alanparker.com/film/evita/making"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22536",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which London studios were chosen for Madonna's subsequent vocal sessions after the initial Evita recordings at CTS?",
+      "answers": [
+        "Townhouse Studios",
+        "Whitfield Street Studios",
+        "Olympic Studios",
+        "RAK Studios"
+      ],
+      "correctAnswer": "Whitfield Street Studios",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Recording studios",
+        "Source: https://alanparker.com/film/evita/making"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22537",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who supplied additional orchestrations for the Evita film soundtrack alongside Andrew Lloyd Webber?",
+      "answers": [
+        "David Cullen",
+        "John Williams",
+        "Patrick Leonard",
+        "David Foster"
+      ],
+      "correctAnswer": "David Cullen",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://catalog.freelibrary.org/Record/764493/Details"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22538",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which conductor shares orchestral conducting credits on the Evita soundtrack with David Caddick and Mike Dixon?",
+      "answers": [
+        "John Wilson",
+        "Simon Rattle",
+        "Gustavo Dudamel",
+        "John Mauceri"
+      ],
+      "correctAnswer": "John Mauceri",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://catalog.freelibrary.org/Record/764493/Details"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22539",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many vinyl records were included in the 2026 anniversary edition of the complete Evita film soundtrack?",
+      "answers": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Reissues",
+        "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22540",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which month of 2026 was the complete Evita soundtrack first released on vinyl?",
+      "answers": [
+        "December",
+        "November",
+        "October",
+        "September"
+      ],
+      "correctAnswer": "November",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Reissues",
+        "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -6065,12 +6417,26 @@
         "https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack"
       ],
       "notes": "Official artist discography, MusicBrainz release credits, Qobuz credits, Official Charts, Golden Globes and Rhino release announcement retrieved. Targeted archive search of 103550 records for Madonna and related titles reviewed; existing artist-identification questions not intentionally repeated. Internal normalized prompt uniqueness, IDs and answer structure checked. Full exact archive and semantic comparison and staging allocation checks remain outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Evita chart history, cast, soundtrack production, 2026 vinyl release",
+      "sources": [
+        "https://www.madonna.com/products/evita",
+        "https://alanparker.com/film/evita/making",
+        "https://catalog.freelibrary.org/Record/764493/Details",
+        "https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+        "https://www.madonna.com/products/another-suitcase-in-another-hall",
+        "https://mlvc.co.uk/evita-soundtrack-record/",
+        "https://www.qobuz.com/co-es/album/evita-the-complete-motion-picture-music-soundtrack-evita-soundtrack/0093624977421"
+      ],
+      "notes": "Verified using official Madonna discography, Alan Parker's production account, library catalogue recording credits, Rhino announcement and soundtrack overview. Archive bank.json loaded from 6 Dec ZIP (103550 records); targeted question/correct-answer search for Evita, Perón, Don't Cry for Me Argentina, You Must Love Me, Another Suitcase, Miami Mix, David Caddick, Nigel Wright, John Mauceri, David Cullen, Whitfield Street, Jimmy Nail and Antonio Banderas returned seven unrelated or distinct fact matches. Normalised wording and four-option structure checked within staging. Exhaustive archive and staging semantic checks outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue Evita cast, soundtrack tracks, singles, awards, recordings and 2026 anniversary release; then Ray of Light. Revisit earlier single remixes and research gaps during final review.",
+    "Ray of Light era next: recording, singles, chart positions, videos, awards and related collaborations; revisit Evita track-by-track and other earlier gaps at final review.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
