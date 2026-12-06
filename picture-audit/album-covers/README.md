@@ -454,3 +454,14 @@ The Depeche Mode Ziggo Dome lead is an arena-wide shot. The reviewed Dionne Warw
 | Eagle-Eye Cherry | musicpic_00281 | [Asset and credits](../eagle-eye-cherry/attribution.md) |
 | Eagles | musicpic_00282 | [Asset and credits](../eagles/attribution.md) |
 | Ed Sheeran | musicpic_00283 | [Asset and credits](../ed-sheeran/attribution.md) |
+
+## Eddie Van Halen through Emeli Sandé
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Eddie Van Halen | musicpic_00284 | [Asset and credits](../eddie-van-halen/attribution.md) |
+| Ellie Goulding | musicpic_00285 | [Asset and credits](../ellie-goulding/attribution.md) |
+| Elvis Costello | musicpic_00286 | [Asset and credits](../elvis-costello/attribution.md) |
+| Emeli Sandé | musicpic_00287 | [Asset and credits](../emeli-sande/attribution.md) |
+
+Editors and Elbow stage views were too distant. The Enya clipping and Edie Brickell portrait remain on hold pending a clearer reuse basis.
