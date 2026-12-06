@@ -13,7 +13,7 @@
   "originalSearchNote": "Latest available ZIP: 103550 records at 164f161; current master 190b663 adds 1205. ZIP direct question/answer search found five relevant existing records, three indexed plus Buggles and Queen associations. Pack 844 absent on direct checks of master and six other branches; full staging reservation review pending.",
   "proposedIds": {
     "first": "music_22788",
-    "last": "music_22838",
+    "last": "music_22860",
     "status": "Provisional following Madonna music_22787; cross-branch allocation and exact/semantic comparison outstanding"
   },
   "questions": [
@@ -1138,6 +1138,490 @@
         "Source: https://www.officialcharts.com/artist/26652/seal/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22839",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which musician shares the writing credit with Seal on Love's Divine?",
+      "answers": [
+        "Mark Batson",
+        "Stuart Price",
+        "David Foster",
+        "Eric Schermerhorn"
+      ],
+      "correctAnswer": "Mark Batson",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Songwriting",
+        "Source: https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22840",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who is credited with playing drums on Seal's 2003 recording of Love's Divine?",
+      "answers": [
+        "Earl Harvin",
+        "Steve Sidelnyk",
+        "Victor Indrizzo",
+        "Ian Thomas"
+      ],
+      "correctAnswer": "Ian Thomas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Musicians",
+        "Source: https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22841",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which musician arranged the choir and strings on Seal's Love's Divine?",
+      "answers": [
+        "Jerry Hey",
+        "Don Sebesky",
+        "Nick Ingman",
+        "Anne Dudley"
+      ],
+      "correctAnswer": "Nick Ingman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22842",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which guitarist is credited on Seal's recording of Waiting for You alongside Chris Bruce?",
+      "answers": [
+        "Nile Rodgers",
+        "Tim Pierce",
+        "Jeff Beck",
+        "Mark Knopfler"
+      ],
+      "correctAnswer": "Tim Pierce",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Musicians",
+        "Source: https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22843",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which producer worked on Seal's 2007 album System?",
+      "answers": [
+        "Stuart Price",
+        "David Foster",
+        "Mark Batson",
+        "Stephen Lipson"
+      ],
+      "correctAnswer": "Stuart Price",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22844",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song on System is a duet with Heidi Klum?",
+      "answers": [
+        "Rolling",
+        "Immaculate",
+        "The Right Life",
+        "Wedding Day"
+      ],
+      "correctAnswer": "Wedding Day",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Collaborations",
+        "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22845",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who shares the songwriting credit with Seal on the title track of System?",
+      "answers": [
+        "Marcus Brown",
+        "Gus Isidore",
+        "Eric Schermerhorn",
+        "Chris Bruce"
+      ],
+      "correctAnswer": "Eric Schermerhorn",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Songwriting",
+        "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22846",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which System track features the Back Room Stripped Mix by Eddie Amador on the expanded digital edition?",
+      "answers": [
+        "Rolling",
+        "The Right Life",
+        "Dumb",
+        "Wedding Day"
+      ],
+      "correctAnswer": "The Right Life",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22847",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song from System received a Bill Hamel Vocal Edit?",
+      "answers": [
+        "Amazing",
+        "Rolling",
+        "Dumb",
+        "Immaculate"
+      ],
+      "correctAnswer": "Amazing",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Remixes",
+        "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22848",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who produced Seal's 2008 covers album Soul?",
+      "answers": [
+        "Stuart Price",
+        "Quincy Jones",
+        "Trevor Horn",
+        "David Foster"
+      ],
+      "correctAnswer": "David Foster",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/soul-seal/0093624982456"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22849",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Sam Cooke song opens Seal's album Soul?",
+      "answers": [
+        "Wonderful World",
+        "Cupid",
+        "A Change Is Gonna Come",
+        "You Send Me"
+      ],
+      "correctAnswer": "A Change Is Gonna Come",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://www.qobuz.com/us-en/album/soul-seal/0093624982456"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22850",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Ann Peebles song did Seal cover on Soul?",
+      "answers": [
+        "I Pity the Fool",
+        "I Can't Stand the Rain",
+        "I'm Gonna Tear Your Playhouse Down",
+        "Part Time Love"
+      ],
+      "correctAnswer": "I Can't Stand the Rain",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Cover versions",
+        "Source: https://www.qobuz.com/us-en/album/soul-seal/0093624982456"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22851",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which James Brown composition appears on Seal's album Soul?",
+      "answers": [
+        "It's a Man's Man's Man's World",
+        "Papa's Got a Brand New Bag",
+        "Cold Sweat",
+        "Try Me"
+      ],
+      "correctAnswer": "It's a Man's Man's Man's World",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Cover versions",
+        "Source: https://www.qobuz.com/us-en/album/soul-seal/0093624982456"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22852",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which producer is credited on Seal's 2010 album 6: Commitment?",
+      "answers": [
+        "Trevor Horn",
+        "Stuart Price",
+        "Mark Batson",
+        "David Foster"
+      ],
+      "correctAnswer": "David Foster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.qobuz.com/ca-en/album/6-commitment-seal/0093624964353"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22853",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which two songwriters are credited on Seal's 2010 recording of You Get Me?",
+      "answers": [
+        "Trevor Horn and Mark Batson",
+        "Seal and Eric Schermerhorn",
+        "Pam Sheyne and Teitur Lassen",
+        "Gus Isidore and Marcus Brown"
+      ],
+      "correctAnswer": "Pam Sheyne and Teitur Lassen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Songwriting",
+        "Source: https://www.qobuz.com/ca-en/album/6-commitment-seal/0093624964353"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22854",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who is credited with playing drums on You Get Me from 6: Commitment?",
+      "answers": [
+        "Victor Indrizzo",
+        "Steve Sidelnyk",
+        "Earl Harvin",
+        "Ian Thomas"
+      ],
+      "correctAnswer": "Steve Sidelnyk",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Musicians",
+        "Source: https://www.qobuz.com/ca-en/album/6-commitment-seal/0093624964353"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22855",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which 2011 album followed Seal's 2010 album 6: Commitment?",
+      "answers": [
+        "Soul 2",
+        "System",
+        "7",
+        "Standards"
+      ],
+      "correctAnswer": "Soul 2",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22856",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who returned to produce Soul 2 alongside David Foster and Jochem van der Saag?",
+      "answers": [
+        "Stuart Price",
+        "Mark Batson",
+        "Stephen Lipson",
+        "Trevor Horn"
+      ],
+      "correctAnswer": "Trevor Horn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22857",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Bill Withers composition appears on Seal's Soul 2?",
+      "answers": [
+        "Use Me",
+        "Grandma's Hands",
+        "Lean on Me",
+        "Lovely Day"
+      ],
+      "correctAnswer": "Lean on Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Cover versions",
+        "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22858",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who played the saxophone solo on Seal's Soul 2 version of Love Won't Let Me Wait?",
+      "answers": [
+        "Kenny G",
+        "Dan Higgins",
+        "David Sanborn",
+        "Candy Dulfer"
+      ],
+      "correctAnswer": "Dan Higgins",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Musicians",
+        "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22859",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "How many tracks are on the standard 2011 edition of Soul 2?",
+      "answers": [
+        "11",
+        "9",
+        "12",
+        "15"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22860",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was Seal's peak position on the UK Official Physical Albums Chart with Soul 2?",
+      "answers": [
+        "4",
+        "17",
+        "29",
+        "10"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -1164,6 +1648,19 @@
         "https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
       ],
       "notes": "New 27 candidate questions drafted against Rhino reissue track listing, The Second Disc original release notes, Official Charts, Recording Academy and digital album credits. All new IDs and normalised prompts internally unique; earlier candidate review and cross-bank validation outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "IV, System, Soul, 6: Commitment, Soul 2",
+      "sources": [
+        "https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964",
+        "https://www.qobuz.com/gb-en/album/system-seal/0093624989448",
+        "https://www.qobuz.com/us-en/album/soul-seal/0093624982456",
+        "https://www.qobuz.com/ca-en/album/6-commitment-seal/0093624964353",
+        "https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705",
+        "https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "notes": "22 new questions based on retrieved track listings and individual credits. Official Charts physical albums peak explicitly distinguished from main album chart. Earlier batch factual and full cross-bank review outstanding. New prompts and options structurally checked."
     }
   ],
   "outstanding": [
