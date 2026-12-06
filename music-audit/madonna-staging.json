@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 478 supported per cumulative recorded review, 50 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review complete per cumulative recorded review: 528/528 retained. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -11250,7 +11250,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.madonna.com/blogs/news/madonna-and-her-rockandroll-hall-of-fame-induction"
+        "Source: https://www.madonna.com/blogs/news/madonna-and-her-rockandroll-hall-of-fame-induction",
+        "Source: https://rockhall.com/inductees/madonna/"
       ],
       "dailyEligible": true
     },
@@ -11360,7 +11361,9 @@
         "Madonna",
         "Artist: Madonna",
         "Live performances",
-        "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html"
+        "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
+        "Source: https://www.mad-eyes.net/tours/live-8/",
+        "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html"
       ],
       "dailyEligible": true
     },
@@ -11382,7 +11385,9 @@
         "Madonna",
         "Artist: Madonna",
         "Live performances",
-        "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html"
+        "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
+        "Source: https://www.mad-eyes.net/tours/live-8/",
+        "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html"
       ],
       "dailyEligible": true
     },
@@ -11404,7 +11409,8 @@
         "Madonna",
         "Artist: Madonna",
         "Books",
-        "Source: https://www.theguardian.com/books/2003/mar/03/news.madonna"
+        "Source: https://www.theguardian.com/books/2003/mar/03/news.madonna",
+        "Source: https://www.madonna.com/blogs/news/the-adventures-of-abdi-press-release"
       ],
       "dailyEligible": true
     },
@@ -11426,7 +11432,8 @@
         "Madonna",
         "Artist: Madonna",
         "Books",
-        "Source: https://www.mad-eyes.net/news/2004/04_11.htm"
+        "Source: https://www.mad-eyes.net/news/2004/04_11.htm",
+        "Source: https://www.madonna.com/blogs/news/madonnas-lotsa-de-casha-goes-on-sale-june-7th"
       ],
       "dailyEligible": true
     },
@@ -11448,7 +11455,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.madonna.com/products/beautiful-stranger"
+        "Source: https://www.madonna.com/products/beautiful-stranger",
+        "Source: https://www.grammy.com/awards/categories/best-song-written-for-a-motion-picture-television-or-other-visual-media/2000/"
       ],
       "dailyEligible": true
     },
@@ -11558,7 +11566,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.thelineofbestfit.com/news/latest-news/dua-lipa-missy-elliott-madonna-the-blessed-madonna-remix-levitating"
+        "Source: https://www.thelineofbestfit.com/news/latest-news/dua-lipa-missy-elliott-madonna-the-blessed-madonna-remix-levitating",
+        "Source: https://store.warnermusic.com.au/products/future-nostalgia-2cd"
       ],
       "dailyEligible": true
     },
@@ -11712,7 +11721,8 @@
         "Madonna",
         "Artist: Madonna",
         "Remixes",
-        "Source: https://www.madonna.com/products/mdna"
+        "Source: https://www.madonna.com/products/mdna",
+        "Source: https://open.spotify.com/album/10Yq0ZAIq7QWclNqD6ZV3m"
       ],
       "dailyEligible": true
     },
@@ -11720,7 +11730,7 @@
       "id": "music_22778",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which artist first reinvented Madonna's Frozen in a remix that went viral on TikTok in 2021?",
+      "question": "Which artist created the remix of Madonna's Frozen that went viral on TikTok in 2021?",
       "answers": [
         "Alan Walker",
         "Marshmello",
@@ -11734,7 +11744,8 @@
         "Madonna",
         "Artist: Madonna",
         "Remixes",
-        "Source: https://www.madonna.com/blogs/news/tagged/may_2022"
+        "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
+        "Source: https://www.thefader.com/2022/03/03/fireboy-dml-sickick-remix-madonna-frozen"
       ],
       "dailyEligible": true
     },
@@ -11756,7 +11767,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonna.com/blogs/news/tagged/may_2022"
+        "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
+        "Source: https://pitchfork.com/news/madonna-teams-with-sickick-and-fireboy-dml-for-new-frozen-remix/"
       ],
       "dailyEligible": true
     },
@@ -11764,7 +11776,7 @@
       "id": "music_22780",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which American artist featured on the April 2022 version of Frozen with Madonna and Sickick?",
+      "question": "Which American artist featured on the version of Frozen with Madonna and Sickick released on 31 March 2022?",
       "answers": [
         "070 Shake",
         "SZA",
@@ -11778,7 +11790,9 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonna.com/blogs/news/tagged/may_2022"
+        "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
+        "Source: https://music.apple.com/us/song/1616198217",
+        "Source: https://musicbrainz.org/release/154ff325-e451-4f9c-b1c5-e05dc4a05184"
       ],
       "dailyEligible": true
     },
@@ -11800,7 +11814,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonna.com/blogs/news?page=5"
+        "Source: https://www.madonna.com/blogs/news?page=5",
+        "Source: https://www.madonna.com/blogs/news/madonna-saucy-santana-release-material-gworrlllllll"
       ],
       "dailyEligible": true
     },
@@ -11866,7 +11881,9 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.grammy.com/songs/bring-your-love/"
+        "Source: https://www.grammy.com/songs/bring-your-love/",
+        "Source: https://www.grammy.com/albums/confessions-ii/",
+        "Source: https://www.grammy.com/artists/madonna/5068/"
       ],
       "dailyEligible": true
     },
@@ -11888,7 +11905,9 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.grammy.com/songs/i-feel-so-free/"
+        "Source: https://www.grammy.com/songs/i-feel-so-free/",
+        "Source: https://www.grammy.com/albums/confessions-ii/",
+        "Source: https://www.grammy.com/artists/madonna/5068/"
       ],
       "dailyEligible": true
     },
@@ -12674,12 +12693,52 @@
         "https://www.45cat.com/cdsingle/artist/madonna/uk"
       ],
       "notes": "Opened official Confessions II track list and technical credits, Official Charts album and single records, 45cat UK vinyl and CD listings with catalogue numbers, artist's Hanky Panky release page search result, DrownedMadonna demo index, MusicBrainz Nick Kamen release and Vogue obituary search results. All 27 answers supported. Sessiondays page failed to open, so corroborated Nick Kamen credits elsewhere. Clarified Dear Jessie question by removing older-recordings qualifier and specifying catalogue number. Earlier 451 carried forward as recorded, not independently rechecked. All 528 IDs, normalised prompt uniqueness and four-option answer structures passed; full semantic and allocation checks remain pending."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22738–music_22787 (50 records)",
+      "sources": [
+        "https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "https://www.madonna.com/products/deeper-and-deeper",
+        "https://www.madonna.com/products/bedtime-stories",
+        "https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today",
+        "https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+        "https://rockhall.com/inductees/madonna/",
+        "https://www.cbsnews.com/news/madonna-has-her-say-at-rock-hall-ceremony/",
+        "https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+        "https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "https://www.officialcharts.com/chart-news/the-weeknd-madonna-playboi-carti-top-official-trending-chart-with-popular/",
+        "https://www.thelineofbestfit.com/news/latest-news/dua-lipa-missy-elliott-madonna-the-blessed-madonna-remix-levitating",
+        "https://www.madonna.com/products/something-to-remember",
+        "https://www.madonna.com/products/american-life",
+        "https://www.madonna.com/products/mdna",
+        "https://www.madonna.com/products/rebel-heart",
+        "https://www.madonna.com/blogs/news/tagged/may_2022",
+        "https://www.madonna.com/blogs/news/madonna-releases-new-hung-up-remix-featuring-tokischa",
+        "https://www.grammy.com/albums/confessions-ii/",
+        "https://www.grammy.com/songs/danceteria/",
+        "https://www.mad-eyes.net/tours/live-8/",
+        "https://indielondon.co.uk/music/mu_live8_madonna_live.html",
+        "https://www.madonna.com/blogs/news/the-adventures-of-abdi-press-release",
+        "https://www.madonna.com/blogs/news/madonnas-lotsa-de-casha-goes-on-sale-june-7th",
+        "https://www.grammy.com/awards/categories/best-song-written-for-a-motion-picture-television-or-other-visual-media/2000/",
+        "https://store.warnermusic.com.au/products/future-nostalgia-2cd",
+        "https://open.spotify.com/album/10Yq0ZAIq7QWclNqD6ZV3m",
+        "https://www.thefader.com/2022/03/03/fireboy-dml-sickick-remix-madonna-frozen",
+        "https://pitchfork.com/news/madonna-teams-with-sickick-and-fireboy-dml-for-new-frozen-remix/",
+        "https://music.apple.com/us/song/1616198217",
+        "https://musicbrainz.org/release/154ff325-e451-4f9c-b1c5-e05dc4a05184",
+        "https://www.madonna.com/blogs/news/madonna-saucy-santana-release-material-gworrlllllll",
+        "https://www.grammy.com/artists/madonna/5068/"
+      ],
+      "notes": "Checked UK CD catalogue track listings, official artist release and remaster pages, Hall of Fame and contemporary CBS/AP coverage, concert setlists and Live 8 contemporary report, children's book announcements, Recording Academy winner and 2027 nominee records, Official Charts, album and remix track listings and 2022 release reporting. Corrected 070 Shake release date to 31 March 2022 using Apple Music and MusicBrainz (later official press release describes April); clarified Sickick question to avoid implying no earlier remix existed. All 50 answers and IDs retained; earlier 478 carried forward as recorded, not independently rechecked in this batch. All 528 IDs and normalised prompts unique and four-answer structures valid. Full cross-bank semantic comparison and allocation checks remain outstanding; no live connection."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: 478/528 supported per cumulative recorded review. Resume music_22738; 50 remaining. Full semantic and allocation checks pending.",
+    "Final factual review complete per cumulative recorded review (528/528); full semantic and allocation checks remain pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
