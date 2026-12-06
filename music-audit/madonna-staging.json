@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 336 supported per cumulative review; 192 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 371 supported per cumulative recorded review; 157 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -7632,7 +7632,8 @@
         "Madonna",
         "Artist: Madonna",
         "US charts",
-        "Source: https://www.madonna.com/products/music"
+        "Source: https://www.madonna.com/products/music",
+        "Source: https://chartiversary.com/songs/music--madonna/"
       ],
       "dailyEligible": true
     },
@@ -7654,7 +7655,8 @@
         "Madonna",
         "Artist: Madonna",
         "Samples",
-        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl"
+        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+        "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)"
       ],
       "dailyEligible": true
     },
@@ -7676,7 +7678,8 @@
         "Madonna",
         "Artist: Madonna",
         "Samples",
-        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl"
+        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+        "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)"
       ],
       "dailyEligible": true
     },
@@ -7698,7 +7701,9 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl"
+        "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+        "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+        "Source: https://musicbrainz.org/release/2bf6f4ba-92dc-3794-985e-48bedce2f30f"
       ],
       "dailyEligible": true
     },
@@ -7742,7 +7747,8 @@
         "Madonna",
         "Artist: Madonna",
         "Compilations",
-        "Source: https://www.madonna.com/products/ghv2"
+        "Source: https://www.madonna.com/products/ghv2",
+        "Source: https://www.officialcharts.com/songs/madonna-take-a-bow/"
       ],
       "dailyEligible": true
     },
@@ -7794,7 +7800,7 @@
       "id": "music_22605",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Who shares the songwriting credit for Die Another Day with Madonna?",
+      "question": "Which producer co-wrote Die Another Day with Madonna, according to her official single discography?",
       "answers": [
         "David Arnold",
         "William Orbit",
@@ -7808,7 +7814,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://www.mi6-hq.com/sections/movies/dad_music"
+        "Source: https://www.mi6-hq.com/sections/movies/dad_music",
+        "Source: https://www.madonna.com/products/die-another-day"
       ],
       "dailyEligible": true
     },
@@ -7830,7 +7837,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.mad-eyes.net/news/2002/02_10.htm"
+        "Source: https://www.mad-eyes.net/news/2002/02_10.htm",
+        "Source: https://www.madonna.com/products/die-another-day"
       ],
       "dailyEligible": true
     },
@@ -7874,7 +7882,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://goldenglobes.com/person/madonna/"
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography"
       ],
       "dailyEligible": true
     },
@@ -7896,7 +7905,9 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://goldenglobes.com/person/madonna/"
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+        "Source: https://silver.afi.com/movies/detail/0100001489/"
       ],
       "dailyEligible": true
     },
@@ -7918,7 +7929,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://www.mad-eyes.net/news/2002/02_09.htm"
+        "Source: https://www.mad-eyes.net/news/2002/02_09.htm",
+        "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography"
       ],
       "dailyEligible": true
     },
@@ -7926,7 +7938,7 @@
       "id": "music_22611",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which two songwriters share the credit for Nothing Fails with Madonna?",
+      "question": "Which two songwriters are named alongside Madonna for Nothing Fails in the official American Life album credits?",
       "answers": [
         "Rick Nowels and David Foster",
         "Guy Sigsworth and Jem Griffiths",
@@ -8116,7 +8128,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.imdb.com/title/tt6674032/"
+        "Source: https://www.imdb.com/title/tt6674032/",
+        "Source: https://en.wikipedia.org/wiki/Love_Profusion"
       ],
       "dailyEligible": true
     },
@@ -8160,7 +8173,8 @@
         "Madonna",
         "Artist: Madonna",
         "Remixes",
-        "Source: https://drownedmadonna.com/albums/remixed-and-revisited"
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+        "Source: https://www.madonna.com/products/remixed-and-revisited-ep"
       ],
       "dailyEligible": true
     },
@@ -8182,7 +8196,8 @@
         "Madonna",
         "Artist: Madonna",
         "Remixes",
-        "Source: https://drownedmadonna.com/albums/remixed-and-revisited"
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+        "Source: https://www.madonna.com/products/remixed-and-revisited-ep"
       ],
       "dailyEligible": true
     },
@@ -8204,7 +8219,8 @@
         "Madonna",
         "Artist: Madonna",
         "Advertising",
-        "Source: https://drownedmadonna.com/albums/remixed-and-revisited"
+        "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+        "Source: https://www.madonna.com/products/remixed-and-revisited-ep"
       ],
       "dailyEligible": true
     },
@@ -8226,7 +8242,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour"
+        "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour"
       ],
       "dailyEligible": true
     },
@@ -8248,7 +8265,9 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.mad-eyes.net/tours/re-invention-tour/"
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour",
+        "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour"
       ],
       "dailyEligible": true
     },
@@ -8270,7 +8289,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm"
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour"
       ],
       "dailyEligible": true
     },
@@ -8292,7 +8312,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.mad-eyes.net/tours/re-invention-tour/diary-1-north-america.htm"
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/diary-1-north-america.htm",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour"
       ],
       "dailyEligible": true
     },
@@ -8314,7 +8335,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm"
+        "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm",
+        "Source: https://drownedmadonna.com/tours/re-invention-tour"
       ],
       "dailyEligible": true
     },
@@ -8322,7 +8344,7 @@
       "id": "music_22629",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Who directed the 2004 tour documentary I'm Going to Tell You a Secret?",
+      "question": "Who directed I'm Going to Tell You a Secret, the 2005 documentary about Madonna's 2004 tour?",
       "answers": [
         "Alek Keshishian",
         "Hamish Hamilton",
@@ -12428,12 +12450,42 @@
         "https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html"
       ],
       "notes": "Web search and opened records reviewed in this pass: Rhino/artist announcement for Evita, specialist video location records, MLVC and MusicBrainz songwriting records, Warner Japan reissue listing, official Madonna singles and album pages, 2001 BRIT announcement, Official Charts retrospective, Qobuz track credits, and opening show setlist and tour chronology. All 35 records supported; two held facts cleared. Refined the Evita question to the announced month rather than independently asserting delivery, clarified San Sebastian Strings co-writers and distinguished performed songs from snippets on the tour. All answers and IDs retained. Previous 299 supported carried forward as recorded, not rechecked here. Structure and exact in-stage prompt uniqueness validated. Full archive semantic and allocation checks remain outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22596–music_22630 (35 records)",
+      "sources": [
+        "https://www.madonna.com/products/music",
+        "https://chartiversary.com/songs/music--madonna/",
+        "https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+        "https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+        "https://musicbrainz.org/release/2bf6f4ba-92dc-3794-985e-48bedce2f30f",
+        "https://www.madonna.com/products/ghv2",
+        "https://www.officialcharts.com/songs/madonna-take-a-bow/",
+        "https://www.madonna.com/products/die-another-day",
+        "https://www.officialcharts.com/songs/madonna-die-another-day/",
+        "https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+        "https://silver.afi.com/movies/detail/0100001489/",
+        "https://www.madonna.com/products/american-life",
+        "https://www.officialcharts.com/songs/madonna-american-life/",
+        "https://www.officialcharts.com/songs/madonna-hollywood/",
+        "https://www.officialcharts.com/songs/madonna-love-profusion/",
+        "https://www.youtube.com/watch?v=LYduJw5LyFM",
+        "https://drownedmadonna.com/videos/hollywood",
+        "https://en.wikipedia.org/wiki/Love_Profusion",
+        "https://drownedmadonna.com/albums/remixed-and-revisited",
+        "https://www.madonna.com/products/remixed-and-revisited-ep",
+        "https://drownedmadonna.com/tours/re-invention-tour",
+        "https://en.wikipedia.org/wiki/Re-Invention_World_Tour",
+        "https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret"
+      ],
+      "notes": "Checked actual web search results and opened official album/single/EP pages and specialist tour records. Confirmed standard Music track list and chart duration, sample attribution, GHV2 details, Bond single credits, AFI film cast/director, American Life track credits and UK chart peaks, video attribution, remix credits, tour dates, crew and setlist and documentary CD. Anchored Die Another Day and Nothing Fails questions to official release credits because specialist databases can include additional writers; clarified documentary release year. All 35 retained and supported; previous 336 carried forward as recorded, not rechecked here. Internal structure and normalised in-stage prompt uniqueness passed. Full archive semantic and allocation checks pending."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: 336/528 supported per cumulative review. Resume music_22596; 192 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: 371/528 supported per cumulative recorded review. Resume music_22631 (Confessions on a Dance Floor); 157 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
