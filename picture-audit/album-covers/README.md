@@ -442,3 +442,15 @@ Def Leppard's 2018 group portrait has a verified permission record. The publicit
 | The Doobie Brothers | musicpic_00276 | [Asset and credits](../doobie-brothers/attribution.md) |
 
 The Depeche Mode Ziggo Dome lead is an arena-wide shot. The reviewed Dionne Warwick concert leads either failed to download or were too distant. Derek and the Dominos, Donovan and Dusty Springfield publicity images remain held for UK reuse. The current pass reached The Doobie Brothers, with earlier unresolved D entries still open.
+
+## Late D and early E entries
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Dua Lipa | musicpic_00277 | [Asset and credits](../dua-lipa/attribution.md) |
+| Duncan James | musicpic_00278 | [Asset and credits](../duncan-james/attribution.md) |
+| Duran Duran | musicpic_00279 | [Asset and credits](../duran-duran/attribution.md) |
+| Dwight Yoakam | musicpic_00280 | [Asset and credits](../dwight-yoakam/attribution.md) |
+| Eagle-Eye Cherry | musicpic_00281 | [Asset and credits](../eagle-eye-cherry/attribution.md) |
+| Eagles | musicpic_00282 | [Asset and credits](../eagles/attribution.md) |
+| Ed Sheeran | musicpic_00283 | [Asset and credits](../ed-sheeran/attribution.md) |
