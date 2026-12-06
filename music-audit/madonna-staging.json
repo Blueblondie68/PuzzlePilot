@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway. 528 candidates retained; first 54 inspected, individual source corroboration remains open for music_22278 and music_22285. Full semantic and allocation review outstanding. No live connection.",
+  "status": "Final factual review underway: first 90 supported, 438 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -449,7 +449,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.madonna.com/products/single-like-a-virgin"
+        "Source: https://www.madonna.com/products/single-like-a-virgin",
+        "Source: https://www.northcountrypublicradio.org/news/npr/639633766/like-a-virgin-lives-on-a-winking-anthem-for-women-getting-married"
       ],
       "dailyEligible": true
     },
@@ -1312,14 +1313,14 @@
       "id": "music_22317",
       "category": "Music",
       "topic": "Madonna",
-      "question": "What name was given to the extended A-side mix on the UK Dress You Up 12-inch single?",
+      "question": "What name was given to the extended A-side mix on the UK Dress You Up 12-inch single (W 8848 T)?",
       "answers": [
         "The Holiday Mix",
-        "The Formal Mix",
+        "The 12-inch Formal Mix",
         "The Colour Mix",
         "The Club Mix"
       ],
-      "correctAnswer": "The Formal Mix",
+      "correctAnswer": "The 12-inch Formal Mix",
       "difficulty": "Hard",
       "tags": [
         "Music",
@@ -1436,7 +1437,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html"
       ],
       "dailyEligible": true
     },
@@ -1458,7 +1460,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html"
       ],
       "dailyEligible": true
     },
@@ -1480,7 +1483,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html"
       ],
       "dailyEligible": true
     },
@@ -1502,7 +1506,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html"
       ],
       "dailyEligible": true
     },
@@ -1524,7 +1529,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://albumlinernotes.com/True_Blue.html"
       ],
       "dailyEligible": true
     },
@@ -1546,7 +1552,8 @@
         "Madonna",
         "Artist: Madonna",
         "Album tracks",
-        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://www.madonna.com/products/true-blue"
       ],
       "dailyEligible": true
     },
@@ -1590,7 +1597,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/"
       ],
       "dailyEligible": true
     },
@@ -1612,7 +1620,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/"
       ],
       "dailyEligible": true
     },
@@ -1722,7 +1731,8 @@
         "Madonna",
         "Artist: Madonna",
         "Remixes",
-        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3"
       ],
       "dailyEligible": true
     },
@@ -1744,7 +1754,8 @@
         "Madonna",
         "Artist: Madonna",
         "Remixes",
-        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3"
       ],
       "dailyEligible": true
     },
@@ -1950,7 +1961,7 @@
       "id": "music_22346",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Who arranged the strings on Madonna's Papa Don't Preach?",
+      "question": "Who is credited with the string arrangement on Papa Don't Preach in the original True Blue sleeve notes?",
       "answers": [
         "Billy Meyers",
         "David Foster",
@@ -2016,7 +2027,7 @@
       "id": "music_22349",
       "category": "Music",
       "topic": "Madonna",
-      "question": "What was the working title of Madonna's 1987 film Who's That Girl?",
+      "question": "What was the working title of Madonna's 1987 film Who's That Girl, according to the AFI catalogue?",
       "answers": [
         "Trouble",
         "Slammer",
@@ -2030,7 +2041,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "Source: https://catalog.afi.com/Catalog/MovieDetails/57884"
       ],
       "dailyEligible": true
     },
@@ -12113,12 +12125,29 @@
         "https://www.musicradar.com/artists/i-hired-all-the-musicians-and-the-engineers-and-pretty-much-made-the-record-songwriter-and-producer-patrick-leonard-discusses-his-role-on-madonnas-like-a-prayer-and-says-that-he-hasnt-listened-to-any-of-her-later-albums"
       ],
       "notes": "Reopened official artist pages, chart history, LP liner notes, AFI film catalogue, Grammy retrospective and tour reporting. 52 of 54 records supported by retrieved evidence; music_22278 (Venice footage) and music_22285 (both songwriting credits) retained pending stronger corroboration rather than counted as final verified. Clarified music_22260 to avoid conflicting reports on whether she founded or joined Breakfast Club, and music_22304 to distinguish released single production credit from the AFI film credit. Corrected later Borderline original UK peak to 56 using the official artist chart history (1984 entry). All 528 IDs preserved; internal structure and exact in-stage normalised uniqueness checked. Full cross-bank comparison not completed."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22314–music_22349, plus two earlier held questions",
+      "sources": [
+        "https://www.45cat.com/12single/artist/madonna/uk",
+        "https://albumlinernotes.com/True_Blue.html",
+        "https://www.madonna.com/products/true-blue",
+        "https://www.officialcharts.com/artist/28948/madonna/",
+        "https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3",
+        "https://www.youtube.com/watch?v=snsTmi9N9Gs",
+        "https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "https://catalog.afi.com/Catalog/MovieDetails/57884",
+        "https://www.northcountrypublicradio.org/news/npr/639633766/like-a-virgin-lives-on-a-winking-anthem-for-women-getting-married",
+        "https://albumlinernotes.com/Madonna__1983_.html"
+      ],
+      "notes": "Retrieved UK 12-inch catalogue, original liner-note transcription, official chart history, official artist discography, 2001 MusicBrainz reissue credits, video credit, Rolling Stone director retrospective, AFI catalogue and NPR interview. All 36 new records supported. Earlier Venice and Reggie Lucas questions corroborated. Precise Formal Mix designation restored, and string arrangement and working title questions explicitly anchored to their sources. 90/528 supported cumulatively per running review; 438 not yet reviewed. Internal structural and exact in-stage prompt uniqueness checks passed; full bank semantic comparison outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Factual review: first 54 inspected, 52 supported; corroborate music_22278 and music_22285 and resume at music_22314. Full semantic and allocation checks pending.",
+    "Final factual review: first 90 supported, resume at music_22350 (Who's That Girl). 438 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
