@@ -1,7 +1,7 @@
 {
   "artist": "Seal",
   "proposedPack": 844,
-  "status": "120 candidates staged; 54 records in cumulative final-review log; 66 remaining, then cross-bank checks. Not connected.",
+  "status": "120 candidates staged; 76 records in cumulative final-review log; 44 remaining, then cross-bank checks. Not connected.",
   "originalPacks": [
     25,
     29,
@@ -147,7 +147,8 @@
         "Seal",
         "Artist: Seal",
         "US charts",
-        "Source: https://www.allmusic.com/artist/seal-mn0000576718"
+        "Source: https://www.allmusic.com/artist/seal-mn0000576718",
+        "Source: https://www.chartreign.com/artist/seal?chart=billboard-hot-100"
       ],
       "dailyEligible": true
     },
@@ -732,7 +733,8 @@
         "Seal",
         "Artist: Seal",
         "Collaborations",
-        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
       ],
       "dailyEligible": true
     },
@@ -754,7 +756,8 @@
         "Seal",
         "Artist: Seal",
         "Tribute albums",
-        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
       ],
       "dailyEligible": true
     },
@@ -776,7 +779,8 @@
         "Seal",
         "Artist: Seal",
         "B-sides",
-        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
+        "Source: https://musicbrainz.org/release/05e176a1-9543-4045-bf2a-6c4f019b9d86"
       ],
       "dailyEligible": true
     },
@@ -798,7 +802,8 @@
         "Seal",
         "Artist: Seal",
         "Singles",
-        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
+        "Source: https://superdeluxeedition.com/news/seal-seal-ii-deluxe-edition/"
       ],
       "dailyEligible": true
     },
@@ -820,7 +825,8 @@
         "Seal",
         "Artist: Seal",
         "Soundtracks",
-        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
       ],
       "dailyEligible": true
     },
@@ -1049,7 +1055,7 @@
       "id": "music_22834",
       "category": "Music",
       "topic": "Seal",
-      "question": "Which dance act collaborated with Seal on My Vision in 2002?",
+      "question": "Under which artist name did DJ and producer Dave Lee release My Vision featuring Seal in 2002?",
       "answers": [
         "Groove Armada",
         "Basement Jaxx",
@@ -1063,7 +1069,9 @@
         "Seal",
         "Artist: Seal",
         "Collaborations",
-        "Source: https://www.officialcharts.com/artist/26652/seal/"
+        "Source: https://www.officialcharts.com/artist/26652/seal/",
+        "Source: https://www.officialcharts.com/artist/12784/jakatta-feat--seal/",
+        "Source: https://zrecords.bandcamp.com/album/jakatta-feat-seal-my-vision-the-vision-remix"
       ],
       "dailyEligible": true
     },
@@ -2845,6 +2853,44 @@
         "music_22891"
       ],
       "notes": "Checked actual retrieved Rhino and AllMusic biography, BRIT Awards official video descriptions and historical awards listing, Recording Academy artist award history, Nine broadcaster announcement, coaching history, Mediaweek and Fox official reveal. Clarified Killer as the solo recording; retained all answers and IDs. Billboard peak not counted here, pending direct source. The remaining candidates still require independent verification."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review: Seal II, Human Being, Seal IV, Jakatta and US Crazy peak",
+      "sources": [
+        "https://www.chartreign.com/artist/seal?chart=billboard-hot-100",
+        "https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal",
+        "https://musicbrainz.org/release/05e176a1-9543-4045-bf2a-6c4f019b9d86",
+        "https://superdeluxeedition.com/news/seal-seal-ii-deluxe-edition/",
+        "https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868",
+        "https://www.officialcharts.com/artist/12784/jakatta-feat--seal/",
+        "https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964"
+      ],
+      "reviewedIds": [
+        "music_22793",
+        "music_22812",
+        "music_22813",
+        "music_22814",
+        "music_22815",
+        "music_22816",
+        "music_22817",
+        "music_22818",
+        "music_22819",
+        "music_22820",
+        "music_22823",
+        "music_22821",
+        "music_22822",
+        "music_22828",
+        "music_22829",
+        "music_22832",
+        "music_22833",
+        "music_22834",
+        "music_22839",
+        "music_22840",
+        "music_22841",
+        "music_22842"
+      ],
+      "notes": "Reviewed Rhino release announcement and full track list, MusicBrainz single track listing, SuperDeluxeEdition reissue notes, label-supplied digital credits for Human Being and Seal IV, Official Charts and Z Records for Jakatta, and ChartReign and ChartVault for Crazy's Hot 100 peak. Clarified Jakatta as Dave Lee's artist name rather than implying a group. All answers and IDs retained. Earlier 54 review entries carried forward; remaining candidates and cross-bank checks outstanding."
     }
   ],
   "outstanding": [
