@@ -465,3 +465,15 @@ The Depeche Mode Ziggo Dome lead is an arena-wide shot. The reviewed Dionne Warw
 | Emeli Sandé | musicpic_00287 | [Asset and credits](../emeli-sande/attribution.md) |
 
 Editors and Elbow stage views were too distant. The Enya clipping and Edie Brickell portrait remain on hold pending a clearer reuse basis.
+
+## Eric Clapton through Faithless
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Eric Clapton | musicpic_00288 | [Asset and credits](../eric-clapton/attribution.md) |
+| Erykah Badu | musicpic_00289 | [Asset and credits](../erykah-badu/attribution.md) |
+| Etta James | musicpic_00290 | [Asset and credits](../etta-james/attribution.md) |
+| Faith Hill | musicpic_00291 | [Asset and credits](../faith-hill/attribution.md) |
+| Maxi Jazz | musicpic_00292 | [Asset and credits](../faithless/attribution.md) |
+
+The Evanescence and Everything Everything group shots were too wide. The Faithless lead was resolved with a clearer portrait of Maxi Jazz. The Eve image remains held pending a clear reuse basis.
