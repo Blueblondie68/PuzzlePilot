@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: Like a Prayer album, chart, video and campaign expansion. Full semantic and staging allocation checks outstanding. No live connection.",
+  "status": "Written staging: I'm Breathless, Dick Tracy and initial Blond Ambition tour material. Full semantic and staging allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22406",
+    "last": "music_22427",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -3262,6 +3262,468 @@
         "Source: https://www.youtube.com/watch?v=pehMBaHgpWE"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22407",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which single was Vogue originally intended to accompany as a B-side?",
+      "answers": [
+        "Keep It Together",
+        "Cherish",
+        "Oh Father",
+        "Dear Jessie"
+      ],
+      "correctAnswer": "Keep It Together",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Singles",
+        "Source: https://www.madonna.com/products/im-breathless"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22408",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Hanky Panky?",
+      "answers": [
+        "1",
+        "5",
+        "10",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/im-breathless"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22409",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Hanky Panky?",
+      "answers": [
+        "4",
+        "16",
+        "10",
+        "2"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/im-breathless"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22410",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song opens the original I'm Breathless album?",
+      "answers": [
+        "Vogue",
+        "He's a Man",
+        "Hanky Panky",
+        "Cry Baby"
+      ],
+      "correctAnswer": "He's a Man",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://www.madonna.com/products/im-breathless"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22411",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many songs on Madonna's I'm Breathless actually feature in Dick Tracy?",
+      "answers": [
+        "3",
+        "5",
+        "9",
+        "12"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.madonna.com/products/im-breathless"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22412",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which of these songs from I'm Breathless features in Dick Tracy?",
+      "answers": [
+        "Hanky Panky",
+        "Cry Baby",
+        "Vogue",
+        "More"
+      ],
+      "correctAnswer": "More",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.madonna.com/products/im-breathless"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22413",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What character did Madonna play in the 1990 film Dick Tracy?",
+      "answers": [
+        "Gloria Tatlock",
+        "Nikki Finn",
+        "Breathless Mahoney",
+        "Tess Trueheart"
+      ],
+      "correctAnswer": "Breathless Mahoney",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22414",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which actor played Tess Trueheart in Dick Tracy opposite Madonna and Warren Beatty?",
+      "answers": [
+        "Kim Basinger",
+        "Glenne Headly",
+        "Rosanna Arquette",
+        "Michelle Pfeiffer"
+      ],
+      "correctAnswer": "Glenne Headly",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22415",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which composer wrote the orchestral score for Dick Tracy?",
+      "answers": [
+        "Danny Elfman",
+        "John Williams",
+        "Michael Kamen",
+        "Alan Silvestri"
+      ],
+      "correctAnswer": "Danny Elfman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://moviemusicuk.us/2020/06/11/dick-tracy-danny-elfman/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22416",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song performed by Madonna in Dick Tracy won the Academy Award for Best Original Song?",
+      "answers": [
+        "More",
+        "What Can You Lose",
+        "Hanky Panky",
+        "Sooner or Later (I Always Get My Man)"
+      ],
+      "correctAnswer": "Sooner or Later (I Always Get My Man)",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.oscars.org/oscars/ceremonies/1991/R"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22417",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who received the Oscar for writing Sooner or Later from Dick Tracy?",
+      "answers": [
+        "Shep Pettibone",
+        "Danny Elfman",
+        "Stephen Sondheim",
+        "Patrick Leonard"
+      ],
+      "correctAnswer": "Stephen Sondheim",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.oscars.org/oscars/ceremonies/1991/R"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22418",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Los Angeles studio, besides Johnny Yuma Recording, is listed in the I'm Breathless album recording credits?",
+      "answers": [
+        "Capitol Studios",
+        "Ocean Way Studios",
+        "Sound City Studios",
+        "Sunset Sound"
+      ],
+      "correctAnswer": "Ocean Way Studios",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Recording studios",
+        "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200018847"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22419",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-wrote Hanky Panky with Madonna?",
+      "answers": [
+        "Patrick Leonard",
+        "Stephen Bray",
+        "Shep Pettibone",
+        "Stephen Sondheim"
+      ],
+      "correctAnswer": "Patrick Leonard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/8a842b28-28a4-4e5b-8fd7-7db736dd21d2"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22420",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-wrote and produced Vogue with Madonna?",
+      "answers": [
+        "Patrick Leonard",
+        "Nile Rodgers",
+        "William Orbit",
+        "Shep Pettibone"
+      ],
+      "correctAnswer": "Shep Pettibone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://madonnaunderground.com/madonna-live/album-promo/im-breathless/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22421",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the original proposed name of Madonna's Blond Ambition World Tour?",
+      "answers": [
+        "I'm Breathless Tour",
+        "Express Yourself Tour",
+        "Like a Prayer World Tour",
+        "Vogue World Tour"
+      ],
+      "correctAnswer": "Like a Prayer World Tour",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22422",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which Japanese city did the Blond Ambition World Tour open in 1990?",
+      "answers": [
+        "Nagoya",
+        "Makuhari",
+        "Osaka",
+        "Kyoto"
+      ],
+      "correctAnswer": "Makuhari",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22423",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which dance music group supported Madonna on the 1990 Blond Ambition tour?",
+      "answers": [
+        "Technotronic",
+        "Black Box",
+        "C+C Music Factory",
+        "Snap!"
+      ],
+      "correctAnswer": "Technotronic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22424",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which French city hosted the Blond Ambition concert released on LaserDisc?",
+      "answers": [
+        "Paris",
+        "Lyon",
+        "Marseille",
+        "Nice"
+      ],
+      "correctAnswer": "Nice",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22425",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the category of Madonna's first Grammy win in 1992?",
+      "answers": [
+        "Best Female Pop Vocal Performance",
+        "Best Dance Recording",
+        "Best Long Form Music Video",
+        "Best Pop Vocal Album"
+      ],
+      "correctAnswer": "Best Long Form Music Video",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.grammy.com/news/grammy-rewind-watch-madonna-win-best-pop-album-ray-light-1999/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22426",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed the documentary released internationally as In Bed with Madonna?",
+      "answers": [
+        "Herb Ritts",
+        "Alek Keshishian",
+        "David Fincher",
+        "Mary Lambert"
+      ],
+      "correctAnswer": "Alek Keshishian",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Documentaries",
+        "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22427",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which year was In Bed with Madonna first released in cinemas?",
+      "answers": [
+        "1991",
+        "1989",
+        "1990",
+        "1992"
+      ],
+      "correctAnswer": "1991",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Documentaries",
+        "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -3371,12 +3833,29 @@
         "https://www.youtube.com/watch?v=pehMBaHgpWE"
       ],
       "notes": "Web source extracts consulted: Sessiondays liner credits, Official Charts retrospective, contemporary Los Angeles Times report, Rolling Stone video retrospective, DrownedMadonna and videography. Targeted search of question and correct answer text in the 103550-question archive for Madonna and Like a Prayer track titles reviewed; existing artist-identification facts not reused. Internal normalised wording and answer structure checked. Additional aliases/credits, full exact comparison and cross-staging semantic review outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "1990–91 album, film and tour; 1992 Grammy",
+      "sources": [
+        "https://www.madonna.com/products/im-breathless",
+        "https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+        "https://www.oscars.org/oscars/ceremonies/1991/R",
+        "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200018847",
+        "https://musicbrainz.org/release/8a842b28-28a4-4e5b-8fd7-7db736dd21d2",
+        "https://www.mad-eyes.net/tours/blond-ambition-tour/",
+        "https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm",
+        "https://www.grammy.com/news/grammy-rewind-watch-madonna-win-best-pop-album-ray-light-1999/",
+        "https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
+        "https://moviemusicuk.us/2020/06/11/dick-tracy-danny-elfman/"
+      ],
+      "notes": "Artist discography, TCM, Academy Awards, Rock Hall catalogue, MusicBrainz, published tour schedule and Grammy retrospective checked. Targeted archive review in 103550-record bank for Breathless, Dick Tracy, Blond Ambition, Hanky Panky, Sooner or Later, Vogue, Truth or Dare, In Bed with Madonna and Keep It Together: existing artist-identification questions on Vogue and I'm Breathless excluded from new wording. Other matches unrelated. Internal normalised wording and four distinct options checked. Full archive exact comparison, cross-staging and final fact-level review remain open."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Complete Like a Prayer single versions, remaining album tracks and awards, then Dick Tracy and I'm Breathless.",
+    "Revisit remaining Like a Prayer single versions; deepen Blond Ambition tour personnel, setlist and documentary; then The Immaculate Collection and Erotica.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
