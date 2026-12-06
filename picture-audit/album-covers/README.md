@@ -211,3 +211,16 @@ Prepared from the artist index, including artists with written audits still pend
 - 911: Lee Brennan solo crop staged. A recognisable group frame without the band name remains outstanding.
 - The 1975: Matty Healy staged. A clear, licensed full-band frame remains outstanding.
 - 112: no verified reusable group photograph located in this pass. Earlier album and publicity holds remain in the individual notes.
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Don Barnes | musicpic_00152 | [Asset and credits](../38-special/attribution.md) |
+| 50 Cent | musicpic_00153 | [Asset and credits](../50-cent/attribution.md) |
+| A Day to Remember | musicpic_00154 | [Asset and credits](../a-day-to-remember/attribution.md) |
+| Brandon Flowers | musicpic_00155 | [Asset and credits](../brandon-flowers/attribution.md) |
+| Brandy | musicpic_00156 | [Asset and credits](../brandy/attribution.md) |
+| Bryan Adams | musicpic_00157 | [Asset and credits](../bryan-adams/attribution.md) |
+
+- The 10cc TopPop still has CC BY-SA 3.0 Netherlands terms, but Pack 869 already asks players to identify 10cc from a photograph of a founding member. No additional group identification question was staged. The separate US publicity image remains held.
+- 38 Special now has a Don Barnes picture. A clear group frame with a reusable licence remains open.
+- Resume outstanding named leads with 112 and the Queen early bassists, followed by portrait leads already listed above. Continue the alphabetical artist index from the Brand and Br- entries still without a clear licensed photo.
