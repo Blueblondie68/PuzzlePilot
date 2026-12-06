@@ -1,0 +1,728 @@
+{
+  "artist": "Myles Smith",
+  "proposedPack": 846,
+  "status": "Initial source-backed written candidates; factual and cross-bank validation outstanding; not connected.",
+  "originalPacks": [
+    133
+  ],
+  "originalIndexedCount": 2,
+  "originalSearchNote": "Pack 133 contains Stargazing and Nice to Meet You artist identification; both preserved. Pack 846 absent on master fb2d85e; cross-branch reservations still to check.",
+  "proposedIds": {
+    "first": "music_22908",
+    "last": "music_22938",
+    "status": "Provisional following Seal staging through music_22907; full allocation check outstanding"
+  },
+  "questions": [
+    {
+      "id": "music_22908",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "In which English town was Myles Smith born?",
+      "answers": [
+        "Watford",
+        "Luton",
+        "Reading",
+        "Slough"
+      ],
+      "correctAnswer": "Luton",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Biography",
+        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/",
+        "Source: https://www.officialcharts.com/artist/myles-smith/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22909",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "How old was Myles Smith when his mother gave him his first guitar?",
+      "answers": [
+        "9",
+        "6",
+        "12",
+        "15"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Biography",
+        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22910",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which instrument did Myles Smith teach himself alongside the guitar?",
+      "answers": [
+        "Trumpet",
+        "Cello",
+        "Saxophone",
+        "Piano"
+      ],
+      "correctAnswer": "Piano",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Biography",
+        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22911",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "On which social media platform did Myles Smith begin uploading cover songs in 2020?",
+      "answers": [
+        "Snapchat",
+        "Twitch",
+        "TikTok",
+        "Facebook"
+      ],
+      "correctAnswer": "TikTok",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Early career",
+        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22912",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which song by The Neighbourhood helped Myles Smith go viral in 2022?",
+      "answers": [
+        "Daddy Issues",
+        "Sweater Weather",
+        "Afraid",
+        "R.I.P. 2 My Youth"
+      ],
+      "correctAnswer": "Sweater Weather",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Cover versions",
+        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22913",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which band's song I Found was covered by Myles Smith during his early rise?",
+      "answers": [
+        "Amber Run",
+        "Bastille",
+        "Kodaline",
+        "The 1975"
+      ],
+      "correctAnswer": "Amber Run",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Cover versions",
+        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22914",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which Sony Music label signed Myles Smith in 2023?",
+      "answers": [
+        "Columbia",
+        "Epic",
+        "Arista",
+        "RCA"
+      ],
+      "correctAnswer": "RCA",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Record labels",
+        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22915",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which BRIT Award did Myles Smith win for 2025 before the main ceremony?",
+      "answers": [
+        "British Album of the Year",
+        "British Group",
+        "Rising Star",
+        "British Producer of the Year"
+      ],
+      "correctAnswer": "Rising Star",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Awards",
+        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22916",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which BBC Introducing award did Myles Smith receive in 2024?",
+      "answers": [
+        "Track of the Year",
+        "Artist of the Year",
+        "Producer of the Year",
+        "Live Act of the Year"
+      ],
+      "correctAnswer": "Artist of the Year",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Awards",
+        "Source: https://www.sonymusic.co.uk/artist/myles-smith"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22917",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "What is the title of Myles Smith's debut EP, released in March 2024?",
+      "answers": [
+        "You Promised a Lifetime",
+        "A Minute...",
+        "A Minute, A Moment...",
+        "My Mess, My Heart, My Life."
+      ],
+      "correctAnswer": "You Promised a Lifetime",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "EPs",
+        "Source: https://www.sonymusic.co.uk/artist/myles-smith"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22918",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "In which US city were the six tracks for Myles Smith's debut EP written and recorded?",
+      "answers": [
+        "Nashville",
+        "Seattle",
+        "Chicago",
+        "Los Angeles"
+      ],
+      "correctAnswer": "Los Angeles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Recording locations",
+        "Source: https://www.sonymusic.co.uk/artist/myles-smith"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22919",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which Myles Smith single first appeared on the main UK Singles Chart?",
+      "answers": [
+        "Stargazing",
+        "Wait for You",
+        "Solo",
+        "Nice to Meet You"
+      ],
+      "correctAnswer": "Solo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/myles-smith/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22920",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "What position did Stargazing reach on the UK Singles Chart in 2024?",
+      "answers": [
+        "1",
+        "4",
+        "6",
+        "10"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/myles-smith/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22921",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "What was the UK Singles Chart peak of Myles Smith's Nice to Meet You?",
+      "answers": [
+        "6",
+        "2",
+        "14",
+        "32"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/myles-smith/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22922",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "What was the UK Singles Chart peak of Myles Smith's Wait for You?",
+      "answers": [
+        "32",
+        "69",
+        "12",
+        "53"
+      ],
+      "correctAnswer": "53",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/myles-smith/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22923",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which UK specialist albums chart did You Promised a Lifetime top in 2024?",
+      "answers": [
+        "Official Jazz & Blues Albums Chart",
+        "Official Classical Albums Chart",
+        "Official Folk Albums Chart",
+        "Official Country Artists Albums Chart"
+      ],
+      "correctAnswer": "Official Folk Albums Chart",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/myles-smith/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22924",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "What position did Myles Smith's A Minute... reach on the main UK Albums Chart?",
+      "answers": [
+        "18",
+        "32",
+        "6",
+        "11"
+      ],
+      "correctAnswer": "32",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/myles-smith/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22925",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which Myles Smith EP followed A Minute... in May 2025?",
+      "answers": [
+        "A Minute, A Moment...",
+        "You Promised a Lifetime",
+        "My Mess, My Heart, My Life.",
+        "Solo"
+      ],
+      "correctAnswer": "A Minute, A Moment...",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "EPs",
+        "Source: https://www.sonymusic.ca/press_release/myles-smith-releases-new-ep-a-minute-a-moment"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22926",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "What is the title of Myles Smith's first full-length studio album, released in June 2026?",
+      "answers": [
+        "You Promised a Lifetime",
+        "A Minute, A Moment...",
+        "Hold Me in the Dark",
+        "My Mess, My Heart, My Life."
+      ],
+      "correctAnswer": "My Mess, My Heart, My Life.",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Albums",
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/",
+        "Source: https://shop.mylessmith.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22927",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which month in 2026 saw the release of Myles Smith's debut studio album?",
+      "answers": [
+        "March",
+        "September",
+        "June",
+        "February"
+      ],
+      "correctAnswer": "June",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Albums",
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/",
+        "Source: https://shop.mylessmith.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22928",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "What position did My Mess, My Heart, My Life. reach on the UK Albums Chart?",
+      "answers": [
+        "1",
+        "2",
+        "6",
+        "17"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "UK charts",
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22929",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which of these producers worked on Myles Smith's debut studio album?",
+      "answers": [
+        "Gabe Simon",
+        "Trevor Horn",
+        "Mark Ronson",
+        "Stuart Price"
+      ],
+      "correctAnswer": "Gabe Simon",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Production",
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22930",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which former One Direction member appears on Myles Smith's Drive Safe?",
+      "answers": [
+        "Harry Styles",
+        "Louis Tomlinson",
+        "Zayn Malik",
+        "Niall Horan"
+      ],
+      "correctAnswer": "Niall Horan",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/",
+        "Source: https://shop.mylessmith.co.uk/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22931",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which British singer-songwriter co-wrote Dublin Lights with Myles Smith?",
+      "answers": [
+        "Lewis Capaldi",
+        "James Bay",
+        "Ed Sheeran",
+        "George Ezra"
+      ],
+      "correctAnswer": "Ed Sheeran",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Songwriting",
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22932",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which track opens My Mess, My Heart, My Life. on the official store's vinyl listing?",
+      "answers": [
+        "Hold Me in the Dark",
+        "My Mess",
+        "Heaven",
+        "Dublin Lights"
+      ],
+      "correctAnswer": "My Mess",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Albums",
+        "Source: https://shop.mylessmith.co.uk/",
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22933",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which song closes the standard 15-track edition of Myles Smith's debut studio album?",
+      "answers": [
+        "Gold",
+        "Lifetime",
+        "Heaven",
+        "Dying Days"
+      ],
+      "correctAnswer": "Gold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Albums",
+        "Source: https://shop.mylessmith.co.uk/",
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22934",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which of these song titles appears on My Mess, My Heart, My Life.?",
+      "answers": [
+        "Sweet Love",
+        "Solo",
+        "Wait for You",
+        "Grandma's Place"
+      ],
+      "correctAnswer": "Grandma's Place",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Albums",
+        "Source: https://shop.mylessmith.co.uk/",
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22935",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "What was the UK Singles Chart peak of Drive Safe by Myles Smith and Niall Horan?",
+      "answers": [
+        "6",
+        "32",
+        "27",
+        "53"
+      ],
+      "correctAnswer": "27",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/myles-smith/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22936",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which university did Myles Smith attend to study sociology?",
+      "answers": [
+        "University of Leeds",
+        "University of Nottingham",
+        "University of Bristol",
+        "University of York"
+      ],
+      "correctAnswer": "University of Nottingham",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Education",
+        "Source: https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22937",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Who is credited with playing fiddle on Myles Smith's Nice to Meet You?",
+      "answers": [
+        "Lily Belknap Honigberg",
+        "Caroline Campbell",
+        "Sara Watkins",
+        "Natalie MacMaster"
+      ],
+      "correctAnswer": "Lily Belknap Honigberg",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Musicians",
+        "Source: https://www.qobuz.com/no-en/album/a-minute-a-moment-myles-smith/ov2atapvle3la"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22938",
+      "category": "Music",
+      "topic": "Myles Smith",
+      "question": "Which singer of I Love You Always Forever is credited as a songwriter on Myles Smith's Nice to Meet You?",
+      "answers": [
+        "Dido",
+        "Natalie Imbruglia",
+        "Lisa Loeb",
+        "Donna Lewis"
+      ],
+      "correctAnswer": "Donna Lewis",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Myles Smith",
+        "Artist: Myles Smith",
+        "Songwriting",
+        "Source: https://www.qobuz.com/no-en/album/a-minute-a-moment-myles-smith/ov2atapvle3la"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "verification": [
+    {
+      "date": "2026-12-06",
+      "scope": "Initial career, chart, EP, debut album and selected recording credits",
+      "sources": [
+        "https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/",
+        "https://www.sonymusic.co.uk/artist/myles-smith",
+        "https://www.officialcharts.com/artist/myles-smith/",
+        "https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/",
+        "https://shop.mylessmith.co.uk/",
+        "https://www.sonymusic.ca/press_release/myles-smith-releases-new-ep-a-minute-a-moment",
+        "https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between",
+        "https://www.qobuz.com/no-en/album/a-minute-a-moment-myles-smith/ov2atapvle3la"
+      ],
+      "notes": "Drafted from retrieved BRITs, Sony Music, Official Charts, official store, Guardian interview and digital credit listing. Avoided artist-identification repeats in Pack 133. Further research and independent factual review required."
+    }
+  ],
+  "outstanding": [
+    "Full discography, track credits, awards, tours, film/TV appearances and recent releases through December 2026",
+    "Cross-branch pack and ID allocation, full ZIP and master delta and semantic checks",
+    "Pictures separately"
+  ]
+}
