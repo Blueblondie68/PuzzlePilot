@@ -1,0 +1,3 @@
+# Photo credits
+
+- pp_451367f95892.jpg (musicpic_00276) — [Steely_Dan_With_The_Doobie_Brothers_-_The_O2_-_Sunday_29th_October_2017_SteelyDanO2291017-2_(38047867141)_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Steely_Dan_With_The_Doobie_Brothers_-_The_O2_-_Sunday_29th_October_2017_SteelyDanO2291017-2_%2838047867141%29_%28cropped%29.jpg) by Raph_PH. Prepared as a JPEG at quiz size. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Identification reference](https://commons.wikimedia.org/wiki/File:Steely_Dan_With_The_Doobie_Brothers_-_The_O2_-_Sunday_29th_October_2017_SteelyDanO2291017-2_(38047867141)_(cropped).jpg).

@@ -428,3 +428,17 @@ The Damon Albarn, Daniel Bedingfield and Dan Auerbach downloads resolved those i
 | Demi Lovato | musicpic_00269 | [Asset and credits](../demi-lovato/attribution.md) |
 
 Def Leppard's 2018 group portrait has a verified permission record. The publicity portraits for David Soul, Del Shannon and Deniece Williams remain held for UK reuse. The reviewed Dead or Alive file was unavailable. Continue with the unresolved De- entries and sources beyond Demi Lovato.
+
+## Diana Ross through The Doobie Brothers
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Diana Ross | musicpic_00270 | [Asset and credits](../diana-ross/attribution.md) |
+| Dido | musicpic_00271 | [Asset and credits](../dido/attribution.md) |
+| Dire Straits | musicpic_00272 | [Asset and credits](../dire-straits/attribution.md) |
+| Dizzee Rascal | musicpic_00273 | [Asset and credits](../dizzee-rascal/attribution.md) |
+| Dolly Parton | musicpic_00274 | [Asset and credits](../dolly-parton/attribution.md) |
+| Don Henley | musicpic_00275 | [Asset and credits](../don-henley/attribution.md) |
+| The Doobie Brothers | musicpic_00276 | [Asset and credits](../doobie-brothers/attribution.md) |
+
+The Depeche Mode Ziggo Dome lead is an arena-wide shot. The reviewed Dionne Warwick concert leads either failed to download or were too distant. Derek and the Dominos, Donovan and Dusty Springfield publicity images remain held for UK reuse. The current pass reached The Doobie Brothers, with earlier unresolved D entries still open.
