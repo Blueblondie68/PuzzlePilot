@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: Blond Ambition personnel, Immaculate Collection and initial Erotica expansion. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: Erotica singles, videos and Girlie Show tour expansion. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22449",
+    "last": "music_22469",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -4191,7 +4191,7 @@
       "id": "music_22449",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which single from Madonna's Erotica album reached number seven in the UK in 1993?",
+      "question": "Which single from Madonna's Erotica album, released in the UK in March 1993, reached number seven there?",
       "answers": [
         "Bad Girl",
         "Rain",
@@ -4206,6 +4206,446 @@
         "Artist: Madonna",
         "UK charts",
         "Source: https://www.madonna.com/products/erotica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22450",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard 200 peak of Madonna's Erotica album?",
+      "answers": [
+        "2",
+        "1",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/erotica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22451",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Deeper and Deeper?",
+      "answers": [
+        "2",
+        "10",
+        "14",
+        "7"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/erotica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22452",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Bad Girl?",
+      "answers": [
+        "14",
+        "20",
+        "36",
+        "7"
+      ],
+      "correctAnswer": "36",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/erotica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22453",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Bad Girl in 1993?",
+      "answers": [
+        "14",
+        "10",
+        "3",
+        "7"
+      ],
+      "correctAnswer": "10",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22454",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Rain?",
+      "answers": [
+        "14",
+        "7",
+        "3",
+        "36"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/erotica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22455",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Erotica music video?",
+      "answers": [
+        "David Fincher",
+        "Mark Romanek",
+        "Bobby Woods",
+        "Fabien Baron"
+      ],
+      "correctAnswer": "Fabien Baron",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/single-erotica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22456",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which director made Madonna's Deeper and Deeper music video?",
+      "answers": [
+        "David Fincher",
+        "Mary Lambert",
+        "Bobby Woods",
+        "Fabien Baron"
+      ],
+      "correctAnswer": "Bobby Woods",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/deeper-and-deeper"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22457",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which actress appeared in Madonna's Deeper and Deeper music video?",
+      "answers": [
+        "Lori Petty",
+        "Debi Mazar",
+        "Rosanna Arquette",
+        "Geena Davis"
+      ],
+      "correctAnswer": "Debi Mazar",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/deeper-and-deeper"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22458",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Bad Girl music video?",
+      "answers": [
+        "David Fincher",
+        "Mark Romanek",
+        "Mary Lambert",
+        "Bobby Woods"
+      ],
+      "correctAnswer": "David Fincher",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/bad-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22459",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song appeared on the B-side of Madonna's original US Bad Girl single?",
+      "answers": [
+        "Rain",
+        "Waiting",
+        "Words",
+        "Fever"
+      ],
+      "correctAnswer": "Fever",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.madonna.com/products/bad-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22460",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Rain music video?",
+      "answers": [
+        "Bobby Woods",
+        "David Fincher",
+        "Mark Romanek",
+        "Fabien Baron"
+      ],
+      "correctAnswer": "Mark Romanek",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/rain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22461",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which two categories did Madonna's Rain video win 1993 MTV Video Music Awards?",
+      "answers": [
+        "Video of the Year and Viewer's Choice",
+        "Art Direction and Cinematography",
+        "Editing and Choreography",
+        "Direction and Visual Effects"
+      ],
+      "correctAnswer": "Art Direction and Cinematography",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/rain"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22462",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which London stadium hosted the opening of Madonna's Girlie Show tour in 1993?",
+      "answers": [
+        "Wembley Stadium",
+        "Twickenham Stadium",
+        "Highbury",
+        "Stamford Bridge"
+      ],
+      "correctAnswer": "Wembley Stadium",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.latimes.com/archives/la-xpm-1993-09-27-ca-39494-story.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22463",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which American painter's artwork inspired the name of Madonna's Girlie Show tour?",
+      "answers": [
+        "Andy Warhol",
+        "Jackson Pollock",
+        "Roy Lichtenstein",
+        "Edward Hopper"
+      ],
+      "correctAnswer": "Edward Hopper",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.mad-eyes.net/tours/girlie-show/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22464",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Italian fashion house designed costumes for Madonna's Girlie Show tour?",
+      "answers": [
+        "Gucci",
+        "Valentino",
+        "Dolce & Gabbana",
+        "Prada"
+      ],
+      "correctAnswer": "Dolce & Gabbana",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Costumes",
+        "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22465",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which member of Madonna's family directed her 1993 Girlie Show tour?",
+      "answers": [
+        "Mario Ciccone",
+        "Christopher Ciccone",
+        "Anthony Ciccone",
+        "Martin Ciccone"
+      ],
+      "correctAnswer": "Christopher Ciccone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22466",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "At which Australian venue was The Girlie Show: Live Down Under filmed?",
+      "answers": [
+        "Sydney Cricket Ground",
+        "Melbourne Cricket Ground",
+        "Adelaide Oval",
+        "Brisbane Entertainment Centre"
+      ],
+      "correctAnswer": "Sydney Cricket Ground",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://en.wikipedia.org/wiki/The_Girlie_Show%3A_Live_Down_Under"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22467",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed the concert film The Girlie Show: Live Down Under?",
+      "answers": [
+        "Alek Keshishian",
+        "David Fincher",
+        "Mark Romanek",
+        "Mark Aldo Miceli"
+      ],
+      "correctAnswer": "Mark Aldo Miceli",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://www.mad-eyes.net/tours/girlie-show/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22468",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which Japanese city was a separate 1993 Girlie Show television special recorded?",
+      "answers": [
+        "Tokyo",
+        "Nagoya",
+        "Fukuoka",
+        "Osaka"
+      ],
+      "correctAnswer": "Fukuoka",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://www.mad-eyes.net/tours/girlie-show/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22469",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which Grammy award category was The Girlie Show: Live Down Under nominated in 1995?",
+      "answers": [
+        "Best Dance Recording",
+        "Best Long Form Music Video",
+        "Best Pop Vocal Album",
+        "Best Short Form Music Video"
+      ],
+      "correctAnswer": "Best Long Form Music Video",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.mad-eyes.net/tours/girlie-show/"
       ],
       "dailyEligible": true
     }
@@ -4349,12 +4789,29 @@
         "https://www.madonna.com/products/erotica"
       ],
       "notes": "Source extracts retrieved from artist official discography, Official Charts, Mad-Eyes tour credits, Classic Pop and DrownedMadonna. Archive bank.json (103550 records) searched by Madonna, Blond Ambition, Immaculate Collection, Justify My Love, Rescue Me, Erotica and selected personnel/production terms. Existing artist-identification questions retained; new facts distinct from reviewed matches. Other aliases and full exact and semantic comparisons remain outstanding. Internal normalised prompt uniqueness and answer structure checked."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Erotica album chart, singles and video credits; Girlie Show tour",
+      "sources": [
+        "https://www.madonna.com/products/erotica",
+        "https://www.madonna.com/products/single-erotica",
+        "https://www.madonna.com/products/deeper-and-deeper",
+        "https://www.madonna.com/products/bad-girl",
+        "https://www.madonna.com/products/rain",
+        "https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "https://www.mad-eyes.net/tours/girlie-show/",
+        "https://www.latimes.com/archives/la-xpm-1993-09-27-ca-39494-story.html",
+        "https://mlvc.co.uk/performance-live/the-girlie-show/",
+        "https://en.wikipedia.org/wiki/The_Girlie_Show%3A_Live_Down_Under"
+      ],
+      "notes": "Verified new facts against retrieved official artist discography, Official Charts, contemporary Los Angeles Times tour coverage and published tour records. Targeted archive scan of 103550 question/correct-answer records for Madonna, Erotica, Girlie Show, Deeper and Deeper, Bad Girl and Live Down Under returned existing artist-identification questions and unrelated titles; these facts were not reused. Internal normalised wording and answer structure checked. Clarified music_22449 because Rain and Fever both reached UK number seven; original ID and answer preserved. Full all-bank exact and semantic comparisons remain outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue Erotica album writing, singles, remixes, videos, Maverick and the Girlie Show; revisit earlier outstanding single versions at final review.",
+    "Continue Erotica personnel, songwriting, remixes and Girlie Show setlist; then A League of Their Own, Body of Evidence, Dangerous Game, Bedtime Stories and Something to Remember.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
