@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Initial written staging only. Pack number provisionally reserved: absent from 6 Dec master ZIP and no quiz_pack842.js found on master or five other checked audit branches. No live connection. Full staging reservation and semantic validation outstanding.",
+  "status": "Written staging: early releases, album credits, film and Virgin Tour expanded. Provisional pack and IDs; full cross-staging and semantic audit outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22284",
+    "last": "music_22313",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -578,6 +578,644 @@
         "Source: https://www.officialcharts.com/artist/28948/madonna/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22285",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who wrote both Borderline and Physical Attraction for Madonna's debut album?",
+      "answers": [
+        "Reggie Lucas",
+        "Stephen Bray",
+        "Mark Kamins",
+        "Nile Rodgers"
+      ],
+      "correctAnswer": "Reggie Lucas",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://albumlinernotes.com/Madonna__1983_.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22286",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which songwriting pair wrote Madonna's Holiday?",
+      "answers": [
+        "Billy Steinberg and Tom Kelly",
+        "Peter Brown and Robert Rans",
+        "Andrea LaRusso and Peggy Stanziale",
+        "Curtis Hudson and Lisa Stevens"
+      ],
+      "correctAnswer": "Curtis Hudson and Lisa Stevens",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://albumlinernotes.com/Madonna__1983_.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22287",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many of the eight original songs on Madonna's debut album did she write?",
+      "answers": [
+        "6",
+        "8",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonna.com/products/madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22288",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard 200 peak of Madonna's self-titled debut album?",
+      "answers": [
+        "16",
+        "8",
+        "1",
+        "4"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22289",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Holiday?",
+      "answers": [
+        "16",
+        "6",
+        "10",
+        "4"
+      ],
+      "correctAnswer": "16",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22290",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Lucky Star?",
+      "answers": [
+        "2",
+        "6",
+        "14",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22291",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "For which category was Borderline nominated at the 1984 MTV Video Music Awards?",
+      "answers": [
+        "Best Direction",
+        "Video of the Year",
+        "Best New Artist in a Video",
+        "Best Choreography"
+      ],
+      "correctAnswer": "Best New Artist in a Video",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/borderline"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22292",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-wrote Material Girl?",
+      "answers": [
+        "Andrea LaRusso and Peggy Stanziale",
+        "Peter Brown and Robert Rans",
+        "Curtis Hudson and Lisa Stevens",
+        "Billy Steinberg and Tom Kelly"
+      ],
+      "correctAnswer": "Peter Brown and Robert Rans",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22293",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-wrote Dress You Up?",
+      "answers": [
+        "Andrea LaRusso and Peggy Stanziale",
+        "Peter Brown and Robert Rans",
+        "Billy Steinberg and Tom Kelly",
+        "Curtis Hudson and Lisa Stevens"
+      ],
+      "correctAnswer": "Andrea LaRusso and Peggy Stanziale",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22294",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which songwriter collaborated with Madonna on Angel, Over and Over, Pretender and Stay?",
+      "answers": [
+        "Patrick Leonard",
+        "Reggie Lucas",
+        "William Orbit",
+        "Stephen Bray"
+      ],
+      "correctAnswer": "Stephen Bray",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22295",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played bass on Madonna's recording of Material Girl?",
+      "answers": [
+        "Nathan East",
+        "Pino Palladino",
+        "Bernard Edwards",
+        "John Deacon"
+      ],
+      "correctAnswer": "Bernard Edwards",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22296",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Chic drummer played on Madonna's recording of Like a Virgin?",
+      "answers": [
+        "Jeff Porcaro",
+        "Tony Thompson",
+        "Omar Hakim",
+        "Steve Ferrone"
+      ],
+      "correctAnswer": "Tony Thompson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22297",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who performed the saxophone solo on Madonna's Shoo-Bee-Doo?",
+      "answers": [
+        "Lenny Pickett",
+        "David Sanborn",
+        "Candy Dulfer",
+        "Michael Brecker"
+      ],
+      "correctAnswer": "Lenny Pickett",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22298",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who is credited with drum machine programming on Madonna's Dress You Up?",
+      "answers": [
+        "Steve Lillywhite",
+        "Hugh Padgham",
+        "Tony Visconti",
+        "Jimmy Bralower"
+      ],
+      "correctAnswer": "Jimmy Bralower",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22299",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who engineered and mixed Madonna's Like a Virgin album?",
+      "answers": [
+        "Chris Lord-Alge",
+        "Hugh Padgham",
+        "Jason Corsaro",
+        "Bob Clearmountain"
+      ],
+      "correctAnswer": "Jason Corsaro",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22300",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who took the photographs for Madonna's original Like a Virgin album sleeve?",
+      "answers": [
+        "Annie Leibovitz",
+        "Steven Meisel",
+        "Herb Ritts",
+        "Anton Corbijn"
+      ],
+      "correctAnswer": "Steven Meisel",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Artwork",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22301",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track closes the original nine-track LP of Like a Virgin?",
+      "answers": [
+        "Stay",
+        "Pretender",
+        "Shoo-Bee-Doo",
+        "Dress You Up"
+      ],
+      "correctAnswer": "Stay",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22302",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna single earned her first Grammy nomination?",
+      "answers": [
+        "Holiday",
+        "Material Girl",
+        "Like a Virgin",
+        "Crazy for You"
+      ],
+      "correctAnswer": "Crazy for You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/crazy-for-you"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22303",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which 1985 film's soundtrack featured both Crazy for You and Gambler?",
+      "answers": [
+        "Footloose",
+        "St Elmo's Fire",
+        "Vision Quest",
+        "Desperately Seeking Susan"
+      ],
+      "correctAnswer": "Vision Quest",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.madonna.com/products/gambler"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22304",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who produced Madonna's Gambler?",
+      "answers": [
+        "Nile Rodgers",
+        "John 'Jellybean' Benitez",
+        "Phil Ramone",
+        "Patrick Leonard"
+      ],
+      "correctAnswer": "John 'Jellybean' Benitez",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/gambler"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22305",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Desperately Seeking Susan?",
+      "answers": [
+        "Susan Seidelman",
+        "Amy Heckerling",
+        "Penny Marshall",
+        "Martha Coolidge"
+      ],
+      "correctAnswer": "Susan Seidelman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.bfi.org.uk/film/762b8fa4-a376-5524-9724-465c9348e960/desperately-seeking-susan"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22306",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played Roberta Glass opposite Madonna in Desperately Seeking Susan?",
+      "answers": [
+        "Patricia Arquette",
+        "Molly Ringwald",
+        "Ally Sheedy",
+        "Rosanna Arquette"
+      ],
+      "correctAnswer": "Rosanna Arquette",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Catalog/moviedetails/67288/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22307",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which actor portrayed Dez in Desperately Seeking Susan?",
+      "answers": [
+        "Mark Blum",
+        "Will Patton",
+        "Aidan Quinn",
+        "Robert Joy"
+      ],
+      "correctAnswer": "Aidan Quinn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Catalog/moviedetails/67288/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22308",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which group supported Madonna on her 1985 Virgin Tour?",
+      "answers": [
+        "The Fat Boys",
+        "Beastie Boys",
+        "Run-DMC",
+        "Whodini"
+      ],
+      "correctAnswer": "Beastie Boys",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.seattlemet.com/arts-and-culture/2012/09/before-they-were-stars-madonnas-virgin-tour-in-seattle-october-2012"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22309",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which US city did Madonna's Virgin Tour begin?",
+      "answers": [
+        "Seattle",
+        "Detroit",
+        "Los Angeles",
+        "New York"
+      ],
+      "correctAnswer": "Seattle",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.kiro7.com/news/seattleinsider/246269409/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22310",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song opened the first show of Madonna's Virgin Tour?",
+      "answers": [
+        "Holiday",
+        "Lucky Star",
+        "Material Girl",
+        "Dress You Up"
+      ],
+      "correctAnswer": "Dress You Up",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.kiro7.com/news/seattleinsider/246269409/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22311",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which city was Madonna Live: The Virgin Tour filmed?",
+      "answers": [
+        "Seattle",
+        "Boston",
+        "Detroit",
+        "Chicago"
+      ],
+      "correctAnswer": "Detroit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://drownedmadonna.com/home-videos/the-virgin-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22312",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed the live music video for Dress You Up?",
+      "answers": [
+        "David Fincher",
+        "Danny Kleinman",
+        "Mary Lambert",
+        "Herb Ritts"
+      ],
+      "correctAnswer": "Danny Kleinman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/single-dress-you-up"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22313",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was musical director for Madonna's Virgin Tour?",
+      "answers": [
+        "Patrick Leonard",
+        "Stephen Bray",
+        "Nile Rodgers",
+        "William Orbit"
+      ],
+      "correctAnswer": "Patrick Leonard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/The_Virgin_Tour"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -610,12 +1248,33 @@
       "normalisedQuestionConflicts": 0,
       "idConflicts": 0,
       "notes": "All archive pack arrays loaded successfully; loader independently returned 103550 questions. Additional title/collaborator keyword screen (612 hits, mostly unrelated Emmy and holiday references); relevant music and film matches reviewed. Full fact-level comparison against all staged artists remains open. IDs above Elton range are provisional."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "1983–1985 album credits, charts, awards, soundtrack, film and Virgin Tour",
+      "sources": [
+        "https://www.madonna.com/products/madonna",
+        "https://albumlinernotes.com/Madonna__1983_.html",
+        "https://albumlinernotes.com/Like_A_Virgin.html",
+        "https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d",
+        "https://www.madonna.com/products/single-dress-you-up",
+        "https://www.madonna.com/products/crazy-for-you",
+        "https://www.madonna.com/products/gambler",
+        "https://www.bfi.org.uk/film/762b8fa4-a376-5524-9724-465c9348e960/desperately-seeking-susan",
+        "https://catalog.afi.com/Catalog/moviedetails/67288/",
+        "https://www.kiro7.com/news/seattleinsider/246269409/",
+        "https://www.seattlemet.com/arts-and-culture/2012/09/before-they-were-stars-madonnas-virgin-tour-in-seattle-october-2012",
+        "https://drownedmadonna.com/home-videos/the-virgin-tour",
+        "https://en.wikipedia.org/wiki/The_Virgin_Tour",
+        "https://www.madonna.com/products/borderline"
+      ],
+      "notes": "Official discography, original liner note transcription, MusicBrainz, AFI/BFI and concert reporting consulted. Targeted archive review of question/answer mentions of early era titles and personnel across the 103550-question 6 Dec ZIP; no matching facts identified for this batch. In-stage normalised question and ID uniqueness and answer structure checked. Full exact archive batch comparison and broader semantic/staging review outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue early era: detailed songwriting, personnel, original singles/B-sides and remixes; Vision Quest, Desperately Seeking Susan, Virgin Tour",
+    "Further early singles B-sides, regional releases, remixes and tour personnel; continue into True Blue.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
