@@ -1,0 +1,124 @@
+'use strict';
+
+module.exports = [
+  {
+    "id": "animalpic_00002",
+    "category": "Science & Nature",
+    "topic": "European hedgehog",
+    "question": "Which European mammal is pictured among the fallen leaves with a covering of short, stiff spines?",
+    "answers": [
+      "European hedgehog",
+      "Pygmy shrew",
+      "Edible dormouse",
+      "European mole"
+    ],
+    "correctAnswer": "European hedgehog",
+    "difficulty": "Easy",
+    "tags": [
+      "European hedgehog",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_90dbcabf884f.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00003",
+    "category": "Science & Nature",
+    "topic": "Red panda",
+    "question": "Which mammal is pictured resting on a branch, showing a russet back, dark legs and a bushy ringed tail?",
+    "answers": [
+      "Ringtail",
+      "Binturong",
+      "Raccoon",
+      "Red panda"
+    ],
+    "correctAnswer": "Red panda",
+    "difficulty": "Easy",
+    "tags": [
+      "Red panda",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_84c1537207b4.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00004",
+    "category": "Science & Nature",
+    "topic": "Snow leopard",
+    "question": "Which big cat is pictured on snowy rocks with thick, pale fur and a long tail marked with dark rosettes?",
+    "answers": [
+      "Cheetah",
+      "Jaguar",
+      "Snow leopard",
+      "Clouded leopard"
+    ],
+    "correctAnswer": "Snow leopard",
+    "difficulty": "Medium",
+    "tags": [
+      "Snow leopard",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_68bc35079562.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00005",
+    "category": "Science & Nature",
+    "topic": "Platypus",
+    "question": "Which Australian mammal in this photograph has a broad bill and webbed feet?",
+    "answers": [
+      "Water opossum",
+      "Short-beaked echidna",
+      "Platypus",
+      "Water rat"
+    ],
+    "correctAnswer": "Platypus",
+    "difficulty": "Easy",
+    "tags": [
+      "Platypus",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8a3964f7908b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00006",
+    "category": "Science & Nature",
+    "topic": "Okapi",
+    "question": "Which forest-dwelling relative of the giraffe is pictured with zebra-like striped legs?",
+    "answers": [
+      "Greater kudu",
+      "Bongo",
+      "Nyala",
+      "Okapi"
+    ],
+    "correctAnswer": "Okapi",
+    "difficulty": "Medium",
+    "tags": [
+      "Okapi",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8324ed14229e.jpg"
+    },
+    "dailyEligible": true
+  }
+];

@@ -1,0 +1,52 @@
+'use strict';
+
+module.exports = [
+  {
+    "id": "animalpic_00012",
+    "category": "Science & Nature",
+    "topic": "Stag beetle",
+    "question": "Which beetle is pictured with the male's enlarged, antler-like jaws?",
+    "answers": [
+      "Violet ground beetle",
+      "Stag beetle",
+      "Rose chafer",
+      "Lesser stag beetle"
+    ],
+    "correctAnswer": "Stag beetle",
+    "difficulty": "Medium",
+    "tags": [
+      "Stag beetle",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_9218dfe67488.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00013",
+    "category": "Science & Nature",
+    "topic": "Seven-spot ladybird",
+    "question": "Which ladybird is shown with three black spots on each red wing case and a seventh spot shared across the join?",
+    "answers": [
+      "Two-spot ladybird",
+      "Ten-spot ladybird",
+      "Seven-spot ladybird",
+      "Twenty-two-spot ladybird"
+    ],
+    "correctAnswer": "Seven-spot ladybird",
+    "difficulty": "Easy",
+    "tags": [
+      "Seven-spot ladybird",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_15e42728bebc.jpg"
+    },
+    "dailyEligible": true
+  }
+];
