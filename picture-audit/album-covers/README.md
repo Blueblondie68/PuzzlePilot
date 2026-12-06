@@ -280,3 +280,20 @@ The [2005 VIBE Musicfest photographs](https://www.gettyimages.co.uk/detail/news-
 - The Bruno Mars lead was resolved with the photographer's licensed Romantic Tour image. BTS now uses a 2018 still showing all seven members with the same question ID.
 - The Carl Perkins and Carly Simon publicity photographs remain held. The Carl Barât, Carmine Appice, Carol Douglas and Carole King images returned download errors. Other unstaged Carl- and Carol- entries remain open in the index.
 - Resume from Carrie Underwood following Caron Wheeler. Carpenters already have a staged artist photograph and a separate sleeve review.
+
+## Carrie Underwood through the Charli and Charlie entries
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Carrie Underwood | musicpic_00185 | [Asset and credits](../carrie-underwood/attribution.md) |
+| Natalie Horler | musicpic_00186 | [Asset and credits](../cascada/attribution.md) |
+| Case | musicpic_00187 | [Asset and credits](../case/attribution.md) |
+| Cast | musicpic_00188 | [Asset and credits](../cast/attribution.md) |
+| Yusuf / Cat Stevens | musicpic_00189 | [Asset and credits](../cat-stevens/attribution.md) |
+| CeeLo Green | musicpic_00190 | [Asset and credits](../ceelo-green/attribution.md) |
+| Céline Dion | musicpic_00191 | [Asset and credits](../celine-dion/attribution.md) |
+| Chaka Khan | musicpic_00192 | [Asset and credits](../chaka-khan/attribution.md) |
+| Charli XCX | musicpic_00193 | [Asset and credits](../charli-xcx/attribution.md) |
+| Charlie Puth | musicpic_00194 | [Asset and credits](../charlie-puth/attribution.md) |
+
+The older Natalie Horler live image was too soft. The sharper 2016 event portrait is staged. The 1995 Catherine Wheel group photograph remains a lead pending corroboration of the uploader's rights. No usable images were verified for the skipped Cartel, Carter USM, Cassie, Cat Burns or Charlatans entries in this sweep. Resume the outstanding entries in this part of the index before continuing past the Charlie entries.
