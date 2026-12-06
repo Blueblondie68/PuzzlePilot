@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review recorded complete (528/528); master ZIP exact prompt/ID/pack checks, 47 artist staging exact checks and internal similarity screening passed. Broader cross-bank semantic and branch allocation review outstanding. No live connection.",
+  "status": "Final factual review recorded complete (528/528); master ZIP, 47 artist staging exact checks, targeted archive semantic screening and direct branch Pack 842 file checks passed. Remaining broader semantic and branch reservation checks open. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -12758,6 +12758,15 @@
         "https://github.com/Blueblondie68/PuzzlePilot/commit/164f161e77d8f83d0b44f8778a10e1374d9f8fa7"
       ],
       "notes": "Computed normalised Unicode FNV-1a prompt hashes for all 528 current staging questions and compared with all 103,550 records in local ZIP-derived bank; 528 distinct staging hashes, no matches, no IDs in proposed range and no Pack 842 records. Internal pairwise token similarity screening flagged 89 pairs (same answer, at least two shared non-stopword tokens and Jaccard >=0.28, or Jaccard >=0.78); inspected candidates and identified distinct songs, chart metrics, video credits, tour dates or award categories, no equivalent facts among flagged pairs. This heuristic cannot guarantee detection of every paraphrase or inverse question. Compared master against film-franchise-audits, home-and-away-audits, neighbours-audits, neon-transfer-optimisation and queen-picture-audit: no Pack 842 filenames among returned changes. Queen-picture-audit comparison returned 300 files, so may be capped; no complete branch-content ID audit asserted. Full semantic cross-bank review and remaining branch allocation checks still open. All questions and IDs unchanged."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Targeted existing-bank semantic screening and direct branch pack checks",
+      "sources": [
+        "https://github.com/Blueblondie68/PuzzlePilot/tree/music-audit-index/music-audit",
+        "https://github.com/Blueblondie68/PuzzlePilot/tree/queen-picture-audit/music-audit"
+      ],
+      "notes": "Read extracted local bank of 103550 records. Selected 38 directly relevant existing questions, excluding unrelated Primadonna, Lady Madonna and fictional Fallen Madonna references. Compared these 38 question/answer pairs with all 528 staged pairs using token overlap after stopword removal (20,064 comparisons), identifying 11 candidate similarities. Reviewed candidates; different facts (including Into the Groove replacing Eurythmics vs being Madonna's first UK number one). No equivalent facts identified in this screening. Direct fetch of quiz_pack842.js returned 404 on each of six non-master branches. Checked artist directory, additional index, review, README and six artists CSVs on both music and picture branches for proposed pack 842 and endpoint IDs; no other reservations in these files. Broad semantic screening remains a heuristic and does not establish absence of every paraphrase; unlisted picture branch files and other non-artist reservations remain unverified. No questions changed."
     }
   ],
   "outstanding": [
