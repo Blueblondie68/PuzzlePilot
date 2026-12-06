@@ -1,0 +1,172 @@
+'use strict';
+
+module.exports = [
+  {
+    "id": "vegpic_00009",
+    "category": "Food & Drink",
+    "topic": "Kohlrabi",
+    "question": "Which brassica is pictured with round, swollen stems above the soil and leaves growing directly from their sides?",
+    "answers": [
+      "Kohlrabi",
+      "Swede",
+      "Fennel",
+      "Celeriac"
+    ],
+    "correctAnswer": "Kohlrabi",
+    "difficulty": "Medium",
+    "tags": [
+      "Kohlrabi",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1a749e4b7895.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00010",
+    "category": "Food & Drink",
+    "topic": "Romanesco",
+    "question": "Which vegetable is pictured with a lime-green head made up of pointed florets arranged in spirals?",
+    "answers": [
+      "Romanesco",
+      "Calabrese",
+      "Savoy cabbage",
+      "Purple sprouting broccoli"
+    ],
+    "correctAnswer": "Romanesco",
+    "difficulty": "Medium",
+    "tags": [
+      "Romanesco",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_fb60de43c304.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00011",
+    "category": "Food & Drink",
+    "topic": "Okra",
+    "question": "Which vegetable is shown growing upright as a ridged green pod that tapers towards the tip?",
+    "answers": [
+      "Bitter melon",
+      "French bean",
+      "Okra",
+      "Mangetout"
+    ],
+    "correctAnswer": "Okra",
+    "difficulty": "Medium",
+    "tags": [
+      "Okra",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_0d3bacfa00b6.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00012",
+    "category": "Food & Drink",
+    "topic": "Chinese cabbage",
+    "question": "Which leafy vegetable is shown as an elongated head with broad white ribs and tightly packed pale-green leaves?",
+    "answers": [
+      "Chinese cabbage",
+      "Spring greens",
+      "Pak choi",
+      "Cavolo nero"
+    ],
+    "correctAnswer": "Chinese cabbage",
+    "difficulty": "Medium",
+    "tags": [
+      "Chinese cabbage",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6b7d9880449c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00013",
+    "category": "Food & Drink",
+    "topic": "Daikon",
+    "question": "Which root vegetable is pictured here with smooth white skin and long, blunt-tapered roots?",
+    "answers": [
+      "Salsify",
+      "Parsnip",
+      "Watermelon radish",
+      "Daikon"
+    ],
+    "correctAnswer": "Daikon",
+    "difficulty": "Medium",
+    "tags": [
+      "Daikon",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_2b5a36a951d4.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00014",
+    "category": "Food & Drink",
+    "topic": "Water spinach",
+    "question": "Which leafy vegetable is shown with narrow arrowhead-shaped leaves and a pale morning-glory flower?",
+    "answers": [
+      "Pak choi",
+      "Tatsoi",
+      "Water spinach",
+      "Malabar spinach"
+    ],
+    "correctAnswer": "Water spinach",
+    "difficulty": "Hard",
+    "tags": [
+      "Water spinach",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_c07bee021f3b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00015",
+    "category": "Food & Drink",
+    "topic": "Cavolo nero",
+    "question": "Which Italian kale is pictured with long, dark, heavily blistered leaves growing from upright stems?",
+    "answers": [
+      "Cavolo nero",
+      "Swiss chard",
+      "Spring greens",
+      "Savoy cabbage"
+    ],
+    "correctAnswer": "Cavolo nero",
+    "difficulty": "Hard",
+    "tags": [
+      "Cavolo nero",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1bffaeb362cf.jpg"
+    },
+    "dailyEligible": true
+  }
+];

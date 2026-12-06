@@ -1,0 +1,196 @@
+'use strict';
+
+module.exports = [
+  {
+    "id": "vegpic_00001",
+    "category": "Food & Drink",
+    "topic": "Carrot",
+    "question": "Which vegetable is pictured as a bunch of orange roots with feathery tops still attached?",
+    "answers": [
+      "Swede",
+      "Beetroot",
+      "Carrot",
+      "Parsnip"
+    ],
+    "correctAnswer": "Carrot",
+    "difficulty": "Easy",
+    "tags": [
+      "Carrot",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_16fb84713beb.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00002",
+    "category": "Food & Drink",
+    "topic": "Parsnip",
+    "question": "Which vegetable is shown freshly lifted, with long cream-coloured roots and broad, divided foliage?",
+    "answers": [
+      "Salsify",
+      "Parsnip",
+      "Swede",
+      "Celeriac"
+    ],
+    "correctAnswer": "Parsnip",
+    "difficulty": "Medium",
+    "tags": [
+      "Parsnip",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1a61c68c354d.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00003",
+    "category": "Food & Drink",
+    "topic": "Leek",
+    "question": "Which vegetable is shown with a long white shank and a fan of broad, flat blue-green leaves?",
+    "answers": [
+      "Fennel",
+      "Spring onion",
+      "Celery",
+      "Leek"
+    ],
+    "correctAnswer": "Leek",
+    "difficulty": "Easy",
+    "tags": [
+      "Leek",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_06255f1e657e.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00004",
+    "category": "Food & Drink",
+    "topic": "Brussels sprouts",
+    "question": "Which vegetable is pictured here as a pile of small, tightly folded green buds?",
+    "answers": [
+      "Brussels sprouts",
+      "Mangetout",
+      "Broad beans",
+      "Globe artichokes"
+    ],
+    "correctAnswer": "Brussels sprouts",
+    "difficulty": "Easy",
+    "tags": [
+      "Brussels sprouts",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8d1a1cee2b4d.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00005",
+    "category": "Food & Drink",
+    "topic": "Beetroot",
+    "question": "Which vegetable is pictured with round, dark-red roots and reddish leaf stalks?",
+    "answers": [
+      "Radish",
+      "Turnip",
+      "Celeriac",
+      "Beetroot"
+    ],
+    "correctAnswer": "Beetroot",
+    "difficulty": "Easy",
+    "tags": [
+      "Beetroot",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a6fb1fbf79d1.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00006",
+    "category": "Food & Drink",
+    "topic": "Swede",
+    "question": "Which vegetable is pictured in a row of freshly lifted Nadmorska roots?",
+    "answers": [
+      "Swede",
+      "Turnip",
+      "Kohlrabi",
+      "Celeriac"
+    ],
+    "correctAnswer": "Swede",
+    "difficulty": "Hard",
+    "tags": [
+      "Swede",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_317a93e7a33c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00007",
+    "category": "Food & Drink",
+    "topic": "Celeriac",
+    "question": "Which vegetable has been cut open to reveal pale flesh beneath the knobbly surface in this photograph?",
+    "answers": [
+      "Kohlrabi",
+      "Swede",
+      "Jerusalem artichoke",
+      "Celeriac"
+    ],
+    "correctAnswer": "Celeriac",
+    "difficulty": "Medium",
+    "tags": [
+      "Celeriac",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_09b4706a3cbb.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00008",
+    "category": "Food & Drink",
+    "topic": "Aubergine",
+    "question": "Which vegetable is pictured growing as glossy purple fruits with large green caps?",
+    "answers": [
+      "Courgette",
+      "Aubergine",
+      "Tomatillo",
+      "Sweet pepper"
+    ],
+    "correctAnswer": "Aubergine",
+    "difficulty": "Easy",
+    "tags": [
+      "Aubergine",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_b2897f4d0564.jpg"
+    },
+    "dailyEligible": true
+  }
+];
