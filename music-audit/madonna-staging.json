@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 404 supported per cumulative recorded review, 124 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 426 supported per cumulative recorded review, 102 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -9152,7 +9152,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced"
+        "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
+        "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16"
       ],
       "dailyEligible": true
     },
@@ -9174,7 +9175,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://mlvc.co.uk/celebration-record/"
+        "Source: https://mlvc.co.uk/celebration-record/",
+        "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16"
       ],
       "dailyEligible": true
     },
@@ -9196,7 +9198,9 @@
         "Madonna",
         "Artist: Madonna",
         "Compilations",
-        "Source: https://drownedmadonna.com/albums/celebration"
+        "Source: https://drownedmadonna.com/albums/celebration",
+        "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
+        "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16"
       ],
       "dailyEligible": true
     },
@@ -9218,7 +9222,9 @@
         "Madonna",
         "Artist: Madonna",
         "Record labels",
-        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://www.madonna.com/products/mdna",
+        "Source: https://www.officialcharts.com/albums/madonna-mdna/"
       ],
       "dailyEligible": true
     },
@@ -9240,7 +9246,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/"
       ],
       "dailyEligible": true
     },
@@ -9248,7 +9255,7 @@
       "id": "music_22669",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which British singer shares a songwriting credit on Madonna's Gang Bang?",
+      "question": "Which singer-songwriter shares a songwriting credit on Madonna's Gang Bang?",
       "answers": [
         "Robbie Williams",
         "James Blunt",
@@ -9262,7 +9269,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://www.allmusic.com/artist/mika-mn0000476425/biography"
       ],
       "dailyEligible": true
     },
@@ -9284,7 +9292,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/"
       ],
       "dailyEligible": true
     },
@@ -9306,7 +9315,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://www.madonna.com/products/mdna"
       ],
       "dailyEligible": true
     },
@@ -9328,7 +9338,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/"
       ],
       "dailyEligible": true
     },
@@ -9350,7 +9361,9 @@
         "Madonna",
         "Artist: Madonna",
         "Album tracks",
-        "Source: https://musicbrainz.org/release/5607085e-abda-4cb3-a4da-6daf990929d1"
+        "Source: https://musicbrainz.org/release/5607085e-abda-4cb3-a4da-6daf990929d1",
+        "Source: https://www.madonna.com/products/mdna",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
       ],
       "dailyEligible": true
     },
@@ -9372,7 +9385,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "Source: https://www.madonna.com/products/mdna"
       ],
       "dailyEligible": true
     },
@@ -9394,7 +9408,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/"
+        "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/",
+        "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour"
       ],
       "dailyEligible": true
     },
@@ -9416,7 +9431,9 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/"
+        "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/",
+        "Source: https://momentfactory.com/products/madonna-mdna-tour",
+        "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour"
       ],
       "dailyEligible": true
     },
@@ -9438,7 +9455,9 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282"
+        "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "Source: https://www.allmusic.com/artist/diplo-mn0000793225/biography"
       ],
       "dailyEligible": true
     },
@@ -9460,7 +9479,9 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282"
+        "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1"
       ],
       "dailyEligible": true
     },
@@ -9482,7 +9503,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://drownedmadonna.com/albums/rebel-heart"
+        "Source: https://drownedmadonna.com/albums/rebel-heart",
+        "Source: https://www.madonna.com/products/rebel-heart"
       ],
       "dailyEligible": true
     },
@@ -9504,7 +9526,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://drownedmadonna.com/albums/rebel-heart"
+        "Source: https://drownedmadonna.com/albums/rebel-heart",
+        "Source: https://www.madonna.com/products/rebel-heart"
       ],
       "dailyEligible": true
     },
@@ -9526,7 +9549,9 @@
         "Madonna",
         "Artist: Madonna",
         "Album tracks",
-        "Source: https://drownedmadonna.com/albums/rebel-heart"
+        "Source: https://drownedmadonna.com/albums/rebel-heart",
+        "Source: https://www.madonna.com/products/rebel-heart",
+        "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1"
       ],
       "dailyEligible": true
     },
@@ -9548,7 +9573,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today"
+        "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon"
       ],
       "dailyEligible": true
     },
@@ -9570,7 +9596,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.universalmusic.ca/2017/08/16/madonna-rebel-heart-tour-concert-film-pre-order-starts-today-madonnas-birthday/"
+        "Source: https://www.universalmusic.ca/2017/08/16/madonna-rebel-heart-tour-concert-film-pre-order-starts-today-madonnas-birthday/",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon"
       ],
       "dailyEligible": true
     },
@@ -9592,7 +9619,8 @@
         "Madonna",
         "Artist: Madonna",
         "Concert films",
-        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-to-premiere-on-showtime-dec-9th"
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-to-premiere-on-showtime-dec-9th",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon"
       ],
       "dailyEligible": true
     },
@@ -9614,7 +9642,9 @@
         "Madonna",
         "Artist: Madonna",
         "Concert films",
-        "Source: https://drownedmadonna.com/home-videos/rebel-heart-tour"
+        "Source: https://drownedmadonna.com/home-videos/rebel-heart-tour",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+        "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today"
       ],
       "dailyEligible": true
     },
@@ -12529,12 +12559,33 @@
         "https://www.madonna.com/blogs/news/madonna-takes-a-bow-as-final-show-of-recordsmashing-sticky-sweet-tour-ends-in-israel"
       ],
       "notes": "Reviewed official artist album and tour announcements, MusicBrainz release credits, Qobuz search results, Official Charts single records, Recording Academy award records, contemporary NME reporting, concert booklet transcription, Warner Japan catalogue, specialist tour records and Buenos Aires setlist. Corrected Forum venue locality to Inglewood; anchored parkour credit to booklet; resolved ambiguous Evita question because both You Must Love Me and Don't Cry for Me Argentina were performed, narrowing to official release announcement and changing competing distractor. All 33 underlying facts supported; earlier 371 carried forward as recorded rather than independently rechecked. Structural checks and exact in-stage ID/prompt uniqueness passed. Full archive and staging semantic and allocation checks remain open."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22664–music_22685 (22 records)",
+      "sources": [
+        "https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+        "https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
+        "https://www.madonna.com/products/mdna",
+        "https://www.officialcharts.com/albums/madonna-mdna/",
+        "https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+        "https://www.allmusic.com/artist/mika-mn0000476425/biography",
+        "https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "https://www.livedesignonline.com/concerts/madonna-mdna-tour",
+        "https://momentfactory.com/products/madonna-mdna-tour",
+        "https://www.madonna.com/products/rebel-heart",
+        "https://www.allmusic.com/artist/diplo-mn0000793225/biography",
+        "https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1",
+        "https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+        "https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today"
+      ],
+      "notes": "Confirmed Celebration original two-CD track listing, featured artist and title-track writing credits; MDNA label, writing/production credits, standard closing track and bonus guest; MDNA tour show director and visuals; Rebel Heart production and featured artist credits, deluxe track listing, tour opening/closing cities and concert film broadcast and DVD release. Removed unnecessary nationality qualifier from Mika question. All 22 answers and IDs retained; prior 404 carried forward as recorded, not independently rechecked. Internal ID, exact normalised question and answer structure checks performed; full archive semantic and allocation checks outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: 404/528 supported per cumulative recorded review. Resume music_22664; 124 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: 426/528 supported per cumulative recorded review. Resume music_22686; 102 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
