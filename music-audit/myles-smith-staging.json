@@ -1,7 +1,7 @@
 {
   "artist": "Myles Smith",
   "proposedPack": 846,
-  "status": "51 staged candidates; 46 source rechecked, five pending; cross-bank allocation and semantic checks outstanding; not connected.",
+  "status": "51 staged candidates; five remaining source checks completed; previous 46 logged; full cross-bank and allocation checks outstanding; not connected.",
   "originalPacks": [
     133
   ],
@@ -654,7 +654,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "Education",
-        "Source: https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between"
+        "Source: https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between",
+        "Source: https://www.gq-magazine.co.uk/article/myles-smith-interview-2025"
       ],
       "dailyEligible": true
     },
@@ -764,7 +765,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "Awards",
-        "Source: https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between"
+        "Source: https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between",
+        "Source: https://www.brits.co.uk/news/2025/brits-2025-nominees-revealed/"
       ],
       "dailyEligible": true
     },
@@ -1050,7 +1052,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "Festivals",
-        "Source: https://www.radiotimes.com/audio/myles-smith-profile-age-instagram-explained/"
+        "Source: https://www.radiotimes.com/audio/myles-smith-profile-age-instagram-explained/",
+        "Source: https://www.rcarecords.co.uk/artists/myles-smith"
       ],
       "dailyEligible": true
     },
@@ -1058,7 +1061,7 @@
       "id": "music_22955",
       "category": "Music",
       "topic": "Myles Smith",
-      "question": "What subject did Myles Smith study at the University of Nottingham?",
+      "question": "Which subject formed part of Myles Smith's degree at the University of Nottingham?",
       "answers": [
         "Geography",
         "Chemistry",
@@ -1072,7 +1075,9 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "Education",
-        "Source: https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between"
+        "Source: https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between",
+        "Source: https://www.officialcharts.com/chart-news/myles-smith-who-is-stargazing-singer-facts/",
+        "Source: https://www.gq-magazine.co.uk/article/myles-smith-interview-2025"
       ],
       "dailyEligible": true
     },
@@ -1138,7 +1143,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "Awards and recognition",
-        "Source: https://www.esquire.com/uk/culture/a71612738/myles-smith-interview/"
+        "Source: https://www.esquire.com/uk/culture/a71612738/myles-smith-interview/",
+        "Source: https://time.com/collections/100-most-influential-people-2025/7273746/myles-smith/"
       ],
       "dailyEligible": true
     }
@@ -1249,6 +1255,28 @@
         "https://principlemagazine.com/2025/02/19/myles-smith/"
       ],
       "notes": "Checked Official Singles Chart rather than midweek update, and Official Albums Chart. Confirmed six-track EP credits including co-producer Dominic Martinez on Sweet Love. Specified standard CD track ordering. Remaining biographical, nomination and festival items need further source checking. No cross-bank checks performed in this pass."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Five remaining factual checks",
+      "verifiedIds": [
+        "music_22936",
+        "music_22941",
+        "music_22954",
+        "music_22955",
+        "music_22958"
+      ],
+      "sources": [
+        "https://www.gq-magazine.co.uk/article/myles-smith-interview-2025",
+        "https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between",
+        "https://www.brits.co.uk/news/2025/brits-2025-nominees-revealed/",
+        "https://www.theguardian.com/music/2025/feb/28/stadium-ready-uk-singer-myles-smith-for-the-working-class-music-opportunities-are-few-and-far-between",
+        "https://www.rcarecords.co.uk/artists/myles-smith",
+        "https://www.officialcharts.com/chart-news/myles-smith-who-is-stargazing-singer-facts/",
+        "https://www.gq-magazine.co.uk/article/myles-smith-interview-2025",
+        "https://time.com/collections/100-most-influential-people-2025/7273746/myles-smith/"
+      ],
+      "notes": "University and sociology confirmed by GQ and Guardian interviews; Official Charts specifies Sociology and Social Policy, so wording now says formed part of degree. 2025 song nomination confirmed by Guardian and BRITs, 2024 Glastonbury debut by RCA, TIME100 by TIME itself. Previous 46 checks logged separately. Cross-bank checks outstanding."
     }
   ],
   "outstanding": [
