@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 265 supported per cumulative review, 263 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 299 supported per cumulative review; two questions held for stronger corroboration and 227 not yet reviewed. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -6030,7 +6030,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.madonna.com/products/evita"
+        "Source: https://www.madonna.com/products/evita",
+        "Source: https://www.officialcharts.com/songs/madonna-you-must-love-me/"
       ],
       "dailyEligible": true
     },
@@ -6074,7 +6075,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.madonna.com/products/evita"
+        "Source: https://www.madonna.com/products/evita",
+        "Source: https://www.officialcharts.com/songs/madonna-dont-cry-for-me-argentina/"
       ],
       "dailyEligible": true
     },
@@ -6118,7 +6120,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.madonna.com/products/evita"
+        "Source: https://www.madonna.com/products/evita",
+        "Source: https://www.officialcharts.com/songs/madonna-another-suitcase-in-another-hall/"
       ],
       "dailyEligible": true
     },
@@ -6140,7 +6143,8 @@
         "Madonna",
         "Artist: Madonna",
         "Remixes",
-        "Source: https://www.madonna.com/products/another-suitcase-in-another-hall"
+        "Source: https://www.madonna.com/products/another-suitcase-in-another-hall",
+        "Source: https://www.madonna.com/products/dont-cry-for-me-argentina"
       ],
       "dailyEligible": true
     },
@@ -6184,7 +6188,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://mlvc.co.uk/evita-soundtrack-record/"
+        "Source: https://mlvc.co.uk/evita-soundtrack-record/",
+        "Source: https://alanparker.com/film/evita/making"
       ],
       "dailyEligible": true
     },
@@ -6206,7 +6211,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://mlvc.co.uk/evita-soundtrack-record/"
+        "Source: https://mlvc.co.uk/evita-soundtrack-record/",
+        "Source: https://alanparker.com/film/evita/making"
       ],
       "dailyEligible": true
     },
@@ -6302,7 +6308,7 @@
       "id": "music_22539",
       "category": "Music",
       "topic": "Madonna",
-      "question": "How many vinyl records were included in the 2026 anniversary edition of the complete Evita film soundtrack?",
+      "question": "How many records were included in the November 2026 vinyl edition of the complete Evita film soundtrack?",
       "answers": [
         "4",
         "5",
@@ -6360,7 +6366,8 @@
         "Madonna",
         "Artist: Madonna",
         "US charts",
-        "Source: https://www.madonna.com/products/ray-of-light"
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light"
       ],
       "dailyEligible": true
     },
@@ -6382,7 +6389,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonna.com/products/ray-of-light"
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light"
       ],
       "dailyEligible": true
     },
@@ -6426,7 +6434,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light"
+        "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
       ],
       "dailyEligible": true
     },
@@ -6470,7 +6479,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.youtube.com/watch?v=XS088Opj9o0"
+        "Source: https://www.youtube.com/watch?v=XS088Opj9o0",
+        "Source: https://www.madonna.com/products/frozen"
       ],
       "dailyEligible": true
     },
@@ -6492,7 +6502,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://mlvc.co.uk/tracks/frozen/"
+        "Source: https://mlvc.co.uk/tracks/frozen/",
+        "Source: https://www.madonna.com/products/frozen"
       ],
       "dailyEligible": true
     },
@@ -6514,7 +6525,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.youtube.com/watch?v=x3ov9USxVxY"
+        "Source: https://www.youtube.com/watch?v=x3ov9USxVxY",
+        "Source: https://www.madonna.com/products/single-ray-of-light-single"
       ],
       "dailyEligible": true
     },
@@ -6536,7 +6548,9 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.madonna.com/products/ray-of-light"
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.madonna.com/products/single-ray-of-light-single",
+        "Source: https://www.officialcharts.com/songs/madonna-ray-of-light/"
       ],
       "dailyEligible": true
     },
@@ -6602,7 +6616,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.grammy.com/albums/ray-of-light/"
+        "Source: https://www.grammy.com/albums/ray-of-light/",
+        "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
       ],
       "dailyEligible": true
     },
@@ -6624,7 +6639,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.madonna.com/products/ray-of-light"
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
       ],
       "dailyEligible": true
     },
@@ -6632,7 +6648,7 @@
       "id": "music_22554",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Who won a Grammy for the art direction of Madonna's Ray of Light album packaging?",
+      "question": "Which of these art directors shared the Grammy for the Ray of Light album packaging?",
       "answers": [
         "Peter Saville",
         "Jeri Heiden",
@@ -6646,7 +6662,8 @@
         "Madonna",
         "Artist: Madonna",
         "Artwork",
-        "Source: https://www.madonna.com/products/ray-of-light"
+        "Source: https://www.madonna.com/products/ray-of-light",
+        "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
       ],
       "dailyEligible": true
     },
@@ -12339,12 +12356,34 @@
         "https://goldenglobes.com/person/madonna/"
       ],
       "notes": "Retrieved AFI filmography and film records, Golden Globes award records, official artist discography, Grammy nomination record, MusicBrainz and Tidal credits, HistoryMakers producer biography, director interview search result, official single and video credits, specialist album credits and Qobuz, Official Charts song records and Andrew Lloyd Webber's official Evita retrospective. Revised Björk question to distinguish songwriter from performer and updated Evita Golden Globe answer to official category wording. 45 records reviewed; no answer fact changed. Prior 220 carried forward as recorded, not independently rechecked in this pass. Structural and exact in-stage normalised uniqueness checks passed. Full cross-bank and allocation checks outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22525–music_22560 (36 questions)",
+      "sources": [
+        "https://www.madonna.com/products/evita",
+        "https://www.officialcharts.com/songs/madonna-you-must-love-me/",
+        "https://www.officialcharts.com/songs/madonna-dont-cry-for-me-argentina/",
+        "https://www.officialcharts.com/songs/madonna-another-suitcase-in-another-hall/",
+        "https://www.madonna.com/products/dont-cry-for-me-argentina",
+        "https://alanparker.com/film/evita/making",
+        "https://catalog.freelibrary.org/Record/764493/Details",
+        "https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+        "https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+        "https://www.independent.co.uk/independentpremium/ray-light-song-madonna-b2249399.html",
+        "https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "https://www.madonna.com/products/frozen",
+        "https://www.madonna.com/products/single-ray-of-light-single",
+        "https://www.officialcharts.com/songs/madonna-ray-of-light/",
+        "https://www.grammy.com/awards/41st-annual-grammy-awards/"
+      ],
+      "notes": "Reviewed official artist discography and official chart records, Alan Parker's production account, library soundtrack credits, Rhino soundtrack reissue announcement, contemporary Ray of Light retrospective, artist recording credits and Recording Academy award records. 34 facts supported; retain music_22540 (first complete soundtrack vinyl release month) and music_22547 (precise desert location) pending stronger direct corroboration. Clarified shared art-direction award and edition specificity. No answers or IDs changed. Prior 265 carried forward as recorded. Structural and exact in-stage normalised uniqueness checks passed. Full cross-bank and allocation checks outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: 265/528 supported per cumulative review. Resume music_22525; 263 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: 299/528 supported per cumulative review. Hold music_22540 and music_22547 for stronger direct corroboration; resume music_22561. 227 not yet reviewed; 229 total not cleared.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
