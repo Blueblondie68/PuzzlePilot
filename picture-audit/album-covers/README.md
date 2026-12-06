@@ -648,3 +648,29 @@ Manic Street Preachers, Mark Ronson and Moby downloads were rate-limited. The Ma
 | Normani | musicpic_00389 | [Asset and credits](../normani/attribution.md) |
 
 The Neil Diamond download was rate-limited. The available Nine Inch Nails frame is too dark for confident group identification. The Nick Jonas file has conflicting licence version statements that need checking against the original uploader. Nat King Cole, Nelly, New Order, Nicki Minaj, Nirvana and No Doubt remain open for suitable cleared photos. Further N entries remain on the coverage review. The main alphabetical pass resumes at O.
+
+## Olivia Rodrigo through Ziggy Marley
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Ellie Rowsell | musicpic_00390 | [Asset and credits](../ellie-rowsell/attribution.md) |
+| Olivia Rodrigo | musicpic_00391 | [Asset and credits](../olivia-rodrigo/attribution.md) |
+| Olly Murs | musicpic_00392 | [Asset and credits](../olly-murs/attribution.md) |
+| Paloma Faith | musicpic_00393 | [Asset and credits](../paloma-faith/attribution.md) |
+| Paramore | musicpic_00394 | [Asset and credits](../paramore/attribution.md) |
+| Queens of the Stone Age | musicpic_00395 | [Asset and credits](../queens-of-the-stone-age/attribution.md) |
+| Sabrina Carpenter | musicpic_00396 | [Asset and credits](../sabrina-carpenter/attribution.md) |
+| Sam Fender | musicpic_00397 | [Asset and credits](../sam-fender/attribution.md) |
+| Seal | musicpic_00398 | [Asset and credits](../seal/attribution.md) |
+| Sting | musicpic_00399 | [Asset and credits](../sting/attribution.md) |
+| Taylor Swift | musicpic_00400 | [Asset and credits](../taylor-swift/attribution.md) |
+| Tears for Fears | musicpic_00401 | [Asset and credits](../tears-for-fears/attribution.md) |
+| Thom Yorke | musicpic_00402 | [Asset and credits](../thom-yorke/attribution.md) |
+| U2 | musicpic_00403 | [Asset and credits](../u2/attribution.md) |
+| Wet Wet Wet | musicpic_00404 | [Asset and credits](../wet-wet-wet/attribution.md) |
+| X Japan | musicpic_00405 | [Asset and credits](../x-japan/attribution.md) |
+| Yungblud | musicpic_00406 | [Asset and credits](../yungblud/attribution.md) |
+| Zara Larsson | musicpic_00407 | [Asset and credits](../zara-larsson/attribution.md) |
+| Ziggy Marley | musicpic_00408 | [Asset and credits](../ziggy-marley/attribution.md) |
+
+The Oasis frame isolates Liam Gallagher. The Radiohead and Wolf Alice frames were used for individual identification where available. Group photographs remain open. The Vampire Weekend frame is too distant for confident identification. The ZZ Top image shows lettering on the drum and remains open for a cleaner clue. Other unresolved O–Z leads are listed in the [coverage checklist](../music-coverage-o-z.md). This finishes the O–Z selection pass. Unreviewed directory entries and outstanding photo leads remain.
