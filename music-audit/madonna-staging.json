@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: Erotica credits, Girlie Show setlist and 1992–93 films expanded. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: 1994–95 I'll Remember and Bedtime Stories expansion. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22487",
+    "last": "music_22506",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -5044,6 +5044,424 @@
         "Source: https://www.moma.org/calendar/events/5491"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22488",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "For which 1994 film was Madonna's I'll Remember written?",
+      "answers": [
+        "With Honors",
+        "Philadelphia",
+        "The Bodyguard",
+        "Reality Bites"
+      ],
+      "correctAnswer": "With Honors",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.madonna.com/products/ill-remember"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22489",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which former Mr. Mister singer shares the songwriting credit for I'll Remember with Madonna and Patrick Leonard?",
+      "answers": [
+        "Steve Perry",
+        "Peter Cetera",
+        "Paul Young",
+        "Richard Page"
+      ],
+      "correctAnswer": "Richard Page",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22490",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's I'll Remember?",
+      "answers": [
+        "4",
+        "8",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/ill-remember"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22491",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which songwriting award category earned I'll Remember a Grammy nomination in 1995?",
+      "answers": [
+        "Best Country Song",
+        "Best Song Written Specifically for a Motion Picture or for Television",
+        "Best Rock Song",
+        "Best R&B Song"
+      ],
+      "correctAnswer": "Best Song Written Specifically for a Motion Picture or for Television",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22492",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track opens Madonna's original Bedtime Stories album?",
+      "answers": [
+        "Survival",
+        "Secret",
+        "Sanctuary",
+        "Forbidden Love"
+      ],
+      "correctAnswer": "Survival",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://www.madonna.com/products/bedtime-stories"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22493",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many tracks feature on the original 1994 edition of Bedtime Stories?",
+      "answers": [
+        "9",
+        "12",
+        "14",
+        "11"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Albums",
+        "Source: https://www.madonna.com/products/bedtime-stories"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22494",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer of TLC recordings worked on Madonna's Bedtime Stories album?",
+      "answers": [
+        "Jimmy Jam",
+        "Trevor Horn",
+        "Dallas Austin",
+        "Teddy Riley"
+      ],
+      "correctAnswer": "Dallas Austin",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/bedtime-stories"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22495",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Icelandic artist co-wrote Madonna's Bedtime Story?",
+      "answers": [
+        "Hildur Guðnadóttir",
+        "Björk",
+        "Emilíana Torrini",
+        "Ólöf Arnalds"
+      ],
+      "correctAnswer": "Björk",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://tidal.com/album/379049/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22496",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two writers share the Bedtime Story songwriting credit with Björk?",
+      "answers": [
+        "Nellee Hooper and Marius de Vries",
+        "Dallas Austin and Babyface",
+        "Patrick Leonard and Stephen Bray",
+        "Shep Pettibone and Andre Betts"
+      ],
+      "correctAnswer": "Nellee Hooper and Marius de Vries",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://tidal.com/album/379049/credits"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22497",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard 200 peak of Madonna's Bedtime Stories album?",
+      "answers": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/bedtime-stories"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22498",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many weeks did Take a Bow spend at number one on the US Billboard Hot 100?",
+      "answers": [
+        "5",
+        "9",
+        "7",
+        "3"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/bedtime-stories"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22499",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Bedtime Story?",
+      "answers": [
+        "8",
+        "4",
+        "2",
+        "6"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/bedtime-stories"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22500",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Human Nature?",
+      "answers": [
+        "8",
+        "3",
+        "4",
+        "12"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/bedtime-stories"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22501",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Secret music video?",
+      "answers": [
+        "Mary Lambert",
+        "Herb Ritts",
+        "Sophie Muller",
+        "Melodie McDaniel"
+      ],
+      "correctAnswer": "Melodie McDaniel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://musicbrainz.org/release/f40797f7-7715-4fec-af04-bfca59633159"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22502",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Take a Bow music video?",
+      "answers": [
+        "David Fincher",
+        "James Foley",
+        "Michael Haussman",
+        "Mark Romanek"
+      ],
+      "correctAnswer": "Michael Haussman",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22503",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Spanish bullfighter appeared in Madonna's Take a Bow music video?",
+      "answers": [
+        "Francisco Rivera Ordóñez",
+        "Emilio Muñoz",
+        "Julián López Escobar",
+        "José Tomás"
+      ],
+      "correctAnswer": "Emilio Muñoz",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22504",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Bedtime Story music video?",
+      "answers": [
+        "Mark Romanek",
+        "Michael Haussman",
+        "David Fincher",
+        "Mary Lambert"
+      ],
+      "correctAnswer": "Mark Romanek",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22505",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Human Nature music video?",
+      "answers": [
+        "Mark Romanek",
+        "Michael Haussman",
+        "Fabien Baron",
+        "Jean-Baptiste Mondino"
+      ],
+      "correctAnswer": "Jean-Baptiste Mondino",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=XPL_qGqSJxA"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22506",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which award did Take a Bow win at the 1995 MTV Video Music Awards?",
+      "answers": [
+        "Best New Artist",
+        "Best Dance Video",
+        "Best Female Video",
+        "Best Group Video"
+      ],
+      "correctAnswer": "Best Female Video",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/bedtime-stories"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -5218,12 +5636,28 @@
         "https://www.youtube.com/watch?v=MvWVvA7Zmk8"
       ],
       "notes": "Checked track credits in MusicBrainz and label-supplied recording metadata; film facts in AFI and MoMA; song facts in official artist discography, Rhino and Golden Globes; setlist in published Mad-Eyes record. All 18 candidate prompts and IDs compared with the 103550-record 6 December archive: zero normalised wording and ID collisions. Manually reviewed relevant title and credited-person matches; no matching facts identified. Internal prompt and answer structure checked. Full cross-staging semantic comparison and final factual review remain outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "I'll Remember and Bedtime Stories: original album, charts, songwriting, music videos and awards",
+      "sources": [
+        "https://www.madonna.com/products/bedtime-stories",
+        "https://tidal.com/album/379049/credits",
+        "https://www.madonna.com/products/ill-remember",
+        "https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+        "https://www.officialcharts.com/artist/28948/madonna/",
+        "https://musicbrainz.org/release/f40797f7-7715-4fec-af04-bfca59633159",
+        "https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
+        "https://www.youtube.com/watch?v=XPL_qGqSJxA",
+        "https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
+      ],
+      "notes": "Official discography, Recording Academy nomination record, TIDAL credits, MusicBrainz video collection, director interview and official music video consulted. Targeted question/correct-answer archive search reviewed for Madonna and the relevant titles; existing artist-identification questions were not repeated. Internal normalized prompt uniqueness and answer structure checked. Broader archive and staging semantic comparisons and ID reservation checks remain outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue Bedtime Stories and Something to Remember, including I'll Remember, Secret, Take a Bow, Human Nature and collaborations; revisit remaining early singles and tour personnel in final review.",
+    "Complete Bedtime Stories personnel, sampling, remixes and single releases; then Something to Remember and Evita. Revisit earlier research gaps in final review.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
