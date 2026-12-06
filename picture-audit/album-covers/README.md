@@ -328,3 +328,22 @@ The Catfish and the Bottlemen Lollapalooza photograph displays the band name on 
 | Chris de Burgh | musicpic_00211 | [Asset and credits](../chris-de-burgh/attribution.md) |
 
 The Chicago stage backdrop contains the name, and the China Crisis frame has flare across the singer's face. The initial Chet Atkins and Chet Baker publicity images remain held for UK reuse. The Cheap Trick collage repeats the Bun E. Carlos image source, so a separate group frame is preferable. Resume after Chris de Burgh, with earlier unresolved C entries still open.
+
+## Chris Frantz through Chumbawamba
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Chris Frantz | musicpic_00212 | [Asset and credits](../chris-frantz/attribution.md) |
+| Chris Lowe | musicpic_00213 | [Asset and credits](../chris-lowe/attribution.md) |
+| Chris Martin | musicpic_00214 | [Asset and credits](../chris-martin/attribution.md) |
+| Chris Rea | musicpic_00215 | [Asset and credits](../chris-rea/attribution.md) |
+| Chris Squire | musicpic_00216 | [Asset and credits](../chris-squire/attribution.md) |
+| Chris Stapleton | musicpic_00217 | [Asset and credits](../chris-stapleton/attribution.md) |
+| Chrissie Hynde | musicpic_00218 | [Asset and credits](../chrissie-hynde/attribution.md) |
+| Christina Milian | musicpic_00219 | [Asset and credits](../christina-milian/attribution.md) |
+| Christine McVie | musicpic_00220 | [Asset and credits](../christine-mcvie/attribution.md) |
+| Chuck D | musicpic_00221 | [Asset and credits](../chuck-d/attribution.md) |
+| Chuck Leavell | musicpic_00222 | [Asset and credits](../chuck-leavell/attribution.md) |
+| Chumbawamba | musicpic_00223 | [Asset and credits](../chumbawamba/attribution.md) |
+
+The Chuck Berry publicity photo remains held for UK reuse. The Christopher Cross file needs corroboration that the person visible is Cross, and the CHVRCHES concert frame is too dark for reliable group identification. Continue with the next unreviewed entries, including Ciara, with earlier unresolved C subjects still open. Cilla Black already has a staged artist picture.
