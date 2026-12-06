@@ -311,3 +311,20 @@ The older Natalie Horler live image was too soft. The sharper 2016 event portrai
 | Charlie Musselwhite | musicpic_00201 | [Asset and credits](../charlie-musselwhite/attribution.md) |
 
 The Catfish and the Bottlemen Lollapalooza photograph displays the band name on the bass drum. The CeCe Peniston concert lead is heavily backlit, and the studio portrait has conflicting date and creator metadata. The Celtic Woman logo gives away the answer. Keep these leads open for clearer alternatives or corroborated rights. Continue from the Charlie entries into the next C artists.
+
+## Charlie Parker through Chris de Burgh
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Charlie Parker | musicpic_00202 | [Asset and credits](../charlie-parker/attribution.md) |
+| Charlotte Church | musicpic_00203 | [Asset and credits](../charlotte-church/attribution.md) |
+| Chase & Status | musicpic_00204 | [Asset and credits](../chase-and-status/attribution.md) |
+| Cher | musicpic_00205 | [Asset and credits](../cher/attribution.md) |
+| Cheryl Cole | musicpic_00206 | [Asset and credits](../cheryl-cole/attribution.md) |
+| Cheryl James | musicpic_00207 | [Asset and credits](../cheryl-james/attribution.md) |
+| Chesney Hawkes | musicpic_00208 | [Asset and credits](../chesney-hawkes/attribution.md) |
+| Chester Bennington | musicpic_00209 | [Asset and credits](../chester-bennington/attribution.md) |
+| Chris Cornell | musicpic_00210 | [Asset and credits](../chris-cornell/attribution.md) |
+| Chris de Burgh | musicpic_00211 | [Asset and credits](../chris-de-burgh/attribution.md) |
+
+The Chicago stage backdrop contains the name, and the China Crisis frame has flare across the singer's face. The initial Chet Atkins and Chet Baker publicity images remain held for UK reuse. The Cheap Trick collage repeats the Bun E. Carlos image source, so a separate group frame is preferable. Resume after Chris de Burgh, with earlier unresolved C entries still open.
