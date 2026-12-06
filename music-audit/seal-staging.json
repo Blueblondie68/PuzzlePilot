@@ -1,7 +1,7 @@
 {
   "artist": "Seal",
   "proposedPack": 844,
-  "status": "120 candidates staged; full ZIP and master delta exact ID/wording comparison passed; one semantic overlap held pending resolution; unallocated staging draft checks and pictures outstanding. Not connected.",
+  "status": "120 records retained for audit; 119 proposed additions after holding music_22789 as semantic duplicate. Full ZIP and master-delta exact comparison and other music staging draft review completed. Not connected.",
   "originalPacks": [
     25,
     29,
@@ -14,7 +14,7 @@
   "proposedIds": {
     "first": "music_22788",
     "last": "music_22907",
-    "status": "Provisional following Madonna music_22787; cross-branch allocation and exact/semantic comparison outstanding"
+    "status": "120 IDs retained for audit; music_22789 held and not for connection; 119 proposed playable IDs pending approval."
   },
   "questions": [
     {
@@ -2998,10 +2998,27 @@
         "https://github.com/Blueblondie68/PuzzlePilot/compare/164f161...190b663"
       ],
       "notes": "Recovered archive from Library; evaluated exports of all 1,058 quiz pack files in isolated Node VM and inspected 103,550 records with no parse failures or missing ID/question fields. All 120 candidate IDs and normalised wording hashes compared: zero matches. Earlier master delta comparison covers six changed question packs. Targeted semantic review of artist, titles and associated people found music_22789 overlaps existing music_0657 (Which artist recorded Killer? Adamski). Hold music_22789 from any connection; keep its ID and record in staging for resolution. Other inspected related questions ask different facts. Unallocated drafts in first 35 staging files still need comparison; no complete semantic clearance claimed."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Unallocated staging draft comparison and repeat archive validation",
+      "sources": [
+        "PuzzlePilot-master (4).zip (164f161e77d8f83d0b44f8778a10e1374d9f8fa7)",
+        "https://github.com/Blueblondie68/PuzzlePilot/tree/music-audit-index/music-audit"
+      ],
+      "notes": "Re-read first 35 staging files including question-bearing objects without IDs: 6,537 record occurrences, of which 1,414 unallocated. No candidate ID or normalised wording matches; inspected Seal-related keyword hits and found no additional semantic overlap. Re-ran isolated Node VM exports for 1,058 ZIP packs: 103,550 records, zero missing IDs/questions, zero parse errors, zero candidate ID or normalised wording-hash hits. Targeted semantic comparison confirmed one known overlap with music_0657. Preserve all 120 staging records; exclude music_22789 from playable additions. Earlier staging and delta checks remain recorded. Semantic review is targeted, not a proof of absence of all paraphrases."
     }
   ],
   "outstanding": [
     "Pictures separately",
-    "Resolve semantic overlap music_22789 versus existing music_0657 before connection; compare unallocated staging drafts and complete semantic clearance."
+    "119 proposed written additions pending approval and connection; exclude held music_22789."
+  ],
+  "heldQuestions": [
+    {
+      "id": "music_22789",
+      "duplicateOf": "music_0657",
+      "pack": 25,
+      "reason": "Both ask for Adamski as the artist behind Killer. Retain audit record and reserve ID; exclude from any playable pack."
+    }
   ]
 }
