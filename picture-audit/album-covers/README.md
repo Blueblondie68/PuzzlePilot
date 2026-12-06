@@ -414,3 +414,17 @@ The original Elvert Barnes image resolved the Crystal Waters download hold. The 
 | David Guetta | musicpic_00262 | [Asset and credits](../david-guetta/attribution.md) |
 
 The Damon Albarn, Daniel Bedingfield and Dan Auerbach downloads resolved those image holds. The wide Dashboard Confessional and Dave Matthews Band frames were set aside. The Darude publicity portrait remains a lead pending a clearer worldwide reuse grant. Resume the outstanding D leads and continue beyond David Guetta.
+
+## David Johansen through Demi Lovato
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| David Johansen | musicpic_00263 | [Asset and credits](../david-johansen/attribution.md) |
+| David Lee Roth | musicpic_00264 | [Asset and credits](../david-lee-roth/attribution.md) |
+| David Sylvian | musicpic_00265 | [Asset and credits](../david-sylvian/attribution.md) |
+| Dead Kennedys | musicpic_00266 | [Asset and credits](../dead-kennedys/attribution.md) |
+| Debbie Gibson | musicpic_00267 | [Asset and credits](../debbie-gibson/attribution.md) |
+| Def Leppard | musicpic_00268 | [Asset and credits](../def-leppard/attribution.md) |
+| Demi Lovato | musicpic_00269 | [Asset and credits](../demi-lovato/attribution.md) |
+
+Def Leppard's 2018 group portrait has a verified permission record. The publicity portraits for David Soul, Del Shannon and Deniece Williams remain held for UK reuse. The reviewed Dead or Alive file was unavailable. Continue with the unresolved De- entries and sources beyond Demi Lovato.
