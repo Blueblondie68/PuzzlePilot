@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: first 90 supported, 438 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 130 supported per cumulative review, 398 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -2072,7 +2072,7 @@
       "id": "music_22351",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Who starred opposite Madonna in Who's That Girl?",
+      "question": "Who played Loudon Trott opposite Madonna's Nikki Finn in Who's That Girl?",
       "answers": [
         "Aidan Quinn",
         "Matthew Modine",
@@ -2240,7 +2240,8 @@
         "Madonna",
         "Artist: Madonna",
         "Soundtracks",
-        "Source: https://www.allmusic.com/album/whos-that-girl-original-motion-picture-soundtrack--mw0000196749/credits"
+        "Source: https://www.allmusic.com/album/whos-that-girl-original-motion-picture-soundtrack--mw0000196749/credits",
+        "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
       ],
       "dailyEligible": true
     },
@@ -2416,7 +2417,8 @@
         "Madonna",
         "Artist: Madonna",
         "Soundtracks",
-        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+        "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise"
       ],
       "dailyEligible": true
     },
@@ -2504,7 +2506,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://mlvc.co.uk/performance-live/whos-that-girl-tour/"
+        "Source: https://mlvc.co.uk/performance-live/whos-that-girl-tour/",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
       ],
       "dailyEligible": true
     },
@@ -2768,7 +2771,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762"
+        "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762",
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
       ],
       "dailyEligible": true
     },
@@ -2776,7 +2780,7 @@
       "id": "music_22383",
       "category": "Music",
       "topic": "Madonna",
-      "question": "How many weeks did Madonna's Like a Prayer spend at number one in the UK Singles Chart in 1989?",
+      "question": "How many weeks did Madonna's Like a Prayer spend at number one in the UK Singles Chart during its original 1989 chart run?",
       "answers": [
         "3",
         "2",
@@ -12142,12 +12146,28 @@
         "https://albumlinernotes.com/Madonna__1983_.html"
       ],
       "notes": "Retrieved UK 12-inch catalogue, original liner-note transcription, official chart history, official artist discography, 2001 MusicBrainz reissue credits, video credit, Rolling Stone director retrospective, AFI catalogue and NPR interview. All 36 new records supported. Earlier Venice and Reggie Lucas questions corroborated. Precise Formal Mix designation restored, and string arrangement and working title questions explicitly anchored to their sources. 90/528 supported cumulatively per running review; 438 not yet reviewed. Internal structural and exact in-stage prompt uniqueness checks passed; full bank semantic comparison outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22350–music_22389 (40 records)",
+      "sources": [
+        "https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+        "https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+        "https://www.madonna.com/products/whos-that-girl",
+        "https://www.michaelkamen.com/catalogue/shanghai-surprise",
+        "https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "https://drownedmadonna.com/albums/you-can-dance",
+        "https://www.officialcharts.com/songs/madonna-causing-a-commotion/",
+        "https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+        "https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+      ],
+      "notes": "Opened and inspected cited AFI film and song credits, official soundtrack entry, Kamen official film credits, tour schedule/setlist and recorded concerts, remix album detailed credits, Official Charts entries and retrospective, and Like a Prayer track credits and themes. All 40 answers supported by the retrieved material. Clarified film role and original chart run; no changes to correct answers or IDs. Tour and remix credits rely on specialist archive; earlier cumulative progress carried forward as recorded. Internal exact prompt/ID uniqueness and four-option checks passed. Full bank and staging comparison outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: first 90 supported, resume at music_22350 (Who's That Girl). 438 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: first 130 supported per running review; resume at music_22390. 398 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
