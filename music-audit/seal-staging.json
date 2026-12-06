@@ -1,7 +1,7 @@
 {
   "artist": "Seal",
   "proposedPack": 844,
-  "status": "120 candidates staged; 96 records in cumulative final-review log; 24 remaining, then cross-bank checks. Not connected.",
+  "status": "120 candidates staged; 120 records in cumulative final-review log; factual review complete, cross-bank checks remaining. Not connected.",
   "originalPacks": [
     25,
     29,
@@ -1931,7 +1931,8 @@
         "Seal",
         "Artist: Seal",
         "Singles",
-        "Source: https://www.qobuz.com/gb-en/album/all-i-know-is-now-kiss-from-a-rose-seals-version-seal/eqlvzh52un3jc"
+        "Source: https://www.qobuz.com/gb-en/album/all-i-know-is-now-kiss-from-a-rose-seals-version-seal/eqlvzh52un3jc",
+        "Source: https://stereogum.com/2297087/seal-shares-first-new-song-in-a-decade-all-i-know-is-now-and-a-new-version-of-kiss-from-a-rose/music"
       ],
       "dailyEligible": true
     },
@@ -2553,7 +2554,8 @@
         "Seal",
         "Artist: Seal",
         "Concert films",
-        "Source: https://wmg.jp/seal/discography/3183"
+        "Source: https://wmg.jp/seal/discography/3183",
+        "Source: https://www.setlist.fm/setlist/seal/2005/altes-kesselhaus-dusseldorf-germany-1388b921.html"
       ],
       "dailyEligible": true
     },
@@ -2583,7 +2585,7 @@
       "id": "music_22903",
       "category": "Music",
       "topic": "Seal",
-      "question": "Which David Bowie song appears on the One Night to Remember concert DVD?",
+      "question": "Which David Bowie composition does Seal cover on the One Night to Remember concert DVD?",
       "answers": [
         "Wild Is the Wind",
         "Life on Mars?",
@@ -2641,7 +2643,8 @@
         "Seal",
         "Artist: Seal",
         "Compilations",
-        "Source: https://www.allmusic.com/album/hits-mw0001802846"
+        "Source: https://www.allmusic.com/album/hits-mw0001802846",
+        "Source: https://www.qobuz.com/us-en/album/hits-seal/0093624969648"
       ],
       "dailyEligible": true
     },
@@ -2663,7 +2666,8 @@
         "Seal",
         "Artist: Seal",
         "Compilations",
-        "Source: https://www.allmusic.com/album/hits-mw0001802846"
+        "Source: https://www.allmusic.com/album/hits-mw0001802846",
+        "Source: https://www.qobuz.com/us-en/album/hits-seal/0093624969648"
       ],
       "dailyEligible": true
     },
@@ -2685,7 +2689,8 @@
         "Seal",
         "Artist: Seal",
         "Songwriting",
-        "Source: https://www.allmusic.com/album/hits-mw0001802846"
+        "Source: https://www.allmusic.com/album/hits-mw0001802846",
+        "Source: https://www.allmusic.com/album/crazy-mw0000377072"
       ],
       "dailyEligible": true
     }
@@ -2927,10 +2932,56 @@
         "music_22863"
       ],
       "notes": "Retrieved label-supplied track listings and credits, corroborated Heidi duet with AllMusic, and checked Warner Music Japan's release date and track order for 7. Clarified System co-writer question to refer to the options because Stuart Price is also credited in the digital metadata. All IDs, options and correct answers preserved. Cross-bank checks outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review: Standards, 2025 single, Purpose, collaborations, One Night to Remember and Hits",
+      "sources": [
+        "https://www.officialcharts.com/albums/seal-standards/",
+        "https://www.qobuz.com/us-en/album/standards-seal/0060256700868",
+        "https://www.qobuz.com/us-en/album/standards-seal/0060256702251",
+        "https://music.apple.com/us/album/standards/1440908131",
+        "https://shop.decca.com/products/standards-deluxe-edition-cd",
+        "https://www.qobuz.com/gb-en/album/all-i-know-is-now-kiss-from-a-rose-seals-version-seal/eqlvzh52un3jc",
+        "https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd",
+        "https://musicbrainz.org/release/9546e908-438d-475a-a295-1bde3ae9ccfa/disc/1",
+        "https://santana.com/news/official-album-tracks-for-shaman/",
+        "https://wmg.jp/seal/discography/3183",
+        "https://stereogum.com/2297087/seal-shares-first-new-song-in-a-decade-all-i-know-is-now-and-a-new-version-of-kiss-from-a-rose/music",
+        "https://www.setlist.fm/setlist/seal/2005/altes-kesselhaus-dusseldorf-germany-1388b921.html",
+        "https://www.qobuz.com/us-en/album/hits-seal/0093624969648",
+        "https://www.allmusic.com/album/crazy-mw0000377072"
+      ],
+      "reviewedIds": [
+        "music_22865",
+        "music_22866",
+        "music_22867",
+        "music_22868",
+        "music_22869",
+        "music_22870",
+        "music_22871",
+        "music_22872",
+        "music_22873",
+        "music_22874",
+        "music_22875",
+        "music_22876",
+        "music_22877",
+        "music_22878",
+        "music_22879",
+        "music_22880",
+        "music_22900",
+        "music_22901",
+        "music_22902",
+        "music_22903",
+        "music_22904",
+        "music_22905",
+        "music_22906",
+        "music_22907"
+      ],
+      "notes": "Retrieved official label listings, credit metadata, Official Charts, Apple Music editorial personnel notes, Mercury Studios concert release and track order, Santana's official track list and Warner Music Japan's concert credits. Corroborated Hits bookending tracks and Crazy songwriting via alternative sources because AllMusic Hits text search failed. Clarified Bowie as composition rather than performance. All answers and IDs retained; final cross-bank comparison and pictures outstanding."
     }
   ],
   "outstanding": [
-    "Comprehensive album, singles, B-sides, collaborations, tours, awards, television and film research through current releases",
     "Full cross-bank ID and semantic review, including latest master delta and other staging",
     "Pictures separately"
   ]
