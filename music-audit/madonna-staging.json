@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: 1994–95 I'll Remember and Bedtime Stories expansion. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: Bedtime Stories samples, Something to Remember and initial Evita. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22506",
+    "last": "music_22524",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -5462,6 +5462,402 @@
         "Source: https://www.madonna.com/products/bedtime-stories"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22507",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Aaliyah recording is sampled in Madonna's Inside of Me?",
+      "answers": [
+        "Back & Forth",
+        "At Your Best (You Are Love)",
+        "Age Ain't Nothing but a Number",
+        "Down with the Clique"
+      ],
+      "correctAnswer": "Back & Forth",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22508",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song by the Gap Band is sampled in Madonna's Inside of Me?",
+      "answers": [
+        "Burn Rubber on Me",
+        "You Dropped a Bomb on Me",
+        "Early in the Morning",
+        "Outstanding"
+      ],
+      "correctAnswer": "Outstanding",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22509",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Main Source recording is sampled in Madonna's Human Nature?",
+      "answers": [
+        "Live at the Barbeque",
+        "Just Hangin' Out",
+        "What You Need",
+        "Looking at the Front Door"
+      ],
+      "correctAnswer": "What You Need",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22510",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which jazz musician's Watermelon Man is sampled in Madonna's Sanctuary?",
+      "answers": [
+        "Chick Corea",
+        "Herbie Hancock",
+        "Miles Davis",
+        "John Coltrane"
+      ],
+      "correctAnswer": "Herbie Hancock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22511",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which jazz guitarist's recording of Down Here on the Ground is sampled in Madonna's 1994 track Forbidden Love?",
+      "answers": [
+        "Grant Green",
+        "Wes Montgomery",
+        "George Benson",
+        "Kenny Burrell"
+      ],
+      "correctAnswer": "Grant Green",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22512",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer, known as Jam Hall, co-produced Madonna's Human Nature?",
+      "answers": [
+        "Dallas Austin",
+        "Nellee Hooper",
+        "Babyface",
+        "Dave Hall"
+      ],
+      "correctAnswer": "Dave Hall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22513",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who shares the songwriting credit for Madonna's Take a Bow and provides guest backing vocals on it?",
+      "answers": [
+        "Dallas Austin",
+        "Nellee Hooper",
+        "Babyface",
+        "Dave Hall"
+      ],
+      "correctAnswer": "Babyface",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22514",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which British group collaborated with Madonna on her 1995 recording of I Want You?",
+      "answers": [
+        "Morcheeba",
+        "Massive Attack",
+        "Portishead",
+        "Faithless"
+      ],
+      "correctAnswer": "Massive Attack",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/products/something-to-remember"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22515",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Whose song did Madonna cover with Massive Attack on Something to Remember?",
+      "answers": [
+        "Marvin Gaye's I Want You",
+        "Al Green's Let's Stay Together",
+        "Curtis Mayfield's Move On Up",
+        "Stevie Wonder's As"
+      ],
+      "correctAnswer": "Marvin Gaye's I Want You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Cover versions",
+        "Source: https://www.madonna.com/products/something-to-remember"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22516",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Canadian producer co-wrote both You'll See and One More Chance with Madonna?",
+      "answers": [
+        "Daniel Lanois",
+        "Bob Rock",
+        "Bruce Fairbairn",
+        "David Foster"
+      ],
+      "correctAnswer": "David Foster",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonna.com/products/something-to-remember"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22517",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played acoustic guitar on Madonna's One More Chance?",
+      "answers": [
+        "Tim Pierce",
+        "David Williams",
+        "Dean Parks",
+        "Bruce Gaitsch"
+      ],
+      "correctAnswer": "Dean Parks",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22518",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played cello on Madonna's One More Chance?",
+      "answers": [
+        "Jacqueline du Pré",
+        "Suzie Katayama",
+        "Larry Corbett",
+        "Caroline Dale"
+      ],
+      "correctAnswer": "Suzie Katayama",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22519",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who is credited as engineer and mixer on Madonna's You'll See in the Something to Remember release credits?",
+      "answers": [
+        "David Reitzas",
+        "Jason Corsaro",
+        "Bill Bottrell",
+        "Mark Stent"
+      ],
+      "correctAnswer": "David Reitzas",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://musicbrainz.org/release/16ab35a8-0d67-4b85-8bea-63ae6fcc51d0"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22520",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's You'll See in 1995?",
+      "answers": [
+        "1",
+        "3",
+        "8",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/charts/singles-chart/19951231/7501/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22521",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's One More Chance in 1996?",
+      "answers": [
+        "8",
+        "15",
+        "11",
+        "5"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/One_More_Chance_(Madonna_song)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22522",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard 200 peak of the Evita film soundtrack?",
+      "answers": [
+        "8",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/evita"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22523",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which new song was written by Andrew Lloyd Webber and Tim Rice specifically for the 1996 film adaptation of Evita?",
+      "answers": [
+        "You Must Love Me",
+        "Another Suitcase in Another Hall",
+        "Don't Cry for Me Argentina",
+        "High Flying, Adored"
+      ],
+      "correctAnswer": "You Must Love Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22524",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which Golden Globe acting category did Madonna win for Evita?",
+      "answers": [
+        "Best Actress in a Motion Picture – Drama",
+        "Best Supporting Actress in a Motion Picture",
+        "Best Actress in a Television Series – Musical or Comedy",
+        "Best Actress in a Motion Picture – Musical or Comedy"
+      ],
+      "correctAnswer": "Best Actress in a Motion Picture – Musical or Comedy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://goldenglobes.com/film/evita/"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -5652,12 +6048,29 @@
         "https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
       ],
       "notes": "Official discography, Recording Academy nomination record, TIDAL credits, MusicBrainz video collection, director interview and official music video consulted. Targeted question/correct-answer archive search reviewed for Madonna and the relevant titles; existing artist-identification questions were not repeated. Internal normalized prompt uniqueness and answer structure checked. Broader archive and staging semantic comparisons and ID reservation checks remain outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Bedtime Stories sample and production credits; Something to Remember; Evita soundtrack and awards",
+      "sources": [
+        "https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "https://www.madonna.com/products/bedtime-stories",
+        "https://www.madonna.com/products/something-to-remember",
+        "https://musicbrainz.org/release/16ab35a8-0d67-4b85-8bea-63ae6fcc51d0",
+        "https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
+        "https://www.officialcharts.com/charts/singles-chart/19951231/7501/",
+        "https://en.wikipedia.org/wiki/One_More_Chance_(Madonna_song)",
+        "https://www.madonna.com/products/evita",
+        "https://goldenglobes.com/film/evita/",
+        "https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack"
+      ],
+      "notes": "Official artist discography, MusicBrainz release credits, Qobuz credits, Official Charts, Golden Globes and Rhino release announcement retrieved. Targeted archive search of 103550 records for Madonna and related titles reviewed; existing artist-identification questions not intentionally repeated. Internal normalized prompt uniqueness, IDs and answer structure checked. Full exact archive and semantic comparison and staging allocation checks remain outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Complete Bedtime Stories personnel, sampling, remixes and single releases; then Something to Remember and Evita. Revisit earlier research gaps in final review.",
+    "Continue Evita cast, soundtrack tracks, singles, awards, recordings and 2026 anniversary release; then Ray of Light. Revisit earlier single remixes and research gaps during final review.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
