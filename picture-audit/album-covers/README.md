@@ -391,3 +391,26 @@ The Counting Crows and Courteeners frames were too distant for reliable identifi
 | Daniel Powter | musicpic_00246 | [Asset and credits](../daniel-powter/attribution.md) |
 
 The original Elvert Barnes image resolved the Crystal Waters download hold. The licensed 2007 concert frame resolved Daft Punk without relying on a promotional image. The Crosby, Stills, Nash & Young publicity photo remains held for UK reuse. Culture Club, Cypress Hill, Damon Albarn and Daniel Bedingfield downloads still need accessible alternatives. Review the remaining early-D entries before moving past Daniel Powter.
+
+## Damon Albarn through David Guetta
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Damon Albarn | musicpic_00247 | [Asset and credits](../damon-albarn/attribution.md) |
+| Dan Auerbach | musicpic_00248 | [Asset and credits](../dan-auerbach/attribution.md) |
+| Daniel Bedingfield | musicpic_00249 | [Asset and credits](../daniel-bedingfield/attribution.md) |
+| Danny Carey | musicpic_00250 | [Asset and credits](../danny-carey/attribution.md) |
+| Darren Hayes | musicpic_00251 | [Asset and credits](../darren-hayes/attribution.md) |
+| Daryl Hall | musicpic_00252 | [Asset and credits](../daryl-hall/attribution.md) |
+| Daughter | musicpic_00253 | [Asset and credits](../daughter/attribution.md) |
+| Dave | musicpic_00254 | [Asset and credits](../dave/attribution.md) |
+| Dave Gahan | musicpic_00255 | [Asset and credits](../dave-gahan/attribution.md) |
+| Dave Grohl | musicpic_00256 | [Asset and credits](../dave-grohl/attribution.md) |
+| Dave Lombardo | musicpic_00257 | [Asset and credits](../dave-lombardo/attribution.md) |
+| David Bowie | musicpic_00258 | [Asset and credits](../david-bowie/attribution.md) |
+| David Byrne | musicpic_00259 | [Asset and credits](../david-byrne/attribution.md) |
+| David Essex | musicpic_00260 | [Asset and credits](../david-essex/attribution.md) |
+| David Gilmour | musicpic_00261 | [Asset and credits](../david-gilmour/attribution.md) |
+| David Guetta | musicpic_00262 | [Asset and credits](../david-guetta/attribution.md) |
+
+The Damon Albarn, Daniel Bedingfield and Dan Auerbach downloads resolved those image holds. The wide Dashboard Confessional and Dave Matthews Band frames were set aside. The Darude publicity portrait remains a lead pending a clearer worldwide reuse grant. Resume the outstanding D leads and continue beyond David Guetta.
