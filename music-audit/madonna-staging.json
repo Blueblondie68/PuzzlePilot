@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: title questions, later remix collaborations and 2027 Grammy nominations added. Final factual and semantic review and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway. 528 candidates retained; first 54 inspected, individual source corroboration remains open for music_22278 and music_22285. Full semantic and allocation review outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -33,7 +33,7 @@
       "id": "music_22260",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which band did Madonna form with Dan Gilroy before her solo career?",
+      "question": "Which band did Madonna play in with Dan Gilroy before her solo recording career?",
       "answers": [
         "Breakfast Club",
         "Tom Tom Club",
@@ -113,7 +113,8 @@
         "Madonna",
         "Artist: Madonna",
         "Singles",
-        "Source: https://www.madonna.com/products/everybody"
+        "Source: https://www.madonna.com/products/everybody",
+        "Source: https://www.madonna.com/products/madonna"
       ],
       "dailyEligible": true
     },
@@ -223,7 +224,8 @@
         "Madonna",
         "Artist: Madonna",
         "US charts",
-        "Source: https://www.madonna.com/products/holiday"
+        "Source: https://www.madonna.com/products/holiday",
+        "Source: https://www.madonna.com/products/madonna"
       ],
       "dailyEligible": true
     },
@@ -245,7 +247,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonna.com/products/holiday"
+        "Source: https://www.madonna.com/products/holiday",
+        "Source: https://music.apple.com/us/album/madonna/80815644"
       ],
       "dailyEligible": true
     },
@@ -311,7 +314,8 @@
         "Madonna",
         "Artist: Madonna",
         "Reissues",
-        "Source: https://musicbrainz.org/release/b9072913-2f3f-4865-8581-9722d7d50219"
+        "Source: https://musicbrainz.org/release/b9072913-2f3f-4865-8581-9722d7d50219",
+        "Source: https://musicbrainz.org/release/2ecd3a7f-e987-3faf-99f3-aa5161592818/details"
       ],
       "dailyEligible": true
     },
@@ -399,7 +403,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonna.com/products/like-a-virgin"
+        "Source: https://www.madonna.com/products/like-a-virgin",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
       ],
       "dailyEligible": true
     },
@@ -421,7 +426,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://www.madonna.com/products/remixed-and-revisited-ep"
+        "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
       ],
       "dailyEligible": true
     },
@@ -465,7 +471,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.madonna.com/products/material-girl"
+        "Source: https://www.madonna.com/products/material-girl",
+        "Source: https://www.madonna.com/products/single-material-girl"
       ],
       "dailyEligible": true
     },
@@ -487,7 +494,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.madonna.com/products/material-girl"
+        "Source: https://www.madonna.com/products/material-girl",
+        "Source: https://www.madonna.com/products/single-material-girl"
       ],
       "dailyEligible": true
     },
@@ -509,7 +517,8 @@
         "Madonna",
         "Artist: Madonna",
         "Album tracks",
-        "Source: https://www.madonna.com/products/like-a-virgin"
+        "Source: https://www.madonna.com/products/like-a-virgin",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
       ],
       "dailyEligible": true
     },
@@ -531,7 +540,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
       ],
       "dailyEligible": true
     },
@@ -553,7 +563,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
       ],
       "dailyEligible": true
     },
@@ -575,7 +586,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/28948/madonna/"
+        "Source: https://www.officialcharts.com/artist/28948/madonna/",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
       ],
       "dailyEligible": true
     },
@@ -619,7 +631,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://albumlinernotes.com/Madonna__1983_.html"
+        "Source: https://albumlinernotes.com/Madonna__1983_.html",
+        "Source: https://www.youtube.com/watch?v=uGdMBRZDEAY"
       ],
       "dailyEligible": true
     },
@@ -773,7 +786,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d"
+        "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
       ],
       "dailyEligible": true
     },
@@ -839,7 +853,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d"
+        "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d",
+        "Source: https://albumlinernotes.com/Like_A_Virgin.html"
       ],
       "dailyEligible": true
     },
@@ -971,7 +986,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.madonna.com/products/crazy-for-you"
+        "Source: https://www.madonna.com/products/crazy-for-you",
+        "Source: https://www.grammy.com/news/madonna-albums-songs-celebration-tour-queen-of-pop-legacy-40th-anniversary/"
       ],
       "dailyEligible": true
     },
@@ -993,7 +1009,8 @@
         "Madonna",
         "Artist: Madonna",
         "Soundtracks",
-        "Source: https://www.madonna.com/products/gambler"
+        "Source: https://www.madonna.com/products/gambler",
+        "Source: https://drownedmadonna.com/singles/gambler"
       ],
       "dailyEligible": true
     },
@@ -1001,7 +1018,7 @@
       "id": "music_22304",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Who produced Madonna's Gambler?",
+      "question": "Who is credited as producer on Madonna's official discography entry for the 1985 single Gambler?",
       "answers": [
         "Nile Rodgers",
         "John 'Jellybean' Benitez",
@@ -1015,7 +1032,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonna.com/products/gambler"
+        "Source: https://www.madonna.com/products/gambler",
+        "Source: https://drownedmadonna.com/singles/gambler"
       ],
       "dailyEligible": true
     },
@@ -1037,7 +1055,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://www.bfi.org.uk/film/762b8fa4-a376-5524-9724-465c9348e960/desperately-seeking-susan"
+        "Source: https://www.bfi.org.uk/film/762b8fa4-a376-5524-9724-465c9348e960/desperately-seeking-susan",
+        "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN"
       ],
       "dailyEligible": true
     },
@@ -1059,7 +1078,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://catalog.afi.com/Catalog/moviedetails/67288/"
+        "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
+        "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN"
       ],
       "dailyEligible": true
     },
@@ -1081,7 +1101,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://catalog.afi.com/Catalog/moviedetails/67288/"
+        "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
+        "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN"
       ],
       "dailyEligible": true
     },
@@ -1103,7 +1124,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.seattlemet.com/arts-and-culture/2012/09/before-they-were-stars-madonnas-virgin-tour-in-seattle-october-2012"
+        "Source: https://www.seattlemet.com/arts-and-culture/2012/09/before-they-were-stars-madonnas-virgin-tour-in-seattle-october-2012",
+        "Source: https://www.kiro7.com/news/seattleinsider/246269409/"
       ],
       "dailyEligible": true
     },
@@ -1169,7 +1191,8 @@
         "Madonna",
         "Artist: Madonna",
         "Concert films",
-        "Source: https://drownedmadonna.com/home-videos/the-virgin-tour"
+        "Source: https://drownedmadonna.com/home-videos/the-virgin-tour",
+        "Source: https://drownedmadonna.com/videos/dress-you-up"
       ],
       "dailyEligible": true
     },
@@ -1191,7 +1214,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.madonna.com/products/single-dress-you-up"
+        "Source: https://www.madonna.com/products/single-dress-you-up",
+        "Source: https://drownedmadonna.com/videos/dress-you-up"
       ],
       "dailyEligible": true
     },
@@ -1213,7 +1237,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://en.wikipedia.org/wiki/The_Virgin_Tour"
+        "Source: https://en.wikipedia.org/wiki/The_Virgin_Tour",
+        "Source: https://www.musicradar.com/artists/i-hired-all-the-musicians-and-the-engineers-and-pretty-much-made-the-record-songwriter-and-producer-patrick-leonard-discusses-his-role-on-madonnas-like-a-prayer-and-says-that-he-hasnt-listened-to-any-of-her-later-albums"
       ],
       "dailyEligible": true
     },
@@ -10331,19 +10356,20 @@
       "topic": "Madonna",
       "question": "What was the UK Singles Chart peak of Borderline on its original 1984 release, before the 1986 reissue?",
       "answers": [
-        "52",
+        "56",
         "14",
         "6",
         "2"
       ],
-      "correctAnswer": "52",
+      "correctAnswer": "56",
       "difficulty": "Hard",
       "tags": [
         "Music",
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/node/397279/"
+        "Source: https://www.officialcharts.com/node/397279/",
+        "Source: https://www.officialcharts.com/artist/28948/madonna/"
       ],
       "dailyEligible": true
     },
@@ -12063,12 +12089,36 @@
         "https://www.grammy.com/songs/danceteria/"
       ],
       "notes": "Read artist official album track listings and contemporary remix announcements, and Recording Academy individual song and album nomination records. The 2027 ceremony has not occurred; questions refer only to nominations. Local ZIP-derived bank.json loaded with 103550 records; question/correctAnswer targeted search for Madonna, relevant titles and remix collaborators returned 62 records. Relevant matches reviewed; no deliberately repeated facts, but search did not include every new alias. Internal normalised prompt and ID uniqueness and four distinct answers validated. Full bank and staging comparison and factual review remain open."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review initial inspection music_22260–music_22313 (54 records); incidental correction to original Borderline UK chart peak",
+      "sources": [
+        "https://www.allmusic.com/artist/madonna-mn0000237205/biography",
+        "https://www.madonna.com/products/madonna",
+        "https://music.apple.com/us/album/madonna/80815644",
+        "https://www.madonna.com/products/everybody",
+        "https://www.madonna.com/products/borderline",
+        "https://musicbrainz.org/release/2ecd3a7f-e987-3faf-99f3-aa5161592818/details",
+        "https://www.officialcharts.com/artist/28948/madonna/",
+        "https://albumlinernotes.com/Like_A_Virgin.html",
+        "https://www.madonna.com/products/single-material-girl",
+        "https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "https://www.youtube.com/watch?v=uGdMBRZDEAY",
+        "https://www.grammy.com/news/madonna-albums-songs-celebration-tour-queen-of-pop-legacy-40th-anniversary/",
+        "https://drownedmadonna.com/singles/gambler",
+        "https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+        "https://www.kiro7.com/news/seattleinsider/246269409/",
+        "https://drownedmadonna.com/videos/dress-you-up",
+        "https://www.musicradar.com/artists/i-hired-all-the-musicians-and-the-engineers-and-pretty-much-made-the-record-songwriter-and-producer-patrick-leonard-discusses-his-role-on-madonnas-like-a-prayer-and-says-that-he-hasnt-listened-to-any-of-her-later-albums"
+      ],
+      "notes": "Reopened official artist pages, chart history, LP liner notes, AFI film catalogue, Grammy retrospective and tour reporting. 52 of 54 records supported by retrieved evidence; music_22278 (Venice footage) and music_22285 (both songwriting credits) retained pending stronger corroboration rather than counted as final verified. Clarified music_22260 to avoid conflicting reports on whether she founded or joined Breakfast Club, and music_22304 to distinguish released single production credit from the AFI film credit. Corrected later Borderline original UK peak to 56 using the official artist chart history (1984 entry). All 528 IDs preserved; internal structure and exact in-stage normalised uniqueness checked. Full cross-bank comparison not completed."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Begin full factual review from music_22260, including source accessibility, accuracy and distractor ambiguity; record unresolved facts and genuine remaining coverage gaps, then complete semantic and allocation checks.",
+    "Factual review: first 54 inspected, 52 supported; corroborate music_22278 and music_22285 and resume at music_22314. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
