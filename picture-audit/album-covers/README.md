@@ -582,3 +582,32 @@ The Jackson 5 and Janis Joplin publicity photographs remain open pending UK reus
 | Justin Timberlake | musicpic_00348 | [Asset and credits](../justin-timberlake/attribution.md) |
 
 The Jimmy Page, Joan Armatrading and Joan Baez photos were obtained from the Commons file records linked in their credits. The evaluated government photographs for John Mellencamp, Joni Mitchell and Justin Bieber remain held pending a verified UK reuse basis. The publicity leads for Jim Morrison, Jimi Hendrix, Joe Cocker, John Lennon, Johnny Cash and Joy Division remain open for licence verification or alternatives. Additional J directory entries also remain open. Resume the main alphabetical pass at K.
+
+## Kaiser Chiefs through Lulu
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Kaiser Chiefs | musicpic_00349 | [Asset and credits](../kaiser-chiefs/attribution.md) |
+| Kasabian | musicpic_00350 | [Asset and credits](../kasabian/attribution.md) |
+| Katy Perry | musicpic_00351 | [Asset and credits](../katy-perry/attribution.md) |
+| Keane | musicpic_00352 | [Asset and credits](../keane/attribution.md) |
+| Kelis | musicpic_00353 | [Asset and credits](../kelis/attribution.md) |
+| Kendrick Lamar | musicpic_00354 | [Asset and credits](../kendrick-lamar/attribution.md) |
+| Kim Wilde | musicpic_00355 | [Asset and credits](../kim-wilde/attribution.md) |
+| Kylie Minogue | musicpic_00356 | [Asset and credits](../kylie-minogue/attribution.md) |
+| Lady Gaga | musicpic_00357 | [Asset and credits](../lady-gaga/attribution.md) |
+| Lana Del Rey | musicpic_00358 | [Asset and credits](../lana-del-rey/attribution.md) |
+| Laura Marling | musicpic_00359 | [Asset and credits](../laura-marling/attribution.md) |
+| Lenny Kravitz | musicpic_00360 | [Asset and credits](../lenny-kravitz/attribution.md) |
+| Leonard Cohen | musicpic_00361 | [Asset and credits](../leonard-cohen/attribution.md) |
+| Lewis Capaldi | musicpic_00362 | [Asset and credits](../lewis-capaldi/attribution.md) |
+| Lily Allen | musicpic_00363 | [Asset and credits](../lily-allen/attribution.md) |
+| Lionel Richie | musicpic_00364 | [Asset and credits](../lionel-richie/attribution.md) |
+| Little Mix | musicpic_00365 | [Asset and credits](../little-mix/attribution.md) |
+| Lorde | musicpic_00366 | [Asset and credits](../lorde/attribution.md) |
+| Lou Reed | musicpic_00367 | [Asset and credits](../lou-reed/attribution.md) |
+| Lulu | musicpic_00368 | [Asset and credits](../lulu/attribution.md) |
+
+Kate Bush, Kiss and Led Zeppelin publicity photographs remain open for verified UK reuse or suitable alternatives. The Kate Nash interview still needs an original-source licence check. The Kelly Clarkson military photograph needs a verified UK reuse basis. The Kesha crop needs subject confirmation from the original image source. Other K and L entries in the artist directory remain open for the coverage review.
+
+Paused at the start of M so the additional artist can be included when work resumes.
