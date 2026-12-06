@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review recorded complete (528/528); master ZIP and artist staging exact checks, targeted archive semantic screening and direct branch Pack 842 checks passed. Additional nonstandard staging checks passed; comprehensive paraphrase and picture-branch inventory review remain open. No live connection.",
+  "status": "Written-only held draft prepared; 528 records match staging exactly. Recorded factual review and targeted duplicate/allocation checks complete; exhaustive paraphrase and picture-branch inventory clearance not established. Pictures pending. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -12777,13 +12777,19 @@
         "https://github.com/Blueblondie68/PuzzlePilot/tree/queen-picture-audit/music-audit"
       ],
       "notes": "Read the actual local ZIP-derived 103,550-record bank. Screened question and correct-answer text for selected film titles, recordings, collaborators, concerts and awards beyond explicit Madonna mentions; 156 additional matches inspected, mostly unrelated television titles, other artists and film plot details. Compared relevant overlaps with current staging (including Die Another Day film award vs song production/chart/video questions, other artists' Live Aid/Live 8 performances, Evita associations and unrelated Guy Ritchie films). No equivalent fact identified in this targeted pass. Checked ABBA written verification, Buggles handover and Cilla Black picture staging on both music-audit-index and queen-picture-audit; identical respective blobs, 337 nested question records total, no exact normalized prompts or proposed Madonna IDs found, no pack 842 reservation. Checked Elton held pack 840 source for Madonna range and pack reservation, none found. Comparison of music and picture branches returned 300 changed files and may be truncated, so complete picture-branch inventory remains unverified. Earlier factual review is carried forward as recorded; not independently repeated here. No changes to questions or IDs."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Held pack parity and film-title overlap review",
+      "sources": [
+        "https://github.com/Blueblondie68/PuzzlePilot/blob/music-audit-index/music-audit/madonna-pack842-held.js",
+        "https://github.com/Blueblondie68/PuzzlePilot/blob/film-franchise-audits/FILM_AUDIT_CHECKLIST.md"
+      ],
+      "notes": "Parsed held JS export and compared with current staging questions; exact content and ordering match for all 528. Independently searched actual local bank (103550 records) for selected Madonna film titles, character names and associated songs: 93 matching question/answer records, largely unrelated television programmes or other artists; relevant artist-identification and song/film associations do not duplicate the inspected staging film questions. Searched film audit checklist for Madonna and relevant title strings; no relevant film-title entry returned by this targeted search. Master compare status identical, 0 commits ahead of ZIP base at check time. These are targeted checks; full paraphrase comparison and complete picture-branch inventory still not established. No question changes; no live connection."
     }
   ],
   "outstanding": [
-    "Verify pack reservation and IDs against all written staging files and current branch heads",
-    "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review complete per cumulative recorded review (528/528); full semantic and allocation checks remain pending.",
-    "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
-    "Pictures handled separately; final factual review and full bank validation before approval"
+    "Comprehensive paraphrase comparison beyond targeted screening, and complete picture-branch reservation inventory; recheck against latest master before any integration.",
+    "Pictures handled separately; no live connection without approval."
   ]
 }
