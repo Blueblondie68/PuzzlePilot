@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: I'm Breathless, Dick Tracy and initial Blond Ambition tour material. Full semantic and staging allocation checks outstanding. No live connection.",
+  "status": "Written staging: Blond Ambition personnel, Immaculate Collection and initial Erotica expansion. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22427",
+    "last": "music_22449",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -3724,6 +3724,490 @@
         "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22428",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was the artistic director of Madonna's Blond Ambition World Tour?",
+      "answers": [
+        "Christopher Ciccone",
+        "Vincent Paterson",
+        "Jai Winding",
+        "Freddy DeMann"
+      ],
+      "correctAnswer": "Christopher Ciccone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22429",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which keyboard player was musical director of Madonna's Blond Ambition World Tour?",
+      "answers": [
+        "Patrick Leonard",
+        "Kevin Kendrick",
+        "Mike McKnight",
+        "Jai Winding"
+      ],
+      "correctAnswer": "Jai Winding",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22430",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which future Rolling Stones touring bassist played on Madonna's Blond Ambition World Tour?",
+      "answers": [
+        "Bernard Edwards",
+        "Nathan East",
+        "Darryl Jones",
+        "Guy Pratt"
+      ],
+      "correctAnswer": "Darryl Jones",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22431",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played drums on Madonna's Blond Ambition World Tour?",
+      "answers": [
+        "Omar Hakim",
+        "Jonathan Moffett",
+        "Tony Thompson",
+        "Steve Ferrone"
+      ],
+      "correctAnswer": "Jonathan Moffett",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22432",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which percussionist joined Madonna's band on the Blond Ambition World Tour?",
+      "answers": [
+        "Luis Conte",
+        "Paulinho da Costa",
+        "Sheila E.",
+        "Ray Cooper"
+      ],
+      "correctAnswer": "Luis Conte",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22433",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which fashion designer created Madonna's costumes for the Blond Ambition World Tour?",
+      "answers": [
+        "Gianni Versace",
+        "Thierry Mugler",
+        "Christian Lacroix",
+        "Jean Paul Gaultier"
+      ],
+      "correctAnswer": "Jean Paul Gaultier",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Costumes",
+        "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22434",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-directed and choreographed Madonna's Blond Ambition World Tour?",
+      "answers": [
+        "Bob Fosse",
+        "Michael Peters",
+        "Vincent Paterson",
+        "Kenny Ortega"
+      ],
+      "correctAnswer": "Vincent Paterson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://drownedmadonna.com/tours/blond-ambition-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22435",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Japanese electronics company sponsored Madonna's Blond Ambition World Tour?",
+      "answers": [
+        "Toshiba",
+        "Pioneer",
+        "Sony",
+        "Panasonic"
+      ],
+      "correctAnswer": "Pioneer",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22436",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two new songs appeared on Madonna's original The Immaculate Collection compilation?",
+      "answers": [
+        "Justify My Love and Rescue Me",
+        "Vogue and Hanky Panky",
+        "Erotica and Rain",
+        "I'll Remember and You'll See"
+      ],
+      "correctAnswer": "Justify My Love and Rescue Me",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Compilations",
+        "Source: https://www.madonna.com/products/the-immaculate-collection"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22437",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many consecutive weeks did The Immaculate Collection spend at number one in the UK album chart on its original release?",
+      "answers": [
+        "4",
+        "6",
+        "12",
+        "9"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonnas-official-biggest-selling-albums__26462/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22438",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which technology was used to create the spatial remixes on Madonna's The Immaculate Collection?",
+      "answers": [
+        "DTS:X",
+        "THX",
+        "QSound",
+        "Dolby Atmos"
+      ],
+      "correctAnswer": "QSound",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22439",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which musician produced Madonna's Justify My Love?",
+      "answers": [
+        "Stephen Bray",
+        "Lenny Kravitz",
+        "Prince",
+        "Nile Rodgers"
+      ],
+      "correctAnswer": "Lenny Kravitz",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22440",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Public Enemy track was sampled in Madonna's Justify My Love?",
+      "answers": [
+        "Security of the First World",
+        "Fight the Power",
+        "Bring the Noise",
+        "Don't Believe the Hype"
+      ],
+      "correctAnswer": "Security of the First World",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22441",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Justify My Love music video?",
+      "answers": [
+        "David Fincher",
+        "Mary Lambert",
+        "Herb Ritts",
+        "Jean-Baptiste Mondino"
+      ],
+      "correctAnswer": "Jean-Baptiste Mondino",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22442",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-produced Madonna's Rescue Me with her?",
+      "answers": [
+        "William Orbit",
+        "Patrick Leonard",
+        "Shep Pettibone",
+        "Lenny Kravitz"
+      ],
+      "correctAnswer": "Shep Pettibone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22443",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who mastered the original 1990 edition of Madonna's The Immaculate Collection at Sterling Sound?",
+      "answers": [
+        "Bernie Grundman",
+        "Ted Jensen",
+        "Bob Ludwig",
+        "George Marino"
+      ],
+      "correctAnswer": "Ted Jensen",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22444",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Justify My Love?",
+      "answers": [
+        "2",
+        "1",
+        "4",
+        "6"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22445",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Rescue Me?",
+      "answers": [
+        "1",
+        "5",
+        "9",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22446",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna album was the first issued on her Maverick label?",
+      "answers": [
+        "Like a Prayer",
+        "Ray of Light",
+        "Erotica",
+        "Bedtime Stories"
+      ],
+      "correctAnswer": "Erotica",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Record labels",
+        "Source: https://www.madonna.com/products/erotica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22447",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer joined Madonna and Shep Pettibone in producing the Erotica album?",
+      "answers": [
+        "William Orbit",
+        "Andre Betts",
+        "Patrick Leonard",
+        "Nile Rodgers"
+      ],
+      "correctAnswer": "Andre Betts",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/erotica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22448",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track closes the original unedited 14-track edition of Madonna's Erotica album?",
+      "answers": [
+        "Secret Garden",
+        "Rain",
+        "In This Life",
+        "Words"
+      ],
+      "correctAnswer": "Secret Garden",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://www.madonna.com/products/erotica"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22449",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which single from Madonna's Erotica album reached number seven in the UK in 1993?",
+      "answers": [
+        "Bad Girl",
+        "Rain",
+        "Bye Bye Baby",
+        "Fever"
+      ],
+      "correctAnswer": "Fever",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/erotica"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -3850,12 +4334,27 @@
         "https://moviemusicuk.us/2020/06/11/dick-tracy-danny-elfman/"
       ],
       "notes": "Artist discography, TCM, Academy Awards, Rock Hall catalogue, MusicBrainz, published tour schedule and Grammy retrospective checked. Targeted archive review in 103550-record bank for Breathless, Dick Tracy, Blond Ambition, Hanky Panky, Sooner or Later, Vogue, Truth or Dare, In Bed with Madonna and Keep It Together: existing artist-identification questions on Vogue and I'm Breathless excluded from new wording. Other matches unrelated. Internal normalised wording and four distinct options checked. Full archive exact comparison, cross-staging and final fact-level review remain open."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Blond Ambition personnel, The Immaculate Collection, initial Erotica",
+      "sources": [
+        "https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
+        "https://drownedmadonna.com/tours/blond-ambition-tour",
+        "https://www.madonna.com/products/the-immaculate-collection",
+        "https://drownedmadonna.com/albums/the-immaculate-collection",
+        "https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "https://www.officialcharts.com/chart-news/madonnas-official-biggest-selling-albums__26462/",
+        "https://www.madonna.com/products/erotica"
+      ],
+      "notes": "Source extracts retrieved from artist official discography, Official Charts, Mad-Eyes tour credits, Classic Pop and DrownedMadonna. Archive bank.json (103550 records) searched by Madonna, Blond Ambition, Immaculate Collection, Justify My Love, Rescue Me, Erotica and selected personnel/production terms. Existing artist-identification questions retained; new facts distinct from reviewed matches. Other aliases and full exact and semantic comparisons remain outstanding. Internal normalised prompt uniqueness and answer structure checked."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Revisit remaining Like a Prayer single versions; deepen Blond Ambition tour personnel, setlist and documentary; then The Immaculate Collection and Erotica.",
+    "Continue Erotica album writing, singles, remixes, videos, Maverick and the Girlie Show; revisit earlier outstanding single versions at final review.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
