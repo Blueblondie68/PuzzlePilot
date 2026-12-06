@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 220 supported per cumulative review, 308 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 265 supported per cumulative review, 263 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -4982,7 +4982,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://goldenglobes.com/person/madonna/"
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://goldenglobes.com/film/league-of-their-own-a/"
       ],
       "dailyEligible": true
     },
@@ -5004,7 +5005,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://catalog.afi.com/Catalog/moviedetails/59298"
+        "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
+        "Source: https://catalog.afi.com/Person/184567-Madonna"
       ],
       "dailyEligible": true
     },
@@ -5026,7 +5028,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://catalog.afi.com/Catalog/moviedetails/59298"
+        "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
+        "Source: https://goldenglobes.com/film/league-of-their-own-a/"
       ],
       "dailyEligible": true
     },
@@ -5114,7 +5117,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://www.moma.org/calendar/events/5491"
+        "Source: https://www.moma.org/calendar/events/5491",
+        "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME"
       ],
       "dailyEligible": true
     },
@@ -5136,7 +5140,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://www.moma.org/calendar/events/5491"
+        "Source: https://www.moma.org/calendar/events/5491",
+        "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME"
       ],
       "dailyEligible": true
     },
@@ -5180,7 +5185,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/"
+        "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+        "Source: https://www.madonna.com/products/ill-remember"
       ],
       "dailyEligible": true
     },
@@ -5202,7 +5208,8 @@
         "Madonna",
         "Artist: Madonna",
         "US charts",
-        "Source: https://www.madonna.com/products/ill-remember"
+        "Source: https://www.madonna.com/products/ill-remember",
+        "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/"
       ],
       "dailyEligible": true
     },
@@ -5290,7 +5297,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonna.com/products/bedtime-stories"
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "Source: https://www.thehistorymakers.org/biography/dallas-austin"
       ],
       "dailyEligible": true
     },
@@ -5298,7 +5306,7 @@
       "id": "music_22495",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which Icelandic artist co-wrote Madonna's Bedtime Story?",
+      "question": "Which Icelandic artist shares the songwriting credit for Bedtime Story, recorded by Madonna in 1994?",
       "answers": [
         "Hildur Guðnadóttir",
         "Björk",
@@ -5400,7 +5408,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.madonna.com/products/bedtime-stories"
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "Source: https://www.officialcharts.com/songs/madonna-bedtime-story/"
       ],
       "dailyEligible": true
     },
@@ -5422,7 +5431,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.madonna.com/products/bedtime-stories"
+        "Source: https://www.madonna.com/products/bedtime-stories",
+        "Source: https://www.officialcharts.com/songs/madonna-human-nature/"
       ],
       "dailyEligible": true
     },
@@ -5466,7 +5476,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman"
+        "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
+        "Source: https://www.madonna.com/products/single-take-a-bow"
       ],
       "dailyEligible": true
     },
@@ -5488,7 +5499,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman"
+        "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
+        "Source: https://www.madonna.com/products/single-take-a-bow"
       ],
       "dailyEligible": true
     },
@@ -5532,7 +5544,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.youtube.com/watch?v=XPL_qGqSJxA"
+        "Source: https://www.youtube.com/watch?v=XPL_qGqSJxA",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
       ],
       "dailyEligible": true
     },
@@ -5576,7 +5589,9 @@
         "Madonna",
         "Artist: Madonna",
         "Samples",
-        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
       ],
       "dailyEligible": true
     },
@@ -5598,7 +5613,9 @@
         "Madonna",
         "Artist: Madonna",
         "Samples",
-        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
       ],
       "dailyEligible": true
     },
@@ -5620,7 +5637,9 @@
         "Madonna",
         "Artist: Madonna",
         "Samples",
-        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
       ],
       "dailyEligible": true
     },
@@ -5642,7 +5661,9 @@
         "Madonna",
         "Artist: Madonna",
         "Samples",
-        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
       ],
       "dailyEligible": true
     },
@@ -5664,7 +5685,9 @@
         "Madonna",
         "Artist: Madonna",
         "Samples",
-        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
       ],
       "dailyEligible": true
     },
@@ -5686,7 +5709,9 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
       ],
       "dailyEligible": true
     },
@@ -5708,7 +5733,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968"
+        "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+        "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5"
       ],
       "dailyEligible": true
     },
@@ -5730,7 +5756,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonna.com/products/something-to-remember"
+        "Source: https://www.madonna.com/products/something-to-remember",
+        "Source: https://drownedmadonna.com/albums/something-to-remember"
       ],
       "dailyEligible": true
     },
@@ -5752,7 +5779,8 @@
         "Madonna",
         "Artist: Madonna",
         "Cover versions",
-        "Source: https://www.madonna.com/products/something-to-remember"
+        "Source: https://www.madonna.com/products/something-to-remember",
+        "Source: https://drownedmadonna.com/albums/something-to-remember"
       ],
       "dailyEligible": true
     },
@@ -5774,7 +5802,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://www.madonna.com/products/something-to-remember"
+        "Source: https://www.madonna.com/products/something-to-remember",
+        "Source: https://drownedmadonna.com/albums/something-to-remember"
       ],
       "dailyEligible": true
     },
@@ -5796,7 +5825,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069"
+        "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
+        "Source: https://drownedmadonna.com/albums/something-to-remember"
       ],
       "dailyEligible": true
     },
@@ -5818,7 +5848,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069"
+        "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
+        "Source: https://drownedmadonna.com/albums/something-to-remember"
       ],
       "dailyEligible": true
     },
@@ -5840,7 +5871,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://musicbrainz.org/release/16ab35a8-0d67-4b85-8bea-63ae6fcc51d0"
+        "Source: https://musicbrainz.org/release/16ab35a8-0d67-4b85-8bea-63ae6fcc51d0",
+        "Source: https://drownedmadonna.com/albums/something-to-remember"
       ],
       "dailyEligible": true
     },
@@ -5862,7 +5894,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/charts/singles-chart/19951231/7501/"
+        "Source: https://www.officialcharts.com/charts/singles-chart/19951231/7501/",
+        "Source: https://www.officialcharts.com/songs/madonna-youll-see/"
       ],
       "dailyEligible": true
     },
@@ -5884,7 +5917,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://en.wikipedia.org/wiki/One_More_Chance_(Madonna_song)"
+        "Source: https://en.wikipedia.org/wiki/One_More_Chance_(Madonna_song)",
+        "Source: https://www.officialcharts.com/songs/madonna-one-more-chance/"
       ],
       "dailyEligible": true
     },
@@ -5928,7 +5962,8 @@
         "Madonna",
         "Artist: Madonna",
         "Soundtracks",
-        "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack"
+        "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+        "Source: https://www.andrewlloydwebber.com/news/the-album-that-started-it-all-50-years-of-evita"
       ],
       "dailyEligible": true
     },
@@ -5941,16 +5976,17 @@
         "Best Actress in a Motion Picture – Drama",
         "Best Supporting Actress in a Motion Picture",
         "Best Actress in a Television Series – Musical or Comedy",
-        "Best Actress in a Motion Picture – Musical or Comedy"
+        "Best Performance by an Actress in a Motion Picture – Musical or Comedy"
       ],
-      "correctAnswer": "Best Actress in a Motion Picture – Musical or Comedy",
+      "correctAnswer": "Best Performance by an Actress in a Motion Picture – Musical or Comedy",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://goldenglobes.com/film/evita/"
+        "Source: https://goldenglobes.com/film/evita/",
+        "Source: https://goldenglobes.com/person/madonna/"
       ],
       "dailyEligible": true
     },
@@ -12273,12 +12309,42 @@
         "https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
       ],
       "notes": "Web source results inspected: contemporary LA Times sponsorship report, official artist discography, Official Charts individual single records, specialist liner-note and tour archives, MusicBrainz, Qobuz, Recording Academy and Rhino. Corrected Fever chart peak in prompt to number six, verified by Official Charts despite artist site's number seven claim; replaced release month with documented chart entry date. Clarified Justify My Love production credit and the re-sung Vogue reference; updated Grammy category to official wording. All 45 facts supported after revisions; prior 175 carried forward from previous review record, not rechecked here. All IDs retained and exact in-stage structural validation passed. Full bank semantic and allocation checks remain open."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22480–music_22524 (45 questions)",
+      "sources": [
+        "https://goldenglobes.com/film/league-of-their-own-a/",
+        "https://catalog.afi.com/Person/184567-Madonna",
+        "https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+        "https://catalog.afi.com/Film/59779-DANGEROUS-GAME",
+        "https://www.madonna.com/products/ill-remember",
+        "https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+        "https://www.madonna.com/products/bedtime-stories",
+        "https://www.thehistorymakers.org/biography/dallas-austin",
+        "https://tidal.com/album/379049/credits",
+        "https://www.officialcharts.com/songs/madonna-bedtime-story/",
+        "https://www.officialcharts.com/songs/madonna-human-nature/",
+        "https://musicbrainz.org/release/f40797f7-7715-4fec-af04-bfca59633159",
+        "https://www.madonna.com/products/single-take-a-bow",
+        "https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+        "https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+        "https://drownedmadonna.com/albums/something-to-remember",
+        "https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
+        "https://www.officialcharts.com/songs/madonna-youll-see/",
+        "https://www.officialcharts.com/songs/madonna-one-more-chance/",
+        "https://www.madonna.com/products/evita",
+        "https://www.andrewlloydwebber.com/news/the-album-that-started-it-all-50-years-of-evita",
+        "https://goldenglobes.com/person/madonna/"
+      ],
+      "notes": "Retrieved AFI filmography and film records, Golden Globes award records, official artist discography, Grammy nomination record, MusicBrainz and Tidal credits, HistoryMakers producer biography, director interview search result, official single and video credits, specialist album credits and Qobuz, Official Charts song records and Andrew Lloyd Webber's official Evita retrospective. Revised Björk question to distinguish songwriter from performer and updated Evita Golden Globe answer to official category wording. 45 records reviewed; no answer fact changed. Prior 220 carried forward as recorded, not independently rechecked in this pass. Structural and exact in-stage normalised uniqueness checks passed. Full cross-bank and allocation checks outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: 220/528 supported per cumulative review. Resume music_22480; 308 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: 265/528 supported per cumulative review. Resume music_22525; 263 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
