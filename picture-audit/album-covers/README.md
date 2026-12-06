@@ -188,3 +188,13 @@ Prepared from the artist index, including artists with written audits still pend
 - Billy Joel: the Intuit Dome frame is too distant. Billy Ray Cyrus: the reviewed Navy image had a US public-domain rationale. Both leads remain open pending a suitable verified image.
 
 - Bob Seger and Bon Jovi: the downloaded live frames are too distant to identify the performers reliably. Closer licensed images remain outstanding.
+
+## Elton John and associated musicians
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Elton John | musicpic_00143 | [Asset and credits](../elton-john/attribution.md) |
+| Bernie Taupin | musicpic_00144 | [Asset and credits](../elton-john/attribution.md) |
+| Davey Johnstone | musicpic_00145 | [Asset and credits](../elton-john/attribution.md) |
+| Nigel Olsson | musicpic_00146 | [Asset and credits](../elton-john/attribution.md) |
+| Ray Cooper | musicpic_00147 | [Asset and credits](../elton-john/attribution.md) |

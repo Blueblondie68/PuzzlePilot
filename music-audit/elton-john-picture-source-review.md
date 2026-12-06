@@ -27,3 +27,7 @@ CC BY 2.0: https://creativecommons.org/licenses/by/2.0/ . The Bernie Taupin 2011
 The 1971 Uni publicity photograph is still held, not cleared worldwide. Goodbye Yellow Brick Road cover artwork by Ian Beck is documented on the [official artist site](https://www.eltonjohn.com/stories/goodbye-yellow-brick-road-45), but no reusable artwork licence was found. [Commons album-cover guidance](https://commons.wikimedia.org/wiki/Commons:ALBUM) also distinguishes copyright-protected album artwork from freely licensed photos. No cover cleared for masking and reuse in this pass.
 
 No binary saved, no picture ID assigned, and no picture questions added. Continue with actual JPEG acquisition and verification, higher-resolution band-member photos, picture inventory comparisons and album-cover permissions. No live connection.
+
+## Staged on 6 December 2026
+
+Five playable portrait and performance questions are in [picture staging](../picture-audit/elton-john/), with JPEGs, image credits and identification references. The 1971 archive portrait was selected for Elton. The 2007 Olsson image was cropped to exclude his name on the bass drum. Dee Murray's 171 × 201 crop was too soft for reliable identification. The Uni publicity photograph and album artwork remain held for the rights issues above.
