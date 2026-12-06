@@ -363,3 +363,17 @@ The Chuck Berry publicity photo remains held for UK reuse. The Christopher Cross
 | Coldplay | musicpic_00232 | [Asset and credits](../coldplay/attribution.md) |
 
 The Clan of Xymox festival frame was too dark for identification and the Club Nouveau stage image was too distant. Continue with the remaining Cl- and Co- index entries without staged assets. The staged Coldplay group clue uses a different identification answer and photograph from the Chris Martin solo clue.
+
+## Colin Greenwood through Crystal Gayle
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Colin Greenwood | musicpic_00233 | [Asset and credits](../colin-greenwood/attribution.md) |
+| Corey Hart | musicpic_00234 | [Asset and credits](../corey-hart/attribution.md) |
+| Corey Taylor | musicpic_00235 | [Asset and credits](../corey-taylor/attribution.md) |
+| Corinne Bailey Rae | musicpic_00236 | [Asset and credits](../corinne-bailey-rae/attribution.md) |
+| Courtney Love | musicpic_00237 | [Asset and credits](../courtney-love/attribution.md) |
+| Craig David | musicpic_00238 | [Asset and credits](../craig-david/attribution.md) |
+| Crystal Gayle | musicpic_00239 | [Asset and credits](../crystal-gayle/attribution.md) |
+
+The Counting Crows and Courteeners frames were too distant for reliable identification. The Connie Francis publicity photograph lacks a verified UK reuse basis. The Courtney Barnett, Courtney Pine, Colin Blunstone and Crystal Waters leads failed to download. The Creed reunion photograph remains a lead pending confirmation that the uploading management account could license the photographer's work. Resume with Crystal Waters and the remaining late-C entries.
