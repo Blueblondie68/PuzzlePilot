@@ -1,0 +1,568 @@
+{
+  "artist": "Seal",
+  "proposedPack": 844,
+  "status": "Initial written research; provisional IDs and pack allocation; not connected. Comprehensive factual, semantic and allocation review pending.",
+  "originalPacks": [
+    25,
+    29,
+    80,
+    833,
+    855
+  ],
+  "originalIndexedCount": 3,
+  "originalSearchNote": "Latest available ZIP: 103550 records at 164f161; current master 190b663 adds 1205. ZIP direct question/answer search found five relevant existing records, three indexed plus Buggles and Queen associations. Pack 844 absent on direct checks of master and six other branches; full staging reservation review pending.",
+  "proposedIds": {
+    "first": "music_22788",
+    "last": "music_22811",
+    "status": "Provisional following Madonna music_22787; cross-branch allocation and exact/semantic comparison outstanding"
+  },
+  "questions": [
+    {
+      "id": "music_22788",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "In which city was Seal born?",
+      "answers": [
+        "London",
+        "Birmingham",
+        "Bristol",
+        "Manchester"
+      ],
+      "correctAnswer": "London",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Biography",
+        "Source: https://www.rhino.com/aod/seal-1991-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22789",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which electronic musician released the original 1990 hit Killer featuring Seal's vocals?",
+      "answers": [
+        "William Orbit",
+        "Guru Josh",
+        "Paul Oakenfold",
+        "Adamski"
+      ],
+      "correctAnswer": "Adamski",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Collaborations",
+        "Source: https://www.rhino.com/article/may-1991-seal-debuts-at-1-on-the-uk-charts-with-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22790",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which record label signed Seal after the success of Killer?",
+      "answers": [
+        "Mute",
+        "Creation",
+        "ZTT",
+        "Factory"
+      ],
+      "correctAnswer": "ZTT",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Record labels",
+        "Source: https://www.rhino.com/article/may-1991-seal-debuts-at-1-on-the-uk-charts-with-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22791",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who produced Seal's 1991 debut studio album?",
+      "answers": [
+        "Nile Rodgers",
+        "Trevor Horn",
+        "Stephen Lipson",
+        "David Foster"
+      ],
+      "correctAnswer": "Trevor Horn",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22792",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Seal's Crazy?",
+      "answers": [
+        "2",
+        "1",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22793",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the US Billboard Hot 100 peak of Seal's Crazy?",
+      "answers": [
+        "2",
+        "12",
+        "15",
+        "7"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "US charts",
+        "Source: https://www.allmusic.com/artist/seal-mn0000576718"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22794",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What position did Seal's debut album reach on its first week in the UK Albums Chart?",
+      "answers": [
+        "3",
+        "5",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22795",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which track opens Seal's 1991 debut album?",
+      "answers": [
+        "Killer",
+        "The Beginning",
+        "Crazy",
+        "Deep Water"
+      ],
+      "correctAnswer": "The Beginning",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22796",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which track closes the original nine-track edition of Seal's debut album?",
+      "answers": [
+        "Violet",
+        "Show Me",
+        "Wild",
+        "Whirlpool"
+      ],
+      "correctAnswer": "Violet",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22797",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song was the second single from Seal's debut album?",
+      "answers": [
+        "The Beginning",
+        "Killer",
+        "Violet",
+        "Future Love Paradise"
+      ],
+      "correctAnswer": "Future Love Paradise",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Singles",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22798",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Seal's Future Love EP in 1991?",
+      "answers": [
+        "24",
+        "39",
+        "12",
+        "8"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22799",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Seal's own 1991 Killer EP?",
+      "answers": [
+        "24",
+        "8",
+        "1",
+        "12"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22800",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who created the remix and dub of Killer included on the deluxe edition of Seal's debut album?",
+      "answers": [
+        "William Orbit",
+        "Adamski",
+        "David Morales",
+        "Steve Hurley"
+      ],
+      "correctAnswer": "William Orbit",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Remixes",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22801",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Seal single received a Giro E Giro Mix?",
+      "answers": [
+        "Violet",
+        "Future Love Paradise",
+        "Crazy",
+        "The Beginning"
+      ],
+      "correctAnswer": "The Beginning",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Remixes",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22802",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "At which Dublin venue was the 1991 concert included in Seal's debut-album deluxe edition recorded?",
+      "answers": [
+        "Vicar Street",
+        "National Concert Hall",
+        "The Point Theatre",
+        "Olympia Theatre"
+      ],
+      "correctAnswer": "The Point Theatre",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Tours",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22803",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song did Seal cover at the Dublin concert on 16 December 1991, as heard on the debut-album deluxe edition?",
+      "answers": [
+        "All Along the Watchtower",
+        "Hey Joe",
+        "Purple Haze",
+        "Little Wing"
+      ],
+      "correctAnswer": "Hey Joe",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Live recordings",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22804",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which track not on the original debut album was performed at Seal's 1991 Dublin concert and included on the deluxe edition as a B-side rarity?",
+      "answers": [
+        "A Minor Groove",
+        "Sparkle",
+        "Deep Water",
+        "Whirlpool"
+      ],
+      "correctAnswer": "A Minor Groove",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "B-sides and rarities",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22805",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who presented Seal with the British Album award at the 1992 BRIT Awards?",
+      "answers": [
+        "Annie Lennox",
+        "Kate Bush",
+        "Dusty Springfield",
+        "Cilla Black"
+      ],
+      "correctAnswer": "Cilla Black",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.youtube.com/watch?v=bS8m1x-Dtrc"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22806",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who presented Seal with the British Male award at the 1992 BRIT Awards?",
+      "answers": [
+        "Peter Gabriel",
+        "Tony Banks",
+        "Mike Rutherford",
+        "Phil Collins"
+      ],
+      "correctAnswer": "Mike Rutherford",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.youtube.com/watch?v=TMKFxvg2FHw"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22807",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which of Seal's music videos won the British Video award at the 1992 BRIT Awards?",
+      "answers": [
+        "Future Love Paradise",
+        "Killer",
+        "Crazy",
+        "Violet"
+      ],
+      "correctAnswer": "Killer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.imdb.com/event/ev0000122/1992/1/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22808",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Seal's Prayer for the Dying in 1994?",
+      "answers": [
+        "14",
+        "4",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "14",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22809",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of the combined release Kiss from a Rose/I'm Alive?",
+      "answers": [
+        "1",
+        "7",
+        "14",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22810",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "In which year did Kiss from a Rose win the Grammy for Record of the Year?",
+      "answers": [
+        "1995",
+        "1997",
+        "1996",
+        "1994"
+      ],
+      "correctAnswer": "1996",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.grammy.com/awards/38th-annual-grammy-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22811",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which 1995 film featured Seal's Kiss from a Rose on its soundtrack?",
+      "answers": [
+        "The Mask",
+        "Batman Forever",
+        "Batman Returns",
+        "Batman & Robin"
+      ],
+      "correctAnswer": "Batman Forever",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Film soundtracks",
+        "Source: https://www.youtube.com/watch?v=hDd2G_V1rzc"
+      ],
+      "dailyEligible": true
+    }
+  ],
+  "verification": [
+    {
+      "date": "2026-12-06",
+      "scope": "Initial career, debut album and selected 1994–96 chart and award questions",
+      "sources": [
+        "https://www.officialcharts.com/artist/26652/seal/",
+        "https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
+        "https://www.rhino.com/article/may-1991-seal-debuts-at-1-on-the-uk-charts-with-seal",
+        "https://www.allmusic.com/artist/seal-mn0000576718",
+        "https://www.grammy.com/awards/38th-annual-grammy-awards/"
+      ],
+      "notes": "Facts drafted using label, chart and Grammy sources and original BRIT Awards videos. Existing five archive associations not repeated intentionally. Full final duplicate checks not yet run."
+    }
+  ],
+  "outstanding": [
+    "Comprehensive album, singles, B-sides, collaborations, tours, awards, television and film research through current releases",
+    "Full cross-bank ID and semantic review, including latest master delta and other staging",
+    "Pictures separately"
+  ]
+}
