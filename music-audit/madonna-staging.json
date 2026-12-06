@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review complete per cumulative recorded review: 528/528 retained. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review recorded as complete (528/528). Partial allocation checks passed against 6 December master ZIP and first 16 artist staging files; full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -12733,6 +12733,14 @@
         "https://www.grammy.com/artists/madonna/5068/"
       ],
       "notes": "Checked UK CD catalogue track listings, official artist release and remaster pages, Hall of Fame and contemporary CBS/AP coverage, concert setlists and Live 8 contemporary report, children's book announcements, Recording Academy winner and 2027 nominee records, Official Charts, album and remix track listings and 2022 release reporting. Corrected 070 Shake release date to 31 March 2022 using Apple Music and MusicBrainz (later official press release describes April); clarified Sickick question to avoid implying no earlier remix existed. All 50 answers and IDs retained; earlier 478 carried forward as recorded, not independently rechecked in this batch. All 528 IDs and normalised prompts unique and four-answer structures valid. Full cross-bank semantic comparison and allocation checks remain outstanding; no live connection."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Partial cross-bank and allocation review — 6 December ZIP and first 16 artist staging files",
+      "sources": [
+        "https://github.com/Blueblondie68/PuzzlePilot/commit/164f161e77d8f83d0b44f8778a10e1374d9f8fa7"
+      ],
+      "notes": "Recovered PuzzlePilot-master (4).zip from user file library. ZIP comment identifies master 164f161e77d8f83d0b44f8778a10e1374d9f8fa7; GitHub comparison confirmed master identical at check time. Loaded all 1,058 quiz_pack JS arrays (103,550 question records, no load failures). Pack 842 absent from snapshot; none of proposed IDs music_22260–music_22787 present. Extracted 111 records containing Madonna in question/answer/options/tags; broader semantic review against archive not completed. Compared 528 staging prompts and IDs with 2,456 records in 16 artist staging files: 10000-maniacs, 10cc, 112, 2-unlimited, 2pac, 3-doors-down, 4-non-blondes, 5-seconds-of-summer, 50-cent, 911, a-ha, a1, a7s, ace, alison-moyet, all-saints. No exact normalised prompt or assigned ID conflicts or proposed Pack 842 reservations found in those files. Same-answer token-overlap candidates concerned different artists, recordings or charts, not equivalent facts. Some legacy staging records have unassigned IDs; check reservations as well. Remaining artist staging files, other branches, full archive wording/semantic comparison and internal semantic review still outstanding. No questions changed."
     }
   ],
   "outstanding": [
