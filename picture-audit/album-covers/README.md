@@ -347,3 +347,19 @@ The Chicago stage backdrop contains the name, and the China Crisis frame has fla
 | Chumbawamba | musicpic_00223 | [Asset and credits](../chumbawamba/attribution.md) |
 
 The Chuck Berry publicity photo remains held for UK reuse. The Christopher Cross file needs corroboration that the person visible is Cross, and the CHVRCHES concert frame is too dark for reliable group identification. Continue with the next unreviewed entries, including Ciara, with earlier unresolved C subjects still open. Cilla Black already has a staged artist picture.
+
+## Ciara through Coldplay
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Ciara | musicpic_00224 | [Asset and credits](../ciara/attribution.md) |
+| Tom Keifer | musicpic_00225 | [Asset and credits](../cinderella/attribution.md) |
+| Circa Waves | musicpic_00226 | [Asset and credits](../circa-waves/attribution.md) |
+| Clairo | musicpic_00227 | [Asset and credits](../clairo/attribution.md) |
+| Clannad | musicpic_00228 | [Asset and credits](../clannad/attribution.md) |
+| Clarence Clemons | musicpic_00229 | [Asset and credits](../clarence-clemons/attribution.md) |
+| Clark Terry | musicpic_00230 | [Asset and credits](../clark-terry/attribution.md) |
+| Cliff Richard | musicpic_00231 | [Asset and credits](../cliff-richard/attribution.md) |
+| Coldplay | musicpic_00232 | [Asset and credits](../coldplay/attribution.md) |
+
+The Clan of Xymox festival frame was too dark for identification and the Club Nouveau stage image was too distant. Continue with the remaining Cl- and Co- index entries without staged assets. The staged Coldplay group clue uses a different identification answer and photograph from the Chris Martin solo clue.
