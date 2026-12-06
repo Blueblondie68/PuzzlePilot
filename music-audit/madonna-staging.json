@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: early releases, album credits, film and Virgin Tour expanded. Provisional pack and IDs; full cross-staging and semantic audit outstanding. No live connection.",
+  "status": "Written staging: early UK 12-inch singles and initial True Blue expansion. Provisional pack and IDs; full cross-bank and staging semantic checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22313",
+    "last": "music_22337",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -1216,6 +1216,534 @@
         "Source: https://en.wikipedia.org/wiki/The_Virgin_Tour"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22314",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two tracks appear on the reverse of the original UK 12-inch single Into the Groove?",
+      "answers": [
+        "Everybody and Shoo-Bee-Doo",
+        "Holiday and Stay",
+        "Burning Up and Pretender",
+        "Lucky Star and I Know It"
+      ],
+      "correctAnswer": "Everybody and Shoo-Bee-Doo",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22315",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song backs Madonna's UK 1985 Holiday 12-inch reissue?",
+      "answers": [
+        "Physical Attraction",
+        "I Know It",
+        "Stay",
+        "Think of Me"
+      ],
+      "correctAnswer": "Think of Me",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22316",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song appears on the B-side of the UK 12-inch Angel (W 8881 T)?",
+      "answers": [
+        "Everybody",
+        "Lucky Star",
+        "Burning Up",
+        "Borderline"
+      ],
+      "correctAnswer": "Burning Up",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22317",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What name was given to the extended A-side mix on the UK Dress You Up 12-inch single?",
+      "answers": [
+        "The Holiday Mix",
+        "The Formal Mix",
+        "The Colour Mix",
+        "The Club Mix"
+      ],
+      "correctAnswer": "The Formal Mix",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22318",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which album track accompanies the instrumental mix on the UK Dress You Up 12-inch release?",
+      "answers": [
+        "I Know It",
+        "Stay",
+        "Pretender",
+        "Think of Me"
+      ],
+      "correctAnswer": "I Know It",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22319",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which band contributed Nature of the Beach to the UK 12-inch release of Gambler?",
+      "answers": [
+        "Survivor",
+        "Night Ranger",
+        "Europe",
+        "Black 'N Blue"
+      ],
+      "correctAnswer": "Black 'N Blue",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22320",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which record label issued Gambler in the UK?",
+      "answers": [
+        "Island",
+        "Chrysalis",
+        "Geffen",
+        "Sire"
+      ],
+      "correctAnswer": "Geffen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Record labels",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22321",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the first single released from Madonna's third studio album?",
+      "answers": [
+        "La Isla Bonita",
+        "Live to Tell",
+        "Papa Don't Preach",
+        "Open Your Heart"
+      ],
+      "correctAnswer": "Live to Tell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Singles",
+        "Source: https://www.madonna.com/products/true-blue"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22322",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-wrote Live to Tell with Madonna?",
+      "answers": [
+        "Patrick Leonard",
+        "Stephen Bray",
+        "Brian Elliot",
+        "Bruce Gaitsch"
+      ],
+      "correctAnswer": "Patrick Leonard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22323",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played drums on Madonna's recording of Live to Tell?",
+      "answers": [
+        "Tony Thompson",
+        "Omar Hakim",
+        "Steve Ferrone",
+        "Jonathan Moffett"
+      ],
+      "correctAnswer": "Jonathan Moffett",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22324",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which guitarist played on Madonna's Live to Tell?",
+      "answers": [
+        "David Gilmour",
+        "Andy Summers",
+        "Bruce Gaitsch",
+        "Nile Rodgers"
+      ],
+      "correctAnswer": "Bruce Gaitsch",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22325",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who mixed the recording of Live to Tell?",
+      "answers": [
+        "Trevor Horn",
+        "Michael Verdick",
+        "Jason Corsaro",
+        "Bob Clearmountain"
+      ],
+      "correctAnswer": "Michael Verdick",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22326",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which True Blue track was co-written and co-produced by Madonna, Patrick Leonard and Stephen Bray?",
+      "answers": [
+        "Where's the Party",
+        "Jimmy Jimmy",
+        "White Heat",
+        "La Isla Bonita"
+      ],
+      "correctAnswer": "Where's the Party",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22327",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track closes the original True Blue album?",
+      "answers": [
+        "La Isla Bonita",
+        "Jimmy Jimmy",
+        "White Heat",
+        "Love Makes the World Go Round"
+      ],
+      "correctAnswer": "Love Makes the World Go Round",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22328",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was Madonna's US Billboard Hot 100 peak with the single True Blue?",
+      "answers": [
+        "5",
+        "8",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/true-blue"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22329",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Live to Tell in 1986?",
+      "answers": [
+        "6",
+        "2",
+        "1",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22330",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Open Your Heart?",
+      "answers": [
+        "4",
+        "1",
+        "2",
+        "8"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22331",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track accompanies Papa Don't Preach on the original UK 12-inch single apart from its album and extended versions?",
+      "answers": [
+        "White Heat",
+        "Stay",
+        "Everybody",
+        "Ain't No Big Deal"
+      ],
+      "correctAnswer": "Ain't No Big Deal",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22332",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which earlier hit was included in its full-length version on the UK True Blue 12-inch single?",
+      "answers": [
+        "Borderline",
+        "Angel",
+        "Holiday",
+        "Lucky Star"
+      ],
+      "correctAnswer": "Holiday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22333",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which earlier Madonna single appears in its full-length version on the UK Open Your Heart 12-inch single?",
+      "answers": [
+        "Angel",
+        "Lucky Star",
+        "Holiday",
+        "Borderline"
+      ],
+      "correctAnswer": "Lucky Star",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/12single/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22334",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Open Your Heart music video?",
+      "answers": [
+        "Jean-Baptiste Mondino",
+        "James Foley",
+        "Mary Lambert",
+        "Herb Ritts"
+      ],
+      "correctAnswer": "Jean-Baptiste Mondino",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=snsTmi9N9Gs"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22335",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who remixed True Blue for the version known as The Color Mix?",
+      "answers": [
+        "John 'Jellybean' Benitez",
+        "Mark Kamins",
+        "William Orbit",
+        "Shep Pettibone"
+      ],
+      "correctAnswer": "Shep Pettibone",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22336",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who remixed La Isla Bonita for the extended remix on the 2001 True Blue reissue?",
+      "answers": [
+        "Mark Kamins",
+        "William Orbit",
+        "Chris Lord-Alge",
+        "Shep Pettibone"
+      ],
+      "correctAnswer": "Chris Lord-Alge",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22337",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of La Isla Bonita?",
+      "answers": [
+        "7",
+        "4",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/true-blue"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -1269,12 +1797,24 @@
         "https://www.madonna.com/products/borderline"
       ],
       "notes": "Official discography, original liner note transcription, MusicBrainz, AFI/BFI and concert reporting consulted. Targeted archive review of question/answer mentions of early era titles and personnel across the 103550-question 6 Dec ZIP; no matching facts identified for this batch. In-stage normalised question and ID uniqueness and answer structure checked. Full exact archive batch comparison and broader semantic/staging review outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "UK 12-inch releases and True Blue initial expansion",
+      "sources": [
+        "https://www.45cat.com/12single/artist/madonna/uk",
+        "https://www.madonna.com/products/true-blue",
+        "https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+        "https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "https://www.youtube.com/watch?v=snsTmi9N9Gs"
+      ],
+      "notes": "24 questions checked against UK catalogue listings, artist discography, MusicBrainz release credits, official charts and official music video. Loaded 1058 archive arrays containing 103550 records and manually reviewed targeted hits for True Blue and related title terms; broader semantic and exact all-bank comparison still pending. Internal structure and normalised wording checked."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Further early singles B-sides, regional releases, remixes and tour personnel; continue into True Blue.",
+    "Complete True Blue album, singles, artwork, awards and 1986–87 period; then Who's That Girl and 1987 tour.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
