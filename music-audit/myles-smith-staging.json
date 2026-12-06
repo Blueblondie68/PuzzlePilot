@@ -1,7 +1,7 @@
 {
   "artist": "Myles Smith",
   "proposedPack": 846,
-  "status": "51 staged candidates; five remaining source checks completed; previous 46 logged; full cross-bank and allocation checks outstanding; not connected.",
+  "status": "51 staged candidates; ZIP and changed master pack literal ID/artist checks completed; cross-branch allocation, full semantic and final factual checks remain; not connected.",
   "originalPacks": [
     133
   ],
@@ -572,7 +572,7 @@
       "id": "music_22933",
       "category": "Music",
       "topic": "Myles Smith",
-      "question": "Which track opens My Mess, My Heart, My Life. on the official standard CD edition?",
+      "question": "Which track closes My Mess, My Heart, My Life. on the standard CD edition?",
       "answers": [
         "Gold",
         "Lifetime",
@@ -587,7 +587,8 @@
         "Artist: Myles Smith",
         "Albums",
         "Source: https://shop.mylessmith.co.uk/",
-        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/"
+        "Source: https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/",
+        "Source: https://shop.mylessmith.co.uk/products/my-mess-my-heart-my-life-cd"
       ],
       "dailyEligible": true
     },
@@ -1277,6 +1278,17 @@
         "https://time.com/collections/100-most-influential-people-2025/7273746/myles-smith/"
       ],
       "notes": "University and sociology confirmed by GQ and Guardian interviews; Official Charts specifies Sociology and Social Policy, so wording now says formed part of degree. 2025 song nomination confirmed by Guardian and BRITs, 2024 Glastonbury debut by RCA, TIME100 by TIME itself. Previous 46 checks logged separately. Cross-bank checks outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Master delta and album track-order correction",
+      "notes": "Seven changed question pack files since ZIP base 164f161 checked for proposed IDs and Myles Smith references. ZIP inspection found only pack 133 mentions and no proposed ID literals. Official CD and vinyl track lists agree: My Mess opens; Gold closes. Corrected music_22933 back to closing track. Full staging allocation and semantic checks remain outstanding.",
+      "sources": [
+        "https://shop.mylessmith.co.uk/products/my-mess-my-heart-my-life-cd",
+        "https://shop.mylessmith.co.uk/products/my-mess-my-heart-my-life-vinyl"
+      ],
+      "deltaIdConflicts": [],
+      "deltaArtistReferences": []
     }
   ],
   "outstanding": [
