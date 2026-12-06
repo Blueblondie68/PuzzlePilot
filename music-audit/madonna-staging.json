@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 426 supported per cumulative recorded review, 102 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 451 supported per cumulative recorded review, 77 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -9666,7 +9666,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release"
+        "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release",
+        "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/"
       ],
       "dailyEligible": true
     },
@@ -9688,7 +9689,8 @@
         "Madonna",
         "Artist: Madonna",
         "Film",
-        "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release"
+        "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release",
+        "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/"
       ],
       "dailyEligible": true
     },
@@ -9710,7 +9712,9 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://goldenglobes.com/photo-gallery/press-room-2012/"
+        "Source: https://goldenglobes.com/photo-gallery/press-room-2012/",
+        "Source: https://goldenglobes.com/person/madonna/",
+        "Source: https://www.goldenglobes.com/nominations/2012"
       ],
       "dailyEligible": true
     },
@@ -9732,7 +9736,8 @@
         "Madonna",
         "Artist: Madonna",
         "Live performances",
-        "Source: https://www.nfl.com/news/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb"
+        "Source: https://www.nfl.com/news/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb",
+        "Source: https://www.nfl.com/_amp/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb"
       ],
       "dailyEligible": true
     },
@@ -9754,7 +9759,8 @@
         "Madonna",
         "Artist: Madonna",
         "Live performances",
-        "Source: https://www.nfl.com/photos/the-best-of-super-bowl-halftime-performances-09000d5d82bb12f0"
+        "Source: https://www.nfl.com/photos/the-best-of-super-bowl-halftime-performances-09000d5d82bb12f0",
+        "Source: https://www.nfl.com/photos/super-bowl-xlvi-halftime-09000d5d826a4aaf"
       ],
       "dailyEligible": true
     },
@@ -9762,7 +9768,7 @@
       "id": "music_22691",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which producer shares credits with Madonna on Dark Ballet from Madame X?",
+      "question": "Which of these producers shares production credits with Madonna on Dark Ballet from Madame X?",
       "answers": [
         "Patrick Leonard",
         "Mirwais Ahmadzaï",
@@ -9776,7 +9782,9 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonna.com/products/madame-x"
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.qobuz.com/us-en/album/madame-x-madonna/icghmu6nhwqg8",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
       ],
       "dailyEligible": true
     },
@@ -9798,7 +9806,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonna.com/products/madame-x"
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.rte.ie/entertainment/2019/0417/1043255-madonna-announces-full-details-of-new-album-madame-x/"
       ],
       "dailyEligible": true
     },
@@ -9820,7 +9829,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonna.com/products/madame-x"
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
       ],
       "dailyEligible": true
     },
@@ -9842,7 +9852,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonna.com/products/madame-x"
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
       ],
       "dailyEligible": true
     },
@@ -9864,7 +9875,8 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.madonna.com/products/madame-x"
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
       ],
       "dailyEligible": true
     },
@@ -9886,7 +9898,8 @@
         "Madonna",
         "Artist: Madonna",
         "Regional releases",
-        "Source: https://www.madonna.com/products/madame-x"
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th"
       ],
       "dailyEligible": true
     },
@@ -9894,7 +9907,7 @@
       "id": "music_22697",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which producer is credited as executive producer throughout the Madame X album?",
+      "question": "Who is credited as executive producer of Madonna's Madame X album?",
       "answers": [
         "Stuart Price",
         "Dallas Austin",
@@ -9908,7 +9921,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonna.com/products/madame-x"
+        "Source: https://www.madonna.com/products/madame-x",
+        "Source: https://musicbrainz.org/release/ad38308b-d582-4c95-a4a8-e9ea7f41c4d3"
       ],
       "dailyEligible": true
     },
@@ -9930,7 +9944,8 @@
         "Madonna",
         "Artist: Madonna",
         "Concert films",
-        "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today"
+        "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today",
+        "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x"
       ],
       "dailyEligible": true
     },
@@ -9952,7 +9967,8 @@
         "Madonna",
         "Artist: Madonna",
         "Concert films",
-        "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today"
+        "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today",
+        "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x"
       ],
       "dailyEligible": true
     },
@@ -9974,7 +9990,8 @@
         "Madonna",
         "Artist: Madonna",
         "Compilations",
-        "Source: https://www.madonna.com/products/finally-enough-love-50-number-ones"
+        "Source: https://www.madonna.com/products/finally-enough-love-50-number-ones",
+        "Source: https://www.madonna.com/blogs/news/madonna-achieves-50th-no-1-on-dance-club-songs-chart"
       ],
       "dailyEligible": true
     },
@@ -9996,7 +10013,8 @@
         "Madonna",
         "Artist: Madonna",
         "Reissues",
-        "Source: https://www.madonna.com/blogs/news/finally-enough-love-the-rainbow-edition"
+        "Source: https://www.madonna.com/blogs/news/finally-enough-love-the-rainbow-edition",
+        "Source: https://www.rhino.com/article/madonna-details-finally-enough-love-50-number-ones-on-rainbow-vinyl"
       ],
       "dailyEligible": true
     },
@@ -10018,7 +10036,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro"
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
+        "Source: https://www.rollingstone.co.uk/music/madonna-shares-rescheduled-dates-for-celebration-tour-32001/"
       ],
       "dailyEligible": true
     },
@@ -10040,7 +10059,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro"
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
+        "Source: https://www.itv.com/news/2024-05-05/madonna-puts-on-free-concert-for-16-million-fans-in-rio-de-janeiro"
       ],
       "dailyEligible": true
     },
@@ -10062,7 +10082,8 @@
         "Madonna",
         "Artist: Madonna",
         "Remix albums",
-        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica"
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+        "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
       ],
       "dailyEligible": true
     },
@@ -10084,7 +10105,8 @@
         "Madonna",
         "Artist: Madonna",
         "Rarities",
-        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica"
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+        "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
       ],
       "dailyEligible": true
     },
@@ -10106,7 +10128,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica"
+        "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+        "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
       ],
       "dailyEligible": true
     },
@@ -10128,7 +10151,9 @@
         "Madonna",
         "Artist: Madonna",
         "Record labels",
-        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19"
       ],
       "dailyEligible": true
     },
@@ -10150,7 +10175,9 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://www.officialcharts.com/chart-news/madonna-confessions-2-album-when-release-date-tracklist-tour/"
+        "Source: https://www.officialcharts.com/chart-news/madonna-confessions-2-album-when-release-date-tracklist-tour/",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
       ],
       "dailyEligible": true
     },
@@ -10172,7 +10199,9 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19"
       ],
       "dailyEligible": true
     },
@@ -10194,7 +10223,9 @@
         "Madonna",
         "Artist: Madonna",
         "Collaborations",
-        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/"
+        "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "Source: https://www.madonna.com/products/confessions-ii",
+        "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19"
       ],
       "dailyEligible": true
     },
@@ -12580,12 +12611,40 @@
         "https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today"
       ],
       "notes": "Confirmed Celebration original two-CD track listing, featured artist and title-track writing credits; MDNA label, writing/production credits, standard closing track and bonus guest; MDNA tour show director and visuals; Rebel Heart production and featured artist credits, deluxe track listing, tour opening/closing cities and concert film broadcast and DVD release. Removed unnecessary nationality qualifier from Mika question. All 22 answers and IDs retained; prior 404 carried forward as recorded, not independently rechecked. Internal ID, exact normalised question and answer structure checks performed; full archive semantic and allocation checks outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22686–music_22710 (25 records)",
+      "sources": [
+        "https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/",
+        "https://goldenglobes.com/person/madonna/",
+        "https://www.goldenglobes.com/nominations/2012",
+        "https://www.nfl.com/_amp/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb",
+        "https://www.nfl.com/photos/super-bowl-xlvi-halftime-09000d5d826a4aaf",
+        "https://www.qobuz.com/us-en/album/madame-x-madonna/icghmu6nhwqg8",
+        "https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+        "https://www.rte.ie/entertainment/2019/0417/1043255-madonna-announces-full-details-of-new-album-madame-x/",
+        "https://musicbrainz.org/release/ad38308b-d582-4c95-a4a8-e9ea7f41c4d3",
+        "https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x",
+        "https://www.madonna.com/blogs/news/madonna-achieves-50th-no-1-on-dance-club-songs-chart",
+        "https://www.rhino.com/article/madonna-details-finally-enough-love-50-number-ones-on-rainbow-vinyl",
+        "https://www.rollingstone.co.uk/music/madonna-shares-rescheduled-dates-for-celebration-tour-32001/",
+        "https://www.itv.com/news/2024-05-05/madonna-puts-on-free-concert-for-16-million-fans-in-rio-de-janeiro",
+        "https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+        "https://www.madonna.com/products/confessions-ii",
+        "https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+        "https://www.officialcharts.com/albums/madonna-confessions-ii/",
+        "https://www.madonna.com/products/madame-x",
+        "https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
+        "https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica"
+      ],
+      "notes": "Reviewed film distributor cast synopsis, Golden Globes archive, NFL contemporary account and photographs, official Madame X credits and release announcement, Qobuz and MusicBrainz credits, Paramount press release, official chart milestone announcement and Rhino vinyl announcement, official tour announcement and actual finale reporting, Veronica Electronica track listing, official Confessions II credits and Official Charts release record. Clarified Dark Ballet question to limit choices (retail metadata also credits Mike Dean) and removed the overbroad throughout wording from executive producer question. All 25 underlying answers supported and retained. Earlier 426 carried forward as recorded, not independently rechecked. Internal ID, answer structure and normalised question uniqueness passed; full semantic and allocation checks outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: 426/528 supported per cumulative recorded review. Resume music_22686; 102 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: 451/528 supported per cumulative recorded review. Resume music_22711; 77 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
