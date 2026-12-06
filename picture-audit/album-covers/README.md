@@ -224,3 +224,7 @@ Prepared from the artist index, including artists with written audits still pend
 - The 10cc TopPop still has CC BY-SA 3.0 Netherlands terms, but Pack 869 already asks players to identify 10cc from a photograph of a founding member. No additional group identification question was staged. The separate US publicity image remains held.
 - 38 Special now has a Don Barnes picture. A clear group frame with a reusable licence remains open.
 - Resume outstanding named leads with 112 and the Queen early bassists, followed by portrait leads already listed above. Continue the alphabetical artist index from the Brand and Br- entries still without a clear licensed photo.
+
+## 112 group photograph recheck
+
+The [2005 VIBE Musicfest photographs](https://www.gettyimages.co.uk/detail/news-photo/slim-michael-marcel-keith-daron-jones-and-q-parker-perform-news-photo/2155226120) identify the original quartet, also documented by the [Recording Academy](https://www.grammy.com/news/rb-royalty-112-talk-diddy-biggie-whitney-brand-new-album/). The Getty photographs and the promotional group photograph reproduced in [Hits](https://www.worldradiohistory.com/Archive-All-Music/Hits/00s/2001/Hits-2001-03-09.pdf#page=114) lack a verified reuse grant for this quiz. Hold both and resume only with a clear licence from a photographer, rights holder or verified archive.
