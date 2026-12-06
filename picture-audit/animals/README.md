@@ -5,6 +5,8 @@
 | Subject | Question ID | Attribution |
 | --- | --- | --- |
 | Highland cattle | animalpic_00001 | [Asset and credits](domestic/attribution.md) |
+| Hebridean sheep | animalpic_00014 | [Asset and credits](domestic/attribution.md) |
+| Belted Galloway | animalpic_00015 | [Asset and credits](domestic/attribution.md) |
 
 ## Mammals
 
@@ -21,6 +23,7 @@
 | Subject | Question ID | Attribution |
 | --- | --- | --- |
 | Komodo dragon | animalpic_00007 | [Asset and credits](reptiles/attribution.md) |
+| Adder | animalpic_00016 | [Asset and credits](reptiles/attribution.md) |
 
 ## Amphibians
 
@@ -46,3 +49,5 @@
 ## Open source leads
 
 The checked marine iguana, leafy seadragon and clownfish JPEGs were unavailable. The red fox source includes a separate commercial-contact notice and is held pending a clearer alternative. Resolve the image source before drafting from these leads.
+
+Dalmatian and Border Collie were excluded because Pack 441 already tests both breeds through photographs.

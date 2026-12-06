@@ -24,5 +24,53 @@ module.exports = [
       "file": "pp_a686b0ccd64f.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00014",
+    "category": "Science & Nature",
+    "topic": "Hebridean sheep",
+    "question": "Which Scottish sheep breed is represented by these two dark-fleeced animals with four horns each?",
+    "answers": [
+      "Soay sheep",
+      "Hebridean sheep",
+      "Black Welsh Mountain sheep",
+      "Manx Loaghtan"
+    ],
+    "correctAnswer": "Hebridean sheep",
+    "difficulty": "Hard",
+    "tags": [
+      "Hebridean sheep",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_fdc96bc4deff.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00015",
+    "category": "Science & Nature",
+    "topic": "Belted Galloway",
+    "question": "Which cattle breed is pictured grazing in the Yorkshire Dales with a wide white band around the middle of a black body?",
+    "answers": [
+      "British White",
+      "Aberdeen Angus",
+      "Belted Galloway",
+      "Hereford"
+    ],
+    "correctAnswer": "Belted Galloway",
+    "difficulty": "Medium",
+    "tags": [
+      "Belted Galloway",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ad55268baec3.jpg"
+    },
+    "dailyEligible": true
   }
 ];
