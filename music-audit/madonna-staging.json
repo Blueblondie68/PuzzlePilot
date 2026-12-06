@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: Evita chart, cast, recording and anniversary release expansion. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: Ray of Light album, title track, Frozen, credits and awards. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22540",
+    "last": "music_22560",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -6210,6 +6210,446 @@
         "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22541",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which film soundtrack kept Madonna's Ray of Light album off the top of the US Billboard 200 on its debut?",
+      "answers": [
+        "Titanic",
+        "The Bodyguard",
+        "Armageddon",
+        "City of Angels"
+      ],
+      "correctAnswer": "Titanic",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/ray-of-light"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22542",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer worked extensively with Madonna on her 1998 album Ray of Light?",
+      "answers": [
+        "Shep Pettibone",
+        "Dallas Austin",
+        "Nile Rodgers",
+        "William Orbit"
+      ],
+      "correctAnswer": "William Orbit",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/ray-of-light"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22543",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which recording by Curtiss Maldoon formed the basis of Madonna's Ray of Light?",
+      "answers": [
+        "Man from Afghanistan",
+        "The Lighthouse",
+        "Sepheryn",
+        "I'm Gonna Make You Mine"
+      ],
+      "correctAnswer": "Sepheryn",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.independent.co.uk/independentpremium/ray-light-song-madonna-b2249399.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22544",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who co-wrote Frozen with Madonna?",
+      "answers": [
+        "Marius de Vries",
+        "Patrick Leonard",
+        "Rick Nowels",
+        "Stephen Bray"
+      ],
+      "correctAnswer": "Patrick Leonard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22545",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Scottish composer arranged the strings on Madonna's Frozen?",
+      "answers": [
+        "Craig Armstrong",
+        "James MacMillan",
+        "Patrick Doyle",
+        "John Lunn"
+      ],
+      "correctAnswer": "Craig Armstrong",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22546",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Frozen music video?",
+      "answers": [
+        "Jonas Åkerlund",
+        "David Fincher",
+        "Mark Romanek",
+        "Chris Cunningham"
+      ],
+      "correctAnswer": "Chris Cunningham",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=XS088Opj9o0"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22547",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which American desert was Madonna's Frozen music video filmed?",
+      "answers": [
+        "Chihuahuan Desert",
+        "Great Basin Desert",
+        "Mojave Desert",
+        "Sonoran Desert"
+      ],
+      "correctAnswer": "Mojave Desert",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://mlvc.co.uk/tracks/frozen/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22548",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Ray of Light music video?",
+      "answers": [
+        "Jean-Baptiste Mondino",
+        "Jonas Åkerlund",
+        "Chris Cunningham",
+        "Michael Haussman"
+      ],
+      "correctAnswer": "Jonas Åkerlund",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=x3ov9USxVxY"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22549",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Ray of Light title track?",
+      "answers": [
+        "2",
+        "1",
+        "4",
+        "5"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/ray-of-light"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22550",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Ray of Light single?",
+      "answers": [
+        "2",
+        "1",
+        "8",
+        "5"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/single-ray-of-light-single"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22551",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many awards did Madonna's Ray of Light music video win at the 1998 MTV Video Music Awards?",
+      "answers": [
+        "3",
+        "7",
+        "5",
+        "2"
+      ],
+      "correctAnswer": "5",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/single-ray-of-light-single"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22552",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which Grammy album category did Madonna win for Ray of Light in 1999?",
+      "answers": [
+        "Album of the Year",
+        "Best Pop Album",
+        "Best Rock Album",
+        "Best R&B Album"
+      ],
+      "correctAnswer": "Best Pop Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.grammy.com/albums/ray-of-light/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22553",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which of Madonna's recordings won the Best Dance Recording Grammy in 1999?",
+      "answers": [
+        "Ray of Light",
+        "Frozen",
+        "Nothing Really Matters",
+        "The Power of Good-Bye"
+      ],
+      "correctAnswer": "Ray of Light",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/ray-of-light"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22554",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who won a Grammy for the art direction of Madonna's Ray of Light album packaging?",
+      "answers": [
+        "Peter Saville",
+        "Jeri Heiden",
+        "Storm Thorgerson",
+        "Kevin Reagan"
+      ],
+      "correctAnswer": "Kevin Reagan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Artwork",
+        "Source: https://www.madonna.com/products/ray-of-light"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22555",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song closes the original 13-track Ray of Light album?",
+      "answers": [
+        "Frozen",
+        "Skin",
+        "Mer Girl",
+        "Little Star"
+      ],
+      "correctAnswer": "Mer Girl",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22556",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played the flute on Madonna's 1998 album track Swim?",
+      "answers": [
+        "Fergus Gerrand",
+        "Pablo Cook",
+        "Steve Sidelnyk",
+        "Marc Moreau"
+      ],
+      "correctAnswer": "Pablo Cook",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22557",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which guitarist is credited on Madonna's Ray of Light album track Skin?",
+      "answers": [
+        "Marc Moreau",
+        "Bruce Gaitsch",
+        "Paul Pesco",
+        "Nile Rodgers"
+      ],
+      "correctAnswer": "Marc Moreau",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22558",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which songwriter shares the writing credit for The Power of Good-Bye with Madonna?",
+      "answers": [
+        "Stephen Bray",
+        "Shep Pettibone",
+        "David Foster",
+        "Rick Nowels"
+      ],
+      "correctAnswer": "Rick Nowels",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22559",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which percussionist played on Madonna's Mer Girl?",
+      "answers": [
+        "Paulinho da Costa",
+        "Ray Cooper",
+        "Fergus Gerrand",
+        "Luis Conte"
+      ],
+      "correctAnswer": "Fergus Gerrand",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22560",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who mastered the original Ray of Light album according to its recording credits?",
+      "answers": [
+        "George Marino",
+        "Ted Jensen",
+        "Bob Ludwig",
+        "Bernie Grundman"
+      ],
+      "correctAnswer": "Ted Jensen",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -6431,12 +6871,30 @@
         "https://www.qobuz.com/co-es/album/evita-the-complete-motion-picture-music-soundtrack-evita-soundtrack/0093624977421"
       ],
       "notes": "Verified using official Madonna discography, Alan Parker's production account, library catalogue recording credits, Rhino announcement and soundtrack overview. Archive bank.json loaded from 6 Dec ZIP (103550 records); targeted question/correct-answer search for Evita, Perón, Don't Cry for Me Argentina, You Must Love Me, Another Suitcase, Miami Mix, David Caddick, Nigel Wright, John Mauceri, David Cullen, Whitfield Street, Jimmy Nail and Antonio Banderas returned seven unrelated or distinct fact matches. Normalised wording and four-option structure checked within staging. Exhaustive archive and staging semantic checks outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Ray of Light initial album, singles, personnel and awards",
+      "sources": [
+        "https://www.madonna.com/products/ray-of-light",
+        "https://www.grammy.com/albums/ray-of-light/",
+        "https://www.grammy.com/songs/ray-of-light/",
+        "https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+        "https://www.madonna.com/products/single-ray-of-light-single",
+        "https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+        "https://www.independent.co.uk/independentpremium/ray-light-song-madonna-b2249399.html",
+        "https://www.youtube.com/watch?v=XS088Opj9o0",
+        "https://www.youtube.com/watch?v=x3ov9USxVxY",
+        "https://mlvc.co.uk/tracks/frozen/",
+        "https://www.officialcharts.com/artist/28948/madonna/"
+      ],
+      "notes": "Official artist discography, Recording Academy award pages, Qobuz track credits, Rhino retrospective, Independent song history and official music videos consulted. Actual 103550-record archive question/correct-answer keyword scan reviewed, including music_12582 (Frozen album), music_0346–0347 (artist identification), music_6431 (Power of Good-Bye artist) and music_17155 (MTV Europe Best Album award); none of those facts repeated in this batch. Internal normalized wording, IDs and answer structure checked. Full exact/semantic comparisons and other staging allocations pending."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Ray of Light era next: recording, singles, chart positions, videos, awards and related collaborations; revisit Evita track-by-track and other earlier gaps at final review.",
+    "Continue Ray of Light remaining singles, remixes, Japanese bonus track, recording and associated releases; then Beautiful Stranger, The Next Best Thing and Music.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
