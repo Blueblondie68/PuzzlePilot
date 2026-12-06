@@ -548,3 +548,19 @@ Heart and Hot Chocolate remain open for UK-cleared alternatives to the US Marine
 | Isaac Hayes | musicpic_00328 | [Asset and credits](../isaac-hayes/attribution.md) |
 
 The evaluated Imagine Dragons, Incubus and Interpol photographs leave the performers too small or dark for confident identification. INXS, The Isley Brothers and Irene Cara remain open for photographs with verified UK reuse rights. The Ice Cube interview frame needs confirmation of the original video licence. Iron Maiden remains open for a group photograph with clear credits and no readable band name. The next pass starts with J.
+
+## Jack Johnson through Jethro Tull
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Jack Johnson | musicpic_00329 | [Asset and credits](../jack-johnson/attribution.md) |
+| Jackson Browne | musicpic_00330 | [Asset and credits](../jackson-browne/attribution.md) |
+| James Brown | musicpic_00331 | [Asset and credits](../james-brown/attribution.md) |
+| James Taylor | musicpic_00332 | [Asset and credits](../james-taylor/attribution.md) |
+| Janet Jackson | musicpic_00333 | [Asset and credits](../janet-jackson/attribution.md) |
+| Jay Kay | musicpic_00334 | [Asset and credits](../jay-kay/attribution.md) |
+| Jeff Beck | musicpic_00335 | [Asset and credits](../jeff-beck/attribution.md) |
+| Jeff Lynne | musicpic_00336 | [Asset and credits](../jeff-lynne/attribution.md) |
+| Jethro Tull | musicpic_00337 | [Asset and credits](../jethro-tull/attribution.md) |
+
+The Jackson 5 and Janis Joplin publicity photographs remain open pending UK reuse clearance. The Jackson 5 photograph also includes the group name. The Jane’s Addiction montage needs review of the underlying credits and licences. Jack White, James, James Bay, James Blunt, Jason Derulo, Jay-Z, Jessie J and Jewel remain open for suitable photographs. The Jamiroquai frame identifies Jay Kay individually. Group coverage and the later J entries remain open. This is a record of the artists checked in this pass. Other J entries in the [artist directory](../../music-audit/artist-directory.csv) still need review.
