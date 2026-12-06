@@ -247,3 +247,22 @@ The [2005 VIBE Musicfest photographs](https://www.gettyimages.co.uk/detail/news-
 | Bryan Ferry | musicpic_00169 | [Asset and credits](../bryan-ferry/attribution.md) |
 
 - The Brand New stage photograph was too wide for a fair identification clue. Files reviewed for Bruce Cockburn and several other Br- entries failed to download. The initial Bruce Foxton and Bruno Mars leads also failed. Keep these open for a clearer or accessible source.
+
+## Further B and early C entries
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Brian Downey | musicpic_00170 | [Asset and credits](../brian-downey/attribution.md) |
+| Brian Wilson | musicpic_00171 | [Asset and credits](../brian-wilson/attribution.md) |
+| BTS | musicpic_00172 | [Asset and credits](../bts/attribution.md) |
+| Bud Shank | musicpic_00173 | [Asset and credits](../bud-shank/attribution.md) |
+| Bun E. Carlos | musicpic_00174 | [Asset and credits](../bun-e-carlos/attribution.md) |
+| Burna Boy | musicpic_00175 | [Asset and credits](../burna-boy/attribution.md) |
+| Burton Cummings | musicpic_00176 | [Asset and credits](../burton-cummings/attribution.md) |
+| Candi Staton | musicpic_00177 | [Asset and credits](../candi-staton/attribution.md) |
+| Capital Cities | musicpic_00178 | [Asset and credits](../capital-cities/attribution.md) |
+| Captain Sensible | musicpic_00179 | [Asset and credits](../captain-sensible/attribution.md) |
+
+- The Buddy Holly, Buffalo Springfield and Cannonball Adderley publicity-image candidates were held because the reviewed records did not provide a clear worldwide reuse basis.
+- The wide Bush and Camera Obscura stage views were unsuitable for identification. The initial Buddy Guy, Candy Dulfer, Camel, Candlebox and Camouflage JPEG leads failed to download. These subjects remain open.
+- Forward resume point is Cardi B, followed by the Carl- entries. Return to the named source holds when a different, suitable source is available.

@@ -13,3 +13,7 @@
 Every question has a prepared JPEG and a local attribution record. The licence and any share-alike terms apply to that image. IDs, normalised prompts, picture-identification subjects and exact asset hashes were compared with the GitHub question files and other available staging branches. Dalmatian, Border Collie and 10cc candidates were skipped because existing picture questions already cover those subjects.
 
 Open music work starts with a reusable 112 group photo, the Queen early bassists, album artwork with unresolved rights, and the alphabetical backlog. The subject checklists record individual image leads that could not be cleared or downloaded. Flags are outside this pass. These questions are staged and disconnected from the live bank.
+
+## Music continuation
+
+The 112 group photo and the early Queen bassists remain on the rights checklist. See [112 and the alphabetical music continuation](album-covers/README.md#112-group-photograph-recheck) and [Queen source checks](queen/outstanding-images.md). The alphabetical pass has reached Captain Sensible. The birds, other animals and vegetables expansions follow the remaining music backlog.
