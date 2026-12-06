@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 130 supported per cumulative review, 398 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 175 supported per cumulative recorded review; 353 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -2970,7 +2970,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
       ],
       "dailyEligible": true
     },
@@ -2992,7 +2993,9 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+        "Source: https://au.rollingstone.com/music/music-features/guy-pratt-bassist-interview-pink-floyd-madonna-smiths-16992/"
       ],
       "dailyEligible": true
     },
@@ -3014,7 +3017,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
       ],
       "dailyEligible": true
     },
@@ -3036,7 +3040,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
       ],
       "dailyEligible": true
     },
@@ -3044,7 +3049,7 @@
       "id": "music_22395",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Who engineered and mixed Madonna's Like a Prayer album?",
+      "question": "Which engineer is credited with mixing Madonna's Like a Prayer album?",
       "answers": [
         "Bill Bottrell",
         "Jason Corsaro",
@@ -3058,7 +3063,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
       ],
       "dailyEligible": true
     },
@@ -3080,7 +3086,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
+        "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
       ],
       "dailyEligible": true
     },
@@ -3146,7 +3153,8 @@
         "Madonna",
         "Artist: Madonna",
         "Advertising",
-        "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html"
+        "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
+        "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/"
       ],
       "dailyEligible": true
     },
@@ -3168,7 +3176,8 @@
         "Madonna",
         "Artist: Madonna",
         "Advertising",
-        "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html"
+        "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
+        "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/"
       ],
       "dailyEligible": true
     },
@@ -3212,7 +3221,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://drownedmadonna.com/videos/like-a-prayer"
+        "Source: https://drownedmadonna.com/videos/like-a-prayer",
+        "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_%E2%80%93_Viewer%27s_Choice"
       ],
       "dailyEligible": true
     },
@@ -3234,7 +3244,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://en.wikipedia.org/wiki/Madonna_videography"
+        "Source: https://en.wikipedia.org/wiki/Madonna_videography",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
       ],
       "dailyEligible": true
     },
@@ -3256,7 +3267,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://en.wikipedia.org/wiki/Madonna_videography"
+        "Source: https://en.wikipedia.org/wiki/Madonna_videography",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
       ],
       "dailyEligible": true
     },
@@ -3278,7 +3290,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://en.wikipedia.org/wiki/Madonna_videography"
+        "Source: https://en.wikipedia.org/wiki/Madonna_videography",
+        "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
       ],
       "dailyEligible": true
     },
@@ -3300,7 +3313,8 @@
         "Madonna",
         "Artist: Madonna",
         "Live performances",
-        "Source: https://www.youtube.com/watch?v=pehMBaHgpWE"
+        "Source: https://www.youtube.com/watch?v=pehMBaHgpWE",
+        "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)"
       ],
       "dailyEligible": true
     },
@@ -3498,7 +3512,8 @@
         "Madonna",
         "Artist: Madonna",
         "Soundtracks",
-        "Source: https://moviemusicuk.us/2020/06/11/dick-tracy-danny-elfman/"
+        "Source: https://moviemusicuk.us/2020/06/11/dick-tracy-danny-elfman/",
+        "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy"
       ],
       "dailyEligible": true
     },
@@ -3520,7 +3535,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.oscars.org/oscars/ceremonies/1991/R"
+        "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
+        "Source: https://www.oscars.org/oscars/ceremonies/1991"
       ],
       "dailyEligible": true
     },
@@ -3542,7 +3558,8 @@
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.oscars.org/oscars/ceremonies/1991/R"
+        "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
+        "Source: https://www.oscars.org/oscars/ceremonies/1991"
       ],
       "dailyEligible": true
     },
@@ -3586,7 +3603,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://musicbrainz.org/release/8a842b28-28a4-4e5b-8fd7-7db736dd21d2"
+        "Source: https://musicbrainz.org/release/8a842b28-28a4-4e5b-8fd7-7db736dd21d2",
+        "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963"
       ],
       "dailyEligible": true
     },
@@ -3608,7 +3626,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://madonnaunderground.com/madonna-live/album-promo/im-breathless/"
+        "Source: https://madonnaunderground.com/madonna-live/album-promo/im-breathless/",
+        "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963"
       ],
       "dailyEligible": true
     },
@@ -3630,7 +3649,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/"
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
+        "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)"
       ],
       "dailyEligible": true
     },
@@ -3638,7 +3658,7 @@
       "id": "music_22422",
       "category": "Music",
       "topic": "Madonna",
-      "question": "In which Japanese city did the Blond Ambition World Tour open in 1990?",
+      "question": "In which area of Chiba, Japan, did Madonna's Blond Ambition World Tour open in 1990?",
       "answers": [
         "Nagoya",
         "Makuhari",
@@ -3696,7 +3716,8 @@
         "Madonna",
         "Artist: Madonna",
         "Concert films",
-        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/"
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
+        "Source: https://drownedmadonna.com/home-videos/blond-ambition-world-tour-live"
       ],
       "dailyEligible": true
     },
@@ -3708,17 +3729,18 @@
       "answers": [
         "Best Female Pop Vocal Performance",
         "Best Dance Recording",
-        "Best Long Form Music Video",
+        "Best Music Video, Long Form",
         "Best Pop Vocal Album"
       ],
-      "correctAnswer": "Best Long Form Music Video",
+      "correctAnswer": "Best Music Video, Long Form",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.grammy.com/news/grammy-rewind-watch-madonna-win-best-pop-album-ray-light-1999/"
+        "Source: https://www.grammy.com/news/grammy-rewind-watch-madonna-win-best-pop-album-ray-light-1999/",
+        "Source: https://www.grammy.com/awards/34th-annual-grammy-awards/"
       ],
       "dailyEligible": true
     },
@@ -3726,7 +3748,7 @@
       "id": "music_22426",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Who directed the documentary released internationally as In Bed with Madonna?",
+      "question": "Who directed the documentary released in Europe as In Bed with Madonna?",
       "answers": [
         "Herb Ritts",
         "Alek Keshishian",
@@ -3740,7 +3762,8 @@
         "Madonna",
         "Artist: Madonna",
         "Documentaries",
-        "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour"
+        "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
+        "Source: https://catalog.afi.com/Catalog/MovieDetails/58912"
       ],
       "dailyEligible": true
     },
@@ -3762,7 +3785,8 @@
         "Madonna",
         "Artist: Madonna",
         "Documentaries",
-        "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour"
+        "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
+        "Source: https://catalog.afi.com/Catalog/MovieDetails/58912"
       ],
       "dailyEligible": true
     },
@@ -3828,7 +3852,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "Source: https://darryljones.com/biography/"
       ],
       "dailyEligible": true
     },
@@ -3880,7 +3905,7 @@
       "id": "music_22433",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which fashion designer created Madonna's costumes for the Blond Ambition World Tour?",
+      "question": "Which fashion designer created Madonna's iconic cone-bra costume for the Blond Ambition World Tour?",
       "answers": [
         "Gianni Versace",
         "Thierry Mugler",
@@ -3894,7 +3919,9 @@
         "Madonna",
         "Artist: Madonna",
         "Costumes",
-        "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/"
+        "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "Source: https://www.vogue.com/article/madonna-blonde-ambition-jean-paul-gaultier-cone-bra"
       ],
       "dailyEligible": true
     },
@@ -3916,7 +3943,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://drownedmadonna.com/tours/blond-ambition-tour"
+        "Source: https://drownedmadonna.com/tours/blond-ambition-tour",
+        "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
       ],
       "dailyEligible": true
     },
@@ -12162,12 +12190,38 @@
         "https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
       ],
       "notes": "Opened and inspected cited AFI film and song credits, official soundtrack entry, Kamen official film credits, tour schedule/setlist and recorded concerts, remix album detailed credits, Official Charts entries and retrospective, and Like a Prayer track credits and themes. All 40 answers supported by the retrieved material. Clarified film role and original chart run; no changes to correct answers or IDs. Tour and remix credits rely on specialist archive; earlier cumulative progress carried forward as recorded. Internal exact prompt/ID uniqueness and four-option checks passed. Full bank and staging comparison outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22390–music_22434 (45 questions)",
+      "sources": [
+        "https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+        "https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+        "https://au.rollingstone.com/music/music-features/guy-pratt-bassist-interview-pink-floyd-madonna-smiths-16992/",
+        "https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/",
+        "https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+        "https://en.wikipedia.org/wiki/MTV_Video_Music_Award_%E2%80%93_Viewer%27s_Choice",
+        "https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
+        "https://www.madonna.com/products/im-breathless",
+        "https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+        "https://www.oscars.org/oscars/ceremonies/1991",
+        "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200018847",
+        "https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963",
+        "https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm",
+        "https://drownedmadonna.com/home-videos/blond-ambition-world-tour-live",
+        "https://www.grammy.com/awards/34th-annual-grammy-awards/",
+        "https://catalog.afi.com/Catalog/MovieDetails/58912",
+        "https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+        "https://darryljones.com/biography/",
+        "https://www.vogue.com/article/madonna-blonde-ambition-jean-paul-gaultier-cone-bra"
+      ],
+      "notes": "Checked retrieved Sessiondays and AllMusic credits, Rolling Stone musician and director interviews, Classic Pop, Madonna official I'm Breathless discography, TCM cast and music credits, Academy Awards 1991 result, Rock Hall catalogue, Qobuz track credits, AFI documentary catalogue, Mad-Eyes tour schedule and crew, DrownedMadonna LaserDisc catalogue, Recording Academy 34th ceremony record and Darryl Jones official biography. Clarified mixing attribution, Makuhari as an area of Chiba, European documentary title and cone-bra costume. Updated Grammy category to official ceremony wording; 1992 supported by the 34th awards record despite conflicting year on current artist biography. All 45 answers supported in this pass; prior 130 carried forward as recorded, not rechecked here. All IDs retained. Structure and normalised in-stage uniqueness passed; full bank and allocation checks remain open."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: first 130 supported per running review; resume at music_22390. 398 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: 175/528 supported per cumulative review. Resume music_22435; 353 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
