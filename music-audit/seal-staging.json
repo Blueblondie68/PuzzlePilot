@@ -1,7 +1,7 @@
 {
   "artist": "Seal",
   "proposedPack": 844,
-  "status": "120 candidates staged; 35 independently fact-checked against opened sources in final review; 85 remaining, then cross-bank checks. Not connected.",
+  "status": "120 candidates staged; 54 records in cumulative final-review log; 66 remaining, then cross-bank checks. Not connected.",
   "originalPacks": [
     25,
     29,
@@ -35,7 +35,8 @@
         "Seal",
         "Artist: Seal",
         "Biography",
-        "Source: https://www.rhino.com/aod/seal-1991-seal"
+        "Source: https://www.rhino.com/aod/seal-1991-seal",
+        "Source: https://www.allmusic.com/artist/seal-mn0000576718"
       ],
       "dailyEligible": true
     },
@@ -449,7 +450,7 @@
       "id": "music_22807",
       "category": "Music",
       "topic": "Seal",
-      "question": "Which of Seal's music videos won the British Video award at the 1992 BRIT Awards?",
+      "question": "Which song earned Seal the British Video award at the 1992 BRIT Awards for his solo version?",
       "answers": [
         "Future Love Paradise",
         "Killer",
@@ -463,7 +464,9 @@
         "Seal",
         "Artist: Seal",
         "Awards",
-        "Source: https://www.imdb.com/event/ev0000122/1992/1/"
+        "Source: https://www.imdb.com/event/ev0000122/1992/1/",
+        "Source: https://www.brits.co.uk/history/the-brits-1992/",
+        "Source: https://findatwiki.com/Seal_%28musician%29"
       ],
       "dailyEligible": true
     },
@@ -529,7 +532,8 @@
         "Seal",
         "Artist: Seal",
         "Awards",
-        "Source: https://www.grammy.com/awards/38th-annual-grammy-awards/"
+        "Source: https://www.grammy.com/awards/38th-annual-grammy-awards/",
+        "Source: https://www.grammy.com/artists/seal/6331/"
       ],
       "dailyEligible": true
     },
@@ -838,7 +842,8 @@
         "Seal",
         "Artist: Seal",
         "Awards",
-        "Source: https://www.grammy.com/awards/38th-annual-grammy-awards/"
+        "Source: https://www.grammy.com/awards/38th-annual-grammy-awards/",
+        "Source: https://www.grammy.com/artists/seal/6331/"
       ],
       "dailyEligible": true
     },
@@ -2093,7 +2098,8 @@
         "Seal",
         "Artist: Seal",
         "Awards",
-        "Source: https://www.grammy.com/songs/imagine/"
+        "Source: https://www.grammy.com/songs/imagine/",
+        "Source: https://www.grammy.com/artists/seal/6331/"
       ],
       "dailyEligible": true
     },
@@ -2115,7 +2121,8 @@
         "Seal",
         "Artist: Seal",
         "Awards",
-        "Source: https://www.grammy.com/awards/categories/best-pop-collaboration-with-vocals/"
+        "Source: https://www.grammy.com/awards/categories/best-pop-collaboration-with-vocals/",
+        "Source: https://www.grammy.com/artists/seal/6331/"
       ],
       "dailyEligible": true
     },
@@ -2203,7 +2210,8 @@
         "Seal",
         "Artist: Seal",
         "Television",
-        "Source: https://www.nine.com.au/entertainment/celebrity/karise-eden-the-voice-australia-return-season-1-winner-performance-20190624-p5p7al.html"
+        "Source: https://www.nine.com.au/entertainment/celebrity/karise-eden-the-voice-australia-return-season-1-winner-performance-20190624-p5p7al.html",
+        "Source: https://www.nineforbrands.com.au/media-release/seal-returns-to-defend-his-crown-on-the-voice/"
       ],
       "dailyEligible": true
     },
@@ -2225,7 +2233,8 @@
         "Seal",
         "Artist: Seal",
         "Television",
-        "Source: https://ew.com/the-voice-singers-who-have-been-international-coaches-8785203"
+        "Source: https://ew.com/the-voice-singers-who-have-been-international-coaches-8785203",
+        "Source: https://www.nineforbrands.com.au/media-release/seal-returns-to-defend-his-crown-on-the-voice/"
       ],
       "dailyEligible": true
     },
@@ -2269,7 +2278,8 @@
         "Seal",
         "Artist: Seal",
         "Television",
-        "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/"
+        "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/",
+        "Source: https://www.nineforbrands.com.au/media-release/seal-returns-to-defend-his-crown-on-the-voice/"
       ],
       "dailyEligible": true
     },
@@ -2291,7 +2301,8 @@
         "Seal",
         "Artist: Seal",
         "Television",
-        "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/"
+        "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/",
+        "Source: https://www.mediaweek.com.au/joe-jonas-the-voice-australia"
       ],
       "dailyEligible": true
     },
@@ -2796,6 +2807,44 @@
         "music_22811"
       ],
       "notes": "Opened Official Charts full artist history and read main singles and albums, physical albums and specialist chart sections; all 25 UK chart prompts match the stated answers, including previous corrections for 7 and Standards. Read Rhino's debut deluxe press release and second album store listing; nine debut recording/track/concert questions and the Batman Forever association confirmed. No answer or ID changes in this pass. Remaining 85 candidates still need independent review, as do cross-bank allocation and duplicate checks."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review: biography, BRIT Awards, Grammys and television",
+      "sources": [
+        "https://www.allmusic.com/artist/seal-mn0000576718",
+        "https://www.rhino.com/article/may-1991-seal-debuts-at-1-on-the-uk-charts-with-seal",
+        "https://www.youtube.com/watch?v=bS8m1x-Dtrc",
+        "https://www.youtube.com/watch?v=TMKFxvg2FHw",
+        "https://www.brits.co.uk/history/the-brits-1992/",
+        "https://www.grammy.com/artists/seal/6331/",
+        "https://www.nineforbrands.com.au/media-release/seal-returns-to-defend-his-crown-on-the-voice/",
+        "https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/",
+        "https://www.mediaweek.com.au/joe-jonas-the-voice-australia",
+        "https://www.youtube.com/watch?v=AoBA5yPQfLY"
+      ],
+      "reviewedIds": [
+        "music_22788",
+        "music_22789",
+        "music_22790",
+        "music_22805",
+        "music_22806",
+        "music_22807",
+        "music_22810",
+        "music_22824",
+        "music_22881",
+        "music_22882",
+        "music_22883",
+        "music_22884",
+        "music_22885",
+        "music_22886",
+        "music_22887",
+        "music_22889",
+        "music_22888",
+        "music_22890",
+        "music_22891"
+      ],
+      "notes": "Checked actual retrieved Rhino and AllMusic biography, BRIT Awards official video descriptions and historical awards listing, Recording Academy artist award history, Nine broadcaster announcement, coaching history, Mediaweek and Fox official reveal. Clarified Killer as the solo recording; retained all answers and IDs. Billboard peak not counted here, pending direct source. The remaining candidates still require independent verification."
     }
   ],
   "outstanding": [
