@@ -228,3 +228,22 @@ Prepared from the artist index, including artists with written audits still pend
 ## 112 group photograph recheck
 
 The [2005 VIBE Musicfest photographs](https://www.gettyimages.co.uk/detail/news-photo/slim-michael-marcel-keith-daron-jones-and-q-parker-perform-news-photo/2155226120) identify the original quartet, also documented by the [Recording Academy](https://www.grammy.com/news/rb-royalty-112-talk-diddy-biggie-whitney-brand-new-album/). The Getty photographs and the promotional group photograph reproduced in [Hits](https://www.worldradiohistory.com/Archive-All-Music/Hits/00s/2001/Hits-2001-03-09.pdf#page=114) lack a verified reuse grant for this quiz. Hold both and resume only with a clear licence from a photographer, rights holder or verified archive.
+
+## Alphabetical continuation from Brad Wilk
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Brad Wilk | musicpic_00158 | [Asset and credits](../brad-wilk/attribution.md) |
+| Branford Marsalis | musicpic_00159 | [Asset and credits](../branford-marsalis/attribution.md) |
+| Breaking Benjamin | musicpic_00160 | [Asset and credits](../breaking-benjamin/attribution.md) |
+| Brenda Holloway | musicpic_00161 | [Asset and credits](../brenda-holloway/attribution.md) |
+| Brent Smith | musicpic_00162 | [Asset and credits](../brent-smith/attribution.md) |
+| Brett Anderson | musicpic_00163 | [Asset and credits](../brett-anderson/attribution.md) |
+| Brian Auger | musicpic_00164 | [Asset and credits](../brian-auger/attribution.md) |
+| Brian Eno | musicpic_00165 | [Asset and credits](../brian-eno/attribution.md) |
+| Brian Molko | musicpic_00166 | [Asset and credits](../brian-molko/attribution.md) |
+| Britney Spears | musicpic_00167 | [Asset and credits](../britney-spears/attribution.md) |
+| Bruce Dickinson | musicpic_00168 | [Asset and credits](../bruce-dickinson/attribution.md) |
+| Bryan Ferry | musicpic_00169 | [Asset and credits](../bryan-ferry/attribution.md) |
+
+- The Brand New stage photograph was too wide for a fair identification clue. Files reviewed for Bruce Cockburn and several other Br- entries failed to download. The initial Bruce Foxton and Bruno Mars leads also failed. Keep these open for a clearer or accessible source.
