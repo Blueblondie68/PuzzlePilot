@@ -599,11 +599,22 @@
         "https://musicbrainz.org/release/b9072913-2f3f-4865-8581-9722d7d50219"
       ],
       "notes": "Official artist discography and Official Charts plus AllMusic biography. Targeted review of early-career archive matches only; not exhaustive semantic clearance. Four distinct answers per record, one correct, unique candidate questions, sequential provisional IDs."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Archive exact normalised wording and ID comparison",
+      "archive": "PuzzlePilot-master (4).zip",
+      "archivePacks": 1058,
+      "archiveQuestions": 103550,
+      "candidates": 25,
+      "normalisedQuestionConflicts": 0,
+      "idConflicts": 0,
+      "notes": "All archive pack arrays loaded successfully; loader independently returned 103550 questions. Additional title/collaborator keyword screen (612 hits, mostly unrelated Emmy and holiday references); relevant music and film matches reviewed. Full fact-level comparison against all staged artists remains open. IDs above Elton range are provisional."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
-    "Full bank normalised and semantic comparison of drafted questions",
+    "Complete broader semantic comparison, including all written staging files and later master changes.",
     "Continue early era: detailed songwriting, personnel, original singles/B-sides and remixes; Vision Quest, Desperately Seeking Susan, Virgin Tour",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
