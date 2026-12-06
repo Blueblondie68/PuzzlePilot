@@ -1,7 +1,7 @@
 {
   "artist": "Myles Smith",
   "proposedPack": 846,
-  "status": "51 staged candidates; ZIP and changed master pack literal ID/artist checks completed; cross-branch allocation, full semantic and final factual checks remain; not connected.",
+  "status": "51 written candidates; literal ID/artist checks across ZIP, seven master delta packs and 52 other named artist staging/held files clear; full semantic and cross-branch checks not certified; picture staged separately; not connected.",
   "originalPacks": [
     133
   ],
@@ -10,7 +10,7 @@
   "proposedIds": {
     "first": "music_22908",
     "last": "music_22958",
-    "status": "Provisional following Seal staging through music_22907; full allocation check outstanding"
+    "status": "No literal ID collisions in checked ZIP, master delta and 52 artist staging/held files; other branch reservations not fully certified."
   },
   "questions": [
     {
@@ -208,7 +208,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "Awards",
-        "Source: https://www.sonymusic.co.uk/artist/myles-smith"
+        "Source: https://www.sonymusic.co.uk/artist/myles-smith",
+        "Source: https://www.sonymusic.co.uk/myles-smith-named-bbc-introducing-artist-of-the-year-2024/"
       ],
       "dailyEligible": true
     },
@@ -282,7 +283,7 @@
       "id": "music_22920",
       "category": "Music",
       "topic": "Myles Smith",
-      "question": "What position did Stargazing reach on the UK Singles Chart in 2024?",
+      "question": "What position did Myles Smith's Stargazing reach on the main UK Singles Chart in 2024?",
       "answers": [
         "1",
         "4",
@@ -348,7 +349,7 @@
       "id": "music_22923",
       "category": "Music",
       "topic": "Myles Smith",
-      "question": "Which UK specialist albums chart did You Promised a Lifetime top in 2024?",
+      "question": "Which UK specialist albums chart did You Promised a Lifetime top in the 2024 year-end ranking?",
       "answers": [
         "Official Jazz & Blues Albums Chart",
         "Official Classical Albums Chart",
@@ -362,7 +363,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "UK charts",
-        "Source: https://www.officialcharts.com/artist/myles-smith/"
+        "Source: https://www.officialcharts.com/artist/myles-smith/",
+        "Source: https://www.englishfolkexpo.com/official-folk-albums-chart-of-the-year-2024/"
       ],
       "dailyEligible": true
     },
@@ -678,7 +680,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "Musicians",
-        "Source: https://www.qobuz.com/no-en/album/a-minute-a-moment-myles-smith/ov2atapvle3la"
+        "Source: https://www.qobuz.com/no-en/album/a-minute-a-moment-myles-smith/ov2atapvle3la",
+        "Source: https://www.qobuz.com/gb-en/album/my-mess-my-heart-my-life-myles-smith/j03ik2i2rzun7"
       ],
       "dailyEligible": true
     },
@@ -700,7 +703,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "Songwriting",
-        "Source: https://www.qobuz.com/no-en/album/a-minute-a-moment-myles-smith/ov2atapvle3la"
+        "Source: https://www.qobuz.com/no-en/album/a-minute-a-moment-myles-smith/ov2atapvle3la",
+        "Source: https://www.qobuz.com/gb-en/album/my-mess-my-heart-my-life-myles-smith/j03ik2i2rzun7"
       ],
       "dailyEligible": true
     },
@@ -722,7 +726,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "TV appearances",
-        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/"
+        "Source: https://www.brits.co.uk/news/2025/myles-smith-wins-brits-rising-star/",
+        "Source: https://abc.com/news/00768d5b-0ac7-4bd6-b838-ed35c5607373/category/154926"
       ],
       "dailyEligible": true
     },
@@ -995,7 +1000,7 @@
       "id": "music_22952",
       "category": "Music",
       "topic": "Myles Smith",
-      "question": "How many additional tracks did the 2025 EP A Minute, A Moment... add to the material from A Minute...?",
+      "question": "How many new tracks did Myles Smith introduce with his May 2025 EP A Minute, A Moment...?",
       "answers": [
         "2",
         "6",
@@ -1009,7 +1014,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "EPs",
-        "Source: https://music.apple.com/us/album/a-minute-a-moment/1810457254"
+        "Source: https://music.apple.com/us/album/a-minute-a-moment/1810457254",
+        "Source: https://www.sonymusic.ca/press_release/myles-smith-releases-new-ep-a-minute-a-moment"
       ],
       "dailyEligible": true
     },
@@ -1122,7 +1128,8 @@
         "Myles Smith",
         "Artist: Myles Smith",
         "Television",
-        "Source: https://www.sonymusic.ca/press_release/myles-smith-releases-my-mess-my-heart-my-life"
+        "Source: https://www.sonymusic.ca/press_release/myles-smith-releases-my-mess-my-heart-my-life",
+        "Source: https://www.youtube.com/watch?v=BCTE306dHNA"
       ],
       "dailyEligible": true
     },
@@ -1289,11 +1296,26 @@
       ],
       "deltaIdConflicts": [],
       "deltaArtistReferences": []
+    },
+    {
+      "date": "2026-12-07",
+      "scope": "Archive literal checks, staging allocation scan, targeted factual recheck and picture licence review",
+      "notes": "Direct inspection of 1,058 ZIP pack files at 164f161e77d8f83d0b44f8778a10e1374d9f8fa7 found artist references only in pack 133; no IDs music_22908–22958 and no pack846 file. Across four batches plus prior eight-file scan, all 52 other named staging/held files on music-audit-index checked for literal IDs and artist mentions, with none found; no conflicting proposed pack among the inspected reservation fields. Master delta seven packs previously checked. Picture branch contains staged musicpic_00379 and attribution, Wikimedia source confirms Amy Martin Photography CC BY 4.0. Picture bytes and deployment path not yet independently validated. Clarified chart and EP wording; rechecked label, chart, BRIT, credits, and BBC performance sources. Full-bank semantic comparison (including questions without explicit artist text) and cross-branch allocation audit not certified complete.",
+      "sources": [
+        "https://www.officialcharts.com/artist/myles-smith/",
+        "https://www.englishfolkexpo.com/official-folk-albums-chart-of-the-year-2024/",
+        "https://www.sonymusic.ca/press_release/myles-smith-releases-new-ep-a-minute-a-moment",
+        "https://www.youtube.com/watch?v=BCTE306dHNA",
+        "https://abc.com/news/00768d5b-0ac7-4bd6-b838-ed35c5607373/category/154926",
+        "https://www.sonymusic.co.uk/myles-smith-named-bbc-introducing-artist-of-the-year-2024/",
+        "https://www.qobuz.com/gb-en/album/my-mess-my-heart-my-life-myles-smith/j03ik2i2rzun7",
+        "https://commons.wikimedia.org/wiki/File:Musician_Myles_Smith,_London_2025_(cropped).jpg"
+      ]
     }
   ],
   "outstanding": [
-    "Full discography, track credits, awards, tours, film/TV appearances and recent releases through December 2026",
-    "Cross-branch pack and ID allocation, full ZIP and master delta and semantic checks",
-    "Pictures separately"
+    "Complete semantic review for records not explicitly naming artist, check other branches' allocations",
+    "Verify picture JPEG and placement; preserve attribution",
+    "Connect only after validation"
   ]
 }
