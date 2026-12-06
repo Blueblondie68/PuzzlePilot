@@ -13,7 +13,7 @@
   "originalSearchNote": "Latest available ZIP: 103550 records at 164f161; current master 190b663 adds 1205. ZIP direct question/answer search found five relevant existing records, three indexed plus Buggles and Queen associations. Pack 844 absent on direct checks of master and six other branches; full staging reservation review pending.",
   "proposedIds": {
     "first": "music_22788",
-    "last": "music_22811",
+    "last": "music_22838",
     "status": "Provisional following Madonna music_22787; cross-branch allocation and exact/semantic comparison outstanding"
   },
   "questions": [
@@ -544,6 +544,600 @@
         "Source: https://www.youtube.com/watch?v=hDd2G_V1rzc"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22812",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which producer returned to work on Seal's second self-titled album in 1994?",
+      "answers": [
+        "Trevor Horn",
+        "David Foster",
+        "Mark Ronson",
+        "Brian Eno"
+      ],
+      "correctAnswer": "Trevor Horn",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22813",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Canadian singer duets with Seal on If I Could?",
+      "answers": [
+        "Sarah McLachlan",
+        "Alanis Morissette",
+        "k.d. lang",
+        "Joni Mitchell"
+      ],
+      "correctAnswer": "Joni Mitchell",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Collaborations",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22814",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which pair of former Prince collaborators contributed to Bring It On on Seal's second album?",
+      "answers": [
+        "Susannah and Jill Jones",
+        "Mavis and Yvonne Staples",
+        "Wendy and Lisa",
+        "Sheila E and Candy Dulfer"
+      ],
+      "correctAnswer": "Wendy and Lisa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Collaborations",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22815",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "How many tracks were on the original 1994 edition of Seal's second studio album?",
+      "answers": [
+        "14",
+        "11",
+        "9",
+        "12"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22816",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which anniversary of Seal's second album was celebrated by its 2024 deluxe reissue?",
+      "answers": [
+        "30th",
+        "20th",
+        "25th",
+        "40th"
+      ],
+      "correctAnswer": "30th",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Reissues",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22817",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song from Seal's second album appears in a solo piano version on its 2024 deluxe edition?",
+      "answers": [
+        "Bring It On",
+        "Fast Changes",
+        "Newborn Friend",
+        "Dreaming in Metaphors"
+      ],
+      "correctAnswer": "Dreaming in Metaphors",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Rarities",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22818",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which previously unreleased song appears immediately after the alternate Bring It On on the 2024 deluxe edition's rarities disc?",
+      "answers": [
+        "Blues in E",
+        "The Wind Cries Mary",
+        "Reality",
+        "Love Is Powerful"
+      ],
+      "correctAnswer": "Reality",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Rarities",
+        "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22819",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which guitarist features on Seal's cover of Manic Depression?",
+      "answers": [
+        "Mark Knopfler",
+        "Jeff Beck",
+        "Eric Clapton",
+        "Jimmy Page"
+      ],
+      "correctAnswer": "Jeff Beck",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Collaborations",
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22820",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which 1993 Jimi Hendrix tribute album featured Seal's recording of Manic Depression?",
+      "answers": [
+        "Stone Free",
+        "Power of Soul",
+        "In from the Storm",
+        "Blue Haze"
+      ],
+      "correctAnswer": "Stone Free",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Tribute albums",
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22821",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song appeared with Blues in E on the 1994 UK Kiss from a Rose CD single ZANG52CD1?",
+      "answers": [
+        "Fly Like an Eagle",
+        "Love Is Powerful",
+        "Reality",
+        "The Wind Cries Mary"
+      ],
+      "correctAnswer": "The Wind Cries Mary",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "B-sides",
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22822",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song on the 2024 Seal II deluxe rarities disc originally appeared on a 1993 Japanese non-album single?",
+      "answers": [
+        "Blues in E",
+        "People Asking Why",
+        "Love Is Powerful",
+        "Reality"
+      ],
+      "correctAnswer": "Love Is Powerful",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Singles",
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22823",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which 1996 film soundtrack originally included Seal's cover of Fly Like an Eagle?",
+      "answers": [
+        "The Nutty Professor",
+        "Space Jam",
+        "Twister",
+        "Independence Day"
+      ],
+      "correctAnswer": "Space Jam",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Soundtracks",
+        "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22824",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "How many Grammy Awards did Kiss from a Rose win in 1996?",
+      "answers": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Awards",
+        "Source: https://www.grammy.com/awards/38th-annual-grammy-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22825",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was Seal's UK Singles Chart peak with Newborn Friend in 1994?",
+      "answers": [
+        "14",
+        "25",
+        "51",
+        "45"
+      ],
+      "correctAnswer": "45",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22826",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of the 1995 Don't Cry/Prayer for the Dying release?",
+      "answers": [
+        "25",
+        "45",
+        "51",
+        "14"
+      ],
+      "correctAnswer": "51",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22827",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Seal's Fly Like an Eagle in 1997?",
+      "answers": [
+        "30",
+        "13",
+        "4",
+        "21"
+      ],
+      "correctAnswer": "13",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22828",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the title of Seal's third studio album, released in 1998?",
+      "answers": [
+        "Human Being",
+        "System",
+        "Commitment",
+        "Soul"
+      ],
+      "correctAnswer": "Human Being",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Albums",
+        "Source: https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22829",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which producer worked with Seal again on Human Being?",
+      "answers": [
+        "David Foster",
+        "Stuart Price",
+        "Rick Rubin",
+        "Trevor Horn"
+      ],
+      "correctAnswer": "Trevor Horn",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22830",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Albums Chart peak of Human Being?",
+      "answers": [
+        "12",
+        "22",
+        "44",
+        "4"
+      ],
+      "correctAnswer": "44",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22831",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Human Beings in 1998?",
+      "answers": [
+        "68",
+        "50",
+        "13",
+        "25"
+      ],
+      "correctAnswer": "50",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22832",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which of these percussionists is credited on Seal's Human Being album?",
+      "answers": [
+        "Alex Acuña",
+        "Ray Cooper",
+        "Sheila E",
+        "Terry Bozzio"
+      ],
+      "correctAnswer": "Alex Acuña",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Musicians",
+        "Source: https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22833",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which former member of the Art of Noise received string arrangement credits on Human Being?",
+      "answers": [
+        "J.J. Jeczalik",
+        "Gary Langan",
+        "Paul Morley",
+        "Anne Dudley"
+      ],
+      "correctAnswer": "Anne Dudley",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Production",
+        "Source: https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22834",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which dance act collaborated with Seal on My Vision in 2002?",
+      "answers": [
+        "Groove Armada",
+        "Basement Jaxx",
+        "Jakatta",
+        "Faithless"
+      ],
+      "correctAnswer": "Jakatta",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22835",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Jakatta featuring Seal's My Vision?",
+      "answers": [
+        "4",
+        "6",
+        "13",
+        "25"
+      ],
+      "correctAnswer": "6",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22836",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Albums Chart peak of Seal IV in 2003?",
+      "answers": [
+        "4",
+        "1",
+        "12",
+        "44"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22837",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Get It Together in 2003?",
+      "answers": [
+        "6",
+        "34",
+        "50",
+        "25"
+      ],
+      "correctAnswer": "25",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22838",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Love's Divine in 2003?",
+      "answers": [
+        "45",
+        "80",
+        "68",
+        "25"
+      ],
+      "correctAnswer": "68",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -558,6 +1152,18 @@
         "https://www.grammy.com/awards/38th-annual-grammy-awards/"
       ],
       "notes": "Facts drafted using label, chart and Grammy sources and original BRIT Awards videos. Existing five archive associations not repeated intentionally. Full final duplicate checks not yet run."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Second album, 1993–2003 collaborations, Human Being and early IV chart history",
+      "sources": [
+        "https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal",
+        "https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
+        "https://www.officialcharts.com/artist/26652/seal/",
+        "https://www.grammy.com/awards/38th-annual-grammy-awards/",
+        "https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
+      ],
+      "notes": "New 27 candidate questions drafted against Rhino reissue track listing, The Second Disc original release notes, Official Charts, Recording Academy and digital album credits. All new IDs and normalised prompts internally unique; earlier candidate review and cross-bank validation outstanding."
     }
   ],
   "outstanding": [
