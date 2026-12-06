@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: True Blue credits and Who's That Girl film/soundtrack expanded. Full cross-bank/staging semantic checks and provisional allocation clearance outstanding. No live connection.",
+  "status": "Written staging: 1986–87 film, tour and remix expansion; Like a Prayer started. Provisional pack and IDs; full semantic and staging clearance outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22362",
+    "last": "music_22382",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -2294,6 +2294,446 @@
         "Source: https://www.madonna.com/products/you-can-dance"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22363",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which character did Madonna portray in Shanghai Surprise?",
+      "answers": [
+        "Gloria Tatlock",
+        "Nikki Finn",
+        "Breathless Mahoney",
+        "Eva Perón"
+      ],
+      "correctAnswer": "Gloria Tatlock",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22364",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Shanghai Surprise?",
+      "answers": [
+        "James Foley",
+        "Alan Parker",
+        "Susan Seidelman",
+        "Jim Goddard"
+      ],
+      "correctAnswer": "Jim Goddard",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22365",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Tony Kenrick novel was adapted as Shanghai Surprise?",
+      "answers": [
+        "The Seven Day Soldiers",
+        "The Chicago Girl",
+        "Faraday's Flowers",
+        "Two for the Price of One"
+      ],
+      "correctAnswer": "Faraday's Flowers",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22366",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who sang the Shanghai Surprise title song with George Harrison?",
+      "answers": [
+        "Linda Ronstadt",
+        "Vicki Brown",
+        "Olivia Newton-John",
+        "Rita Coolidge"
+      ],
+      "correctAnswer": "Vicki Brown",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22367",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which film composer worked on Shanghai Surprise alongside George Harrison?",
+      "answers": [
+        "Michael Kamen",
+        "John Barry",
+        "Jerry Goldsmith",
+        "James Horner"
+      ],
+      "correctAnswer": "Michael Kamen",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22368",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which country did Madonna begin her 1987 Who's That Girl World Tour?",
+      "answers": [
+        "United States",
+        "Canada",
+        "United Kingdom",
+        "Japan"
+      ],
+      "correctAnswer": "Japan",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22369",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which British park hosted Madonna's first UK concert of the 1987 Who's That Girl World Tour?",
+      "answers": [
+        "Finsbury Park",
+        "Victoria Park",
+        "Roundhay Park",
+        "Hyde Park"
+      ],
+      "correctAnswer": "Roundhay Park",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22370",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which stadium hosted three London shows on Madonna's 1987 tour?",
+      "answers": [
+        "Stamford Bridge",
+        "Wembley Stadium",
+        "Twickenham Stadium",
+        "Highbury"
+      ],
+      "correctAnswer": "Wembley Stadium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mlvc.co.uk/performance-live/whos-that-girl-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22371",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which single opened Madonna's Who's That Girl World Tour setlist?",
+      "answers": [
+        "Open Your Heart",
+        "Dress You Up",
+        "Material Girl",
+        "True Blue"
+      ],
+      "correctAnswer": "Open Your Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22372",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song closed the set on Madonna's 1987 Who's That Girl World Tour?",
+      "answers": [
+        "Live to Tell",
+        "Into the Groove",
+        "La Isla Bonita",
+        "Holiday"
+      ],
+      "correctAnswer": "Holiday",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22373",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which concert video released in 1988 documented Madonna's 1987 Italian performances?",
+      "answers": [
+        "The Girlie Show",
+        "I'm Going to Tell You a Secret",
+        "Ciao Italia: Live from Italy",
+        "The Virgin Tour"
+      ],
+      "correctAnswer": "Ciao Italia: Live from Italy",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22374",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Japanese city hosted the concert filmed for Who's That Girl: Live in Japan?",
+      "answers": [
+        "Nagoya",
+        "Tokyo",
+        "Osaka",
+        "Kyoto"
+      ],
+      "correctAnswer": "Tokyo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22375",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two Italian cities supplied concert footage for Ciao Italia: Live from Italy?",
+      "answers": [
+        "Turin and Florence",
+        "Rome and Milan",
+        "Venice and Naples",
+        "Bologna and Genoa"
+      ],
+      "correctAnswer": "Turin and Florence",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22376",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two remixers reworked Everybody for Madonna's You Can Dance album?",
+      "answers": [
+        "Steve Thompson and Michael Barbiero",
+        "Shep Pettibone and Andy Wallace",
+        "Patrick Leonard and Stephen Bray",
+        "Bruce Forest and Frank Heller"
+      ],
+      "correctAnswer": "Bruce Forest and Frank Heller",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://drownedmadonna.com/albums/you-can-dance"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22377",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who mixed Over and Over for Madonna's You Can Dance album?",
+      "answers": [
+        "Mark Kamins and Reggie Lucas",
+        "Patrick Leonard and Stephen Bray",
+        "Steve Thompson and Michael Barbiero",
+        "Bruce Forest and Frank Heller"
+      ],
+      "correctAnswer": "Steve Thompson and Michael Barbiero",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://drownedmadonna.com/albums/you-can-dance"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22378",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track on You Can Dance retained its previously issued extended 12-inch mix?",
+      "answers": [
+        "Where's the Party",
+        "Physical Attraction",
+        "Everybody",
+        "Into the Groove"
+      ],
+      "correctAnswer": "Physical Attraction",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://drownedmadonna.com/albums/you-can-dance"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22379",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which musician played additional keyboards on the 1987 Everybody remix?",
+      "answers": [
+        "David Cole",
+        "Patrick Leonard",
+        "Bernard Edwards",
+        "Jonathan Moffett"
+      ],
+      "correctAnswer": "David Cole",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://drownedmadonna.com/albums/you-can-dance"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22380",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who wrote the liner notes for Madonna's original You Can Dance album?",
+      "answers": [
+        "Paul Gambaccini",
+        "David Hepworth",
+        "Simon Reynolds",
+        "Brian Chin"
+      ],
+      "correctAnswer": "Brian Chin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Artwork",
+        "Source: https://drownedmadonna.com/albums/you-can-dance"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22381",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which songwriter shared the writing credits for Spotlight with Madonna and Stephen Bray?",
+      "answers": [
+        "Brian Elliot",
+        "Peter Rafelson",
+        "Curtis Hudson",
+        "Billy Steinberg"
+      ],
+      "correctAnswer": "Curtis Hudson",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://drownedmadonna.com/albums/you-can-dance"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22382",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track on Like a Prayer was co-written with Prince?",
+      "answers": [
+        "Promise to Try",
+        "Love Song",
+        "Cherish",
+        "Oh Father"
+      ],
+      "correctAnswer": "Love Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -2373,12 +2813,27 @@
         "https://www.madonna.com/products/you-can-dance"
       ],
       "notes": "Consulted original liner note transcription, AFI catalogue, official artist discography, Official Charts, AllMusic and Rolling Stone. Targeted archive question/correct-answer keyword screen against 103550 records reviewed; no matching facts observed in the returned hits. Internal normalized wording, IDs and four distinct answers validated. Broader semantic and full archive exact comparisons remain open."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Shanghai Surprise, 1987 world tour, You Can Dance, initial Like a Prayer",
+      "sources": [
+        "https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+        "https://www.michaelkamen.com/catalogue/shanghai-surprise",
+        "https://drownedmadonna.com/tours/whos-that-girl-tour",
+        "https://mlvc.co.uk/performance-live/whos-that-girl-tour/",
+        "https://drownedmadonna.com/albums/you-can-dance",
+        "https://www.madonna.com/products/you-can-dance",
+        "https://www.madonna.com/products/like-a-prayer",
+        "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762"
+      ],
+      "notes": "AFI film credits, Michael Kamen official catalogue, published tour and remix discography and Rock Hall catalogue consulted. Reviewed targeted question/correct-answer keyword hits from the 103550-record archive; unrelated titles and artist-identification questions excluded from new wording. No duplicate facts identified within those hits. Internal normalized wording and four distinct answers checked. Full archive exact comparison and broader staging semantic review outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Complete 1986–87 film and tour research, including Shanghai Surprise, Who's That Girl world tour and You Can Dance remix credits, then Like a Prayer.",
+    "Continue Like a Prayer: album tracks, original credits, UK and US chart history, videos, awards, Pepsi campaign; revisit early details during full factual review.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
