@@ -377,3 +377,17 @@ The Clan of Xymox festival frame was too dark for identification and the Club No
 | Crystal Gayle | musicpic_00239 | [Asset and credits](../crystal-gayle/attribution.md) |
 
 The Counting Crows and Courteeners frames were too distant for reliable identification. The Connie Francis publicity photograph lacks a verified UK reuse basis. The Courtney Barnett, Courtney Pine, Colin Blunstone and Crystal Waters leads failed to download. The Creed reunion photograph remains a lead pending confirmation that the uploading management account could license the photographer's work. Resume with Crystal Waters and the remaining late-C entries.
+
+## Late C and early D artists
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Crowded House | musicpic_00240 | [Asset and credits](../crowded-house/attribution.md) |
+| Crystal Waters | musicpic_00241 | [Asset and credits](../crystal-waters/attribution.md) |
+| Jacky Sangster | musicpic_00242 | [Asset and credits](../culture-beat/attribution.md) |
+| Cyndi Lauper | musicpic_00243 | [Asset and credits](../cyndi-lauper/attribution.md) |
+| Daft Punk | musicpic_00244 | [Asset and credits](../daft-punk/attribution.md) |
+| Damien Rice | musicpic_00245 | [Asset and credits](../damien-rice/attribution.md) |
+| Daniel Powter | musicpic_00246 | [Asset and credits](../daniel-powter/attribution.md) |
+
+The original Elvert Barnes image resolved the Crystal Waters download hold. The licensed 2007 concert frame resolved Daft Punk without relying on a promotional image. The Crosby, Stills, Nash & Young publicity photo remains held for UK reuse. Culture Club, Cypress Hill, Damon Albarn and Daniel Bedingfield downloads still need accessible alternatives. Review the remaining early-D entries before moving past Daniel Powter.
