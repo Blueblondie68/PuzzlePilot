@@ -1,7 +1,7 @@
 {
   "artist": "Seal",
   "proposedPack": 844,
-  "status": "120 candidates staged; 120 records in cumulative final-review log; factual review complete, cross-bank checks remaining. Not connected.",
+  "status": "120 candidates staged; final factual review log complete; partial cross-bank comparison recorded; full bank and remaining semantic validation outstanding. Not connected.",
   "originalPacks": [
     25,
     29,
@@ -2979,6 +2979,15 @@
         "music_22907"
       ],
       "notes": "Retrieved official label listings, credit metadata, Official Charts, Apple Music editorial personnel notes, Mercury Studios concert release and track order, Santana's official track list and Warner Music Japan's concert credits. Corroborated Hits bookending tracks and Crazy songwriting via alternative sources because AllMusic Hits text search failed. Clarified Bowie as composition rather than performance. All answers and IDs retained; final cross-bank comparison and pictures outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Partial cross-bank ID and normalised wording comparison",
+      "sources": [
+        "https://github.com/Blueblondie68/PuzzlePilot/tree/190b663",
+        "https://github.com/Blueblondie68/PuzzlePilot/tree/music-audit-index/music-audit"
+      ],
+      "notes": "Internal 120 unique IDs and normalised question strings. Compared 2,791 parsed master records across packs 25, 29, 80, 833, 855, 834, 836, 840, 842, 871 and 911 at 190b663 (some include held or picture records). No exact normalised question or ID collisions in parsed records. Compared 7,666 record occurrences across 53 other music staging/held files (including repeated staged/held records; first 35 files counted ID-bearing question objects only, so unallocated drafts there are not yet comprehensively compared). No exact conflicts in checked records, no numeric 844 reservation detected in scanned metadata. Known relevant matches reviewed: existing Crazy, Prayer for the Dying, Killer and Kiss from a Rose artist-identification questions; Queen tribute and Buggles support-act questions differ from Seal candidate targets. Full ZIP not accessible in this room; no full-bank clearance or complete semantic comparison claimed. Pictures remain separate."
     }
   ],
   "outstanding": [
