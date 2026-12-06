@@ -1,7 +1,7 @@
 {
   "artist": "Seal",
   "proposedPack": 844,
-  "status": "Initial written research; provisional IDs and pack allocation; not connected. Comprehensive factual, semantic and allocation review pending.",
+  "status": "120 written candidates staged; two chart answers corrected from Official Charts. Further factual, allocation and semantic review pending; not connected.",
   "originalPacks": [
     25,
     29,
@@ -13,7 +13,7 @@
   "originalSearchNote": "Latest available ZIP: 103550 records at 164f161; current master 190b663 adds 1205. ZIP direct question/answer search found five relevant existing records, three indexed plus Buggles and Queen associations. Pack 844 absent on direct checks of master and six other branches; full staging reservation review pending.",
   "proposedIds": {
     "first": "music_22788",
-    "last": "music_22893",
+    "last": "music_22907",
     "status": "Provisional following Madonna music_22787; cross-branch allocation and exact/semantic comparison outstanding"
   },
   "questions": [
@@ -2316,7 +2316,7 @@
         "21",
         "16"
       ],
-      "correctAnswer": "16",
+      "correctAnswer": "13",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -2335,10 +2335,10 @@
       "answers": [
         "15",
         "10",
-        "21",
+        "17",
         "16"
       ],
-      "correctAnswer": "21",
+      "correctAnswer": "17",
       "difficulty": "Medium",
       "tags": [
         "Music",
@@ -2346,6 +2346,314 @@
         "Artist: Seal",
         "UK charts",
         "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22894",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Albums Chart peak of Seal's compilation Best: 1991–2004?",
+      "answers": [
+        "27",
+        "12",
+        "37",
+        "44"
+      ],
+      "correctAnswer": "27",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22895",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Albums Chart peak of System?",
+      "answers": [
+        "17",
+        "27",
+        "44",
+        "37"
+      ],
+      "correctAnswer": "37",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22896",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Albums Chart peak of Seal's 2008 album Soul?",
+      "answers": [
+        "17",
+        "27",
+        "12",
+        "4"
+      ],
+      "correctAnswer": "12",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22897",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Albums Chart peak of 6: Commitment?",
+      "answers": [
+        "37",
+        "11",
+        "17",
+        "27"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22898",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Amazing in 2007?",
+      "answers": [
+        "74",
+        "25",
+        "50",
+        "82"
+      ],
+      "correctAnswer": "74",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22899",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "What was the UK Singles Chart peak of Secret in 2010?",
+      "answers": [
+        "50",
+        "68",
+        "74",
+        "82"
+      ],
+      "correctAnswer": "82",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "UK charts",
+        "Source: https://www.officialcharts.com/artist/26652/seal/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22900",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "In which German city was Seal's One Night to Remember concert filmed in June 2005?",
+      "answers": [
+        "Hamburg",
+        "Cologne",
+        "Düsseldorf",
+        "Berlin"
+      ],
+      "correctAnswer": "Düsseldorf",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Concert films",
+        "Source: https://wmg.jp/seal/discography/3183"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22901",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which orchestra accompanied Seal for One Night to Remember?",
+      "answers": [
+        "Berlin Philharmonic",
+        "Vox Artis",
+        "London Symphony Orchestra",
+        "Royal Philharmonic Orchestra"
+      ],
+      "correctAnswer": "Vox Artis",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Concert films",
+        "Source: https://wmg.jp/seal/discography/3183"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22902",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Neil Young song did Seal perform on One Night to Remember?",
+      "answers": [
+        "Don't Let It Bring You Down",
+        "Harvest Moon",
+        "Old Man",
+        "Heart of Gold"
+      ],
+      "correctAnswer": "Don't Let It Bring You Down",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Cover versions",
+        "Source: https://wmg.jp/seal/discography/3183"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22903",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which David Bowie song appears on the One Night to Remember concert DVD?",
+      "answers": [
+        "Wild Is the Wind",
+        "Life on Mars?",
+        "Starman",
+        "Let Me Sleep Beside You"
+      ],
+      "correctAnswer": "Let Me Sleep Beside You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Cover versions",
+        "Source: https://wmg.jp/seal/discography/3183"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22904",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which song by The Killers appears on Seal's One Night to Remember concert recording?",
+      "answers": [
+        "Smile Like You Mean It",
+        "When You Were Young",
+        "Everything Will Be Alright",
+        "All These Things That I've Done"
+      ],
+      "correctAnswer": "Everything Will Be Alright",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Cover versions",
+        "Source: https://wmg.jp/seal/discography/3183"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22905",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Ashford and Simpson composition opens Seal's 2009 compilation Hits?",
+      "answers": [
+        "You're All I Need to Get By",
+        "I Am Your Man",
+        "Ain't No Mountain High Enough",
+        "Solid"
+      ],
+      "correctAnswer": "I Am Your Man",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Compilations",
+        "Source: https://www.allmusic.com/album/hits-mw0001802846"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22906",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Which Sylvester Stewart composition closes Seal's standard 2009 compilation Hits?",
+      "answers": [
+        "Thank You",
+        "Family Affair",
+        "Everyday People",
+        "Stand!"
+      ],
+      "correctAnswer": "Thank You",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Compilations",
+        "Source: https://www.allmusic.com/album/hits-mw0001802846"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22907",
+      "category": "Music",
+      "topic": "Seal",
+      "question": "Who shares the writing credit with Seal on Crazy?",
+      "answers": [
+        "Mark Batson",
+        "Stuart Price",
+        "Trevor Horn",
+        "Guy Sigsworth"
+      ],
+      "correctAnswer": "Guy Sigsworth",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Seal",
+        "Artist: Seal",
+        "Songwriting",
+        "Source: https://www.allmusic.com/album/hits-mw0001802846"
       ],
       "dailyEligible": true
     }
@@ -2419,6 +2727,16 @@
         "https://www.youtube.com/watch?v=AoBA5yPQfLY"
       ],
       "notes": "15 candidates supported by retrieved sources. Exact internal prompt check passed. No full cross-bank semantic check or earlier batch re-verification performed in this pass."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Official Charts corrections and compilation/concert release expansion",
+      "sources": [
+        "https://www.officialcharts.com/artist/26652/seal/",
+        "https://wmg.jp/seal/discography/3183",
+        "https://www.allmusic.com/album/hits-mw0001802846"
+      ],
+      "notes": "Opened Official Charts full artist chart history, Warner Music Japan One Night to Remember release notes and AllMusic Hits track listing. Corrected two provisional main UK album chart peaks: 7 to 13 and Standards to 17. Added 14 sourced candidates. Existing IDs preserved; comprehensive factual and cross-bank checks still outstanding."
     }
   ],
   "outstanding": [
