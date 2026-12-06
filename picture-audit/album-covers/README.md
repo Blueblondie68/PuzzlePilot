@@ -297,3 +297,17 @@ The [2005 VIBE Musicfest photographs](https://www.gettyimages.co.uk/detail/news-
 | Charlie Puth | musicpic_00194 | [Asset and credits](../charlie-puth/attribution.md) |
 
 The older Natalie Horler live image was too soft. The sharper 2016 event portrait is staged. The 1995 Catherine Wheel group photograph remains a lead pending corroboration of the uploader's rights. No usable images were verified for the skipped Cartel, Carter USM, Cassie, Cat Burns or Charlatans entries in this sweep. Resume the outstanding entries in this part of the index before continuing past the Charlie entries.
+
+## Open C entries through Charlie Musselwhite
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| CeCe Winans | musicpic_00195 | [Asset and credits](../cece-winans/attribution.md) |
+| Cerys Matthews | musicpic_00196 | [Asset and credits](../cerys-matthews/attribution.md) |
+| Chad Smith | musicpic_00197 | [Asset and credits](../chad-smith/attribution.md) |
+| Chappell Roan | musicpic_00198 | [Asset and credits](../chappell-roan/attribution.md) |
+| Charlie Daniels | musicpic_00199 | [Asset and credits](../charlie-daniels/attribution.md) |
+| Charlie McCoy | musicpic_00200 | [Asset and credits](../charlie-mccoy/attribution.md) |
+| Charlie Musselwhite | musicpic_00201 | [Asset and credits](../charlie-musselwhite/attribution.md) |
+
+The Catfish and the Bottlemen Lollapalooza photograph displays the band name on the bass drum. The CeCe Peniston concert lead is heavily backlit, and the studio portrait has conflicting date and creator metadata. The Celtic Woman logo gives away the answer. Keep these leads open for clearer alternatives or corroborated rights. Continue from the Charlie entries into the next C artists.
