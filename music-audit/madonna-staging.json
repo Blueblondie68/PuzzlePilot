@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: Erotica singles, videos and Girlie Show tour expansion. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: Erotica credits, Girlie Show setlist and 1992–93 films expanded. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22469",
+    "last": "music_22487",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -4648,6 +4648,402 @@
         "Source: https://www.mad-eyes.net/tours/girlie-show/"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22470",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which songwriter shares credit with Madonna and Shep Pettibone on Deeper and Deeper?",
+      "answers": [
+        "Tony Shimkin",
+        "Patrick Leonard",
+        "Stephen Bray",
+        "Mark Kamins"
+      ],
+      "correctAnswer": "Tony Shimkin",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22471",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which earlier Madonna hit is sampled in Deeper and Deeper?",
+      "answers": [
+        "Holiday",
+        "Cherish",
+        "Lucky Star",
+        "Vogue"
+      ],
+      "correctAnswer": "Vogue",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22472",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played alto saxophone on Madonna's Where Life Begins?",
+      "answers": [
+        "Lenny Pickett",
+        "Kenny G",
+        "Danny Wilensky",
+        "David Sanborn"
+      ],
+      "correctAnswer": "Danny Wilensky",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22473",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played piano on Madonna's Where Life Begins?",
+      "answers": [
+        "David Cole",
+        "James Preston",
+        "Patrick Leonard",
+        "Jai Winding"
+      ],
+      "correctAnswer": "James Preston",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22474",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who mixed Madonna's album track Where Life Begins?",
+      "answers": [
+        "George Karras",
+        "Jason Corsaro",
+        "Bob Clearmountain",
+        "Michael Verdick"
+      ],
+      "correctAnswer": "George Karras",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22475",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which guitarist is credited on Madonna's Deeper and Deeper?",
+      "answers": [
+        "Bruce Gaitsch",
+        "Nile Rodgers",
+        "Dann Huff",
+        "Paul Pesco"
+      ],
+      "correctAnswer": "Paul Pesco",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://www.youtube.com/watch?v=MvWVvA7Zmk8"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22476",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song did Madonna perform as the finale of the Girlie Show tour?",
+      "answers": [
+        "Rain",
+        "Vogue",
+        "Everybody",
+        "Holiday"
+      ],
+      "correctAnswer": "Everybody",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22477",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song from Erotica opened the Girlie Show tour?",
+      "answers": [
+        "Deeper and Deeper",
+        "Erotica",
+        "Fever",
+        "Rain"
+      ],
+      "correctAnswer": "Erotica",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22478",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who shares the official songwriting credit with Madonna on This Used to Be My Playground?",
+      "answers": [
+        "Shep Pettibone",
+        "Patrick Leonard",
+        "Stephen Bray",
+        "Andre Betts"
+      ],
+      "correctAnswer": "Shep Pettibone",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonna.com/products/single-this-used-to-be-my-playground"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22479",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's This Used to Be My Playground?",
+      "answers": [
+        "2",
+        "4",
+        "7",
+        "1"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22480",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "For which Golden Globe category was This Used to Be My Playground nominated?",
+      "answers": [
+        "Best Actress in a Musical or Comedy",
+        "Best Supporting Actress",
+        "Best Original Song",
+        "Best Original Score"
+      ],
+      "correctAnswer": "Best Original Song",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://goldenglobes.com/person/madonna/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22481",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which character did Madonna play in the 1992 film A League of Their Own?",
+      "answers": [
+        "Doris Murphy",
+        "Mae Mordabito",
+        "Dottie Hinson",
+        "Kit Keller"
+      ],
+      "correctAnswer": "Mae Mordabito",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Catalog/moviedetails/59298"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22482",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna in A League of Their Own?",
+      "answers": [
+        "Penny Marshall",
+        "Susan Seidelman",
+        "Alan Parker",
+        "James Foley"
+      ],
+      "correctAnswer": "Penny Marshall",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Catalog/moviedetails/59298"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22483",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which character did Madonna portray in Body of Evidence?",
+      "answers": [
+        "Gloria Tatlock",
+        "Nikki Finn",
+        "Sarah Jennings",
+        "Rebecca Carlson"
+      ],
+      "correctAnswer": "Rebecca Carlson",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22484",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna in Body of Evidence?",
+      "answers": [
+        "James Foley",
+        "Paul Verhoeven",
+        "Uli Edel",
+        "Abel Ferrara"
+      ],
+      "correctAnswer": "Uli Edel",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22485",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who wrote the screenplay for Body of Evidence?",
+      "answers": [
+        "Nicholas Pileggi",
+        "Brad Mirman",
+        "Joe Eszterhas",
+        "David Mamet"
+      ],
+      "correctAnswer": "Brad Mirman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film production",
+        "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22486",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which director cast Madonna as Sarah Jennings in Dangerous Game?",
+      "answers": [
+        "Abel Ferrara",
+        "Uli Edel",
+        "Martin Scorsese",
+        "Alan Parker"
+      ],
+      "correctAnswer": "Abel Ferrara",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.moma.org/calendar/events/5491"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22487",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which character did Madonna play in Dangerous Game?",
+      "answers": [
+        "Rebecca Carlson",
+        "Mae Mordabito",
+        "Gloria Tatlock",
+        "Sarah Jennings"
+      ],
+      "correctAnswer": "Sarah Jennings",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.moma.org/calendar/events/5491"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -4806,12 +5202,28 @@
         "https://en.wikipedia.org/wiki/The_Girlie_Show%3A_Live_Down_Under"
       ],
       "notes": "Verified new facts against retrieved official artist discography, Official Charts, contemporary Los Angeles Times tour coverage and published tour records. Targeted archive scan of 103550 question/correct-answer records for Madonna, Erotica, Girlie Show, Deeper and Deeper, Bad Girl and Live Down Under returned existing artist-identification questions and unrelated titles; these facts were not reused. Internal normalised wording and answer structure checked. Clarified music_22449 because Rain and Fever both reached UK number seven; original ID and answer preserved. Full all-bank exact and semantic comparisons remain outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Erotica personnel, Girlie Show and 1992–93 film credits",
+      "sources": [
+        "https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "https://mad-eyes.net/tours/girlie-show/setlist.htm",
+        "https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground",
+        "https://goldenglobes.com/person/madonna/",
+        "https://catalog.afi.com/Catalog/moviedetails/59298",
+        "https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+        "https://www.moma.org/calendar/events/5491",
+        "https://www.madonna.com/products/single-this-used-to-be-my-playground",
+        "https://www.youtube.com/watch?v=MvWVvA7Zmk8"
+      ],
+      "notes": "Checked track credits in MusicBrainz and label-supplied recording metadata; film facts in AFI and MoMA; song facts in official artist discography, Rhino and Golden Globes; setlist in published Mad-Eyes record. All 18 candidate prompts and IDs compared with the 103550-record 6 December archive: zero normalised wording and ID collisions. Manually reviewed relevant title and credited-person matches; no matching facts identified. Internal prompt and answer structure checked. Full cross-staging semantic comparison and final factual review remain outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue Erotica personnel, songwriting, remixes and Girlie Show setlist; then A League of Their Own, Body of Evidence, Dangerous Game, Bedtime Stories and Something to Remember.",
+    "Continue Bedtime Stories and Something to Remember, including I'll Remember, Secret, Take a Bow, Human Nature and collaborations; revisit remaining early singles and tour personnel in final review.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
