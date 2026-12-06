@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: additional charity performances, Hall of Fame, collaborations, awards and book/title material. Full factual, semantic and allocation review outstanding. No live connection.",
+  "status": "Written staging: title questions, later remix collaborations and 2027 Grammy nominations added. Final factual and semantic review and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22771",
+    "last": "music_22787",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -11292,6 +11292,358 @@
         "Source: https://www.madonna.com/products/something-to-remember"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22772",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Complete the title of the Madonna song from American Life: Nobody Knows ___.",
+      "answers": [
+        "Me",
+        "You",
+        "Us",
+        "Her"
+      ],
+      "correctAnswer": "Me",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Missing-word titles",
+        "Source: https://www.madonna.com/products/american-life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22773",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Complete the title of the Madonna song from American Life: Love ___.",
+      "answers": [
+        "Illusion",
+        "Confusion",
+        "Delusion",
+        "Profusion"
+      ],
+      "correctAnswer": "Profusion",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Missing-word titles",
+        "Source: https://www.madonna.com/products/american-life"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22774",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Complete the title of the Madonna song from MDNA: Beautiful ___.",
+      "answers": [
+        "Dreamer",
+        "Angel",
+        "Killer",
+        "Stranger"
+      ],
+      "correctAnswer": "Killer",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Missing-word titles",
+        "Source: https://www.madonna.com/products/mdna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22775",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Complete the title of the Madonna song from Rebel Heart: Borrowed ___.",
+      "answers": [
+        "Money",
+        "Time",
+        "Love",
+        "Dreams"
+      ],
+      "correctAnswer": "Time",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Missing-word titles",
+        "Source: https://www.madonna.com/products/rebel-heart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22776",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Complete the title of the Madonna song from the super deluxe edition of Rebel Heart: Graffiti ___.",
+      "answers": [
+        "Heart",
+        "Soul",
+        "Love",
+        "Wall"
+      ],
+      "correctAnswer": "Heart",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Missing-word titles",
+        "Source: https://www.madonna.com/products/rebel-heart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22777",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which American electronic dance duo features on the Party Rock Remix of Give Me All Your Luvin' on the deluxe edition of MDNA?",
+      "answers": [
+        "The Chainsmokers",
+        "The Crystal Method",
+        "Duck Sauce",
+        "LMFAO"
+      ],
+      "correctAnswer": "LMFAO",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.madonna.com/products/mdna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22778",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which artist first reinvented Madonna's Frozen in a remix that went viral on TikTok in 2021?",
+      "answers": [
+        "Alan Walker",
+        "Marshmello",
+        "Sickick",
+        "Kygo"
+      ],
+      "correctAnswer": "Sickick",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.madonna.com/blogs/news/tagged/may_2022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22779",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Nigerian singer features on the March 2022 version of Madonna and Sickick's Frozen?",
+      "answers": [
+        "Rema",
+        "Fireboy DML",
+        "Burna Boy",
+        "Wizkid"
+      ],
+      "correctAnswer": "Fireboy DML",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/blogs/news/tagged/may_2022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22780",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which American artist featured on the April 2022 version of Frozen with Madonna and Sickick?",
+      "answers": [
+        "070 Shake",
+        "SZA",
+        "Doja Cat",
+        "Tinashe"
+      ],
+      "correctAnswer": "070 Shake",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/blogs/news/tagged/may_2022"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22781",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which rapper collaborated with Madonna on the August 2022 single Material Gworrllllllll?",
+      "answers": [
+        "Lil Nas X",
+        "Lil Wayne",
+        "Missy Elliott",
+        "Saucy Santana"
+      ],
+      "correctAnswer": "Saucy Santana",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/blogs/news?page=5"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22782",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Dominican rapper collaborated with Madonna on a new remix of Hung Up in 2022?",
+      "answers": [
+        "Natti Natasha",
+        "La Insuperable",
+        "Tokischa",
+        "Cardi B"
+      ],
+      "correctAnswer": "Tokischa",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/blogs/news/madonna-releases-new-hung-up-remix-featuring-tokischa"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22783",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which category was Confessions II nominated for the 2027 Grammy Awards, as announced in 2026?",
+      "answers": [
+        "Best R&B Album",
+        "Best Dance/Electronic Album",
+        "Best Pop Vocal Album",
+        "Best Rock Album"
+      ],
+      "correctAnswer": "Best Dance/Electronic Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.grammy.com/albums/confessions-ii/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22784",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which category was Bring Your Love nominated for the 2027 Grammy Awards, as announced in 2026?",
+      "answers": [
+        "Best Pop Duo/Group Performance",
+        "Best Dance Pop Recording",
+        "Best Music Video",
+        "Best Pop Solo Performance"
+      ],
+      "correctAnswer": "Best Pop Duo/Group Performance",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.grammy.com/songs/bring-your-love/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22785",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song from Confessions II was nominated for Best Dance/Electronic Recording at the 2027 Grammys in the nominations announced in 2026?",
+      "answers": [
+        "Danceteria",
+        "Bring Your Love",
+        "Read My Lips",
+        "I Feel So Free"
+      ],
+      "correctAnswer": "I Feel So Free",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.grammy.com/songs/i-feel-so-free/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22786",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song from Confessions II was nominated for Best Dance Pop Recording at the 2027 Grammys in the nominations announced in 2026?",
+      "answers": [
+        "Bring Your Love",
+        "Read My Lips",
+        "Danceteria",
+        "I Feel So Free"
+      ],
+      "correctAnswer": "Danceteria",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.grammy.com/songs/danceteria/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22787",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two producers share production credits with Jacques Lu Cont on Madonna's Danceteria according to the Recording Academy?",
+      "answers": [
+        "David Guetta and Benny Benassi",
+        "Cirkut and Andrew Watt",
+        "Diplo and Avicii",
+        "William Orbit and Patrick Leonard"
+      ],
+      "correctAnswer": "Cirkut and Andrew Watt",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.grammy.com/songs/danceteria/"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -11694,12 +12046,29 @@
         "https://www.madonna.com/products/something-to-remember"
       ],
       "notes": "Official Charts, Rock Hall, Madonna official discography and contemporary reporting inspected; concert set lists and fan archive consulted for performance and publication details, to be corroborated in final review. Local bank.json loaded with 103550 questions; question/correct-answer keyword scan for Madonna, English Roses, Me Against the Music, Levitating, Playboi Carti, Be Careful, Rock and Roll Hall of Fame, Live Aid, Live 8 and Beautiful Stranger inspected. Avoided existing Britney Spears and Ricky Martin artist-identification facts. Internal normalised wording and ID uniqueness and answer structure passed. No full archive exact or exhaustive semantic clearance claimed."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Album title questions, 2021–22 remixes and 2027 Grammy nominations announced in 2026",
+      "sources": [
+        "https://www.madonna.com/products/rebel-heart",
+        "https://www.madonna.com/products/mdna",
+        "https://www.madonna.com/products/american-life",
+        "https://www.madonna.com/blogs/news/tagged/may_2022",
+        "https://www.madonna.com/blogs/news?page=5",
+        "https://www.madonna.com/blogs/news/madonna-releases-new-hung-up-remix-featuring-tokischa",
+        "https://www.grammy.com/albums/confessions-ii/",
+        "https://www.grammy.com/songs/bring-your-love/",
+        "https://www.grammy.com/songs/i-feel-so-free/",
+        "https://www.grammy.com/songs/danceteria/"
+      ],
+      "notes": "Read artist official album track listings and contemporary remix announcements, and Recording Academy individual song and album nomination records. The 2027 ceremony has not occurred; questions refer only to nominations. Local ZIP-derived bank.json loaded with 103550 records; question/correctAnswer targeted search for Madonna, relevant titles and remix collaborators returned 62 records. Relevant matches reviewed; no deliberately repeated facts, but search did not include every new alias. Internal normalised prompt and ID uniqueness and four distinct answers validated. Full bank and staging comparison and factual review remain open."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Review additional missing-word titles, later singles and outstanding research gaps; undertake full factual review of all candidates before final bank and staging checks.",
+    "Begin full factual review from music_22260, including source accessibility, accuracy and distractor ambiguity; record unresolved facts and genuine remaining coverage gaps, then complete semantic and allocation checks.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
