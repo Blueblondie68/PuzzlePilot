@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: expanded 1990s CD-single variants, selected remixes and 2022–25 compilations. Full factual, semantic and allocation review outstanding. No live connection.",
+  "status": "Written staging: additional charity performances, Hall of Fame, collaborations, awards and book/title material. Full factual, semantic and allocation review outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22754",
+    "last": "music_22771",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -10918,6 +10918,380 @@
         "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22755",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which year was Madonna inducted into the Rock & Roll Hall of Fame?",
+      "answers": [
+        "2012",
+        "2008",
+        "2004",
+        "2010"
+      ],
+      "correctAnswer": "2008",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://rockhall.com/inductees/madonna/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22756",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who introduced Madonna at her Rock & Roll Hall of Fame induction?",
+      "answers": [
+        "Justin Timberlake",
+        "Lenny Kravitz",
+        "Prince",
+        "David Bowie"
+      ],
+      "correctAnswer": "Justin Timberlake",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/blogs/news/madonna-and-her-rockandroll-hall-of-fame-induction"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22757",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which band performed Burning Up and Ray of Light in tribute to Madonna at her Rock & Roll Hall of Fame induction?",
+      "answers": [
+        "Blondie",
+        "Talking Heads",
+        "The Pretenders",
+        "Iggy Pop and the Stooges"
+      ],
+      "correctAnswer": "Iggy Pop and the Stooges",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live performances",
+        "Source: https://www.cbsnews.com/news/madonna-has-her-say-at-rock-hall-ceremony/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22758",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which city did Madonna perform at Live Aid in July 1985?",
+      "answers": [
+        "New York",
+        "Los Angeles",
+        "Philadelphia",
+        "London"
+      ],
+      "correctAnswer": "Philadelphia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live performances",
+        "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22759",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which then-unreleased song concluded Madonna's own set at Live Aid in 1985?",
+      "answers": [
+        "Open Your Heart",
+        "Love Makes the World Go Round",
+        "Live to Tell",
+        "True Blue"
+      ],
+      "correctAnswer": "Love Makes the World Go Round",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live performances",
+        "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22760",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which singer introduced Madonna at Live Aid in Philadelphia?",
+      "answers": [
+        "Bette Midler",
+        "Cher",
+        "Diana Ross",
+        "Tina Turner"
+      ],
+      "correctAnswer": "Bette Midler",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live performances",
+        "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22761",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song opened Madonna's set at Live 8 in Hyde Park in 2005?",
+      "answers": [
+        "Ray of Light",
+        "Music",
+        "Vogue",
+        "Like a Prayer"
+      ],
+      "correctAnswer": "Like a Prayer",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live performances",
+        "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22762",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which choir accompanied Madonna during her set at the London Live 8 concert?",
+      "answers": [
+        "Andraé Crouch Choir",
+        "The Kingdom Choir",
+        "London Community Gospel Choir",
+        "Harlem Gospel Choir"
+      ],
+      "correctAnswer": "London Community Gospel Choir",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live performances",
+        "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22763",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the title of Madonna's first children's picture book, published in 2003?",
+      "answers": [
+        "Yakov and the Seven Thieves",
+        "The English Roses",
+        "Mr. Peabody's Apples",
+        "Lotsa de Casha"
+      ],
+      "correctAnswer": "The English Roses",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Books",
+        "Source: https://www.theguardian.com/books/2003/mar/03/news.madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22764",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which title was announced as Madonna's fifth children's book for June 2005?",
+      "answers": [
+        "Lotsa de Casha",
+        "The English Roses",
+        "Mr. Peabody's Apples",
+        "The Adventures of Abdi"
+      ],
+      "correctAnswer": "Lotsa de Casha",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Books",
+        "Source: https://www.mad-eyes.net/news/2004/04_11.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22765",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Grammy category did Madonna and William Orbit win for Beautiful Stranger in 2000?",
+      "answers": [
+        "Best Dance Recording",
+        "Best Female Pop Vocal Performance",
+        "Best Rock Song",
+        "Best Song Written for a Motion Picture, Television or Other Visual Media"
+      ],
+      "correctAnswer": "Best Song Written for a Motion Picture, Television or Other Visual Media",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/beautiful-stranger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22766",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Me Against the Music by Britney Spears featuring Madonna?",
+      "answers": [
+        "4",
+        "6",
+        "2",
+        "1"
+      ],
+      "correctAnswer": "2",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22767",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which 2023 collaboration became Madonna's 64th UK Top 10 single in 2024?",
+      "answers": [
+        "Medellín",
+        "Popular",
+        "Levitating",
+        "Frozen (Sickick Remix)"
+      ],
+      "correctAnswer": "Popular",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22768",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which television series originally featured the single Popular by The Weeknd, Madonna and Playboi Carti on its soundtrack?",
+      "answers": [
+        "The Idol",
+        "Euphoria",
+        "The White Lotus",
+        "Succession"
+      ],
+      "correctAnswer": "The Idol",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.officialcharts.com/chart-news/the-weeknd-madonna-playboi-carti-top-official-trending-chart-with-popular/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22769",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which rapper joined Madonna as a guest vocalist on the 2020 remix of Dua Lipa's Levitating?",
+      "answers": [
+        "Nicki Minaj",
+        "Cardi B",
+        "Doja Cat",
+        "Missy Elliott"
+      ],
+      "correctAnswer": "Missy Elliott",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.officialcharts.com/chart-news/dua-lipa-announces-levitating-remix-featuring-madonna-and-missy-elliott__30336/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22770",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Dua Lipa remix album features the version of Levitating with Madonna and Missy Elliott?",
+      "answers": [
+        "Radical Optimism",
+        "Dua Lipa: Complete Edition",
+        "Club Future Nostalgia",
+        "Future Nostalgia: The Moonlight Edition"
+      ],
+      "correctAnswer": "Club Future Nostalgia",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.thelineofbestfit.com/news/latest-news/dua-lipa-missy-elliott-madonna-the-blessed-madonna-remix-levitating"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22771",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Complete the title of the Madonna song: Love Don't Live Here ___.",
+      "answers": [
+        "Today",
+        "Anymore",
+        "Forever",
+        "Again"
+      ],
+      "correctAnswer": "Anymore",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Missing-word titles",
+        "Source: https://www.madonna.com/products/something-to-remember"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -11299,12 +11673,33 @@
         "https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
       ],
       "notes": "Checked UK catalogue track lists (45cat), official Deeper and Deeper and Bedtime Stories pages, official 2022 compilation announcement and 2025 Veronica Electronica announcement. Opened local ZIP-derived bank.json (103550 records); keyword screen of question and correctAnswer fields returned 66 records, including existing artist identification, collaboration and similarly named songs. Reviewed music-category matches; no intentional repetition. This was a targeted review rather than exhaustive archive semantic clearance; not all newly added title aliases included. Internal normalised wording uniqueness, ID uniqueness and answer structure checked."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Hall of Fame, Live Aid/Live 8, children's books, Grammy award, 2003 and 2020–24 collaborations",
+      "sources": [
+        "https://rockhall.com/inductees/madonna/",
+        "https://www.madonna.com/blogs/news/madonna-and-her-rockandroll-hall-of-fame-induction",
+        "https://www.cbsnews.com/news/madonna-has-her-say-at-rock-hall-ceremony/",
+        "https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+        "https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
+        "https://www.theguardian.com/books/2003/mar/03/news.madonna",
+        "https://www.mad-eyes.net/news/2004/04_11.htm",
+        "https://www.madonna.com/products/beautiful-stranger",
+        "https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+        "https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "https://www.officialcharts.com/chart-news/the-weeknd-madonna-playboi-carti-top-official-trending-chart-with-popular/",
+        "https://www.officialcharts.com/chart-news/dua-lipa-announces-levitating-remix-featuring-madonna-and-missy-elliott__30336/",
+        "https://www.thelineofbestfit.com/news/latest-news/dua-lipa-missy-elliott-madonna-the-blessed-madonna-remix-levitating",
+        "https://www.madonna.com/products/something-to-remember"
+      ],
+      "notes": "Official Charts, Rock Hall, Madonna official discography and contemporary reporting inspected; concert set lists and fan archive consulted for performance and publication details, to be corroborated in final review. Local bank.json loaded with 103550 questions; question/correct-answer keyword scan for Madonna, English Roses, Me Against the Music, Levitating, Playboi Carti, Be Careful, Rock and Roll Hall of Fame, Live Aid, Live 8 and Beautiful Stranger inspected. Avoided existing Britney Spears and Ricky Martin artist-identification facts. Internal normalised wording and ID uniqueness and answer structure passed. No full archive exact or exhaustive semantic clearance claimed."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue additional later singles, awards, collaborations, missing-word titles and rarities; complete final factual review and full-bank/staging comparisons.",
+    "Review additional missing-word titles, later singles and outstanding research gaps; undertake full factual review of all candidates before final bank and staging checks.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
