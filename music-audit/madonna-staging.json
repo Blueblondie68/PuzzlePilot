@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: Confessions on a Dance Floor, Hard Candy and associated tours. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: Celebration, MDNA, Rebel Heart and selected tour details. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22663",
+    "last": "music_22685",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -8916,6 +8916,490 @@
         "Source: https://www.madonna.com/blogs/news/second-tel-aviv-show-announced"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22664",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which rapper appears on Revolver, one of the new recordings on Madonna's 2009 Celebration compilation?",
+      "answers": [
+        "Lil Wayne",
+        "Jay-Z",
+        "Kanye West",
+        "Ludacris"
+      ],
+      "correctAnswer": "Lil Wayne",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22665",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which British DJ shares a songwriting credit on Madonna's 2009 single Celebration?",
+      "answers": [
+        "Fatboy Slim",
+        "Pete Tong",
+        "Carl Cox",
+        "Paul Oakenfold"
+      ],
+      "correctAnswer": "Paul Oakenfold",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://mlvc.co.uk/celebration-record/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22666",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many tracks appeared on the original two-CD edition of Madonna's Celebration compilation?",
+      "answers": [
+        "40",
+        "42",
+        "36",
+        "30"
+      ],
+      "correctAnswer": "36",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Compilations",
+        "Source: https://drownedmadonna.com/albums/celebration"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22667",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which record label released Madonna's MDNA album in 2012?",
+      "answers": [
+        "Atlantic",
+        "Interscope",
+        "Sire",
+        "Island"
+      ],
+      "correctAnswer": "Interscope",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Record labels",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22668",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Italian DJ shares production credits on Girl Gone Wild and I'm Addicted?",
+      "answers": [
+        "Benny Benassi",
+        "Giorgio Moroder",
+        "Robert Miles",
+        "Gigi D'Agostino"
+      ],
+      "correctAnswer": "Benny Benassi",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22669",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which British singer shares a songwriting credit on Madonna's Gang Bang?",
+      "answers": [
+        "Robbie Williams",
+        "James Blunt",
+        "George Michael",
+        "Mika"
+      ],
+      "correctAnswer": "Mika",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22670",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which French DJ co-produced Madonna's Turn Up the Radio?",
+      "answers": [
+        "Bob Sinclar",
+        "Laurent Garnier",
+        "Martin Solveig",
+        "David Guetta"
+      ],
+      "correctAnswer": "Martin Solveig",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22671",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two guest artists feature on Madonna's Give Me All Your Luvin'?",
+      "answers": [
+        "Iggy Azalea and Sia",
+        "Nicki Minaj and M.I.A.",
+        "Rihanna and Beyoncé",
+        "Missy Elliott and Eve"
+      ],
+      "correctAnswer": "Nicki Minaj and M.I.A.",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22672",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which MDNA track was co-written with Julie Frost and Jimmy Harry?",
+      "answers": [
+        "Masterpiece",
+        "Falling Free",
+        "Love Spent",
+        "Some Girls"
+      ],
+      "correctAnswer": "Masterpiece",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22673",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track closes the original twelve-track edition of MDNA?",
+      "answers": [
+        "Masterpiece",
+        "Love Spent",
+        "Beautiful Killer",
+        "Falling Free"
+      ],
+      "correctAnswer": "Falling Free",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://musicbrainz.org/release/5607085e-abda-4cb3-a4da-6daf990929d1"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22674",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which MDNA bonus track features M.I.A.?",
+      "answers": [
+        "Best Friend",
+        "Falling Free",
+        "B-Day Song",
+        "Beautiful Killer"
+      ],
+      "correctAnswer": "B-Day Song",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22675",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was the show director of Madonna's MDNA Tour?",
+      "answers": [
+        "Hamish Hamilton",
+        "Michel Laprise",
+        "Jamie King",
+        "Vincent Paterson"
+      ],
+      "correctAnswer": "Michel Laprise",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22676",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Canadian company produced visuals for the MDNA Tour?",
+      "answers": [
+        "Moment Factory",
+        "Cirque Éloize",
+        "Lumiere Studios",
+        "Framestore"
+      ],
+      "correctAnswer": "Moment Factory",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22677",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer, whose real name is Thomas Wesley Pentz, worked on Madonna's Living for Love?",
+      "answers": [
+        "Avicii",
+        "Timbaland",
+        "David Guetta",
+        "Diplo"
+      ],
+      "correctAnswer": "Diplo",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22678",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Swedish DJ co-produced Madonna's Devil Pray?",
+      "answers": [
+        "Eric Prydz",
+        "Axwell",
+        "Avicii",
+        "Alesso"
+      ],
+      "correctAnswer": "Avicii",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22679",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which rapper shares production credits on Madonna's Illuminati?",
+      "answers": [
+        "Jay-Z",
+        "Kanye West",
+        "Lil Wayne",
+        "Nas"
+      ],
+      "correctAnswer": "Kanye West",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://drownedmadonna.com/albums/rebel-heart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22680",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which rapper features on Madonna's Veni Vidi Vici?",
+      "answers": [
+        "Nas",
+        "Drake",
+        "Kendrick Lamar",
+        "Snoop Dogg"
+      ],
+      "correctAnswer": "Nas",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://drownedmadonna.com/albums/rebel-heart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22681",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song closes the nineteen-track deluxe edition of Madonna's Rebel Heart?",
+      "answers": [
+        "Messiah",
+        "Wash All Over Me",
+        "HeartBreakCity",
+        "Rebel Heart"
+      ],
+      "correctAnswer": "Rebel Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://drownedmadonna.com/albums/rebel-heart"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22682",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which Canadian city did Madonna's Rebel Heart Tour actually begin in September 2015?",
+      "answers": [
+        "Vancouver",
+        "Ottawa",
+        "Montréal",
+        "Toronto"
+      ],
+      "correctAnswer": "Montréal",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22683",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Australian city hosted the closing performances of Madonna's Rebel Heart Tour?",
+      "answers": [
+        "Brisbane",
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "correctAnswer": "Sydney",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.universalmusic.ca/2017/08/16/madonna-rebel-heart-tour-concert-film-pre-order-starts-today-madonnas-birthday/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22684",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which US television network premiered Madonna's Rebel Heart Tour concert film in December 2016?",
+      "answers": [
+        "Showtime",
+        "HBO",
+        "NBC",
+        "ABC"
+      ],
+      "correctAnswer": "Showtime",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-to-premiere-on-showtime-dec-9th"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22685",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which year was the Rebel Heart Tour concert film released on DVD?",
+      "answers": [
+        "2015",
+        "2016",
+        "2018",
+        "2017"
+      ],
+      "correctAnswer": "2017",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://drownedmadonna.com/home-videos/rebel-heart-tour"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -9232,12 +9716,31 @@
         "https://www.otra.live/shows/sticky-and-sweet-tour-madonna"
       ],
       "notes": "Retrieved official artist discography and tour announcements, MusicBrainz track credits, Official Charts, Recording Academy award records, NME contemporary reviews, published tour booklet and Hard Candy liner-note transcription. Targeted archive query against 103550 records returned 230 hits including generic Jump references; reviewed relevant displayed hits and excluded the existing Hung Up sample (music_14371), album (music_12653) and 4 Minutes collaboration (music_13878) facts. Internal candidate/staging ID and normalised question uniqueness and four distinct answers validated. Full archive exact comparison, semantic review, additional source corroboration and cross-staging allocation still pending."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "2009–2017 compilation, songwriting, production and concert releases",
+      "sources": [
+        "https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
+        "https://mlvc.co.uk/celebration-record/",
+        "https://drownedmadonna.com/albums/celebration",
+        "https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+        "https://musicbrainz.org/release/5607085e-abda-4cb3-a4da-6daf990929d1",
+        "https://mlvc.co.uk/performance-live/the-mdna-tour/",
+        "https://drownedmadonna.com/albums/rebel-heart",
+        "https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282",
+        "https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today",
+        "https://www.universalmusic.ca/2017/08/16/madonna-rebel-heart-tour-concert-film-pre-order-starts-today-madonnas-birthday/",
+        "https://www.madonna.com/blogs/news/rebel-heart-tour-to-premiere-on-showtime-dec-9th",
+        "https://drownedmadonna.com/home-videos/rebel-heart-tour"
+      ],
+      "notes": "Retrieved official artist press releases, contemporary MDNA credits, MusicBrainz release credits, DrownedMadonna and Universal Music Canada. Searched local 103550-record archive question and correctAnswer fields for Madonna, MDNA, Rebel Heart, Girl Gone Wild, Turn Up the Radio, Masterpiece, Ghosttown, Celebration Tour, Living for Love, Devil Pray, W.E. and Give Me All Your Luvin. Reviewed returned hits; none reproduce new facts. Other aliases and full semantic and exact comparisons remain open. Internal normalised wording, ID uniqueness and four-option structure validated. Final corroboration and broader staging allocation checks outstanding."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue 2005–09 singles, remixes, 2026 Confessions reissues and related credits; Celebration, MDNA, Rebel Heart, Madame X, Celebration Tour and 2026 releases. Earlier research gaps remain open.",
+    "Expand 2009–2017 singles, remixes, W.E., Super Bowl performance, MDNA and Rebel Heart touring and additional personnel; then Madame X, Celebration Tour and 2026 releases. Earlier gaps remain open.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
