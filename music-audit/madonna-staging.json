@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Final factual review underway: 175 supported per cumulative recorded review; 353 remaining. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Final factual review underway: 220 supported per cumulative review, 308 remaining. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -3966,7 +3966,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/"
+        "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
+        "Source: https://www.latimes.com/archives/la-xpm-1990-12-15-ca-5774-story.html"
       ],
       "dailyEligible": true
     },
@@ -4010,7 +4011,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/madonnas-official-biggest-selling-albums__26462/"
+        "Source: https://www.officialcharts.com/chart-news/madonnas-official-biggest-selling-albums__26462/",
+        "Source: https://www.madonna.com/products/the-immaculate-collection"
       ],
       "dailyEligible": true
     },
@@ -4032,7 +4034,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "Source: https://mlvc.co.uk/immaculate-story/"
       ],
       "dailyEligible": true
     },
@@ -4040,7 +4043,7 @@
       "id": "music_22439",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which musician produced Madonna's Justify My Love?",
+      "question": "Which musician is credited as a producer of Justify My Love in Madonna's official discography?",
       "answers": [
         "Stephen Bray",
         "Lenny Kravitz",
@@ -4054,7 +4057,9 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "Source: https://drownedmadonna.com/singles/justify-my-love",
+        "Source: https://www.madonna.com/products/justify-my-love"
       ],
       "dailyEligible": true
     },
@@ -4076,7 +4081,8 @@
         "Madonna",
         "Artist: Madonna",
         "Samples",
-        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "Source: https://drownedmadonna.com/singles/justify-my-love"
       ],
       "dailyEligible": true
     },
@@ -4098,7 +4104,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
+        "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+        "Source: https://drownedmadonna.com/singles/justify-my-love"
       ],
       "dailyEligible": true
     },
@@ -4164,7 +4171,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/songs/madonna-justify-my-love/"
       ],
       "dailyEligible": true
     },
@@ -4186,7 +4194,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.officialcharts.com/songs/madonna-rescue-me/"
       ],
       "dailyEligible": true
     },
@@ -4260,7 +4269,7 @@
       "id": "music_22449",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which single from Madonna's Erotica album, released in the UK in March 1993, reached number seven there?",
+      "question": "Which single from Madonna's Erotica album entered the UK Singles Chart at its peak of number six on 3 April 1993?",
       "answers": [
         "Bad Girl",
         "Rain",
@@ -4274,7 +4283,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.madonna.com/products/erotica"
+        "Source: https://www.madonna.com/products/erotica",
+        "Source: https://www.officialcharts.com/songs/madonna-fever/"
       ],
       "dailyEligible": true
     },
@@ -4362,7 +4372,8 @@
         "Madonna",
         "Artist: Madonna",
         "UK charts",
-        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "Source: https://www.madonna.com/products/bad-girl"
       ],
       "dailyEligible": true
     },
@@ -4428,7 +4439,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.madonna.com/products/deeper-and-deeper"
+        "Source: https://www.madonna.com/products/deeper-and-deeper",
+        "Source: https://www.madonna.com/products/single-deeper-and-deeper"
       ],
       "dailyEligible": true
     },
@@ -4450,7 +4462,8 @@
         "Madonna",
         "Artist: Madonna",
         "Music videos",
-        "Source: https://www.madonna.com/products/deeper-and-deeper"
+        "Source: https://www.madonna.com/products/deeper-and-deeper",
+        "Source: https://www.madonna.com/products/single-deeper-and-deeper"
       ],
       "dailyEligible": true
     },
@@ -4560,7 +4573,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.latimes.com/archives/la-xpm-1993-09-27-ca-39494-story.html"
+        "Source: https://www.latimes.com/archives/la-xpm-1993-09-27-ca-39494-story.html",
+        "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
       ],
       "dailyEligible": true
     },
@@ -4582,7 +4596,8 @@
         "Madonna",
         "Artist: Madonna",
         "Tours",
-        "Source: https://www.mad-eyes.net/tours/girlie-show/"
+        "Source: https://www.mad-eyes.net/tours/girlie-show/",
+        "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
       ],
       "dailyEligible": true
     },
@@ -4648,7 +4663,8 @@
         "Madonna",
         "Artist: Madonna",
         "Concert films",
-        "Source: https://en.wikipedia.org/wiki/The_Girlie_Show%3A_Live_Down_Under"
+        "Source: https://en.wikipedia.org/wiki/The_Girlie_Show%3A_Live_Down_Under",
+        "Source: https://drownedmadonna.com/tours/girlie-show"
       ],
       "dailyEligible": true
     },
@@ -4703,18 +4719,19 @@
       "question": "In which Grammy award category was The Girlie Show: Live Down Under nominated in 1995?",
       "answers": [
         "Best Dance Recording",
-        "Best Long Form Music Video",
+        "Best Music Video, Long Form",
         "Best Pop Vocal Album",
         "Best Short Form Music Video"
       ],
-      "correctAnswer": "Best Long Form Music Video",
+      "correctAnswer": "Best Music Video, Long Form",
       "difficulty": "Medium",
       "tags": [
         "Music",
         "Madonna",
         "Artist: Madonna",
         "Awards",
-        "Source: https://www.mad-eyes.net/tours/girlie-show/"
+        "Source: https://www.mad-eyes.net/tours/girlie-show/",
+        "Source: https://www.grammy.com/songs/the-girlie-show-live-down-under-video/"
       ],
       "dailyEligible": true
     },
@@ -4736,7 +4753,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
       ],
       "dailyEligible": true
     },
@@ -4744,7 +4762,7 @@
       "id": "music_22471",
       "category": "Music",
       "topic": "Madonna",
-      "question": "Which earlier Madonna hit is sampled in Deeper and Deeper?",
+      "question": "Which earlier Madonna hit is referenced through re-sung lines near the end of Deeper and Deeper?",
       "answers": [
         "Holiday",
         "Cherish",
@@ -4758,7 +4776,9 @@
         "Madonna",
         "Artist: Madonna",
         "Samples",
-        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+        "Source: https://mlvc.co.uk/tracks/deeper-and-deeper/"
       ],
       "dailyEligible": true
     },
@@ -4780,7 +4800,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
       ],
       "dailyEligible": true
     },
@@ -4802,7 +4823,8 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
       ],
       "dailyEligible": true
     },
@@ -4824,7 +4846,8 @@
         "Madonna",
         "Artist: Madonna",
         "Production",
-        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+        "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
       ],
       "dailyEligible": true
     },
@@ -4846,7 +4869,9 @@
         "Madonna",
         "Artist: Madonna",
         "Musicians",
-        "Source: https://www.youtube.com/watch?v=MvWVvA7Zmk8"
+        "Source: https://www.youtube.com/watch?v=MvWVvA7Zmk8",
+        "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+        "Source: https://www.qobuz.com/us-en/album/erotica-madonna/0093624503163"
       ],
       "dailyEligible": true
     },
@@ -4912,7 +4937,8 @@
         "Madonna",
         "Artist: Madonna",
         "Songwriting",
-        "Source: https://www.madonna.com/products/single-this-used-to-be-my-playground"
+        "Source: https://www.madonna.com/products/single-this-used-to-be-my-playground",
+        "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground"
       ],
       "dailyEligible": true
     },
@@ -12216,12 +12242,43 @@
         "https://www.vogue.com/article/madonna-blonde-ambition-jean-paul-gaultier-cone-bra"
       ],
       "notes": "Checked retrieved Sessiondays and AllMusic credits, Rolling Stone musician and director interviews, Classic Pop, Madonna official I'm Breathless discography, TCM cast and music credits, Academy Awards 1991 result, Rock Hall catalogue, Qobuz track credits, AFI documentary catalogue, Mad-Eyes tour schedule and crew, DrownedMadonna LaserDisc catalogue, Recording Academy 34th ceremony record and Darryl Jones official biography. Clarified mixing attribution, Makuhari as an area of Chiba, European documentary title and cone-bra costume. Updated Grammy category to official ceremony wording; 1992 supported by the 34th awards record despite conflicting year on current artist biography. All 45 answers supported in this pass; prior 130 carried forward as recorded, not rechecked here. All IDs retained. Structure and normalised in-stage uniqueness passed; full bank and allocation checks remain open."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Final factual review music_22435–music_22479 (45 questions)",
+      "sources": [
+        "https://www.latimes.com/archives/la-xpm-1990-12-15-ca-5774-story.html",
+        "https://www.madonna.com/products/the-immaculate-collection",
+        "https://mlvc.co.uk/immaculate-story/",
+        "https://drownedmadonna.com/singles/justify-my-love",
+        "https://www.madonna.com/products/justify-my-love",
+        "https://drownedmadonna.com/albums/the-immaculate-collection",
+        "https://www.officialcharts.com/songs/madonna-justify-my-love/",
+        "https://www.officialcharts.com/songs/madonna-rescue-me/",
+        "https://www.officialcharts.com/songs/madonna-fever/",
+        "https://www.madonna.com/products/bad-girl",
+        "https://www.madonna.com/products/single-deeper-and-deeper",
+        "https://mlvc.co.uk/performance-live/the-girlie-show/",
+        "https://www.mad-eyes.net/tours/girlie-show/",
+        "https://drownedmadonna.com/tours/girlie-show",
+        "https://www.grammy.com/songs/the-girlie-show-live-down-under-video/",
+        "https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+        "https://mlvc.co.uk/tracks/deeper-and-deeper/",
+        "https://www.qobuz.com/us-en/album/erotica-madonna/0093624503163",
+        "https://mad-eyes.net/tours/girlie-show/setlist.htm",
+        "https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground",
+        "https://www.madonna.com/products/erotica",
+        "https://www.madonna.com/products/single-erotica",
+        "https://www.madonna.com/products/rain",
+        "https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3"
+      ],
+      "notes": "Web source results inspected: contemporary LA Times sponsorship report, official artist discography, Official Charts individual single records, specialist liner-note and tour archives, MusicBrainz, Qobuz, Recording Academy and Rhino. Corrected Fever chart peak in prompt to number six, verified by Official Charts despite artist site's number seven claim; replaced release month with documented chart entry date. Clarified Justify My Love production credit and the re-sung Vogue reference; updated Grammy category to official wording. All 45 facts supported after revisions; prior 175 carried forward from previous review record, not rechecked here. All IDs retained and exact in-stage structural validation passed. Full bank semantic and allocation checks remain open."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Final factual review: 175/528 supported per cumulative review. Resume music_22435; 353 remaining. Full semantic and allocation checks pending.",
+    "Final factual review: 220/528 supported per cumulative review. Resume music_22480; 308 remaining. Full semantic and allocation checks pending.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
