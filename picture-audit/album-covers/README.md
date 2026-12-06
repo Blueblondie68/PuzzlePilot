@@ -611,3 +611,23 @@ The Jimmy Page, Joan Armatrading and Joan Baez photos were obtained from the Com
 Kate Bush, Kiss and Led Zeppelin publicity photographs remain open for verified UK reuse or suitable alternatives. The Kate Nash interview still needs an original-source licence check. The Kelly Clarkson military photograph needs a verified UK reuse basis. The Kesha crop needs subject confirmation from the original image source. Other K and L entries in the artist directory remain open for the coverage review.
 
 Paused at the start of M so the additional artist can be included when work resumes.
+
+## Macy Gray through Myles Smith
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Macy Gray | musicpic_00369 | [Asset and credits](../macy-gray/attribution.md) |
+| Madonna | musicpic_00370 | [Asset and credits](../madonna/attribution.md) |
+| Mark Knopfler | musicpic_00371 | [Asset and credits](../mark-knopfler/attribution.md) |
+| Metallica | musicpic_00372 | [Asset and credits](../metallica/attribution.md) |
+| Michael Bublé | musicpic_00373 | [Asset and credits](../michael-buble/attribution.md) |
+| Mika | musicpic_00374 | [Asset and credits](../mika/attribution.md) |
+| Miley Cyrus | musicpic_00375 | [Asset and credits](../miley-cyrus/attribution.md) |
+| Missy Elliott | musicpic_00376 | [Asset and credits](../missy-elliott/attribution.md) |
+| Morrissey | musicpic_00377 | [Asset and credits](../morrissey/attribution.md) |
+| Muse | musicpic_00378 | [Asset and credits](../muse/attribution.md) |
+| Myles Smith | musicpic_00379 | [Asset and credits](../myles-smith/attribution.md) |
+
+Myles Smith was added to the picture pass on request. The artist directory already lists his two written questions in Pack 133.
+
+Manic Street Preachers, Mark Ronson and Moby downloads were rate-limited. The Marillion frame is too wide for confident group identification. Mariah Carey, Meat Loaf and Michael Jackson remain open for photographs with verified UK reuse rights. Other M directory entries remain on the coverage review. The main pass resumes at N.
