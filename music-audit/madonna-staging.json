@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: Ray of Light album, title track, Frozen, credits and awards. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: late Ray of Light singles, soundtrack releases, Music and Drowned World Tour. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22560",
+    "last": "music_22595",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -6650,6 +6650,776 @@
         "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22561",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Drowned World/Substitute for Love music video?",
+      "answers": [
+        "Walter Stern",
+        "Chris Cunningham",
+        "Jonas Åkerlund",
+        "Johan Renck"
+      ],
+      "correctAnswer": "Walter Stern",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.youtube.com/watch?v=6rsdGjNWiIw"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22562",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which musical ensemble's recording of Why I Follow the Tigers was sampled in Drowned World/Substitute for Love?",
+      "answers": [
+        "The London Symphony Orchestra",
+        "The Swingle Singers",
+        "The Alan Parsons Project",
+        "The San Sebastian Strings"
+      ],
+      "correctAnswer": "The San Sebastian Strings",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Samples",
+        "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22563",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two songwriters receive credits on Drowned World/Substitute for Love because of the sample?",
+      "answers": [
+        "Billy Steinberg and Tom Kelly",
+        "Peter Brown and Robert Rans",
+        "Rod McKuen and Anita Kerr",
+        "Curtiss Maldoon"
+      ],
+      "correctAnswer": "Rod McKuen and Anita Kerr",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22564",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which bonus track appeared on the original Japanese edition of Madonna's Ray of Light album?",
+      "answers": [
+        "Gone",
+        "Has to Be",
+        "Time Stood Still",
+        "Beautiful Stranger"
+      ],
+      "correctAnswer": "Has to Be",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Regional releases",
+        "Source: https://en.wikipedia.org/wiki/Ray_of_Light"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22565",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's The Power of Good-Bye music video?",
+      "answers": [
+        "Matthew Rolston",
+        "Walter Stern",
+        "Chris Cunningham",
+        "Johan Renck"
+      ],
+      "correctAnswer": "Matthew Rolston",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/the-power-of-goodbye"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22566",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which actor co-starred in Madonna's The Power of Good-Bye music video?",
+      "answers": [
+        "Antonio Banderas",
+        "Rupert Everett",
+        "Griffin Dunne",
+        "Goran Višnjić"
+      ],
+      "correctAnswer": "Goran Višnjić",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/the-power-of-goodbye"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22567",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's The Power of Good-Bye?",
+      "answers": [
+        "8",
+        "20",
+        "11",
+        "5"
+      ],
+      "correctAnswer": "11",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/the-power-of-goodbye"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22568",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Nothing Really Matters music video?",
+      "answers": [
+        "Brett Ratner",
+        "Johan Renck",
+        "Matthew Rolston",
+        "Walter Stern"
+      ],
+      "correctAnswer": "Johan Renck",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/nothing-really-matters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22569",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "For which category was Madonna's Nothing Really Matters video nominated at the 1999 MTV Video Music Awards?",
+      "answers": [
+        "Best Special Effects in a Video",
+        "Best Choreography in a Video",
+        "Video of the Year",
+        "Best New Artist in a Video"
+      ],
+      "correctAnswer": "Best Special Effects in a Video",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/nothing-really-matters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22570",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Nothing Really Matters?",
+      "answers": [
+        "20",
+        "11",
+        "38",
+        "93"
+      ],
+      "correctAnswer": "93",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/nothing-really-matters"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22571",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which 1999 film featured Madonna's Beautiful Stranger on its soundtrack?",
+      "answers": [
+        "The Next Best Thing",
+        "Notting Hill",
+        "Austin Powers: The Spy Who Shagged Me",
+        "Austin Powers in Goldmember"
+      ],
+      "correctAnswer": "Austin Powers: The Spy Who Shagged Me",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.madonna.com/products/beautiful-stranger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22572",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who shared the songwriting credit for Beautiful Stranger with Madonna?",
+      "answers": [
+        "Stephen Bray",
+        "William Orbit",
+        "Mirwais Ahmadzaï",
+        "Patrick Leonard"
+      ],
+      "correctAnswer": "William Orbit",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonna.com/products/beautiful-stranger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22573",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's Beautiful Stranger music video?",
+      "answers": [
+        "Brett Ratner",
+        "Guy Ritchie",
+        "Walter Stern",
+        "Jonas Åkerlund"
+      ],
+      "correctAnswer": "Brett Ratner",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/beautiful-stranger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22574",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which MTV Video Music Award did Madonna win for Beautiful Stranger in 1999?",
+      "answers": [
+        "Best Dance Video",
+        "Best Female Video",
+        "Video of the Year",
+        "Best Video from a Film"
+      ],
+      "correctAnswer": "Best Video from a Film",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/beautiful-stranger"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22575",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who starred opposite Madonna in the 2000 film The Next Best Thing?",
+      "answers": [
+        "Aidan Quinn",
+        "Warren Beatty",
+        "Rupert Everett",
+        "Antonio Banderas"
+      ],
+      "correctAnswer": "Rupert Everett",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.madonna.com/products/the-next-best-thing"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22576",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed The Next Best Thing, starring Madonna?",
+      "answers": [
+        "James Foley",
+        "John Schlesinger",
+        "Alan Parker",
+        "Guy Ritchie"
+      ],
+      "correctAnswer": "John Schlesinger",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Film",
+        "Source: https://www.mad-eyes.net/music/the-next-best-thing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22577",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song did Madonna write with William Orbit for The Next Best Thing besides recording American Pie?",
+      "answers": [
+        "Time Stood Still",
+        "Gone",
+        "Has to Be",
+        "Beautiful Stranger"
+      ],
+      "correctAnswer": "Time Stood Still",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.madonna.com/products/the-next-best-thing"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22578",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard 200 peak of The Next Best Thing soundtrack?",
+      "answers": [
+        "2",
+        "10",
+        "20",
+        "34"
+      ],
+      "correctAnswer": "34",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.mad-eyes.net/music/the-next-best-thing/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22579",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's cover of American Pie?",
+      "answers": [
+        "4",
+        "8",
+        "1",
+        "2"
+      ],
+      "correctAnswer": "1",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://en.wikipedia.org/wiki/Madonna_singles_discography"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22580",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which French producer worked with Madonna extensively on her 2000 album Music?",
+      "answers": [
+        "Laurent Garnier",
+        "Mirwais Ahmadzaï",
+        "Jean-Michel Jarre",
+        "David Guetta"
+      ],
+      "correctAnswer": "Mirwais Ahmadzaï",
+      "difficulty": "Easy",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/products/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22581",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which BRIT Award did Madonna win for the first time in 2001?",
+      "answers": [
+        "International Female Solo Artist",
+        "International Group",
+        "British Female Solo Artist",
+        "International Breakthrough Act"
+      ],
+      "correctAnswer": "International Female Solo Artist",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.madonna.com/products/music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22582",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which singer-songwriter and brother-in-law of Madonna originated the song that became Don't Tell Me?",
+      "answers": [
+        "Rick Nowels",
+        "Richard Page",
+        "David Foster",
+        "Joe Henry"
+      ],
+      "correctAnswer": "Joe Henry",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://www.madonna.com/products/dont-tell-me"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22583",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Don't Tell Me?",
+      "answers": [
+        "2",
+        "8",
+        "4",
+        "1"
+      ],
+      "correctAnswer": "4",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.madonna.com/products/dont-tell-me"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22584",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed the cowboy-themed music video for Madonna's Don't Tell Me?",
+      "answers": [
+        "Johan Renck",
+        "Jean-Baptiste Mondino",
+        "Guy Ritchie",
+        "Brett Ratner"
+      ],
+      "correctAnswer": "Jean-Baptiste Mondino",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/dont-tell-me"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22585",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who mastered Madonna's original 2000 Music album?",
+      "answers": [
+        "Tim Young",
+        "Ted Jensen",
+        "Bob Ludwig",
+        "Bernie Grundman"
+      ],
+      "correctAnswer": "Tim Young",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22586",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which mixer nicknamed Spike worked on Madonna's Music album?",
+      "answers": [
+        "Mark Endert",
+        "Sean Spuehler",
+        "Jake Davies",
+        "Mark Stent"
+      ],
+      "correctAnswer": "Mark Stent",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22587",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed Madonna's What It Feels Like for a Girl music video?",
+      "answers": [
+        "Brett Ratner",
+        "Walter Stern",
+        "Guy Ritchie",
+        "Jean-Baptiste Mondino"
+      ],
+      "correctAnswer": "Guy Ritchie",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Music videos",
+        "Source: https://www.madonna.com/products/what-it-feels-like-for-a-girl"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22588",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song was Madonna's first music video released as a DVD single?",
+      "answers": [
+        "Don't Tell Me",
+        "Music",
+        "Ray of Light",
+        "Frozen"
+      ],
+      "correctAnswer": "Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Video releases",
+        "Source: https://www.madonna.com/products/single-music"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22589",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which city did Madonna's Drowned World Tour actually open in June 2001?",
+      "answers": [
+        "Barcelona",
+        "Cologne",
+        "Milan",
+        "Paris"
+      ],
+      "correctAnswer": "Barcelona",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22590",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which venue hosted Madonna's first Drowned World Tour concert in 2001?",
+      "answers": [
+        "Wembley Arena",
+        "Fila Forum",
+        "Palais Omnisports de Paris-Bercy",
+        "Palau Sant Jordi"
+      ],
+      "correctAnswer": "Palau Sant Jordi",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://drownedmadonna.com/tours/drowned-world-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22591",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "At which venue was Madonna's Drowned World Tour concert recorded for HBO?",
+      "answers": [
+        "Staples Center",
+        "United Center",
+        "The Palace of Auburn Hills",
+        "Madison Square Garden"
+      ],
+      "correctAnswer": "The Palace of Auburn Hills",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://drownedmadonna.com/tours/drowned-world-tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22592",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which US television network broadcast Madonna's Drowned World Tour concert in August 2001?",
+      "answers": [
+        "CBS",
+        "HBO",
+        "NBC",
+        "ABC"
+      ],
+      "correctAnswer": "HBO",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22593",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two songs from Madonna's pre-1990 catalogue featured in the Drowned World Tour setlist?",
+      "answers": [
+        "Holiday and La Isla Bonita",
+        "Vogue and Like a Prayer",
+        "Material Girl and Into the Groove",
+        "Lucky Star and Borderline"
+      ],
+      "correctAnswer": "Holiday and La Isla Bonita",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22594",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which city hosted the final concert of Madonna's Drowned World Tour in September 2001?",
+      "answers": [
+        "Detroit",
+        "New York",
+        "Chicago",
+        "Los Angeles"
+      ],
+      "correctAnswer": "Los Angeles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22595",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two studio albums were the main focus of Madonna's Drowned World Tour?",
+      "answers": [
+        "Bedtime Stories and Ray of Light",
+        "Erotica and Bedtime Stories",
+        "Ray of Light and Music",
+        "Music and American Life"
+      ],
+      "correctAnswer": "Ray of Light and Music",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -6889,12 +7659,37 @@
         "https://www.officialcharts.com/artist/28948/madonna/"
       ],
       "notes": "Official artist discography, Recording Academy award pages, Qobuz track credits, Rhino retrospective, Independent song history and official music videos consulted. Actual 103550-record archive question/correct-answer keyword scan reviewed, including music_12582 (Frozen album), music_0346–0347 (artist identification), music_6431 (Power of Good-Bye artist) and music_17155 (MTV Europe Best Album award); none of those facts repeated in this batch. Internal normalized wording, IDs and answer structure checked. Full exact/semantic comparisons and other staging allocations pending."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "1998–2001 singles, soundtrack releases, Music and Drowned World Tour",
+      "sources": [
+        "https://www.youtube.com/watch?v=6rsdGjNWiIw",
+        "https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
+        "https://en.wikipedia.org/wiki/Ray_of_Light",
+        "https://www.madonna.com/products/the-power-of-goodbye",
+        "https://www.madonna.com/products/nothing-really-matters",
+        "https://www.madonna.com/products/beautiful-stranger",
+        "https://www.madonna.com/products/the-next-best-thing",
+        "https://www.mad-eyes.net/music/the-next-best-thing/",
+        "https://en.wikipedia.org/wiki/Madonna_singles_discography",
+        "https://www.madonna.com/products/music",
+        "https://www.qobuz.com/au-en/album/music-madonna/0093624786566",
+        "https://www.madonna.com/products/dont-tell-me",
+        "https://www.madonna.com/products/what-it-feels-like-for-a-girl",
+        "https://www.madonna.com/products/single-music",
+        "https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+        "https://drownedmadonna.com/tours/drowned-world-tour",
+        "https://en.wikipedia.org/wiki/Drowned_World_Tour",
+        "https://www.madonna.com/products/ray-of-light"
+      ],
+      "notes": "Official Madonna single and album pages, official Drowned World video, Qobuz credits and published tour schedules retrieved. Read the local archive bank.json (103550 records); reviewed targeted hits for Madonna, Drowned World, Substitute for Love, Beautiful Stranger, Next Best Thing, Time Stood Still, American Pie, Don't Tell Me, What It Feels Like for a Girl, Has to Be, Mirwais, Ray of Light, Nothing Really Matters, Power of Good-Bye, Joe Henry, Guy Sigsworth and San Sebastian Strings. No equivalent facts identified in those returned matches; not a full semantic or exhaustive alias check. Internal candidate/staging normalised question uniqueness, IDs and four-answer structure validated. All-bank exact comparison, final source verification and cross-staging allocations remain open."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue Ray of Light remaining singles, remixes, Japanese bonus track, recording and associated releases; then Beautiful Stranger, The Next Best Thing and Music.",
+    "Continue remaining Music album credits, single remixes and GHV2, then Die Another Day, American Life and Re-Invention tour. Revisit earlier gaps in final review.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
