@@ -1,7 +1,7 @@
 {
   "artist": "Myles Smith",
   "proposedPack": 846,
-  "status": "51 staged candidates; further factual/semantic and allocation review required; not connected.",
+  "status": "51 staged candidates; 46 source rechecked, five pending; cross-bank allocation and semantic checks outstanding; not connected.",
   "originalPacks": [
     133
   ],
@@ -572,7 +572,7 @@
       "id": "music_22933",
       "category": "Music",
       "topic": "Myles Smith",
-      "question": "Which song closes the standard 15-track edition of Myles Smith's debut studio album?",
+      "question": "Which track opens My Mess, My Heart, My Life. on the official standard CD edition?",
       "answers": [
         "Gold",
         "Lifetime",
@@ -882,7 +882,7 @@
       "id": "music_22947",
       "category": "Music",
       "topic": "Myles Smith",
-      "question": "Who is credited as producer of all six tracks on Myles Smith's You Promised a Lifetime EP?",
+      "question": "Which producer is credited on every track of Myles Smith's You Promised a Lifetime EP, including as co-producer of Sweet Love?",
       "answers": [
         "Gabe Simon",
         "Mark Ronson",
@@ -1175,6 +1175,80 @@
         "https://www.radiotimes.com/audio/myles-smith-profile-age-instagram-explained/"
       ],
       "notes": "Confirmed main Official UK Singles Chart peaks for Solo, Stargazing, Wait for You, Nice to Meet You, Drive Safe and main Albums Chart peaks for A Minute and debut album. Official store confirms album track order; BRITs biography confirms early career. Added 20 candidates. Full factual and semantic review outstanding."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "Source recheck of 46 staged records",
+      "verifiedIds": [
+        "music_22908",
+        "music_22909",
+        "music_22910",
+        "music_22911",
+        "music_22912",
+        "music_22913",
+        "music_22914",
+        "music_22915",
+        "music_22916",
+        "music_22917",
+        "music_22918",
+        "music_22919",
+        "music_22920",
+        "music_22921",
+        "music_22922",
+        "music_22923",
+        "music_22924",
+        "music_22925",
+        "music_22926",
+        "music_22927",
+        "music_22928",
+        "music_22929",
+        "music_22930",
+        "music_22931",
+        "music_22932",
+        "music_22933",
+        "music_22934",
+        "music_22935",
+        "music_22937",
+        "music_22938",
+        "music_22939",
+        "music_22940",
+        "music_22942",
+        "music_22943",
+        "music_22944",
+        "music_22945",
+        "music_22946",
+        "music_22947",
+        "music_22948",
+        "music_22949",
+        "music_22950",
+        "music_22951",
+        "music_22952",
+        "music_22953",
+        "music_22956",
+        "music_22957"
+      ],
+      "pendingIds": [
+        "music_22936",
+        "music_22941",
+        "music_22954",
+        "music_22955",
+        "music_22958"
+      ],
+      "sources": [
+        "https://www.brits.co.uk/news/2025/brits-2025-rising-star-shortlist-revealed/",
+        "https://www.officialcharts.com/artist/myles-smith/",
+        "https://www.officialcharts.com/albums/myles-smith-my-mess-my-heart-my-life/",
+        "https://www.sonymusic.co.uk/artist/myles-smith",
+        "https://www.sonymusic.ca/press_release/myles-smith-releases-new-ep-a-minute-a-moment",
+        "https://www.sonymusic.ca/press_release/myles-smith-releases-my-mess-my-heart-my-life",
+        "https://www.englishfolkexpo.com/official-folk-albums-chart-of-the-year-2024/",
+        "https://shop.mylessmith.co.uk/products/my-mess-my-heart-my-life-cd",
+        "https://www.qobuz.com/gb-en/album/you-promised-a-lifetime-myles-smith/p24m7btnvm1ua",
+        "https://www.qobuz.com/gb-en/album/my-mess-my-heart-my-life-myles-smith/j03ik2i2rzun7",
+        "https://music.apple.com/us/album/a-minute-a-moment/1810457254",
+        "https://principlemagazine.com/2025/02/19/myles-smith/"
+      ],
+      "notes": "Checked Official Singles Chart rather than midweek update, and Official Albums Chart. Confirmed six-track EP credits including co-producer Dominic Martinez on Sweet Love. Specified standard CD track ordering. Remaining biographical, nomination and festival items need further source checking. No cross-bank checks performed in this pass."
     }
   ],
   "outstanding": [
