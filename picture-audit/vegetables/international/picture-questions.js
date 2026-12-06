@@ -5,7 +5,7 @@ module.exports = [
     "id": "vegpic_00009",
     "category": "Food & Drink",
     "topic": "Kohlrabi",
-    "question": "Which brassica is pictured with round, swollen stems above the soil and leaves growing directly from their sides?",
+    "question": "Which brassica is pictured with a round, swollen stem above the soil with leaves growing directly from its sides?",
     "answers": [
       "Kohlrabi",
       "Swede",
