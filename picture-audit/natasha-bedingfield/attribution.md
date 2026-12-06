@@ -1,0 +1,3 @@
+# Photo credits
+
+- pp_0bef5a238be9.jpg (musicpic_00382) — [Natasha_Bedingfield_-_2016330204319_2016-11-25_Night_of_the_Proms_-_Sven_-_1D_X_II_-_0285_-_AK8I4621_mod_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Natasha_Bedingfield_-_2016330204319_2016-11-25_Night_of_the_Proms_-_Sven_-_1D_X_II_-_0285_-_AK8I4621_mod_%28cropped%29.jpg) by Sven Mandel. Prepared as a JPEG at quiz size. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Identification reference](https://commons.wikimedia.org/wiki/File:Natasha_Bedingfield_-_2016330204319_2016-11-25_Night_of_the_Proms_-_Sven_-_1D_X_II_-_0285_-_AK8I4621_mod_%28cropped%29.jpg).

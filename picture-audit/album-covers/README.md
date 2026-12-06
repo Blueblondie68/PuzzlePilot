@@ -631,3 +631,20 @@ Paused at the start of M so the additional artist can be included when work resu
 Myles Smith was added to the picture pass on request. The artist directory already lists his two written questions in Pack 133.
 
 Manic Street Preachers, Mark Ronson and Moby downloads were rate-limited. The Marillion frame is too wide for confident group identification. Mariah Carey, Meat Loaf and Michael Jackson remain open for photographs with verified UK reuse rights. Other M directory entries remain on the coverage review. The main pass resumes at N.
+
+## Nas through Normani
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Nas | musicpic_00380 | [Asset and credits](../nas/attribution.md) |
+| Natalie Imbruglia | musicpic_00381 | [Asset and credits](../natalie-imbruglia/attribution.md) |
+| Natasha Bedingfield | musicpic_00382 | [Asset and credits](../natasha-bedingfield/attribution.md) |
+| Neil Young | musicpic_00383 | [Asset and credits](../neil-young/attribution.md) |
+| Neneh Cherry | musicpic_00384 | [Asset and credits](../neneh-cherry/attribution.md) |
+| Nick Cave | musicpic_00385 | [Asset and credits](../nick-cave/attribution.md) |
+| Nina Simone | musicpic_00386 | [Asset and credits](../nina-simone/attribution.md) |
+| Noel Gallagher | musicpic_00387 | [Asset and credits](../noel-gallagher/attribution.md) |
+| Norah Jones | musicpic_00388 | [Asset and credits](../norah-jones/attribution.md) |
+| Normani | musicpic_00389 | [Asset and credits](../normani/attribution.md) |
+
+The Neil Diamond download was rate-limited. The available Nine Inch Nails frame is too dark for confident group identification. The Nick Jonas file has conflicting licence version statements that need checking against the original uploader. Nat King Cole, Nelly, New Order, Nicki Minaj, Nirvana and No Doubt remain open for suitable cleared photos. Further N entries remain on the coverage review. The main alphabetical pass resumes at O.
