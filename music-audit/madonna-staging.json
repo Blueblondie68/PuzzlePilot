@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: chronological first pass completed; detailed early singles, chart milestones and rarities expansion underway. Full factual, semantic and allocation review outstanding. No live connection.",
+  "status": "Written staging: expanded 1990s CD-single variants, selected remixes and 2022–25 compilations. Full factual, semantic and allocation review outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22736",
+    "last": "music_22754",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -10522,6 +10522,402 @@
         "Source: https://drownedmadonna.com/unreleased/warning-signs"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22737",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which earlier Madonna recording accompanied Rescue Me on the original UK CD single W0024CD?",
+      "answers": [
+        "Holiday",
+        "Everybody",
+        "Physical Attraction",
+        "Spotlight"
+      ],
+      "correctAnswer": "Spotlight",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22738",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which remixer is credited with David's Klub Mix of Madonna's Deeper and Deeper?",
+      "answers": [
+        "David Mancuso",
+        "David Foster",
+        "David Morales",
+        "David Guetta"
+      ],
+      "correctAnswer": "David Morales",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.madonna.com/products/deeper-and-deeper"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22739",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which earlier single's William Orbit mixes accompanied Madonna's Bad Girl on the original UK CD single W0154CD?",
+      "answers": [
+        "Rescue Me",
+        "Erotica",
+        "Vogue",
+        "Justify My Love"
+      ],
+      "correctAnswer": "Erotica",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22740",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which previously released True Blue song was included on the UK CD single of Madonna's Rain?",
+      "answers": [
+        "Open Your Heart",
+        "Live to Tell",
+        "White Heat",
+        "La Isla Bonita"
+      ],
+      "correctAnswer": "Open Your Heart",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22741",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which non-album track appeared in a Rough Mix Edit on the original UK CD single of Secret?",
+      "answers": [
+        "Supernatural",
+        "Your Honesty",
+        "Has to Be",
+        "Let Down Your Guard"
+      ],
+      "correctAnswer": "Let Down Your Guard",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22742",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the US Billboard Hot 100 peak of Madonna's Secret?",
+      "answers": [
+        "5",
+        "8",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "3",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "US charts",
+        "Source: https://www.madonna.com/products/bedtime-stories"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22743",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which British electronic duo supplied a remix of Madonna's Bedtime Story on the UK CD single W0285CD?",
+      "answers": [
+        "Leftfield",
+        "Orbital",
+        "Underworld",
+        "The Chemical Brothers"
+      ],
+      "correctAnswer": "Orbital",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22744",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song appeared in a Runaway Club Mix on its original UK CD single in 1995?",
+      "answers": [
+        "Human Nature",
+        "Bedtime Story",
+        "Secret",
+        "Take a Bow"
+      ],
+      "correctAnswer": "Human Nature",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22745",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song from the Girlie Show was included as a live recording on the UK CD single of Oh Father?",
+      "answers": [
+        "Everybody",
+        "Express Yourself",
+        "Fever",
+        "Why's It So Hard"
+      ],
+      "correctAnswer": "Why's It So Hard",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Live recordings",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22746",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Evita song accompanied You Must Love Me on the UK CD single W0378CD?",
+      "answers": [
+        "Latin Chant",
+        "Buenos Aires",
+        "Rainbow High",
+        "Santa Evita"
+      ],
+      "correctAnswer": "Rainbow High",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Soundtracks",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22747",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which British group remixed Madonna's Frozen for the UK CD single W0433CD?",
+      "answers": [
+        "Portishead",
+        "Stereo MC's",
+        "Massive Attack",
+        "Faithless"
+      ],
+      "correctAnswer": "Stereo MC's",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22748",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Ray of Light album track appeared in Sasha and Victor Calderone remixes on UK CD singles of Drowned World/Substitute for Love?",
+      "answers": [
+        "Sky Fits Heaven",
+        "Swim",
+        "Skin",
+        "Mer Girl"
+      ],
+      "correctAnswer": "Sky Fits Heaven",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22749",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Austrian production duo supplied a remix of Madonna's Nothing Really Matters?",
+      "answers": [
+        "Tosca",
+        "Booka Shade",
+        "Modeselektor",
+        "Kruder & Dorfmeister"
+      ],
+      "correctAnswer": "Kruder & Dorfmeister",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22750",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song accompanied Madonna's Don't Tell Me on the UK CD single W547CD1?",
+      "answers": [
+        "Amazing",
+        "Nobody's Perfect",
+        "Cyber-Raga",
+        "Gone"
+      ],
+      "correctAnswer": "Cyber-Raga",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "B-sides",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22751",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which British dance act provided the BA 12 Mix of Madonna's Music?",
+      "answers": [
+        "The Chemical Brothers",
+        "Groove Armada",
+        "Basement Jaxx",
+        "Faithless"
+      ],
+      "correctAnswer": "Groove Armada",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22752",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer remastered the remixes on Madonna's 2022 Finally Enough Love compilations?",
+      "answers": [
+        "Mike Dean",
+        "Stuart Price",
+        "William Orbit",
+        "Patrick Leonard"
+      ],
+      "correctAnswer": "Mike Dean",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22753",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Madonna single appears in the Madame X in the Sphinx Mix on Finally Enough Love?",
+      "answers": [
+        "Crave",
+        "I Rise",
+        "Living for Love",
+        "Medellín"
+      ],
+      "correctAnswer": "Medellín",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remixes",
+        "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22754",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "How many tracks were included on Madonna's 2025 Veronica Electronica remix project?",
+      "answers": [
+        "10",
+        "12",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "8",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Remix albums",
+        "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -10891,12 +11287,24 @@
         "https://drownedmadonna.com/unreleased"
       ],
       "notes": "Opened 45cat UK 12-inch catalogue and Official Charts retrospectives; consulted Sessiondays credits and DrownedMadonna interviews with Donna De Lory and Stephen Bray. Actual local bank.json contains 103550 records; targeted question/correctAnswer search for Madonna and early titles/associated artists returned 126 matches. Relevant Madonna and collaborator matches inspected; no deliberate repetition of existing artist-identification facts. Full exact and semantic archive comparisons remain outstanding; internal unique ID, normalised wording and answer structure checks passed. Rarities are described as unreleased where appropriate."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "1990s–2000 UK CD singles and selected 2022–25 remixes",
+      "sources": [
+        "https://www.45cat.com/cdsingle/artist/madonna/uk",
+        "https://www.madonna.com/products/deeper-and-deeper",
+        "https://www.madonna.com/products/bedtime-stories",
+        "https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today",
+        "https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
+      ],
+      "notes": "Checked UK catalogue track lists (45cat), official Deeper and Deeper and Bedtime Stories pages, official 2022 compilation announcement and 2025 Veronica Electronica announcement. Opened local ZIP-derived bank.json (103550 records); keyword screen of question and correctAnswer fields returned 66 records, including existing artist identification, collaboration and similarly named songs. Reviewed music-category matches; no intentional repetition. This was a targeted review rather than exhaustive archive semantic clearance; not all newly added title aliases included. Internal normalised wording uniqueness, ID uniqueness and answer structure checked."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue detailed 1990s and 2000s release catalogue, missing-word titles, rarities, collaborators and recent album credits; then complete factual and semantic review.",
+    "Continue additional later singles, awards, collaborations, missing-word titles and rarities; complete final factual review and full-bank/staging comparisons.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
