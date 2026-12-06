@@ -507,3 +507,16 @@ The Fleetwood Mac publicity image and Fergie government portrait remain held pen
 | Geri Halliwell | musicpic_00308 | [Asset and credits](../geri-halliwell/attribution.md) |
 
 The George Michael 25 Live frame was too soft at quiz size. The archival Houston photo remains a lead pending a verified reuse grant. Freddie Mercury already has staged picture coverage.
+
+## Gerry Rafferty through Gwen Stefani
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Gerry Rafferty | musicpic_00309 | [Asset and credits](../gerry-rafferty/attribution.md) |
+| Glen Campbell | musicpic_00310 | [Asset and credits](../glen-campbell/attribution.md) |
+| Gloria Estefan | musicpic_00311 | [Asset and credits](../gloria-estefan/attribution.md) |
+| Gloria Gaynor | musicpic_00312 | [Asset and credits](../gloria-gaynor/attribution.md) |
+| Grace Jones | musicpic_00313 | [Asset and credits](../grace-jones/attribution.md) |
+| Gwen Stefani | musicpic_00314 | [Asset and credits](../gwen-stefani/attribution.md) |
+
+The Gorillaz group-photo lead returned a missing file. The Green Day montage shows part of the band name on the bass drum. Both remain open for a suitable group photograph.
