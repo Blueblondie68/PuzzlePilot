@@ -520,3 +520,17 @@ The George Michael 25 Live frame was too soft at quiz size. The archival Houston
 | Gwen Stefani | musicpic_00314 | [Asset and credits](../gwen-stefani/attribution.md) |
 
 The Gorillaz group-photo lead returned a missing file. The Green Day montage shows part of the band name on the bass drum. Both remain open for a suitable group photograph.
+
+## Haddaway through Huey Lewis and the News
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Haddaway | musicpic_00315 | [Asset and credits](../haddaway/attribution.md) |
+| Haim | musicpic_00316 | [Asset and credits](../haim/attribution.md) |
+| Halsey | musicpic_00317 | [Asset and credits](../halsey/attribution.md) |
+| Hanson | musicpic_00318 | [Asset and credits](../hanson/attribution.md) |
+| Harry Styles | musicpic_00319 | [Asset and credits](../harry-styles/attribution.md) |
+| Hozier | musicpic_00320 | [Asset and credits](../hozier/attribution.md) |
+| Huey Lewis and the News | musicpic_00321 | [Asset and credits](../huey-lewis-and-the-news/attribution.md) |
+
+Heart and Hot Chocolate remain open for UK-cleared alternatives to the US Marine Corps photograph and the Billboard publicity photograph. The Human League montage requires review of its three constituent images and their credits. Hall & Oates, Heaven 17, Hilary Duff, Holly Johnson and Howard Jones remain open for suitable photographs.
