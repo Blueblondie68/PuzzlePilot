@@ -1,7 +1,7 @@
 {
   "artist": "Madonna",
   "proposedPack": 842,
-  "status": "Written staging: remaining Music material, GHV2, Die Another Day, Swept Away, American Life, Remixed & Revisited and Re-Invention tour. Full semantic and allocation checks outstanding. No live connection.",
+  "status": "Written staging: Confessions on a Dance Floor, Hard Candy and associated tours. Full semantic and allocation checks outstanding. No live connection.",
   "originalPacks": [
     20,
     21,
@@ -25,7 +25,7 @@
   "originalSearchNote": "6 Dec archive loaded 1058 packs, 103550 questions. 111 full-record Madonna string hits (including unrelated mentions and distractors), zero exact Madonna topic; 161 direct question/correct-answer hits on early-career related terms and aliases, music matches reviewed. Preserve existing questions. Earlier index contains 31 associations.",
   "proposedIds": {
     "first": "music_22260",
-    "last": "music_22630",
+    "last": "music_22663",
     "status": "Provisional, above archive maximum music_21591 and held Elton John range music_21592–music_22259. All staging IDs still to be checked."
   },
   "questions": [
@@ -8190,6 +8190,732 @@
         "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret"
       ],
       "dailyEligible": true
+    },
+    {
+      "id": "music_22631",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producer co-produced Madonna's Hung Up and Sorry?",
+      "answers": [
+        "Shep Pettibone",
+        "Stuart Price",
+        "William Orbit",
+        "Mirwais Ahmadzaï"
+      ],
+      "correctAnswer": "Stuart Price",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22632",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song closes the original Confessions on a Dance Floor album?",
+      "answers": [
+        "Like It or Not",
+        "Push",
+        "Jump",
+        "Isaac"
+      ],
+      "correctAnswer": "Like It or Not",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://www.madonna.com/products/confessions-on-a-dance-floor"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22633",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which city is identified in Madonna's official discography as the recording location for Confessions on a Dance Floor?",
+      "answers": [
+        "Paris",
+        "New York",
+        "Miami",
+        "London"
+      ],
+      "correctAnswer": "London",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Recording",
+        "Source: https://www.madonna.com/products/confessions-on-a-dance-floor"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22634",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which two Swedish songwriters share writing credits for Get Together with Madonna and Stuart Price?",
+      "answers": [
+        "Max Martin and Shellback",
+        "Christian Karlsson and Pontus Winnberg",
+        "Anders Bagge and Peer Åström",
+        "Benny Andersson and Björn Ulvaeus"
+      ],
+      "correctAnswer": "Anders Bagge and Peer Åström",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22635",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which French producer co-wrote Future Lovers with Madonna?",
+      "answers": [
+        "Bob Sinclar",
+        "Mirwais Ahmadzaï",
+        "David Guetta",
+        "Jean-Michel Jarre"
+      ],
+      "correctAnswer": "Mirwais Ahmadzaï",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22636",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which singer-songwriter shares writing credits on Jump with Madonna and Stuart Price?",
+      "answers": [
+        "Joe Henry",
+        "Rick Nowels",
+        "Richard Page",
+        "David Foster"
+      ],
+      "correctAnswer": "Joe Henry",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22637",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which guest vocalist appears on Madonna's album track Isaac?",
+      "answers": [
+        "Youssou N'Dour",
+        "Nusrat Fateh Ali Khan",
+        "Khaled",
+        "Yitzhak Sinwani"
+      ],
+      "correctAnswer": "Yitzhak Sinwani",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22638",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which London studio is credited for recording Madonna's Hung Up?",
+      "answers": [
+        "Abbey Road Studios",
+        "Trident Studios",
+        "Shirland Road Studios",
+        "RAK Studios"
+      ],
+      "correctAnswer": "Shirland Road Studios",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Recording studios",
+        "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22639",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Get Together?",
+      "answers": [
+        "9",
+        "7",
+        "2",
+        "5"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22640",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Madonna's Jump?",
+      "answers": [
+        "9",
+        "1",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "9",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22641",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Grammy album category did Confessions on a Dance Floor win in 2007?",
+      "answers": [
+        "Best Pop Vocal Album",
+        "Best Rock Album",
+        "Best R&B Album",
+        "Best Electronic/Dance Album"
+      ],
+      "correctAnswer": "Best Electronic/Dance Album",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.grammy.com/albums/confessions-on-a-dance-floor/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22642",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which venue hosted the opening concert of Madonna's 2006 Confessions Tour?",
+      "answers": [
+        "Hollywood Bowl",
+        "Wembley Arena",
+        "The Forum, Los Angeles",
+        "Madison Square Garden"
+      ],
+      "correctAnswer": "The Forum, Los Angeles",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.nme.com/news/music/madonna-484-1357018"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22643",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Welsh venue hosted the first UK date of Madonna's Confessions Tour?",
+      "answers": [
+        "Wrexham Racecourse Ground",
+        "Millennium Stadium",
+        "Cardiff International Arena",
+        "Swansea.com Stadium"
+      ],
+      "correctAnswer": "Millennium Stadium",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.nme.com/news/music/madonna-449-1363036"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22644",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Donna Summer song was combined with Future Lovers to open the Confessions Tour?",
+      "answers": [
+        "I Feel Love",
+        "Hot Stuff",
+        "Last Dance",
+        "Bad Girls"
+      ],
+      "correctAnswer": "I Feel Love",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.nme.com/news/music/madonna-449-1363036"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22645",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song closed Madonna's Confessions Tour concerts?",
+      "answers": [
+        "Sorry",
+        "Jump",
+        "Get Together",
+        "Hung Up"
+      ],
+      "correctAnswer": "Hung Up",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.nme.com/news/music/madonna-449-1363036"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22646",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was musical director of Madonna's Confessions Tour?",
+      "answers": [
+        "Kevin Antunes",
+        "Jai Winding",
+        "Stuart Price",
+        "Patrick Leonard"
+      ],
+      "correctAnswer": "Stuart Price",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22647",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who played drums on Madonna's Confessions Tour?",
+      "answers": [
+        "Steve Ferrone",
+        "Steve Sidelnyk",
+        "Jonathan Moffett",
+        "Omar Hakim"
+      ],
+      "correctAnswer": "Steve Sidelnyk",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22648",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which guitarist performed on the Confessions Tour alongside Madonna?",
+      "answers": [
+        "Monte Pittman",
+        "Bruce Gaitsch",
+        "Paul Pesco",
+        "Marc Moreau"
+      ],
+      "correctAnswer": "Monte Pittman",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Musicians",
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22649",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was credited with creating the parkour sequences for the Confessions Tour?",
+      "answers": [
+        "David Belle",
+        "Cyril Raffaelli",
+        "Damien Walters",
+        "Sébastien Foucan"
+      ],
+      "correctAnswer": "Sébastien Foucan",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Choreography",
+        "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22650",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who directed the concert film The Confessions Tour?",
+      "answers": [
+        "Alek Keshishian",
+        "Mark Romanek",
+        "Jonas Åkerlund",
+        "Hamish Hamilton"
+      ],
+      "correctAnswer": "Jonas Åkerlund",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22651",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which Grammy category did The Confessions Tour win in 2008?",
+      "answers": [
+        "Best Pop Vocal Album",
+        "Best Long Form Music Video",
+        "Best Short Form Music Video",
+        "Best Dance Recording"
+      ],
+      "correctAnswer": "Best Long Form Music Video",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Awards",
+        "Source: https://www.grammy.com/songs/the-confessions-tour/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22652",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which producing team worked on Madonna's Give It 2 Me and Heartbeat?",
+      "answers": [
+        "The Neptunes",
+        "The Matrix",
+        "Stargate",
+        "The Smeezingtons"
+      ],
+      "correctAnswer": "The Neptunes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Production",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22653",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which rapper features on Madonna's Hard Candy track Beat Goes On?",
+      "answers": [
+        "Jay-Z",
+        "Snoop Dogg",
+        "Missy Elliott",
+        "Kanye West"
+      ],
+      "correctAnswer": "Kanye West",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Collaborations",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22654",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which bonus track appeared on the Japanese edition of Madonna's Hard Candy?",
+      "answers": [
+        "Your Honesty",
+        "Has to Be",
+        "Ring My Bell",
+        "It's So Cool"
+      ],
+      "correctAnswer": "Ring My Bell",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Regional releases",
+        "Source: https://wmg.jp/madonna/discography/4634"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22655",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which track closes the original twelve-track Hard Candy album?",
+      "answers": [
+        "Miles Away",
+        "Voices",
+        "Spanish Lesson",
+        "Incredible"
+      ],
+      "correctAnswer": "Voices",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Album tracks",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22656",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Hard Candy album track has a songwriting credit for Hannon Lane alongside Madonna, Timbaland and Justin Timberlake, but not Danja?",
+      "answers": [
+        "Dance 2Night",
+        "Miles Away",
+        "4 Minutes",
+        "Devil Wouldn't Recognize You"
+      ],
+      "correctAnswer": "Dance 2Night",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22657",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which Hard Candy album track includes a songwriting credit for Joe Henry?",
+      "answers": [
+        "Heartbeat",
+        "Candy Shop",
+        "Spanish Lesson",
+        "Devil Wouldn't Recognize You"
+      ],
+      "correctAnswer": "Devil Wouldn't Recognize You",
+      "difficulty": "Hard",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Songwriting",
+        "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22658",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "What was the UK Singles Chart peak of Give It 2 Me?",
+      "answers": [
+        "3",
+        "9",
+        "7",
+        "1"
+      ],
+      "correctAnswer": "7",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "UK charts",
+        "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22659",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which stadium hosted the first concert of the Sticky & Sweet Tour in 2008?",
+      "answers": [
+        "Croke Park",
+        "Millennium Stadium, Cardiff",
+        "Wembley Stadium",
+        "Hampden Park"
+      ],
+      "correctAnswer": "Millennium Stadium, Cardiff",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/press-1-europe.htm"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22660",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which city was the Sticky & Sweet Tour concert film recorded?",
+      "answers": [
+        "Buenos Aires",
+        "Rio de Janeiro",
+        "Santiago",
+        "Mexico City"
+      ],
+      "correctAnswer": "Buenos Aires",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Concert films",
+        "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22661",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Which song from Evita did Madonna perform during the Buenos Aires shows recorded for Sticky & Sweet?",
+      "answers": [
+        "You Must Love Me",
+        "Another Suitcase in Another Hall",
+        "Buenos Aires",
+        "Don't Cry for Me Argentina"
+      ],
+      "correctAnswer": "Don't Cry for Me Argentina",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22662",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "Who was musical director of Madonna's Sticky & Sweet Tour?",
+      "answers": [
+        "Patrick Leonard",
+        "Jai Winding",
+        "Kevin Antunes",
+        "Stuart Price"
+      ],
+      "correctAnswer": "Kevin Antunes",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.otra.live/shows/sticky-and-sweet-tour-madonna"
+      ],
+      "dailyEligible": true
+    },
+    {
+      "id": "music_22663",
+      "category": "Music",
+      "topic": "Madonna",
+      "question": "In which city did Madonna perform the final concert of the Sticky & Sweet Tour in 2009?",
+      "answers": [
+        "Athens",
+        "Tel Aviv",
+        "London",
+        "Paris"
+      ],
+      "correctAnswer": "Tel Aviv",
+      "difficulty": "Medium",
+      "tags": [
+        "Music",
+        "Madonna",
+        "Artist: Madonna",
+        "Tours",
+        "Source: https://www.madonna.com/blogs/news/second-tel-aviv-show-announced"
+      ],
+      "dailyEligible": true
     }
   ],
   "verification": [
@@ -8483,12 +9209,35 @@
         "https://www.mad-eyes.net/tours/re-invention-tour/diary-1-north-america.htm"
       ],
       "notes": "Consulted official artist discography, Official Charts song pages, Golden Globes biography, Bond soundtrack credits, contemporary tour reports, published tour setlist and documentary credits, and video records. Targeted question/correct-answer review of local archive bank.json (103550 records) for Madonna, GHV2, American Life, Die Another Day, Swept Away, Re-Invention, Nothing Fails, Love Profusion, Mirwais, Your Honesty, X-Static Process, Guy Sigsworth and Hollywood Groove. Deliberately excluded existing Bond film facts film_0890–0892 and music_13879. No matching facts found in reviewed hits for new questions; not an exhaustive all-bank or staging semantic check. Internal normalised prompt and ID uniqueness and four distinct answers validated."
+    },
+    {
+      "date": "2026-12-06",
+      "scope": "2005–2009 album, singles, production, awards and tours",
+      "sources": [
+        "https://www.madonna.com/products/confessions-on-a-dance-floor",
+        "https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+        "https://www.grammy.com/albums/confessions-on-a-dance-floor/",
+        "https://www.grammy.com/songs/the-confessions-tour/",
+        "https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+        "https://www.nme.com/news/music/madonna-449-1363036",
+        "https://www.nme.com/news/music/madonna-484-1357018",
+        "https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+        "https://www.grammy.com/awards/50th-annual-grammy-awards/",
+        "https://www.madonna.com/blogs/news/hard-candy-official-press-release",
+        "https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+        "https://wmg.jp/madonna/discography/4634",
+        "https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd",
+        "https://www.madonna.com/blogs/news/second-tel-aviv-show-announced",
+        "https://www.mad-eyes.net/tours/sticky-and-sweet-tour/press-1-europe.htm",
+        "https://www.otra.live/shows/sticky-and-sweet-tour-madonna"
+      ],
+      "notes": "Retrieved official artist discography and tour announcements, MusicBrainz track credits, Official Charts, Recording Academy award records, NME contemporary reviews, published tour booklet and Hard Candy liner-note transcription. Targeted archive query against 103550 records returned 230 hits including generic Jump references; reviewed relevant displayed hits and excluded the existing Hung Up sample (music_14371), album (music_12653) and 4 Minutes collaboration (music_13878) facts. Internal candidate/staging ID and normalised question uniqueness and four distinct answers validated. Full archive exact comparison, semantic review, additional source corroboration and cross-staging allocation still pending."
     }
   ],
   "outstanding": [
     "Verify pack reservation and IDs against all written staging files and current branch heads",
     "Complete broader semantic comparison, including all written staging files and later master changes.",
-    "Continue Confessions on a Dance Floor, Confessions Tour, Hard Candy, Sticky & Sweet Tour and associated film and collaborations. Earlier detailed album/single gaps and final verification remain open.",
+    "Continue 2005–09 singles, remixes, 2026 Confessions reissues and related credits; Celebration, MDNA, Rebel Heart, Madame X, Celebration Tour and 2026 releases. Earlier research gaps remain open.",
     "True Blue through current 2026 releases, tours, production, collaborations, awards, film and television, rarities",
     "Pictures handled separately; final factual review and full bank validation before approval"
   ]
