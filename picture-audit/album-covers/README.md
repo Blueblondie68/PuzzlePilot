@@ -564,3 +564,21 @@ The evaluated Imagine Dragons, Incubus and Interpol photographs leave the perfor
 | Jethro Tull | musicpic_00337 | [Asset and credits](../jethro-tull/attribution.md) |
 
 The Jackson 5 and Janis Joplin publicity photographs remain open pending UK reuse clearance. The Jackson 5 photograph also includes the group name. The Jane’s Addiction montage needs review of the underlying credits and licences. Jack White, James, James Bay, James Blunt, Jason Derulo, Jay-Z, Jessie J and Jewel remain open for suitable photographs. The Jamiroquai frame identifies Jay Kay individually. Group coverage and the later J entries remain open. This is a record of the artists checked in this pass. Other J entries in the [artist directory](../../music-audit/artist-directory.csv) still need review.
+
+## Jimmy Page through Justin Timberlake
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Jimmy Page | musicpic_00338 | [Asset and credits](../jimmy-page/attribution.md) |
+| Joan Armatrading | musicpic_00339 | [Asset and credits](../joan-armatrading/attribution.md) |
+| Joan Baez | musicpic_00340 | [Asset and credits](../joan-baez/attribution.md) |
+| Joan Jett | musicpic_00341 | [Asset and credits](../joan-jett/attribution.md) |
+| Joe Jackson | musicpic_00342 | [Asset and credits](../joe-jackson/attribution.md) |
+| John Legend | musicpic_00343 | [Asset and credits](../john-legend/attribution.md) |
+| John Lydon | musicpic_00344 | [Asset and credits](../john-lydon/attribution.md) |
+| John Newman | musicpic_00345 | [Asset and credits](../john-newman/attribution.md) |
+| Johnny Marr | musicpic_00346 | [Asset and credits](../johnny-marr/attribution.md) |
+| Judas Priest | musicpic_00347 | [Asset and credits](../judas-priest/attribution.md) |
+| Justin Timberlake | musicpic_00348 | [Asset and credits](../justin-timberlake/attribution.md) |
+
+The Jimmy Page, Joan Armatrading and Joan Baez photos were obtained from the Commons file records linked in their credits. The evaluated government photographs for John Mellencamp, Joni Mitchell and Justin Bieber remain held pending a verified UK reuse basis. The publicity leads for Jim Morrison, Jimi Hendrix, Joe Cocker, John Lennon, Johnny Cash and Joy Division remain open for licence verification or alternatives. Additional J directory entries also remain open. Resume the main alphabetical pass at K.
