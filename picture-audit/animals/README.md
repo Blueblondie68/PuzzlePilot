@@ -75,3 +75,15 @@ The checked stag beetle, meerkat and gharial photographs remain open pending a u
 | Gharial | animalpic_00026 | [Asset and credits](reptiles/attribution.md) |
 
 The meerkat, European stag beetle and gharial leads are now represented by playable photographs.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Aardvark | animalpic_00027 | [Asset and credits](mammals/attribution.md) |
+| Red squirrel | animalpic_00028 | [Asset and credits](mammals/attribution.md) |
+| Leopard gecko | animalpic_00029 | [Asset and credits](reptiles/attribution.md) |
+| Clownfish | animalpic_00030 | [Asset and credits](fish/attribution.md) |
+| Red admiral | animalpic_00031 | [Asset and credits](insects/attribution.md) |
+
+The emperor tamarin lead remains open pending a usable JPEG.

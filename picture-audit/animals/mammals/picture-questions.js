@@ -168,5 +168,53 @@ module.exports = [
       "file": "pp_6c7dc2202dd5.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00027",
+    "category": "Science & Nature",
+    "topic": "Aardvark",
+    "question": "Which mammal is pictured with long upright ears and an elongated snout?",
+    "answers": [
+      "Giant anteater",
+      "Warthog",
+      "Aardvark",
+      "Armadillo"
+    ],
+    "correctAnswer": "Aardvark",
+    "difficulty": "Medium",
+    "tags": [
+      "Aardvark",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8193588c9b27.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00028",
+    "category": "Science & Nature",
+    "topic": "Red squirrel",
+    "question": "Which squirrel is pictured with reddish fur and prominent ear tufts?",
+    "answers": [
+      "Grey squirrel",
+      "Alpine marmot",
+      "Red squirrel",
+      "Eastern chipmunk"
+    ],
+    "correctAnswer": "Red squirrel",
+    "difficulty": "Easy",
+    "tags": [
+      "Red squirrel",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_916ef626ba9b.jpg"
+    },
+    "dailyEligible": true
   }
 ];

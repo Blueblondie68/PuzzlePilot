@@ -96,5 +96,29 @@ module.exports = [
       "file": "pp_8cf421e7b93d.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00029",
+    "category": "Science & Nature",
+    "topic": "Leopard gecko",
+    "question": "Which lizard is pictured with a spotted body and a thick tail?",
+    "answers": [
+      "Bearded dragon",
+      "Crested gecko",
+      "Green iguana",
+      "Leopard gecko"
+    ],
+    "correctAnswer": "Leopard gecko",
+    "difficulty": "Medium",
+    "tags": [
+      "Leopard gecko",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_103ffb47beb8.jpg"
+    },
+    "dailyEligible": true
   }
 ];

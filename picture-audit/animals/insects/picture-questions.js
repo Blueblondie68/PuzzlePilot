@@ -96,5 +96,29 @@ module.exports = [
       "file": "pp_9ee7c51aef89.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00031",
+    "category": "Science & Nature",
+    "topic": "Red admiral",
+    "question": "Which butterfly is pictured with red bands and white spots on otherwise dark wings?",
+    "answers": [
+      "Peacock butterfly",
+      "Small tortoiseshell",
+      "Red admiral",
+      "Painted lady"
+    ],
+    "correctAnswer": "Red admiral",
+    "difficulty": "Medium",
+    "tags": [
+      "Red admiral",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_d65cbc32fefb.jpg"
+    },
+    "dailyEligible": true
   }
 ];

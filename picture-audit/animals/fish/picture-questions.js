@@ -72,5 +72,29 @@ module.exports = [
       "file": "pp_5ca83994cdcd.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00030",
+    "category": "Science & Nature",
+    "topic": "Clownfish",
+    "question": "Which fish is pictured with orange colouring and bold white bands edged in black?",
+    "answers": [
+      "Copperband butterflyfish",
+      "Banggai cardinalfish",
+      "Clownfish",
+      "Royal gramma"
+    ],
+    "correctAnswer": "Clownfish",
+    "difficulty": "Easy",
+    "tags": [
+      "Clownfish",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_64a628c3327b.jpg"
+    },
+    "dailyEligible": true
   }
 ];
