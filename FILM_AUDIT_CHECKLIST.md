@@ -669,9 +669,9 @@ Expansion added 8 questions, IDs `film_16329`–`film_16336`, for 32 total. Expa
 
 Expansion added 14 questions, IDs `film_16248`–`film_16261`, for 35 total. Added supporting characters, production and the original film’s editing Oscar, plus the later sequels’ locations, scores and character arcs. Outstanding research includes a complete comparison of alternate sequel endings and specialist award nominations.
 
-**Final coverage review in progress.** Added two questions, `film_16430`–`film_16431`, for 37 total. Release-version records distinguish Jake’s fate in the original US and revised home-video endings of The Revenge. AFI confirms the visual effects Golden Raspberry. Wider sequel edition and specialist nomination records remain open. Unrelated films marketed under Jaws titles remain outside scope. **Sign-off pending.**
+**Earlier review.** Added two questions, `film_16430`–`film_16431`, for 37 total. Release-version records distinguish Jake’s fate in the original US and revised home-video endings of The Revenge. AFI confirms the visual effects Golden Raspberry. Wider sequel edition and specialist nomination records remain open. Unrelated films marketed under Jaws titles remain outside scope.
 
-
+**Signed off.** 37 questions across the four official features. AFI and the release-version records establish the later film’s visual-effects award and the contrasting endings. Claims about individual scenes appearing only in regional broadcasts of Jaws 2 were not corroborated by the available disc or studio records. Unofficial sequels marketed under Jaws titles remain outside scope.
 
 ### Pack 989 — Johnny English
 
@@ -691,4 +691,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981, 983, 985 and 989. The earlier research passes remain open wherever noted. Resume at Pack 987 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981, 983, 985, 987 and 989. The earlier research passes remain open wherever noted. Resume at Pack 991 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
