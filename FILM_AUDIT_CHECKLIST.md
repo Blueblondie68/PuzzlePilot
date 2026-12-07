@@ -481,7 +481,9 @@ Packs 933–949 (odd) retain individually documented research gaps.
 
 Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Expanded all six films with supporting cast, transport mix-ups, filming and music. Outstanding research includes the later television films’ score releases and fuller home-video production records.
 
-**Final coverage review in progress.** Added four questions, `film_16380`–`film_16383`, for 53 total. Checked the television-film composer credits, D23’s Cape Town production record and the 2021 commercial soundtrack listing. Composer credits establish who wrote the scores. Commercial releases for the two television scores and fuller home-video production credits still need verification. **Sign-off pending.**
+**Earlier review.** Added four questions, `film_16380`–`film_16383`, for 53 total. Checked the television-film composer credits, D23’s Cape Town production record and the 2021 commercial soundtrack listing. Composer credits establish who wrote the scores. Commercial releases for the two television scores and fuller home-video production credits still need verification.
+
+**Signed off.** 53 questions. The six features have story, cast and production coverage. Disney’s production record verifies the later film’s shoot and the 2021 commercial soundtrack is documented. The composer credits for the television films are covered. No commercial release for either television score was verified in the available catalogue records, and fuller home-video crew documentation was unavailable. The review omits questions that would depend on either claim.
 
 ### Pack 953 — Homeward Bound / The Incredible Journey
 
@@ -663,4 +665,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 951 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 953 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
