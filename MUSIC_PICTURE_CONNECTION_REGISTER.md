@@ -86,6 +86,10 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Blossoms | 848 | musicpic_00134 | pp_11155ad75a23.jpg | Written audit not certified complete |
 | B.o.B | 848 | musicpic_00102 | pp_1eac6697495e.jpg | Written audit not certified complete |
 
+| Bon Iver | 848 | musicpic_00136 | pp_bdcea650f894.jpg | Written audit not certified complete |
+| Bonnie Tyler | 848 | musicpic_00137 | pp_bc0b2cfafcf9.jpg | Written audit not certified complete |
+| Bowling for Soup | 848 | musicpic_00139 | pp_1692cd515f0f.jpg | Written audit not certified complete |
+
 ## Held candidates
 
 - ABC (`musicpic_00047`): possible existing allocation; reconcile before connecting.
@@ -94,6 +98,8 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 - Ann Wilson (`musicpic_00087`): source licence confirmed; positional identification in group photograph not independently supported by source caption. Hold pending clarification.
 
 - Bob Marley (`musicpic_00135`): original Commons image only 76 × 64 pixels; hold for a clearer licensed source.
+
+- Booker T. Jones (`musicpic_00138`): original Commons licence page inaccessible during independent verification; retain staged pending confirmation.
 
 ## Validation
 
@@ -120,3 +126,5 @@ Ten additional questions (Beth Ditto–Black Eyed Peas): all ten original Common
 Bloc Party: original Commons caption and CC BY-SA 3.0 licence verified; 1,058 ZIP packs and nine changed master packs checked for literal ID and filename collisions, existing Bloc Party song and vocalist questions reviewed for overlap, and Activity credits checked. JPEG markers, dimensions (565 × 650), and matching Git blob hashes verified. Activity asset and credit: `b5a0f08ee97322605c08172f8ee9f00a3fad3b45`. Full bank semantic review and actual display test not certified. Render approval pending; expected total after synchronisation 105,001.
 
 Blondie, Blossoms and B.o.B: independently checked Commons licence and caption metadata; removed Blondie’s conflicting source year from the question. B.o.B source carries a personality-rights notice for wider pre-launch rights review. Checked 1,058 ZIP pack files and nine post-ZIP changed master packs for literal IDs and filenames and picture-answer overlap, plus Activity credits. JPEG markers and dimensions checked and published asset Git blob hashes verified. Activity asset and credit commit `7ffbd55c1bb50506a2d0c85acd9d5f33d19ad0fa`. Full bank semantic review and actual display testing not certified. Render approval pending; expected total after synchronisation 105,004.
+
+Bon Iver, Bonnie Tyler and Bowling for Soup: independently checked Commons licence and caption metadata. Bon Iver source carries a personality-rights notice for wider pre-launch rights review. Checked 1,058 ZIP pack files and nine post-ZIP changed master packs for literal IDs and filenames; checked matching artist answers for picture-identification overlap, plus Activity credits. JPEG markers and dimensions checked and published asset Git blob hashes verified. Activity asset and credit commit `43ce774d59e0b760d20d399ba43fe8b952fe304a`. Full bank semantic review and actual display testing not certified. Render approval pending; expected total after synchronisation 105,007.

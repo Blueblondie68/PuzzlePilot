@@ -1900,6 +1900,81 @@ const questions = [
       "file": "pp_1eac6697495e.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00136",
+    "category": "Music",
+    "topic": "Bon Iver",
+    "question": "Which musical project is led by Justin Vernon, pictured at the Black Cat in Washington, DC?",
+    "answers": [
+      "Fleet Foxes",
+      "Bon Iver",
+      "Iron & Wine",
+      "The National"
+    ],
+    "correctAnswer": "Bon Iver",
+    "difficulty": "Medium",
+    "tags": [
+      "Bon Iver",
+      "Music",
+      "Picture Identification",
+      "Artist: Bon Iver",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_bdcea650f894.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00137",
+    "category": "Music",
+    "topic": "Bonnie Tyler",
+    "question": "Which singer is pictured at a press conference during Eurovision 2013?",
+    "answers": [
+      "Engelbert Humperdinck",
+      "Bonnie Tyler",
+      "Cascada’s Natalie Horler",
+      "Anouk"
+    ],
+    "correctAnswer": "Bonnie Tyler",
+    "difficulty": "Medium",
+    "tags": [
+      "Bonnie Tyler",
+      "Music",
+      "Picture Identification",
+      "Artist: Bonnie Tyler",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_bc0b2cfafcf9.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00139",
+    "category": "Music",
+    "topic": "Bowling for Soup",
+    "question": "Which American pop-punk band is pictured performing outside the American Airlines Center in Dallas?",
+    "answers": [
+      "Simple Plan",
+      "Bowling for Soup",
+      "New Found Glory",
+      "Good Charlotte"
+    ],
+    "correctAnswer": "Bowling for Soup",
+    "difficulty": "Medium",
+    "tags": [
+      "Bowling for Soup",
+      "Music",
+      "Picture Identification",
+      "Artist: Bowling for Soup",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1692cd515f0f.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 
