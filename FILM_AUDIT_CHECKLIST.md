@@ -252,6 +252,8 @@ Cloudy with a Chance of Meatballs (2009), Cloudy with a Chance of Meatballs 2 (2
 
 Deeper expansion added 21 questions, IDs `film_14569`–`film_14589`, for 52 total. Expanded the two features and all four mini-movies with the weather team, Tim’s contributions, the island’s redevelopment, the Live Corp facility, supporting voices, book and song credits, production design and Annie recognition. The shorts were checked against the Sony release or contemporary home-video coverage where available.
 
+**Signed off.** 52 questions across both features and four distinct mini-movies. Entertainment Tonight’s contemporary Blu-ray inventory names the same four films and confirms David Feiss’s directing credit. Super Manny and Earl Scouts appear in that inventory alongside the two other shorts. The web and home-video presentations do not add extra titles. https://www.etonline.com/movies/142910_Exclusive_Cloudy_with_a_Chance_of_Meatballs_2_Blu_ray_Mini_Movie
+
 ### Pack 889 — Conan
 
 Conan the Barbarian (1982 film) (1982), Conan the Destroyer (1984), Red Sonja (1985 film) (1985), Conan the Barbarian (2011 film) (2011), She Is Conann (2023). 40 questions, IDs `film_13889`–`film_13928`. Covers all three released Conan features, the Kalidor production tie to the 1985 Red Sonja and the revisionist She Is Conann. Includes the original revenge arc, Taramis and Dagoth, the talisman, the Mask of Acheron, casting, scores and awards. The later Red Sonja reboot and Kull’s separate character film are outside this pack. Title and character review found no matching fact.
@@ -708,4 +710,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 887 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 889 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
