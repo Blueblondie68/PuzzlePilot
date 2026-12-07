@@ -9100,7 +9100,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://music.apple.com/us/album/tom/1442900185"
     ],
     "dailyEligible": true
   },
@@ -9123,7 +9125,10 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://music.apple.com/us/album/tom/1442900185",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/tom-album_fvrcer.html"
     ],
     "dailyEligible": true
   },
@@ -9146,7 +9151,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/tom-album_fvrcer.html"
     ],
     "dailyEligible": true
   },
@@ -9169,7 +9175,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "B-sides",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=574474"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=574474",
+      "Source: https://superdeluxeedition.com/news/tom-jones-the-complete-decca-studio-albums-collection/"
     ],
     "dailyEligible": true
   },
@@ -9192,7 +9199,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "B-sides",
-      "Source: https://eil.com/shop/artistlist.asp?artistname=Tom-Jones"
+      "Source: https://eil.com/shop/artistlist.asp?artistname=Tom-Jones",
+      "Source: https://superdeluxeedition.com/news/tom-jones-the-complete-decca-studio-albums-collection/",
+      "Source: https://irish-charts.com/showitem.asp?cat=s&interpret=Tom+Jones&titel=Detroit+City"
     ],
     "dailyEligible": true
   },
@@ -9215,7 +9224,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "B-sides",
-      "Source: https://www.45cat.com/record/me389"
+      "Source: https://www.45cat.com/record/me389",
+      "Source: https://superdeluxeedition.com/news/tom-jones-the-complete-decca-studio-albums-collection/"
     ],
     "dailyEligible": true
   },
@@ -9238,7 +9248,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
+      "Source: https://musicbrainz.org/release/51fc4a04-d00d-3ee5-aca1-7084587adea0"
     ],
     "dailyEligible": true
   },
@@ -9261,7 +9272,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
+      "Source: https://musicbrainz.org/release/51fc4a04-d00d-3ee5-aca1-7084587adea0"
     ],
     "dailyEligible": true
   },
@@ -9284,7 +9296,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
+      "Source: https://www.allmusic.com/album/reload-mw0000067704",
+      "Source: https://www.groovespin.com/album/tom-jones-reload-89665"
     ],
     "dailyEligible": true
   },
@@ -9307,7 +9321,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
+      "Source: https://musicbrainz.org/release/51fc4a04-d00d-3ee5-aca1-7084587adea0",
+      "Source: https://www.groovespin.com/album/tom-jones-reload-89665"
     ],
     "dailyEligible": true
   },
@@ -9330,7 +9346,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
+      "Source: https://musicbrainz.org/release/51fc4a04-d00d-3ee5-aca1-7084587adea0"
     ],
     "dailyEligible": true
   },
@@ -9338,7 +9355,7 @@ const questions = [
     "id": "music_23894",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which producer worked on both Never Tear Us Apart and Baby It's Cold Outside for Reload?",
+    "question": "Who produced Tom Jones's duet with Cerys Matthews on Baby It's Cold Outside for Reload?",
     "answers": [
       "Jon Jacobs",
       "Tore Johansson",
@@ -9353,7 +9370,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
+      "Source: https://musicbrainz.org/release/51fc4a04-d00d-3ee5-aca1-7084587adea0",
+      "Source: https://www.groovespin.com/album/tom-jones-reload-89665"
     ],
     "dailyEligible": true
   },
@@ -9376,7 +9395,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
+      "Source: https://www.allmusic.com/album/reload-mw0000067704",
+      "Source: https://www.groovespin.com/album/tom-jones-reload-89665"
     ],
     "dailyEligible": true
   },
@@ -9422,7 +9443,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://djchicane.bandcamp.com/track/stoned-in-love"
+      "Source: https://djchicane.bandcamp.com/track/stoned-in-love",
+      "Source: https://djchicane.bandcamp.com/album/somersault",
+      "Source: https://musicbrainz.org/release/2f05fdc4-bab1-4c9c-b43e-99dd0b271d4b"
     ],
     "dailyEligible": true
   },
@@ -9537,7 +9560,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Live recording credits",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html",
+      "Source: https://www.45cat.com/vinyl/album/dkl1112",
+      "Source: https://www.allmusic.com/album/live-at-caesars-palace-mw0000034506/credits"
     ],
     "dailyEligible": true
   },
@@ -9560,7 +9585,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Live recording credits",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html",
+      "Source: https://www.45cat.com/vinyl/album/dkl1112",
+      "Source: https://www.allmusic.com/album/live-at-caesars-palace-mw0000034506/credits"
     ],
     "dailyEligible": true
   },
@@ -9583,7 +9610,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Live recording credits",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html",
+      "Source: https://www.45cat.com/vinyl/album/dkl1112",
+      "Source: https://www.allmusic.com/album/live-at-caesars-palace-mw0000034506/credits"
     ],
     "dailyEligible": true
   },
@@ -9606,7 +9635,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Live recording credits",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html",
+      "Source: https://www.45cat.com/vinyl/album/dkl1112",
+      "Source: https://www.allmusic.com/album/live-at-caesars-palace-mw0000034506/credits"
     ],
     "dailyEligible": true
   },
@@ -9616,12 +9647,12 @@ const questions = [
     "topic": "Tom Jones",
     "question": "Who was the lead trumpeter credited on Tom Jones's Live at Caesar's Palace album?",
     "answers": [
-      "Bobby Shaw",
+      "Bobby Shew",
       "Derek Watkins",
       "Kenny Baker",
       "Maynard Ferguson"
     ],
-    "correctAnswer": "Bobby Shaw",
+    "correctAnswer": "Bobby Shew",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -9629,7 +9660,10 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Live recording credits",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html",
+      "Source: https://www.45cat.com/vinyl/album/dkl1112",
+      "Source: https://www.allmusic.com/album/live-at-caesars-palace-mw0000034506/credits",
+      "Source: https://musicbrainz.org/release/dc5e1ae3-03d1-4e10-a273-2390de87eeda"
     ],
     "dailyEligible": true
   },
@@ -9652,7 +9686,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television music",
-      "Source: https://www.washingtonpost.com/archive/lifestyle/2003/10/31/its-not-unusual-for-jones-to-sing-the-blues/ec9e98cf-e588-424a-9ce8-8ea1c2e106d0/"
+      "Source: https://www.washingtonpost.com/archive/lifestyle/2003/10/31/its-not-unusual-for-jones-to-sing-the-blues/ec9e98cf-e588-424a-9ce8-8ea1c2e106d0/",
+      "Source: https://www.tomjones.com/blog/tomography/2003-cartoon-capers",
+      "Source: https://www.imdb.com/title/tt0376390/soundtrack/"
     ],
     "dailyEligible": true
   },
@@ -9675,7 +9711,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.tomjones.com/blog/tomography/2003-cartoon-capers"
+      "Source: https://www.tomjones.com/blog/tomography/2003-cartoon-capers",
+      "Source: https://duckdodgers.fandom.com/wiki/Tom_Jones"
     ],
     "dailyEligible": true
   },
@@ -9698,7 +9735,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tomjones.com/bio"
+      "Source: https://www.tomjones.com/bio",
+      "Source: https://www.itv.com/thevoice/articles/and-the-winner-is-mo"
     ],
     "dailyEligible": true
   },
@@ -9721,7 +9759,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tomjones.com/bio"
+      "Source: https://www.tomjones.com/bio",
+      "Source: https://www.standard.co.uk/showbiz/celebrity-news/tom-jones-to-make-acting-debut-7496551.html"
     ],
     "dailyEligible": true
   },
@@ -9744,7 +9783,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Awards",
-      "Source: https://www.tomjones.com/bio"
+      "Source: https://www.tomjones.com/bio",
+      "Source: https://www.youtube.com/watch?v=lydiRfg130Q"
     ],
     "dailyEligible": true
   },
@@ -9752,7 +9792,7 @@ const questions = [
     "id": "music_23912",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which musician's Bridge School Benefit concert featured Tom Jones in 2014?",
+    "question": "Which musician co-organised the Bridge School Benefit concert with Pegi Young that featured Tom Jones in 2014?",
     "answers": [
       "Paul McCartney",
       "Bob Dylan",
@@ -9767,7 +9807,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Concerts",
-      "Source: https://www.tomjones.com/bio"
+      "Source: https://www.tomjones.com/bio",
+      "Source: https://www.bridgeschool.org/concert"
     ],
     "dailyEligible": true
   },
@@ -9790,7 +9831,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Awards",
-      "Source: https://www.tomjones.com/bio"
+      "Source: https://www.tomjones.com/bio",
+      "Source: https://www.grammy.com/news/ten-time-grammy-winner-bob-dylan-be-honored-2015-musicares-person-year-25th/"
     ],
     "dailyEligible": true
   },
@@ -9813,7 +9855,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.youtube.com/watch?v=5lyDizahjIo"
+      "Source: https://www.youtube.com/watch?v=5lyDizahjIo",
+      "Source: https://www.youtube.com/watch?v=S7YDEUVuIYE",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones%3A_The_Right_Time"
     ],
     "dailyEligible": true
   }
