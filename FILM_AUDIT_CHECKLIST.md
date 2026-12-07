@@ -340,6 +340,8 @@ Dumb and Dumber (1994), Dumb and Dumberer: When Harry Met Lloyd (2003), Dumb and
 
 Deeper expansion added 16 questions, IDs `film_14828`–`film_14843`, for 53 total. Expanded the original road trip, the school prequel and the reunion film with supporting and cameo cast, Harry’s motivation, roadside incidents, two production locations and a soundtrack performance. The animated television series remains outside the pack.
 
+**Signed off.** 53 questions across the original, school prequel and 2014 sequel. Universal’s release page confirms the sequel’s parenthood premise and returning directors. The three central schemes, supporting roles, locations, score and song details are differentiated by release. The cartoon remains episodic. https://www.universalpicturesathome.com/movies/dumb-and-dumber-to
+
 ## Unused odd-numbered film packs 913–931
 
 Checked the ten proposed numbers across all seven branch heads before drafting. New question IDs start at film_14844. Pack 918 already covers Friday the 13th, so Pack 929 is reserved for distinct supplemental facts.
@@ -730,4 +732,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 909 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 913 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
