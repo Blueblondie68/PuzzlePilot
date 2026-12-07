@@ -800,6 +800,206 @@ const questions = [
       "file": "pp_e866043361dc.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00089",
+    "category": "Music",
+    "topic": "Arcade Fire",
+    "question": "Which Canadian indie rock band is pictured performing at the United Palace in 2007?",
+    "answers": [
+      "Broken Social Scene",
+      "Arcade Fire",
+      "The New Pornographers",
+      "Metric"
+    ],
+    "correctAnswer": "Arcade Fire",
+    "difficulty": "Medium",
+    "tags": [
+      "Arcade Fire",
+      "Music",
+      "Picture Identification",
+      "Artist: Arcade Fire",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_7d365a373917.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00090",
+    "category": "Music",
+    "topic": "Arctic Monkeys",
+    "question": "Which Sheffield band is pictured performing at Newcastle Academy?",
+    "answers": [
+      "Reverend and the Makers",
+      "Arctic Monkeys",
+      "Milburn",
+      "The Long Blondes"
+    ],
+    "correctAnswer": "Arctic Monkeys",
+    "difficulty": "Medium",
+    "tags": [
+      "Arctic Monkeys",
+      "Music",
+      "Picture Identification",
+      "Artist: Arctic Monkeys",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_59c2778635d8.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00091",
+    "category": "Music",
+    "topic": "Aretha Franklin",
+    "question": "Which soul singer is pictured onstage in Dallas in 2007?",
+    "answers": [
+      "Gladys Knight",
+      "Aretha Franklin",
+      "Dionne Warwick",
+      "Patti LaBelle"
+    ],
+    "correctAnswer": "Aretha Franklin",
+    "difficulty": "Medium",
+    "tags": [
+      "Aretha Franklin",
+      "Music",
+      "Picture Identification",
+      "Artist: Aretha Franklin",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_78c02df9056b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00092",
+    "category": "Music",
+    "topic": "Ariana Grande",
+    "question": "Which singer is pictured performing on the Dangerous Woman Tour?",
+    "answers": [
+      "Demi Lovato",
+      "Ariana Grande",
+      "Selena Gomez",
+      "Camila Cabello"
+    ],
+    "correctAnswer": "Ariana Grande",
+    "difficulty": "Medium",
+    "tags": [
+      "Ariana Grande",
+      "Music",
+      "Picture Identification",
+      "Artist: Ariana Grande",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_d80801648d60.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00093",
+    "category": "Music",
+    "topic": "Armand Van Helden",
+    "question": "Which American house DJ is pictured in this 2024 interview still?",
+    "answers": [
+      "Roger Sanchez",
+      "Armand Van Helden",
+      "David Morales",
+      "Todd Terry"
+    ],
+    "correctAnswer": "Armand Van Helden",
+    "difficulty": "Medium",
+    "tags": [
+      "Armand Van Helden",
+      "Music",
+      "Picture Identification",
+      "Artist: Armand Van Helden",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_db7c321e88ed.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00094",
+    "category": "Music",
+    "topic": "Art Blakey",
+    "question": "Which jazz drummer and bandleader is pictured during a 1982 interview at KJAZ?",
+    "answers": [
+      "Max Roach",
+      "Art Blakey",
+      "Elvin Jones",
+      "Philly Joe Jones"
+    ],
+    "correctAnswer": "Art Blakey",
+    "difficulty": "Medium",
+    "tags": [
+      "Art Blakey",
+      "Music",
+      "Picture Identification",
+      "Artist: Art Blakey",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_20524219d59a.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00095",
+    "category": "Music",
+    "topic": "Arturo Sandoval",
+    "question": "Which Cuban-born jazz trumpeter is pictured playing here?",
+    "answers": [
+      "Paquito D’Rivera",
+      "Arturo Sandoval",
+      "Dizzy Gillespie",
+      "Jon Faddis"
+    ],
+    "correctAnswer": "Arturo Sandoval",
+    "difficulty": "Medium",
+    "tags": [
+      "Arturo Sandoval",
+      "Music",
+      "Picture Identification",
+      "Artist: Arturo Sandoval",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_7cb13688fe46.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00098",
+    "category": "Music",
+    "topic": "Aston Barrett",
+    "question": "Which Jamaican bassist is pictured performing in La Plata in 2010?",
+    "answers": [
+      "Robbie Shakespeare",
+      "Aston Barrett",
+      "Errol Holt",
+      "Lloyd Parks"
+    ],
+    "correctAnswer": "Aston Barrett",
+    "difficulty": "Medium",
+    "tags": [
+      "Aston Barrett",
+      "Music",
+      "Picture Identification",
+      "Artist: Aston Barrett",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_2a18f8787c59.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 

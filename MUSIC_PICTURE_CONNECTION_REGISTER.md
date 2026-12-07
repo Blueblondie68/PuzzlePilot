@@ -39,6 +39,14 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Angus and Julia Stone | 848 | musicpic_00085 | pp_6b814f85c7f5.jpg | Written audit not certified complete |
 | Anita Baker | 848 | musicpic_00086 | pp_3af196a5bb64.jpg | Written audit not certified complete |
 | Anne-Marie | 848 | musicpic_00088 | pp_e866043361dc.jpg | Written audit not certified complete |
+| Arcade Fire | 848 | musicpic_00089 | pp_7d365a373917.jpg | Written audit not certified complete |
+| Arctic Monkeys | 848 | musicpic_00090 | pp_59c2778635d8.jpg | Written audit not certified complete |
+| Aretha Franklin | 848 | musicpic_00091 | pp_78c02df9056b.jpg | Written audit not certified complete |
+| Ariana Grande | 848 | musicpic_00092 | pp_d80801648d60.jpg | Written audit not certified complete |
+| Armand Van Helden | 848 | musicpic_00093 | pp_db7c321e88ed.jpg | Written audit not certified complete |
+| Art Blakey | 848 | musicpic_00094 | pp_20524219d59a.jpg | Written audit not certified complete |
+| Arturo Sandoval | 848 | musicpic_00095 | pp_7cb13688fe46.jpg | Written audit not certified complete |
+| Aston Barrett | 848 | musicpic_00098 | pp_2a18f8787c59.jpg | Written audit not certified complete |
 
 ## Held candidates
 
@@ -58,3 +66,5 @@ Eight additional questions (Alex Turner–Alison Mosshart): literal ID and filen
 Eight additional questions (Amy Grant–Andy Fletcher): checked literal IDs and filenames against nine changed master packs and Activity credits; reviewed recorded staged attribution; validated JPEG markers, dimensions and cross-repository blob SHA equality. Eleven earlier A-artist images already had Activity credits and were not reconnected; reconcile their exact question pack locations separately. Activity assets and credits: `82a767b4567877ad7d483c05f08977f91967cfde`. Full bank semantic audit, independent source recheck and live display test not certified; Render approval pending.
 
 Six additional questions (Andy Mackay–Anne-Marie): original Wikimedia Commons licence metadata checked; three stems simplified to avoid unsupported descriptive/date detail; 1,058 ZIP packs and all nine changed master packs checked for literal IDs and filenames, ZIP picture-answer matches checked; JPEG markers, dimensions and cross-repository blob SHA equality validated. Annie Lennox existing Activity credit retained, no duplicate connection. Activity assets and credits: `e75077d7b126850d19a9a64f969283b18e398d97`. Full semantic audit and live display test not certified; Render approval pending.
+
+Eight additional questions (Arcade Fire–Aston Barrett): original Commons licence versions verified; literal IDs and filenames checked against 1,058 ZIP packs and nine changed master packs; heuristic ZIP picture-answer overlap scan found no matches. JPEG markers, dimensions and cross-repository blob SHA equality validated. Original staged wording retained. Activity assets and credits: `5ff25e5306173cccae5636cd5afb1d08733d20e1`. Full semantic audit, independent confirmation of all caption details and live display test not certified; Render approval pending.
