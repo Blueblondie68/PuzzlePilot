@@ -644,6 +644,397 @@ const questions = [
       "Source: https://www.officialcharts.com/artist/11640/tom-jones/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23530",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which female singer was offered It's Not Unusual before Tom Jones recorded his hit version?",
+    "answers": [
+      "Lulu",
+      "Dusty Springfield",
+      "Sandie Shaw",
+      "Cilla Black"
+    ],
+    "correctAnswer": "Sandie Shaw",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Song history",
+      "Source: https://www.loudersound.com/features/tom-jones-the-voice"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23531",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who co-wrote It's Not Unusual with Tom Jones's manager Gordon Mills?",
+    "answers": [
+      "John Barry",
+      "Les Reed",
+      "Barry Mason",
+      "Tony Hatch"
+    ],
+    "correctAnswer": "Les Reed",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.45cat.com/record/f12062"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23532",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track appeared on the B-side of the original UK Decca single It's Not Unusual?",
+    "answers": [
+      "To Wait for Love (Is to Waste Your Life Away)",
+      "Breathless",
+      "Untrue",
+      "Once Upon a Time"
+    ],
+    "correctAnswer": "To Wait for Love (Is to Waste Your Life Away)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "B-sides",
+      "Source: https://www.45cat.com/record/f12062"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23533",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who produced Tom Jones's original recording of It's Not Unusual?",
+    "answers": [
+      "Mickie Most",
+      "George Martin",
+      "Andrew Loog Oldham",
+      "Peter Sullivan"
+    ],
+    "correctAnswer": "Peter Sullivan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.45cat.com/record/f12062"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23534",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriting partnership wrote To Wait for Love, the B-side of It's Not Unusual?",
+    "answers": [
+      "Jerry Leiber and Mike Stoller",
+      "Barry Mann and Cynthia Weil",
+      "Burt Bacharach and Hal David",
+      "John Lennon and Paul McCartney"
+    ],
+    "correctAnswer": "Burt Bacharach and Hal David",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.45cat.com/record/f12062"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23535",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song was on the B-side of Tom Jones's debut Decca single Chills and Fever?",
+    "answers": [
+      "Not Responsible",
+      "Breathless",
+      "Untrue",
+      "The Loser"
+    ],
+    "correctAnswer": "Breathless",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "B-sides",
+      "Source: https://www.popsike.com/Tom-Jones-Chills-and-Fever-Demo-DECCA-F11966/260787885677.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23536",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track backed Tom Jones's With These Hands on its original 1965 UK single?",
+    "answers": [
+      "Untrue",
+      "Breathless",
+      "The Loser",
+      "Some Other Guy"
+    ],
+    "correctAnswer": "Untrue",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "B-sides",
+      "Source: https://www.45cat.com/record/f12191"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23537",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did It's Not Unusual reach on the US Billboard Hot 100 in 1965?",
+    "answers": [
+      "Number 1",
+      "Number 23",
+      "Number 40",
+      "Number 10"
+    ],
+    "correctAnswer": "Number 10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "US charts",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23538",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which engineer is credited on the original recording of It's Not Unusual?",
+    "answers": [
+      "Ken Scott",
+      "Glyn Johns",
+      "Bill Price",
+      "Geoff Emerick"
+    ],
+    "correctAnswer": "Bill Price",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/64446a7c-ce90-38e1-9692-26ee59e2a0e5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23539",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song opens the original UK edition of the 1965 album Along Came Jones?",
+    "answers": [
+      "Skye Boat Song",
+      "I've Got a Heart",
+      "It's Not Unusual",
+      "Spanish Harlem"
+    ],
+    "correctAnswer": "I've Got a Heart",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://musicbrainz.org/release/64446a7c-ce90-38e1-9692-26ee59e2a0e5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23540",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Tom Jones UK album from 1966 includes his recordings of My Foolish Heart and Georgia on My Mind?",
+    "answers": [
+      "From the Heart",
+      "A-Tom-ic Jones",
+      "Delilah",
+      "Help Yourself"
+    ],
+    "correctAnswer": "From the Heart",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.qobuz.com/us-en/album/from-the-heart-tom-jones/dwlvqm55ellcb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23541",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who was credited as musical director on Tom Jones's recording of My Foolish Heart on From the Heart?",
+    "answers": [
+      "Johnny Harris",
+      "Les Reed",
+      "Kenny Woodman",
+      "Johnny Scott"
+    ],
+    "correctAnswer": "Johnny Scott",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/from-the-heart-tom-jones/dwlvqm55ellcb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23542",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which city completes the title of the second track on Tom Jones's From the Heart: You Came a Long Way from ___?",
+    "answers": [
+      "Chicago",
+      "Memphis",
+      "St Louis",
+      "New Orleans"
+    ],
+    "correctAnswer": "St Louis",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.qobuz.com/us-en/album/from-the-heart-tom-jones/dwlvqm55ellcb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23543",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who was credited as musical director on Tom Jones's 1966 recording of It's Magic?",
+    "answers": [
+      "Johnnie Spence",
+      "Johnny Harris",
+      "Charles Blackwell",
+      "Les Reed"
+    ],
+    "correctAnswer": "Johnny Harris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/from-the-heart-tom-jones/dwlvqm55ellcb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23544",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musician wrote the lyrics to Delilah, with music by Les Reed?",
+    "answers": [
+      "Barry Mason",
+      "Hal David",
+      "Jack Fishman",
+      "Gordon Mills"
+    ],
+    "correctAnswer": "Barry Mason",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23545",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriting duo wrote Tom Jones's I'm Coming Home?",
+    "answers": [
+      "Burt Bacharach and Hal David",
+      "Barry Mann and Cynthia Weil",
+      "Jerry Leiber and Mike Stoller",
+      "Les Reed and Barry Mason"
+    ],
+    "correctAnswer": "Les Reed and Barry Mason",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23546",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which skiffle singer co-wrote Tom Jones's 1967 hit I'll Never Fall in Love Again with Jimmy Currie?",
+    "answers": [
+      "Chris Barber",
+      "Tommy Steele",
+      "Lonnie Donegan",
+      "Chas McDevitt"
+    ],
+    "correctAnswer": "Lonnie Donegan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
   }
 ];
 
