@@ -1,0 +1,7 @@
+# Tom Jones — Pack 2000 (staged candidates)
+
+## 7 December 2026: early career and 1964–1967
+
+28 written candidates, IDs music_23502–music_23529, provisional pending staging-wide ID checks. Base master 6a686c6ca4220c37d07d873cb1a0d0e047b4f4ca confirmed unchanged from ZIP handover. New ZIP loaded 105,011 exported records. Targeted search of questions, answers and topics reviewed existing Tom Jones hits, Bond theme performer, related titles and collaborations; no repeated artist-identification questions. Branch comparisons found no Pack 2000 among returned changed files on eight branches (queen-picture-audit result capped at 300 files). Full allocation and semantic review outstanding, including music-audit-index and picture branch. Structural validation of candidates: unique stems/IDs, four distinct answer options and one correct answer. Official artist biography, Decca catalogue, Official Charts, Grammy records, History of Wales and secondary biography sources consulted; each candidate has a source URL. Independent final factual review outstanding; check conflicting birth-name forms and age at marriage/illness before asking those facts. No picture cleared yet.
+
+Next: deeper early singles, B-sides, album tracks, producers, musicians and songwriting credits, then 1968–1975 Decca years, television and Vegas. Continue through later career, collaborations, country recordings, albums, awards and The Voice. No artificial limit. Nothing connected to master or Render; deployment hold remains.
