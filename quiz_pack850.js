@@ -4163,6 +4163,972 @@ const questions = [
       "Source: https://www.davidbowie.com/blog/2026/1/23/station-to-station-50th-anniversary-vinyl-out-now"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23140",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the working title of Bowie's album Low?",
+    "answers": [
+      "New Music: Night and Day",
+      "Planned Accidents",
+      "Despite Straight Lines",
+      "Metrobolist"
+    ],
+    "correctAnswer": "New Music: Night and Day",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album history",
+      "Source: https://www.davidbowie.com/blog/tag/2017%2BAugust"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23141",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which photographer supplied the image for the cover of Low?",
+    "answers": [
+      "Brian Duffy",
+      "Steve Schapiro",
+      "Masayoshi Sukita",
+      "Terry O'Neill"
+    ],
+    "correctAnswer": "Steve Schapiro",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/low"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23142",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which French recording location were sessions for Low held in 1976?",
+    "answers": [
+      "Studio Davout",
+      "Pathé Marconi Studios",
+      "Château d'Hérouville",
+      "Miraval Studios"
+    ],
+    "correctAnswer": "Château d'Hérouville",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23143",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which producer used an Eventide Harmonizer to help create the distinctive drum sound on Low?",
+    "answers": [
+      "Ken Scott",
+      "Harry Maslin",
+      "Nile Rodgers",
+      "Tony Visconti"
+    ],
+    "correctAnswer": "Tony Visconti",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/2013/2013/01/14/happy-birthday-low"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23144",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which instrumental opens the original Low album?",
+    "answers": [
+      "Speed of Life",
+      "Art Decade",
+      "Weeping Wall",
+      "Warszawa"
+    ],
+    "correctAnswer": "Speed of Life",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/low"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23145",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which instrumental closes the original Low album?",
+    "answers": [
+      "Speed of Life",
+      "Subterraneans",
+      "Art Decade",
+      "Weeping Wall"
+    ],
+    "correctAnswer": "Subterraneans",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/low"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23146",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track from Low is credited jointly to Bowie and Brian Eno?",
+    "answers": [
+      "Art Decade",
+      "Weeping Wall",
+      "Warszawa",
+      "Speed of Life"
+    ],
+    "correctAnswer": "Warszawa",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/low"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23147",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which single followed Sound and Vision as the second and final UK single from Low?",
+    "answers": [
+      "Breaking Glass",
+      "What in the World",
+      "Always Crashing in the Same Car",
+      "Be My Wife"
+    ],
+    "correctAnswer": "Be My Wife",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://www.davidbowie.com/blog?offset=1507421940610"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23148",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Japanese photographer took the portrait used on the cover of Bowie's album Heroes?",
+    "answers": [
+      "Masayoshi Sukita",
+      "Daido Moriyama",
+      "Eikoh Hosoe",
+      "Nobuyoshi Araki"
+    ],
+    "correctAnswer": "Masayoshi Sukita",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/heroes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23149",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which Berlin studio was Bowie's album Heroes recorded in 1977?",
+    "answers": [
+      "Tonstudio Bauer",
+      "Hansa by the Wall",
+      "Conny's Studio",
+      "Musicland Studios"
+    ],
+    "correctAnswer": "Hansa by the Wall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23150",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which King Crimson guitarist contributed lead guitar to the album Heroes?",
+    "answers": [
+      "Adrian Belew",
+      "Steve Howe",
+      "Robert Fripp",
+      "David Gilmour"
+    ],
+    "correctAnswer": "Robert Fripp",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23151",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which engineer worked with Tony Visconti on the original Heroes recording sessions?",
+    "answers": [
+      "Ken Scott",
+      "Glyn Johns",
+      "Alan Parsons",
+      "Colin Thurston"
+    ],
+    "correctAnswer": "Colin Thurston",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23152",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song opens the original Heroes LP?",
+    "answers": [
+      "Beauty and the Beast",
+      "Joe the Lion",
+      "Blackout",
+      "Sons of the Silent Age"
+    ],
+    "correctAnswer": "Beauty and the Beast",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/heroes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23153",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which instrumental backed the original UK single Heroes?",
+    "answers": [
+      "Sense of Doubt",
+      "V-2 Schneider",
+      "Moss Garden",
+      "Neuköln"
+    ],
+    "correctAnswer": "V-2 Schneider",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23154",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track backed Beauty and the Beast when it was released as a UK single in January 1978?",
+    "answers": [
+      "Blackout",
+      "V-2 Schneider",
+      "Sense of Doubt",
+      "Moss Garden"
+    ],
+    "correctAnswer": "Sense of Doubt",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23155",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the original 1977 UK chart peak of the single Heroes?",
+    "answers": [
+      "3",
+      "7",
+      "12",
+      "24"
+    ],
+    "correctAnswer": "24",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23156",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which previously unreleased instrumental was included on the 1991 Rykodisc reissue of Heroes?",
+    "answers": [
+      "Abdulmajid",
+      "Some Are",
+      "All Saints",
+      "I Pray, Olé"
+    ],
+    "correctAnswer": "Abdulmajid",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23157",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which photographer took the cover image for Lodger?",
+    "answers": [
+      "Masayoshi Sukita",
+      "Brian Duffy",
+      "Steve Schapiro",
+      "Brian Ward"
+    ],
+    "correctAnswer": "Brian Duffy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23158",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which Swiss recording studio were the main sessions for Lodger held?",
+    "answers": [
+      "Powerplay Studios",
+      "Sinus Studio",
+      "Mountain Studios",
+      "Soundville Studios"
+    ],
+    "correctAnswer": "Mountain Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23159",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which New York studio was the original Lodger album mixed?",
+    "answers": [
+      "Electric Lady",
+      "The Hit Factory",
+      "Sigma Sound",
+      "Record Plant"
+    ],
+    "correctAnswer": "Record Plant",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23160",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which of these was a working title for Lodger?",
+    "answers": [
+      "Planned Accidents",
+      "New Music: Night and Day",
+      "Metrobolist",
+      "The Gouster"
+    ],
+    "correctAnswer": "Planned Accidents",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album history",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23161",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which earlier Bowie composition was played backwards to provide musical inspiration for Move On?",
+    "answers": [
+      "Changes",
+      "All the Young Dudes",
+      "Life on Mars?",
+      "Starman"
+    ],
+    "correctAnswer": "All the Young Dudes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23162",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song backed Boys Keep Swinging on the original 1979 UK single?",
+    "answers": [
+      "Red Sails",
+      "Move On",
+      "Fantastic Voyage",
+      "Red Money"
+    ],
+    "correctAnswer": "Fantastic Voyage",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23163",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track backed the original UK release of the single D.J.?",
+    "answers": [
+      "Fantastic Voyage",
+      "Yassassin",
+      "Red Money",
+      "Repetition"
+    ],
+    "correctAnswer": "Repetition",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23164",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Lodger single was issued in both Turkey and the Netherlands with different B-sides?",
+    "answers": [
+      "Yassassin",
+      "Boys Keep Swinging",
+      "D.J.",
+      "Look Back in Anger"
+    ],
+    "correctAnswer": "Yassassin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional singles",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23165",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What is the Turkish meaning of the title Yassassin, as given in the Lodger album notes?",
+    "answers": [
+      "Good night",
+      "Long live",
+      "Come here",
+      "Thank you"
+    ],
+    "correctAnswer": "Long live",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Song titles",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23166",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which previously unreleased 1979 recording appeared as a bonus track on the 1991 reissue of Lodger?",
+    "answers": [
+      "Abdulmajid",
+      "Some Are",
+      "I Pray, Olé",
+      "All Saints"
+    ],
+    "correctAnswer": "I Pray, Olé",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23167",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Iggy Pop song supplied the backing track reused for Bowie's Red Money?",
+    "answers": [
+      "Nightclubbing",
+      "Funtime",
+      "China Girl",
+      "Sister Midnight"
+    ],
+    "correctAnswer": "Sister Midnight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/2004/2004/12/05/iggy-pop-south-bank-show-special-tonight"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23168",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which of Iggy Pop's 1977 solo albums was recorded before Low but released after it?",
+    "answers": [
+      "The Idiot",
+      "Lust for Life",
+      "TV Eye Live",
+      "New Values"
+    ],
+    "correctAnswer": "The Idiot",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/blog/2017/3/18/iggys-the-idiot-is-forty-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23169",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who mixed Iggy Pop's The Idiot, according to its original sleeve credit?",
+    "answers": [
+      "Colin Thurston",
+      "Tony Visconti",
+      "Ken Scott",
+      "Harry Maslin"
+    ],
+    "correctAnswer": "Tony Visconti",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog/2017/3/18/iggys-the-idiot-is-forty-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23170",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Under which pseudonym were Bowie, Iggy Pop and Colin Thurston credited as producers of Lust for Life?",
+    "answers": [
+      "The Spiders",
+      "MainMan",
+      "Bewlay Bros.",
+      "Arnold Corns"
+    ],
+    "correctAnswer": "Bewlay Bros.",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog?offset=1506458340184"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23171",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which instrument did Bowie use to compose the initial riff for Iggy Pop's Lust for Life?",
+    "answers": [
+      "Piano",
+      "Saxophone",
+      "Mellotron",
+      "Ukulele"
+    ],
+    "correctAnswer": "Ukulele",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/blog?offset=1506458340184"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23172",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist co-wrote The Passenger with Iggy Pop and also played on Bowie's Low?",
+    "answers": [
+      "Ricky Gardiner",
+      "Carlos Alomar",
+      "Robert Fripp",
+      "Adrian Belew"
+    ],
+    "correctAnswer": "Ricky Gardiner",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/blog/2022/5/18/farwell-to-ricky-gardiner-listen-to-him-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23173",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which pair of future Tin Machine members toured with Bowie and Iggy Pop in early 1977?",
+    "answers": [
+      "Carlos Alomar and Dennis Davis",
+      "Tony and Hunt Sales",
+      "Mick Ronson and Trevor Bolder",
+      "Adrian Belew and Roger Powell"
+    ],
+    "correctAnswer": "Tony and Hunt Sales",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/2006/2006/03/09/new-iggy-book-plus-best-live-with-db-1977-cds"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23174",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which live album documenting Bowie's 1978 tour was originally issued as a double LP?",
+    "answers": [
+      "David Live",
+      "Live Nassau Coliseum '76",
+      "Stage",
+      "Cracked Actor"
+    ],
+    "correctAnswer": "Stage",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.davidbowie.com/blog/2017/9/6/anciant-album-focus-stage"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23175",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which London venue hosted the concerts subsequently released as Welcome to the Blackout?",
+    "answers": [
+      "Hammersmith Odeon",
+      "Wembley Arena",
+      "Royal Albert Hall",
+      "Earls Court"
+    ],
+    "correctAnswer": "Earls Court",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23176",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist played lead guitar on Bowie's Welcome to the Blackout concert recording?",
+    "answers": [
+      "Adrian Belew",
+      "Robert Fripp",
+      "Earl Slick",
+      "Peter Frampton"
+    ],
+    "correctAnswer": "Adrian Belew",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23177",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which musician played electric violin on Bowie's 1978 tour recordings for Welcome to the Blackout?",
+    "answers": [
+      "Sean Mayes",
+      "Simon House",
+      "Roger Powell",
+      "George Murray"
+    ],
+    "correctAnswer": "Simon House",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23178",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who played piano and string ensemble on the concerts released as Welcome to the Blackout?",
+    "answers": [
+      "Mike Garson",
+      "Roy Bittan",
+      "Sean Mayes",
+      "Rick Wakeman"
+    ],
+    "correctAnswer": "Sean Mayes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23179",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which keyboard player performed alongside Sean Mayes on Bowie's Welcome to the Blackout recordings?",
+    "answers": [
+      "Brian Eno",
+      "Tony Kaye",
+      "Patrick Moraz",
+      "Roger Powell"
+    ],
+    "correctAnswer": "Roger Powell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23180",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1977 US promotional compilation drawing on Low and Heroes was first commercially released for Record Store Day in 2018?",
+    "answers": [
+      "Bowie Now",
+      "Changesonebowie",
+      "Rare",
+      "Zeit!"
+    ],
+    "correctAnswer": "Bowie Now",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Compilations",
+      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23181",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song title from Low was used for the 2017 box set covering Bowie's recordings from 1977 to 1982?",
+    "answers": [
+      "Always Crashing in the Same Car",
+      "A New Career in a New Town",
+      "Sound and Vision",
+      "Speed of Life"
+    ],
+    "correctAnswer": "A New Career in a New Town",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Box sets",
+      "Source: https://www.davidbowie.com/blog/2017/7/12/a-new-career-in-a-new-town-1977-1982"
+    ],
+    "dailyEligible": true
   }
 ];
 
