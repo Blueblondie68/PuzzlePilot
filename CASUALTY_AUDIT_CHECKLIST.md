@@ -50,8 +50,9 @@ The latest transmission located on 7 December 2026 was [40th Anniversary, Part 2
 | 2018 | 1202 | 107 | `tv_66415`–`tv_66521` | Covered 44 regular broadcasts and three awards results, including Connie’s London treatment, the ED blog, Robyn and Glen, the NHS’s 70th anniversary, and the ambulance crash. The [episode checklist](CASUALTY_EPISODE_COVERAGE.md#2018--pack-1202) records remaining guest, patient and production research. |
 | 2019 | 1204 | 110 | `tv_66522`–`tv_66631` | Covered 46 regular broadcasts and the BAFTA nomination, including CasualtyXHolby, Duffy’s diagnosis, Iain’s recovery, the market attack and Mason’s death. The [episode checklist](CASUALTY_EPISODE_COVERAGE.md#2019--pack-1204) records further guest, clinical, filming and awards checks. |
 | 2020 | 1206 | 83 | `tv_66632`–`tv_66714` | Covered 26 original broadcasts, including Duffy’s death and funeral, Jade’s family episode and the delayed Code Orange, plus the RTS win and BAFTA nomination. Remaining credits, outcomes and production checks are in the [episode checklist](CASUALTY_EPISODE_COVERAGE.md#2020--pack-1206). |
+| 2021 | 1208 | 98 | `tv_66715`–`tv_66812` | Covered 45 regular transmissions, including the pandemic return and 35th anniversary, plus the BAFTA and RTS wins. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2021--pack-1208) records outstanding treatment, guest, production and awards checks. |
 
-Resume with Series 35, Episode 1, on 2 January 2021 in Pack 1208. The next candidate ID is `tv_66715`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
+Resume with Handcuffs on 8 January 2022 in Pack 1210. The next candidate ID is `tv_66813`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
 
 ## Second-pass coverage review
 
@@ -68,3 +69,4 @@ All staged years are queued, including years that previously received an expansi
 | 2018 | 1202 | Pending for deeper independent episode and guest research and remaining awards checks |
 | 2019 | 1204 | Pending for remaining episode gaps and other programme, cast and craft awards |
 | 2020 | 1206 | Pending for remaining patient, guest cast, production and awards checks |
+| 2021 | 1208 | Pending for remaining patient outcomes, cast, production and awards checks |
