@@ -240,5 +240,53 @@ module.exports = [
       "file": "pp_6c6ace483652.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00020",
+    "category": "Food & Drink",
+    "topic": "Cauliflower",
+    "question": "Which vegetable is pictured with a dense white head surrounded by green leaves?",
+    "answers": [
+      "Romanesco",
+      "Broccoli",
+      "Brussels sprouts",
+      "Cauliflower"
+    ],
+    "correctAnswer": "Cauliflower",
+    "difficulty": "Easy",
+    "tags": [
+      "Cauliflower",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_d78218305c11.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00021",
+    "category": "Food & Drink",
+    "topic": "Courgette",
+    "question": "Which vegetable is pictured with a smooth elongated green fruit?",
+    "answers": [
+      "Bottle gourd",
+      "Okra",
+      "Courgette",
+      "Aubergine"
+    ],
+    "correctAnswer": "Courgette",
+    "difficulty": "Easy",
+    "tags": [
+      "Courgette",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_11780019417e.jpg"
+    },
+    "dailyEligible": true
   }
 ];

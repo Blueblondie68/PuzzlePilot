@@ -216,5 +216,53 @@ module.exports = [
       "file": "pp_a5560fd96b64.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00022",
+    "category": "Food & Drink",
+    "topic": "Pak choi",
+    "question": "Which leafy vegetable is pictured with thick pale stalks and spoon-shaped green leaves?",
+    "answers": [
+      "Water spinach",
+      "Kale",
+      "Pak choi",
+      "Chinese broccoli"
+    ],
+    "correctAnswer": "Pak choi",
+    "difficulty": "Medium",
+    "tags": [
+      "Pak choi",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e726619b7314.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00023",
+    "category": "Food & Drink",
+    "topic": "Bitter melon",
+    "question": "Which vegetable is pictured with an elongated fruit and deeply knobbled skin?",
+    "answers": [
+      "Snake gourd",
+      "Bitter melon",
+      "Cucumber",
+      "Luffa"
+    ],
+    "correctAnswer": "Bitter melon",
+    "difficulty": "Hard",
+    "tags": [
+      "Bitter melon",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_00958140a006.jpg"
+    },
+    "dailyEligible": true
   }
 ];

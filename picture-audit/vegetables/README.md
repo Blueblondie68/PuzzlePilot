@@ -39,3 +39,14 @@ The checked lotus root, taro, chayote, pak choi and bitter melon images were una
 | Fennel | vegpic_00019 | [Asset and credits](international/attribution.md) |
 
 Chayote and bulb fennel are now staged. The first bitter melon file showed a flower and the produce-market replacement could not be downloaded. Cauliflower, courgette, lotus root, taro and pak choi remain open.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Cauliflower | vegpic_00020 | [Asset and credits](british/attribution.md) |
+| Courgette | vegpic_00021 | [Asset and credits](british/attribution.md) |
+| Pak choi | vegpic_00022 | [Asset and credits](international/attribution.md) |
+| Bitter melon | vegpic_00023 | [Asset and credits](international/attribution.md) |
+
+These cauliflower, courgette, pak choi and bitter melon sources show the edible parts. The bitter melon market label was cropped out.
