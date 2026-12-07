@@ -228,6 +228,8 @@ Cars, Cars 2, Cars 3, Planes and Planes: Fire & Rescue, plus seven theatrical an
 
 Deeper expansion added 52 questions, IDs `film_14466`–`film_14517`, for 108 total. Expanded all five features and all seven shorts in scope. Additions cover the Radiator Springs businesses, the World Grand Prix’s espionage, Thomasville and racing personalities, Planes’ international races and supporting firefighting crew, individual short-film sequences, music and awards. Pixar and Disney character material was checked alongside credits and short-film dialogue.
 
+**Signed off.** 108 questions across the five features and seven individually scoped companion shorts. Pixar distinguishes Cars on the Road as a series. The questions cover the Planes offshoot, racing, espionage, firefighting and the named shorts, alongside feature cast, music and awards. Episodes and other presentation material remain outside the standalone screen scope. https://www.pixar.com/cars-on-the-road
+
 ### Pack 883 — Charlie's Angels
 
 Charlie’s Angels (2000 film) (2000), Charlie’s Angels: Full Throttle (2003), Charlie’s Angels (2019 film) (2019). 42 questions, IDs `film_13775`–`film_13816`. Covers the three released features, the fake abduction and Redstar plot, the witness-protection rings, Dylan’s past, the Townsend Agency’s international teams and Calisto, plus featured music, cast and production. An existing McG question was excluded from the new facts. The television series remain outside the film pack.
@@ -702,4 +704,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 881 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 883 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
