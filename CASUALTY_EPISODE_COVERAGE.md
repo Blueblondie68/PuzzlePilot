@@ -103,3 +103,62 @@ Question IDs in the table use the `tv_` prefix.
 | 28 Dec | [Holby City S7E11 Casualty@Holby City – Part Two](https://www.holby.tv/s7-e11-hc/) | 2 · 64934, 64935 | death, guest cast | Verify alternate broadcast listings and effects credits |
 
 The 2004 BAFTA ceremony and the factual programmes Making It at Holby and Casualty Saved My Life have five additional questions under IDs 64936–64940. Confirm any rebroadcast dates before adding transmission-date questions.
+
+## 2005 · Pack 1176
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 1 Jan | [Secrets That We Keep](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64941, 64942, 64943 | patient cases, return, family | New Year patient credits |
+| 8 Jan | [Fathers, Mothers, Daughters, Brothers](https://www.holby.tv/s19-e19/) | 3 · 64944, 64945, 64946 | guest cast, rescues, patient cases | Verify hotel filming and guest patient credits |
+| 15 Jan | [First Do No Harm](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64947, 64948, 64949 | major incidents, patient cases, family | Corroborate crash filming and pregnancy outcome |
+| 22 Jan | [Thrown Out](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64950, 64951, 64952 | patient cases, personal history, guest characters | Confirm deaf child and family credits |
+| 29 Jan | [The Cost of Honesty](https://en.wikipedia.org/wiki/Casualty_series_19) | 4 · 64953, 64954, 64955, 64956 | arrival, patient outcomes, family, cast | Confirm witness and transplant patient credits |
+| 5 Feb | [Truth Will Out](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64957, 64958 | patient cases, storyline | Corroborate stables patient credits |
+| 19 Feb | [Hoping, Wishing, Longing](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64959, 64960 | patient cases, accidents | Valentine’s ball venue and guest credits |
+| 26 Feb | [Naming Names](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64961, 64962, 64963 | patient cases, guest characters, family | Confirm nightclub cast and patient outcomes |
+| 5 Mar | [Boys Don't Cry](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64964, 64965 | birth, storyline | Lift delivery guest credits |
+| 13 Mar | [Family Day](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64966, 64967, 64968 | career, rescues, family | Lake rescue location and cast |
+| 19 Mar | [Animals](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64969, 64970 | guest characters, patient cases | Confirm vet and family guest credits |
+| 20 Mar | [Forbidden Love](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64971, 64972 | patient cases, production | Corroborate shop and park patients |
+| 26 Mar | [And On That Farm](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64973, 64974 | patient cases, production | Farm filming site and case credits |
+| 2 Apr | [Running Out of Kisses](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64975, 64976 | patient cases, storyline | Clarify original listings and guest credits |
+| 9 Apr | [In the Dark](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64977, 64978, 64979 | accidents, guest characters, storyline | Rugby team and psychiatric ward guest credits |
+| 16 Apr | [Cops and Robbers](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64980, 64981 | career, patient cases | Confirm wedding patient cast |
+| 23 Apr | [Sweet Revenge](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64982, 64983 | patient cases, career | Corroborate poisoning patient outcomes |
+| 30 Apr | [Desperate Measures](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64984, 64985 | patient cases, storyline | Confirm moped and van case outcomes |
+| 7 May | [A Question of Loyalty](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64986, 64987 | accidents, patient cases | Care home and judo group guest credits |
+| 14 May | [Fat Chance](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64988, 64989 | patient cases, storyline | Court and road collision guest credits |
+| 4 Jun | [Truth and Consequences](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64990, 64991 | family, storyline | Verify witnesses and skate park credits |
+| 11 Jun | [Baby Love](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64992, 64993 | patient cases, family | Confirm infant and electrocution case credits |
+| 18 Jun | [Swallowers](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64994, 64995 | patient cases, storyline | Police raid credits and individual patient records |
+| 25 Jun | [The Long Goodbye](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64996, 64997 | patient cases | Campsite location and follow-up outcomes |
+| 9 Jul | [A Father's Love](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64998, 64999 | patient cases, storyline | Verify the flat and family guest credits |
+| 16 Jul | [There Are Worse Things I Could Do](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 65000, 65001 | accidents, storyline | Confirm car crash and university supporting credits |
+| 23 Jul | [Brief Encounters](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 65002, 65003 | accidents, departure | Coastal filming and guest credits |
+| 30 Jul | [Aftermath](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 65004, 65005, 65006 | arrival, patient cases, cast | Confirm continuing and guest case credits |
+| 6 Aug | [You Need Friends](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 65007, 65008 | patient cases, storyline | Corroborate fatal patient outcome and guest credits |
+| 13 Aug | [Smoke & Mirrors](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 65009, 65010 | patient cases, relationship | Confirm clinic and family guest credits |
+| 20 Aug | [Truth, Lies & Videotape](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 65011, 65012 | patient cases, major incidents | Harbour filming and guest credits |
+| 27 Aug | [Something We Can Do](https://en.wikipedia.org/wiki/Casualty%40Holby_City) | 4 · 65013, 65014, 65015, 65016 | crossover, patient outcomes, awards | Corroborate alternate cut and writing credits |
+| 10 Sep | [Holding On – Part One](https://en.wikipedia.org/wiki/Casualty_series_20) | 4 · 65017, 65018, 65019, 65020 | arrival, major incidents, patient outcomes, cast | Building collapse filming location and guest roles |
+| 11 Sep | [Holding On – Part Two](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65021, 65022 | rescues, family | Confirm survivor guest credits |
+| 17 Sep | [Deep Water](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65023, 65024 | rescues, patient cases | Pool location and army recruit credits |
+| 24 Sep | [That's Amore](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65025, 65026 | patient cases, rescues | Restaurant and camping guest credits |
+| 1 Oct | [Paper Moon](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65027, 65028 | patient cases, personal history | Confirm young offenders institute credits |
+| 8 Oct | [Sticks and Stones](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65029, 65030 | career, guest characters | Impersonator and ghost hunter guest credits |
+| 15 Oct | [All's Fair in Love and War](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65031, 65032 | patient cases, storyline | Confirm party and patient credits |
+| 22 Oct | [For Better or Worse](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65033, 65034 | rescues, family | Freezer rescue guest credits |
+| 24 Oct | [Teacher's Pet](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65035, 65036 | crossover, patient cases | School location and named guest credits |
+| 25 Oct | [Crash and Burn](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65037, 65038 | patient cases | Corroborate crash patient credits |
+| 26 Oct | [Test Your Metal](https://www.imdb.com/title/tt0602673/) | 1 · 65039 | production | Find part-specific recap and guest credits |
+| 27 Oct | [A Great Leap Forward](https://www.imdb.com/title/tt0602673/) | 1 · 65040 | crossovers | Find part-specific recap and guest credits |
+| 5 Nov | [Big Bang Theory](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65041, 65042 | major incidents, guest characters | Confirm warehouse location and guest credits |
+| 12 Nov | [Love and Duty](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65043, 65044 | special episodes, guest characters | Confirm memorial location and guest credits |
+| 19 Nov | [Antisocial Behaviour](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65045, 65046 | accidents, family | Confirm forklift and cyclist patient credits |
+| 26 Nov | [Getting Involved](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65047, 65048, 65049 | patient cases, family, storyline | Skiing location and patient credits |
+| 3 Dec | [Skin Deep](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65050, 65051 | rescues, storyline | Tree rescue location and guest credits |
+| 10 Dec | [Enough's Enough](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65052, 65053, 65054 | arrival, family, cast | Confirm the family and building site credits |
+| 17 Dec | [Do They Know It's Christmas?](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65055, 65056 | special episodes, major incidents | Store location and patient credits |
+| 24 Dec | [Deny Thy Father – Part One](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65057, 65058, 65059 | crossover, major incidents, filming locations | Corroborate specific tunnel and vehicle unit credits |
+| 27 Dec | [Deny Thy Father – Part Two](https://www.holby.tv/series-8-holby/) | 2 · 65060, 65061 | death, production | Confirm individual rescue and patient credits |
+| 31 Dec | [Out of Your Depth](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65062, 65063 | patient cases, accidents | Pool filming location and guest credits |
