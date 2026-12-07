@@ -715,3 +715,55 @@ The expansion added 41 questions. The existing question IDs and remaining resear
 | 19 Dec | [Home for Christmas](https://en.wikipedia.org/wiki/Casualty_series_30) | 3 · 66205, 66206, 66207 | family, accidents, storyline | Confirm rooftop patient’s outcome and Emilie’s credit |
 
 The [RTS win](https://rts.org.uk/award/rts-programme-awards-2015) and [BAFTA nomination](https://www.bafta.org/awards/television/?award-year=2015) are covered by IDs 66212 and 66213. Cast and craft awards remain open in the second-pass review.
+
+## 2016 · Pack 1198
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 2 Jan | [A Life Less Ordinary](https://en.wikipedia.org/wiki/Casualty_series_30) | 3 · 66214, 66215, 66216 | guest cases, storyline, patient outcomes | Verify Evelyn and Hester’s guest credits and crash location |
+| 9 Jan | [Lie to Me](https://en.wikipedia.org/wiki/Casualty_series_30) | 3 · 66217, 66218, 66219 | family, accidents, storyline | Verify Olivia’s safeguarding outcome and additional case |
+| 16 Jan | [Black Alert](https://en.wikipedia.org/wiki/Casualty_series_30) | 3 · 66220, 66221, 66222 | career, major incidents | Verify field-hospital and truck rescue filming |
+| 23 Jan | [Shame](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66223, 66224 | storyline, patient cases | Verify the mugger’s credit and Noel’s diagnosis |
+| 30 Jan | [The Good Life](https://en.wikipedia.org/wiki/Casualty_series_30) | 4 · 66225, 66226, 66227, 66228 | family, career, departure | Verify the farm family and circular-saw injury outcome |
+| 6 Feb | [Step Right Up](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66229, 66230 | guest cases, family | Verify fairground location and injured family credits |
+| 13 Feb | [Hearts and Flowers](https://en.wikipedia.org/wiki/Casualty_series_30) | 3 · 66231, 66232, 66233 | crossover, guest cases | Verify Emma’s diagnosis and balcony patient’s outcome |
+| 20 Feb | [Just Do It](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66234, 66235 | family, patient cases | Verify the family cast and surgery outcome |
+| 27 Feb | [Fatal Error – Part One](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66236, 66237 | patient cases, guest cases | Verify aircraft patient’s name and agency nurse credit |
+| 5 Mar | [Fatal Error – Part Two](https://en.wikipedia.org/wiki/Casualty_series_30) | 4 · 66238, 66239, 66240, 66241 | career, crossover, guest cases, patient cases | Reconcile Diane/Diana spelling and verify pride festival casualty |
+| 12 Mar | [High Tide](https://en.wikipedia.org/wiki/Casualty_series_30) [Source 2](https://en.wikipedia.org/wiki/Characters_of_Casualty) | 4 · 66242, 66243, 66244, 66245 | career, departure, arrival, family | Verify Lana’s credit and hospice and seaside locations |
+| 26 Mar | [Sweet Child of Mine](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66246, 66247 | guest characters, storyline | Verify hostage injuries and guest credits |
+| 2 Apr | [Buried Alive](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66248, 66249 | rescues | Verify location and former soldier’s outcome |
+| 9 Apr | [Hopelessly Addicted](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66250, 66251 | rescues, storyline | Verify quarry site and identities and outcomes of the girls |
+| 16 Apr | [Survivors](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66252, 66253 | patient cases, major incidents | Verify Fiona’s outcome and the suspected poisoning case |
+| 23 Apr | [A Clear Conscience](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66254, 66255 | major incidents, departure | Verify construction site and hostage guest roles |
+| 30 Apr | [Tangled Webs We Weave](https://en.wikipedia.org/wiki/Casualty_series_30) [Source 2](https://subsaga.com/bbc/drama/casualty/series-30/33-tangled-webs-we-weave.html) | 5 · 66256, 66257, 66258, 66259, 66260 | arrival, patient cases, guest cases, career | Verify Anne’s end credit and crush rescue production |
+| 7 May | [Hello, I Must Be Going](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66261, 66262 | arrival, departure | Verify Vince and Shelle’s outcomes and pub site |
+| 21 May | [Chain Reaction](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66263, 66264 | family, patient cases | Verify factory site and injury outcomes |
+| 28 May | [This Life](https://en.wikipedia.org/wiki/Casualty_series_30) | 1 · 66265 | storyline | Verify supporting patient cases and meeting credits |
+| 4 Jun | [The Best Day of My Life](https://en.wikipedia.org/wiki/Casualty_series_30) | 3 · 66266, 66267, 66268 | crossover, storyline, relationships | Verify the complaint and affected supporting characters |
+| 11 Jun | [You Make Me Sick](https://en.wikipedia.org/wiki/Casualty_series_30) | 1 · 66269 | storyline | Verify safeguarding outcome and guest credit |
+| 25 Jun | [History Repeating](https://en.wikipedia.org/wiki/Casualty_series_30) | 3 · 66270, 66271, 66272 | patient cases, return, patient outcomes | Verify mother and baby credits and diagnosis details |
+| 3 Jul | [What Lies Beneath](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66273, 66274 | rescues, storyline | Verify storm-drain shoot and rescue patient’s credit |
+| 9 Jul | [Where the Truth Lies](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66275, 66276 | major incidents, rescues | Verify flat filming site and burn outcomes |
+| 16 Jul | [The Fear](https://en.wikipedia.org/wiki/Casualty_series_30) | 3 · 66277, 66278, 66279 | patient outcomes, departure, paramedics | Verify injured men’s credits and second patient outcome |
+| 30 Jul | [Sticks and Stones](https://en.wikipedia.org/wiki/Casualty_series_30) | 2 · 66280, 66281 | patient cases, guest cases | Verify cliff shoot, stunt credits and Carmel’s case |
+| 20 Aug | [Back to Ours](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Back_to_Ours) | 1 · 66317 | anniversary | Check full participant and archive clip credits |
+| 27 Aug | [Too Old for This Shift](https://en.wikipedia.org/wiki/Casualty_series_31) [Source 2](https://www.holby.tv/s31-e1/) [Source 3](https://downloads.bbc.co.uk/writersroom/scripts/casualty-s31-ep1-too-old-for-this-shift.pdf) [Source 4](https://holby.fandom.com/wiki/Too_Old_for_This_Shift) | 5 · 66282, 66283, 66284, 66285, 66286 | anniversary, major incidents, crossover, returning cast, production | Corroborate all helicopter casualties, anthology billing and related Holby City credits |
+| 3 Sep | [Fall on Me](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66287, 66288 | career, patient outcomes | Verify Carly’s diagnosis spelling, both guest cases and original credits |
+| 10 Sep | [Strike Three](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66289, 66290 | crossover, patient cases | Corroborate clinical aftermath and crossover credits |
+| 17 Sep | [Pride Comes Before a Fall](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66291, 66292 | rescues, personal history | Verify cave location and identities of rescuers and casualties |
+| 24 Sep | [Schoolboy Crush](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66293, 66294 | family, rescues | Verify burning-car location and family cast |
+| 1 Oct | [Party Pooper](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66295, 66296 | storyline, returning characters | Verify Professor Lockford’s case and guest credits |
+| 8 Oct | [Too Much Love Will Kill You](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66297, 66298 | patient cases, storyline | Verify lift procedure and other patient’s outcome |
+| 15 Oct | [The Big Day](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66299, 66300 | family, wedding | Verify the teenager’s role and wedding filming details |
+| 22 Oct | [Night of the Loving Dead](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66301 | storyline | Verify the barbed-wire patient credits and outcome |
+| 29 Oct | [Shock to the System](https://en.wikipedia.org/wiki/Casualty_series_31) | 3 · 66302, 66303, 66304 | arrival, accidents, patient cases | Verify burns patient’s cast and Dervla’s outcome |
+| 5 Nov | [Thirty Years](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66305, 66306 | family | Verify Tanya’s family cast and epilepsy case |
+| 19 Nov | [About My Mother](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66307, 66308 | accidents, patient cases | Verify Hugo’s treatment and the undercover inspector’s credit |
+| 26 Nov | [Not in Holby Anymore](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66309, 66310 | major incidents, career | Verify nightclub location and casualty outcomes |
+| 3 Dec | [All I Want for Christmas Is You](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66311, 66312 | patient cases, relationships | Verify Peter’s outcome and Christmas party credits |
+| 10 Dec | [Bah Humbug](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66313, 66314 | patient cases, relationships | Verify the riot patients and Ryan’s credit |
+| 24 Dec | [The First Noel](https://en.wikipedia.org/wiki/List_of_Casualty_specials#The_First_Noel) | 2 · 66318, 66319 | special episodes, production | Verify ensemble roles and production credits |
+| 31 Dec | [New Me, New Year, New You](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66315, 66316 | patient cases, career | Verify hypothermia outcome and remaining guest credits |
+
+The [BAFTA Cymru nomination](https://www.bafta.org/awards/cymru/?award-year=2016) is covered by ID 66320. Further awards work includes confirming the Screen Nation result and checking programme and craft archives. Most regular episodes still need detailed independent recap or original credits coverage.

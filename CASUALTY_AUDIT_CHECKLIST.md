@@ -45,8 +45,9 @@ The latest transmission located on 7 December 2026 was [40th Anniversary, Part 2
 | 2013 | 1192 | 100 | `tv_65839`–`tv_65938` | Reviewed 46 BBC One episodes and three webisodes. Coverage includes the student nurses, Yvonne’s death and Jordan’s departure, Ash’s return, the prison riot, Rita’s debut, Iain’s backstory, and Sam and Tom’s wedding. Further leads are in the [episode checklist](CASUALTY_EPISODE_COVERAGE.md#2013--pack-1192). |
 | 2014 | 1194 | 121 | `tv_65939`–`tv_66059` | Reviewed 44 BBC One episodes, both Radio Holby webisodes and the BAFTA nomination. Coverage includes Ethan and Cal, Connie’s transfer, crossovers, Jeff’s death and the Christmas service. Remaining clinical outcomes, cast, filming and corroboration are recorded in the [episode checklist](CASUALTY_EPISODE_COVERAGE.md#2014--pack-1194). |
 | 2015 | 1196 | 154 | `tv_66060`–`tv_66213` | Covered 48 regular BBC One broadcasts, two Red Button specials, the RTS win and BAFTA nomination. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2015--pack-1196) records outstanding cases, credits and locations. |
+| 2016 | 1198 | 107 | `tv_66214`–`tv_66320` | Covered 43 regular broadcasts, counting the double-length 30th anniversary episode as one transmission, two specials and a BAFTA Cymru nomination. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2016--pack-1198) records outstanding source and coverage gaps. |
 
-Resume with A Life Less Ordinary on 2 January 2016 in Pack 1198. The next candidate ID is `tv_66214`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
+Resume with What Lurks in the Heart on 7 January 2017 in Pack 1200. The next candidate ID is `tv_66321`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
 
 ## Second-pass coverage review
 
@@ -58,3 +59,4 @@ All staged years are queued, including years that previously received an expansi
 | 2003–2013 | 1172–1192 | Pending for every annual pack |
 | 2014 | 1194 | Initial expansion staged; further outcomes, filming and documented gaps pending |
 | 2015 | 1196 | Pending for remaining episode gaps, cast and craft awards |
+| 2016 | 1198 | Pending for independent recap, credits, filming and awards gaps |
