@@ -260,6 +260,8 @@ Conan the Barbarian (1982 film) (1982), Conan the Destroyer (1984), Red Sonja (1
 
 Deeper expansion added 23 questions, IDs `film_14590`–`film_14612`, for 63 total. Expanded the two Schwarzenegger Conan features, Red Sonja, the 2011 reboot and She Is Conann with additional set pieces, supporting performers, studio and location credits, and the Mandico film’s framing and music. AFI and Sitges records supplement the film references.
 
+**Signed off.** 63 questions across the three Conan features, the 1985 Red Sonja tie and the separate She Is Conann interpretation. Sitges confirms the Mandico film’s credits and festival presentation. Red Sonja’s separately led reboot and Kull remain outside this allocation. https://sitgesfilmfestival.com/en/film/2023/conann
+
 ### Pack 891 — The Conjuring
 
 The Conjuring (2013), The Conjuring 2 (2016), The Nun (2018), The Conjuring: The Devil Made Me Do It (2021), The Nun II (2023), The Conjuring: Last Rites (2025). 47 questions, IDs `film_13929`–`film_13975`. Covers Warner’s theatrical universe outside the already audited three Annabelle films in Pack 940. Includes the Warrens’ four title films, both Nun spin-offs, the individual hauntings, secondary characters, artefacts, cast and crew and music. The Curse of La Llorona shares Father Perez but is outside Warner’s official nine-film slate. Contest shorts were promotional entries rather than chapters of that slate. Related existing bank matches were reviewed for repeated facts.
@@ -710,4 +712,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 889 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 891 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
