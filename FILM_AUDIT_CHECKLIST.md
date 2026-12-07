@@ -416,6 +416,8 @@ Expansion added 12 questions, IDs `film_15268`–`film_15279`, for 43 total. Add
 
 Expansion added 20 questions, IDs `film_15280`–`film_15299`, for 47 total. Expanded the supplement through all twelve features and Sweet Revenge. Reviewed the added cast, storyline and music facts against both Packs 918 and 929, with the existing documentary coverage retained.
 
+**Signed off.** 47 questions supplemental to Pack 918. The year tags distinguish the 1980 original and 2009 remake. Checked the twelve released features, documentary coverage and the released Sweet Revenge short. The producer announcement for a thirteenth feature describes a future project, so release-based coverage ends here. https://s202.q4cdn.com/484194886/files/doc_news/Jason-Voorhees-Heads-Back-to-Theaters-in-Historic-13th-Feature-Film-2026.pdf
+
 ### Pack 931 — Frozen
 
 32 new questions, IDs `film_15125`–`film_15156`. Both released Disney animated features, the four narrative shorts, and the separately released LEGO Operation Puffins special. Northern Lights and Olaf Presents are episodic projects. The unrelated 2010 thriller and unreleased Disney sequels are outside this pack.
@@ -748,4 +750,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 921, 923, 925, 927, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 929 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 921, 923, 925, 927, 929, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 931 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
