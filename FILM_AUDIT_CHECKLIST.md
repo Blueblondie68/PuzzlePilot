@@ -469,7 +469,9 @@ Expansion added 16 questions, IDs `film_15664`–`film_15679`, for 44 total. Exp
 
 Expansion added 18 questions, IDs `film_15595`–`film_15612`, for 50 total. Expanded all six films with supporting characters, the sequel cuts, source-quest casting and music. Outstanding research includes regional cuts of The Source, anime production history and independently sourced award records.
 
-**Final coverage review in progress.** Added two questions, `film_16378`–`film_16379`, for 52 total. The animation credits and contemporary production reporting identify Madhouse. The Japanese theatrical listing establishes a 2008 director’s-cut release of the same anime feature. The Source’s regional edit differences and independent awards corroboration remain open. **Sign-off pending.**
+**Earlier review.** Added two questions, `film_16378`–`film_16379`, for 52 total. The animation credits and contemporary production reporting identify Madhouse. The Japanese theatrical listing establishes a 2008 director’s-cut release of the same anime feature. The Source’s regional edit differences and independent awards corroboration remain open.
+
+**Signed off.** 52 questions. The Japanese theatrical listing and contemporary production reporting establish the animated feature’s director’s cut and Madhouse’s involvement. The director discussed an unreleased cut of The Source, while available accounts of the Russian and US editions did not provide a reliable scene-by-scene comparison. The review found no independently corroborated specialist award result suitable for a further question. Edition-specific claims without dependable evidence were omitted.
 
 Packs 933–949 (odd) retain individually documented research gaps.
 
@@ -661,4 +663,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 949 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 951 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
