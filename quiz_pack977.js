@@ -793,5 +793,49 @@ module.exports = [
                 "Supporting cast",
                 "Source: https://www.sonypictures.co.uk/index.php/movies/insidious-out-further"
             ]
+        },
+        {
+            "id": "film_16473",
+            "question": "What does Gemma send into the Further to contain Cyrus and his followers at the end of Insidious: Out of the Further?",
+            "answers": [
+                "A neighbouring church",
+                "An empty ambulance",
+                "A music box",
+                "The entire house"
+            ],
+            "correctAnswer": "The entire house",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Insidious: Out of the Further",
+            "category": "Film",
+            "tags": [
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Story",
+                "Source: https://www.looper.com/2240569/insidious-out-of-the-further-ending-explained/"
+            ]
+        },
+        {
+            "id": "film_16474",
+            "question": "Which member of Gemma’s family does Cyrus use to cross into the living world in Insidious: Out of the Further?",
+            "answers": [
+                "Her mother Ingrid",
+                "Her daughter Maya",
+                "Her grandmother",
+                "Her aunt"
+            ],
+            "correctAnswer": "Her daughter Maya",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Insidious: Out of the Further",
+            "category": "Film",
+            "tags": [
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Story",
+                "Source: https://www.looper.com/2240569/insidious-out-of-the-further-ending-explained/"
+            ]
         }
 ];

@@ -619,7 +619,9 @@ Expansion added 10 questions, IDs `film_16301`–`film_16310`, for 32 total. Exp
 
 Expansion added 11 questions, IDs `film_16278`–`film_16288`, for 33 total. Added supporting cast, Chapter 3 and Last Key character connections, and song and score credits. Out of the Further is released. Later spin-offs remain outside this release-based pass. The most recent film’s complete secondary plot and full awards coverage remain open.
 
-**Final coverage review in progress.** Added three questions, `film_16416`–`film_16418`, for 36 total. Sony’s UK film page confirms Maya and Cyrus’s cast and Nick’s occupation, and records the film’s digital availability. Fuller secondary story coverage and award verification remain open. Announced projects remain outside the released film review. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16416`–`film_16418`, for 36 total. Sony’s UK film page confirms Maya and Cyrus’s cast and Nick’s occupation, and records the film’s digital availability. Fuller secondary story coverage and award verification remain open. Announced projects remain outside the released film review.
+
+**Signed off.** 38 questions. Added film_16473–film_16474 covering the youngest courier and the final resolution, using the published film recap in conjunction with Sony’s release and cast records. The reviewed award material did not establish a specialist result for the 2026 feature. Announced projects sit outside the release scope.
 
 ### Pack 979 — Ip Man
 
@@ -685,4 +687,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973 and 989. The earlier research passes remain open wherever noted. Resume at Pack 977 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977 and 989. The earlier research passes remain open wherever noted. Resume at Pack 979 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
