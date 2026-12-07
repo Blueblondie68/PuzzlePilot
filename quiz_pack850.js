@@ -7406,6 +7406,742 @@ const questions = [
       "Source: https://www.davidbowie.com/2007/2007/06/19/the-buddha-of-suburbia-press-release"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23281",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who painted the self-portrait used on the cover of 1. Outside?",
+    "answers": [
+      "David Bowie",
+      "Edward Bell",
+      "Brian Eno",
+      "Terry Pastor"
+    ],
+    "correctAnswer": "David Bowie",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/1-outside"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23282",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who supplied the photography credited on 1. Outside?",
+    "answers": [
+      "Nick Knight",
+      "John Scarisbrick",
+      "Frank Ockenfels",
+      "Greg Gorman"
+    ],
+    "correctAnswer": "John Scarisbrick",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/1-outside"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23283",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which design company collaborated with Bowie on the concept for the cover of 1. Outside?",
+    "answers": [
+      "Hipgnosis",
+      "Stylorouge",
+      "Denovo",
+      "Reiner Design Consultants"
+    ],
+    "correctAnswer": "Denovo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/1-outside"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23284",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who co-produced 1. Outside alongside Bowie and Brian Eno?",
+    "answers": [
+      "Mark Plati",
+      "Tony Visconti",
+      "Tim Palmer",
+      "David Richards"
+    ],
+    "correctAnswer": "David Richards",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/1-outside"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23285",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist shares the songwriting credit for the title track of 1. Outside?",
+    "answers": [
+      "Kevin Armstrong",
+      "Reeves Gabrels",
+      "Carlos Alomar",
+      "Adrian Belew"
+    ],
+    "correctAnswer": "Kevin Armstrong",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/1-outside"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23286",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the title of the abridged vinyl edition of 1. Outside?",
+    "answers": [
+      "Inside Outside",
+      "Excerpts from Outside",
+      "Outside Sessions",
+      "The Outside Mixes"
+    ],
+    "correctAnswer": "Excerpts from Outside",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Formats",
+      "Source: https://www.davidbowie.com/1-outside"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23287",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track appeared as a Japanese bonus track on 1. Outside?",
+    "answers": [
+      "Nothing to Be Desired",
+      "Telling Lies",
+      "Get Real",
+      "1917"
+    ],
+    "correctAnswer": "Get Real",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional editions",
+      "Source: https://www.davidbowie.com/1-outside"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23288",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the UK album chart peak of 1. Outside in 1995?",
+    "answers": [
+      "2",
+      "6",
+      "12",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/2015/2015/09/18/friday-music-to-issue-outside-for-black-friday"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23289",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie song was heard over the closing credits of David Fincher's film Seven?",
+    "answers": [
+      "The Heart's Filthy Lesson",
+      "I'm Deranged",
+      "Hallo Spaceboy",
+      "The Motel"
+    ],
+    "correctAnswer": "The Heart's Filthy Lesson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23290",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which David Lynch film used Bowie's I'm Deranged?",
+    "answers": [
+      "Mulholland Drive",
+      "Lost Highway",
+      "Blue Velvet",
+      "The Straight Story"
+    ],
+    "correctAnswer": "Lost Highway",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23291",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Outside track received a Good Karma remix by Tim Simenon?",
+    "answers": [
+      "Hallo Spaceboy",
+      "No Control",
+      "The Heart's Filthy Lesson",
+      "The Motel"
+    ],
+    "correctAnswer": "The Heart's Filthy Lesson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23292",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which American industrial rock band toured with Bowie in 1995?",
+    "answers": [
+      "Ministry",
+      "Filter",
+      "Marilyn Manson",
+      "Nine Inch Nails"
+    ],
+    "correctAnswer": "Nine Inch Nails",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring",
+      "Source: https://www.davidbowie.com/about/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23293",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which Dallas venue was the concert released as Ouvrez Le Chien recorded?",
+    "answers": [
+      "Starplex Amphitheater",
+      "Reunion Arena",
+      "Majestic Theatre",
+      "Dallas Music Hall"
+    ],
+    "correctAnswer": "Starplex Amphitheater",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://shop.davidbowie.com/products/ouvrez-le-chien-live-dallas-95-double-lp"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23294",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which British venue was the concert released as No Trendy Réchauffé recorded in 1995?",
+    "answers": [
+      "Manchester Arena",
+      "Birmingham NEC",
+      "Wembley Arena",
+      "Sheffield Arena"
+    ],
+    "correctAnswer": "Birmingham NEC",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23295",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who was the bass guitarist at Bowie's December 1995 concert released as No Trendy Réchauffé?",
+    "answers": [
+      "Carmine Rojas",
+      "Tony Sales",
+      "Gail Ann Dorsey",
+      "George Murray"
+    ],
+    "correctAnswer": "Gail Ann Dorsey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23296",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who was the drummer at Bowie's December 1995 Birmingham NEC concert?",
+    "answers": [
+      "Sterling Campbell",
+      "Dennis Davis",
+      "Hunt Sales",
+      "Zachary Alford"
+    ],
+    "correctAnswer": "Zachary Alford",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23297",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which musician served as musical director and played keyboards at Bowie's December 1995 Birmingham NEC concert?",
+    "answers": [
+      "Peter Schwartz",
+      "Roger Powell",
+      "Mike Garson",
+      "Mark Plati"
+    ],
+    "correctAnswer": "Peter Schwartz",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23298",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song appears twice on No Trendy Réchauffé because a second performance was filmed for a proposed promotional video?",
+    "answers": [
+      "Under Pressure",
+      "Hallo Spaceboy",
+      "Moonage Daydream",
+      "Jump They Say"
+    ],
+    "correctAnswer": "Hallo Spaceboy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23299",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who co-produced Earthling with Bowie and Reeves Gabrels?",
+    "answers": [
+      "Brian Eno",
+      "Tony Visconti",
+      "Mark Plati",
+      "David Richards"
+    ],
+    "correctAnswer": "Mark Plati",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/earthling"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23300",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which designer worked with Bowie on the Union Jack jacket used on the Earthling cover?",
+    "answers": [
+      "Vivienne Westwood",
+      "Jean Paul Gaultier",
+      "Paul Smith",
+      "Alexander McQueen"
+    ],
+    "correctAnswer": "Alexander McQueen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/earthling"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23301",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which artist was credited for design and computer imaging on Earthling?",
+    "answers": [
+      "David De Angelis",
+      "Edward Bell",
+      "Terry Pastor",
+      "Philip Castle"
+    ],
+    "correctAnswer": "David De Angelis",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/earthling"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23302",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song from Earthling was written solely by Bowie?",
+    "answers": [
+      "Little Wonder",
+      "Telling Lies",
+      "Dead Man Walking",
+      "Seven Years in Tibet"
+    ],
+    "correctAnswer": "Telling Lies",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/earthling"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23303",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What position did Earthling reach on the UK album chart?",
+    "answers": [
+      "1",
+      "3",
+      "6",
+      "11"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/blog/2022/2/5/earthling-released-25-years-ago-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23304",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Earthling track received a Mandarin-language vocal version?",
+    "answers": [
+      "Little Wonder",
+      "Dead Man Walking",
+      "Telling Lies",
+      "Seven Years in Tibet"
+    ],
+    "correctAnswer": "Seven Years in Tibet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional releases",
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23305",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which electronic musician remixed Dead Man Walking for its single release?",
+    "answers": [
+      "Moby",
+      "Aphex Twin",
+      "Fatboy Slim",
+      "Paul Oakenfold"
+    ],
+    "correctAnswer": "Moby",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23306",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1995 film featured an earlier version of I'm Afraid of Americans?",
+    "answers": [
+      "Seven",
+      "Showgirls",
+      "Heat",
+      "Hackers"
+    ],
+    "correctAnswer": "Showgirls",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23307",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which computer game was the basis for some of the music on Bowie's album hours…?",
+    "answers": [
+      "Myst",
+      "Half-Life",
+      "Omikron: The Nomad Soul",
+      "System Shock 2"
+    ],
+    "correctAnswer": "Omikron: The Nomad Soul",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Video games",
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23308",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who won the BowieNet lyric-writing competition that led to the song What's Really Happening?",
+    "answers": [
+      "Mark Plati",
+      "Kevin Armstrong",
+      "David De Angelis",
+      "Alex Grant"
+    ],
+    "correctAnswer": "Alex Grant",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/1999/1999/06/17/david-bowie-to-include-whats-really-happening-the-track-written-in-the-cyber-song-bowienet-contest-on-forthcoming-album-titled-hours-due-out-october-5-on-virgin-records"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23309",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie album was made available for paid download before its physical release in October 1999?",
+    "answers": [
+      "hours…",
+      "Earthling",
+      "1. Outside",
+      "Heathen"
+    ],
+    "correctAnswer": "hours…",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Digital releases",
+      "Source: https://www.davidbowie.com/blog/2019/10/4/hours-gets-physical-twenty-years-ago-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23310",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track on hours… later received two remixes by Beck?",
+    "answers": [
+      "Survive",
+      "Seven",
+      "Thursday's Child",
+      "The Dreamers"
+    ],
+    "correctAnswer": "Seven",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23311",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song from hours… appeared in the 1999 film Stigmata?",
+    "answers": [
+      "Survive",
+      "Something in the Air",
+      "The Pretty Things Are Going to Hell",
+      "New Angels of Promise"
+    ],
+    "correctAnswer": "The Pretty Things Are Going to Hell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23312",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track from hours… shares its title with the later box set covering Bowie's 1992–2001 recordings?",
+    "answers": [
+      "The Dreamers",
+      "Seven",
+      "Survive",
+      "Brilliant Adventure"
+    ],
+    "correctAnswer": "Brilliant Adventure",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Box sets",
+      "Source: https://www.davidbowie.com/hours"
+    ],
+    "dailyEligible": true
   }
 ];
 
