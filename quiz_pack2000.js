@@ -2300,6 +2300,512 @@ const questions = [
       "Source: https://www.tomjones.com/blog/discography/memories-dont-leave-like-people-do"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23602",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who co-wrote Daughter of Darkness with Les Reed?",
+    "answers": [
+      "Gordon Mills",
+      "Don Black",
+      "Geoff Stephens",
+      "Barry Mason"
+    ],
+    "correctAnswer": "Geoff Stephens",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23603",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song opens Tom Jones's 1970 album I Who Have Nothing?",
+    "answers": [
+      "Lodi",
+      "To Love Somebody",
+      "See Saw",
+      "Daughter of Darkness"
+    ],
+    "correctAnswer": "Daughter of Darkness",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23604",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musical theatre songwriting partnership wrote I Have Dreamed, recorded by Tom Jones in 1970?",
+    "answers": [
+      "Rodgers and Hammerstein",
+      "Lerner and Loewe",
+      "Kander and Ebb",
+      "Gershwin and Gershwin"
+    ],
+    "correctAnswer": "Rodgers and Hammerstein",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23605",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Rod McKuen song appears on Tom Jones's 1970 album I Who Have Nothing?",
+    "answers": [
+      "If You Go Away",
+      "Love's Been Good to Me",
+      "Seasons in the Sun",
+      "Jean"
+    ],
+    "correctAnswer": "Love's Been Good to Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23606",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Creedence Clearwater Revival song did Tom Jones record for I Who Have Nothing?",
+    "answers": [
+      "Bad Moon Rising",
+      "Green River",
+      "Lodi",
+      "Proud Mary"
+    ],
+    "correctAnswer": "Lodi",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23607",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who conducted Tom Jones's 1970 recording of I (Who Have Nothing)?",
+    "answers": [
+      "Les Reed",
+      "Johnny Harris",
+      "Mike Vickers",
+      "Johnnie Spence"
+    ],
+    "correctAnswer": "Johnnie Spence",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23608",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriting pair wrote With One Exception, recorded by Tom Jones in 1970?",
+    "answers": [
+      "Glenn Sutton and Billy Sherrill",
+      "Les Reed and Barry Mason",
+      "Burt Bacharach and Hal David",
+      "Jerry Leiber and Mike Stoller"
+    ],
+    "correctAnswer": "Glenn Sutton and Billy Sherrill",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23609",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track closes the original 1970 album I Who Have Nothing?",
+    "answers": [
+      "Try a Little Tenderness",
+      "See Saw",
+      "To Love Somebody",
+      "Lodi"
+    ],
+    "correctAnswer": "See Saw",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23610",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who produced the 1973 album The Body and Soul of Tom Jones?",
+    "answers": [
+      "Johnny Bristol",
+      "Mickie Most",
+      "Gordon Mills",
+      "Peter Sullivan"
+    ],
+    "correctAnswer": "Gordon Mills",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://musicbase.net/the-body-and-soul-of-tom-jones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23611",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the title of the rare-recording collection included in the Complete Decca Studio Albums box set?",
+    "answers": [
+      "The Lost Sessions",
+      "The Decca Years Live",
+      "The Secret Recordings",
+      "Hide & Seek (The Lost Collection)"
+    ],
+    "correctAnswer": "Hide & Seek (The Lost Collection)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Archive releases",
+      "Source: https://shop.decca.com/products/the-complete-decca-studio-albums-collection-17cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23612",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "How many discs were in the 2020 Complete Decca Studio Albums Collection physical box set?",
+    "answers": [
+      "17",
+      "10",
+      "12",
+      "20"
+    ],
+    "correctAnswer": "17",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Archive releases",
+      "Source: https://shop.decca.com/products/the-complete-decca-studio-albums-collection-17cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23613",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote the Tom Jones recording City Girl, issued on the Hide & Seek collection?",
+    "answers": [
+      "Paul Anka",
+      "Gordon Mills",
+      "Barry Mason",
+      "Les Reed"
+    ],
+    "correctAnswer": "Gordon Mills",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/hide-seek-the-lost-collection-tom-jones/k95g4u96mvwpb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23614",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who was musical director on Tom Jones's recording of Promise Her Anything?",
+    "answers": [
+      "Mike Vickers",
+      "Johnnie Spence",
+      "Johnny Harris",
+      "Les Reed"
+    ],
+    "correctAnswer": "Johnny Harris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/hide-seek-the-lost-collection-tom-jones/k95g4u96mvwpb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23615",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who produced Tom Jones's recording of Triple Cross?",
+    "answers": [
+      "Peter Sullivan",
+      "Gordon Mills",
+      "Johnny Bristol",
+      "Dick Rowe"
+    ],
+    "correctAnswer": "Dick Rowe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/hide-seek-the-lost-collection-tom-jones/k95g4u96mvwpb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23616",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which American country singer wrote Tupelo Mississippi Flash, recorded by Tom Jones in 1970?",
+    "answers": [
+      "Jerry Reed",
+      "Glen Campbell",
+      "Johnny Cash",
+      "Roy Clark"
+    ],
+    "correctAnswer": "Jerry Reed",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/hide-seek-the-lost-collection-tom-jones/k95g4u96mvwpb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23617",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Every Mile, recorded by Tom Jones in 1971?",
+    "answers": [
+      "Kris Kristofferson",
+      "Ben Peters",
+      "Curly Putman",
+      "Paul Anka"
+    ],
+    "correctAnswer": "Ben Peters",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/hide-seek-the-lost-collection-tom-jones/k95g4u96mvwpb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23618",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which 1973 Tom Jones recording has a writing credit for Jimmy Dunning?",
+    "answers": [
+      "Every Mile",
+      "City Girl",
+      "Golden Days",
+      "The Sun Died"
+    ],
+    "correctAnswer": "Golden Days",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/hide-seek-the-lost-collection-tom-jones/k95g4u96mvwpb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23619",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Don Black co-composition features on the 2020 Hide & Seek collection among Tom Jones's 1975 recordings?",
+    "answers": [
+      "Ain't No Love",
+      "Pledging My Love",
+      "Love Love Love",
+      "When the Band Goes Home"
+    ],
+    "correctAnswer": "When the Band Goes Home",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/hide-seek-the-lost-collection-tom-jones/k95g4u96mvwpb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23620",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Welsh male voice choir was a guest on the Christmas editions of This Is Tom Jones in both 1969 and 1970?",
+    "answers": [
+      "Treorchy Male Choir",
+      "Morriston Orpheus Choir",
+      "Pontarddulais Male Choir",
+      "Côr Meibion Cymru"
+    ],
+    "correctAnswer": "Treorchy Male Choir",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23621",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which comedy actor was a guest on the October 1970 edition of This Is Tom Jones featuring Aretha Franklin?",
+    "answers": [
+      "Jack Benny",
+      "Bob Hope",
+      "George Burns",
+      "Danny Kaye"
+    ],
+    "correctAnswer": "Bob Hope",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23622",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which ballet dancer appeared with Ella Fitzgerald on the Christmas 1970 edition of This Is Tom Jones?",
+    "answers": [
+      "Anthony Dowell",
+      "Wayne Sleep",
+      "Rudolf Nureyev",
+      "Mikhail Baryshnikov"
+    ],
+    "correctAnswer": "Rudolf Nureyev",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23623",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Welsh entertainer appeared alongside Florence Henderson in a November 1970 edition of This Is Tom Jones?",
+    "answers": [
+      "Max Boyce",
+      "Wynford Vaughan-Thomas",
+      "Stan Stennett",
+      "Harry Secombe"
+    ],
+    "correctAnswer": "Harry Secombe",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide"
+    ],
+    "dailyEligible": true
   }
 ];
 
