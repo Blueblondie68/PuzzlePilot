@@ -525,7 +525,9 @@ Packs 933–957 (odd) retain individually documented research gaps.
 
 Expansion added 6 questions, IDs `film_16024`–`film_16029`, for 22 total. Added secondary plot points, the first film’s MTV acting win, and further sequel cast. The complete soundtrack placements and locations remain follow-up research.
 
-**Final coverage review in progress.** Added four questions, `film_16392`–`film_16395`, for 26 total. Cross-checked two scene placements in the original against the soundtrack credits and verified the sequel’s Leagues recording and listed Irvine headquarters location. Full scene-by-scene placements and corroboration of the other sites remain open. **Sign-off pending.**
+**Earlier review.** Added four questions, `film_16392`–`film_16395`, for 26 total. Cross-checked two scene placements in the original against the soundtrack credits and verified the sequel’s Leagues recording and listed Irvine headquarters location. Full scene-by-scene placements and corroboration of the other sites remain open.
+
+**Signed off.** 26 questions across both films. Warner Bros’ production announcement confirms the sequel’s Los Angeles shoot. Two independently documented location listings also identify the shared bar. The earlier review already tests an identified sequel location and documented soundtrack uses from both films. The public soundtrack listings do not establish every cue placement, and several individual addresses lack equivalent corroboration. Unsupported assignments and addresses were omitted.
 
 ### Pack 961 — Hostel
 
@@ -669,4 +671,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957 and 989. The earlier research passes remain open wherever noted. Resume at Pack 959 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959 and 989. The earlier research passes remain open wherever noted. Resume at Pack 961 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
