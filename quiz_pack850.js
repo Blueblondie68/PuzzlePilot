@@ -5129,6 +5129,788 @@ const questions = [
       "Source: https://www.davidbowie.com/blog/2017/7/12/a-new-career-in-a-new-town-1977-1982"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23182",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which New York studio were the initial sessions for Scary Monsters held?",
+    "answers": [
+      "The Power Station",
+      "Electric Lady",
+      "The Hit Factory",
+      "Record Plant"
+    ],
+    "correctAnswer": "The Power Station",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23183",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which London studio owned by Tony Visconti was used to complete Scary Monsters?",
+    "answers": [
+      "Trident Studios",
+      "Good Earth Studios",
+      "Olympic Studios",
+      "Advision Studios"
+    ],
+    "correctAnswer": "Good Earth Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23184",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Television frontman wrote Kingdom Come, covered on Scary Monsters?",
+    "answers": [
+      "Richard Hell",
+      "Lou Reed",
+      "Tom Verlaine",
+      "Patti Smith"
+    ],
+    "correctAnswer": "Tom Verlaine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23185",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track opens the second side of the original Scary Monsters LP?",
+    "answers": [
+      "Kingdom Come",
+      "Scream Like a Baby",
+      "Because You're Young",
+      "Teenage Wildlife"
+    ],
+    "correctAnswer": "Teenage Wildlife",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23186",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which composition appears in two different versions at the beginning and end of Scary Monsters?",
+    "answers": [
+      "It's No Game",
+      "Fashion",
+      "Teenage Wildlife",
+      "Kingdom Come"
+    ],
+    "correctAnswer": "It's No Game",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23187",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Lodger track appeared on the reverse of Ashes to Ashes in the UK?",
+    "answers": [
+      "Fantastic Voyage",
+      "Move On",
+      "Red Sails",
+      "Repetition"
+    ],
+    "correctAnswer": "Move On",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23188",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song backed Fashion on its original UK single?",
+    "answers": [
+      "Teenage Wildlife",
+      "Kingdom Come",
+      "Scream Like a Baby",
+      "Because You're Young"
+    ],
+    "correctAnswer": "Scream Like a Baby",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23189",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track was the UK B-side of the 1981 Scary Monsters single?",
+    "answers": [
+      "Crystal Japan",
+      "Teenage Wildlife",
+      "Kingdom Come",
+      "Because You're Young"
+    ],
+    "correctAnswer": "Because You're Young",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/2011/2011/01/02/scary-monsters-single-released-thirty-years-ago"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23190",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which instrumental backed Up the Hill Backwards in the UK?",
+    "answers": [
+      "Crystal Japan",
+      "Warszawa",
+      "Art Decade",
+      "Moss Garden"
+    ],
+    "correctAnswer": "Crystal Japan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23191",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which single from Scary Monsters reached number five on the UK chart?",
+    "answers": [
+      "Up the Hill Backwards",
+      "Fashion",
+      "Scary Monsters (And Super Creeps)",
+      "Ashes to Ashes"
+    ],
+    "correctAnswer": "Fashion",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23192",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie single was his first to be issued in cassette single format?",
+    "answers": [
+      "Fashion",
+      "Ashes to Ashes",
+      "Scary Monsters (And Super Creeps)",
+      "Up the Hill Backwards"
+    ],
+    "correctAnswer": "Scary Monsters (And Super Creeps)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Formats",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23193",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which playwright wrote the drama for which Bowie recorded the Baal EP?",
+    "answers": [
+      "Samuel Beckett",
+      "Harold Pinter",
+      "Tom Stoppard",
+      "Bertolt Brecht"
+    ],
+    "correctAnswer": "Bertolt Brecht",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23194",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which studio were the songs for Bowie's Baal EP rerecorded in September 1981?",
+    "answers": [
+      "Hansa Studios",
+      "Mountain Studios",
+      "Good Earth Studios",
+      "Trident Studios"
+    ],
+    "correctAnswer": "Hansa Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23195",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "How many tracks appeared on Bowie's original Baal EP?",
+    "answers": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23196",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who provided the new musical settings for most of Bowie's Baal EP?",
+    "answers": [
+      "Tony Visconti",
+      "Kurt Weill",
+      "Dominic Muldowney",
+      "Brian Eno"
+    ],
+    "correctAnswer": "Dominic Muldowney",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Music credits",
+      "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23197",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Baal EP track has music by Kurt Weill?",
+    "answers": [
+      "Baal's Hymn",
+      "The Dirty Song",
+      "Ballad of the Adventurers",
+      "The Drowned Girl"
+    ],
+    "correctAnswer": "The Drowned Girl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Music credits",
+      "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23198",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which director filmed Bowie's promotional video for The Drowned Girl?",
+    "answers": [
+      "David Mallet",
+      "Julien Temple",
+      "Alan Yentob",
+      "Mick Rock"
+    ],
+    "correctAnswer": "David Mallet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23199",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which compilation was promoted by the 1981 single release of Wild Is the Wind?",
+    "answers": [
+      "Changesonebowie",
+      "Changestwobowie",
+      "Rare",
+      "Bowie Now"
+    ],
+    "correctAnswer": "Changestwobowie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Compilations",
+      "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23200",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which label released the original Let's Dance album in 1983?",
+    "answers": [
+      "RCA",
+      "Mercury",
+      "EMI",
+      "Deram"
+    ],
+    "correctAnswer": "EMI",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Record labels",
+      "Source: https://www.davidbowie.com/lets-dance"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23201",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who photographed Bowie for the Let's Dance album sleeve?",
+    "answers": [
+      "Brian Duffy",
+      "Mick Rock",
+      "Steve Schapiro",
+      "Greg Gorman"
+    ],
+    "correctAnswer": "Greg Gorman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/lets-dance"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23202",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who is credited with the illustration on the Let's Dance album sleeve?",
+    "answers": [
+      "Derek Boshier",
+      "Terry Pastor",
+      "Guy Peellaert",
+      "George Underwood"
+    ],
+    "correctAnswer": "Derek Boshier",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/lets-dance"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23203",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who designed the Let's Dance album sleeve?",
+    "answers": [
+      "Philip Castle",
+      "Mick Haggerty",
+      "Ray Campbell",
+      "Brian Ward"
+    ],
+    "correctAnswer": "Mick Haggerty",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/lets-dance"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23204",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track ends the original Let's Dance album?",
+    "answers": [
+      "Ricochet",
+      "Criminal World",
+      "Shake It",
+      "Without You"
+    ],
+    "correctAnswer": "Shake It",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/lets-dance"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23205",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Let's Dance track was written by Peter Godwin, Duncan Browne and Sean Lyons?",
+    "answers": [
+      "Ricochet",
+      "Shake It",
+      "Modern Love",
+      "Criminal World"
+    ],
+    "correctAnswer": "Criminal World",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/lets-dance"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23206",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which producer and guitarist collaborated with Bowie on the 1982 Let's Dance demo?",
+    "answers": [
+      "Nile Rodgers",
+      "Tony Visconti",
+      "Ken Scott",
+      "Harry Maslin"
+    ],
+    "correctAnswer": "Nile Rodgers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23207",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which Swiss studio was the December 1982 demo of Let's Dance recorded?",
+    "answers": [
+      "Powerplay Studios",
+      "Mountain Studios",
+      "Soundville Studios",
+      "Sinus Studio"
+    ],
+    "correctAnswer": "Mountain Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23208",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which bassist played on Bowie's December 1982 demo of Let's Dance?",
+    "answers": [
+      "Bernard Edwards",
+      "George Murray",
+      "Erdal Kızılçay",
+      "Carmine Rojas"
+    ],
+    "correctAnswer": "Erdal Kızılçay",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23209",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Montreux Jazz Festival organiser helped recruit musicians for the Let's Dance demo sessions?",
+    "answers": [
+      "George Wein",
+      "Ronnie Scott",
+      "Norman Granz",
+      "Claude Nobs"
+    ],
+    "correctAnswer": "Claude Nobs",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborators",
+      "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23210",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who engineered Bowie's December 1982 Let's Dance demo?",
+    "answers": [
+      "David Richards",
+      "Bob Clearmountain",
+      "Colin Thurston",
+      "Hugh Padgham"
+    ],
+    "correctAnswer": "David Richards",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23211",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist contributed solos to both sides of the original Let's Dance single?",
+    "answers": [
+      "Earl Slick",
+      "Stevie Ray Vaughan",
+      "Peter Frampton",
+      "Robert Fripp"
+    ],
+    "correctAnswer": "Stevie Ray Vaughan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2018/3/18/bowie-said-lets-dance-on-this-day-in-1983"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23212",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which rerecorded film soundtrack song backed the original Let's Dance single?",
+    "answers": [
+      "This Is Not America",
+      "Absolute Beginners",
+      "Cat People (Putting Out Fire)",
+      "Underground"
+    ],
+    "correctAnswer": "Cat People (Putting Out Fire)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/blog/2018/3/18/bowie-said-lets-dance-on-this-day-in-1983"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23213",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "For how many consecutive weeks did Let's Dance top the UK singles chart in 1983?",
+    "answers": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/blog/2018/3/18/bowie-said-lets-dance-on-this-day-in-1983"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23214",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which Canadian city was the live Let's Dance recording used on the 2015 Australian exhibition single recorded?",
+    "answers": [
+      "Vancouver",
+      "Toronto",
+      "Montreal",
+      "Calgary"
+    ],
+    "correctAnswer": "Vancouver",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/2015/2015/05/18/lets-dance-limited-edition-yellow-vinyl-7-for-acmi"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23215",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who mixed the Vancouver 1983 live version of Let's Dance that backed the 2018 Record Store Day demo single?",
+    "answers": [
+      "David Richards",
+      "Bob Clearmountain",
+      "Tony Visconti",
+      "Nile Rodgers"
+    ],
+    "correctAnswer": "Bob Clearmountain",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog?offset=1519998240261"
+    ],
+    "dailyEligible": true
   }
 ];
 
