@@ -216,5 +216,53 @@ module.exports = [
       "file": "pp_f5ebca11ae39.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00010",
+    "category": "Food & Drink",
+    "topic": "Pine nuts",
+    "question": "Which nuts are pictured nestled between the scales of a pine cone?",
+    "answers": [
+      "Pine nuts",
+      "Chestnuts",
+      "Hazelnuts",
+      "Walnuts"
+    ],
+    "correctAnswer": "Pine nuts",
+    "difficulty": "Medium",
+    "tags": [
+      "Pine nuts",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_b89f9cd2f2aa.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00011",
+    "category": "Food & Drink",
+    "topic": "Kola nut",
+    "question": "Which nut is pictured as reddish kernels, traditionally chewed in parts of West Africa?",
+    "answers": [
+      "Cashew",
+      "Kola nut",
+      "Macadamia",
+      "Chestnut"
+    ],
+    "correctAnswer": "Kola nut",
+    "difficulty": "Hard",
+    "tags": [
+      "Kola nut",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8b167b8ccffa.jpg"
+    },
+    "dailyEligible": true
   }
 ];

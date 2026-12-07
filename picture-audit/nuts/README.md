@@ -31,3 +31,14 @@ This collection uses culinary names. Images show identifiable shells or kernels.
 | Peanut | nutpic_00009 | [Asset and credits](attribution.md) |
 
 Peanuts are included under their culinary name and shown in and out of the pod. The pecan lead remains open for a photograph with verified UK reuse rights.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Pine nuts | nutpic_00010 | [Asset and credits](attribution.md) |
+| Kola nut | nutpic_00011 | [Asset and credits](attribution.md) |
+| Pine nuts | nutpic_00010 | [Asset and credits](attribution.md) |
+| Kola nut | nutpic_00011 | [Asset and credits](attribution.md) |
+
+Pine nuts are shown in context in a pinyon cone. Pecan remains open while the alternate attribution and download are unresolved.
