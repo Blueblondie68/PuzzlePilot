@@ -793,5 +793,71 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level"
         ]
-    }
+    },
+        {
+            "id": "film_16440",
+            "question": "Who won the Best Supporting Actress Saturn Award for Jumanji (1995)?",
+            "answers": [
+                "Kirsten Dunst",
+                "Bebe Neuwirth",
+                "Bonnie Hunt",
+                "Patricia Clarkson"
+            ],
+            "correctAnswer": "Bonnie Hunt",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jumanji",
+            "category": "Film",
+            "tags": [
+                "Jumanji franchise",
+                "Film: Jumanji",
+                "1995",
+                "Awards",
+                "Source: https://www.imdb.com/title/tt0113497/awards/"
+            ]
+        },
+        {
+            "id": "film_16441",
+            "question": "Which Jumanji film won Favourite Movie at the 2018 Nickelodeon Kids’ Choice Awards?",
+            "answers": [
+                "Jumanji: The Next Level",
+                "Jumanji: Welcome to the Jungle",
+                "Zathura: A Space Adventure",
+                "Jumanji (1995)"
+            ],
+            "correctAnswer": "Jumanji: Welcome to the Jungle",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jumanji: Welcome to the Jungle",
+            "category": "Film",
+            "tags": [
+                "Jumanji franchise",
+                "Film: Jumanji: Welcome to the Jungle",
+                "2017",
+                "Awards",
+                "Source: https://ir.paramount.com/news-releases/news-release-details/dwayne-johnson-demi-lovato-ed-sheeran-camila-cabello-zendaya-0"
+            ]
+        },
+        {
+            "id": "film_16442",
+            "question": "In which category was Jumanji: The Next Level nominated at the 2021 Saturn Awards?",
+            "answers": [
+                "Best Science Fiction Film",
+                "Best Animated Film",
+                "Best Fantasy Film",
+                "Best Horror Film"
+            ],
+            "correctAnswer": "Best Fantasy Film",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jumanji: The Next Level",
+            "category": "Film",
+            "tags": [
+                "Jumanji franchise",
+                "Film: Jumanji: The Next Level",
+                "2019",
+                "Awards",
+                "Source: https://www.imdb.com/title/tt7975244/awards/"
+            ]
+        }
 ];
