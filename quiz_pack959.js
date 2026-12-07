@@ -485,5 +485,93 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Horrible_Bosses_2"
         ]
-    }
+    },
+        {
+            "id": "film_16392",
+            "question": "Which Spoon song plays over Nick’s early-morning arrival at work at the start of Horrible Bosses?",
+            "answers": [
+                "The Way We Get By",
+                "The Underdog",
+                "You Got Yr. Cherry Bomb",
+                "I Turn My Camera On"
+            ],
+            "correctAnswer": "The Underdog",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Horrible Bosses",
+            "category": "Film",
+            "tags": [
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Music",
+                "Source: https://www.whatsong.org/movie/horrible-bosses"
+            ]
+        },
+        {
+            "id": "film_16393",
+            "question": "Which Beastie Boys track accompanies Nick’s fantasy about confronting Harken in Horrible Bosses?",
+            "answers": [
+                "So What’cha Want",
+                "Sure Shot",
+                "Sabotage",
+                "Intergalactic"
+            ],
+            "correctAnswer": "Sabotage",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Horrible Bosses",
+            "category": "Film",
+            "tags": [
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses",
+                "2011",
+                "Music",
+                "Source: https://www.whatsong.org/movie/horrible-bosses"
+            ]
+        },
+        {
+            "id": "film_16394",
+            "question": "Which band performs ‘Walking Backwards’ on the Horrible Bosses 2 soundtrack?",
+            "answers": [
+                "Leagues",
+                "Hockey",
+                "Spoon",
+                "The Heavy"
+            ],
+            "correctAnswer": "Leagues",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Horrible Bosses 2",
+            "category": "Film",
+            "tags": [
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Music",
+                "Source: https://www.imdb.com/title/tt2170439/soundtrack/"
+            ]
+        },
+        {
+            "id": "film_16395",
+            "question": "Which California city supplied the filming location for Boulder Stream’s headquarters in Horrible Bosses 2?",
+            "answers": [
+                "Torrance",
+                "Irvine",
+                "Burbank",
+                "Glendale"
+            ],
+            "correctAnswer": "Irvine",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Horrible Bosses 2",
+            "category": "Film",
+            "tags": [
+                "Horrible Bosses franchise",
+                "Film: Horrible Bosses 2",
+                "2014",
+                "Filming locations",
+                "Source: https://www.imdb.com/title/tt2170439/locations/"
+            ]
+        }
 ];

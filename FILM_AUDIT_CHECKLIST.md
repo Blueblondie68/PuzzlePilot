@@ -489,13 +489,15 @@ Expansion added 6 questions, IDs `film_16018`–`film_16023`, for 23 total. Expa
 
 **Final coverage review in progress.** Added three questions, `film_16389`–`film_16391`, for 26 total. AFI confirms the first film’s production company. Animation World Network’s interview with the sequel’s production team verifies the studio and animation supervisor. The Alliance of Women Film Journalists’ own roster confirms the sequel’s EDA special-mention nomination. Animation-specific nomination records for the two features remain open. **Sign-off pending.**
 
-Resume with Pack 959’s soundtrack placements and filming locations. Packs 933–957 (odd) retain individually documented research gaps. The other 45 requested packs have had the baseline comparison only.
+Packs 933–957 (odd) retain individually documented research gaps.
 
 ### Pack 959 — Horrible Bosses
 
 16 new questions, IDs `film_15782`–`film_15797`. Both released films, including the fake kidnapping, the bosses and criminal adviser, supporting cast, directors and music.
 
 Expansion added 6 questions, IDs `film_16024`–`film_16029`, for 22 total. Added secondary plot points, the first film’s MTV acting win, and further sequel cast. The complete soundtrack placements and locations remain follow-up research.
+
+**Final coverage review in progress.** Added four questions, `film_16392`–`film_16395`, for 26 total. Cross-checked two scene placements in the original against the soundtrack credits and verified the sequel’s Leagues recording and listed Irvine headquarters location. Full scene-by-scene placements and corroboration of the other sites remain open. **Sign-off pending.**
 
 ### Pack 961 — Hostel
 
