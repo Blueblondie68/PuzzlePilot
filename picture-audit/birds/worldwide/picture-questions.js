@@ -168,5 +168,53 @@ module.exports = [
       "file": "pp_de4879da701a.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00044",
+    "category": "Science & Nature",
+    "topic": "Scarlet macaw",
+    "question": "Which parrot is pictured with scarlet plumage and a pale upper bill?",
+    "answers": [
+      "Hyacinth macaw",
+      "Military macaw",
+      "Scarlet macaw",
+      "Blue-and-yellow macaw"
+    ],
+    "correctAnswer": "Scarlet macaw",
+    "difficulty": "Easy",
+    "tags": [
+      "Scarlet macaw",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_abe91b1b9850.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00045",
+    "category": "Science & Nature",
+    "topic": "African grey parrot",
+    "question": "Which parrot is pictured in close-up with scalloped grey feathers and a black bill?",
+    "answers": [
+      "African grey parrot",
+      "Sulphur-crested cockatoo",
+      "Budgerigar",
+      "Eclectus parrot"
+    ],
+    "correctAnswer": "African grey parrot",
+    "difficulty": "Medium",
+    "tags": [
+      "African grey parrot",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_20a7293c81f7.jpg"
+    },
+    "dailyEligible": true
   }
 ];

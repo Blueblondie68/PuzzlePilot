@@ -75,3 +75,19 @@ The earlier toco toucan download has been replaced with a licensed photograph.
 | Dalmatian pelican | birdpic_00036 | [Asset and credits](european/attribution.md) |
 
 A licensed Dalmatian pelican photograph is now staged.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Wren | birdpic_00037 | [Asset and credits](british/attribution.md) |
+| Dunnock | birdpic_00038 | [Asset and credits](british/attribution.md) |
+| Great crested grebe | birdpic_00039 | [Asset and credits](british/attribution.md) |
+| Long-tailed tit | birdpic_00040 | [Asset and credits](british/attribution.md) |
+| Pied wagtail | birdpic_00041 | [Asset and credits](british/attribution.md) |
+| Black stork | birdpic_00042 | [Asset and credits](european/attribution.md) |
+| Griffon vulture | birdpic_00043 | [Asset and credits](european/attribution.md) |
+| Scarlet macaw | birdpic_00044 | [Asset and credits](worldwide/attribution.md) |
+| African grey parrot | birdpic_00045 | [Asset and credits](worldwide/attribution.md) |
+
+The cassowary lead showed a skull and the emu file had a conflicting rhea caption. The live cassowary alternative and red-crowned crane photograph remain open.

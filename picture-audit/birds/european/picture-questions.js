@@ -144,5 +144,53 @@ module.exports = [
       "file": "pp_46f1090459cb.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00042",
+    "category": "Science & Nature",
+    "topic": "Black stork",
+    "question": "Which bird is pictured with dark plumage, white underparts and a bright red bill?",
+    "answers": [
+      "Purple heron",
+      "Black stork",
+      "White stork",
+      "Glossy ibis"
+    ],
+    "correctAnswer": "Black stork",
+    "difficulty": "Hard",
+    "tags": [
+      "Black stork",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_787fb85eaec4.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00043",
+    "category": "Science & Nature",
+    "topic": "Griffon vulture",
+    "question": "Which bird is pictured soaring on broad wings with fingered tips and pale underwing coverts?",
+    "answers": [
+      "Red kite",
+      "Griffon vulture",
+      "Cinereous vulture",
+      "Golden eagle"
+    ],
+    "correctAnswer": "Griffon vulture",
+    "difficulty": "Hard",
+    "tags": [
+      "Griffon vulture",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_0801720c77fb.jpg"
+    },
+    "dailyEligible": true
   }
 ];

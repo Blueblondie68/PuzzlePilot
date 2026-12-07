@@ -552,5 +552,125 @@ module.exports = [
       "file": "pp_fd8f91e6d703.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00037",
+    "category": "Science & Nature",
+    "topic": "Wren",
+    "question": "Which bird is pictured perched on a mossy rock with finely barred brown plumage and a pale eyebrow?",
+    "answers": [
+      "Robin",
+      "Treecreeper",
+      "Dunnock",
+      "Wren"
+    ],
+    "correctAnswer": "Wren",
+    "difficulty": "Easy",
+    "tags": [
+      "Wren",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a80df18223f7.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00038",
+    "category": "Science & Nature",
+    "topic": "Dunnock",
+    "question": "Which bird is pictured with a slate-grey head, streaked brown back and fine bill?",
+    "answers": [
+      "Dunnock",
+      "Meadow pipit",
+      "House sparrow",
+      "Wren"
+    ],
+    "correctAnswer": "Dunnock",
+    "difficulty": "Hard",
+    "tags": [
+      "Dunnock",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_05cac2dbebce.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00039",
+    "category": "Science & Nature",
+    "topic": "Great crested grebe",
+    "question": "Which bird is pictured with a pointed bill and striped juvenile head plumage?",
+    "answers": [
+      "Great crested grebe",
+      "Little grebe",
+      "Coot",
+      "Tufted duck"
+    ],
+    "correctAnswer": "Great crested grebe",
+    "difficulty": "Medium",
+    "tags": [
+      "Great crested grebe",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_cd3229c0ff99.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00040",
+    "category": "Science & Nature",
+    "topic": "Long-tailed tit",
+    "question": "Which bird is shown clinging to a tree trunk in this small flock, with a tail longer than its body?",
+    "answers": [
+      "Blue tit",
+      "Long-tailed tit",
+      "Coal tit",
+      "Goldcrest"
+    ],
+    "correctAnswer": "Long-tailed tit",
+    "difficulty": "Easy",
+    "tags": [
+      "Long-tailed tit",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ed9cc733c2b9.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00041",
+    "category": "Science & Nature",
+    "topic": "Pied wagtail",
+    "question": "Which bird is pictured with black-and-white plumage and a slender, elongated tail?",
+    "answers": [
+      "Pied wagtail",
+      "Snow bunting",
+      "Spotted flycatcher",
+      "White-throated dipper"
+    ],
+    "correctAnswer": "Pied wagtail",
+    "difficulty": "Medium",
+    "tags": [
+      "Pied wagtail",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_48b247f0bced.jpg"
+    },
+    "dailyEligible": true
   }
 ];
