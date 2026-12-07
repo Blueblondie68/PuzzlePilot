@@ -3454,7 +3454,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
-      "Source: https://www.davidbowie.com/2014/2014/12/08/young-americans-is-next-40th-anniversary-picture-disc"
+      "Source: https://www.davidbowie.com/2016/2016/08/25/30-page-bowie-feature-in-wax-poetics"
     ],
     "dailyEligible": true
   },
@@ -3477,7 +3477,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
-      "Source: https://www.davidbowie.com/about/"
+      "Source: https://www.davidbowie.com/blog/2025/3/7/young-americans-at-50-a-track-by-track-guide"
     ],
     "dailyEligible": true
   },
@@ -3577,7 +3577,7 @@ const questions = [
     "id": "music_23114",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which television programme featured Bowie performing Golden Years in November 1975?",
+    "question": "On which American television programme did Bowie mime to Golden Years in November 1975?",
     "answers": [
       "American Bandstand",
       "Midnight Special",
@@ -3661,7 +3661,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Session musicians",
-      "Source: https://www.davidbowie.com/blog?offset=1751574023527"
+      "Source: https://www.davidbowie.com/blog/2025/3/7/young-americans-at-50-a-track-by-track-guide"
     ],
     "dailyEligible": true
   },
@@ -4014,7 +4014,7 @@ const questions = [
     "id": "music_23133",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which single followed Golden Years as the second release from Station to Station?",
+    "question": "Which single followed Golden Years as the second UK single taken from Station to Station?",
     "answers": [
       "Stay",
       "Wild Is the Wind",
