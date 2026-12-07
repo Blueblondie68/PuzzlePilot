@@ -6923,6 +6923,466 @@ const questions = [
       "Source: https://news.stv.tv/entertainment/registered-nurse-anthonia-edwards-crowned-champion-of-the-voice-uk"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23803",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Tom Jones studio album reached number one on the UK Albums Chart in 2021?",
+    "answers": [
+      "Spirit in the Room",
+      "Praise & Blame",
+      "Surrounded by Time",
+      "Long Lost Suitcase"
+    ],
+    "correctAnswer": "Surrounded by Time",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-surrounded-by-time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23804",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which label issued the original European CD edition of Surrounded by Time?",
+    "answers": [
+      "Epic",
+      "Jive",
+      "Decca",
+      "EMI"
+    ],
+    "correctAnswer": "EMI",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://musicbrainz.org/release/473fc30e-0243-4d74-9cef-cfc6d73822c3"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23805",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who co-produced Surrounded by Time alongside Ethan Johns?",
+    "answers": [
+      "Mark Woodward",
+      "Peter Sullivan",
+      "Steve Dorff",
+      "Trevor Horn"
+    ],
+    "correctAnswer": "Mark Woodward",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.allmusic.com/album/release/surrounded-by-time-mr0005375652"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23806",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote I Won't Crumble with You If You Fall, the opening track on Surrounded by Time?",
+    "answers": [
+      "Gillian Welch",
+      "Bernice Johnson Reagon",
+      "Mavis Staples",
+      "Sister Rosetta Tharpe"
+    ],
+    "correctAnswer": "Bernice Johnson Reagon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://musicbrainz.org/release/473fc30e-0243-4d74-9cef-cfc6d73822c3"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23807",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Yusuf/Cat Stevens composition did Tom Jones cover on Surrounded by Time?",
+    "answers": [
+      "Moonshadow",
+      "Father and Son",
+      "Popstar",
+      "Wild World"
+    ],
+    "correctAnswer": "Popstar",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23808",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote No Hole in My Head, recorded by Tom Jones on Surrounded by Time?",
+    "answers": [
+      "Joan Baez",
+      "Joni Mitchell",
+      "Carole King",
+      "Malvina Reynolds"
+    ],
+    "correctAnswer": "Malvina Reynolds",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23809",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which American singer-songwriter wrote Talking Reality Television Blues, covered by Tom Jones?",
+    "answers": [
+      "Todd Snider",
+      "John Hiatt",
+      "Steve Earle",
+      "John Prine"
+    ],
+    "correctAnswer": "Todd Snider",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23810",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Michael Kiwanuka composition did Tom Jones record for Surrounded by Time?",
+    "answers": [
+      "Love & Hate",
+      "I Won't Lie",
+      "Cold Little Heart",
+      "Home Again"
+    ],
+    "correctAnswer": "I Won't Lie",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23811",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Waterboys song did Tom Jones record for Surrounded by Time?",
+    "answers": [
+      "Fisherman's Blues",
+      "A Girl Called Johnny",
+      "This Is the Sea",
+      "The Whole of the Moon"
+    ],
+    "correctAnswer": "This Is the Sea",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23812",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Bob Dylan song was covered by Tom Jones on Surrounded by Time?",
+    "answers": [
+      "Lay Lady Lay",
+      "Forever Young",
+      "Girl from the North Country",
+      "One More Cup of Coffee"
+    ],
+    "correctAnswer": "One More Cup of Coffee",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23813",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Ol' Mother Earth, recorded by Tom Jones in 2021?",
+    "answers": [
+      "Tony Joe White",
+      "Kris Kristofferson",
+      "Willie Nelson",
+      "Billy Joe Shaver"
+    ],
+    "correctAnswer": "Tony Joe White",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23814",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriter composed I'm Growing Old, recorded by Tom Jones on Surrounded by Time?",
+    "answers": [
+      "Paul Anka",
+      "Bobby Cole",
+      "Paul Williams",
+      "Jimmy Webb"
+    ],
+    "correctAnswer": "Bobby Cole",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23815",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Terry Callier composition closes the standard 12-track edition of Surrounded by Time?",
+    "answers": [
+      "You Goin' Miss Your Candyman",
+      "What Color Is Love",
+      "Lazarus Man",
+      "Ordinary Joe"
+    ],
+    "correctAnswer": "Lazarus Man",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23816",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musician played piano on Tom Jones's recording of The Windmills of Your Mind for Surrounded by Time?",
+    "answers": [
+      "Jools Holland",
+      "Richard Causon",
+      "Benmont Tench",
+      "Neil Cowley"
+    ],
+    "correctAnswer": "Neil Cowley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23817",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who played bass on Tom Jones's 2021 recording of Popstar?",
+    "answers": [
+      "Nick Pini",
+      "Dave Bronze",
+      "Sam Dixon",
+      "Ian Jennings"
+    ],
+    "correctAnswer": "Nick Pini",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23818",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which instrument did Ethan Johns play on No Hole in My Head alongside electric guitar and synthesiser?",
+    "answers": [
+      "Harp",
+      "Sitar",
+      "Trumpet",
+      "Clarinet"
+    ],
+    "correctAnswer": "Sitar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23819",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who played drums on Tom Jones's recording of Talking Reality Television Blues?",
+    "answers": [
+      "Stella Mozgawa",
+      "Steve Gadd",
+      "Jeremy Stacey",
+      "Dan See"
+    ],
+    "correctAnswer": "Jeremy Stacey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23820",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who mastered Tom Jones's Surrounded by Time album?",
+    "answers": [
+      "Bob Ludwig",
+      "George Marino",
+      "Chris Gehringer",
+      "Matt Colton"
+    ],
+    "correctAnswer": "Matt Colton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23821",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "At which studio in Frome was Surrounded by Time mixed?",
+    "answers": [
+      "Bert Jansch Studio",
+      "Real World Studios",
+      "Monnow Valley Studio",
+      "Abbey Road Studios"
+    ],
+    "correctAnswer": "Bert Jansch Studio",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording locations",
+      "Source: https://musicbrainz.org/release/473fc30e-0243-4d74-9cef-cfc6d73822c3"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23822",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "In which year did Tom Jones leave The Voice UK for the first time, before returning to the coaching panel?",
+    "answers": [
+      "2020",
+      "2016",
+      "2013",
+      "2018"
+    ],
+    "correctAnswer": "2016",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.rte.ie/entertainment/2026/0909/1590914-imbruglia-doesnt-understand-tom-joness-the-voice-exit/"
+    ],
+    "dailyEligible": true
   }
 ];
 
