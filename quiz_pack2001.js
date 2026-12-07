@@ -562,6 +562,526 @@ const questions = [
       "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23939",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which record label issued Dasha's debut EP $hiny Things?",
+    "answers": [
+      "Warner Records",
+      "Republic Records",
+      "Quadio Records",
+      "Big Machine Records"
+    ],
+    "correctAnswer": "Quadio Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Record labels",
+      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23940",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "How many tracks were on Dasha's original $hiny Things EP?",
+    "answers": [
+      "Four",
+      "Six",
+      "Eight",
+      "Ten"
+    ],
+    "correctAnswer": "Six",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "EPs",
+      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha",
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23941",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which songwriter joined Dasha in writing None of My Business over Zoom?",
+    "answers": [
+      "Chelsea Balan",
+      "Autumn Buysse",
+      "Abigail Orsborn",
+      "Ella Boh"
+    ],
+    "correctAnswer": "Chelsea Balan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha",
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23942",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Who produced Dasha's None of My Business?",
+    "answers": [
+      "Yuval Maayan",
+      "Tony Chetta",
+      "Diego Ferrera",
+      "Elijah Hill"
+    ],
+    "correctAnswer": "Elijah Hill",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Production",
+      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha",
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23943",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which producer worked with Dasha on Better Than She Did?",
+    "answers": [
+      "Elijah Hill",
+      "Alex Roland",
+      "Tony Chetta",
+      "Travis Heidelman"
+    ],
+    "correctAnswer": "Tony Chetta",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Production",
+      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23944",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which of Dasha's relatives co-produced the title track of $hiny Things?",
+    "answers": [
+      "Her father",
+      "Her brother Bardo",
+      "Her cousin",
+      "Her uncle"
+    ],
+    "correctAnswer": "Her brother Bardo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Production",
+      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha",
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23945",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which US state hosted the songwriting retreat where Dasha wrote 21st Birthday?",
+    "answers": [
+      "Florida",
+      "Texas",
+      "Georgia",
+      "California"
+    ],
+    "correctAnswer": "Florida",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23946",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which song on $hiny Things did Dasha write without a co-writer?",
+    "answers": [
+      "More Than This",
+      "21st Birthday",
+      "Better Than She Did",
+      "Make It Work With You"
+    ],
+    "correctAnswer": "Make It Work With You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha",
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23947",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Who co-wrote Dasha's More Than This with her?",
+    "answers": [
+      "Chelsea Balan",
+      "Taylor Jamison",
+      "Autumn Buysse",
+      "Megan Redmond"
+    ],
+    "correctAnswer": "Autumn Buysse",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha",
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23948",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which singer did Dasha initially hope would record More Than This?",
+    "answers": [
+      "Olivia Rodrigo",
+      "Dixie D'Amelio",
+      "Sabrina Carpenter",
+      "Tate McRae"
+    ],
+    "correctAnswer": "Dixie D'Amelio",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23949",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "How many tracks appeared on the original 2023 release of Dirty Blonde?",
+    "answers": [
+      "17",
+      "10",
+      "12",
+      "14"
+    ],
+    "correctAnswer": "17",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Albums",
+      "Source: https://music.apple.com/us/album/dirty-blonde/1660314881",
+      "Source: https://arteest.co/album/dasha-dirty-blonde"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23950",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which label issued Dasha's Dirty Blonde album?",
+    "answers": [
+      "Warner Records",
+      "Capitol Records",
+      "Columbia Records",
+      "Quadio Records"
+    ],
+    "correctAnswer": "Quadio Records",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Record labels",
+      "Source: https://music.apple.com/us/album/dirty-blonde/1660314881",
+      "Source: https://arteest.co/album/dasha-dirty-blonde"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23951",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Complete the title of a song on Dirty Blonde: Love Me Till ___.",
+    "answers": [
+      "June",
+      "December",
+      "August",
+      "October"
+    ],
+    "correctAnswer": "August",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Missing title word",
+      "Source: https://arteest.co/album/dasha-dirty-blonde",
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23952",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Complete the title of a voice memo included on Dirty Blonde: Drunk in the ___.",
+    "answers": [
+      "Taxi",
+      "Uber",
+      "Kitchen",
+      "Garden"
+    ],
+    "correctAnswer": "Uber",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Missing title word",
+      "Source: https://arteest.co/album/dasha-dirty-blonde",
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23953",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which number completes the title of a track on Dirty Blonde: ___ Minutes in Heaven?",
+    "answers": [
+      "7",
+      "3",
+      "5",
+      "9"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Missing title word",
+      "Source: https://arteest.co/album/dasha-dirty-blonde",
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23954",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which song immediately precedes Blonde on Dasha's original Dirty Blonde album?",
+    "answers": [
+      "Eyeliner",
+      "Vegas",
+      "Dramatic",
+      "Olivia"
+    ],
+    "correctAnswer": "Olivia",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Tracks",
+      "Source: https://arteest.co/album/dasha-dirty-blonde",
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23955",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "In which month of 2025 was Dasha's Anna EP released?",
+    "answers": [
+      "March",
+      "June",
+      "October",
+      "December"
+    ],
+    "correctAnswer": "October",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "EPs",
+      "Source: https://musicrow.com/2025/10/dasha-releases-anna-ep/",
+      "Source: https://music.apple.com/us/album/anna/1839570221"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23956",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "How many tracks were on the original release of Anna in October 2025?",
+    "answers": [
+      "Five",
+      "Eight",
+      "Six",
+      "Ten"
+    ],
+    "correctAnswer": "Eight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "EPs",
+      "Source: https://musicrow.com/2025/10/dasha-releases-anna-ep/",
+      "Source: https://music.apple.com/us/album/anna/1839570221"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23957",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which song on Anna was written entirely by Kyle Sturrock?",
+    "answers": [
+      "Train",
+      "Work On Me",
+      "Not At This Party",
+      "Please Stop Changing"
+    ],
+    "correctAnswer": "Train",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://musicrow.com/2025/10/dasha-releases-anna-ep/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23958",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which songwriter co-wrote Not At This Party with Dasha and Ben Johnson?",
+    "answers": [
+      "Josh Kear",
+      "John Ryan",
+      "David Garcia",
+      "Ashley Gorley"
+    ],
+    "correctAnswer": "Ashley Gorley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://musicrow.com/2025/10/dasha-releases-anna-ep/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23959",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which pair co-wrote Work On Me with Dasha?",
+    "answers": [
+      "Hillary Lindsey and Josh Kear",
+      "Ashley Gorley and Ben Johnson",
+      "Amy Allen and John Ryan",
+      "Emily Weisband and Chris LaCorte"
+    ],
+    "correctAnswer": "Amy Allen and John Ryan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://musicrow.com/2025/10/dasha-releases-anna-ep/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23960",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which songwriter co-wrote both Don't Mean To and Oh, Anna on Dasha's Anna EP?",
+    "answers": [
+      "Ali Tamposi",
+      "Hillary Lindsey",
+      "Amy Allen",
+      "Jules Paymer"
+    ],
+    "correctAnswer": "Hillary Lindsey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://musicrow.com/2025/10/dasha-releases-anna-ep/"
+    ],
+    "dailyEligible": true
   }
 ];
 
