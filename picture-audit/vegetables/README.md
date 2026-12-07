@@ -82,3 +82,15 @@ Lotus root and taro are now represented. The samphire candidate shows the habita
 | Kabocha squash | vegpic_00034 | [Asset and credits](international/attribution.md) |
 
 Hold the samphire habitat image until a close photograph of the shoots is available. Jicama and purple sweet potato still need photographs displaying diagnostic details.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Rhubarb | vegpic_00035 | [Asset and credits](british/attribution.md) |
+| Sweetcorn | vegpic_00036 | [Asset and credits](british/attribution.md) |
+| Pumpkin | vegpic_00037 | [Asset and credits](british/attribution.md) |
+| Potato | vegpic_00038 | [Asset and credits](british/attribution.md) |
+| Sugar snap peas | vegpic_00039 | [Asset and credits](british/attribution.md) |
+
+Common vegetables now have broader coverage. Jicama, samphire and purple sweet potato still need clearly diagnostic edible-part photographs.

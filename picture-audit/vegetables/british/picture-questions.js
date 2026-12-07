@@ -360,5 +360,125 @@ module.exports = [
       "file": "pp_ab751729496c.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00035",
+    "category": "Food & Drink",
+    "topic": "Rhubarb",
+    "question": "Which plant is pictured as a bundle of red and green stalks?",
+    "answers": [
+      "Asparagus",
+      "Rhubarb",
+      "Kale",
+      "Celery"
+    ],
+    "correctAnswer": "Rhubarb",
+    "difficulty": "Easy",
+    "tags": [
+      "Rhubarb",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a4881a6bd68f.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00036",
+    "category": "Food & Drink",
+    "topic": "Sweetcorn",
+    "question": "Which vegetable is pictured with rows of yellow and white kernels on a cob?",
+    "answers": [
+      "Peas",
+      "Broad beans",
+      "Sorghum",
+      "Sweetcorn"
+    ],
+    "correctAnswer": "Sweetcorn",
+    "difficulty": "Easy",
+    "tags": [
+      "Sweetcorn",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_843d430e626c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00037",
+    "category": "Food & Drink",
+    "topic": "Pumpkin",
+    "question": "Which vegetable is pictured on the vine with a round, ribbed orange rind?",
+    "answers": [
+      "Pumpkin",
+      "Courgette",
+      "Cucumber",
+      "Aubergine"
+    ],
+    "correctAnswer": "Pumpkin",
+    "difficulty": "Easy",
+    "tags": [
+      "Pumpkin",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1fe79b4e22d4.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00038",
+    "category": "Food & Drink",
+    "topic": "Potato",
+    "question": "Which vegetable is pictured as a pile of unwashed tubers?",
+    "answers": [
+      "Leek",
+      "Potato",
+      "Onion",
+      "Parsnip"
+    ],
+    "correctAnswer": "Potato",
+    "difficulty": "Easy",
+    "tags": [
+      "Potato",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_f050df667ce5.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00039",
+    "category": "Food & Drink",
+    "topic": "Sugar snap peas",
+    "question": "Which vegetable is pictured as short, plump green pods with rounded tips?",
+    "answers": [
+      "Okra",
+      "Asparagus",
+      "Runner beans",
+      "Sugar snap peas"
+    ],
+    "correctAnswer": "Sugar snap peas",
+    "difficulty": "Medium",
+    "tags": [
+      "Sugar snap peas",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_3f22cd6256f7.jpg"
+    },
+    "dailyEligible": true
   }
 ];
