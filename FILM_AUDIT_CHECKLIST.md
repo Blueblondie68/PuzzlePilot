@@ -433,6 +433,10 @@ Expansion added 18 questions, IDs `film_15646`–`film_15663`, for 55 total. Exp
 
 Expansion added 7 questions, IDs `film_15714`–`film_15720`, for 28 total. Added voices, the colony leadership, the sequel’s musical performance and BAFTA recognition. Outstanding research includes the original film’s studio workflow and the credits of its unfinished home-video material.
 
+**Final coverage review in progress.** Added four questions, `film_16371`–`film_16374`, for 32 total. Animal Logic’s production credits and the SIGGRAPH catalogue document studio responsibilities, the animation director and the digital crowd toolset. Contemporary DVD coverage verifies George Miller’s introduction to the unfinished whale sequence. It is a home-video extra. Individual voice credits for that unfinished sequence still need a reliable screen-credit source. **Sign-off pending.**
+
+Resume with Pack 947’s specialist award nominations and reboot locations. Packs 933–945 (odd) retain individually documented open research. The other 51 requested packs have had the baseline comparison only.
+
 ### Pack 947 — Hellboy
 
 28 new questions, IDs `film_15503`–`film_15530`. All four live-action features, the two released animated television films and their companion short Iron Shoes. The unproduced animated sequel remains outside the release scope.

@@ -617,5 +617,93 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Happy_Feet_Two"
         ]
-    }
+    },
+        {
+            "id": "film_16371",
+            "question": "Which Australian animation studio worked with George Miller on Happy Feet, from character design through to effects and lighting?",
+            "answers": [
+                "Animal Logic",
+                "Flying Bark Productions",
+                "Rising Sun Pictures",
+                "Iloura"
+            ],
+            "correctAnswer": "Animal Logic",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Happy Feet",
+            "category": "Film",
+            "tags": [
+                "Happy Feet franchise",
+                "Film: Happy Feet",
+                "2006",
+                "Production",
+                "Source: https://animallogic.com/portfolio/projects/happyfeet/"
+            ]
+        },
+        {
+            "id": "film_16372",
+            "question": "Which software used for digital crowds is listed in the SIGGRAPH production notes for Happy Feet?",
+            "answers": [
+                "Houdini",
+                "LightWave 3D",
+                "Blender",
+                "Massive"
+            ],
+            "correctAnswer": "Massive",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Happy Feet",
+            "category": "Film",
+            "tags": [
+                "Happy Feet franchise",
+                "Film: Happy Feet",
+                "2006",
+                "Production",
+                "Source: https://history.siggraph.org/wp-content/uploads/2023/09/SIGGRAPH-2007-Electronic-Art-and-Animation-Catalog.pdf#page=39"
+            ]
+        },
+        {
+            "id": "film_16373",
+            "question": "Who is credited as animation director on Happy Feet?",
+            "answers": [
+                "Simon Whiteley",
+                "Christian Gazal",
+                "Brett Feeney",
+                "Daniel Jeannette"
+            ],
+            "correctAnswer": "Daniel Jeannette",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Happy Feet",
+            "category": "Film",
+            "tags": [
+                "Happy Feet franchise",
+                "Film: Happy Feet",
+                "2006",
+                "Production",
+                "Source: https://animallogic.com/portfolio/projects/happyfeet/"
+            ]
+        },
+        {
+            "id": "film_16374",
+            "question": "Who introduces the unfinished whale sequence included as a Happy Feet DVD extra?",
+            "answers": [
+                "George Miller",
+                "John Powell",
+                "Elijah Wood",
+                "Savion Glover"
+            ],
+            "correctAnswer": "George Miller",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Happy Feet",
+            "category": "Film",
+            "tags": [
+                "Happy Feet franchise",
+                "Film: Happy Feet",
+                "2006",
+                "Home video",
+                "Source: https://www.soundandvision.com/content/dvd-review-happy-feet"
+            ]
+        }
 ];
