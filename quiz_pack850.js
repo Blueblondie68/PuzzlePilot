@@ -10465,6 +10465,765 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23414",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What position did the original 1969 release of Space Oddity reach on the UK singles chart?",
+    "answers": [
+      "5",
+      "1",
+      "3",
+      "10"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23415",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the UK singles chart peak of Starman during its original 1972 chart run?",
+    "answers": [
+      "2",
+      "10",
+      "5",
+      "15"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23416",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie single reached number two in the UK in its original 1972–73 chart run?",
+    "answers": [
+      "Starman",
+      "John, I'm Only Dancing",
+      "The Jean Genie",
+      "Drive-In Saturday"
+    ],
+    "correctAnswer": "The Jean Genie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23417",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the UK chart peak of Life on Mars? during its original 1973 chart run?",
+    "answers": [
+      "1",
+      "6",
+      "10",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23418",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which of Bowie's early Deram singles reached number six in the UK on its 1973 chart run?",
+    "answers": [
+      "The Laughing Gnome",
+      "Rubber Band",
+      "Love You Till Tuesday",
+      "Liza Jane"
+    ],
+    "correctAnswer": "The Laughing Gnome",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23419",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What position did Rebel Rebel reach in the UK during its original 1974 singles chart run?",
+    "answers": [
+      "2",
+      "5",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23420",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which single from David Live reached the UK top ten in 1974?",
+    "answers": [
+      "1984",
+      "Changes",
+      "Knock on Wood",
+      "Rock 'n' Roll With Me"
+    ],
+    "correctAnswer": "Knock on Wood",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23421",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the UK chart peak of Young Americans during its original 1975 singles chart run?",
+    "answers": [
+      "1",
+      "5",
+      "10",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23422",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Although Fame reached number one in the US in 1975, what was its UK chart peak during its original chart run?",
+    "answers": [
+      "17",
+      "3",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "17",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23423",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "For how many weeks did the 1975 UK reissue of Space Oddity remain at number one?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23424",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which single from Station to Station reached number eight in the UK in its original chart run beginning in 1975?",
+    "answers": [
+      "TVC 15",
+      "Stay",
+      "Golden Years",
+      "Wild Is the Wind"
+    ],
+    "correctAnswer": "Golden Years",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23425",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the UK chart peak of Sound and Vision during its original 1977 chart run?",
+    "answers": [
+      "1",
+      "8",
+      "12",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23426",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie studio album became his first number-one album on the US Billboard 200?",
+    "answers": [
+      "Blackstar",
+      "Let's Dance",
+      "The Next Day",
+      "Young Americans"
+    ],
+    "correctAnswer": "Blackstar",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "US charts",
+      "Source: https://www.officialcharts.com/chart-news/david-bowies-blackstar-becomes-his-first-number-1-album-in-america__13576/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23427",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie compilation replaced Blackstar at number one on the UK albums chart in 2016?",
+    "answers": [
+      "Changesbowie",
+      "Best of Bowie",
+      "Nothing Has Changed",
+      "The Singles Collection"
+    ],
+    "correctAnswer": "Best of Bowie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/david-bowie-sees-off-sia-to-replace-himself-at-number-1__13758/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23428",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "For which recording did Bowie receive his first Grammy nomination in 1979?",
+    "answers": [
+      "Low",
+      "Heroes",
+      "Peter and the Wolf",
+      "Stage"
+    ],
+    "correctAnswer": "Peter and the Wolf",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23429",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which conductor shared Bowie's 1979 Grammy nomination for Best Recording for Children?",
+    "answers": [
+      "Leonard Bernstein",
+      "André Previn",
+      "Herbert von Karajan",
+      "Eugene Ormandy"
+    ],
+    "correctAnswer": "Eugene Ormandy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23430",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie album was nominated for Album of the Year at the 1984 Grammys?",
+    "answers": [
+      "Let's Dance",
+      "Scary Monsters (and Super Creeps)",
+      "Tonight",
+      "Lodger"
+    ],
+    "correctAnswer": "Let's Dance",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23431",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie concert video received a Best Video Album Grammy nomination in 1985?",
+    "answers": [
+      "Glass Spider",
+      "Serious Moonlight",
+      "Ziggy Stardust: The Motion Picture",
+      "Ricochet"
+    ],
+    "correctAnswer": "Serious Moonlight",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23432",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie music video was nominated for Best Concept Music Video at the 1988 Grammys?",
+    "answers": [
+      "Blue Jean",
+      "Absolute Beginners",
+      "Day-In Day-Out",
+      "Time Will Crawl"
+    ],
+    "correctAnswer": "Day-In Day-Out",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23433",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which concert video earned Bowie a Best Performance Music Video Grammy nomination in 1989?",
+    "answers": [
+      "Serious Moonlight",
+      "Ricochet",
+      "Stage",
+      "Glass Spider"
+    ],
+    "correctAnswer": "Glass Spider",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23434",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie album received a Best Alternative Music Performance nomination at the 1998 Grammys?",
+    "answers": [
+      "Earthling",
+      "1. Outside",
+      "Black Tie White Noise",
+      "hours…"
+    ],
+    "correctAnswer": "Earthling",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23435",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Earthling track earned Bowie a Best Male Rock Vocal Performance nomination at the 1998 Grammys?",
+    "answers": [
+      "Little Wonder",
+      "Dead Man Walking",
+      "Seven Years in Tibet",
+      "Telling Lies"
+    ],
+    "correctAnswer": "Dead Man Walking",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23436",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song from hours… earned Bowie a Best Male Rock Vocal Performance nomination in 2001?",
+    "answers": [
+      "Seven",
+      "Survive",
+      "Thursday's Child",
+      "The Dreamers"
+    ],
+    "correctAnswer": "Thursday's Child",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23437",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Heathen single earned Bowie a Best Male Rock Vocal Performance nomination in 2003?",
+    "answers": [
+      "Everyone Says 'Hi'",
+      "Sunday",
+      "A Better Future",
+      "Slow Burn"
+    ],
+    "correctAnswer": "Slow Burn",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23438",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Reality track earned Bowie a Best Male Rock Vocal Performance nomination in 2004?",
+    "answers": [
+      "New Killer Star",
+      "Never Get Old",
+      "Days",
+      "Reality"
+    ],
+    "correctAnswer": "New Killer Star",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23439",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which single from The Next Day earned Bowie a Best Rock Performance nomination at the 2014 Grammys?",
+    "answers": [
+      "Where Are We Now?",
+      "The Stars (Are Out Tonight)",
+      "Valentine's Day",
+      "Love Is Lost"
+    ],
+    "correctAnswer": "The Stars (Are Out Tonight)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy nominations",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23440",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie song from Hunky Dory was inducted into the Grammy Hall of Fame in 2017?",
+    "answers": [
+      "Life on Mars?",
+      "Kooks",
+      "Changes",
+      "Queen Bitch"
+    ],
+    "correctAnswer": "Changes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Honours",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23441",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which year did Bowie first win the BRIT Award for British Male Solo Artist?",
+    "answers": [
+      "1977",
+      "1990",
+      "1996",
+      "1984"
+    ],
+    "correctAnswer": "1984",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "BRIT Awards",
+      "Source: https://www.brits.co.uk/news/2014/david-bowie-named-brits-2014-british-male-solo-artist/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23442",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which year did Bowie receive the BRIT Award for Outstanding Contribution to Music?",
+    "answers": [
+      "1996",
+      "1984",
+      "2000",
+      "2014"
+    ],
+    "correctAnswer": "1996",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "BRIT Awards",
+      "Source: https://www.brits.co.uk/news/2014/david-bowie-named-brits-2014-british-male-solo-artist/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23443",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which New Zealand singer performed Life on Mars? during the 2016 BRIT Awards tribute to Bowie?",
+    "answers": [
+      "Kimbra",
+      "Lorde",
+      "Bic Runga",
+      "Gin Wigmore"
+    ],
+    "correctAnswer": "Lorde",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "BRIT Awards",
+      "Source: https://www.brits.co.uk/news/2016/british-male-solo-artist-nominees-announced/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23444",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who collected Bowie's posthumous British Male Solo Artist award at the 2017 BRITs?",
+    "answers": [
+      "Duncan Jones",
+      "Gary Oldman",
+      "Michael C. Hall",
+      "Tony Visconti"
+    ],
+    "correctAnswer": "Michael C. Hall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "BRIT Awards",
+      "Source: https://www.brits.co.uk/news/2016/the-winners-2017/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23445",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who collected the British Album of the Year award for Blackstar at the 2017 BRITs?",
+    "answers": [
+      "Michael C. Hall",
+      "Gary Oldman",
+      "Tony Visconti",
+      "Duncan Jones"
+    ],
+    "correctAnswer": "Duncan Jones",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "BRIT Awards",
+      "Source: https://www.brits.co.uk/news/2016/mastercard-british-album-of-the-year-2017/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23446",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which of these awards did Blackstar win at the 2017 Grammys as an album rather than as an individual song?",
+    "answers": [
+      "Best Alternative Music Album",
+      "Best Rock Song",
+      "Best Rock Performance",
+      "Song of the Year"
+    ],
+    "correctAnswer": "Best Alternative Music Album",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Grammy awards",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
   }
 ];
 
