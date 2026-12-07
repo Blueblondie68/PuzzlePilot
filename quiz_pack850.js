@@ -2550,7 +2550,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history"
+      "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history",
+      "Source: https://www.qobuz.com/gb-en/album/transformer-lou-reed/0886445151930"
     ],
     "dailyEligible": true
   },
@@ -2596,7 +2597,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history"
+      "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history",
+      "Source: https://www.iggyandthestoogesmusic.com/"
     ],
     "dailyEligible": true
   },
@@ -2619,7 +2621,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Management",
-      "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history"
+      "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history",
+      "Source: https://mainmanlabel.com/about-mainman/"
     ],
     "dailyEligible": true
   },
@@ -2941,7 +2944,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://www.davidbowie.com/about"
+      "Source: https://www.davidbowie.com/2008/2008/10/18/pin-ups-released-thirty-five-years-ago-today"
     ],
     "dailyEligible": true
   },
@@ -3263,7 +3266,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Touring personnel",
-      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary",
+      "Source: https://luthervandross.com/luther-vandross-featured-david-bowie-live-album-cracked-actor/"
     ],
     "dailyEligible": true
   },
@@ -3286,7 +3290,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Touring personnel",
-      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary",
+      "Source: https://www.qobuz.com/gb-en/album/cracked-actor-david-bowie/0190295869304"
     ],
     "dailyEligible": true
   },
@@ -3309,7 +3314,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Touring personnel",
-      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary",
+      "Source: https://www.qobuz.com/gb-en/album/cracked-actor-david-bowie/0190295869304"
     ],
     "dailyEligible": true
   },
@@ -3332,7 +3338,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Touring personnel",
-      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary",
+      "Source: https://www.qobuz.com/gb-en/album/cracked-actor-david-bowie/0190295869304"
     ],
     "dailyEligible": true
   },
