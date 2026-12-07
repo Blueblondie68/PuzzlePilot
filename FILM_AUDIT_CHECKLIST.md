@@ -376,6 +376,8 @@ Expansion added 16 questions, IDs `film_15194`–`film_15209`, for 50 total. Ext
 
 Expansion added 15 questions, IDs `film_15210`–`film_15224`, for 48 total. Expanded the four released features and the completed 1994 production with supporting roles, the science-fiction plot mechanics, Vancouver and Louisiana filming, and the MCU film’s final sequence.
 
+**Signed off.** 49 questions. Added film_16482 from the Art Directors Guild’s official 2026 results. The 1994 production and its documentary are identified separately from the four released features, and ensemble cameo facts stay in their host-film packs. https://adg.org/awards/adg/winners/2026/
+
 ### Pack 921 — Father of the Bride
 
 31 new questions, IDs `film_14979`–`film_15009`. Five released features and the 2020 reunion short, covering the original Banks films, the 1990s remake and sequel, and the 2022 Miami adaptation. The 1960s television series remains separate.
@@ -738,4 +740,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 919 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 921 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.

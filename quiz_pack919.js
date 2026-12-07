@@ -1057,5 +1057,27 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps"
         ]
-    }
+    },
+        {
+            "id": "film_16482",
+            "question": "Which production designer won an Art Directors Guild award for The Fantastic Four: First Steps?",
+            "answers": [
+                "Sarah Greenwood",
+                "Kasra Farahani",
+                "Hannah Beachler",
+                "Adam Stockhausen"
+            ],
+            "correctAnswer": "Kasra Farahani",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "The Fantastic Four: First Steps",
+            "category": "Film",
+            "tags": [
+                "Fantastic Four franchise",
+                "Film: The Fantastic Four: First Steps",
+                "2025",
+                "Production design awards",
+                "Source: https://adg.org/awards/adg/winners/2026/"
+            ]
+        }
 ];
