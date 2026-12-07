@@ -240,5 +240,149 @@ module.exports = [
       "file": "pp_65c3135edb20.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00016",
+    "category": "Food & Drink",
+    "topic": "Mango",
+    "question": "Which fruit is pictured with orange flesh scored into cubes?",
+    "answers": [
+      "Papaya",
+      "Mango",
+      "Apricot",
+      "Peach"
+    ],
+    "correctAnswer": "Mango",
+    "difficulty": "Easy",
+    "tags": [
+      "Mango",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_bb23d397b376.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00017",
+    "category": "Food & Drink",
+    "topic": "Durian",
+    "question": "Which fruit is pictured opened to reveal pale fleshy segments within a spiny rind?",
+    "answers": [
+      "Durian",
+      "Breadfruit",
+      "Jackfruit",
+      "Soursop"
+    ],
+    "correctAnswer": "Durian",
+    "difficulty": "Medium",
+    "tags": [
+      "Durian",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a2efc831f041.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00018",
+    "category": "Food & Drink",
+    "topic": "Salak",
+    "question": "Which fruit is pictured with brown, finely scaled skin resembling snakeskin?",
+    "answers": [
+      "Lychee",
+      "Salak",
+      "Longan",
+      "Rambutan"
+    ],
+    "correctAnswer": "Salak",
+    "difficulty": "Hard",
+    "tags": [
+      "Salak",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_c8ee73483a5d.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00019",
+    "category": "Food & Drink",
+    "topic": "Cherimoya",
+    "question": "Which fruit is pictured with overlapping green markings on its skin?",
+    "answers": [
+      "Feijoa",
+      "Guava",
+      "Soursop",
+      "Cherimoya"
+    ],
+    "correctAnswer": "Cherimoya",
+    "difficulty": "Hard",
+    "tags": [
+      "Cherimoya",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_66f8b9ae766f.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00020",
+    "category": "Food & Drink",
+    "topic": "Feijoa",
+    "question": "Which fruit is pictured cut open to show its pale flesh and jelly-like centre?",
+    "answers": [
+      "Kiwi fruit",
+      "Lime",
+      "Feijoa",
+      "Avocado"
+    ],
+    "correctAnswer": "Feijoa",
+    "difficulty": "Hard",
+    "tags": [
+      "Feijoa",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_3ae0c5c8353c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00021",
+    "category": "Food & Drink",
+    "topic": "Soursop",
+    "question": "Which fruit is pictured with a green rind dotted with soft spines?",
+    "answers": [
+      "Cherimoya",
+      "Papaya",
+      "Soursop",
+      "Breadfruit"
+    ],
+    "correctAnswer": "Soursop",
+    "difficulty": "Hard",
+    "tags": [
+      "Soursop",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_c1a93fa4e600.jpg"
+    },
+    "dailyEligible": true
   }
 ];

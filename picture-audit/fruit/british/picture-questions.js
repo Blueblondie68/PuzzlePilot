@@ -120,5 +120,29 @@ module.exports = [
       "file": "pp_ba78700f83c2.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00022",
+    "category": "Food & Drink",
+    "topic": "Quince",
+    "question": "Which fruit is pictured with yellow skin and a shape resembling a knobbly pear?",
+    "answers": [
+      "Peach",
+      "Lemon",
+      "Plum",
+      "Quince"
+    ],
+    "correctAnswer": "Quince",
+    "difficulty": "Medium",
+    "tags": [
+      "Quince",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a97b6aa8e82f.jpg"
+    },
+    "dailyEligible": true
   }
 ];

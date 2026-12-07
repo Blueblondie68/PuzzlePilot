@@ -53,3 +53,5 @@ The 112 group photo and the early Queen bassists remain on the rights checklist.
 - 9 more questions for birds. [Questions and source checklist](birds/README.md)
 
 - 10 more questions for animals. [Questions and source checklist](animals/README.md)
+
+- 7 more questions for fruit. [Questions and source checklist](fruit/README.md)

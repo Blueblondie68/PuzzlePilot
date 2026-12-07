@@ -35,3 +35,17 @@ Pear and dragon fruit now have cleared photographs.
 | Coconut | fruitpic_00015 | [Asset and credits](international/attribution.md) |
 
 The mango lead needs a clearer photograph of the cut fruit.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Mango | fruitpic_00016 | [Asset and credits](international/attribution.md) |
+| Durian | fruitpic_00017 | [Asset and credits](international/attribution.md) |
+| Salak | fruitpic_00018 | [Asset and credits](international/attribution.md) |
+| Cherimoya | fruitpic_00019 | [Asset and credits](international/attribution.md) |
+| Feijoa | fruitpic_00020 | [Asset and credits](international/attribution.md) |
+| Soursop | fruitpic_00021 | [Asset and credits](international/attribution.md) |
+| Quince | fruitpic_00022 | [Asset and credits](british/attribution.md) |
+
+Mango now has a usable whole-and-cut image. Jackfruit and breadfruit need closer photographs of the edible fruit.
