@@ -7012,7 +7012,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Television",
-      "Source: https://www.davidbowie.com/blog/tag/2020%2BJanuary"
+      "Source: https://www.davidbowie.com/blog/2020/1/30/baby-universal-97-available-for-streaming-now"
     ],
     "dailyEligible": true
   },
@@ -7081,7 +7081,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Touring",
-      "Source: https://www.davidbowie.com/blog?offset=1751810371608"
+      "Source: https://www.davidbowie.com/blog/2020/3/31/changesbowie-at-1-in-the-uk-30-years-ago-today",
+      "Source: https://www.journaldequebec.com/2016/01/11/le-promoteur-michel-brazeau-a-deja-recu-bowie-chez-lui-a-quebec"
     ],
     "dailyEligible": true
   },
@@ -7104,7 +7105,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.davidbowie.com/blog?offset=1751810371608"
+      "Source: https://www.davidbowie.com/blog/2020/3/31/changesbowie-at-1-in-the-uk-30-years-ago-today",
+      "Source: https://www.officialcharts.com/albums/david-bowie-changes-bowie/"
     ],
     "dailyEligible": true
   },
@@ -7150,7 +7152,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Artwork",
-      "Source: https://www.davidbowie.com/black-tie-white-noise"
+      "Source: https://www.davidbowie.com/black-tie-white-noise",
+      "Source: https://www.davidbowie.com/tin-machine-ii"
     ],
     "dailyEligible": true
   },
@@ -7173,7 +7176,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Session musicians",
-      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
+      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set",
+      "Source: https://www.allmusic.com/album/black-tie-white-noise-mw0000095581/credits"
     ],
     "dailyEligible": true
   },
@@ -7227,7 +7231,7 @@ const questions = [
     "id": "music_23272",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which track on Black Tie White Noise was omitted from the original vinyl edition but included on the twelve-track CD?",
+    "question": "Which of these tracks from the twelve-track Black Tie White Noise album was omitted from its original vinyl edition?",
     "answers": [
       "Pallas Athena",
       "Jump They Say",
@@ -7250,7 +7254,7 @@ const questions = [
     "id": "music_23273",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which song was included as a bonus track on the original CD edition of Black Tie White Noise?",
+    "question": "Which of these songs appeared as a bonus track on the original CD release of Black Tie White Noise?",
     "answers": [
       "Lucy Can't Dance",
       "Real Cool World",
@@ -7265,7 +7269,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Formats",
-      "Source: https://www.davidbowie.com/black-tie-white-noise"
+      "Source: https://www.davidbowie.com/black-tie-white-noise",
+      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
     ],
     "dailyEligible": true
   },
@@ -7311,7 +7316,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
-      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
+      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set",
+      "Source: https://musicbrainz.org/release/74e81b8b-fee1-4b63-a6cd-9d18080fc98f"
     ],
     "dailyEligible": true
   },
@@ -7564,7 +7570,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Formats",
-      "Source: https://www.davidbowie.com/1-outside"
+      "Source: https://www.davidbowie.com/1-outside",
+      "Source: https://www.davidbowie.com/2015/2015/09/18/friday-music-to-issue-outside-for-black-friday"
     ],
     "dailyEligible": true
   },
@@ -7610,7 +7617,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.davidbowie.com/2015/2015/09/18/friday-music-to-issue-outside-for-black-friday"
+      "Source: https://www.davidbowie.com/2015/2015/09/18/friday-music-to-issue-outside-for-black-friday",
+      "Source: https://www.officialcharts.com/albums/david-bowie-outside/"
     ],
     "dailyEligible": true
   },
