@@ -1350,6 +1350,206 @@ const questions = [
       "file": "pp_a8ea24e6fbcb.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00114",
+    "category": "Music",
+    "topic": "Becky Hill",
+    "question": "Which British singer is pictured performing at Manchester Pride in 2019?",
+    "answers": [
+      "Ella Eyre",
+      "Becky Hill",
+      "Jess Glynne",
+      "Ella Henderson"
+    ],
+    "correctAnswer": "Becky Hill",
+    "difficulty": "Medium",
+    "tags": [
+      "Becky Hill",
+      "Music",
+      "Picture Identification",
+      "Artist: Becky Hill",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_56993c469500.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00116",
+    "category": "Music",
+    "topic": "Belinda Carlisle",
+    "question": "Which American singer is pictured at Manchester Pride in August 2010?",
+    "answers": [
+      "Susanna Hoffs",
+      "Belinda Carlisle",
+      "Debbie Harry",
+      "Cyndi Lauper"
+    ],
+    "correctAnswer": "Belinda Carlisle",
+    "difficulty": "Medium",
+    "tags": [
+      "Belinda Carlisle",
+      "Music",
+      "Picture Identification",
+      "Artist: Belinda Carlisle",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_97a6efa2c377.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00115",
+    "category": "Music",
+    "topic": "Ben E. King",
+    "question": "Which soul singer is pictured performing in New York in July 2007?",
+    "answers": [
+      "Sam Moore",
+      "Ben E. King",
+      "Percy Sledge",
+      "Eddie Floyd"
+    ],
+    "correctAnswer": "Ben E. King",
+    "difficulty": "Medium",
+    "tags": [
+      "Ben E. King",
+      "Music",
+      "Picture Identification",
+      "Artist: Ben E. King",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_4dc652339316.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00117",
+    "category": "Music",
+    "topic": "Ben Folds",
+    "question": "Which American singer-songwriter is pictured performing at the piano?",
+    "answers": [
+      "Rufus Wainwright",
+      "Ben Folds",
+      "Randy Newman",
+      "Billy Joel"
+    ],
+    "correctAnswer": "Ben Folds",
+    "difficulty": "Medium",
+    "tags": [
+      "Ben Folds",
+      "Music",
+      "Picture Identification",
+      "Artist: Ben Folds",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_d0e9bb399a42.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00118",
+    "category": "Music",
+    "topic": "Ben Gibbard",
+    "question": "Which American singer is pictured with a guitar at San Diego's Street Scene festival in 2005?",
+    "answers": [
+      "Conor Oberst",
+      "Ben Gibbard",
+      "James Mercer",
+      "Colin Meloy"
+    ],
+    "correctAnswer": "Ben Gibbard",
+    "difficulty": "Medium",
+    "tags": [
+      "Ben Gibbard",
+      "Music",
+      "Picture Identification",
+      "Artist: Ben Gibbard",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_0a05ab229ae1.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00119",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which pop singer is pictured during a 2022 interview on The NEW 96.5?",
+    "answers": [
+      "Stephen Sanchez",
+      "Benson Boone",
+      "Teddy Swims",
+      "Dean Lewis"
+    ],
+    "correctAnswer": "Benson Boone",
+    "difficulty": "Medium",
+    "tags": [
+      "Benson Boone",
+      "Music",
+      "Picture Identification",
+      "Artist: Benson Boone",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_29d75c6d581c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00120",
+    "category": "Music",
+    "topic": "Berlin",
+    "question": "Which American band is fronted by Terri Nunn, pictured here?",
+    "answers": [
+      "Missing Persons",
+      "Berlin",
+      "Animotion",
+      "The Motels"
+    ],
+    "correctAnswer": "Berlin",
+    "difficulty": "Medium",
+    "tags": [
+      "Berlin",
+      "Music",
+      "Picture Identification",
+      "Artist: Berlin",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_407bda1c30af.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00121",
+    "category": "Music",
+    "topic": "Bert Jansch",
+    "question": "Which Scottish folk guitarist is pictured performing at the Green Man Festival?",
+    "answers": [
+      "John Renbourn",
+      "Bert Jansch",
+      "Davy Graham",
+      "Martin Carthy"
+    ],
+    "correctAnswer": "Bert Jansch",
+    "difficulty": "Medium",
+    "tags": [
+      "Bert Jansch",
+      "Music",
+      "Picture Identification",
+      "Artist: Bert Jansch",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_4ec390aa406e.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 

@@ -61,6 +61,14 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Beach House | 848 | musicpic_00111 | pp_a96078993e9c.jpg | Written audit not certified complete |
 | Bebe Rexha | 848 | musicpic_00112 | pp_9dab48e22910.jpg | Written audit not certified complete |
 | Beck | 848 | musicpic_00113 | pp_a8ea24e6fbcb.jpg | Written audit not certified complete |
+| Becky Hill | 848 | musicpic_00114 | pp_56993c469500.jpg | Written audit not certified complete |
+| Belinda Carlisle | 848 | musicpic_00116 | pp_97a6efa2c377.jpg | Written audit not certified complete |
+| Ben E. King | 848 | musicpic_00115 | pp_4dc652339316.jpg | Written audit not certified complete |
+| Ben Folds | 848 | musicpic_00117 | pp_d0e9bb399a42.jpg | Written audit not certified complete |
+| Ben Gibbard | 848 | musicpic_00118 | pp_0a05ab229ae1.jpg | Written audit not certified complete |
+| Benson Boone | 848 | musicpic_00119 | pp_29d75c6d581c.jpg | Written audit not certified complete |
+| Berlin | 848 | musicpic_00120 | pp_407bda1c30af.jpg | Written audit not certified complete |
+| Bert Jansch | 848 | musicpic_00121 | pp_4ec390aa406e.jpg | Written audit not certified complete |
 
 ## Held candidates
 
@@ -86,3 +94,5 @@ Eight additional questions (Arcade Fire–Aston Barrett): original Commons licen
 Seven additional questions (Aswad–Badly Drawn Boy): all seven original Commons pages inspected for licence and caption metadata; Baby Lasagna and Badly Drawn Boy stems simplified; literal IDs and filenames checked against 1,058 ZIP packs and nine changed master packs, heuristic ZIP picture-answer scan found no matches; JPEG markers, dimensions and matching cross-repository blob hashes checked. Bananarama already credited, not reconnected. Badly Drawn Boy source carries a personality-rights notice; wider rights review remains a pre-launch requirement. Activity assets and credits: `75db00af45a0fdfae4aa22ba030cd9891727fda7`. Full semantic review and live display testing not certified. Render approval pending.
 
 Seven additional questions (Basement Jaxx–Beck): original Commons licence versions checked; literal IDs and filenames checked across 1,058 ZIP pack files and nine changed master packs; heuristic ZIP picture-answer scan found no matches; JPEG markers, dimensions and matching cross-repository blob hashes checked. The Bangles already credited, not reconnected. Beach House stem clarified. Activity assets and credits: `bc32840c4a470e542d34d8893227c009716101d2`. Full semantic audit and live display testing not certified. Render approval pending.
+
+Eight additional questions (Becky Hill–Bert Jansch): Commons licence versions independently checked; no literal ID or filename collisions across 1,058 ZIP pack files and nine changed master packs; heuristic ZIP picture-answer scan found no matches. JPEG markers, dimensions and matching cross-repository blob hashes checked. Staged wording retained. Activity assets and credits: `59e99fea0c42b4b7e92f1a7eac72f4be26256c1a`. Independent caption-detail review, full semantic audit and live display testing not certified. Render approval pending.
