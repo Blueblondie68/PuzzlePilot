@@ -11224,6 +11224,696 @@ const questions = [
       "Source: https://www.grammy.com/artists/david-bowie/4819/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23447",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which early song evolved into Cygnet Committee during Bowie's 1969 recording sessions?",
+    "answers": [
+      "Lover to the Dawn",
+      "Life Is a Circus",
+      "Ching-a-Ling",
+      "When I'm Five"
+    ],
+    "correctAnswer": "Lover to the Dawn",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Demos",
+      "Source: https://www.davidbowie.com/blog/2019/2/12/clareville-grove-demos-box-due"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23448",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist did John Hutchinson replace in the trio that became Feathers?",
+    "answers": [
+      "Mick Ronson",
+      "Tony Hill",
+      "Mick Wayne",
+      "Earl Slick"
+    ],
+    "correctAnswer": "Tony Hill",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Early bands",
+      "Source: https://www.davidbowie.com/blog/2019/2/12/clareville-grove-demos-box-due"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23449",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the name of Bowie's trio with Hermione Farthingale and Tony Hill before Feathers?",
+    "answers": [
+      "The Hype",
+      "Arnold Corns",
+      "Turquoise",
+      "The Buzz"
+    ],
+    "correctAnswer": "Turquoise",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Early bands",
+      "Source: https://www.davidbowie.com/blog/2019/2/12/clareville-grove-demos-box-due"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23450",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who took the photographs used for the 2019 Clareville Grove Demos box?",
+    "answers": [
+      "Mick Rock",
+      "Brian Ward",
+      "Vernon Dewhurst",
+      "Ken Pitt"
+    ],
+    "correctAnswer": "Ken Pitt",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/blog/2019/2/12/clareville-grove-demos-box-due"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23451",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who wrote Life Is a Circus, recorded as a demo by Bowie and John Hutchinson?",
+    "answers": [
+      "Roger Bunn",
+      "Lesley Duncan",
+      "Biff Rose",
+      "Ron Davies"
+    ],
+    "correctAnswer": "Roger Bunn",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/blog/2019/2/12/clareville-grove-demos-box-due"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23452",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song on Bowie's 1969 Mercury Demos is also known as Letter to Hermione?",
+    "answers": [
+      "Love Song",
+      "I'm Not Quite",
+      "Lover to the Dawn",
+      "When I'm Five"
+    ],
+    "correctAnswer": "I'm Not Quite",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Demos",
+      "Source: https://www.davidbowie.com/blog/2019/6/28/mercury-demos-lp-box-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23453",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which singer-songwriter composed Love Song, covered on Bowie's Mercury Demos?",
+    "answers": [
+      "Joni Mitchell",
+      "Carole King",
+      "Lesley Duncan",
+      "Laura Nyro"
+    ],
+    "correctAnswer": "Lesley Duncan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/blog/2019/6/28/mercury-demos-lp-box-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23454",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which brand of reel-to-reel tape machine was used to capture the 1969 Mercury Demos?",
+    "answers": [
+      "Tascam",
+      "Fostex",
+      "Uher",
+      "Revox"
+    ],
+    "correctAnswer": "Revox",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording equipment",
+      "Source: https://www.davidbowie.com/blog/2019/6/28/mercury-demos-lp-box-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23455",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who wrote the Italian lyrics for Bowie's Ragazzo Solo, Ragazza Sola?",
+    "answers": [
+      "Mogol",
+      "Lucio Dalla",
+      "Gino Paoli",
+      "Paolo Conte"
+    ],
+    "correctAnswer": "Mogol",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional releases",
+      "Source: https://www.davidbowie.com/2016/2016/05/13/exclusive-bowie-vinyl-for-bologna-mambo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23456",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song supplied the music for Bowie's Italian-language Ragazzo Solo, Ragazza Sola?",
+    "answers": [
+      "Starman",
+      "Space Oddity",
+      "Changes",
+      "Life on Mars?"
+    ],
+    "correctAnswer": "Space Oddity",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional releases",
+      "Source: https://www.davidbowie.com/2016/2016/05/13/exclusive-bowie-vinyl-for-bologna-mambo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23457",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song backed the blue vinyl reissue of Ragazzo Solo, Ragazza Sola released for the Bologna exhibition in 2016?",
+    "answers": [
+      "Conversation Piece",
+      "Janine",
+      "London Bye Ta-Ta",
+      "The London Boys"
+    ],
+    "correctAnswer": "London Bye Ta-Ta",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/2016/2016/05/13/exclusive-bowie-vinyl-for-bologna-mambo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23458",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Kinks frontman wrote the foreword for Bowie's Five Years 1969–1973 box set?",
+    "answers": [
+      "Dave Davies",
+      "Mick Avory",
+      "Pete Quaife",
+      "Ray Davies"
+    ],
+    "correctAnswer": "Ray Davies",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/2015/2015/06/22/five-years-1969-1973-box-set-due-september"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23459",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track from The Man Who Sold the World had a planned but cancelled US single edit first released on Re:Call 1?",
+    "answers": [
+      "All the Madmen",
+      "Black Country Rock",
+      "Saviour Machine",
+      "The Supermen"
+    ],
+    "correctAnswer": "All the Madmen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Rare singles",
+      "Source: https://www.davidbowie.com/2015/2015/06/22/five-years-1969-1973-box-set-due-september"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23460",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song backed the original UK release of Changes?",
+    "answers": [
+      "Kooks",
+      "Andy Warhol",
+      "Quicksand",
+      "Queen Bitch"
+    ],
+    "correctAnswer": "Andy Warhol",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/2003/2003/03/18/changes-afoot-on-the-bbc-tonight"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23461",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song was recorded in 2000 for Toy and first issued in that version as a Heathen bonus track in 2002?",
+    "answers": [
+      "Shadow Man",
+      "I Dig Everything",
+      "Conversation Piece",
+      "The London Boys"
+    ],
+    "correctAnswer": "Conversation Piece",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Rerecordings",
+      "Source: https://www.davidbowie.com/2015/2015/03/07/the-prettiest-star-and-the-world-of-david-bowie-are-45"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23462",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1993 title track features the American singer Al B. Sure!?",
+    "answers": [
+      "The Buddha of Suburbia",
+      "Jump They Say",
+      "Miracle Goodnight",
+      "Black Tie White Noise"
+    ],
+    "correctAnswer": "Black Tie White Noise",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23463",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which film featured Bowie's song Real Cool World on its soundtrack?",
+    "answers": [
+      "Cool World",
+      "The Ice Storm",
+      "Basquiat",
+      "American Psycho"
+    ],
+    "correctAnswer": "Cool World",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23464",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which film soundtrack features a long version of Bowie's A Small Plot of Land?",
+    "answers": [
+      "Lost Highway",
+      "Basquiat",
+      "Seven",
+      "Stigmata"
+    ],
+    "correctAnswer": "Basquiat",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23465",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song included on Re:Call 5 features Bowie and Gail Ann Dorsey as credited artists?",
+    "answers": [
+      "Fun",
+      "We All Go Through",
+      "Planet of Dreams",
+      "No One Calls"
+    ],
+    "correctAnswer": "Planet of Dreams",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23466",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which film soundtrack features a long version of Bowie's I Can't Read?",
+    "answers": [
+      "Basquiat",
+      "American Psycho",
+      "Stigmata",
+      "The Ice Storm"
+    ],
+    "correctAnswer": "The Ice Storm",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23467",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which composer collaborated with Bowie on A Foggy Day in London Town?",
+    "answers": [
+      "Angelo Badalamenti",
+      "Trevor Jones",
+      "John Barry",
+      "Giorgio Moroder"
+    ],
+    "correctAnswer": "Angelo Badalamenti",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23468",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie song from hours… received a remix for American Psycho?",
+    "answers": [
+      "Survive",
+      "Something in the Air",
+      "Seven",
+      "Thursday's Child"
+    ],
+    "correctAnswer": "Something in the Air",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23469",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song was performed by Canadian astronaut Chris Hadfield aboard the International Space Station in 2013?",
+    "answers": [
+      "Starman",
+      "Life on Mars?",
+      "Space Oddity",
+      "Hallo Spaceboy"
+    ],
+    "correctAnswer": "Space Oddity",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cultural impact",
+      "Source: https://www.davidbowie.com/blog/2019/5/8/space-oddity-50th-anniversary-2-x-7-vinyl-box-with-tv-remixes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23470",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: Wild Eyed Boy from ___.",
+    "answers": [
+      "London",
+      "Mars",
+      "Heaven",
+      "Freecloud"
+    ],
+    "correctAnswer": "Freecloud",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/2015/2015/06/22/five-years-1969-1973-box-set-due-september"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23471",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: An Occasional ___.",
+    "answers": [
+      "Dream",
+      "Night",
+      "Day",
+      "Friend"
+    ],
+    "correctAnswer": "Dream",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/blog/2019/2/12/clareville-grove-demos-box-due"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23472",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: Memory of a Free ___.",
+    "answers": [
+      "Concert",
+      "Festival",
+      "Summer",
+      "Country"
+    ],
+    "correctAnswer": "Festival",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/2015/2015/06/22/five-years-1969-1973-box-set-due-september"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23473",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: A Small Plot of ___.",
+    "answers": [
+      "Earth",
+      "Sand",
+      "Land",
+      "Grass"
+    ],
+    "correctAnswer": "Land",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23474",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: Looking for ___.",
+    "answers": [
+      "Stars",
+      "Heroes",
+      "Answers",
+      "Satellites"
+    ],
+    "correctAnswer": "Satellites",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23475",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: New Angels of ___.",
+    "answers": [
+      "Promise",
+      "Hope",
+      "Mercy",
+      "Peace"
+    ],
+    "correctAnswer": "Promise",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23476",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: The Pretty Things Are Going to ___.",
+    "answers": [
+      "Heaven",
+      "Hell",
+      "Sleep",
+      "Town"
+    ],
+    "correctAnswer": "Hell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
   }
 ];
 
