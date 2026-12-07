@@ -276,6 +276,8 @@ Crocodile Dundee (1986), Crocodile Dundee II (1988), Crocodile Dundee in Los Ang
 
 Deeper expansion added 19 questions, IDs `film_14640`–`film_14658`, for 52 total. Expanded the three Dundee features, the Hogan comedy and the making-of documentary with New York and Northern Territory locations, supporting and cameo casting, the second film’s score, a Golden Globe win and production credits from Screen Australia. The Encore Cut remains an edition of the original.
 
+**Signed off.** 52 questions across the trilogy, Hogan comedy and making-of film. Screen Australia corroborates the 2025 documentary as a separate production, and the exhibitor identifies Encore Cut as a restoration of the first feature. Television commercials remain outside film scope. https://www.screenaustralia.gov.au/screen-guide/love-of-an-icon-the-legend-of-crocodile-dundee-43152/
+
 ### Pack 895 — The Croods
 
 The Croods (2013), The Croods: A New Age (2020), Dear Diary: World’s First Pranks (2021), Family Movie Night: Little Red Bronana Bread (2021). 31 questions, IDs `film_14009`–`film_14039`. Covers both features and the two franchise shorts released with the second film. Includes the cave and tar-flow storylines, the Betterman feud, the water and banana subplots, cast, music and awards. The home-video extra To: Gerard is a separate DreamWorks short. The two television series remain separate. Franchise title and character checks found no matching facts.
@@ -714,4 +716,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 893 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 895 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
