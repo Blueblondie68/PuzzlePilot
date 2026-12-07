@@ -6440,6 +6440,489 @@ const questions = [
       "Source: https://www.tomjones.com/blog/news/the-queen%E2%80%99s-diamond-jubilee-concert"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23782",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the peak position of Long Lost Suitcase on the main UK Albums Chart in 2015?",
+    "answers": [
+      "Number 15",
+      "Number 32",
+      "Number 17",
+      "Number 8"
+    ],
+    "correctAnswer": "Number 17",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-long-lost-suitcase/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23783",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Irish singer duetted with Tom Jones on Honey, Honey for Long Lost Suitcase?",
+    "answers": [
+      "Andrea Corr",
+      "Sinéad O'Connor",
+      "Mary Black",
+      "Imelda May"
+    ],
+    "correctAnswer": "Imelda May",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23784",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Willie Nelson song opens Tom Jones's Long Lost Suitcase?",
+    "answers": [
+      "Opportunity to Cry",
+      "Crazy",
+      "Night Life",
+      "Funny How Time Slips Away"
+    ],
+    "correctAnswer": "Opportunity to Cry",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23785",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Los Lobos song did Tom Jones record for Long Lost Suitcase?",
+    "answers": [
+      "Will the Wolf Survive?",
+      "Everybody Loves a Train",
+      "La Bamba",
+      "Come On, Let's Go"
+    ],
+    "correctAnswer": "Everybody Loves a Train",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23786",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which American singer-songwriter's Elvis Presley Blues was covered on Long Lost Suitcase?",
+    "answers": [
+      "Emmylou Harris",
+      "Rosanne Cash",
+      "Gillian Welch",
+      "Lucinda Williams"
+    ],
+    "correctAnswer": "Gillian Welch",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23787",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Rolling Stones song did Tom Jones cover on Long Lost Suitcase?",
+    "answers": [
+      "Wild Horses",
+      "Dead Flowers",
+      "No Expectations",
+      "Factory Girl"
+    ],
+    "correctAnswer": "Factory Girl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23788",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Hank Williams song appears on Tom Jones's Long Lost Suitcase?",
+    "answers": [
+      "Why Don't You Love Me (Like You Used to Do)?",
+      "Hey, Good Lookin'",
+      "Cold, Cold Heart",
+      "I'm So Lonesome I Could Cry"
+    ],
+    "correctAnswer": "Why Don't You Love Me (Like You Used to Do)?",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.tomjones.com/blog/news/mix-magazine-singin-with-the-band"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23789",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song closes the standard 13-track edition of Long Lost Suitcase?",
+    "answers": [
+      "I Wish You Would",
+      "Raise a Ruckus",
+      "Tomorrow Night",
+      "Factory Girl"
+    ],
+    "correctAnswer": "Raise a Ruckus",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23790",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which former Amen Corner singer played guitar on the Long Lost Suitcase sessions?",
+    "answers": [
+      "Dave Edmunds",
+      "Mick Taylor",
+      "Andy Fairweather Low",
+      "Eric Clapton"
+    ],
+    "correctAnswer": "Andy Fairweather Low",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/news/mix-magazine-singin-with-the-band"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23791",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who played drums in the core band assembled for Long Lost Suitcase?",
+    "answers": [
+      "Steve Gadd",
+      "Jim Keltner",
+      "Ian Paice",
+      "Jeremy Stacey"
+    ],
+    "correctAnswer": "Jeremy Stacey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/news/mix-magazine-singin-with-the-band"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23792",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which pair of musicians shared bass duties in the core band for Long Lost Suitcase?",
+    "answers": [
+      "Dave Bronze and Ian Jennings",
+      "Pino Palladino and Tony Levin",
+      "Bob Moore and Tim Smith",
+      "John McVie and John Deacon"
+    ],
+    "correctAnswer": "Dave Bronze and Ian Jennings",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/news/mix-magazine-singin-with-the-band"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23793",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "At which studio were Elvis Presley Blues and He Was a Friend of Mine recorded for Long Lost Suitcase?",
+    "answers": [
+      "Sunset Sound Recorders",
+      "Real World Studios",
+      "Abbey Road Studios",
+      "Olympic Studios"
+    ],
+    "correctAnswer": "Real World Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording locations",
+      "Source: https://www.tomjones.com/blog/news/mix-magazine-singin-with-the-band"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23794",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Irish band backed Tom Jones on the Long Lost Suitcase recordings of Factory Girl and Honey, Honey?",
+    "answers": [
+      "The Dubliners",
+      "The Saw Doctors",
+      "Rackhouse Pilfer",
+      "The Chieftains"
+    ],
+    "correctAnswer": "Rackhouse Pilfer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/news/mix-magazine-singin-with-the-band"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23795",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which producer's studio, The Church, was used for two tracks on Long Lost Suitcase?",
+    "answers": [
+      "Mark Ronson",
+      "Trevor Horn",
+      "Steve Lillywhite",
+      "Paul Epworth"
+    ],
+    "correctAnswer": "Paul Epworth",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording locations",
+      "Source: https://www.tomjones.com/blog/news/mix-magazine-singin-with-the-band"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23796",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the title of Tom Jones's first autobiography, published in 2015?",
+    "answers": [
+      "Over the Top and Back",
+      "Long Lost Suitcase",
+      "The Voice of Wales",
+      "Along Came Jones"
+    ],
+    "correctAnswer": "Over the Top and Back",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Autobiography",
+      "Source: https://www.penguin.co.uk/books/279887/over-the-top-and-back-by-jones-tom/9781405920483"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23797",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Welsh actor narrated the audiobook of Tom Jones's autobiography Over the Top and Back?",
+    "answers": [
+      "Ioan Gruffudd",
+      "Jonathan Pryce",
+      "Michael Sheen",
+      "Anthony Hopkins"
+    ],
+    "correctAnswer": "Jonathan Pryce",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Autobiography",
+      "Source: https://www.tomjones.com/blog/news/audiobook-release-tom-jones-over-the-top-and-back"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23798",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which charity benefited from Tom Jones's special BBC television event in 2015?",
+    "answers": [
+      "Sport Relief",
+      "The Prince's Trust",
+      "Children in Need",
+      "Comic Relief"
+    ],
+    "correctAnswer": "Children in Need",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tomjones.com/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23799",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which singer joined Tom Jones, will.i.am and Ricky Wilson on the coaching panel of The Voice UK in 2015?",
+    "answers": [
+      "Kylie Minogue",
+      "Jessie J",
+      "Jennifer Hudson",
+      "Rita Ora"
+    ],
+    "correctAnswer": "Rita Ora",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tomjones.com/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23800",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which singer from Tom Jones's team won The Voice UK in 2018?",
+    "answers": [
+      "Ruti Olajugbagbe",
+      "Lauren Bannon",
+      "Donel Mangena",
+      "Belle Voci"
+    ],
+    "correctAnswer": "Ruti Olajugbagbe",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.itv.com/thevoice/articles/ruti-is-our-winner"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23801",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which contestant coached by Tom Jones won The Voice UK in 2022?",
+    "answers": [
+      "Mark Howard",
+      "Anthonia Edwards",
+      "Naomi Johnson",
+      "David Adeogun"
+    ],
+    "correctAnswer": "Anthonia Edwards",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://news.stv.tv/entertainment/registered-nurse-anthonia-edwards-crowned-champion-of-the-voice-uk"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23802",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the profession of Tom Jones's 2022 Voice UK winner Anthonia Edwards before her victory?",
+    "answers": [
+      "Solicitor",
+      "Paramedic",
+      "Nurse",
+      "Primary school teacher"
+    ],
+    "correctAnswer": "Nurse",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://news.stv.tv/entertainment/registered-nurse-anthonia-edwards-crowned-champion-of-the-voice-uk"
+    ],
+    "dailyEligible": true
   }
 ];
 
