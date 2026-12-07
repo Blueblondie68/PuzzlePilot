@@ -507,13 +507,15 @@ Expansion added 7 questions, IDs `film_16030`–`film_16036`, for 25 total. Expa
 
 **Final coverage review in progress.** Added two questions, `film_16396`–`film_16397`, for 27 total. The contemporaneous Blu-ray review distinguishes the unrated presentation from the director’s cut and identifies the final scene as the point of divergence between those two editions. Contemporary Chainsaw Awards reporting confirms the original’s Killer Movie nomination. Further sequel edition changes and awards records remain open. **Sign-off pending.**
 
-Resume with Pack 963’s location records and contemporary nominations. Packs 933–961 (odd) retain individually documented research gaps. The other 43 requested packs have had the baseline comparison only.
+Packs 933–961 (odd) retain individually documented research gaps.
 
 ### Pack 963 — Hot Shots!
 
 15 new questions, IDs `film_15816`–`film_15830`. Both theatrical parodies, covering the original aviation story, the rescue mission sequel, supporting characters, crossover jokes and scores.
 
 Expansion added 6 questions, IDs `film_16037`–`film_16042`, for 21 total. Expanded both films with additional squad members, supporting performers and sequel story details. Outstanding research includes location records and contemporary award nominations.
+
+**Final coverage review in progress.** Added three questions, `film_16398`–`film_16400`, for 24 total. The location records identify Mojave Airport and the San Joaquin River near Stockton. AFI reproduces the original film’s acknowledgement of Mojave Airport staff. The sequel’s 1994 German Golden Screen listing is recorded. The remaining production sites and contemporary nomination records are open. **Sign-off pending.**
 
 ### Pack 965 — Hotel Transylvania
 

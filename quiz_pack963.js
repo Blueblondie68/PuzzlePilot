@@ -463,5 +463,71 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/Hot_Shots!_Part_Deux"
         ]
-    }
+    },
+        {
+            "id": "film_16398",
+            "question": "Which California airport supplied the naval base location for Hot Shots!?",
+            "answers": [
+                "Van Nuys Airport",
+                "Mojave Airport",
+                "Long Beach Airport",
+                "Hollywood Burbank Airport"
+            ],
+            "correctAnswer": "Mojave Airport",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hot Shots!",
+            "category": "Film",
+            "tags": [
+                "Hot Shots! franchise",
+                "Film: Hot Shots!",
+                "1991",
+                "Filming locations",
+                "Source: https://www.imdb.com/title/tt0102059/locations/"
+            ]
+        },
+        {
+            "id": "film_16399",
+            "question": "Which California river was used for location filming near Stockton in Hot Shots! Part Deux?",
+            "answers": [
+                "American River",
+                "San Joaquin River",
+                "Russian River",
+                "Kern River"
+            ],
+            "correctAnswer": "San Joaquin River",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hot Shots! Part Deux",
+            "category": "Film",
+            "tags": [
+                "Hot Shots! franchise",
+                "Film: Hot Shots! Part Deux",
+                "1993",
+                "Filming locations",
+                "Source: https://www.imdb.com/title/tt0107144/locations/"
+            ]
+        },
+        {
+            "id": "film_16400",
+            "question": "Which German cinema award is listed for Hot Shots! Part Deux in 1994?",
+            "answers": [
+                "Golden Bear",
+                "Golden Screen",
+                "Silver Bear",
+                "Bavarian Film Award"
+            ],
+            "correctAnswer": "Golden Screen",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hot Shots! Part Deux",
+            "category": "Film",
+            "tags": [
+                "Hot Shots! franchise",
+                "Film: Hot Shots! Part Deux",
+                "1993",
+                "Awards",
+                "Source: https://www.imdb.com/title/tt0107144/awards/"
+            ]
+        }
 ];
