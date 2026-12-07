@@ -415,6 +415,10 @@ Expansion added 10 questions, IDs `film_15699`–`film_15708`, for 34 total. Add
 
 Expansion added 5 questions, IDs `film_15709`–`film_15713`, for 22 total. Added supporting family and neighbourhood roles. Outstanding research includes detailed song placements and awards records.
 
+**Final coverage review in progress.** Added three questions, `film_16363`–`film_16365`, for 25. MTV’s published nomination roster verifies the Best Line credit for Alexys Nycole Sanchez. Scene and credits references document ‘Stan the Man’ and ‘Centerfold’ separately from general soundtrack listings. The remaining song placements and full awards reconciliation for both films are open. **Sign-off pending.**
+
+Resume with Pack 943’s short-film and LEGO voice credits and specialist effects awards. Packs 933, 935, 937, 939 and 941 retain individually documented open research. The other 53 requested packs have had the baseline comparison only.
+
 ### Pack 943 — Guardians of the Galaxy
 
 37 new questions, IDs `film_15445`–`film_15481`. The three standalone MCU features, the Holiday Special, the LEGO Thanos Threat and both sets of I Am Groot shorts. Avengers crossovers remain covered in their own pack.

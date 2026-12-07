@@ -485,5 +485,71 @@ module.exports = [
             "Cameos",
             "Source: https://www.imdb.com/title/tt2191701/fullcredits/"
         ]
-    }
+    },
+        {
+            "id": "film_16363",
+            "question": "Which actor earned a Best Line From a Movie nomination at the 2011 MTV Movie Awards for an appeal to get ‘chocolate wasted’ in Grown Ups?",
+            "answers": [
+                "Jamie Chung",
+                "Ashley Loren",
+                "Alexys Nycole Sanchez",
+                "Madison Riley"
+            ],
+            "correctAnswer": "Alexys Nycole Sanchez",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Grown Ups",
+            "category": "Film",
+            "tags": [
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Awards",
+                "Source: https://ir.paramount.com/news-releases/news-release-details/nominee-votes-2011-mtv-movie-awards-are"
+            ]
+        },
+        {
+            "id": "film_16364",
+            "question": "What is the title of the Adam Sandler song used at the end of the credits of Grown Ups?",
+            "answers": [
+                "The Thanksgiving Song",
+                "Grow Old with You",
+                "Somebody Kill Me",
+                "Stan the Man"
+            ],
+            "correctAnswer": "Stan the Man",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Grown Ups",
+            "category": "Film",
+            "tags": [
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Music",
+                "Source: https://aftercredits.com/2011/04/grown-ups-2010/"
+            ]
+        },
+        {
+            "id": "film_16365",
+            "question": "Which J. Geils Band hit is played first by the band at the Feders’ party in Grown Ups 2?",
+            "answers": [
+                "Love Stinks",
+                "Give It to Me",
+                "Centerfold",
+                "Freeze-Frame"
+            ],
+            "correctAnswer": "Centerfold",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Grown Ups 2",
+            "category": "Film",
+            "tags": [
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Music",
+                "Source: https://www.whatsong.org/movie/grown-ups-2"
+            ]
+        }
 ];
