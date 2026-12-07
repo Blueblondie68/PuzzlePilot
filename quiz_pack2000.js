@@ -677,7 +677,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Song history",
-      "Source: https://www.loudersound.com/features/tom-jones-the-voice"
+      "Source: https://www.loudersound.com/features/tom-jones-the-voice",
+      "Source: https://www.tomjones.com/blog/interviews/soundtrack-of-my-life-tom-jones"
     ],
     "dailyEligible": true
   },
@@ -792,7 +793,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "B-sides",
-      "Source: https://www.popsike.com/Tom-Jones-Chills-and-Fever-Demo-DECCA-F11966/260787885677.html"
+      "Source: https://www.popsike.com/Tom-Jones-Chills-and-Fever-Demo-DECCA-F11966/260787885677.html",
+      "Source: https://www.popsike.com/TOM-JONES-Chills-And-Fever-7-UK-Decca-45-1964-Original-Mod-Northern-soul/174085299819.html"
     ],
     "dailyEligible": true
   },
@@ -838,7 +840,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "US charts",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_discography"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_discography",
+      "Source: https://www.chartvault.fm/song/26523/its-not-unusual-tom-jones"
     ],
     "dailyEligible": true
   },
@@ -861,7 +864,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/64446a7c-ce90-38e1-9692-26ee59e2a0e5"
+      "Source: https://musicbrainz.org/release/64446a7c-ce90-38e1-9692-26ee59e2a0e5",
+      "Source: https://www.qobuz.com/us-en/album/along-came-jones-tom-jones/0060255785149"
     ],
     "dailyEligible": true
   },
@@ -884,7 +888,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://musicbrainz.org/release/64446a7c-ce90-38e1-9692-26ee59e2a0e5"
+      "Source: https://musicbrainz.org/release/64446a7c-ce90-38e1-9692-26ee59e2a0e5",
+      "Source: https://www.qobuz.com/us-en/album/along-came-jones-tom-jones/0060255785149"
     ],
     "dailyEligible": true
   },
@@ -984,7 +989,7 @@ const questions = [
     "id": "music_23544",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which musician wrote the lyrics to Delilah, with music by Les Reed?",
+    "question": "Who is credited as the lyricist of Delilah, with music by Les Reed?",
     "answers": [
       "Barry Mason",
       "Hal David",
@@ -999,7 +1004,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://www.theguardian.com/music/2021/apr/26/barry-mason-obituary"
     ],
     "dailyEligible": true
   },
@@ -1022,7 +1028,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://www.qobuz.com/au-en/album/icons-tom-jones-tom-jones/0060075322055"
     ],
     "dailyEligible": true
   },
@@ -1045,7 +1052,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://www.qobuz.com/au-en/album/icons-tom-jones-tom-jones/0060075322055"
     ],
     "dailyEligible": true
   },
