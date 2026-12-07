@@ -639,7 +639,9 @@ Expansion added 16 questions, IDs `film_16262`–`film_16277`, for 42 total. Ver
 
 Expansion added 5 questions, IDs `film_16318`–`film_16322`, for 19 total. Added cast and production credits from the main cycle and Bad Grandpa, including its Oscar nominees. Paramount’s Best and Last streaming release was confirmed. Individual .5 segments and other specialist awards remain follow-up research.
 
-**Final coverage review in progress.** Added three questions, `film_16421`–`film_16423`, for 22 total. The licensed Jackass 3.5 clip verifies Jeff Tremaine’s credit and the Bam Cam segment. MTV’s own announcement confirms the Best Kiss win for Jackass Forever. The segment inventory across the .5 companion films and further specialist awards remain open. Episodic television and solo projects stay outside scope. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16421`–`film_16423`, for 22 total. The licensed Jackass 3.5 clip verifies Jeff Tremaine’s credit and the Bam Cam segment. MTV’s own announcement confirms the Best Kiss win for Jackass Forever. The segment inventory across the .5 companion films and further specialist awards remain open. Episodic television and solo projects stay outside scope.
+
+**Signed off.** 22 questions. Netflix confirms the release and companion-film format of Jackass 4.5. The official Jackass 3.5 clip verifies a specific segment and MTV records the Forever award result. The public listings are insufficient to attribute every segment to the correct companion cut. Unsupported segment assignments were omitted. Episodic television and solo projects remain outside scope.
 
 ### Pack 983 — Jack Reacher
 
@@ -687,4 +689,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979 and 989. The earlier research passes remain open wherever noted. Resume at Pack 981 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981 and 989. The earlier research passes remain open wherever noted. Resume at Pack 983 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
