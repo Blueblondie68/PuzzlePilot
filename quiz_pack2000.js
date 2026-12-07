@@ -1679,6 +1679,627 @@ const questions = [
       "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23575",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Tom Jones's 1971 single She's a Lady?",
+    "answers": [
+      "Jimmy Webb",
+      "Gilbert O'Sullivan",
+      "Paul Anka",
+      "Neil Sedaka"
+    ],
+    "correctAnswer": "Paul Anka",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23576",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who arranged Tom Jones's original recording of She's a Lady?",
+    "answers": [
+      "Les Reed",
+      "Johnny Harris",
+      "Mike Vickers",
+      "Johnnie Spence"
+    ],
+    "correctAnswer": "Johnnie Spence",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23577",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who produced Tom Jones's 1971 recording of She's a Lady?",
+    "answers": [
+      "Gordon Mills",
+      "Peter Sullivan",
+      "Johnny Bristol",
+      "Phil Spector"
+    ],
+    "correctAnswer": "Gordon Mills",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23578",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Singles Chart peak of She's a Lady in 1971?",
+    "answers": [
+      "Number 1",
+      "Number 13",
+      "Number 2",
+      "Number 5"
+    ],
+    "correctAnswer": "Number 13",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/tom-jones-shes-a-lady/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23579",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Tom Jones's Till reach on the UK Singles Chart in 1971?",
+    "answers": [
+      "Number 8",
+      "Number 13",
+      "Number 2",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/tom-jones-till/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23580",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriter composed Do What You Gotta Do, recorded on Tom Jones Sings She's a Lady?",
+    "answers": [
+      "Burt Bacharach",
+      "Paul Anka",
+      "Tony Hatch",
+      "Jimmy Webb"
+    ],
+    "correctAnswer": "Jimmy Webb",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23581",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Roy Orbison composition did Tom Jones cover on his 1971 studio album She's a Lady?",
+    "answers": [
+      "In Dreams",
+      "Only the Lonely",
+      "Running Scared",
+      "Blue Bayou"
+    ],
+    "correctAnswer": "In Dreams",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23582",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Gilbert O'Sullivan composition appears on Tom Jones Sings She's a Lady?",
+    "answers": [
+      "Get Down",
+      "Nothing Rhymed",
+      "Alone Again (Naturally)",
+      "Clair"
+    ],
+    "correctAnswer": "Nothing Rhymed",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23583",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Resurrection Shuffle, which Tom Jones recorded for his 1971 album?",
+    "answers": [
+      "Ian Paice",
+      "Steve Winwood",
+      "Tony Ashton",
+      "Jon Lord"
+    ],
+    "correctAnswer": "Tony Ashton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23584",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriting partnership is credited on Tom Jones's 1971 recording of Puppet Man?",
+    "answers": [
+      "Burt Bacharach and Hal David",
+      "Les Reed and Barry Mason",
+      "Barry Mann and Cynthia Weil",
+      "Neil Sedaka and Howard Greenfield"
+    ],
+    "correctAnswer": "Neil Sedaka and Howard Greenfield",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23585",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which album followed Tom Jones Sings She's a Lady in the original Decca studio album sequence?",
+    "answers": [
+      "Close Up",
+      "The Body and Soul of Tom Jones",
+      "Tom",
+      "Memories Don't Leave Like People Do"
+    ],
+    "correctAnswer": "Close Up",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Albums",
+      "Source: https://shop.decca.com/products/the-complete-decca-studio-albums-collection-17cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23586",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which studio hosted the recording of Tom Jones's 1972 album Close Up?",
+    "answers": [
+      "Olympic Studios",
+      "Audio International Studios",
+      "Abbey Road Studios",
+      "Trident Studios"
+    ],
+    "correctAnswer": "Audio International Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording locations",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23587",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who engineered Tom Jones's 1972 album Close Up?",
+    "answers": [
+      "Glyn Johns",
+      "Ken Scott",
+      "Peter Rynston",
+      "Geoff Emerick"
+    ],
+    "correctAnswer": "Peter Rynston",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23588",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who photographed the sleeve of Tom Jones's Close Up album?",
+    "answers": [
+      "David Bailey",
+      "Terence Donovan",
+      "Gered Mankowitz",
+      "David Steen"
+    ],
+    "correctAnswer": "David Steen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album artwork",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23589",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Redbone song opens Tom Jones's 1972 album Close Up?",
+    "answers": [
+      "Witch Queen of New Orleans",
+      "Come and Get Your Love",
+      "Maggie",
+      "We Were All Wounded at Wounded Knee"
+    ],
+    "correctAnswer": "Witch Queen of New Orleans",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23590",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Al Green composition did Tom Jones record on Close Up?",
+    "answers": [
+      "Here I Am (Come and Take Me)",
+      "Tired of Being Alone",
+      "Let's Stay Together",
+      "Love and Happiness"
+    ],
+    "correctAnswer": "Tired of Being Alone",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23591",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Woman You Took My Life, recorded by Tom Jones on Close Up?",
+    "answers": [
+      "Jimmy Webb",
+      "Kris Kristofferson",
+      "Kevin Johnson",
+      "Paul Williams"
+    ],
+    "correctAnswer": "Kevin Johnson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23592",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which member of Bread wrote If, covered by Tom Jones on Close Up?",
+    "answers": [
+      "James Griffin",
+      "Robb Royer",
+      "Mike Botts",
+      "David Gates"
+    ],
+    "correctAnswer": "David Gates",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23593",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Close Up reach on the UK Albums Chart in 1972?",
+    "answers": [
+      "Number 17",
+      "Number 7",
+      "Number 27",
+      "Number 37"
+    ],
+    "correctAnswer": "Number 17",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23594",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which 1973 Tom Jones studio album followed Close Up?",
+    "answers": [
+      "From the Heart",
+      "The Body and Soul of Tom Jones",
+      "Somethin' 'Bout You Baby I Like",
+      "Tom"
+    ],
+    "correctAnswer": "The Body and Soul of Tom Jones",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Albums",
+      "Source: https://shop.decca.com/products/the-complete-decca-studio-albums-collection-17cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23595",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Where was Tom Jones's 1974 album Somethin' 'Bout You Baby I Like recorded?",
+    "answers": [
+      "Electric Lady Studios",
+      "Sound Emporium",
+      "Sunset Sound Recorders",
+      "Abbey Road Studios"
+    ],
+    "correctAnswer": "Sunset Sound Recorders",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording locations",
+      "Source: https://www.tomjones.com/blog/discography/somethin-bout-you-baby-i-like"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23596",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a track from Tom Jones's 1974 album: Run Clero ___.",
+    "answers": [
+      "Home",
+      "Away",
+      "Again",
+      "Run"
+    ],
+    "correctAnswer": "Run",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.tomjones.com/blog/discography/somethin-bout-you-baby-i-like"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23597",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which 1975 Tom Jones studio album was produced by Johnny Bristol?",
+    "answers": [
+      "Memories Don't Leave Like People Do",
+      "Close Up",
+      "The Body and Soul of Tom Jones",
+      "Tom"
+    ],
+    "correctAnswer": "Memories Don't Leave Like People Do",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.tomjones.com/blog/discography/memories-dont-leave-like-people-do"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23598",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "At which studio was Memories Don't Leave Like People Do recorded?",
+    "answers": [
+      "Olympic Studios",
+      "Devonshire Studios",
+      "Sunset Sound Recorders",
+      "Trident Studios"
+    ],
+    "correctAnswer": "Devonshire Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording locations",
+      "Source: https://www.tomjones.com/blog/discography/memories-dont-leave-like-people-do"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23599",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who arranged the second side of Tom Jones's 1975 album Memories Don't Leave Like People Do?",
+    "answers": [
+      "Les Reed",
+      "Johnny Harris",
+      "H. B. Barnum",
+      "Johnnie Spence"
+    ],
+    "correctAnswer": "H. B. Barnum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/memories-dont-leave-like-people-do"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23600",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who handled the sound and mixing for Memories Don't Leave Like People Do?",
+    "answers": [
+      "Peter Rynston",
+      "Ken Scott",
+      "Geoff Emerick",
+      "Greg Venable"
+    ],
+    "correctAnswer": "Greg Venable",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/memories-dont-leave-like-people-do"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23601",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the Tom Jones album track title from 1975: Son of a ___.",
+    "answers": [
+      "Fisherman",
+      "Sailor",
+      "Miner",
+      "Preacher"
+    ],
+    "correctAnswer": "Fisherman",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.tomjones.com/blog/discography/memories-dont-leave-like-people-do"
+    ],
+    "dailyEligible": true
   }
 ];
 
