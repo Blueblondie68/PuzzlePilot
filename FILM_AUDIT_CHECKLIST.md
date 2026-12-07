@@ -619,6 +619,10 @@ Expansion added 8 questions, IDs `film_16329`–`film_16336`, for 32 total. Expa
 
 Expansion added 14 questions, IDs `film_16248`–`film_16261`, for 35 total. Added supporting characters, production and the original film’s editing Oscar, plus the later sequels’ locations, scores and character arcs. Outstanding research includes a complete comparison of alternate sequel endings and specialist award nominations.
 
+**Final coverage review in progress.** Added two questions, `film_16430`–`film_16431`, for 37 total. Release-version records distinguish Jake’s fate in the original US and revised home-video endings of The Revenge. AFI confirms the visual effects Golden Raspberry. Wider sequel edition and specialist nomination records remain open. Unrelated films marketed under Jaws titles remain outside scope. **Sign-off pending.**
+
+Resume with Pack 989’s filming and award records.
+
 ### Pack 989 — Johnny English
 
 17 new questions, IDs `film_16207`–`film_16223`. All three theatrical films. Includes the stolen Crown Jewels, Vortex, the cyberattack sequel, the returning cast and the principal directors and scores.

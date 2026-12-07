@@ -771,5 +771,49 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Jaws:_The_Revenge"
         ]
-    }
+    },
+        {
+            "id": "film_16430",
+            "question": "Which character survives in the revised home-video ending of Jaws: The Revenge after dying in the original US theatrical ending?",
+            "answers": [
+                "Michael Brody",
+                "Sean Brody",
+                "Hoagie",
+                "Jake"
+            ],
+            "correctAnswer": "Jake",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jaws: The Revenge",
+            "category": "Film",
+            "tags": [
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Release editions",
+                "Source: https://www.imdb.com/title/tt0093300/alternateversions/"
+            ]
+        },
+        {
+            "id": "film_16431",
+            "question": "Which craft category earned Jaws: The Revenge a Golden Raspberry award in 1988?",
+            "answers": [
+                "Worst Original Song",
+                "Worst Make-up",
+                "Worst Editing",
+                "Worst Visual Effects"
+            ],
+            "correctAnswer": "Worst Visual Effects",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jaws: The Revenge",
+            "category": "Film",
+            "tags": [
+                "Jaws franchise",
+                "Film: Jaws: The Revenge",
+                "1987",
+                "Awards",
+                "Source: https://catalog.afi.com/Catalog/MovieDetails/57666"
+            ]
+        }
 ];
