@@ -212,7 +212,7 @@ const questions = [
     "id": "music_22968",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which group was credited alongside David Bowie on Can't Help Thinking About Me?",
+    "question": "Which group was credited alongside David Bowie on the original UK stock pressing of Can't Help Thinking About Me?",
     "answers": [
       "The King-Bees",
       "The Lower Third",
@@ -764,7 +764,7 @@ const questions = [
     "id": "music_22992",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which song backed You've Got a Habit of Leaving on Bowie's 1965 single with the Lower Third?",
+    "question": "Which song backed the 1965 single You've Got a Habit of Leaving, recorded by Davy Jones with the Lower Third?",
     "answers": [
       "Take My Tip",
       "Baby Loves That Way",
@@ -779,7 +779,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.davidbowie.com/2013/2013/02/07/david-bowie-1965-vinyl-ep-gets-rsd-release-too"
+      "Source: https://www.davidbowie.com/blog/2020/8/20/youve-got-a-habit-of-leaving-is-55-today"
     ],
     "dailyEligible": true
   },
@@ -848,7 +848,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.davidbowie.com/blog?offset=1611932237247"
+      "Source: https://www.davidbowie.com/2006/2006/01/14/cant-help-thinking-about-me-40-today"
     ],
     "dailyEligible": true
   },
@@ -871,7 +871,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.davidbowie.com/2001/2001/10/09/mojo-collections-bowie-special-out-now"
+      "Source: https://www.bowie-singles.com/Early/I_Dig_Everything.html"
     ],
     "dailyEligible": true
   },
