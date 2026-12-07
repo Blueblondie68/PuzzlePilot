@@ -749,5 +749,93 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Gremlins_2:_The_New_Batch"
         ]
-    }
+    },
+        {
+            "id": "film_16359",
+            "question": "Which John Wayne western supplies the footage that replaces Hulk Hogan’s appearance in the VHS version of Gremlins 2: The New Batch?",
+            "answers": [
+                "Rio Lobo",
+                "Chisum",
+                "The Cowboys",
+                "Big Jake"
+            ],
+            "correctAnswer": "Chisum",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Gremlins 2: The New Batch",
+            "category": "Film",
+            "tags": [
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Home video",
+                "Source: https://www.gremlns.com/out-of-ammo-john-wayne-gremlin/"
+            ]
+        },
+        {
+            "id": "film_16360",
+            "question": "What piece of home-video equipment do the Gremlins appear to tamper with in the alternate VHS sequence in Gremlins 2: The New Batch?",
+            "answers": [
+                "A laserdisc player",
+                "A video cassette recorder",
+                "A satellite receiver",
+                "A DVD player"
+            ],
+            "correctAnswer": "A video cassette recorder",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Gremlins 2: The New Batch",
+            "category": "Film",
+            "tags": [
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Home video",
+                "Source: https://www.gremlns.com/out-of-ammo-john-wayne-gremlin/"
+            ]
+        },
+        {
+            "id": "film_16361",
+            "question": "Which craft category did Chris Walas win for his work on Gremlins at the 1985 Saturn Awards?",
+            "answers": [
+                "Best Make-up",
+                "Best Special Effects",
+                "Best Costume Design",
+                "Best Music"
+            ],
+            "correctAnswer": "Best Special Effects",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Gremlins",
+            "category": "Film",
+            "tags": [
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Awards",
+                "Source: https://en.wikipedia.org/wiki/Gremlins#Accolades"
+            ]
+        },
+        {
+            "id": "film_16362",
+            "question": "Which Saturn Award did Polly Holliday win for her performance in Gremlins?",
+            "answers": [
+                "Best Younger Actor",
+                "Best Supporting Actress",
+                "Best Actress",
+                "Best Make-up"
+            ],
+            "correctAnswer": "Best Supporting Actress",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Gremlins",
+            "category": "Film",
+            "tags": [
+                "Gremlins franchise",
+                "Film: Gremlins",
+                "1984",
+                "Awards",
+                "Source: https://en.wikipedia.org/wiki/Gremlins#Accolades"
+            ]
+        }
 ];

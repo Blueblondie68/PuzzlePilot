@@ -399,13 +399,15 @@ Expansion added 11 questions, IDs `film_15688`–`film_15698`, for 41 total. Add
 
 **Final coverage review in progress.** Pack 937 adds three questions, `film_16356`–`film_16358`, for 44 total. Contemporary coverage of the Ninja Battles set corroborates Reel FX’s involvement and distinguishes the bundled comic from the DVD. NASA’s Inspector General report independently confirms filming for Retaliation at Michoud. The remaining individual Ninja Battles credit roll, live-action location mapping and awards archive review are open. **Sign-off pending.**
 
-Resume with Pack 939’s home-video variants and specialist craft nominations. The open points for Packs 933, 935 and 937 need reconciliation before final sign-off. The remaining priority packs and the second-pass sign-off group have had the baseline comparison only.
+The open points for Packs 933, 935 and 937 need reconciliation before final sign-off.
 
 ### Pack 939 — Gremlins
 
 24 new questions, IDs `film_15404`–`film_15427`. Both released theatrical films, including the sequel’s animated framing sequences. The episodic animated prequels, advertisements, unofficial fan films and unreleased sequel are outside this pack.
 
 Expansion added 10 questions, IDs `film_15699`–`film_15708`, for 34 total. Added the original film’s backlot location, additional Kingston Falls and Clamp Centre characters, second-film music and plot details. Outstanding research includes the home-video variants and secondary craft nominations.
+
+**Final coverage review in progress.** Added four questions, `film_16359`–`film_16362`, for 38. Joe Dante’s account confirms the replacement VHS sequence and its Chisum footage. A Blu-ray review independently identifies the alternate home-video sequence as a bonus feature. The first film’s Saturn effects and supporting-actress wins were recorded. The full sequel craft nomination record remains open. The VHS sequence is an edition variant. **Sign-off pending.**
 
 ### Pack 941 — Grown Ups
 
