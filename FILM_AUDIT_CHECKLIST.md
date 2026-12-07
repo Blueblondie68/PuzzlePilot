@@ -525,13 +525,15 @@ Expansion added 14 questions, IDs `film_15973`–`film_15986`, for 36 total. Exp
 
 **Final coverage review in progress.** Added three questions, `film_16401`–`film_16403`, for 39 total. Sony’s contemporaneous announcement verifies both feature craft nominations and the Goodnight, Mr. Foot nomination. Sony’s home-video announcement confirms the short was also included with the feature on disc. Additional sequel awards and individual home-video production features remain open. **Sign-off pending.**
 
-Resume with Pack 967’s Huttsgalor Holiday, individual short credits and specialist animation nominations. Packs 933–965 (odd) retain individually documented research gaps. The other 41 requested packs have had the baseline comparison only.
+Packs 933–965 (odd) retain individually documented research gaps.
 
 ### Pack 967 — How to Train Your Dragon
 
 25 new questions, IDs `film_15853`–`film_15877`. The animated trilogy and 2025 live-action remake, with four narrative shorts and the Homecoming special. The ambient Snoggletog Log and Rescue Riders spin-off specials remain follow-up research. Episodic series remain separate.
 
 Expansion added 13 questions, IDs `film_15960`–`film_15972`, for 38 total. Added the first two Rescue Riders specials and the ambient Snoggletog Log, plus supporting characters, music, locations and Golden Globe recognition across the features. Remaining research includes Huttsgalor Holiday, specialist animation nominations and additional individual short credits.
+
+**Final coverage review in progress.** Added four questions, `film_16404`–`film_16407`, for 42 total. Netflix confirms the stand-alone Huttsgalor Holiday special and its Odinyule plot. TIFF verifies the directors of Book of Dragons and Gift of the Night Fury. Added the original feature’s character animation Annie win. Later specialist award records and the remaining short credits remain open. Episodic productions stay outside scope. **Sign-off pending.**
 
 ### Pack 969 — Hulk
 

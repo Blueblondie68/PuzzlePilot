@@ -837,5 +837,93 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/DreamWorks_Dragons:_Rescue_Riders"
         ]
-    }
+    },
+        {
+            "id": "film_16404",
+            "question": "Which Viking holiday is threatened by wild weather in Dragons: Rescue Riders: Huttsgalor Holiday?",
+            "answers": [
+                "Odinyule",
+                "The Feast of Thor",
+                "Snoggletog",
+                "Berk’s Thawfest"
+            ],
+            "correctAnswer": "Odinyule",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Dragons: Rescue Riders: Huttsgalor Holiday",
+            "category": "Film",
+            "tags": [
+                "How to Train Your Dragon franchise",
+                "Film: Dragons: Rescue Riders: Huttsgalor Holiday",
+                "2020",
+                "Storyline",
+                "Source: https://www.netflix.com/gb/title/81046958"
+            ]
+        },
+        {
+            "id": "film_16405",
+            "question": "Who directed the DreamWorks short Book of Dragons?",
+            "answers": [
+                "Elaine Bogan",
+                "Steve Hickner",
+                "Tom Owens",
+                "John Sanford"
+            ],
+            "correctAnswer": "Steve Hickner",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Book of Dragons",
+            "category": "Film",
+            "tags": [
+                "How to Train Your Dragon franchise",
+                "Film: Book of Dragons",
+                "2011",
+                "Production",
+                "Source: https://content.tiff.net.s3.amazonaws.com/content/pdf/FILMOGRAPHY_JBaruchel.pdf#page=2"
+            ]
+        },
+        {
+            "id": "film_16406",
+            "question": "Who directed the DreamWorks short Gift of the Night Fury?",
+            "answers": [
+                "Tom Owens",
+                "John Sanford",
+                "Elaine Bogan",
+                "Steve Hickner"
+            ],
+            "correctAnswer": "Tom Owens",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Gift of the Night Fury",
+            "category": "Film",
+            "tags": [
+                "How to Train Your Dragon franchise",
+                "Film: Gift of the Night Fury",
+                "2011",
+                "Production",
+                "Source: https://content.tiff.net.s3.amazonaws.com/content/pdf/FILMOGRAPHY_JBaruchel.pdf#page=2"
+            ]
+        },
+        {
+            "id": "film_16407",
+            "question": "Who won the 2011 Annie Award for character animation in a feature production for How to Train Your Dragon?",
+            "answers": [
+                "Nicolas Marlet",
+                "Kathy Altieri",
+                "Alessandro Carloni",
+                "Gabe Hordos"
+            ],
+            "correctAnswer": "Gabe Hordos",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "How to Train Your Dragon",
+            "category": "Film",
+            "tags": [
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon",
+                "2010",
+                "Awards",
+                "Source: https://www.imdb.com/title/tt0892769/awards"
+            ]
+        }
 ];
