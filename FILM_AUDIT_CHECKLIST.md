@@ -629,9 +629,9 @@ Expansion added 11 questions, IDs `film_16278`–`film_16288`, for 33 total. Add
 
 Expansion added 16 questions, IDs `film_16262`–`film_16277`, for 42 total. Verified and added the independent releases The Awakening, Four Kings and Crisis Time. Also extended the main cycle and Master Z with family, cast, music and Hong Kong awards. Further research includes alternate release cuts and lesser festival awards.
 
-**Final coverage review in progress.** Added two questions, `film_16419`–`film_16420`, for 44 total. Wong Kar-wai’s interview documents the US edit’s more linear presentation compared with Berlin. The Asian Film Awards Academy confirms Alfred Yau’s shared production design credit. Regional edits are editions of one film. Detailed cut comparison and lesser festival awards for the wider group remain open. **Sign-off pending.**
+**Earlier review.** Added two questions, `film_16419`–`film_16420`, for 44 total. Wong Kar-wai’s interview documents the US edit’s more linear presentation compared with Berlin. The Asian Film Awards Academy confirms Alfred Yau’s shared production design credit. Regional edits are editions of one film. Detailed cut comparison and lesser festival awards for the wider group remain open.
 
-
+**Signed off.** 44 questions. The twelve released films include the independent streaming productions. Wong Kar-wai’s account establishes the different narrative arrangement of the US edit. The Asian Film Awards Academy establishes the production-design credit. Fantasia’s programme confirms the Master Z screening, while the publicly available festival material reviewed did not independently confirm the reported special mention. Further cut-by-cut and uncorroborated award claims were omitted.
 
 ### Pack 981 — Jackass
 
@@ -687,4 +687,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977 and 989. The earlier research passes remain open wherever noted. Resume at Pack 979 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979 and 989. The earlier research passes remain open wherever noted. Resume at Pack 981 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
