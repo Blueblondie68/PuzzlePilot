@@ -969,5 +969,71 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/Hellboy:_The_Crooked_Man"
         ]
-    }
+    },
+        {
+            "id": "film_16375",
+            "question": "Who shared the Oscar make-up nomination for Hellboy II: The Golden Army with Mike Elizalde?",
+            "answers": [
+                "Thom Floutz",
+                "Rick Baker",
+                "Greg Cannom",
+                "Ve Neill"
+            ],
+            "correctAnswer": "Thom Floutz",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hellboy II: The Golden Army",
+            "category": "Film",
+            "tags": [
+                "Hellboy franchise",
+                "Film: Hellboy II: The Golden Army",
+                "2008",
+                "Awards",
+                "Source: https://www.oscars.org/oscars/ceremonies/2009"
+            ]
+        },
+        {
+            "id": "film_16376",
+            "question": "Which Somerset cathedral was used as a filming location for the 2019 Hellboy reboot?",
+            "answers": [
+                "Bath Abbey",
+                "Wells Cathedral",
+                "Salisbury Cathedral",
+                "Exeter Cathedral"
+            ],
+            "correctAnswer": "Wells Cathedral",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hellboy",
+            "category": "Film",
+            "tags": [
+                "Hellboy franchise",
+                "Film: Hellboy",
+                "2019",
+                "Filming locations",
+                "Source: https://www.thebottleyard.com/portfolio-items/hellboy/"
+            ]
+        },
+        {
+            "id": "film_16377",
+            "question": "Which city hosted the armoured-vehicle night shoot at Waring House for Hellboy (2019)?",
+            "answers": [
+                "Gloucester",
+                "Bristol",
+                "Plymouth",
+                "Cardiff"
+            ],
+            "correctAnswer": "Bristol",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hellboy",
+            "category": "Film",
+            "tags": [
+                "Hellboy franchise",
+                "Film: Hellboy",
+                "2019",
+                "Filming locations",
+                "Source: https://www.thebottleyard.com/portfolio-items/hellboy/"
+            ]
+        }
 ];

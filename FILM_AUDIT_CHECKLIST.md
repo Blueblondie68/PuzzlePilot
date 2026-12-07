@@ -435,13 +435,15 @@ Expansion added 7 questions, IDs `film_15714`–`film_15720`, for 28 total. Adde
 
 **Final coverage review in progress.** Added four questions, `film_16371`–`film_16374`, for 32 total. Animal Logic’s production credits and the SIGGRAPH catalogue document studio responsibilities, the animation director and the digital crowd toolset. Contemporary DVD coverage verifies George Miller’s introduction to the unfinished whale sequence. It is a home-video extra. Individual voice credits for that unfinished sequence still need a reliable screen-credit source. **Sign-off pending.**
 
-Resume with Pack 947’s specialist award nominations and reboot locations. Packs 933–945 (odd) retain individually documented open research. The other 51 requested packs have had the baseline comparison only.
+Packs 933–945 (odd) retain individually documented open research.
 
 ### Pack 947 — Hellboy
 
 28 new questions, IDs `film_15503`–`film_15530`. All four live-action features, the two released animated television films and their companion short Iron Shoes. The unproduced animated sequel remains outside the release scope.
 
 Expansion added 16 questions, IDs `film_15664`–`film_15679`, for 44 total. Expanded all six features and Iron Shoes with supporting cast, the animated score and director credits, and the Prague and Budapest productions. Outstanding research includes speciality award nominations and the later reboot’s location breakdown.
+
+**Final coverage review in progress.** Added three questions, `film_16375`–`film_16377`, for 47 total. The Academy’s official record confirms the two credited artists on the 2008 sequel’s make-up nomination. The Bottle Yard’s production record confirms Wells Cathedral and the Bristol night shoot for the 2019 reboot. The Crooked Man production listing describes planned locations. Actual scene locations and the remaining specialist awards still need corroboration. **Sign-off pending.**
 
 ### Pack 949 — Highlander
 
