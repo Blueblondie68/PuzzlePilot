@@ -60,3 +60,14 @@ Mango now has a usable whole-and-cut image. Jackfruit and breadfruit need closer
 | Physalis | fruitpic_00026 | [Asset and credits](international/attribution.md) |
 
 Jackfruit, longan and physalis now have usable photographs. Breadfruit and tamarind remain open for clear photographs with verified reuse rights.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Tamarind | fruitpic_00027 | [Asset and credits](international/attribution.md) |
+| Grapes | fruitpic_00028 | [Asset and credits](british/attribution.md) |
+| Peach | fruitpic_00029 | [Asset and credits](british/attribution.md) |
+| Plum | fruitpic_00030 | [Asset and credits](british/attribution.md) |
+
+Tamarind is now represented by a market photograph showing pods and pulp. Breadfruit remains open for a close view of an intact fruit.

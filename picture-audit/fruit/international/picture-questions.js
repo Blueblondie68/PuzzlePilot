@@ -480,5 +480,29 @@ module.exports = [
       "file": "pp_fabe18670169.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00027",
+    "category": "Food & Drink",
+    "topic": "Tamarind",
+    "question": "Which fruit is pictured in curved brown pods with brittle shells?",
+    "answers": [
+      "Vanilla",
+      "Tamarind",
+      "Carob",
+      "Okra"
+    ],
+    "correctAnswer": "Tamarind",
+    "difficulty": "Medium",
+    "tags": [
+      "Tamarind",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_21e525c8ceb0.jpg"
+    },
+    "dailyEligible": true
   }
 ];

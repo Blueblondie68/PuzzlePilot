@@ -98,3 +98,5 @@ Resume with visually distinct domestic breeds, a dorsal view of the natterjack t
 - 8 more questions for birds. [Questions and source checklist](birds/README.md)
 
 - 12 more questions for animals. [Questions and source checklist](animals/README.md)
+
+- 4 more questions for fruit. [Questions and source checklist](fruit/README.md)

@@ -144,5 +144,77 @@ module.exports = [
       "file": "pp_a97b6aa8e82f.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00028",
+    "category": "Food & Drink",
+    "topic": "Grapes",
+    "question": "Which fruit is pictured in a tight bunch of pale green berries?",
+    "answers": [
+      "Green plums",
+      "Grapes",
+      "Gooseberries",
+      "Whitecurrants"
+    ],
+    "correctAnswer": "Grapes",
+    "difficulty": "Easy",
+    "tags": [
+      "Grapes",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_f85416f7be07.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00029",
+    "category": "Food & Drink",
+    "topic": "Peach",
+    "question": "Which fruit is pictured halved, with yellow flesh surrounding a rough stone?",
+    "answers": [
+      "Peach",
+      "Mango",
+      "Pear",
+      "Plum"
+    ],
+    "correctAnswer": "Peach",
+    "difficulty": "Easy",
+    "tags": [
+      "Peach",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6714c0553ace.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00030",
+    "category": "Food & Drink",
+    "topic": "Plum",
+    "question": "Which fruit is pictured with smooth red skin and a slight groove near the stalk?",
+    "answers": [
+      "Raspberry",
+      "Apple",
+      "Pomegranate",
+      "Plum"
+    ],
+    "correctAnswer": "Plum",
+    "difficulty": "Easy",
+    "tags": [
+      "Plum",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_d03b6a73225d.jpg"
+    },
+    "dailyEligible": true
   }
 ];
