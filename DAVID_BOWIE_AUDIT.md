@@ -16,4 +16,8 @@ Existing candidate musicpic_00258, pp_203ded2e4493.jpg, on queen-picture-audit. 
 
 ## Next
 
-Finish early years and proceed to The Man Who Sold the World and Hunky Dory. Cover all albums, singles, B-sides, personnel, tours, Tin Machine, collaborations, film, awards and posthumous releases. Nothing connected to master or Render.
+Continue the remaining early recording and 1970–71 gaps, then Ziggy Stardust and Aladdin Sane. Cover all albums, singles, B-sides, personnel, tours, Tin Machine, collaborations, film, awards and posthumous releases. Nothing connected to master or Render.
+
+## Second pass: 1965–1971
+
+Added 39 written questions, music_22992–music_23030; 72 retained. Covers further Pye and Parlophone singles, Bolan collaboration, Mercury releases, regional sleeve credits, Metrobolist, Arnold Corns, Hunky Dory and BBC/live archives. Official artist discography and release notes consulted, with source links on each question. All 1,058 ZIP packs loaded successfully (103,550 exported records); targeted related-question screening reviewed rather than claiming full semantic uniqueness. Existing 33 entries preserved. Structure validated: unique IDs and exact stems, four distinct options and a single correct answer. Outstanding: original session personnel and additional early material, deeper song and chart coverage, independent factual and semantic final review, staging-wide allocation check and photograph. Nothing connected to master or Render.
