@@ -47,6 +47,13 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Art Blakey | 848 | musicpic_00094 | pp_20524219d59a.jpg | Written audit not certified complete |
 | Arturo Sandoval | 848 | musicpic_00095 | pp_7cb13688fe46.jpg | Written audit not certified complete |
 | Aston Barrett | 848 | musicpic_00098 | pp_2a18f8787c59.jpg | Written audit not certified complete |
+| Aswad | 848 | musicpic_00096 | pp_ed0ee21b6626.jpg | Written audit not certified complete |
+| Athlete | 848 | musicpic_00099 | pp_cc967adf7557.jpg | Written audit not certified complete |
+| Atomic Kitten | 848 | musicpic_00097 | pp_da4be3acfb97.jpg | Written audit not certified complete |
+| Baby Lasagna | 848 | musicpic_00107 | pp_ab4270f60e93.jpg | Written audit not certified complete |
+| Bad Bunny | 848 | musicpic_00104 | pp_984929f8c284.jpg | Written audit not certified complete |
+| Bad Manners | 848 | musicpic_00105 | pp_5f172b6f3cca.jpg | Written audit not certified complete |
+| Badly Drawn Boy | 848 | musicpic_00106 | pp_21bc13426a45.jpg | Written audit not certified complete |
 
 ## Held candidates
 
@@ -68,3 +75,5 @@ Eight additional questions (Amy Grant–Andy Fletcher): checked literal IDs and 
 Six additional questions (Andy Mackay–Anne-Marie): original Wikimedia Commons licence metadata checked; three stems simplified to avoid unsupported descriptive/date detail; 1,058 ZIP packs and all nine changed master packs checked for literal IDs and filenames, ZIP picture-answer matches checked; JPEG markers, dimensions and cross-repository blob SHA equality validated. Annie Lennox existing Activity credit retained, no duplicate connection. Activity assets and credits: `e75077d7b126850d19a9a64f969283b18e398d97`. Full semantic audit and live display test not certified; Render approval pending.
 
 Eight additional questions (Arcade Fire–Aston Barrett): original Commons licence versions verified; literal IDs and filenames checked against 1,058 ZIP packs and nine changed master packs; heuristic ZIP picture-answer overlap scan found no matches. JPEG markers, dimensions and cross-repository blob SHA equality validated. Original staged wording retained. Activity assets and credits: `5ff25e5306173cccae5636cd5afb1d08733d20e1`. Full semantic audit, independent confirmation of all caption details and live display test not certified; Render approval pending.
+
+Seven additional questions (Aswad–Badly Drawn Boy): all seven original Commons pages inspected for licence and caption metadata; Baby Lasagna and Badly Drawn Boy stems simplified; literal IDs and filenames checked against 1,058 ZIP packs and nine changed master packs, heuristic ZIP picture-answer scan found no matches; JPEG markers, dimensions and matching cross-repository blob hashes checked. Bananarama already credited, not reconnected. Badly Drawn Boy source carries a personality-rights notice; wider rights review remains a pre-launch requirement. Activity assets and credits: `75db00af45a0fdfae4aa22ba030cd9891727fda7`. Full semantic review and live display testing not certified. Render approval pending.

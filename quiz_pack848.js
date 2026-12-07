@@ -1000,6 +1000,181 @@ const questions = [
       "file": "pp_2a18f8787c59.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00096",
+    "category": "Music",
+    "topic": "Aswad",
+    "question": "Which British reggae group is shown in this 2002 photograph?",
+    "answers": [
+      "Steel Pulse",
+      "Aswad",
+      "UB40",
+      "Musical Youth"
+    ],
+    "correctAnswer": "Aswad",
+    "difficulty": "Medium",
+    "tags": [
+      "Aswad",
+      "Music",
+      "Picture Identification",
+      "Artist: Aswad",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ed0ee21b6626.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00099",
+    "category": "Music",
+    "topic": "Athlete",
+    "question": "Which British band is fronted by Joel Pott, pictured on the left?",
+    "answers": [
+      "Embrace",
+      "Athlete",
+      "Keane",
+      "Starsailor"
+    ],
+    "correctAnswer": "Athlete",
+    "difficulty": "Medium",
+    "tags": [
+      "Athlete",
+      "Music",
+      "Picture Identification",
+      "Artist: Athlete",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_cc967adf7557.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00097",
+    "category": "Music",
+    "topic": "Atomic Kitten",
+    "question": "Which British pop trio is pictured in Bournemouth in 2013?",
+    "answers": [
+      "Sugababes",
+      "Atomic Kitten",
+      "Eternal",
+      "Bananarama"
+    ],
+    "correctAnswer": "Atomic Kitten",
+    "difficulty": "Medium",
+    "tags": [
+      "Atomic Kitten",
+      "Music",
+      "Picture Identification",
+      "Artist: Atomic Kitten",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_da4be3acfb97.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00107",
+    "category": "Music",
+    "topic": "Baby Lasagna",
+    "question": "Which performer is pictured at Eurovision 2024?",
+    "answers": [
+      "Windows95man",
+      "Baby Lasagna",
+      "Joost Klein",
+      "Olly Alexander"
+    ],
+    "correctAnswer": "Baby Lasagna",
+    "difficulty": "Medium",
+    "tags": [
+      "Baby Lasagna",
+      "Music",
+      "Picture Identification",
+      "Artist: Baby Lasagna",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ab4270f60e93.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00104",
+    "category": "Music",
+    "topic": "Bad Bunny",
+    "question": "Which Puerto Rican artist is pictured during his No Me Quiero Ir de Aquí residency?",
+    "answers": [
+      "Ricky Martin",
+      "Bad Bunny",
+      "Rauw Alejandro",
+      "Myke Towers"
+    ],
+    "correctAnswer": "Bad Bunny",
+    "difficulty": "Medium",
+    "tags": [
+      "Bad Bunny",
+      "Music",
+      "Picture Identification",
+      "Artist: Bad Bunny",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_984929f8c284.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00105",
+    "category": "Music",
+    "topic": "Bad Manners",
+    "question": "Which British ska band is fronted by Buster Bloodvessel, pictured here onstage?",
+    "answers": [
+      "The Selecter",
+      "Bad Manners",
+      "The Beat",
+      "Madness"
+    ],
+    "correctAnswer": "Bad Manners",
+    "difficulty": "Medium",
+    "tags": [
+      "Bad Manners",
+      "Music",
+      "Picture Identification",
+      "Artist: Bad Manners",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5f172b6f3cca.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00106",
+    "category": "Music",
+    "topic": "Badly Drawn Boy",
+    "question": "Which English singer-songwriter is pictured performing at the Élysée Montmartre in 2003?",
+    "answers": [
+      "David Gray",
+      "Badly Drawn Boy",
+      "Damien Rice",
+      "Tom McRae"
+    ],
+    "correctAnswer": "Badly Drawn Boy",
+    "difficulty": "Medium",
+    "tags": [
+      "Badly Drawn Boy",
+      "Music",
+      "Picture Identification",
+      "Artist: Badly Drawn Boy",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_21bc13426a45.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 
