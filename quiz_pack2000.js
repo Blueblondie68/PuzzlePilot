@@ -4416,6 +4416,558 @@ const questions = [
       "Source: https://tv.apple.com/gb/episode/marge-gets-a-job/umc.cmc.2wdq5hktft4qa4giwiei0m06q?showId=umc.cmc.1kfo3z1jtaj8ff6wsh9cvxbwu"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23694",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which record label originally released Tom Jones's Reload album in the UK?",
+    "answers": [
+      "Decca Records",
+      "Epic Records",
+      "Gut Records",
+      "Jive Records"
+    ],
+    "correctAnswer": "Gut Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23695",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "How many weeks in total did Reload spend at number one on the UK Albums Chart?",
+    "answers": [
+      "One",
+      "Five",
+      "Seven",
+      "Three"
+    ],
+    "correctAnswer": "Three",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-reload/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23696",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Tom Jones and the Cardigans' Burning Down the House reach on the UK Singles Chart?",
+    "answers": [
+      "Number 7",
+      "Number 2",
+      "Number 11",
+      "Number 17"
+    ],
+    "correctAnswer": "Number 7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/tom-jones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23697",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Tom Jones and Cerys Matthews' Baby, It's Cold Outside reach on the UK Singles Chart?",
+    "answers": [
+      "Number 24",
+      "Number 17",
+      "Number 4",
+      "Number 7"
+    ],
+    "correctAnswer": "Number 17",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/tom-jones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23698",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Tom Jones and Stereophonics' Mama Told Me Not to Come reach on the UK Singles Chart in 2000?",
+    "answers": [
+      "Number 7",
+      "Number 13",
+      "Number 4",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/tom-jones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23699",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Tom Jones and Mousse T.'s Sexbomb reach on the UK Singles Chart?",
+    "answers": [
+      "Number 1",
+      "Number 9",
+      "Number 15",
+      "Number 3"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/tom-jones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23700",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Tom Jones and Heather Small's You Need Love Like I Do reach on the UK Singles Chart in 2000?",
+    "answers": [
+      "Number 24",
+      "Number 4",
+      "Number 12",
+      "Number 32"
+    ],
+    "correctAnswer": "Number 24",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/tom-jones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23701",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which former Take That member recorded Are You Gonna Go My Way with Tom Jones for Reload?",
+    "answers": [
+      "Howard Donald",
+      "Robbie Williams",
+      "Gary Barlow",
+      "Mark Owen"
+    ],
+    "correctAnswer": "Robbie Williams",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23702",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which group joined Tom Jones to record All Mine for Reload?",
+    "answers": [
+      "Blur",
+      "Supergrass",
+      "The Divine Comedy",
+      "Pulp"
+    ],
+    "correctAnswer": "The Divine Comedy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23703",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Liverpool band performed Sunny Afternoon with Tom Jones on Reload?",
+    "answers": [
+      "Cast",
+      "The La's",
+      "The Lightning Seeds",
+      "Space"
+    ],
+    "correctAnswer": "Space",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23704",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Manic Street Preachers member sang I'm Left, You're Right, She's Gone with Tom Jones?",
+    "answers": [
+      "James Dean Bradfield",
+      "Nicky Wire",
+      "Sean Moore",
+      "Richey Edwards"
+    ],
+    "correctAnswer": "James Dean Bradfield",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23705",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which group recorded Little Green Bag with Tom Jones on Reload?",
+    "answers": [
+      "The Rembrandts",
+      "Barenaked Ladies",
+      "Crash Test Dummies",
+      "Crowded House"
+    ],
+    "correctAnswer": "Barenaked Ladies",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23706",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Italian singer recorded She Drives Me Crazy with Tom Jones for Reload?",
+    "answers": [
+      "Andrea Bocelli",
+      "Umberto Tozzi",
+      "Zucchero",
+      "Eros Ramazzotti"
+    ],
+    "correctAnswer": "Zucchero",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23707",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Australian singer collaborated with Tom Jones on Never Tear Us Apart for Reload?",
+    "answers": [
+      "Kylie Minogue",
+      "Tina Arena",
+      "Delta Goodrem",
+      "Natalie Imbruglia"
+    ],
+    "correctAnswer": "Natalie Imbruglia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23708",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Bristol group joined Tom Jones on the closing track of Reload, Motherless Child?",
+    "answers": [
+      "Portishead",
+      "Massive Attack",
+      "Morcheeba",
+      "Tricky"
+    ],
+    "correctAnswer": "Portishead",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23709",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which jazz-funk group joined Tom Jones for the new version of Looking Out My Window on Reload?",
+    "answers": [
+      "Brand New Heavies",
+      "James Taylor Quartet",
+      "Incognito",
+      "Jamiroquai"
+    ],
+    "correctAnswer": "James Taylor Quartet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23710",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Mama Told Me Not to Come, covered by Tom Jones and Stereophonics?",
+    "answers": [
+      "Paul Williams",
+      "Carole King",
+      "Randy Newman",
+      "Harry Nilsson"
+    ],
+    "correctAnswer": "Randy Newman",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23711",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who co-produced Sexbomb as well as receiving a writing credit alongside Errol Rennalls on Reload?",
+    "answers": [
+      "Tore Johansson",
+      "Stephen Hague",
+      "Johnny Douglas",
+      "Mousse T."
+    ],
+    "correctAnswer": "Mousse T.",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23712",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who produced the Cardigans' collaboration with Tom Jones on Burning Down the House?",
+    "answers": [
+      "Tore Johansson",
+      "Steve Power",
+      "Dave Eringa",
+      "Stephen Hague"
+    ],
+    "correctAnswer": "Tore Johansson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23713",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which producer worked on Tom Jones and the Pretenders' version of Lust for Life?",
+    "answers": [
+      "Jon Jacobs",
+      "Stephen Hague",
+      "Tore Johansson",
+      "Guy Chambers"
+    ],
+    "correctAnswer": "Stephen Hague",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23714",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which photographer took the cover photograph for the original Reload album?",
+    "answers": [
+      "Anton Corbijn",
+      "Kevin Cummins",
+      "Robert Wheeler",
+      "David Steen"
+    ],
+    "correctAnswer": "Robert Wheeler",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album artwork",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23715",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which category did Tom Jones win at the 2000 BRIT Awards?",
+    "answers": [
+      "Best British Album",
+      "Best British Single",
+      "Best British Dance Act",
+      "Best British Male"
+    ],
+    "correctAnswer": "Best British Male",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.brits.co.uk/history/the-brits-2000/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23716",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "In which Tim Burton film did Tom Jones appear as himself in 1996?",
+    "answers": [
+      "Mars Attacks!",
+      "Sleepy Hollow",
+      "Ed Wood",
+      "Big Fish"
+    ],
+    "correctAnswer": "Mars Attacks!",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Film",
+      "Source: https://www.tomjones.com/bio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23717",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "For which British comedy film soundtrack did Tom Jones record You Can Leave Your Hat On?",
+    "answers": [
+      "Calendar Girls",
+      "The Full Monty",
+      "Brassed Off",
+      "Billy Elliot"
+    ],
+    "correctAnswer": "The Full Monty",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Film music",
+      "Source: https://www.tomjones.com/blog/reviews/pechanga-concert-review"
+    ],
+    "dailyEligible": true
   }
 ];
 
