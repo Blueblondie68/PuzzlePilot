@@ -1082,6 +1082,406 @@ const questions = [
       "Source: https://musicrow.com/2025/10/dasha-releases-anna-ep/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23961",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "What award did Austin win at the 2024 People's Choice Country Awards?",
+    "answers": [
+      "Female Album of 2024",
+      "Female Song of 2024",
+      "Collaboration Song of 2024",
+      "Music Video of 2024"
+    ],
+    "correctAnswer": "Female Song of 2024",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Awards",
+      "Source: https://www.cmt.com/info-page/c9wsgc/dasha",
+      "Source: https://tasteofcountry.com/dasha-peoples-choice-country-awards-female-song-of-the-year-2024/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23962",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which Canadian singer presented Dasha with her 2024 People's Choice Country Award?",
+    "answers": [
+      "Shania Twain",
+      "Alanis Morissette",
+      "Anne Murray",
+      "Avril Lavigne"
+    ],
+    "correctAnswer": "Shania Twain",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Awards",
+      "Source: https://www.grammy.com/news/dasha-austin-singer-big-year-interview/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23963",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "In which month of 2024 did Dasha make her Grand Ole Opry debut?",
+    "answers": [
+      "February",
+      "April",
+      "October",
+      "June"
+    ],
+    "correctAnswer": "June",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Live performances",
+      "Source: https://countrynow.com/dasha-earns-standing-ovation-during-opry-debut/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23964",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which song from What Happens Now? did Dasha perform alongside Austin at her Grand Ole Opry debut?",
+    "answers": [
+      "King of California",
+      "Even Cowboys Cry",
+      "Talk of the Town",
+      "42"
+    ],
+    "correctAnswer": "Talk of the Town",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Live performances",
+      "Source: https://countrynow.com/dasha-earns-standing-ovation-during-opry-debut/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23965",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "What was the name of Dasha's debut headline tour?",
+    "answers": [
+      "High Road",
+      "Dashville, U.S.A.",
+      "Better in Boots",
+      "Country Roads"
+    ],
+    "correctAnswer": "Dashville, U.S.A.",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Tours",
+      "Source: https://www.cmt.com/info-page/c9wsgc/dasha"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23966",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which award category did Dasha receive nominations for at both the 2025 and 2026 Academy of Country Music Awards?",
+    "answers": [
+      "New Female Artist of the Year",
+      "Album of the Year",
+      "Songwriter of the Year",
+      "Female Artist of the Year"
+    ],
+    "correctAnswer": "New Female Artist of the Year",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Awards",
+      "Source: https://www.acmcountry.com/winners?awardCategory=New+Female+Artist+of+the+Year",
+      "Source: https://www.acmcountry.com/news/women-lead-nominations-for-the-61st-academy-of-country-music-awards"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23967",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "At what position did Austin debut on the US Billboard Hot 100 chart dated 23 March 2024?",
+    "answers": [
+      "Number 18",
+      "Number 40",
+      "Number 95",
+      "Number 74"
+    ],
+    "correctAnswer": "Number 74",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Charts",
+      "Source: https://www.yahoo.com/entertainment/hot-100-first-timers-dasha-220418394.html",
+      "Source: https://musicrow.com/2024/03/dasha-signs-with-warner-records/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23968",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which label signed Dasha in March 2024 following the success of Austin?",
+    "answers": [
+      "Island Records",
+      "Capitol Records",
+      "Warner Records",
+      "Virgin Records"
+    ],
+    "correctAnswer": "Warner Records",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Record labels",
+      "Source: https://musicrow.com/2024/03/dasha-signs-with-warner-records/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23969",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which country singer's Better in Boots tour featured Dasha as a supporting artist in 2025?",
+    "answers": [
+      "Luke Combs",
+      "Thomas Rhett",
+      "Chris Stapleton",
+      "Blake Shelton"
+    ],
+    "correctAnswer": "Thomas Rhett",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Tours",
+      "Source: https://www.cmt.com/info-page/c9wsgc/dasha",
+      "Source: https://www.concertarchives.org/bands/dasha?page=2&year=2025"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23970",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Whose High Road tour featured Dasha as a supporting artist in 2025?",
+    "answers": [
+      "Kane Brown",
+      "Morgan Wallen",
+      "Keith Urban",
+      "Tim McGraw"
+    ],
+    "correctAnswer": "Kane Brown",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Tours",
+      "Source: https://www.cmt.com/info-page/c9wsgc/dasha",
+      "Source: https://www.concertarchives.org/bands/dasha?page=2&year=2025"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23971",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which London venue hosted Dasha as a supporting act on Kane Brown's tour on 10 October 2025?",
+    "answers": [
+      "Royal Albert Hall",
+      "Roundhouse",
+      "Alexandra Palace",
+      "OVO Arena Wembley"
+    ],
+    "correctAnswer": "OVO Arena Wembley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Tours",
+      "Source: https://www.concertarchives.org/bands/dasha?year=2025"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23972",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which DJ remixed Dasha's Not At This Party in May 2025?",
+    "answers": [
+      "Calvin Harris",
+      "Tiësto",
+      "David Guetta",
+      "Martin Garrix"
+    ],
+    "correctAnswer": "David Guetta",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Remixes",
+      "Source: https://www.itsdashabitch.com/",
+      "Source: https://music.apple.com/us/song/1814728298"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23973",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Complete the title of Dasha's single released on 29 May 2026: Mad About ___.",
+    "answers": [
+      "You",
+      "It",
+      "Them",
+      "Us"
+    ],
+    "correctAnswer": "It",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Missing title word",
+      "Source: https://music.apple.com/us/album/mad-about-it-single/6767425271"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23974",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which July 2026 single did Dasha co-write with Shane McAnally, Ashley Gorley and Ben Johnson?",
+    "answers": [
+      "Memo",
+      "Mad About It",
+      "Train",
+      "Work On Me"
+    ],
+    "correctAnswer": "Memo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://countrystandardtime.com/news/newsitem.asp?xid=16172",
+      "Source: https://www.krty.com/dasha-drops-the-video-for-her-pop-country-single-memo/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23975",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Complete the title of Dasha's November 2026 Christmas single: Something To Believe ___.",
+    "answers": [
+      "On",
+      "For",
+      "Again",
+      "In"
+    ],
+    "correctAnswer": "In",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Missing title word",
+      "Source: https://music.apple.com/us/album/something-to-believe-in-single/6829038605",
+      "Source: https://helpbringcountrymusictotheuk.wordpress.com/2026/11/08/dasha-wants-something-to-believe-in-with-original-christmas-song/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23976",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "How many tracks were included on the digital release of Something To Believe In on 6 November 2026?",
+    "answers": [
+      "One",
+      "Three",
+      "Two",
+      "Four"
+    ],
+    "correctAnswer": "Two",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Releases",
+      "Source: https://music.apple.com/us/album/something-to-believe-in-single/6829038605"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23977",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which television network selected Dasha for its Next Women of Country class of 2025?",
+    "answers": [
+      "MTV",
+      "CMT",
+      "BBC",
+      "HBO"
+    ],
+    "correctAnswer": "CMT",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Career",
+      "Source: https://www.cmt.com/info-page/c9wsgc/dasha",
+      "Source: https://www.countryschatter.com/2025/03/cmt-reveals-next-women-of-country-class-of-2025/?rel=author"
+    ],
+    "dailyEligible": true
   }
 ];
 
