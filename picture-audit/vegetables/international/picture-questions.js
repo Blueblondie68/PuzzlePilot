@@ -288,5 +288,77 @@ module.exports = [
       "file": "pp_1ae842686fc0.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00027",
+    "category": "Food & Drink",
+    "topic": "Lotus root",
+    "question": "Which vegetable is pictured sliced to show a ring of holes through the flesh?",
+    "answers": [
+      "Taro",
+      "Lotus root",
+      "Daikon",
+      "Cassava"
+    ],
+    "correctAnswer": "Lotus root",
+    "difficulty": "Easy",
+    "tags": [
+      "Lotus root",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8aff7073f50b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00028",
+    "category": "Food & Drink",
+    "topic": "Taro",
+    "question": "Which vegetable is pictured as a group of brown, ringed corms?",
+    "answers": [
+      "Cassava",
+      "Jicama",
+      "Sweet potato",
+      "Taro"
+    ],
+    "correctAnswer": "Taro",
+    "difficulty": "Hard",
+    "tags": [
+      "Taro",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5d5f8d8e6300.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00029",
+    "category": "Food & Drink",
+    "topic": "Yardlong beans",
+    "question": "Which vegetable is pictured as bundles of exceptionally long slender green pods?",
+    "answers": [
+      "Yardlong beans",
+      "Broad beans",
+      "Okra",
+      "Sugar snap peas"
+    ],
+    "correctAnswer": "Yardlong beans",
+    "difficulty": "Medium",
+    "tags": [
+      "Yardlong beans",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_227644fd4257.jpg"
+    },
+    "dailyEligible": true
   }
 ];

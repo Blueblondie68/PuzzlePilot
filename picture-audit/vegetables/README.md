@@ -60,3 +60,14 @@ These cauliflower, courgette, pak choi and bitter melon sources show the edible 
 | Globe artichoke | vegpic_00026 | [Asset and credits](international/attribution.md) |
 
 White asparagus, celery and globe artichoke show their edible parts.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Lotus root | vegpic_00027 | [Asset and credits](international/attribution.md) |
+| Taro | vegpic_00028 | [Asset and credits](international/attribution.md) |
+| Yardlong beans | vegpic_00029 | [Asset and credits](international/attribution.md) |
+| Red cabbage | vegpic_00030 | [Asset and credits](british/attribution.md) |
+
+Lotus root and taro are now represented. The samphire candidate shows the habitat rather than a clear view of the edible shoots.

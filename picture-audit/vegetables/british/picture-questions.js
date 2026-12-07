@@ -336,5 +336,29 @@ module.exports = [
       "file": "pp_a7d6a8c0b4d5.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00030",
+    "category": "Food & Drink",
+    "topic": "Red cabbage",
+    "question": "Which vegetable is pictured cut in half to show tightly layered purple leaves?",
+    "answers": [
+      "Purple sweet potato",
+      "Red onion",
+      "Red cabbage",
+      "Beetroot"
+    ],
+    "correctAnswer": "Red cabbage",
+    "difficulty": "Easy",
+    "tags": [
+      "Red cabbage",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ab751729496c.jpg"
+    },
+    "dailyEligible": true
   }
 ];
