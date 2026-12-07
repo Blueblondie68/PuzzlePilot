@@ -453,13 +453,15 @@ Expansion added 18 questions, IDs `film_15595`–`film_15612`, for 50 total. Exp
 
 **Final coverage review in progress.** Added two questions, `film_16378`–`film_16379`, for 52 total. The animation credits and contemporary production reporting identify Madhouse. The Japanese theatrical listing establishes a 2008 director’s-cut release of the same anime feature. The Source’s regional edit differences and independent awards corroboration remain open. **Sign-off pending.**
 
-Resume with Pack 951’s later television-film score credits and home-video production records. Packs 933–949 (odd) retain individually documented research gaps. The other 49 requested packs have had the baseline comparison only.
+Packs 933–949 (odd) retain individually documented research gaps.
 
 ### Pack 951 — Home Alone
 
 32 new questions, IDs `film_15563`–`film_15594`. All six released features, including both television films and the Disney+ entry. Covers the separate families, disguises and misadventures, the original film’s Oscar recognition and the New York locations. Advertisements and the independent web-series appearance remain outside the pack.
 
 Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Expanded all six films with supporting cast, transport mix-ups, filming and music. Outstanding research includes the later television films’ score releases and fuller home-video production records.
+
+**Final coverage review in progress.** Added four questions, `film_16380`–`film_16383`, for 53 total. Checked the television-film composer credits, D23’s Cape Town production record and the 2021 commercial soundtrack listing. Composer credits establish who wrote the scores. Commercial releases for the two television scores and fuller home-video production credits still need verification. **Sign-off pending.**
 
 ### Pack 953 — Homeward Bound / The Incredible Journey
 

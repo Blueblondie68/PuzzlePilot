@@ -1079,5 +1079,93 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/Home_Sweet_Home_Alone"
         ]
-    }
+    },
+        {
+            "id": "film_16380",
+            "question": "Who composed the score for the television film Home Alone 4: Taking Back the House?",
+            "answers": [
+                "Bruce Broughton",
+                "John Debney",
+                "Teddy Castellucci",
+                "David Kitay"
+            ],
+            "correctAnswer": "Teddy Castellucci",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Home Alone 4: Taking Back the House",
+            "category": "Film",
+            "tags": [
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Music",
+                "Source: https://filmmusic.com/tv/home-alone-4/"
+            ]
+        },
+        {
+            "id": "film_16381",
+            "question": "Who composed the score for Home Alone: The Holiday Heist?",
+            "answers": [
+                "Teddy Castellucci",
+                "David Kitay",
+                "Bruce Broughton",
+                "John Debney"
+            ],
+            "correctAnswer": "David Kitay",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Home Alone: The Holiday Heist",
+            "category": "Film",
+            "tags": [
+                "Home Alone franchise",
+                "Film: Home Alone: The Holiday Heist",
+                "2012",
+                "Music",
+                "Source: https://www.tvguide.com/movies/home-alone-the-holiday-heist/cast/2000069765/"
+            ]
+        },
+        {
+            "id": "film_16382",
+            "question": "Which South African city was the filming location for Home Alone 4: Taking Back the House?",
+            "answers": [
+                "Johannesburg",
+                "Pretoria",
+                "Durban",
+                "Cape Town"
+            ],
+            "correctAnswer": "Cape Town",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Home Alone 4: Taking Back the House",
+            "category": "Film",
+            "tags": [
+                "Home Alone franchise",
+                "Film: Home Alone 4: Taking Back the House",
+                "2002",
+                "Filming locations",
+                "Source: https://d23.com/a-to-z/home-alone-4-television/"
+            ]
+        },
+        {
+            "id": "film_16383",
+            "question": "Which composer is credited as the principal artist on the Home Sweet Home Alone original soundtrack album?",
+            "answers": [
+                "John Debney",
+                "Teddy Castellucci",
+                "David Kitay",
+                "Rupert Gregson-Williams"
+            ],
+            "correctAnswer": "John Debney",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Home Sweet Home Alone",
+            "category": "Film",
+            "tags": [
+                "Home Alone franchise",
+                "Film: Home Sweet Home Alone",
+                "2021",
+                "Music",
+                "Source: https://music.apple.com/us/album/home-sweet-home-alone-original-soundtrack/1593119032"
+            ]
+        }
 ];
