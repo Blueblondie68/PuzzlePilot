@@ -529,5 +529,27 @@ module.exports = [
                 "Awards",
                 "Source: https://www.imdb.com/title/tt0107144/awards/"
             ]
+        },
+        {
+            "id": "film_16466",
+            "question": "According to a joke in the closing credits of Hot Shots! Part Deux, what did Richard Crenna invent?",
+            "answers": [
+                "Tartare sauce",
+                "Maple syrup",
+                "Dijon mustard",
+                "Caesar dressing"
+            ],
+            "correctAnswer": "Tartare sauce",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hot Shots! Part Deux",
+            "category": "Film",
+            "tags": [
+                "Hot Shots! franchise",
+                "Film: Hot Shots! Part Deux",
+                "1993",
+                "Credits",
+                "Source: https://catalog.afi.com/Film/59553-HOT-SHOTS%21-PART-DEUX"
+            ]
         }
 ];

@@ -547,7 +547,9 @@ Packs 933–961 (odd) retain individually documented research gaps.
 
 Expansion added 6 questions, IDs `film_16037`–`film_16042`, for 21 total. Expanded both films with additional squad members, supporting performers and sequel story details. Outstanding research includes location records and contemporary award nominations.
 
-**Final coverage review in progress.** Added three questions, `film_16398`–`film_16400`, for 24 total. The location records identify Mojave Airport and the San Joaquin River near Stockton. AFI reproduces the original film’s acknowledgement of Mojave Airport staff. The sequel’s 1994 German Golden Screen listing is recorded. The remaining production sites and contemporary nomination records are open. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16398`–`film_16400`, for 24 total. The location records identify Mojave Airport and the San Joaquin River near Stockton. AFI reproduces the original film’s acknowledgement of Mojave Airport staff. The sequel’s 1994 German Golden Screen listing is recorded. The remaining production sites and contemporary nomination records are open.
+
+**Signed off.** 25 questions. Added film_16466 from AFI’s transcription of the sequel’s closing-credit jokes. The Mojave and San Joaquin River location records and the sequel’s German Golden Screen are retained. Repeated secondary location listings and the awards searches did not establish additional individual shoot sites or contemporary nominations to the same standard.
 
 ### Pack 965 — Hotel Transylvania
 
@@ -673,4 +675,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961 and 989. The earlier research passes remain open wherever noted. Resume at Pack 963 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963 and 989. The earlier research passes remain open wherever noted. Resume at Pack 965 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
