@@ -9156,6 +9156,351 @@ const questions = [
       "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23900",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Albums Chart peak of Tom Jones's 1967 live album At the Talk of the Town?",
+    "answers": [
+      "Number 16",
+      "Number 26",
+      "Number 6",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 6",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-live-at-the-talk-of-the-town/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23901",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Albums Chart peak of Tom Jones's 1971 album Live at Caesar's Palace?",
+    "answers": [
+      "Number 7",
+      "Number 17",
+      "Number 37",
+      "Number 27"
+    ],
+    "correctAnswer": "Number 27",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-live-at-caesars-palace/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23902",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which vocal group supplied backing vocals on Tom Jones's Live at Caesar's Palace album?",
+    "answers": [
+      "The Blossoms",
+      "The Jordanaires",
+      "The Sweet Inspirations",
+      "The Ronettes"
+    ],
+    "correctAnswer": "The Blossoms",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Live recording credits",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23903",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who played lead guitar on Tom Jones's 1971 Live at Caesar's Palace album?",
+    "answers": [
+      "Peter Green",
+      "Big Jim Sullivan",
+      "Jimmy Page",
+      "Albert Lee"
+    ],
+    "correctAnswer": "Big Jim Sullivan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Live recording credits",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23904",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which former Shadows musician played bass on Tom Jones's Live at Caesar's Palace album?",
+    "answers": [
+      "Brian Locking",
+      "Alan Jones",
+      "John Rostill",
+      "Jet Harris"
+    ],
+    "correctAnswer": "John Rostill",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Live recording credits",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23905",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who played drums on Tom Jones's Live at Caesar's Palace album?",
+    "answers": [
+      "Clem Cattini",
+      "Bobby Graham",
+      "Tony Meehan",
+      "Kenny Clare"
+    ],
+    "correctAnswer": "Kenny Clare",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Live recording credits",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23906",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who was the lead trumpeter credited on Tom Jones's Live at Caesar's Palace album?",
+    "answers": [
+      "Bobby Shaw",
+      "Derek Watkins",
+      "Kenny Baker",
+      "Maynard Ferguson"
+    ],
+    "correctAnswer": "Bobby Shaw",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Live recording credits",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/live-at-caesar-s-palace-album_fhfghr.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23907",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which animated television series featured a theme song performed by Tom Jones and the Flaming Lips?",
+    "answers": [
+      "Futurama",
+      "Duck Dodgers",
+      "The Powerpuff Girls",
+      "Animaniacs"
+    ],
+    "correctAnswer": "Duck Dodgers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television music",
+      "Source: https://www.washingtonpost.com/archive/lifestyle/2003/10/31/its-not-unusual-for-jones-to-sing-the-blues/ec9e98cf-e588-424a-9ce8-8ea1c2e106d0/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23908",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of the Duck Dodgers episode in which Tom Jones appeared in animated form: Talent Show A ___.",
+    "answers": [
+      "Minute",
+      "Night",
+      "Go-Go",
+      "Plenty"
+    ],
+    "correctAnswer": "Go-Go",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.tomjones.com/blog/tomography/2003-cartoon-capers"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23909",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Welsh duo finished second in The Voice UK in 2017 under Tom Jones's coaching?",
+    "answers": [
+      "Belle Voci",
+      "The Mac Bros",
+      "The Rise",
+      "Into the Ark"
+    ],
+    "correctAnswer": "Into the Ark",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tomjones.com/bio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23910",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Sky Arts drama featured Tom Jones's first acting role in which he did not play himself?",
+    "answers": [
+      "King of the Teds",
+      "The Snipist",
+      "The Pavement Psychologist",
+      "The Minor Character"
+    ],
+    "correctAnswer": "King of the Teds",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tomjones.com/bio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23911",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which singer performed with Tom Jones at the inaugural BBC Music Awards in 2014?",
+    "answers": [
+      "Rita Ora",
+      "Paloma Faith",
+      "Adele",
+      "Jessie J"
+    ],
+    "correctAnswer": "Paloma Faith",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.tomjones.com/bio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23912",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musician's Bridge School Benefit concert featured Tom Jones in 2014?",
+    "answers": [
+      "Paul McCartney",
+      "Bob Dylan",
+      "Neil Young",
+      "Bruce Springsteen"
+    ],
+    "correctAnswer": "Neil Young",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Concerts",
+      "Source: https://www.tomjones.com/bio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23913",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriter was honoured at the 2015 MusiCares Person of the Year tribute where Tom Jones performed?",
+    "answers": [
+      "Paul Simon",
+      "Carole King",
+      "Lionel Richie",
+      "Bob Dylan"
+    ],
+    "correctAnswer": "Bob Dylan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.tomjones.com/bio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23914",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which 1992 television series featured Tom Jones performing Sweet Soul Music alongside Sam Moore and Daryl Hall?",
+    "answers": [
+      "The Right Time",
+      "This Is Tom Jones",
+      "Later... with Jools Holland",
+      "The Tube"
+    ],
+    "correctAnswer": "The Right Time",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.youtube.com/watch?v=5lyDizahjIo"
+    ],
+    "dailyEligible": true
   }
 ];
 
