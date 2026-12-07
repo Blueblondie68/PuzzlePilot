@@ -8616,7 +8616,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://www.universalmusic.it/musica-classica/album/the-best-of-tom-jones_32796035229/",
+      "Source: https://www.allmusic.com/album/help-yourself-r25463"
     ],
     "dailyEligible": true
   },
@@ -8639,7 +8641,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://www.qobuz.com/au-en/album/icons-tom-jones-tom-jones/0060075322055"
     ],
     "dailyEligible": true
   },
@@ -8662,7 +8665,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://www.qobuz.com/au-en/album/icons-tom-jones-tom-jones/0060075322055"
     ],
     "dailyEligible": true
   },
@@ -8708,7 +8712,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://www.universalmusic.it/musica-classica/album/the-best-of-tom-jones_32796035229/"
     ],
     "dailyEligible": true
   },
@@ -8777,7 +8782,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album credits",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html",
+      "Source: https://musicbase.net/cs/13-smash-hits"
     ],
     "dailyEligible": true
   },
@@ -8800,7 +8806,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html",
+      "Source: https://www.qobuz.com/us-en/album/13-smash-hits-tom-jones/tqpjtrosn52zb"
     ],
     "dailyEligible": true
   },
@@ -8823,7 +8830,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
     ],
     "dailyEligible": true
   },
@@ -8831,7 +8839,7 @@ const questions = [
     "id": "music_23873",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which song on 13 Smash Hits was written by Robert Stutz and Edith Lindeman?",
+    "question": "Which song on 13 Smash Hits was written by Carl Stutz and Edith Lindeman?",
     "answers": [
       "I Wake Up Crying",
       "Get Ready",
@@ -8846,7 +8854,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html",
+      "Source: https://www.qobuz.com/us-en/album/13-smash-hits-tom-jones/tqpjtrosn52zb",
+      "Source: https://www.siue.edu/lovejoy-library/musiclistening/special_collections/title/kmox/pop_sheet/kmox_i.html"
     ],
     "dailyEligible": true
   },
@@ -8869,7 +8879,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
     ],
     "dailyEligible": true
   },
@@ -8892,7 +8903,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
     ],
     "dailyEligible": true
   },
@@ -8915,7 +8927,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html",
+      "Source: https://www.allmusic.com/album/this-is-tom-jones-mw0000194384",
+      "Source: https://www.youtube.com/watch?v=YYPdfr5M8eI"
     ],
     "dailyEligible": true
   },
@@ -8938,7 +8952,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html",
+      "Source: https://www.allmusic.com/album/this-is-tom-jones-mw0000194384",
+      "Source: https://musicbase.net/cs/this-is-tom-jones-053yycy"
     ],
     "dailyEligible": true
   },
@@ -8961,7 +8977,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html",
+      "Source: https://en.wikipedia.org/wiki/This_Is_Tom_Jones_(album)"
     ],
     "dailyEligible": true
   },
@@ -8984,7 +9001,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html",
+      "Source: https://open.spotify.com/album/18pHIr3Bb5Mnl3ozQ5QElF",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
     ],
     "dailyEligible": true
   },
@@ -9007,7 +9026,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html",
+      "Source: https://open.spotify.com/album/18pHIr3Bb5Mnl3ozQ5QElF",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
     ],
     "dailyEligible": true
   },
@@ -9030,7 +9051,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html",
+      "Source: https://en.wikipedia.org/wiki/This_Is_Tom_Jones_(album)"
     ],
     "dailyEligible": true
   },
@@ -9053,7 +9075,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)",
+      "Source: https://music.apple.com/us/album/tom/1442900185",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/tom-album_fvrcer.html"
     ],
     "dailyEligible": true
   },
