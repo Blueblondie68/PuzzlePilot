@@ -925,5 +925,49 @@ module.exports = [
             "Production",
             "Source: https://www.iq.com/wiki/en_us/album/ip-man-crisis-time-2020-1nxybtuan2w"
         ]
-    }
+    },
+        {
+            "id": "film_16419",
+            "question": "How did director Wong Kar-wai describe the narrative structure of the US edit of The Grandmaster compared with the Berlin version?",
+            "answers": [
+                "Told through alternating narrators",
+                "Entirely in reverse chronology",
+                "Structured as a single flashback",
+                "More linear"
+            ],
+            "correctAnswer": "More linear",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "The Grandmaster",
+            "category": "Film",
+            "tags": [
+                "Ip Man franchise",
+                "Film: The Grandmaster",
+                "2013",
+                "Release editions",
+                "Source: https://screenanarchy.com/amp/2013/08/interview-wong-kar-wai-tony-leung-and-zhang-ziyi-talk-about-the-grandmaster-the-effect-of-multiple-i.html"
+            ]
+        },
+        {
+            "id": "film_16420",
+            "question": "Who shared The Grandmaster’s Best Production Design credit with William Chang Suk-ping at the 8th Asian Film Awards?",
+            "answers": [
+                "Philippe Le Sourd",
+                "Poon Hung-yiu",
+                "Alfred Yau",
+                "Benjamin Courtines"
+            ],
+            "correctAnswer": "Alfred Yau",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "The Grandmaster",
+            "category": "Film",
+            "tags": [
+                "Ip Man franchise",
+                "Film: The Grandmaster",
+                "2013",
+                "Awards",
+                "Source: https://www.afa-academy.com/awards/8th/"
+            ]
+        }
 ];

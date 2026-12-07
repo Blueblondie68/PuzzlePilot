@@ -583,6 +583,10 @@ Expansion added 11 questions, IDs `film_16278`–`film_16288`, for 33 total. Add
 
 Expansion added 16 questions, IDs `film_16262`–`film_16277`, for 42 total. Verified and added the independent releases The Awakening, Four Kings and Crisis Time. Also extended the main cycle and Master Z with family, cast, music and Hong Kong awards. Further research includes alternate release cuts and lesser festival awards.
 
+**Final coverage review in progress.** Added two questions, `film_16419`–`film_16420`, for 44 total. Wong Kar-wai’s interview documents the US edit’s more linear presentation compared with Berlin. The Asian Film Awards Academy confirms Alfred Yau’s shared production design credit. Regional edits are editions of one film. Detailed cut comparison and lesser festival awards for the wider group remain open. **Sign-off pending.**
+
+Resume with Pack 981’s companion-film segments and specialist awards.
+
 ### Pack 981 — Jackass
 
 14 new questions, IDs `film_16132`–`film_16145`. Covers the five main features through Best and Last, the three .5 companion films and both Bad Grandpa releases. Episodic television and solo cast projects remain outside this film pack.
