@@ -727,5 +727,71 @@ module.exports = [
             "Storyline",
             "Source: https://insidious.movie/synopsis/"
         ]
-    }
+    },
+        {
+            "id": "film_16416",
+            "question": "Who plays Maya Hall, Gemma’s daughter, in Insidious: Out of the Further?",
+            "answers": [
+                "Amelia Eve",
+                "Ava Kolker",
+                "Maisie Richardson-Sellers",
+                "Island Austin"
+            ],
+            "correctAnswer": "Island Austin",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Insidious: Out of the Further",
+            "category": "Film",
+            "tags": [
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Supporting cast",
+                "Source: https://www.sonypictures.co.uk/index.php/movies/insidious-out-further"
+            ]
+        },
+        {
+            "id": "film_16417",
+            "question": "What is Nick Mendoza’s job in Insidious: Out of the Further?",
+            "answers": [
+                "Police officer",
+                "Newspaper reporter",
+                "Schoolteacher",
+                "Paramedic"
+            ],
+            "correctAnswer": "Police officer",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Insidious: Out of the Further",
+            "category": "Film",
+            "tags": [
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Supporting characters",
+                "Source: https://www.sonypictures.co.uk/index.php/movies/insidious-out-further"
+            ]
+        },
+        {
+            "id": "film_16418",
+            "question": "Who plays Cyrus Lam in Insidious: Out of the Further?",
+            "answers": [
+                "Brandon Perea",
+                "Sam Spruell",
+                "Angus Sampson",
+                "Patrick Wilson"
+            ],
+            "correctAnswer": "Sam Spruell",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Insidious: Out of the Further",
+            "category": "Film",
+            "tags": [
+                "Insidious franchise",
+                "Film: Insidious: Out of the Further",
+                "2026",
+                "Supporting cast",
+                "Source: https://www.sonypictures.co.uk/index.php/movies/insidious-out-further"
+            ]
+        }
 ];

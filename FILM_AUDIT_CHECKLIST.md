@@ -561,7 +561,7 @@ Expansion added 7 questions, IDs `film_16311`–`film_16317`, for 26 total. Adde
 
 **Final coverage review in progress.** Added two questions, `film_16414`–`film_16415`, for 28 total. The retrospective confirms the Colorado town and the ski-lift scene in the 2006 film. The 2025 film’s specialist award records and fuller secondary casting remain open. The episodic adaptation stays outside the feature audit. **Sign-off pending.**
 
-Resume with Pack 977’s secondary plot and award records. Pack 975 remains in the later final sign-off pass.
+Pack 975 remains in the later final sign-off pass.
 
 ### Pack 975 — The Incredibles
 
@@ -574,6 +574,8 @@ Expansion added 10 questions, IDs `film_16301`–`film_16310`, for 32 total. Exp
 22 new questions, IDs `film_16084`–`film_16105`. All six released features through Out of the Further, including the chronological prequels. The announced crossover remains outside the released film scope.
 
 Expansion added 11 questions, IDs `film_16278`–`film_16288`, for 33 total. Added supporting cast, Chapter 3 and Last Key character connections, and song and score credits. Out of the Further is released. Later spin-offs remain outside this release-based pass. The most recent film’s complete secondary plot and full awards coverage remain open.
+
+**Final coverage review in progress.** Added three questions, `film_16416`–`film_16418`, for 36 total. Sony’s UK film page confirms Maya and Cyrus’s cast and Nick’s occupation, and records the film’s digital availability. Fuller secondary story coverage and award verification remain open. Announced projects remain outside the released film review. **Sign-off pending.**
 
 ### Pack 979 — Ip Man
 
