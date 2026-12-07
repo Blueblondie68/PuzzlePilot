@@ -33,11 +33,19 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Andy Bell | 848 | musicpic_00079 | pp_9d35afcc612b.jpg | Written audit not certified complete |
 | Andy Fairweather Low | 848 | musicpic_00080 | pp_7867d0887cd5.jpg | Written audit not certified complete |
 | Andy Fletcher | 848 | musicpic_00084 | pp_504ba7eaf6c0.jpg | Written audit not certified complete |
+| Andy Mackay | 848 | musicpic_00081 | pp_77ffcf97bd56.jpg | Written audit not certified complete |
+| Andy Rourke | 848 | musicpic_00082 | pp_e8dc1327798b.jpg | Written audit not certified complete |
+| Andy Summers | 848 | musicpic_00083 | pp_46f989332a68.jpg | Written audit not certified complete |
+| Angus and Julia Stone | 848 | musicpic_00085 | pp_6b814f85c7f5.jpg | Written audit not certified complete |
+| Anita Baker | 848 | musicpic_00086 | pp_3af196a5bb64.jpg | Written audit not certified complete |
+| Anne-Marie | 848 | musicpic_00088 | pp_e866043361dc.jpg | Written audit not certified complete |
 
 ## Held candidates
 
 - ABC (`musicpic_00047`): possible existing allocation; reconcile before connecting.
 - Addison Rae (`musicpic_00058`): portrait drawing with unreviewed external licence; seek verified photograph instead.
+
+- Ann Wilson (`musicpic_00087`): source licence confirmed; positional identification in group photograph not independently supported by source caption. Hold pending clarification.
 
 ## Validation
 
@@ -48,3 +56,5 @@ Four additional questions: scanned 1,058 ZIP pack files and nine post-ZIP change
 Eight additional questions (Alex Turner–Alison Mosshart): literal ID and filename checks against 1,058 ZIP packs, nine changed master packs and Activity credits; Commons source descriptions and licences reviewed; three stems simplified; JPEG markers, dimensions and blob SHA equality checked. Activity assets and credits: `f13f3a6fd26c54c4f39f923e23d0fe6035b6d0d5`. Full semantic audit and live display test not certified; Render approval pending.
 
 Eight additional questions (Amy Grant–Andy Fletcher): checked literal IDs and filenames against nine changed master packs and Activity credits; reviewed recorded staged attribution; validated JPEG markers, dimensions and cross-repository blob SHA equality. Eleven earlier A-artist images already had Activity credits and were not reconnected; reconcile their exact question pack locations separately. Activity assets and credits: `82a767b4567877ad7d483c05f08977f91967cfde`. Full bank semantic audit, independent source recheck and live display test not certified; Render approval pending.
+
+Six additional questions (Andy Mackay–Anne-Marie): original Wikimedia Commons licence metadata checked; three stems simplified to avoid unsupported descriptive/date detail; 1,058 ZIP packs and all nine changed master packs checked for literal IDs and filenames, ZIP picture-answer matches checked; JPEG markers, dimensions and cross-repository blob SHA equality validated. Annie Lennox existing Activity credit retained, no duplicate connection. Activity assets and credits: `e75077d7b126850d19a9a64f969283b18e398d97`. Full semantic audit and live display test not certified; Render approval pending.

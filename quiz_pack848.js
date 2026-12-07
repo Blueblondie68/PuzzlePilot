@@ -650,6 +650,156 @@ const questions = [
       "file": "pp_504ba7eaf6c0.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00081",
+    "category": "Music",
+    "topic": "Andy Mackay",
+    "question": "Which Roxy Music musician is pictured in this 2011 photograph?",
+    "answers": [
+      "Bryan Ferry",
+      "Andy Mackay",
+      "Phil Manzanera",
+      "Paul Thompson"
+    ],
+    "correctAnswer": "Andy Mackay",
+    "difficulty": "Medium",
+    "tags": [
+      "Andy Mackay",
+      "Music",
+      "Picture Identification",
+      "Artist: Andy Mackay",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_77ffcf97bd56.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00082",
+    "category": "Music",
+    "topic": "Andy Rourke",
+    "question": "Which bassist from the Smiths is pictured in this 2007 photograph?",
+    "answers": [
+      "Johnny Marr",
+      "Andy Rourke",
+      "Mike Joyce",
+      "Craig Gannon"
+    ],
+    "correctAnswer": "Andy Rourke",
+    "difficulty": "Medium",
+    "tags": [
+      "Andy Rourke",
+      "Music",
+      "Picture Identification",
+      "Artist: Andy Rourke",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e8dc1327798b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00083",
+    "category": "Music",
+    "topic": "Andy Summers",
+    "question": "Which guitarist from the Police is pictured in this photograph?",
+    "answers": [
+      "Sting",
+      "Andy Summers",
+      "Stewart Copeland",
+      "Henry Padovani"
+    ],
+    "correctAnswer": "Andy Summers",
+    "difficulty": "Medium",
+    "tags": [
+      "Andy Summers",
+      "Music",
+      "Picture Identification",
+      "Artist: Andy Summers",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_46f989332a68.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00085",
+    "category": "Music",
+    "topic": "Angus and Julia Stone",
+    "question": "Which Australian sibling duo includes the singer pictured at the 2007 Falls Festival?",
+    "answers": [
+      "The Veronicas",
+      "Angus and Julia Stone",
+      "The Waifs",
+      "The McClymonts"
+    ],
+    "correctAnswer": "Angus and Julia Stone",
+    "difficulty": "Medium",
+    "tags": [
+      "Angus and Julia Stone",
+      "Music",
+      "Picture Identification",
+      "Artist: Angus and Julia Stone",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6b814f85c7f5.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00086",
+    "category": "Music",
+    "topic": "Anita Baker",
+    "question": "Which American soul singer is pictured in this portrait?",
+    "answers": [
+      "Regina Belle",
+      "Anita Baker",
+      "Patti LaBelle",
+      "Stephanie Mills"
+    ],
+    "correctAnswer": "Anita Baker",
+    "difficulty": "Medium",
+    "tags": [
+      "Anita Baker",
+      "Music",
+      "Picture Identification",
+      "Artist: Anita Baker",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_3af196a5bb64.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00088",
+    "category": "Music",
+    "topic": "Anne-Marie",
+    "question": "Which British singer is pictured at the 2017 SWR3 New Pop Festival?",
+    "answers": [
+      "Jess Glynne",
+      "Anne-Marie",
+      "Ella Henderson",
+      "Becky Hill"
+    ],
+    "correctAnswer": "Anne-Marie",
+    "difficulty": "Medium",
+    "tags": [
+      "Anne-Marie",
+      "Music",
+      "Picture Identification",
+      "Artist: Anne-Marie",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e866043361dc.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 
