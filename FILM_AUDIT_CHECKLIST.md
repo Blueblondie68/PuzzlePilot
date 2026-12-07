@@ -400,6 +400,8 @@ Expansion added 16 questions, IDs `film_15238`–`film_15253`, for 45 total. Exp
 
 Expansion added 14 questions, IDs `film_15254`–`film_15267`, for 42 total. Extended the original animated spy film, both live-action features, and the standalone television and home-video films with additional voice and production credits and individual story beats.
 
+**Signed off.** 42 questions across the three theatrical features and six standalone home-video or television films. The animation catalogue confirms Hollyrock-a-Bye Baby’s standalone production credits, including Wang Film Productions. The two live-action films and related crossover films have separate entries. Uncorroborated incidental production details were omitted. https://www.intanibase.com/iad_entries/entry?shortID=19077
+
 ### Pack 927 — The Fly
 
 31 new questions, IDs `film_15067`–`film_15097`. All five released features, covering the original Delambre trilogy and the Cronenberg remake and its sequel. Covers each experiment, family relationships, supporting players, music and the remake’s make-up Oscar.
@@ -744,4 +746,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 921, 923, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 925 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 921, 923, 925, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 927 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
