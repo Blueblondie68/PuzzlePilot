@@ -216,5 +216,53 @@ module.exports = [
       "file": "pp_139dcf9709e2.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00064",
+    "category": "Science & Nature",
+    "topic": "Orchid mantis",
+    "question": "Which insect is pictured with petal-like legs while resting on an orchid flower?",
+    "answers": [
+      "Orchid mantis",
+      "Leaf beetle",
+      "Stick insect",
+      "Lacewing"
+    ],
+    "correctAnswer": "Orchid mantis",
+    "difficulty": "Medium",
+    "tags": [
+      "Orchid mantis",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_62534e71201f.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00065",
+    "category": "Science & Nature",
+    "topic": "Goliath beetle",
+    "question": "Which large beetle is pictured with brown wing cases and a black-and-white striped thorax?",
+    "answers": [
+      "Cockchafer",
+      "Rose chafer",
+      "Stag beetle",
+      "Goliath beetle"
+    ],
+    "correctAnswer": "Goliath beetle",
+    "difficulty": "Medium",
+    "tags": [
+      "Goliath beetle",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_f4f38d2dd2dd.jpg"
+    },
+    "dailyEligible": true
   }
 ];

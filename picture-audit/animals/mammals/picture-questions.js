@@ -240,5 +240,101 @@ module.exports = [
       "file": "pp_4bdaa62925e8.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00056",
+    "category": "Science & Nature",
+    "topic": "Red fox",
+    "question": "Which British mammal is pictured with reddish fur and a pointed muzzle?",
+    "answers": [
+      "Stoat",
+      "Pine marten",
+      "Red fox",
+      "European badger"
+    ],
+    "correctAnswer": "Red fox",
+    "difficulty": "Easy",
+    "tags": [
+      "Red fox",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a0c2d4bae313.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00057",
+    "category": "Science & Nature",
+    "topic": "European badger",
+    "question": "Which British mammal is pictured with bold black-and-white stripes on its face?",
+    "answers": [
+      "Pine marten",
+      "Red fox",
+      "European badger",
+      "Polecat"
+    ],
+    "correctAnswer": "European badger",
+    "difficulty": "Easy",
+    "tags": [
+      "European badger",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_07e63eab1610.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00058",
+    "category": "Science & Nature",
+    "topic": "European otter",
+    "question": "Which British mammal is pictured with a broad whiskered muzzle and small rounded ears?",
+    "answers": [
+      "American mink",
+      "Water vole",
+      "European beaver",
+      "European otter"
+    ],
+    "correctAnswer": "European otter",
+    "difficulty": "Medium",
+    "tags": [
+      "European otter",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_dbb9639e927e.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00067",
+    "category": "Science & Nature",
+    "topic": "Binturong",
+    "question": "Which Asian mammal is pictured with shaggy fur, rounded ears and long white whiskers?",
+    "answers": [
+      "Fennec fox",
+      "Meerkat",
+      "Binturong",
+      "Red panda"
+    ],
+    "correctAnswer": "Binturong",
+    "difficulty": "Hard",
+    "tags": [
+      "Binturong",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_372fdbeb67e9.jpg"
+    },
+    "dailyEligible": true
   }
 ];

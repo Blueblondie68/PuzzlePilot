@@ -216,5 +216,53 @@ module.exports = [
       "file": "pp_6dc91078624c.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00063",
+    "category": "Science & Nature",
+    "topic": "Long-snouted seahorse",
+    "question": "Which seahorse is pictured with an elongated tubular snout and a curled tail?",
+    "answers": [
+      "Long-snouted seahorse",
+      "Dwarf seahorse",
+      "Pygmy seahorse",
+      "Short-snouted seahorse"
+    ],
+    "correctAnswer": "Long-snouted seahorse",
+    "difficulty": "Hard",
+    "tags": [
+      "Long-snouted seahorse",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_09794a82cf17.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00066",
+    "category": "Science & Nature",
+    "topic": "Yellow tang",
+    "question": "Which reef fish is pictured with a flat oval body and bright yellow colouring?",
+    "answers": [
+      "Mandarinfish",
+      "Clownfish",
+      "Royal gramma",
+      "Yellow tang"
+    ],
+    "correctAnswer": "Yellow tang",
+    "difficulty": "Easy",
+    "tags": [
+      "Yellow tang",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6b046b45ee43.jpg"
+    },
+    "dailyEligible": true
   }
 ];

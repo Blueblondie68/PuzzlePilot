@@ -216,5 +216,29 @@ module.exports = [
       "file": "pp_068d2feb2e56.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00061",
+    "category": "Science & Nature",
+    "topic": "Tokay gecko",
+    "question": "Which gecko is pictured with rows of pale orange spots and a banded tail?",
+    "answers": [
+      "Tokay gecko",
+      "Day gecko",
+      "Leopard gecko",
+      "Crested gecko"
+    ],
+    "correctAnswer": "Tokay gecko",
+    "difficulty": "Medium",
+    "tags": [
+      "Tokay gecko",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_2338caaffb50.jpg"
+    },
+    "dailyEligible": true
   }
 ];

@@ -96,3 +96,5 @@ This pass added 38 picture questions, bringing the six staged collections to 195
 Resume with visually distinct domestic breeds, a dorsal view of the natterjack toad and a red-crowned crane with verified attribution. Seek close produce photographs for breadfruit, tamarind, jicama and samphire. Keep sesame and water caltrop open until the distinguishing features are visible.
 
 - 8 more questions for birds. [Questions and source checklist](birds/README.md)
+
+- 12 more questions for animals. [Questions and source checklist](animals/README.md)

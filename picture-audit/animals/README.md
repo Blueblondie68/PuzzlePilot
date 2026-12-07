@@ -130,3 +130,22 @@ The Basset hound now has a verified worldwide public-domain grant. The live fril
 | Japanese giant salamander | animalpic_00055 | [Asset and credits](./amphibians/attribution.md) |
 
 A live Japanese giant salamander photographed at Suma Aquarium replaces the preserved-specimen lead. An existing Basset hound question was found during the cross-bank check, so the newly cleared photograph was held.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Red fox | animalpic_00056 | [Asset and credits](mammals/attribution.md) |
+| European badger | animalpic_00057 | [Asset and credits](mammals/attribution.md) |
+| European otter | animalpic_00058 | [Asset and credits](mammals/attribution.md) |
+| Suffolk sheep | animalpic_00059 | [Asset and credits](domestic/attribution.md) |
+| Brahma chicken | animalpic_00060 | [Asset and credits](domestic/attribution.md) |
+| Tokay gecko | animalpic_00061 | [Asset and credits](reptiles/attribution.md) |
+| Smooth newt | animalpic_00062 | [Asset and credits](amphibians/attribution.md) |
+| Long-snouted seahorse | animalpic_00063 | [Asset and credits](fish/attribution.md) |
+| Orchid mantis | animalpic_00064 | [Asset and credits](insects/attribution.md) |
+| Goliath beetle | animalpic_00065 | [Asset and credits](insects/attribution.md) |
+| Yellow tang | animalpic_00066 | [Asset and credits](fish/attribution.md) |
+| Binturong | animalpic_00067 | [Asset and credits](mammals/attribution.md) |
+
+This pass broadens familiar countryside mammals and domestic breeds alongside the existing live giant salamander. The natterjack still needs a dorsal view.

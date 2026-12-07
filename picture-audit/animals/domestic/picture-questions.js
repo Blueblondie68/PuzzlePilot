@@ -216,5 +216,53 @@ module.exports = [
       "file": "pp_b8d814a36647.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00059",
+    "category": "Science & Nature",
+    "topic": "Suffolk sheep",
+    "question": "Which sheep breed is pictured with a bare black face and pale fleece?",
+    "answers": [
+      "Jacob sheep",
+      "Southdown",
+      "Suffolk sheep",
+      "Herdwick"
+    ],
+    "correctAnswer": "Suffolk sheep",
+    "difficulty": "Medium",
+    "tags": [
+      "Suffolk sheep",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_9a5c2e1859f1.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00060",
+    "category": "Science & Nature",
+    "topic": "Brahma chicken",
+    "question": "Which chicken breed is pictured with feathering down its legs and on its feet?",
+    "answers": [
+      "Sussex",
+      "Brahma chicken",
+      "Leghorn",
+      "Rhode Island Red"
+    ],
+    "correctAnswer": "Brahma chicken",
+    "difficulty": "Hard",
+    "tags": [
+      "Brahma chicken",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_fc7f8e34e5a2.jpg"
+    },
+    "dailyEligible": true
   }
 ];

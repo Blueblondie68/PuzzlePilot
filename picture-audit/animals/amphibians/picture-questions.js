@@ -216,5 +216,29 @@ module.exports = [
       "file": "pp_721b85607cc0.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00062",
+    "category": "Science & Nature",
+    "topic": "Smooth newt",
+    "question": "Which newt is pictured with rounded dark spots on its body?",
+    "answers": [
+      "Alpine newt",
+      "Marbled newt",
+      "Great crested newt",
+      "Smooth newt"
+    ],
+    "correctAnswer": "Smooth newt",
+    "difficulty": "Hard",
+    "tags": [
+      "Smooth newt",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6f86fda91277.jpg"
+    },
+    "dailyEligible": true
   }
 ];
