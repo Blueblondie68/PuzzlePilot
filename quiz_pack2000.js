@@ -1735,7 +1735,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160",
+      "Source: https://www.qobuz.com/au-en/album/icons-tom-jones-tom-jones/0060075322055"
     ],
     "dailyEligible": true
   },
@@ -1758,7 +1759,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160",
+      "Source: https://www.qobuz.com/au-en/album/icons-tom-jones-tom-jones/0060075322055"
     ],
     "dailyEligible": true
   },
@@ -1781,7 +1783,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160",
+      "Source: https://www.qobuz.com/au-en/album/icons-tom-jones-tom-jones/0060075322055"
     ],
     "dailyEligible": true
   },
@@ -1850,7 +1853,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160",
+      "Source: https://www.qobuz.com/ie-en/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
     ],
     "dailyEligible": true
   },
@@ -1873,7 +1877,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160",
+      "Source: https://www.qobuz.com/ie-en/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
     ],
     "dailyEligible": true
   },
@@ -1896,7 +1901,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160",
+      "Source: https://www.qobuz.com/ie-en/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
     ],
     "dailyEligible": true
   },
@@ -1919,7 +1925,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160",
+      "Source: https://www.qobuz.com/ie-en/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
     ],
     "dailyEligible": true
   },
@@ -1942,7 +1949,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
+      "Source: https://www.qobuz.com/co-es/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160",
+      "Source: https://www.qobuz.com/ie-en/album/tom-jones-sings-shes-a-lady-tom-jones/0060255785160"
     ],
     "dailyEligible": true
   },
@@ -1988,7 +1996,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording locations",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up",
+      "Source: https://www.allworthyrecords.com/products/tom-jones-close-up-lp-very-good-plus-vg"
     ],
     "dailyEligible": true
   },
@@ -2011,7 +2020,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/close-up-album_fvrgcc.html"
     ],
     "dailyEligible": true
   },
@@ -2034,7 +2044,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album artwork",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/close-up-album_fvrgcc.html"
     ],
     "dailyEligible": true
   },
@@ -2057,7 +2068,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/close-up-album_fvrgcc.html",
+      "Source: https://www.officialcharts.com/songs/redbone-the-witch-queen-of-new-orleans/"
     ],
     "dailyEligible": true
   },
@@ -2080,7 +2093,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/close-up-album_fvrgcc.html"
     ],
     "dailyEligible": true
   },
@@ -2103,7 +2117,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/close-up-album_fvrgcc.html"
     ],
     "dailyEligible": true
   },
@@ -2126,7 +2141,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/close-up-album_fvrgcc.html",
+      "Source: https://en.wikipedia.org/wiki/If_%28Bread_song%29"
     ],
     "dailyEligible": true
   },
@@ -2149,7 +2166,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_Close_Up",
+      "Source: https://www.officialcharts.com/albums/tom-jones-close-up/"
     ],
     "dailyEligible": true
   },
