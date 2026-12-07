@@ -236,6 +236,8 @@ Charlie’s Angels (2000 film) (2000), Charlie’s Angels: Full Throttle (2003),
 
 Deeper expansion added 29 questions, IDs `film_14518`–`film_14546`, for 71 total. Expanded all three features with Redstar’s supporting characters, the lighthouse approach, the Coal Bowl, the theatre showdown, Bosley and Saint cast credits, filming, both later scores, and Satellite, Taurus and music award recognition. The six-episode Animated Adventures web series is recorded as related episodic material outside the feature scope.
 
+**Signed off.** 71 questions across the 2000, 2003 and 2019 features. The film tags use straight and curly apostrophes, which were treated as equivalent in the coverage tally. All three films cover their central schemes and supporting roles, with production locations, music and awards across the pack. The earlier television and web series remain episodic.
+
 ### Pack 885 — Clash of the Titans
 
 Clash of the Titans (1981 film) (1981), Clash of the Titans (2010 film) (2010), Wrath of the Titans (2012). 41 questions, IDs `film_13817`–`film_13857`. Covers the original, remake and released sequel. Includes the differences between both Perseus origin stories, Calibos and the Kraken, the theatrical ending of the remake, the Tartarus rescue and Kronos, casts, the original’s stop-motion work and the three scores. Franchise title and character checks found no same-fact candidates.
@@ -704,4 +706,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 883 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 885 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
