@@ -1,0 +1,148 @@
+'use strict';
+
+module.exports = [
+  {
+    "id": "nutpic_00001",
+    "category": "Food & Drink",
+    "topic": "Walnut",
+    "question": "Which nut is pictured with a grooved shell and a deeply folded kernel?",
+    "answers": [
+      "Walnut",
+      "Hazelnut",
+      "Brazil nut",
+      "Pistachio"
+    ],
+    "correctAnswer": "Walnut",
+    "difficulty": "Easy",
+    "tags": [
+      "Walnut",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_0786bfa46313.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00002",
+    "category": "Food & Drink",
+    "topic": "Cashew",
+    "question": "Which nut is pictured with a curved, kidney-shaped kernel?",
+    "answers": [
+      "Cashew",
+      "Almond",
+      "Brazil nut",
+      "Hazelnut"
+    ],
+    "correctAnswer": "Cashew",
+    "difficulty": "Easy",
+    "tags": [
+      "Cashew",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_49c7b0e6caf7.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00003",
+    "category": "Food & Drink",
+    "topic": "Hazelnut",
+    "question": "Which nut is pictured with a rounded brown shell and a small, rounded kernel?",
+    "answers": [
+      "Almond",
+      "Brazil nut",
+      "Hazelnut",
+      "Pecan"
+    ],
+    "correctAnswer": "Hazelnut",
+    "difficulty": "Medium",
+    "tags": [
+      "Hazelnut",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_2e01b55541ee.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00004",
+    "category": "Food & Drink",
+    "topic": "Almond",
+    "question": "Which nut is pictured with an elongated, pointed shell covered in small pits?",
+    "answers": [
+      "Pistachio",
+      "Almond",
+      "Chestnut",
+      "Hazelnut"
+    ],
+    "correctAnswer": "Almond",
+    "difficulty": "Medium",
+    "tags": [
+      "Almond",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8e0d30c767aa.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00005",
+    "category": "Food & Drink",
+    "topic": "Brazil nut",
+    "question": "Which nut is pictured with a wedge-shaped kernel and patches of brown skin?",
+    "answers": [
+      "Brazil nut",
+      "Macadamia",
+      "Hazelnut",
+      "Cashew"
+    ],
+    "correctAnswer": "Brazil nut",
+    "difficulty": "Medium",
+    "tags": [
+      "Brazil nut",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_973290a1412e.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00006",
+    "category": "Food & Drink",
+    "topic": "Pistachio",
+    "question": "Which nut is pictured in naturally split beige shells?",
+    "answers": [
+      "Hazelnut",
+      "Almond",
+      "Pistachio",
+      "Pecan"
+    ],
+    "correctAnswer": "Pistachio",
+    "difficulty": "Easy",
+    "tags": [
+      "Pistachio",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_669bfebdd136.jpg"
+    },
+    "dailyEligible": true
+  }
+];
