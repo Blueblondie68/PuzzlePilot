@@ -923,3 +923,36 @@ The [BAFTA win](https://www.bafta.org/awards/television/?award-year=2018), [BAFT
 | 28 Dec | [Series 34, Episode 17](https://en.wikipedia.org/wiki/Casualty_series_34) [Source 2](https://thetvdb.com/series/casualty/seasons/official/34) [Source 3](https://www.tvguide.com/tvshows/casualty/episodes-season-34/1000085493/) | 2 · 66629, 66630 | career, death | Mason’s cause of death and patient outcomes |
 
 ID 66631 covers the [BAFTA nomination](https://www.bafta.org/awards/television/?award-year=2019). The [RTS listing](https://rts.org.uk/article/winners-rts-programme-awards-2019-announced) still needs full category and result corroboration.
+
+## 2020 · Pack 1206
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 4 Jan | [Series 34, Episode 18](https://en.wikipedia.org/wiki/Casualty_series_34) | 4 · 66632, 66633, 66634, 66635 | storyline, family, career | Mason's cause of death and Violette's supporting cast |
+| 11 Jan | [Series 34, Episode 19](https://en.wikipedia.org/wiki/Casualty_series_34) | 2 · 66636, 66637 | storyline, family | Jacob's patient and attacker credits |
+| 18 Jan | [Series 34, Episode 20](https://en.wikipedia.org/wiki/Casualty_series_34) | 2 · 66638, 66639 | patient cases, guest characters | Check Luka's first scan findings, diagnosis timing and guest credits |
+| 25 Jan | [Series 34, Episode 21](https://en.wikipedia.org/wiki/Casualty_series_34) | 3 · 66640, 66641, 66642 | guest cases, relationships, storyline | Liam and Jack's screen credits and treatment |
+| 1 Feb | [Series 34, Episode 22](https://en.wikipedia.org/wiki/Casualty_series_34) [Source 2](https://www.digitalspy.com/soaps/casualty/a30727719/casualty-spoilers-duffy-death-exit-new-territory/) | 5 · 66643, 66644, 66645, 66646, 66647 | patient cases, death, storyline | Snow filming and ancillary patient outcomes |
+| 8 Feb | [Series 34, Episode 23](https://en.wikipedia.org/wiki/Casualty_series_34) | 3 · 66648, 66649, 66650 | storyline | Funeral location and safeguarding patient credits |
+| 15 Feb | [Series 34, Episode 24](https://en.wikipedia.org/wiki/Casualty_series_34) | 2 · 66651, 66652 | patient cases, setting | Harmony's treatment and station filming |
+| 22 Feb | [Series 34, Episode 25](https://en.wikipedia.org/wiki/Casualty_series_34) [Source 2](https://www.rottentomatoes.com/tv/casualty/s34/e25/cast-and-crew) | 4 · 66653, 66654, 66655, 66656 | death, guest cast, recurring cast, production | Rehab location and patient credits |
+| 29 Feb | [Series 34, Episode 26](https://en.wikipedia.org/wiki/Casualty_series_34) | 2 · 66657, 66658 | patient outcomes, patient cases | Verify clinical follow-up and Marty's guest roles |
+| 7 Mar | [Series 34, Episode 27](https://en.wikipedia.org/wiki/Casualty_series_34) | 3 · 66659, 66660, 66661 | departure, guest characters, family | Megan's credit and Lavender's family storyline |
+| 14 Mar | [Series 34, Episode 28](https://en.wikipedia.org/wiki/Casualty_series_34) [Source 2](https://en.wikipedia.org/wiki/List_of_Casualty_characters) | 4 · 66662, 66663, 66664, 66665 | arrival, crossover, cast, relationships | Fletch's credit and Rash's named patient |
+| 28 Mar | [Series 34, Episode 29](https://en.wikipedia.org/wiki/Casualty_series_34) | 2 · 66666, 66667 | storyline, career | Luka's guest case and Charlie's missed DNAR |
+| 4 Apr | [Series 34, Episode 30](https://en.wikipedia.org/wiki/Casualty_series_34) | 1 · 66668 | storyline | Danny's credit and the follow-up storyline |
+| 18 Apr | [Series 34, Episode 31](https://en.wikipedia.org/wiki/Casualty_series_34) | 5 · 66669, 66670, 66671, 66672, 66673 | patient cases, storyline, departure, rescues, family | Train filming, Hannah's treatment and guest cast |
+| 25 Apr | [Series 34, Episode 32](https://en.wikipedia.org/wiki/Casualty_series_34) | 2 · 66674, 66675 | patient cases, family | Charlie's treatment and Fenisha's additional case |
+| 2 May | [Series 34, Episode 33](https://en.wikipedia.org/wiki/Casualty_series_34) [Source 2](https://www.informingbritain.com/serials/casualty-s34e33) | 4 · 66676, 66677, 66678, 66679 | guest characters, storyline, guest cast, guest cases | Bluebell's family and therapist credits; compare recap with delayed episode |
+| 23 May | [Series 34, Episode 34](https://en.wikipedia.org/wiki/Casualty_series_34) | 3 · 66680, 66681, 66682 | major incidents, guest characters, patient cases | Wrestling location and Malc's further treatment |
+| 30 May | [Series 34, Episode 35](https://en.wikipedia.org/wiki/Casualty_series_34) | 4 · 66683, 66684, 66685, 66686 | patient cases, storyline, guest characters, return | Hostage ward scenes and Mick's son’s treatment |
+| 11 Jul | [Series 34, Episode 36](https://en.wikipedia.org/wiki/Casualty_series_34) [Source 2](https://downloads.bbc.co.uk/writersroom/scripts/casualty-s34-ep36.pdf) [Source 3](https://john-maidens-director.co.uk/how-casualty-took-the-lead-on-representation/) [Source 4](https://john-maidens-director.co.uk/casualty-star-gabriella-leon-this-episode-brings-jades-invisible-disability-into-the-visible/) | 7 · 66687, 66688, 66689, 66690, 66691, 66692, 66693 | family, guest cast, production, guest cases | Compare shooting script against broadcast and verify supporting credits |
+| 18 Jul | [Series 34, Episode 37](https://en.wikipedia.org/wiki/Casualty_series_34) | 3 · 66694, 66695, 66696 | relationships, career, guest characters | Confirm Evgeny's and Sergei's credits and roadside delivery outcome |
+| 25 Jul | [Series 34, Episode 38](https://en.wikipedia.org/wiki/Casualty_series_34) | 2 · 66697, 66698 | major incidents, storyline | Find convention filming site and named casualties |
+| 1 Aug | [Series 34, Episode 39](https://en.wikipedia.org/wiki/Casualty_series_34) | 3 · 66699, 66700, 66701 | patient cases, storyline, patient outcomes | Identify Jacob's patient and verify Lev's guest credits |
+| 8 Aug | [Series 34, Episode 40](https://en.wikipedia.org/wiki/Casualty_series_34) | 2 · 66702, 66703 | relationships, family | Verify Xander's diagnosis and screen credit |
+| 15 Aug | [Series 34, Episode 41](https://en.wikipedia.org/wiki/Casualty_series_34) | 3 · 66704, 66705, 66706 | rescues, relationships, storyline | Cave filming and Jan's treatment |
+| 22 Aug | [Series 34, Episode 42](https://en.wikipedia.org/wiki/Casualty_series_34) | 2 · 66707, 66708 | storyline, patient outcomes | Identify head-injury patient and clinical details |
+| 26 Sep | [Code Orange](https://en.wikipedia.org/wiki/Casualty_series_34) [Source 2](https://www.holby.tv/s34-e33/) | 4 · 66709, 66710, 66711, 66712 | family, production | Confirm intended slot, full guest cast and episode-level broadcast edits |
+
+The September airing of Code Orange followed the August broadcasts. Its events precede the 2 May episode. IDs 66713–66714 cover the [BAFTA nomination](https://www.bafta.org/awards/television/?award-year=2020) and [RTS win](https://rts.org.uk/article/winners-rts-programme-awards-2020-announced). Check further awards and independent episode sources in the second pass.
