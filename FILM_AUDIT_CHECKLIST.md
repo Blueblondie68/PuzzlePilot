@@ -392,6 +392,8 @@ Expansion added 13 questions, IDs `film_15225`–`film_15237`, for 44 total. Ext
 
 Expansion added 16 questions, IDs `film_15238`–`film_15253`, for 45 total. Expanded both features with the Tank Gang, Dory’s marine neighbours, supporting voices, score and an Oscar writing nomination. Added credits and connections for the companion shorts.
 
+**Signed off.** 45 questions across both features, two companion shorts and the ambient Reef Cam. Pixar confirms the sequel’s Marine Life Institute setting and its distinct supporting characters. Piper has a separate story and remains separately allocated. The Finding Nemo Oscar win stays with this pack. https://www.pixar.com/finding-dory
+
 ### Pack 925 — The Flintstones
 
 28 new questions, IDs `film_15039`–`film_15066`. The three theatrical features, the WWE home-video feature and the Jetsons, Pebbles and Bamm-Bamm, Christmas Carol and On the Rocks television films. Shorter television specials and the episodic series remain separate.
@@ -742,4 +744,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 921, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 923 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 921, 923, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 925 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
