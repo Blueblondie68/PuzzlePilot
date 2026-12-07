@@ -705,5 +705,49 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Mr._Incredible_and_Pals"
         ]
-    }
+    },
+        {
+            "id": "film_16480",
+            "question": "Who directed Pixar’s short Auntie Edna?",
+            "answers": [
+                "Ted Mathot",
+                "Mark Andrews",
+                "Brad Bird",
+                "Ronnie del Carmen"
+            ],
+            "correctAnswer": "Ted Mathot",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Auntie Edna",
+            "category": "Film",
+            "tags": [
+                "The Incredibles franchise",
+                "Film: Auntie Edna",
+                "2018",
+                "Directors",
+                "Source: https://www.pixar.com/aunty-edna"
+            ]
+        },
+        {
+            "id": "film_16481",
+            "question": "Which craft earned Dean Kelly an Annie Award for Incredibles 2?",
+            "answers": [
+                "Production design",
+                "Storyboarding",
+                "Editing",
+                "Character animation"
+            ],
+            "correctAnswer": "Storyboarding",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Incredibles 2",
+            "category": "Film",
+            "tags": [
+                "The Incredibles franchise",
+                "Film: Incredibles 2",
+                "2018",
+                "Animation awards",
+                "Source: https://pixarpost.com/2019/02/incredibles-2-wins-at-46th-annual-annie.html"
+            ]
+        }
 ];

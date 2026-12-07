@@ -617,6 +617,8 @@ Pack 975 remains in the later final sign-off pass.
 
 Expansion added 10 questions, IDs `film_16301`–`film_16310`, for 32 total. Expanded both features and three home-video shorts with additional story beats, voice roles and Oscar coverage. Disney’s Incredibles 3 listing was checked. The film remained forthcoming.
 
+**Signed off.** 34 questions across the two released features and three related shorts. Added film_16480–film_16481. Pixar’s shorts archive confirms the Auntie Edna directing credit. Published Annie results establish the sequel’s storyboarding win alongside the existing Academy coverage. The announced third feature remains outside the released-film review.
+
 ### Pack 977 — Insidious
 
 22 new questions, IDs `film_16084`–`film_16105`. All six released features through Out of the Further, including the chronological prequels. The announced crossover remains outside the released film scope.
@@ -697,4 +699,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 877 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 877 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
