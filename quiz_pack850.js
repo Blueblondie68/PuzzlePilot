@@ -9729,6 +9729,742 @@ const questions = [
       "Source: https://www.davidbowie.com/blog/2018/3/19/one-off-lazarus-experience-tickets-on-sale-tomorrow"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23382",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who directed the early short film The Image, in which Bowie appeared?",
+    "answers": [
+      "Michael Armstrong",
+      "Julien Temple",
+      "Nicolas Roeg",
+      "Alan Yentob"
+    ],
+    "correctAnswer": "Michael Armstrong",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.qagoma.qld.gov.au/stories/david-bowie-on-screen/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23383",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which actor played the artist haunted by Bowie's character in The Image?",
+    "answers": [
+      "John Hurt",
+      "Michael Byrne",
+      "David Hemmings",
+      "Edward Fox"
+    ],
+    "correctAnswer": "Michael Byrne",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.davidbowie.com/2001/2001/10/03/mojo-remembers-the-image"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23384",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Near which London district was Bowie's first short film The Image shot in 1967?",
+    "answers": [
+      "Soho",
+      "Brixton",
+      "Paddington",
+      "Greenwich"
+    ],
+    "correctAnswer": "Paddington",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Filming locations",
+      "Source: https://www.davidbowie.com/2001/2001/10/03/mojo-remembers-the-image"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23385",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the name of the alien Bowie portrayed in The Man Who Fell to Earth?",
+    "answers": [
+      "John Blaylock",
+      "Phillip Jeffries",
+      "Jack Celliers",
+      "Thomas Jerome Newton"
+    ],
+    "correctAnswer": "Thomas Jerome Newton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.bfi.org.uk/lists/david-bowie-five-essential-films"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23386",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which filmmaker directed Bowie's first major starring film role, The Man Who Fell to Earth?",
+    "answers": [
+      "Nicolas Roeg",
+      "Tony Scott",
+      "David Lynch",
+      "Ken Russell"
+    ],
+    "correctAnswer": "Nicolas Roeg",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.bfi.org.uk/lists/david-bowie-five-essential-films"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23387",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who directed Bowie in the 1978 film Just a Gigolo?",
+    "answers": [
+      "Richard Shepard",
+      "David Hemmings",
+      "Michael Armstrong",
+      "Mel Damski"
+    ],
+    "correctAnswer": "David Hemmings",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.qagoma.qld.gov.au/stories/david-bowie-on-screen/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23388",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which playwright wrote the stage version of The Elephant Man in which Bowie starred?",
+    "answers": [
+      "Peter Shaffer",
+      "Alan Bennett",
+      "Bernard Pomerance",
+      "David Hare"
+    ],
+    "correctAnswer": "Bernard Pomerance",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.davidbowie.com/blog/2020/7/29/bowies-elephant-man-debut-40-years-ago-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23389",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who directed Bowie's 1980 stage production of The Elephant Man?",
+    "answers": [
+      "Peter Hall",
+      "Trevor Nunn",
+      "Michael Grandage",
+      "Jack Hofsiss"
+    ],
+    "correctAnswer": "Jack Hofsiss",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.davidbowie.com/blog/2020/7/29/bowies-elephant-man-debut-40-years-ago-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23390",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which American city did Bowie first appear on stage as the Elephant Man in July 1980?",
+    "answers": [
+      "Denver",
+      "Chicago",
+      "New York",
+      "Boston"
+    ],
+    "correctAnswer": "Denver",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.davidbowie.com/2005/2005/07/28/bowie-as-the-elephant-man-25th-anniversary"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23391",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Broadway theatre hosted Bowie's run in The Elephant Man?",
+    "answers": [
+      "Belasco Theatre",
+      "Booth Theatre",
+      "Music Box Theatre",
+      "Shubert Theatre"
+    ],
+    "correctAnswer": "Booth Theatre",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.ibdb.com/broadway-production/the-elephant-man-3938"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23392",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1981 German film featured a cameo by Bowie as himself?",
+    "answers": [
+      "Das Boot",
+      "The Tin Drum",
+      "Christiane F.",
+      "Berlin Alexanderplatz"
+    ],
+    "correctAnswer": "Christiane F.",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23393",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which animated adaptation of a Raymond Briggs book features Bowie in a live-action introduction filmed for an alternative version?",
+    "answers": [
+      "When the Wind Blows",
+      "Father Christmas",
+      "The Bear",
+      "The Snowman"
+    ],
+    "correctAnswer": "The Snowman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.bfi.org.uk/lists/david-bowie-five-essential-films"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23394",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the name of Bowie's character in the 1983 vampire film The Hunger?",
+    "answers": [
+      "John Blaylock",
+      "Thomas Jerome Newton",
+      "Colin Morris",
+      "William Rice"
+    ],
+    "correctAnswer": "John Blaylock",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.fandango.com/people/david-bowie-76137/film-credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23395",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which director cast Bowie as Major Jack Celliers in Merry Christmas Mr Lawrence?",
+    "answers": [
+      "Akira Kurosawa",
+      "Nagisa Ōshima",
+      "Shohei Imamura",
+      "Kinji Fukasaku"
+    ],
+    "correctAnswer": "Nagisa Ōshima",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.qagoma.qld.gov.au/stories/david-bowie-on-screen/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23396",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who composed the score for Merry Christmas Mr Lawrence, starring Bowie?",
+    "answers": [
+      "Joe Hisaishi",
+      "Toru Takemitsu",
+      "Ryuichi Sakamoto",
+      "Trevor Jones"
+    ],
+    "correctAnswer": "Ryuichi Sakamoto",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film music",
+      "Source: https://www.bfi.org.uk/lists/david-bowie-five-essential-films"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23397",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1983 pirate comedy featured Bowie in an uncredited cameo as the Shark?",
+    "answers": [
+      "The Pirate Movie",
+      "Pirates",
+      "The Island",
+      "Yellowbeard"
+    ],
+    "correctAnswer": "Yellowbeard",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23398",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which two roles did Bowie play in his 1984 short film Jazzin' for Blue Jean?",
+    "answers": [
+      "Screamin' Lord Byron and Vic",
+      "Ziggy Stardust and Aladdin Sane",
+      "Jareth and Colin Morris",
+      "Monte and Bernie"
+    ],
+    "correctAnswer": "Screamin' Lord Byron and Vic",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23399",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was Bowie's character's name in the 1985 film Into the Night?",
+    "answers": [
+      "John Blaylock",
+      "Colin Morris",
+      "Jack Sikora",
+      "Cyrus Ogilvie"
+    ],
+    "correctAnswer": "Colin Morris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23400",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which character did Bowie portray in Julien Temple's Absolute Beginners?",
+    "answers": [
+      "Monte",
+      "Jack Celliers",
+      "Vendice Partners",
+      "Phillip Jeffries"
+    ],
+    "correctAnswer": "Vendice Partners",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.bfi.org.uk/lists/david-bowie-five-essential-films"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23401",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which biblical figure did Bowie portray in The Last Temptation of Christ?",
+    "answers": [
+      "Judas Iscariot",
+      "John the Baptist",
+      "Herod Antipas",
+      "Pontius Pilate"
+    ],
+    "correctAnswer": "Pontius Pilate",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.bfi.org.uk/lists/david-bowie-five-essential-films"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23402",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which American sitcom did Bowie appear as Sir Roland Moorecock in 1991?",
+    "answers": [
+      "Dream On",
+      "Frasier",
+      "Murphy Brown",
+      "Cheers"
+    ],
+    "correctAnswer": "Dream On",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23403",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was Bowie's character's name in The Linguini Incident?",
+    "answers": [
+      "Bernie",
+      "Monte",
+      "Colin Morris",
+      "William Rice"
+    ],
+    "correctAnswer": "Monte",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.fandango.com/people/david-bowie-76137/film-credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23404",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which FBI agent did Bowie play in Twin Peaks: Fire Walk with Me?",
+    "answers": [
+      "Dale Cooper",
+      "Albert Rosenfield",
+      "Phillip Jeffries",
+      "Gordon Cole"
+    ],
+    "correctAnswer": "Phillip Jeffries",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.bfi.org.uk/lists/david-bowie-five-essential-films"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23405",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which artist did Bowie portray in Julian Schnabel's Basquiat?",
+    "answers": [
+      "Keith Haring",
+      "Roy Lichtenstein",
+      "Robert Rauschenberg",
+      "Andy Warhol"
+    ],
+    "correctAnswer": "Andy Warhol",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.bfi.org.uk/lists/david-bowie-five-essential-films"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23406",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Under which title was Bowie's 1998 western Il Mio West released in the United States?",
+    "answers": [
+      "Gunslinger's Revenge",
+      "The Last Outlaw",
+      "The Quick and the Dead",
+      "The Gunfighter"
+    ],
+    "correctAnswer": "Gunslinger's Revenge",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23407",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was Bowie's character's name in the 1999 film Everybody Loves Sunshine?",
+    "answers": [
+      "Monte",
+      "Bernie",
+      "Jack Sikora",
+      "Cyrus Ogilvie"
+    ],
+    "correctAnswer": "Bernie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23408",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which horror anthology television series did Bowie host during its second season?",
+    "answers": [
+      "Tales from the Crypt",
+      "The Outer Limits",
+      "The Hunger",
+      "Masters of Horror"
+    ],
+    "correctAnswer": "The Hunger",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23409",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which character did Bowie voice in the SpongeBob SquarePants special Atlantis SquarePantis?",
+    "answers": [
+      "King Neptune",
+      "Flying Dutchman",
+      "Man Ray",
+      "Lord Royal Highness"
+    ],
+    "correctAnswer": "Lord Royal Highness",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.davidbowie.com/2007/2007/11/16/db-spongebob-episode-attracts-record-9-million"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23410",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which inventor did Bowie portray in Christopher Nolan's The Prestige?",
+    "answers": [
+      "Nikola Tesla",
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Guglielmo Marconi"
+    ],
+    "correctAnswer": "Nikola Tesla",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.bfi.org.uk/lists/david-bowie-five-essential-films"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23411",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which character did Bowie voice in the English-language version of Arthur and the Minimoys?",
+    "answers": [
+      "King Sifrat",
+      "Emperor Maltazard",
+      "Betameche",
+      "Miro"
+    ],
+    "correctAnswer": "Emperor Maltazard",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Animation",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23412",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was Bowie's character's name in the 2008 film August?",
+    "answers": [
+      "William Rice",
+      "John Blaylock",
+      "Cyrus Ogilvie",
+      "Jack Sikora"
+    ],
+    "correctAnswer": "Cyrus Ogilvie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23413",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 2009 film featured Bowie in a cameo as himself?",
+    "answers": [
+      "The Boat That Rocked",
+      "Nowhere Boy",
+      "Taking Woodstock",
+      "Bandslam"
+    ],
+    "correctAnswer": "Bandslam",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Film",
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+    ],
+    "dailyEligible": true
   }
 ];
 
