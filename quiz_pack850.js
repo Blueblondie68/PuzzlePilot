@@ -1768,7 +1768,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Artwork",
-      "Source: https://www.davidbowie.com/blog?offset=1658761376743"
+      "Source: https://www.davidbowie.com/blog?offset=1656726134960"
     ],
     "dailyEligible": true
   },
@@ -1791,7 +1791,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Band personnel",
-      "Source: https://www.davidbowie.com/blog?offset=1658761376743"
+      "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
     ],
     "dailyEligible": true
   },
@@ -1814,7 +1814,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://www.davidbowie.com/blog?offset=1658761376743"
+      "Source: https://www.davidbowie.com/blog?offset=1656726134960"
     ],
     "dailyEligible": true
   },
@@ -1860,7 +1860,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.davidbowie.com/2002/2002/04/28/starman-released-30-years-ago-today"
+      "Source: https://www.davidbowie.com/2015/2015/08/13/five-years-box-album-4-ziggy-stardust-3"
     ],
     "dailyEligible": true
   },
@@ -1883,7 +1883,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Touring",
-      "Source: https://www.davidbowie.com/2002/2002/02/10/first-ziggy-tour-kicks-off-thirty-years-ago-today"
+      "Source: https://www.davidbowie.com/2015/2015/02/13/ziggy-at-imperial-college-this-day-in-1972"
     ],
     "dailyEligible": true
   },
@@ -1906,7 +1906,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Touring",
-      "Source: https://www.davidbowie.com/blog/2022/1/29/ziggys-first-show-is-fifty-today"
+      "Source: https://www.davidbowie.com/2014/2014/01/29/aylesbury-friars-exhibition-launches-in-march"
     ],
     "dailyEligible": true
   },
@@ -2205,7 +2205,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.davidbowie.com/blog/2023/1/9/aladdin-sane-50th-anniversary-picture-disc-and-half-speed-mastered-lps"
+      "Source: https://www.officialcharts.com/songs/david-bowie-drive-in-saturday/"
     ],
     "dailyEligible": true
   },
@@ -2504,7 +2504,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Guest musicians",
-      "Source: https://www.davidbowie.com/blog/2022/8/25/moonage-daydream-album-press-release"
+      "Source: https://www.davidbowie.com/blog/2023/1/11/farewell-to-jeff-beck"
     ],
     "dailyEligible": true
   },
@@ -2527,7 +2527,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Regional editions",
-      "Source: https://www.davidbowie.com/2015/2015/12/07/john-im-only-dancing-again-released-36-years-ago"
+      "Source: https://www.davidbowie.com/2016/2016/05/20/changesonebowie-random-vinyl-out-now"
     ],
     "dailyEligible": true
   },
