@@ -8420,6 +8420,420 @@ const questions = [
       "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23868",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the peak position of 13 Smash Hits on the UK Albums Chart?",
+    "answers": [
+      "Number 10",
+      "Number 17",
+      "Number 5",
+      "Number 2"
+    ],
+    "correctAnswer": "Number 5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-13-smash-hits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23869",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "How many weeks did 13 Smash Hits spend in the UK albums top ten?",
+    "answers": [
+      "4",
+      "29",
+      "49",
+      "14"
+    ],
+    "correctAnswer": "14",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-13-smash-hits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23870",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote the sleeve notes for the original UK edition of Tom Jones's 13 Smash Hits?",
+    "answers": [
+      "Gordon Mills",
+      "Peter Sullivan",
+      "Les Reed",
+      "Johnny Harris"
+    ],
+    "correctAnswer": "Gordon Mills",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album credits",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23871",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which two musical directors are credited on Tom Jones's 13 Smash Hits?",
+    "answers": [
+      "Peter Sullivan and Johnny Bristol",
+      "Charles Blackwell and Johnny Harris",
+      "Les Reed and Mike Vickers",
+      "Johnnie Spence and Kenny Woodman"
+    ],
+    "correctAnswer": "Charles Blackwell and Johnny Harris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23872",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song opens the original UK LP 13 Smash Hits by Tom Jones?",
+    "answers": [
+      "Keep On Running",
+      "Yesterday",
+      "Don't Fight It",
+      "Get Ready"
+    ],
+    "correctAnswer": "Don't Fight It",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23873",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song on 13 Smash Hits was written by Robert Stutz and Edith Lindeman?",
+    "answers": [
+      "I Wake Up Crying",
+      "Get Ready",
+      "Keep On Running",
+      "I Know"
+    ],
+    "correctAnswer": "I Know",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23874",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which album features Tom Jones's versions of I Was Made to Love Her and Get Ready?",
+    "answers": [
+      "13 Smash Hits",
+      "Tom",
+      "Help Yourself",
+      "Delilah"
+    ],
+    "correctAnswer": "13 Smash Hits",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23875",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track closes the original UK edition of This Is Tom Jones?",
+    "answers": [
+      "Hey Jude",
+      "Let It Be Me",
+      "Only Once",
+      "Dance of Love"
+    ],
+    "correctAnswer": "Let It Be Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23876",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Charlie Rich composition appears on This Is Tom Jones?",
+    "answers": [
+      "Behind Closed Doors",
+      "The Most Beautiful Girl",
+      "Dance of Love",
+      "Mohair Sam"
+    ],
+    "correctAnswer": "Dance of Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23877",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who co-wrote That Wonderful Sound with Les Reed for Tom Jones's 1969 album?",
+    "answers": [
+      "Gordon Mills",
+      "Don Black",
+      "Barry Mason",
+      "Geoff Stephens"
+    ],
+    "correctAnswer": "Geoff Stephens",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23878",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Tony Macaulay and John Macleod composition appeared on This Is Tom Jones?",
+    "answers": [
+      "That's All Any Man Can Say",
+      "That Wonderful Sound",
+      "Only Once",
+      "Dance of Love"
+    ],
+    "correctAnswer": "That's All Any Man Can Say",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23879",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a song on This Is Tom Jones: Little Green ___.",
+    "answers": [
+      "Hills",
+      "Apples",
+      "Leaves",
+      "Pears"
+    ],
+    "correctAnswer": "Apples",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23880",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a song on This Is Tom Jones: That's All Any Man Can ___.",
+    "answers": [
+      "See",
+      "Give",
+      "Say",
+      "Do"
+    ],
+    "correctAnswer": "Say",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23881",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which label released This Is Tom Jones in the United States in 1969?",
+    "answers": [
+      "Epic",
+      "Mercury",
+      "Capitol",
+      "Parrot"
+    ],
+    "correctAnswer": "Parrot",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/this-is-tom-jones-album_ffrnng.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23882",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Tom Jones album from 1970 opens with I Can't Turn You Loose?",
+    "answers": [
+      "Tom",
+      "I Who Have Nothing",
+      "Close Up",
+      "Tom Jones Sings She's a Lady"
+    ],
+    "correctAnswer": "Tom",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23883",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which album by Tom Jones contains his versions of Polk Salad Annie and Venus?",
+    "answers": [
+      "13 Smash Hits",
+      "Tom",
+      "Delilah",
+      "Help Yourself"
+    ],
+    "correctAnswer": "Tom",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23884",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Bee Gees composition closes the original 1970 album Tom?",
+    "answers": [
+      "To Love Somebody",
+      "Massachusetts",
+      "Let There Be Love",
+      "Words"
+    ],
+    "correctAnswer": "Let There Be Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23885",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who arranged Without Love on Tom Jones's 1970 album Tom?",
+    "answers": [
+      "Johnny Harris",
+      "Mike Vickers",
+      "Les Reed",
+      "Charles Blackwell"
+    ],
+    "correctAnswer": "Charles Blackwell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
   }
 ];
 
