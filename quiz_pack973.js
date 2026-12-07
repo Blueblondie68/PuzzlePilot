@@ -573,5 +573,49 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/I_Know_What_You_Did_Last_Summer_(2025_film)"
         ]
-    }
+    },
+        {
+            "id": "film_16414",
+            "question": "What is the name of the Colorado town where the friends stage their Fisherman prank in I’ll Always Know What You Did Last Summer?",
+            "answers": [
+                "Crystal Lake",
+                "Southport",
+                "Woodsboro",
+                "Broken Ridge"
+            ],
+            "correctAnswer": "Broken Ridge",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "I’ll Always Know What You Did Last Summer",
+            "category": "Film",
+            "tags": [
+                "I Know What You Did Last Summer franchise",
+                "Film: I’ll Always Know What You Did Last Summer",
+                "2006",
+                "Storyline",
+                "Source: https://www.yahoo.com/entertainment/article/i-know-what-you-did-last-summer-movies-recap-082100839.html"
+            ]
+        },
+        {
+            "id": "film_16415",
+            "question": "Where is Amber attacked while suspended above the ground in I’ll Always Know What You Did Last Summer?",
+            "answers": [
+                "On a Ferris wheel",
+                "On a ski lift",
+                "On a suspension bridge",
+                "On a rooftop scaffold"
+            ],
+            "correctAnswer": "On a ski lift",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "I’ll Always Know What You Did Last Summer",
+            "category": "Film",
+            "tags": [
+                "I Know What You Did Last Summer franchise",
+                "Film: I’ll Always Know What You Did Last Summer",
+                "2006",
+                "Storyline",
+                "Source: https://www.yahoo.com/entertainment/article/i-know-what-you-did-last-summer-movies-recap-082100839.html"
+            ]
+        }
 ];

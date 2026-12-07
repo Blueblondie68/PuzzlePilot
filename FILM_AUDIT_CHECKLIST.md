@@ -559,6 +559,10 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 
 Expansion added 7 questions, IDs `film_16311`–`film_16317`, for 26 total. Added supporting parts and music across the released features. Remaining work includes the 2006 film’s fuller secondary narrative, the 2025 film’s specialist award records and separately assessing television coverage.
 
+**Final coverage review in progress.** Added two questions, `film_16414`–`film_16415`, for 28 total. The retrospective confirms the Colorado town and the ski-lift scene in the 2006 film. The 2025 film’s specialist award records and fuller secondary casting remain open. The episodic adaptation stays outside the feature audit. **Sign-off pending.**
+
+Resume with Pack 977’s secondary plot and award records. Pack 975 remains in the later final sign-off pass.
+
 ### Pack 975 — The Incredibles
 
 22 new questions, IDs `film_16062`–`film_16083`. Both released Pixar features and the three home-video shorts Jack-Jack Attack, Mr. Incredible and Pals and Auntie Edna. A future sequel and unrelated accompanying Pixar shorts remain separate.
