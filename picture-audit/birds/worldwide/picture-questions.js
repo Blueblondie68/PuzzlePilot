@@ -144,5 +144,29 @@ module.exports = [
       "file": "pp_285a91d8c516.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00032",
+    "category": "Science & Nature",
+    "topic": "Toco toucan",
+    "question": "Which bird is pictured with a huge orange bill tipped with black?",
+    "answers": [
+      "Rhinoceros hornbill",
+      "Great hornbill",
+      "Keel-billed toucan",
+      "Toco toucan"
+    ],
+    "correctAnswer": "Toco toucan",
+    "difficulty": "Medium",
+    "tags": [
+      "Toco toucan",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_de4879da701a.jpg"
+    },
+    "dailyEligible": true
   }
 ];

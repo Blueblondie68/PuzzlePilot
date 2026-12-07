@@ -408,5 +408,77 @@ module.exports = [
       "file": "pp_31a86f0f5b65.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00029",
+    "category": "Science & Nature",
+    "topic": "Blackbird",
+    "question": "Which familiar garden bird is pictured with black plumage and an orange-yellow bill?",
+    "answers": [
+      "Song thrush",
+      "Blackbird",
+      "Jackdaw",
+      "Starling"
+    ],
+    "correctAnswer": "Blackbird",
+    "difficulty": "Easy",
+    "tags": [
+      "Blackbird",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_7865256e3197.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00030",
+    "category": "Science & Nature",
+    "topic": "Mallard",
+    "question": "Which duck is pictured with a glossy green head, yellow bill and white neck ring?",
+    "answers": [
+      "Shoveler",
+      "Mallard",
+      "Wigeon",
+      "Pintail"
+    ],
+    "correctAnswer": "Mallard",
+    "difficulty": "Easy",
+    "tags": [
+      "Mallard",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_fd67c5aade4d.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00031",
+    "category": "Science & Nature",
+    "topic": "Barn owl",
+    "question": "Which owl is pictured with a pale heart-shaped face?",
+    "answers": [
+      "Short-eared owl",
+      "Tawny owl",
+      "Little owl",
+      "Barn owl"
+    ],
+    "correctAnswer": "Barn owl",
+    "difficulty": "Easy",
+    "tags": [
+      "Barn owl",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8b0b7f219fbd.jpg"
+    },
+    "dailyEligible": true
   }
 ];

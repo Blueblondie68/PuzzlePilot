@@ -53,3 +53,14 @@ The checked Commons files for the lapwing, treecreeper, European roller, Dalmati
 | Emperor penguin | birdpic_00028 | [Asset and credits](worldwide/attribution.md) |
 
 The barn owl, toco toucan and other unavailable downloads remain open. The lapwing and European roller alternatives are now staged.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Blackbird | birdpic_00029 | [Asset and credits](british/attribution.md) |
+| Mallard | birdpic_00030 | [Asset and credits](british/attribution.md) |
+| Barn owl | birdpic_00031 | [Asset and credits](british/attribution.md) |
+| Toco toucan | birdpic_00032 | [Asset and credits](worldwide/attribution.md) |
+
+The earlier toco toucan download has been replaced with a licensed photograph.
