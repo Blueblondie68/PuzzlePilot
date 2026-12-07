@@ -244,6 +244,8 @@ Clash of the Titans (1981 film) (1981), Clash of the Titans (2010 film) (2010), 
 
 Deeper expansion added 22 questions, IDs `film_14547`–`film_14568`, for 63 total. Expanded the original, remake and sequel with the Medusa and scorpion sequences, the Argive expedition, the betrayal in Tartarus, supporting cast, the Gozo and Tenerife locations, and period Saturn recognition. The AFI catalogue and Tenerife Film Commission supplement the cast and story records.
 
+**Signed off.** 63 questions across both versions and the released sequel, with the Perseus stories distinguished by year. AFI confirms the 1981 film as Harryhausen’s final feature and the existing Tenerife record supports the later shoot. Cast, creature effects, music and genre awards are represented. https://www.afi.com/news/clash-of-the-titans-afi-movie-club/
+
 ### Pack 887 — Cloudy with a Chance of Meatballs
 
 Cloudy with a Chance of Meatballs (2009), Cloudy with a Chance of Meatballs 2 (2013), Super Manny (2013), Earl Scouts (2013), Steve’s First Bath (2014), Attack of the 50-Foot Gummi Bear (2014). 31 questions, IDs `film_13858`–`film_13888`. Covers both features and all four separately titled mini-movies. Includes Flint’s inventions, Swallow Falls and the food storm, Chester V’s scheme, foodimal ecology, supporting voices, production, music and the first feature’s Golden Globe nomination. The television prequel series remains separate. Franchise title and character review found no matching facts.
@@ -706,4 +708,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 885 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 887 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
