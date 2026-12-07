@@ -8142,6 +8142,765 @@ const questions = [
       "Source: https://www.davidbowie.com/hours"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23313",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who co-produced the 2000 recording sessions for Bowie's album Toy?",
+    "answers": [
+      "Mark Plati",
+      "Tony Visconti",
+      "Brian Eno",
+      "David Richards"
+    ],
+    "correctAnswer": "Mark Plati",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23314",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who was the recording engineer for the main Toy album sessions?",
+    "answers": [
+      "Ken Scott",
+      "Pete Keppler",
+      "Harry Maslin",
+      "Gus Dudgeon"
+    ],
+    "correctAnswer": "Pete Keppler",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23315",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which New York studio was used alongside The Looking Glass and Alice's Restaurant for the Toy sessions?",
+    "answers": [
+      "Electric Lady Studios",
+      "Sigma Sound",
+      "Sear Sound",
+      "Cherokee Studios"
+    ],
+    "correctAnswer": "Sear Sound",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23316",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which career-spanning box set first officially released the complete Toy album in November 2021?",
+    "answers": [
+      "Who Can I Be Now? (1974–1976)",
+      "Loving the Alien (1983–1988)",
+      "Five Years (1969–1973)",
+      "Brilliant Adventure (1992–2001)"
+    ],
+    "correctAnswer": "Brilliant Adventure (1992–2001)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Box sets",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23317",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the subtitle of the third disc of Toy:Box?",
+    "answers": [
+      "Unplugged & Somewhat Slightly Electric",
+      "Alternatives & Extras",
+      "The Mercury Demos",
+      "Acoustic Adventures"
+    ],
+    "correctAnswer": "Unplugged & Somewhat Slightly Electric",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23318",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which early Bowie recording received a specially recorded Tibet version included on the second disc of Toy:Box?",
+    "answers": [
+      "Karma Man",
+      "Silly Boy Blue",
+      "Shadow Man",
+      "Conversation Piece"
+    ],
+    "correctAnswer": "Silly Boy Blue",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Alternative recordings",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23319",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song closes the main Toy album released in 2021?",
+    "answers": [
+      "I Dig Everything",
+      "The London Boys",
+      "Toy (Your Turn to Drive)",
+      "Karma Man"
+    ],
+    "correctAnswer": "Toy (Your Turn to Drive)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23320",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which pianist performed the instrumental introduction Greensleeves at Bowie's Glastonbury 2000 concert?",
+    "answers": [
+      "Rick Wakeman",
+      "Roy Bittan",
+      "Sean Mayes",
+      "Mike Garson"
+    ],
+    "correctAnswer": "Mike Garson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://store.davidbowie.com/products/glastonbury-2000-3-lp"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23321",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song began Bowie's vocal performance at Glastonbury in June 2000?",
+    "answers": [
+      "Wild Is the Wind",
+      "China Girl",
+      "Changes",
+      "Stay"
+    ],
+    "correctAnswer": "Wild Is the Wind",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/blog/2018/10/2/bowies-glastonbury-2000-performance-due-november"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23322",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which journalist contributed notes to the official 2018 Glastonbury 2000 release after reviewing the original concert for The Times?",
+    "answers": [
+      "Julie Burchill",
+      "Caitlin Moran",
+      "Miranda Sawyer",
+      "Lynn Barber"
+    ],
+    "correctAnswer": "Caitlin Moran",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.davidbowie.com/blog/2018/10/2/bowies-glastonbury-2000-performance-due-november"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23323",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which magazine originally commissioned Bowie's diary about preparing for his Glastonbury 2000 performance?",
+    "answers": [
+      "Q",
+      "Mojo",
+      "Time Out",
+      "Uncut"
+    ],
+    "correctAnswer": "Time Out",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Publications",
+      "Source: https://www.davidbowie.com/blog/2018/10/2/bowies-glastonbury-2000-performance-due-november"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23324",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which year was Bowie's entire Glastonbury 2000 performance first officially released on CD and DVD?",
+    "answers": [
+      "2004",
+      "2010",
+      "2016",
+      "2018"
+    ],
+    "correctAnswer": "2018",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.davidbowie.com/blog/2018/10/2/bowies-glastonbury-2000-performance-due-november"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23325",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which London venue hosted Bowie's exclusive concert two days after Glastonbury 2000, later expanded to 20 tracks for Brilliant Adventure?",
+    "answers": [
+      "BBC Radio Theatre",
+      "Royal Albert Hall",
+      "Brixton Academy",
+      "Hammersmith Apollo"
+    ],
+    "correctAnswer": "BBC Radio Theatre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23326",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which record label combination released Heathen in 2002?",
+    "answers": [
+      "EMI America",
+      "ISO/Columbia",
+      "Virgin/EMI",
+      "RCA/Victor"
+    ],
+    "correctAnswer": "ISO/Columbia",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Record labels",
+      "Source: https://www.davidbowie.com/heathen"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23327",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which residential recording studio in upstate New York was used for the main Heathen sessions?",
+    "answers": [
+      "The Magic Shop",
+      "Bearsville Studios",
+      "Allaire Studios",
+      "Woodstock Studios"
+    ],
+    "correctAnswer": "Allaire Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/about/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23328",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which member of The Who contributed lead guitar to Bowie's Slow Burn?",
+    "answers": [
+      "John Entwistle",
+      "Roger Daltrey",
+      "Kenney Jones",
+      "Pete Townshend"
+    ],
+    "correctAnswer": "Pete Townshend",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/about/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23329",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Foo Fighters musician played lead guitar on Bowie's cover of I've Been Waiting for You?",
+    "answers": [
+      "Dave Grohl",
+      "Pat Smear",
+      "Taylor Hawkins",
+      "Nate Mendel"
+    ],
+    "correctAnswer": "Dave Grohl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/about/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23330",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Pixies song did Bowie cover on Heathen?",
+    "answers": [
+      "Where Is My Mind?",
+      "Cactus",
+      "Here Comes Your Man",
+      "Monkey Gone to Heaven"
+    ],
+    "correctAnswer": "Cactus",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/about/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23331",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which musician originally recorded I Took a Trip on a Gemini Spaceship, later covered on Heathen?",
+    "answers": [
+      "Daniel Johnston",
+      "Captain Beefheart",
+      "The Legendary Stardust Cowboy",
+      "Frank Zappa"
+    ],
+    "correctAnswer": "The Legendary Stardust Cowboy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://theshoprecords.com/en/release/david-bowie-heathen"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23332",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which London arts festival did Bowie curate in 2002?",
+    "answers": [
+      "Wireless",
+      "All Points East",
+      "Lovebox",
+      "Meltdown"
+    ],
+    "correctAnswer": "Meltdown",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Festivals",
+      "Source: https://www.davidbowie.com/about/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23333",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which artist remixed the Heathen track Sunday for release as bonus material?",
+    "answers": [
+      "Moby",
+      "Fatboy Slim",
+      "Paul Oakenfold",
+      "Aphex Twin"
+    ],
+    "correctAnswer": "Moby",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23334",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which French electronic duo remixed A Better Future from Heathen?",
+    "answers": [
+      "Daft Punk",
+      "Air",
+      "Justice",
+      "Cassius"
+    ],
+    "correctAnswer": "Air",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23335",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which artist collaborated with typographer Jonathan Barnbrook on the artwork for Reality?",
+    "answers": [
+      "Edward Bell",
+      "Terry Pastor",
+      "Rex Ray",
+      "Guy Peellaert"
+    ],
+    "correctAnswer": "Rex Ray",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/2003/2003/07/08/bowies-new-album-is-now-a-reality"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23336",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which songwriter wrote Pablo Picasso, covered by Bowie on Reality?",
+    "answers": [
+      "Lou Reed",
+      "John Cale",
+      "Iggy Pop",
+      "Jonathan Richman"
+    ],
+    "correctAnswer": "Jonathan Richman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/2003/2003/07/08/bowies-new-album-is-now-a-reality"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23337",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which George Harrison composition did Bowie cover on Reality?",
+    "answers": [
+      "Try Some, Buy Some",
+      "What Is Life",
+      "Give Me Love (Give Me Peace on Earth)",
+      "All Things Must Pass"
+    ],
+    "correctAnswer": "Try Some, Buy Some",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/2003/2003/07/08/bowies-new-album-is-now-a-reality"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23338",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track closes Bowie's original Reality album?",
+    "answers": [
+      "Days",
+      "Bring Me the Disco King",
+      "Fall Dog Bombs the Moon",
+      "New Killer Star"
+    ],
+    "correctAnswer": "Bring Me the Disco King",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/reality"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23339",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which European capital did Bowie's A Reality Tour begin in October 2003?",
+    "answers": [
+      "Stockholm",
+      "Oslo",
+      "Copenhagen",
+      "Helsinki"
+    ],
+    "correctAnswer": "Copenhagen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring",
+      "Source: https://www.davidbowie.com/2003/2003/10/08/a-reality-tour-reports-pix-and-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23340",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which Dublin venue were the concerts used for A Reality Tour recorded in November 2003?",
+    "answers": [
+      "Olympia Theatre",
+      "Vicar Street",
+      "National Concert Hall",
+      "The Point Depot"
+    ],
+    "correctAnswer": "The Point Depot",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/2009/2009/09/24/a-reality-tour-33-track-double-cd-due-in-january"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23341",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song opens the original 2010 A Reality Tour double CD?",
+    "answers": [
+      "Rebel Rebel",
+      "New Killer Star",
+      "Reality",
+      "Fame"
+    ],
+    "correctAnswer": "Rebel Rebel",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.davidbowie.com/2009/2009/09/24/a-reality-tour-33-track-double-cd-due-in-january"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23342",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which pair of songs joined China Girl as bonus tracks on the original 2010 A Reality Tour double CD?",
+    "answers": [
+      "Days and 5:15 the Angels Have Gone",
+      "Fall Dog Bombs the Moon and Breaking Glass",
+      "Fame and Changes",
+      "Sunday and Slip Away"
+    ],
+    "correctAnswer": "Fall Dog Bombs the Moon and Breaking Glass",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.davidbowie.com/2009/2009/09/24/a-reality-tour-33-track-double-cd-due-in-january"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23343",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which film soundtrack featured a remix of Bring Me the Disco King with Maynard James Keenan and John Frusciante?",
+    "answers": [
+      "Stigmata",
+      "The Matrix Reloaded",
+      "Underworld",
+      "Van Helsing"
+    ],
+    "correctAnswer": "Underworld",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23344",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 2003 film soundtrack featured Bowie's rerecording of Rebel Rebel?",
+    "answers": [
+      "The Italian Job",
+      "Kill Bill: Volume 1",
+      "School of Rock",
+      "Charlie's Angels: Full Throttle"
+    ],
+    "correctAnswer": "Charlie's Angels: Full Throttle",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23345",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 2002 concert was first officially released as a 31-track set in the 2025 I Can't Give Everything Away box?",
+    "answers": [
+      "Montreux Jazz Festival",
+      "Glastonbury Festival",
+      "Isle of Wight Festival",
+      "Rock am Ring"
+    ],
+    "correctAnswer": "Montreux Jazz Festival",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+    ],
+    "dailyEligible": true
   }
 ];
 
