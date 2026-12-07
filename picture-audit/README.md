@@ -106,3 +106,18 @@ Resume with visually distinct domestic breeds, a dorsal view of the natterjack t
 - 2 more questions for seeds. [Questions and source checklist](seeds/README.md)
 
 - 1 more questions for nuts. [Questions and source checklist](nuts/README.md)
+
+## Current resume point
+
+This pass added 32 questions across the six collections, bringing the staged total to 227.
+
+| Collection | Added | Staged total |
+| --- | ---: | ---: |
+| Birds | 8 | 65 |
+| Animals | 12 | 67 |
+| Fruit | 4 | 30 |
+| Vegetables | 5 | 39 |
+| Seeds | 2 | 11 |
+| Nuts | 1 | 15 |
+
+Begin with unrepresented recognisable breeds and close photographs of British seabirds or countryside wildlife. Hold the wire-haired dachshund because the available bank already covers dachshunds. Resume the outstanding natterjack, nuthatch and red-crowned crane leads with verified attribution and clearer views. Breadfruit needs an intact fruit close-up. Jicama and samphire need clearer edible-part photos. Sesame and water caltrop remain open for more diagnostic images.
