@@ -535,7 +535,9 @@ Expansion added 6 questions, IDs `film_16024`–`film_16029`, for 22 total. Adde
 
 Expansion added 7 questions, IDs `film_16030`–`film_16036`, for 25 total. Expanded the trilogy’s cast and the Czech filming base. Individual unrated-cut changes and specialist horror awards remain follow-up research.
 
-**Final coverage review in progress.** Added two questions, `film_16396`–`film_16397`, for 27 total. The contemporaneous Blu-ray review distinguishes the unrated presentation from the director’s cut and identifies the final scene as the point of divergence between those two editions. Contemporary Chainsaw Awards reporting confirms the original’s Killer Movie nomination. Further sequel edition changes and awards records remain open. **Sign-off pending.**
+**Earlier review.** Added two questions, `film_16396`–`film_16397`, for 27 total. The contemporaneous Blu-ray review distinguishes the unrated presentation from the director’s cut and identifies the final scene as the point of divergence between those two editions. Contemporary Chainsaw Awards reporting confirms the original’s Killer Movie nomination. Further sequel edition changes and awards records remain open.
+
+**Signed off.** 27 questions across the three released films. The BBFC and contemporary disc coverage document alternate editions. The earlier Blu-ray review independently establishes the first film’s alternate ending distinction. Detailed Part II comparisons exist, but the further scene-level changes and sequel horror-award claims lacked corroboration in the contemporary material reviewed. They were omitted.
 
 Packs 933–961 (odd) retain individually documented research gaps.
 
@@ -671,4 +673,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959 and 989. The earlier research passes remain open wherever noted. Resume at Pack 961 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961 and 989. The earlier research passes remain open wherever noted. Resume at Pack 963 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
