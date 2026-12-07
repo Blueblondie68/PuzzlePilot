@@ -417,13 +417,15 @@ Expansion added 5 questions, IDs `film_15709`–`film_15713`, for 22 total. Adde
 
 **Final coverage review in progress.** Added three questions, `film_16363`–`film_16365`, for 25. MTV’s published nomination roster verifies the Best Line credit for Alexys Nycole Sanchez. Scene and credits references document ‘Stan the Man’ and ‘Centerfold’ separately from general soundtrack listings. The remaining song placements and full awards reconciliation for both films are open. **Sign-off pending.**
 
-Resume with Pack 943’s short-film and LEGO voice credits and specialist effects awards. Packs 933, 935, 937, 939 and 941 retain individually documented open research. The other 53 requested packs have had the baseline comparison only.
+Packs 933, 935, 937, 939 and 941 retain individually documented open research.
 
 ### Pack 943 — Guardians of the Galaxy
 
 37 new questions, IDs `film_15445`–`film_15481`. The three standalone MCU features, the Holiday Special, the LEGO Thanos Threat and both sets of I Am Groot shorts. Avengers crossovers remain covered in their own pack.
 
 Expansion added 18 questions, IDs `film_15646`–`film_15663`, for 55 total. Expanded the three features, Holiday Special and Groot shorts with supporting roles, story arcs, music and Oscar recognition. Outstanding research includes the remaining individual short credits, LEGO voice casting and specialist effects awards.
+
+**Final coverage review in progress.** Added five questions, `film_16366`–`film_16370`, for 60 total. Checked the LEGO special’s Star-Lord and Gamora performers, added the setting of the final Groot short and verified the two specific VES nominations for Rocket and Knowhere in the Society’s 22nd awards announcement. The VES entries are nominations. Remaining research includes a full individual short credit comparison and the specialist effects records for the earlier two features. **Sign-off pending.**
 
 ### Pack 945 — Happy Feet
 

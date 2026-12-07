@@ -1211,5 +1211,115 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/I_Am_Groot"
         ]
-    }
+    },
+        {
+            "id": "film_16366",
+            "question": "Who provides Star-Lord’s voice in LEGO Marvel Guardians of the Galaxy: The Thanos Threat?",
+            "answers": [
+                "Will Friedle",
+                "Kevin Michael Richardson",
+                "Jonathan Adams",
+                "Trevor Devall"
+            ],
+            "correctAnswer": "Will Friedle",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+            "category": "Film",
+            "tags": [
+                "Guardians of the Galaxy franchise",
+                "Film: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "2017",
+                "Voice cast",
+                "Source: https://www.rottentomatoes.com/m/lego_marvel_super_heroes_guardians_of_the_galaxy_the_thanos_threat/cast-and-crew"
+            ]
+        },
+        {
+            "id": "film_16367",
+            "question": "Who voices Gamora in LEGO Marvel Guardians of the Galaxy: The Thanos Threat?",
+            "answers": [
+                "Kimberly Brooks",
+                "Jennifer Hale",
+                "Vanessa Marshall",
+                "Grey DeLisle"
+            ],
+            "correctAnswer": "Vanessa Marshall",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+            "category": "Film",
+            "tags": [
+                "Guardians of the Galaxy franchise",
+                "Film: LEGO Marvel Guardians of the Galaxy: The Thanos Threat",
+                "2017",
+                "Voice cast",
+                "Source: https://www.rottentomatoes.com/m/lego_marvel_super_heroes_guardians_of_the_galaxy_the_thanos_threat/cast-and-crew"
+            ]
+        },
+        {
+            "id": "film_16368",
+            "question": "Which setting from Guardians of the Galaxy Vol. 3 earned a Visual Effects Society nomination for a created environment?",
+            "answers": [
+                "Counter-Earth",
+                "The Orgoscope",
+                "Knowhere",
+                "The High Evolutionary’s ship"
+            ],
+            "correctAnswer": "Knowhere",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Guardians of the Galaxy Vol. 3",
+            "category": "Film",
+            "tags": [
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Awards",
+                "Source: https://vesglobal.org/press-releases/ves-announces-nominees-for-22nd-annual-ves-awards/"
+            ]
+        },
+        {
+            "id": "film_16369",
+            "question": "Which character from Guardians of the Galaxy Vol. 3 received a Visual Effects Society nomination in the photoreal animated character category?",
+            "answers": [
+                "Rocket",
+                "Teefs",
+                "Floor",
+                "Lylla"
+            ],
+            "correctAnswer": "Rocket",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Guardians of the Galaxy Vol. 3",
+            "category": "Film",
+            "tags": [
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 3",
+                "2023",
+                "Awards",
+                "Source: https://vesglobal.org/press-releases/ves-announces-nominees-for-22nd-annual-ves-awards/"
+            ]
+        },
+        {
+            "id": "film_16370",
+            "question": "What kind of location does Groot enter in Groot and the Great Prophecy?",
+            "answers": [
+                "An abandoned laboratory",
+                "A space station",
+                "An ancient temple",
+                "An underground bunker"
+            ],
+            "correctAnswer": "An ancient temple",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Groot and the Great Prophecy",
+            "category": "Film",
+            "tags": [
+                "Guardians of the Galaxy franchise",
+                "Film: Groot and the Great Prophecy",
+                "2023",
+                "Storyline",
+                "Source: https://www.rottentomatoes.com/tv/i_am_groot/s02"
+            ]
+        }
 ];
