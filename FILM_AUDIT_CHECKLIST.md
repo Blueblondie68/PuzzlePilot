@@ -377,6 +377,10 @@ Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Add
 
 Expansion added 16 questions, IDs `film_15613`–`film_15628`, for 50 total. Expanded the theatrical features, home-video trilogy and stand-alone specials with secondary characters, rescues, musical credits and Emmy recognition. Outstanding research includes a full track-by-track comparison of the early television scores and production records for the home-video trilogy.
 
+**Final coverage review in progress.** The baseline for all 58 requested packs was byte-for-byte identical to master `6e997609a8b2c99676bf0cc1745fefb576049a0c` at the start of this pass. The 2,816 existing IDs were distinct within the review set. This is a baseline comparison and does not constitute individual sign-off.
+
+Pack 933 adds five questions, `film_16345`–`film_16349`, for 55 total. The Epic album catalogue corroborates its release label and the recording of ‘Move Me’. Production credit checks cover Digiart on Gets Real, Jim Davis’s dual credit on Fun Fest and Wonjae Lee on Pet Force, with the Korean Film Council record used to distinguish the later local release from the 2009 title. The commercial soundtrack and the television broadcast cues are distinct records. The remaining early-special cue mapping and a fuller check of the original end credits for the CGI trilogy are open. **Sign-off pending.**
+
 ### Pack 935 — Get Shorty / Be Cool
 
 22 new questions, IDs `film_15352`–`film_15373`. Both Elmore Leonard adaptations, covering the debt and airport schemes, the music industry sequel, performers and cameos, production, and the acting Golden Globe. The later television adaptation is separate.

@@ -1101,5 +1101,115 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Garfield%27s_Thanksgiving"
         ]
-    }
+    },
+        {
+            "id": "film_16345",
+            "question": "Who sings ‘Move Me’ on the 1982 Here Comes Garfield soundtrack album?",
+            "answers": [
+                "Desirée Goyette",
+                "Lorenzo Music",
+                "Lou Rawls",
+                "Julie Payne"
+            ],
+            "correctAnswer": "Desirée Goyette",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Here Comes Garfield",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Here Comes Garfield",
+                "1982",
+                "Music",
+                "Source: https://music.apple.com/us/album/here-comes-garfield/1565619232"
+            ]
+        },
+        {
+            "id": "film_16346",
+            "question": "Which record label originally released the Here Comes Garfield soundtrack album?",
+            "answers": [
+                "Epic Records",
+                "Arista Records",
+                "RCA Records",
+                "Capitol Records"
+            ],
+            "correctAnswer": "Epic Records",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Here Comes Garfield",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Here Comes Garfield",
+                "1982",
+                "Music",
+                "Source: https://music.apple.com/us/album/here-comes-garfield/1565619232"
+            ]
+        },
+        {
+            "id": "film_16347",
+            "question": "Which studio is credited with animation production on Garfield Gets Real?",
+            "answers": [
+                "Digiart Productions",
+                "Film Roman",
+                "Toon City",
+                "Mainframe Entertainment"
+            ],
+            "correctAnswer": "Digiart Productions",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Garfield Gets Real",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Garfield Gets Real",
+                "2007",
+                "Production",
+                "Source: https://www.imdb.com/title/tt1059793/companycredits/"
+            ]
+        },
+        {
+            "id": "film_16348",
+            "question": "Who wrote Garfield’s Fun Fest and is also credited as an executive producer on it?",
+            "answers": [
+                "Mark A. Z. Dippé",
+                "Jim Davis",
+                "John Davis",
+                "Kyung Ho Lee"
+            ],
+            "correctAnswer": "Jim Davis",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Garfield’s Fun Fest",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Garfield’s Fun Fest",
+                "2008",
+                "Production",
+                "Source: https://watch.plex.tv/en-GB/movie/garfields-fun-fest/credits"
+            ]
+        },
+        {
+            "id": "film_16349",
+            "question": "Who directed Garfield’s Pet Force alongside Mark A. Z. Dippé?",
+            "answers": [
+                "Tim Hill",
+                "Mark Dindal",
+                "Wonjae Lee",
+                "Kyung Ho Lee"
+            ],
+            "correctAnswer": "Wonjae Lee",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Garfield’s Pet Force",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Garfield’s Pet Force",
+                "2009",
+                "Production",
+                "Source: https://www.tvguide.com/movies/garfields-pet-force/cast/2000198967/"
+            ]
+        }
 ];
