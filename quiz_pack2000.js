@@ -6204,7 +6204,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording locations",
-      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4"
+      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4",
+      "Source: https://concord.com/concord-albums/tom-jones-spirit-in-the-room/"
     ],
     "dailyEligible": true
   },
@@ -6227,7 +6228,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4"
+      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4",
+      "Source: https://concord.com/concord-albums/tom-jones-spirit-in-the-room/"
     ],
     "dailyEligible": true
   },
@@ -6250,7 +6252,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4"
+      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4",
+      "Source: https://concord.com/concord-albums/tom-jones-spirit-in-the-room/"
     ],
     "dailyEligible": true
   },
@@ -6273,7 +6276,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4"
+      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4",
+      "Source: https://concord.com/concord-albums/tom-jones-spirit-in-the-room/"
     ],
     "dailyEligible": true
   },
@@ -6296,7 +6300,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://www.tomjones.com/blog/news/rounder-records-releases-spirit-in-the-room-in-the-us"
+      "Source: https://www.tomjones.com/blog/news/rounder-records-releases-spirit-in-the-room-in-the-us",
+      "Source: https://concord.com/concord-albums/tom-jones-spirit-in-the-room/"
     ],
     "dailyEligible": true
   },
@@ -6319,7 +6324,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.qobuz.com/us-en/album/spirit-in-the-room-tom-jones/y76yk4z1m620b"
     ],
     "dailyEligible": true
   },
@@ -6342,7 +6348,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.qobuz.com/us-en/album/spirit-in-the-room-tom-jones/y76yk4z1m620b"
     ],
     "dailyEligible": true
   },
@@ -6365,7 +6372,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.qobuz.com/us-en/album/spirit-in-the-room-tom-jones/y76yk4z1m620b"
     ],
     "dailyEligible": true
   },
@@ -6388,7 +6396,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.qobuz.com/us-en/album/spirit-in-the-room-tom-jones/y76yk4z1m620b"
     ],
     "dailyEligible": true
   },
@@ -6411,7 +6420,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.qobuz.com/us-en/album/spirit-in-the-room-tom-jones/y76yk4z1m620b"
     ],
     "dailyEligible": true
   },
@@ -6434,7 +6444,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.qobuz.com/us-en/album/spirit-in-the-room-tom-jones/y76yk4z1m620b"
     ],
     "dailyEligible": true
   },
@@ -6457,7 +6468,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.qobuz.com/us-en/album/spirit-in-the-room-tom-jones/y76yk4z1m620b"
     ],
     "dailyEligible": true
   },
@@ -6480,7 +6492,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.qobuz.com/us-en/album/spirit-in-the-room-tom-jones/y76yk4z1m620b"
     ],
     "dailyEligible": true
   },
@@ -6503,7 +6516,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.qobuz.com/us-en/album/spirit-in-the-room-tom-jones/y76yk4z1m620b"
     ],
     "dailyEligible": true
   },
@@ -6526,7 +6540,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.allmusic.com/album/spirit-in-the-room-mw0002348561/credits"
     ],
     "dailyEligible": true
   },
@@ -6549,7 +6564,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c",
+      "Source: https://www.allmusic.com/album/spirit-in-the-room-mw0002348561/credits"
     ],
     "dailyEligible": true
   },
@@ -6572,7 +6588,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.walltowall.co.uk/news-item.aspx?content=630"
+      "Source: https://www.walltowall.co.uk/news-item.aspx?content=630",
+      "Source: https://www.walltowall.co.uk/news-item.aspx?content=542"
     ],
     "dailyEligible": true
   },
@@ -6580,7 +6597,7 @@ const questions = [
     "id": "music_23780",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which former James Brown song did Tom Jones's finalist Leanne Mitchell sing as a solo performance in the 2012 final of The Voice UK?",
+    "question": "Which James Brown song did Tom Jones's finalist Leanne Mitchell sing as a solo performance in the 2012 final of The Voice UK?",
     "answers": [
       "It's a Man's Man's Man's World",
       "I Got You (I Feel Good)",
@@ -6595,7 +6612,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.digitalspy.com/tv/reality-tv/a385107/leanne-mitchell-wins-the-voice-uk/"
+      "Source: https://www.digitalspy.com/tv/reality-tv/a385107/leanne-mitchell-wins-the-voice-uk/",
+      "Source: https://www.walltowall.co.uk/news-item.aspx?content=542",
+      "Source: https://www.youtube.com/watch?v=gClh69oPmUE"
     ],
     "dailyEligible": true
   },
@@ -6618,7 +6637,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Concerts",
-      "Source: https://www.tomjones.com/blog/news/the-queen%E2%80%99s-diamond-jubilee-concert"
+      "Source: https://www.tomjones.com/blog/news/the-queen%E2%80%99s-diamond-jubilee-concert",
+      "Source: https://www.royal.uk/60-facts-about-diamond-jubilee-celebrations-uk"
     ],
     "dailyEligible": true
   },
