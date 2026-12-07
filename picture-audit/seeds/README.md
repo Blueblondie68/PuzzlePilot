@@ -21,3 +21,14 @@ Black sesame was held because the available photograph lacks enough scale and de
 | Linseeds | seedpic_00004 | [Asset and credits](attribution.md) |
 
 The poppy photograph shows the cream-coloured culinary variety. Linseeds are shown in close-up.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Coriander seeds | seedpic_00005 | [Asset and credits](attribution.md) |
+| Annatto seeds | seedpic_00006 | [Asset and credits](attribution.md) |
+| Coriander seeds | seedpic_00005 | [Asset and credits](attribution.md) |
+| Annatto seeds | seedpic_00006 | [Asset and credits](attribution.md) |
+
+The cumin photograph includes identifying packaging. Fennel and mustard seeds remain open for sufficiently distinctive close-ups.

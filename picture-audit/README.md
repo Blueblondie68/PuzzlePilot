@@ -57,3 +57,5 @@ The 112 group photo and the early Queen bassists remain on the rights checklist.
 - 7 more questions for fruit. [Questions and source checklist](fruit/README.md)
 
 - 4 more questions for vegetables. [Questions and source checklist](vegetables/README.md)
+
+- 2 more questions for seeds. [Questions and source checklist](seeds/README.md)

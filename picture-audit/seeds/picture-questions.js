@@ -96,5 +96,53 @@ module.exports = [
       "file": "pp_8c7bc87caa0f.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "seedpic_00005",
+    "category": "Food & Drink",
+    "topic": "Coriander seeds",
+    "question": "Which seeds are pictured with small round husks marked by longitudinal ridges?",
+    "answers": [
+      "Linseeds",
+      "Cumin seeds",
+      "Sunflower seeds",
+      "Coriander seeds"
+    ],
+    "correctAnswer": "Coriander seeds",
+    "difficulty": "Hard",
+    "tags": [
+      "Coriander seeds",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_84158a363e27.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "seedpic_00006",
+    "category": "Food & Drink",
+    "topic": "Annatto seeds",
+    "question": "Which seeds are pictured with angular, rough, rusty-red surfaces?",
+    "answers": [
+      "Pumpkin seeds",
+      "Annatto seeds",
+      "Linseeds",
+      "Poppy seeds"
+    ],
+    "correctAnswer": "Annatto seeds",
+    "difficulty": "Hard",
+    "tags": [
+      "Annatto seeds",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a4f6fa698738.jpg"
+    },
+    "dailyEligible": true
   }
 ];
