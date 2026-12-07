@@ -2397,7 +2397,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154",
+      "Source: https://www.lescharts.com/showitem.asp?cat=a&interpret=Tom+Jones&titel=I+Who+Have+Nothing"
     ],
     "dailyEligible": true
   },
@@ -2535,7 +2536,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154"
+      "Source: https://www.qobuz.com/gb-en/album/i-who-have-nothing-tom-jones/0060255785154",
+      "Source: https://www.lescharts.com/showitem.asp?cat=a&interpret=Tom+Jones&titel=I+Who+Have+Nothing"
     ],
     "dailyEligible": true
   },
@@ -2558,7 +2560,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://musicbase.net/the-body-and-soul-of-tom-jones"
+      "Source: https://musicbase.net/the-body-and-soul-of-tom-jones",
+      "Source: https://viewrecordshop.com/product/tom-jones-the-body-and-soul-of-tom-jones-lp/"
     ],
     "dailyEligible": true
   },
@@ -2681,7 +2684,7 @@ const questions = [
     "id": "music_23616",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which American country singer wrote Tupelo Mississippi Flash, recorded by Tom Jones in 1970?",
+    "question": "Which American country singer wrote Tupelo Mississippi Flash, included on Tom Jones's Hide & Seek collection?",
     "answers": [
       "Jerry Reed",
       "Glen Campbell",
@@ -2704,7 +2707,7 @@ const questions = [
     "id": "music_23617",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Who wrote Every Mile, recorded by Tom Jones in 1971?",
+    "question": "Who wrote Every Mile, included on Tom Jones's Hide & Seek collection?",
     "answers": [
       "Kris Kristofferson",
       "Ben Peters",
@@ -2727,7 +2730,7 @@ const questions = [
     "id": "music_23618",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which 1973 Tom Jones recording has a writing credit for Jimmy Dunning?",
+    "question": "Which Tom Jones track on the Hide & Seek collection has a writing credit for Jimmy Dunning?",
     "answers": [
       "Every Mile",
       "City Girl",
@@ -2750,7 +2753,7 @@ const questions = [
     "id": "music_23619",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which Don Black co-composition features on the 2020 Hide & Seek collection among Tom Jones's 1975 recordings?",
+    "question": "Which track on Tom Jones's 2020 Hide & Seek collection credits both Don Black and Johnnie Spence as songwriters?",
     "answers": [
       "Ain't No Love",
       "Pledging My Love",
@@ -2788,7 +2791,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide"
+      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide",
+      "Source: https://www.treorchymalechoir.com/honorary-members",
+      "Source: https://www.epguides.com/ThisIsTomJones/"
     ],
     "dailyEligible": true
   },
@@ -2811,7 +2816,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide"
+      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide",
+      "Source: https://www.epguides.com/ThisIsTomJones/"
     ],
     "dailyEligible": true
   },
@@ -2834,7 +2840,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide"
+      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide",
+      "Source: https://www.epguides.com/ThisIsTomJones/"
     ],
     "dailyEligible": true
   },
@@ -2857,7 +2864,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide"
+      "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide",
+      "Source: https://www.epguides.com/ThisIsTomJones/"
     ],
     "dailyEligible": true
   },
