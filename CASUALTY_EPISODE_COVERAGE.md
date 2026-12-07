@@ -49,3 +49,57 @@ Dates are original UK broadcasts. Each row lists the retained question IDs, the 
 | 27 Dec | [S18E17 I Got It Bad and Ain't That Good](https://en.wikipedia.org/wiki/Casualty_series_18) | 3 · 64810, 64811, 64812 | guest cast, patient cases, guest characters | Confirm BBC title variant and guest credits |
 
 Question IDs in the table use the `tv_` prefix.
+
+## 2004 · Pack 1174
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 3 Jan | [S18E18 Ahead of the Game](https://en.wikipedia.org/wiki/Casualty_series_18) | 3 · 64817, 64818, 64819 | wedding, guest cast, patient cases | Verify Colin’s supporting role and Brian and Mavis’s credits |
+| 10 Jan | [S18E19 Where There's Life](https://www.holby.tv/baz-wilder/) | 2 · 64820, 64821 | death, patient cases | Organ recipient and adjacent patient stories |
+| 17 Jan | [S18E20 No Weddings and a Funeral](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64822, 64823 | family, patient cases | Funeral and twin birth guest credits |
+| 24 Jan | [S18E21 Emotional Rescue – Part One](https://en.wikipedia.org/wiki/Casualty_series_18) | 3 · 64824, 64825, 64826 | patient cases, major incidents, filming locations | Confirm credited cave-set details and house-fire cast |
+| 31 Jan | [S18E22 Emotional Rescue – Part Two](https://www.holby.tv/s18-e22/) | 2 · 64827, 64828 | patient outcomes, guest characters | Corroborate prison patient and fire rescue credits |
+| 7 Feb | [S18E23 Passions and Convictions](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64829, 64830 | patient cases, family | Corroborate demolition and fairground guest credits |
+| 14 Feb | [S18E24 Fallen Hero](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64831, 64832 | storyline | Boxing cast and venue |
+| 21 Feb | [S18E25 Taking Care](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64833, 64834 | death, guest characters | Foster care cast and patient outcomes |
+| 28 Feb | [S18E26 What Parents Do](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64835, 64836 | patient cases, production | Chip-shop and karate case credits |
+| 6 Mar | [S18E27 Love and Loathing](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64837, 64838 | patient cases, personal history | Corroborate Percy and gym patient outcomes |
+| 13 Mar | [S18E28 Finding Faith](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64839, 64840 | accidents, departure | Boatyard and twin guest credits |
+| 27 Mar | [S18E29 Parenthood](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64841, 64842 | birth, patient cases | Model aeroplane and family credits |
+| 3 Apr | [S18E30 Another Perfect Day](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64843, 64844 | family, patient cases | Taxi accident guest credits |
+| 10 Apr | [S18E31 I Love You, I Hate You](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64845, 64846 | patient cases, storyline | Confirm Mickey’s family and Greg’s cast credits |
+| 17 Apr | [S18E32 Forget Me Not](https://en.wikipedia.org/wiki/Casualty_series_18) | 1 · 64847 | family | Verify the Tally subplot and family guest credits |
+| 24 Apr | [S18E33 Lock Down](https://en.wikipedia.org/wiki/Casualty_series_18) | 4 · 64848, 64849, 64850, 64851 | major incidents, storyline, patient cases, guest cast | Prison riot supporting cast |
+| 1 May | [S18E34 Much Wants More](https://en.wikipedia.org/wiki/Casualty_series_18) | 3 · 64852, 64853, 64854 | patient outcomes, accidents, career | Care-home guest cast and outcome |
+| 8 May | [S18E35 Breaking Point](https://en.wikipedia.org/wiki/Casualty_series_18) | 3 · 64855, 64856, 64857 | patient cases, arrival | Confirm salon and hospital management credits |
+| 23 May | [S18E36 Don't Go There](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64858, 64859 | career, relationship | Corroborate corridor death and union sequence |
+| 29 May | [S18E37 World Gone Wrong – Part One](https://en.wikipedia.org/wiki/Casualty_series_18) | 3 · 64860, 64861, 64862 | patient cases, relationship, major incidents | Verify robbery location and credited guests |
+| 30 May | [S18E38 World Gone Wrong – Part Two](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64863, 64864 | patient outcomes, storyline | Confirm supporting patient and police credits |
+| 5 Jun | [S18E39 The Good Father](https://en.wikipedia.org/wiki/Casualty_series_18) | 3 · 64865, 64866, 64867 | storyline, career, patient outcomes | Corroborate the baby case and court scene credits |
+| 17 Jul | [S18E40 Dreams and Disappointments](https://www.holby.tv/20-facts-about-casualty/) | 4 · 64868, 64869, 64870, 64871 | wedding, family, guest cast, major incidents | Tannery and wedding locations |
+| 24 Jul | [S18E41 And the Bride Wore Red](https://en.wikipedia.org/wiki/Casualty_series_18) | 4 · 64872, 64873, 64874, 64875 | arrival, accidents, storyline, cast | Corroborate church location and race storyline |
+| 31 Jul | [S18E42 A Dangerous Initiative](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64876, 64877 | rescues, family | Sewer location and supporting guest credits |
+| 7 Aug | [S18E43 Inside Out](https://en.wikipedia.org/wiki/Casualty_series_18) | 3 · 64878, 64879, 64880 | storyline, patient cases | Confirm bus passenger identities |
+| 14 Aug | [S18E44 Who Cares?](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64881, 64882 | personal history, rescues | Verify farmhouse and freezer patient credits |
+| 21 Aug | [S18E45 Love, Honour & Betray](https://en.wikipedia.org/wiki/Casualty_series_18) | 2 · 64883, 64884 | patient cases | Confirm supporting cast for Tas and Bobby |
+| 28 Aug | [S18E46 Ring of Truth](https://en.wikipedia.org/wiki/Casualty_series_18) | 3 · 64885, 64886, 64887 | departure, death, storyline | Aircraft crash and wedding filming locations |
+| 11 Sep | [S19E01 The Ties That Bind Us – Part One](https://en.wikipedia.org/wiki/Casualty_series_19) | 4 · 64888, 64889, 64890, 64891 | career, rescues, production, guest cast | Corroborate taxi crash and police credits |
+| 12 Sep | [S19E02 The Ties That Bind Us – Part Two](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64892, 64893, 64894 | patient cases, storyline | Verify rescue location and family credits |
+| 18 Sep | [S19E03 Out With a Bang](https://en.wikipedia.org/wiki/Casualty_series_19) | 4 · 64895, 64896, 64897, 64898 | patient cases, family, departure, cast | Activity centre location and widowed guest’s scenes |
+| 25 Sep | [S19E04 Love's Labours... Lost](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64899, 64900 | guest characters, relationship | Secondary patients’ guest credits |
+| 2 Oct | [S19E05 Facing Up](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64901, 64902, 64903 | patient cases, arrival, cast | Foster family credits and ambulance sequence |
+| 9 Oct | [S19E06 A Life Lost](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64904, 64905 | patient cases, storyline | Boiler room and student guest credits |
+| 16 Oct | [S19E07 When the Devil Drives](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64906, 64907 | patient cases, storyline | Corroborate charity fraud storyline |
+| 23 Oct | [S19E08 Three's a Crowd](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64908, 64909, 64910 | arrival, storyline, cast | Corroborate Guppy’s early patient cases |
+| 30 Oct | [S19E09 Little White Lies](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64911, 64912 | death, patient cases | Football patient outcomes and credits |
+| 6 Nov | [S19E10 Dangerous Games](https://en.wikipedia.org/wiki/Casualty_series_19) | 3 · 64913, 64914, 64915 | family, storyline, patient cases | Corroborate firework incident credits |
+| 13 Nov | [S19E11 Horses for Courses](https://www.holby.tv/s19-e11/) | 3 · 64916, 64917, 64918 | patient cases, crossover, family | Horse-riding accident and follow-up outcome |
+| 20 Nov | [S19E12 Past Imperfect](https://www.holby.tv/s19-e12/) | 2 · 64919, 64920 | storyline, relationship | Maintenance and dancer guest credits |
+| 27 Nov | [S19E13 Responsibility](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64921, 64922 | patient cases, career | Karl’s death and grandfather storyline guest credits |
+| 4 Dec | [S19E14 Love Bites](https://en.wikipedia.org/wiki/Casualty_series_19) | 4 · 64923, 64924, 64925, 64926 | arrival, family, patient cases, cast | Verify teenager and kitten case credits |
+| 18 Dec | [S19E15 Who Knows Best](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64927, 64928 | patient cases, storyline | Maria and residential care case credits |
+| 19 Dec | [S19E16 Forsaking All Others](https://en.wikipedia.org/wiki/Casualty_series_19) | 2 · 64929, 64930 | wedding, patient cases | Corroborate photographer storyline and reception venue |
+| 26 Dec | [S19E17 Casualty@Holby City – Part One](https://www.holby.tv/s19-e17/) | 3 · 64931, 64932, 64933 | crossover, patient cases | Confirm filming split and individual supporting credits |
+| 28 Dec | [Holby City S7E11 Casualty@Holby City – Part Two](https://www.holby.tv/s7-e11-hc/) | 2 · 64934, 64935 | death, guest cast | Verify alternate broadcast listings and effects credits |
+
+The 2004 BAFTA ceremony and the factual programmes Making It at Holby and Casualty Saved My Life have five additional questions under IDs 64936–64940. Confirm any rebroadcast dates before adding transmission-date questions.
