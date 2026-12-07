@@ -7682,6 +7682,330 @@ const questions = [
       "Source: https://www.northyorks.gov.uk/your-north-yorkshire-june-2026/seaside-venue-set-record-breaking-season-28-gigs"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23836",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of Tom Jones's 1972 single: The Young New Mexican ___.",
+    "answers": [
+      "Dancer",
+      "Soldier",
+      "Puppeteer",
+      "Cowboy"
+    ],
+    "correctAnswer": "Puppeteer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.tomjones.com/blog/discography/the-definitive-tom-jones-1962-2002"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23837",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a song from Along Came Jones: It's Just a Matter of ___.",
+    "answers": [
+      "Chance",
+      "Luck",
+      "Love",
+      "Time"
+    ],
+    "correctAnswer": "Time",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://shop.decca.com/products/along-came-jones-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23838",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of the closing track on Along Came Jones: When the World Was ___.",
+    "answers": [
+      "Beautiful",
+      "Young",
+      "New",
+      "Golden"
+    ],
+    "correctAnswer": "Beautiful",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://shop.decca.com/products/along-came-jones-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23839",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a song on Green, Green Grass of Home: A Field of Yellow ___.",
+    "answers": [
+      "Lilies",
+      "Daisies",
+      "Roses",
+      "Tulips"
+    ],
+    "correctAnswer": "Daisies",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23840",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a track on Green, Green Grass of Home: I Wish I Could Say ___ to You.",
+    "answers": [
+      "Goodbye",
+      "Hello",
+      "No",
+      "Yes"
+    ],
+    "correctAnswer": "No",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23841",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of Tom Jones's 1968 single: A Minute of Your ___.",
+    "answers": [
+      "Life",
+      "Love",
+      "Day",
+      "Time"
+    ],
+    "correctAnswer": "Time",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.tomjones.com/blog/discography/the-definitive-tom-jones-1962-2002"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23842",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a track on Along Came Jones: It Takes a Worried ___.",
+    "answers": [
+      "Man",
+      "Heart",
+      "Mind",
+      "Soul"
+    ],
+    "correctAnswer": "Man",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://shop.decca.com/products/along-came-jones-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23843",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a song on Close Up: I Won't Be Sorry to See ___ Again.",
+    "answers": [
+      "Linda",
+      "Suzanne",
+      "Maria",
+      "Delilah"
+    ],
+    "correctAnswer": "Suzanne",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23844",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a song on Close Up: Kiss an Angel Good ___.",
+    "answers": [
+      "Evenin'",
+      "Afternoon",
+      "Mornin'",
+      "Night"
+    ],
+    "correctAnswer": "Mornin'",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23845",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a song on Close Up: Time to Get It ___.",
+    "answers": [
+      "Started",
+      "Right",
+      "Back",
+      "Together"
+    ],
+    "correctAnswer": "Together",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23846",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a track on Green, Green Grass of Home: My Mother's ___.",
+    "answers": [
+      "Eyes",
+      "Hands",
+      "Smile",
+      "Heart"
+    ],
+    "correctAnswer": "Eyes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23847",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a song on Close Up: All I Ever ___ Is You.",
+    "answers": [
+      "Know",
+      "Need",
+      "Want",
+      "See"
+    ],
+    "correctAnswer": "Need",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23848",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a track on Along Came Jones: I Need Your ___.",
+    "answers": [
+      "Help",
+      "Touch",
+      "Loving",
+      "Time"
+    ],
+    "correctAnswer": "Loving",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://shop.decca.com/products/along-came-jones-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23849",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the original 1884 lyric of the Skye Boat Song, recorded by Tom Jones on Along Came Jones: 'Speed, bonnie boat, like a bird on the ___'.",
+    "answers": [
+      "Sea",
+      "Shore",
+      "Hill",
+      "Wing"
+    ],
+    "correctAnswer": "Wing",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing lyric word",
+      "Source: https://en.wikisource.org/wiki/The_Skye_Boat_Song",
+      "Public domain lyric: Harold Boulton (1884; died 1935)",
+      "Recording source: https://shop.decca.com/products/along-came-jones-cd"
+    ],
+    "dailyEligible": true
   }
 ];
 
