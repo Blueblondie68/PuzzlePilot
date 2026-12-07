@@ -216,5 +216,53 @@ module.exports = [
       "file": "pp_9fd573e3b6bb.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "seedpic_00010",
+    "category": "Food & Drink",
+    "topic": "White mustard seeds",
+    "question": "Which culinary seeds are pictured as small, round, pale-yellow grains?",
+    "answers": [
+      "Fennel seeds",
+      "White mustard seeds",
+      "Linseeds",
+      "Pumpkin seeds"
+    ],
+    "correctAnswer": "White mustard seeds",
+    "difficulty": "Medium",
+    "tags": [
+      "White mustard seeds",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_822f25dd100c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "seedpic_00011",
+    "category": "Food & Drink",
+    "topic": "Quinoa",
+    "question": "Which seeds are pictured in this close-up as pale discs with a curved outer band?",
+    "answers": [
+      "Sunflower seeds",
+      "Quinoa",
+      "Pumpkin seeds",
+      "Linseeds"
+    ],
+    "correctAnswer": "Quinoa",
+    "difficulty": "Medium",
+    "tags": [
+      "Quinoa",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ab9ebd5d7c90.jpg"
+    },
+    "dailyEligible": true
   }
 ];
