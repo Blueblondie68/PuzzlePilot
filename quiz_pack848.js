@@ -150,6 +150,106 @@ const questions = [
       "file": "pp_a75d53dbdcaf.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00061",
+    "category": "Music",
+    "topic": "Airto Moreira",
+    "question": "Which Brazilian percussionist is shown in this photograph from 2007?",
+    "answers": [
+      "Nanã Vasconcelos",
+      "Airto Moreira",
+      "Paulinho da Costa",
+      "Cyro Baptista"
+    ],
+    "correctAnswer": "Airto Moreira",
+    "difficulty": "Medium",
+    "tags": [
+      "Airto Moreira",
+      "Music",
+      "Picture Identification",
+      "Artist: Airto Moreira",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_77b748c4a57b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00064",
+    "category": "Music",
+    "topic": "Akon",
+    "question": "Which singer is shown in this photograph associated with a US Embassy event in 2015?",
+    "answers": [
+      "Ne-Yo",
+      "Akon",
+      "T-Pain",
+      "Wyclef Jean"
+    ],
+    "correctAnswer": "Akon",
+    "difficulty": "Medium",
+    "tags": [
+      "Akon",
+      "Music",
+      "Picture Identification",
+      "Artist: Akon",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_26eed6b1cda1.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00062",
+    "category": "Music",
+    "topic": "Alabama Shakes",
+    "question": "Brittany Howard, pictured performing in Santa Monica in 2014, was appearing with which band?",
+    "answers": [
+      "Lake Street Dive",
+      "Alabama Shakes",
+      "The Dead Weather",
+      "Tedeschi Trucks Band"
+    ],
+    "correctAnswer": "Alabama Shakes",
+    "difficulty": "Medium",
+    "tags": [
+      "Alabama Shakes",
+      "Music",
+      "Picture Identification",
+      "Artist: Alabama Shakes",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e76a53653874.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00065",
+    "category": "Music",
+    "topic": "Alanis Morissette",
+    "question": "Which Canadian singer is pictured onstage in Cologne in 2008?",
+    "answers": [
+      "Sarah McLachlan",
+      "Alanis Morissette",
+      "Shania Twain",
+      "Avril Lavigne"
+    ],
+    "correctAnswer": "Alanis Morissette",
+    "difficulty": "Medium",
+    "tags": [
+      "Alanis Morissette",
+      "Music",
+      "Picture Identification",
+      "Artist: Alanis Morissette",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8e064578f4c9.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 

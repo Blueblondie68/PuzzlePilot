@@ -13,6 +13,10 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Aerosmith | 848 | musicpic_00059 | pp_5b0a99f8f8c4.jpg | Written audit not certified complete |
 | Aimee Mann | 848 | musicpic_00063 | pp_e9fb3e299c9a.jpg | Written audit not certified complete |
 | Air | 848 | musicpic_00060 | pp_a75d53dbdcaf.jpg | Written audit not certified complete |
+| Airto Moreira | 848 | musicpic_00061 | pp_77b748c4a57b.jpg | Written audit not certified complete |
+| Akon | 848 | musicpic_00064 | pp_26eed6b1cda1.jpg | Written audit not certified complete |
+| Alabama Shakes | 848 | musicpic_00062 | pp_e76a53653874.jpg | Written audit not certified complete |
+| Alanis Morissette | 848 | musicpic_00065 | pp_8e064578f4c9.jpg | Written audit not certified complete |
 
 ## Held candidates
 
@@ -22,3 +26,5 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 ## Validation
 
 Six new questions: ZIP 1,058 pack files literal ID and filename scan and picture-answer overlap scan; eight changed master packs checked for literal collisions. Pack 848 filename absent across all seven branch trees. Original Wikimedia Commons metadata and licences checked; JPEG dimensions, markers, size and matching Git blob hashes verified. Activity assets and credits commit `1183c15b430f8403f35d0625adb43075aa94c18c`. Actual display test and Render approval outstanding. Full semantic review of all unrelated bank records not certified.
+
+Four additional questions: scanned 1,058 ZIP pack files and nine post-ZIP changed master packs for literal IDs and filenames; checked original Commons licence metadata against staged credits. Three stems clarified to match source descriptions. JPEG markers, dimensions and cross-repository blob hashes checked. Activity assets and credits: `857919a73f92743974007f1e8fbcddcf10f73bfd`. Full semantic audit and actual display test not certified; Render approval pending.
