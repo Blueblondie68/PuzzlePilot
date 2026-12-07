@@ -2994,7 +2994,7 @@ const questions = [
     "id": "music_23629",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which position did Say You'll Stay Until Tomorrow reach on Billboard's Top Country Albums chart?",
+    "question": "Which position did Tom Jones's album Say You'll Stay Until Tomorrow occupy on Billboard's Hot Country LPs chart dated 2 April 1977?",
     "answers": [
       "Number 1",
       "Number 12",
@@ -3009,7 +3009,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Country charts",
-      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)"
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)",
+      "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1977/Billboard%201977-04-02.pdf#page=36"
     ],
     "dailyEligible": true
   },
