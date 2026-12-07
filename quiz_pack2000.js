@@ -7185,7 +7185,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://musicbrainz.org/release/473fc30e-0243-4d74-9cef-cfc6d73822c3"
+      "Source: https://musicbrainz.org/release/473fc30e-0243-4d74-9cef-cfc6d73822c3",
+      "Source: https://www.officialcharts.com/albums/tom-jones-surrounded-by-time/"
     ],
     "dailyEligible": true
   },
@@ -7208,7 +7209,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.allmusic.com/album/release/surrounded-by-time-mr0005375652"
+      "Source: https://www.allmusic.com/album/release/surrounded-by-time-mr0005375652",
+      "Source: https://www.allmusic.com/album/surrounded-by-time-mw0003473492"
     ],
     "dailyEligible": true
   },
@@ -7231,7 +7233,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/473fc30e-0243-4d74-9cef-cfc6d73822c3"
+      "Source: https://musicbrainz.org/release/473fc30e-0243-4d74-9cef-cfc6d73822c3",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7254,7 +7257,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7277,7 +7281,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7300,7 +7305,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7308,7 +7314,7 @@ const questions = [
     "id": "music_23810",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which Michael Kiwanuka composition did Tom Jones record for Surrounded by Time?",
+    "question": "Which song co-written by Michael Kiwanuka and Paul Butler did Tom Jones record for Surrounded by Time?",
     "answers": [
       "Love & Hate",
       "I Won't Lie",
@@ -7323,7 +7329,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x",
+      "Source: https://musicbrainz.org/release/473fc30e-0243-4d74-9cef-cfc6d73822c3"
     ],
     "dailyEligible": true
   },
@@ -7346,7 +7354,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7369,7 +7378,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7377,7 +7387,7 @@ const questions = [
     "id": "music_23813",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Who wrote Ol' Mother Earth, recorded by Tom Jones in 2021?",
+    "question": "Who wrote Ol' Mother Earth, included on Tom Jones's 2021 album Surrounded by Time?",
     "answers": [
       "Tony Joe White",
       "Kris Kristofferson",
@@ -7392,7 +7402,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x",
+      "Source: https://musicbrainz.org/release/473fc30e-0243-4d74-9cef-cfc6d73822c3"
     ],
     "dailyEligible": true
   },
@@ -7415,7 +7427,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7438,7 +7451,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7461,7 +7475,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7484,7 +7499,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7507,7 +7523,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7530,7 +7547,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7553,7 +7571,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/"
+      "Source: https://www.universalmusic.it/popular-music/album/surrounded-by-time_34191058599/",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/f3bypro8x8e9x"
     ],
     "dailyEligible": true
   },
@@ -7584,7 +7603,7 @@ const questions = [
     "id": "music_23822",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "In which year did Tom Jones leave The Voice UK for the first time, before returning to the coaching panel?",
+    "question": "In which broadcast year was Tom Jones absent from The Voice UK coaching panel before returning for the 2017 series?",
     "answers": [
       "2020",
       "2016",
@@ -7599,7 +7618,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.rte.ie/entertainment/2026/0909/1590914-imbruglia-doesnt-understand-tom-joness-the-voice-exit/"
+      "Source: https://www.rte.ie/entertainment/2026/0909/1590914-imbruglia-doesnt-understand-tom-joness-the-voice-exit/",
+      "Source: https://www.itv.com/news/2015-08-14/tom-jones-to-leave-the-voice-as-new-judging-panel-revealed",
+      "Source: https://www.itv.com/news/2016-09-29/sir-tom-jones-returns-to-the-voice-uk"
     ],
     "dailyEligible": true
   },
