@@ -61,3 +61,9 @@ The 112 group photo and the early Queen bassists remain on the rights checklist.
 - 2 more questions for seeds. [Questions and source checklist](seeds/README.md)
 
 - 2 more questions for nuts. [Questions and source checklist](nuts/README.md)
+
+## Resume point
+
+The latest expansion adds 36 questions across six collections. The staged totals are 45 birds, 41 other animals, 22 fruit, 30 vegetables, 7 seeds and 12 nuts. The seed and nut additions include fennel at a stated scale and bunya nuts beside their cone.
+
+Start the next pass with confirmed domestic breed photographs and live reptile and amphibian images. Review the cassowary and red-crowned crane alternatives, then look for close views of jackfruit, breadfruit and harvested samphire. Prioritise nuts and seeds with a shell, pod or scale visible. The subject checklists record the individual image leads and holds.

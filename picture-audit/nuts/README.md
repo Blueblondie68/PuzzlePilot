@@ -42,3 +42,7 @@ Peanuts are included under their culinary name and shown in and out of the pod. 
 | Kola nut | nutpic_00011 | [Asset and credits](attribution.md) |
 
 Pine nuts are shown in context in a pinyon cone. Pecan remains open while the alternate attribution and download are unresolved.
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Bunya nuts | nutpic_00012 | [Asset and credits](attribution.md) |

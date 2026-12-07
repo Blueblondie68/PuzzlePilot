@@ -264,5 +264,29 @@ module.exports = [
       "file": "pp_8b167b8ccffa.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00012",
+    "category": "Food & Drink",
+    "topic": "Bunya nuts",
+    "question": "Which nuts are pictured next to the large green cone of an Australian bunya pine?",
+    "answers": [
+      "Chestnuts",
+      "Pecans",
+      "Bunya nuts",
+      "Macadamias"
+    ],
+    "correctAnswer": "Bunya nuts",
+    "difficulty": "Hard",
+    "tags": [
+      "Bunya nuts",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_3a63b4eba29b.jpg"
+    },
+    "dailyEligible": true
   }
 ];
