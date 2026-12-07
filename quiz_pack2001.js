@@ -1482,6 +1482,406 @@ const questions = [
       "Source: https://www.countryschatter.com/2025/03/cmt-reveals-next-women-of-country-class-of-2025/?rel=author"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23978",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Who directed the official music video for Austin released in April 2024?",
+    "answers": [
+      "Seth Halter",
+      "Hunter Moreno",
+      "Dave Meyers",
+      "Joseph Kahn"
+    ],
+    "correctAnswer": "Hunter Moreno",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Music videos",
+      "Source: https://people.com/dasha-austin-music-video-jxdn-behind-the-scenes-exclusive-8637896",
+      "Source: https://pmstudio.com/music/20240426-22736"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23979",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which performer appeared as Dasha's love interest in the April 2024 Austin music video?",
+    "answers": [
+      "Jxdn",
+      "Benson Boone",
+      "Alex Warren",
+      "Noah Kahan"
+    ],
+    "correctAnswer": "Jxdn",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Music videos",
+      "Source: https://people.com/dasha-austin-music-video-jxdn-behind-the-scenes-exclusive-8637896"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23980",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "In which US state was the April 2024 Austin music video filmed at Rebel Ranch?",
+    "answers": [
+      "Texas",
+      "Arizona",
+      "California",
+      "Tennessee"
+    ],
+    "correctAnswer": "Tennessee",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Music videos",
+      "Source: https://people.com/dasha-austin-music-video-jxdn-behind-the-scenes-exclusive-8637896"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23981",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which state hosted the 2024 CMT Music Awards at which Dasha performed Austin?",
+    "answers": [
+      "Tennessee",
+      "Georgia",
+      "Texas",
+      "Nevada"
+    ],
+    "correctAnswer": "Texas",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Live performances",
+      "Source: https://countrynow.com/watch-dasha-unveils-cinematic-music-video-for-breakout-hit-austin/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23982",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "On which track from What Happens Now? is Steinza credited as producer?",
+    "answers": [
+      "42",
+      "Drown Me",
+      "Share This City",
+      "King of California"
+    ],
+    "correctAnswer": "Drown Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://musicbrainz.org/release/2ed5d593-f422-4b56-94a8-2b52c4e2b1f5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23983",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which singer-songwriter co-wrote Share This City with Dasha and Travis Heidelman?",
+    "answers": [
+      "Keir Gibson",
+      "Adam Wendler",
+      "Cole Hutzler",
+      "James Bairian"
+    ],
+    "correctAnswer": "Keir Gibson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://musicbrainz.org/release/2ed5d593-f422-4b56-94a8-2b52c4e2b1f5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23984",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which instrument did Ronin Kiekbusch play on Dasha's recording of 42?",
+    "answers": [
+      "Fiddle",
+      "Harmonica",
+      "Banjo",
+      "Electric guitar"
+    ],
+    "correctAnswer": "Electric guitar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23985",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Who is credited with playing fiddle on Dasha's Didn't I?",
+    "answers": [
+      "Melissa Folzenlogen",
+      "Lily Honigberg",
+      "Lauren Conklin Johnson",
+      "Ethan Moffitt"
+    ],
+    "correctAnswer": "Lauren Conklin Johnson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23986",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Who is credited as producer alongside KK Johnson on Dasha's Didn't I?",
+    "answers": [
+      "Evan Blair",
+      "Ben Johnson",
+      "Steinza",
+      "Jack Schrepferman"
+    ],
+    "correctAnswer": "Ben Johnson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23987",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Who played fiddle on both Ain't No Friend of Mine and Leaving Don't Mean Goodbye?",
+    "answers": [
+      "Lily Honigberg",
+      "Melissa Folzenlogen",
+      "Lauren Conklin Johnson",
+      "Ethan Moffitt"
+    ],
+    "correctAnswer": "Lily Honigberg",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23988",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Who played drums on Dasha's Bye Bye Bye?",
+    "answers": [
+      "Evan Blair",
+      "Austin Seltzer",
+      "Nathan Dantzler",
+      "Travis Heidelman"
+    ],
+    "correctAnswer": "Travis Heidelman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23989",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "What is the opening track on Dasha's original Dirty Blonde album?",
+    "answers": [
+      "Nervous",
+      "Blonde",
+      "Dirty",
+      "Olivia"
+    ],
+    "correctAnswer": "Dirty",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Tracks",
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
+      "Source: https://arteest.co/album/dasha-dirty-blonde"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23990",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Complete the title of a track on Dirty Blonde: Make a ___.",
+    "answers": [
+      "Wish",
+      "Scene",
+      "Change",
+      "Promise"
+    ],
+    "correctAnswer": "Scene",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Missing title word",
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
+      "Source: https://arteest.co/album/dasha-dirty-blonde"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23991",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which number is the title of the eleventh track on Dirty Blonde?",
+    "answers": [
+      "16",
+      "18",
+      "21",
+      "42"
+    ],
+    "correctAnswer": "16",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Tracks",
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
+      "Source: https://arteest.co/album/dasha-dirty-blonde"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23992",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which Kane Brown song was re-recorded with Dasha and other High Road tourmates in 2025?",
+    "answers": [
+      "Backseat Driver",
+      "Miles on It",
+      "Bury Me in Georgia",
+      "Says I Can"
+    ],
+    "correctAnswer": "Says I Can",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Collaborations",
+      "Source: https://prep.sonymusicnashville.com/artist/kane-brown/",
+      "Source: https://countrynow.com/kane-brown-taps-tourmates-ashley-cooke-mitchell-tenpenny-scotty-mccreery-dasha-for-says-i-can-the-high-road-tour-version/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23993",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Which female country singer joined Dasha on the High Road Tour Version of Says I Can?",
+    "answers": [
+      "Kelsea Ballerini",
+      "Megan Moroney",
+      "Ashley Cooke",
+      "Lainey Wilson"
+    ],
+    "correctAnswer": "Ashley Cooke",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Collaborations",
+      "Source: https://prep.sonymusicnashville.com/artist/kane-brown/",
+      "Source: https://countrynow.com/kane-brown-taps-tourmates-ashley-cooke-mitchell-tenpenny-scotty-mccreery-dasha-for-says-i-can-the-high-road-tour-version/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23994",
+    "category": "Music",
+    "topic": "Dasha",
+    "question": "Who originally recorded the festive song Driving Home for Christmas, later covered by Dasha?",
+    "answers": [
+      "Elton John",
+      "Chris Rea",
+      "George Michael",
+      "Bryan Adams"
+    ],
+    "correctAnswer": "Chris Rea",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Dasha",
+      "Artist: Dasha",
+      "Country pop",
+      "Cover versions",
+      "Source: https://music.apple.com/us/song/1847786079",
+      "Source: https://www.officialcharts.com/songs/chris-rea-driving-home-for-christmas/"
+    ],
+    "dailyEligible": true
   }
 ];
 
