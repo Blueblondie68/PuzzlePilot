@@ -551,5 +551,71 @@ module.exports = [
                 "Music",
                 "Source: https://www.whatsong.org/movie/grown-ups-2"
             ]
+        },
+        {
+            "id": "film_16456",
+            "question": "Which category did Grown Ups 2 win at the 2014 People’s Choice Awards?",
+            "answers": [
+                "Favourite Action Movie",
+                "Favourite Dramatic Movie",
+                "Favourite Comedic Movie",
+                "Favourite Family Movie"
+            ],
+            "correctAnswer": "Favourite Comedic Movie",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Grown Ups 2",
+            "category": "Film",
+            "tags": [
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Awards",
+                "Source: https://www.etonline.com/news/142334_People_Choice_Awards_2014_Winner_List"
+            ]
+        },
+        {
+            "id": "film_16457",
+            "question": "What does Lenny admit to Roxanne about the deciding shot of the basketball rematch in Grown Ups?",
+            "answers": [
+                "He was trying to pass to Greg",
+                "He missed it deliberately",
+                "He thought the game was already over",
+                "He lost sight of the basket in the sun"
+            ],
+            "correctAnswer": "He missed it deliberately",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Grown Ups",
+            "category": "Film",
+            "tags": [
+                "Grown Ups franchise",
+                "Film: Grown Ups",
+                "2010",
+                "Storyline",
+                "Source: https://en.wikipedia.org/wiki/Grown_Ups_(film)"
+            ]
+        },
+        {
+            "id": "film_16458",
+            "question": "How does Tommy help Lenny look tough in front of Keith in Grown Ups 2?",
+            "answers": [
+                "He deliberately loses their fight",
+                "He lets him win a swimming race",
+                "He gives him the winning basketball",
+                "He makes Lenny a referee"
+            ],
+            "correctAnswer": "He deliberately loses their fight",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Grown Ups 2",
+            "category": "Film",
+            "tags": [
+                "Grown Ups franchise",
+                "Film: Grown Ups 2",
+                "2013",
+                "Storyline",
+                "Source: https://en.wikipedia.org/wiki/Grown_Ups_2"
+            ]
         }
 ];

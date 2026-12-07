@@ -429,6 +429,8 @@ Expansion added 5 questions, IDs `film_15709`–`film_15713`, for 22 total. Adde
 
 Packs 933, 935, 937, 939 and 941 retain individually documented open research.
 
+**Signed off for both released features.** Added three questions, `film_16456`–`film_16458`, for 28. Both story resolutions are represented. The sequel’s People’s Choice win complements the original’s MTV record. The identified songs and verified placements provide music coverage for both films. The available listings did not establish every cue’s placement, so unsupported assignments were omitted.
+
 ### Pack 943 — Guardians of the Galaxy
 
 37 new questions, IDs `film_15445`–`film_15481`. The three standalone MCU features, the Holiday Special, the LEGO Thanos Threat and both sets of I Am Groot shorts. Avengers crossovers remain covered in their own pack.
@@ -653,4 +655,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 937’s Ninja Battles screen credits and live-action awards and location mapping. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 943’s remaining short-film credits and earlier effects awards. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
