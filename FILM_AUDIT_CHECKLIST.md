@@ -585,13 +585,15 @@ Expansion added 16 questions, IDs `film_16262`–`film_16277`, for 42 total. Ver
 
 **Final coverage review in progress.** Added two questions, `film_16419`–`film_16420`, for 44 total. Wong Kar-wai’s interview documents the US edit’s more linear presentation compared with Berlin. The Asian Film Awards Academy confirms Alfred Yau’s shared production design credit. Regional edits are editions of one film. Detailed cut comparison and lesser festival awards for the wider group remain open. **Sign-off pending.**
 
-Resume with Pack 981’s companion-film segments and specialist awards.
+
 
 ### Pack 981 — Jackass
 
 14 new questions, IDs `film_16132`–`film_16145`. Covers the five main features through Best and Last, the three .5 companion films and both Bad Grandpa releases. Episodic television and solo cast projects remain outside this film pack.
 
 Expansion added 5 questions, IDs `film_16318`–`film_16322`, for 19 total. Added cast and production credits from the main cycle and Bad Grandpa, including its Oscar nominees. Paramount’s Best and Last streaming release was confirmed. Individual .5 segments and other specialist awards remain follow-up research.
+
+**Final coverage review in progress.** Added three questions, `film_16421`–`film_16423`, for 22 total. The licensed Jackass 3.5 clip verifies Jeff Tremaine’s credit and the Bam Cam segment. MTV’s own announcement confirms the Best Kiss win for Jackass Forever. The segment inventory across the .5 companion films and further specialist awards remain open. Episodic television and solo projects stay outside scope. **Sign-off pending.**
 
 ### Pack 983 — Jack Reacher
 

@@ -419,5 +419,71 @@ module.exports = [
             "Production",
             "Source: https://www.paramountpressexpress.com/paramount-plus/releases/?view=113229-johnny-knoxville-and-the-gang-make-one-final-raucous-return-for-jackass-best-and-last-streaming-on-paramount-september-24"
         ]
-    }
+    },
+        {
+            "id": "film_16421",
+            "question": "Who directed the companion film Jackass 3.5?",
+            "answers": [
+                "Jeff Tremaine",
+                "Bam Margera",
+                "Spike Jonze",
+                "Johnny Knoxville"
+            ],
+            "correctAnswer": "Jeff Tremaine",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jackass 3.5",
+            "category": "Film",
+            "tags": [
+                "Jackass franchise",
+                "Film: Jackass 3.5",
+                "2011",
+                "Production",
+                "Source: https://www.youtube.com/watch?v=4au4VATZfK4"
+            ]
+        },
+        {
+            "id": "film_16422",
+            "question": "What kind of camera is tested in the ‘Bam Cam’ segment of Jackass 3.5?",
+            "answers": [
+                "An instant film camera",
+                "An ultra-slow-motion camera",
+                "A 360-degree camera",
+                "A thermal imaging camera"
+            ],
+            "correctAnswer": "An ultra-slow-motion camera",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jackass 3.5",
+            "category": "Film",
+            "tags": [
+                "Jackass franchise",
+                "Film: Jackass 3.5",
+                "2011",
+                "Segments",
+                "Source: https://www.youtube.com/watch?v=4au4VATZfK4"
+            ]
+        },
+        {
+            "id": "film_16423",
+            "question": "Which category did Poopies and the snake from Jackass Forever win at the 2022 MTV Movie & TV Awards?",
+            "answers": [
+                "Best Duo",
+                "Best Fight",
+                "Best Comedic Performance",
+                "Best Kiss"
+            ],
+            "correctAnswer": "Best Kiss",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jackass Forever",
+            "category": "Film",
+            "tags": [
+                "Jackass franchise",
+                "Film: Jackass Forever",
+                "2022",
+                "Awards",
+                "Source: https://www.youtube.com/watch?v=-eb8lY226v4"
+            ]
+        }
 ];
