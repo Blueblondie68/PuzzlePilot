@@ -513,7 +513,9 @@ Expansion added 9 questions, IDs `film_16001`–`film_16009`, for 32 total. Adde
 
 Expansion added 6 questions, IDs `film_16018`–`film_16023`, for 23 total. Expanded the mystery’s supporting cast, the production location and the sequel’s voice cast and score. Further animation production and nomination records remain open.
 
-**Final coverage review in progress.** Added three questions, `film_16389`–`film_16391`, for 26 total. AFI confirms the first film’s production company. Animation World Network’s interview with the sequel’s production team verifies the studio and animation supervisor. The Alliance of Women Film Journalists’ own roster confirms the sequel’s EDA special-mention nomination. Animation-specific nomination records for the two features remain open. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16389`–`film_16391`, for 26 total. AFI confirms the first film’s production company. Animation World Network’s interview with the sequel’s production team verifies the studio and animation supervisor. The Alliance of Women Film Journalists’ own roster confirms the sequel’s EDA special-mention nomination. Animation-specific nomination records for the two features remain open.
+
+**Signed off.** 26 questions across both features. AFI and the contemporary Animation World Network interviews establish the original and sequel production coverage. The 2011 sequel’s EDA special-mention nomination remains verified by the awarding group. The available animation award records did not substantiate another nomination for either film, so further awards claims were omitted.
 
 Packs 933–957 (odd) retain individually documented research gaps.
 
@@ -667,4 +669,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 957 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957 and 989. The earlier research passes remain open wherever noted. Resume at Pack 959 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
