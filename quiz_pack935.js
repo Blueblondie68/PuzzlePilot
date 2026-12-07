@@ -661,5 +661,137 @@ module.exports = [
             "Storyline",
             "Source: https://en.wikipedia.org/wiki/Be_Cool"
         ]
-    }
+    },
+        {
+            "id": "film_16350",
+            "question": "Which Los Angeles cinema provided the interior where Chili and Karen watch Touch of Evil in Get Shorty?",
+            "answers": [
+                "Egyptian Theatre",
+                "Aero Theatre",
+                "New Beverly Cinema",
+                "Vista Theatre"
+            ],
+            "correctAnswer": "Vista Theatre",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Get Shorty",
+            "category": "Film",
+            "tags": [
+                "Get Shorty franchise",
+                "Film: Get Shorty",
+                "1995",
+                "Filming locations",
+                "Source: https://www.imdb.com/title/tt0113161/locations/"
+            ]
+        },
+        {
+            "id": "film_16351",
+            "question": "Which Los Angeles restaurant hosted the scene in Get Shorty where Harry, Martin, Chili and Karen meet over a meal?",
+            "answers": [
+                "The Ivy",
+                "The Polo Lounge",
+                "Spago",
+                "Musso & Frank Grill"
+            ],
+            "correctAnswer": "The Ivy",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Get Shorty",
+            "category": "Film",
+            "tags": [
+                "Get Shorty franchise",
+                "Film: Get Shorty",
+                "1995",
+                "Filming locations",
+                "Source: https://www.imdb.com/title/tt0113161/locations/"
+            ]
+        },
+        {
+            "id": "film_16352",
+            "question": "Which Booker T. & the M.G.’s instrumental features on the Get Shorty soundtrack?",
+            "answers": [
+                "Hip Hug-Her",
+                "Time Is Tight",
+                "Green Onions",
+                "Soul Limbo"
+            ],
+            "correctAnswer": "Green Onions",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Get Shorty",
+            "category": "Film",
+            "tags": [
+                "Get Shorty franchise",
+                "Film: Get Shorty",
+                "1995",
+                "Music",
+                "Source: https://www.imdb.com/title/tt0113161/soundtrack/"
+            ]
+        },
+        {
+            "id": "film_16353",
+            "question": "Which Fairfax Avenue deli was used for Raji’s meeting with Joe Loop in Be Cool?",
+            "answers": [
+                "Brent’s Deli",
+                "Langer’s Deli",
+                "Nate ’n Al’s",
+                "Canter’s Deli"
+            ],
+            "correctAnswer": "Canter’s Deli",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Be Cool",
+            "category": "Film",
+            "tags": [
+                "Get Shorty franchise",
+                "Film: Be Cool",
+                "2005",
+                "Filming locations",
+                "Source: https://cantersdeli.com/story"
+            ]
+        },
+        {
+            "id": "film_16354",
+            "question": "In which Massachusetts town was the Aerosmith concert footage for Be Cool filmed?",
+            "answers": [
+                "Worcester",
+                "Mansfield",
+                "Springfield",
+                "Lowell"
+            ],
+            "correctAnswer": "Mansfield",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Be Cool",
+            "category": "Film",
+            "tags": [
+                "Get Shorty franchise",
+                "Film: Be Cool",
+                "2005",
+                "Filming locations",
+                "Source: https://www.imdb.com/title/tt0377471/locations/"
+            ]
+        },
+        {
+            "id": "film_16355",
+            "question": "Which Earth, Wind & Fire song is credited on the Be Cool soundtrack?",
+            "answers": [
+                "Boogie Wonderland",
+                "Fantasy",
+                "September",
+                "Shining Star"
+            ],
+            "correctAnswer": "Fantasy",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Be Cool",
+            "category": "Film",
+            "tags": [
+                "Get Shorty franchise",
+                "Film: Be Cool",
+                "2005",
+                "Music",
+                "Source: https://www.imdb.com/title/tt0377471/soundtrack/"
+            ]
+        }
 ];

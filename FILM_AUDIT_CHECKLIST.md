@@ -387,6 +387,10 @@ Pack 933 adds five questions, `film_16345`–`film_16349`, for 55 total. The Epi
 
 Expansion added 8 questions, IDs `film_15680`–`film_15687`, for 30 total. Expanded both films with supporting performers, cameos and label and plot details. The full needle-drop lists and individual filming sites remain research gaps.
 
+**Final coverage review in progress.** Pack 935 adds six questions, `film_16350`–`film_16355`, for 36 total. Checked the Vista Theatre and Ivy restaurant listings for Get Shorty and Canter’s Deli and Mansfield concert filming for Be Cool. Canter’s own venue history confirms the production. Compared credited recordings against the available soundtrack album information and added distinct music facts for both films. The full scene-by-scene cue and location reconciliation remains open. **Sign-off pending.**
+
+Resume with Pack 937’s Ninja Battles credits and location and award records. Return to the remaining Garfield and Get Shorty cue and production leads before sign-off.
+
 ### Pack 937 — G.I. Joe
 
 30 new questions, IDs `film_15374`–`film_15403`. The 1987 animated film, three live-action features, both Reel FX films, the Ninja Battles short and the compiled Resolute film. The Transformers crossover tease remains with its host film.
