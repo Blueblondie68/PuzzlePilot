@@ -903,5 +903,71 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/Snake_Eyes:_G.I._Joe_Origins"
         ]
-    }
+    },
+        {
+            "id": "film_16356",
+            "question": "Which animation studio produced the new animation for the toy-pack DVD G.I. Joe: Ninja Battles?",
+            "answers": [
+                "Film Roman",
+                "Sunbow Productions",
+                "Reel FX",
+                "Mainframe Entertainment"
+            ],
+            "correctAnswer": "Reel FX",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "G.I. Joe: Ninja Battles",
+            "category": "Film",
+            "tags": [
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Ninja Battles",
+                "2004",
+                "Production",
+                "Source: https://www.generalsjoesreborn.com/reviews/2004/vehicles/ninjabattles.htm"
+            ]
+        },
+        {
+            "id": "film_16357",
+            "question": "What other story format came with the G.I. Joe: Ninja Battles toy set alongside the DVD?",
+            "answers": [
+                "A comic book",
+                "A video game",
+                "An illustrated novella",
+                "An audio drama"
+            ],
+            "correctAnswer": "A comic book",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "G.I. Joe: Ninja Battles",
+            "category": "Film",
+            "tags": [
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Ninja Battles",
+                "2004",
+                "Production",
+                "Source: https://www.generalsjoesreborn.com/reviews/2004/vehicles/ninjabattles.htm"
+            ]
+        },
+        {
+            "id": "film_16358",
+            "question": "Which NASA facility served as a filming location for G.I. Joe: Retaliation?",
+            "answers": [
+                "Jet Propulsion Laboratory",
+                "Stennis Space Center",
+                "Goddard Space Flight Center",
+                "Michoud Assembly Facility"
+            ],
+            "correctAnswer": "Michoud Assembly Facility",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "G.I. Joe: Retaliation",
+            "category": "Film",
+            "tags": [
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: Retaliation",
+                "2013",
+                "Filming locations",
+                "Source: https://oig.nasa.gov/wp-content/uploads/2024/02/ig-14-020.pdf#page=27"
+            ]
+        }
 ];

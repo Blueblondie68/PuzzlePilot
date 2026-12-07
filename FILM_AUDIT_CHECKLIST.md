@@ -389,13 +389,17 @@ Expansion added 8 questions, IDs `film_15680`–`film_15687`, for 30 total. Expa
 
 **Final coverage review in progress.** Pack 935 adds six questions, `film_16350`–`film_16355`, for 36 total. Checked the Vista Theatre and Ivy restaurant listings for Get Shorty and Canter’s Deli and Mansfield concert filming for Be Cool. Canter’s own venue history confirms the production. Compared credited recordings against the available soundtrack album information and added distinct music facts for both films. The full scene-by-scene cue and location reconciliation remains open. **Sign-off pending.**
 
-Resume with Pack 937’s Ninja Battles credits and location and award records. Return to the remaining Garfield and Get Shorty cue and production leads before sign-off.
+Return to the remaining Garfield and Get Shorty cue and production leads before sign-off.
 
 ### Pack 937 — G.I. Joe
 
 30 new questions, IDs `film_15374`–`film_15403`. The 1987 animated film, three live-action features, both Reel FX films, the Ninja Battles short and the compiled Resolute film. The Transformers crossover tease remains with its host film.
 
 Expansion added 11 questions, IDs `film_15688`–`film_15698`, for 41 total. Added cast and production for the animated releases and the live-action films. Outstanding research includes the Ninja Battles toy-pack credits and more detailed location and award records.
+
+**Final coverage review in progress.** Pack 937 adds three questions, `film_16356`–`film_16358`, for 44 total. Contemporary coverage of the Ninja Battles set corroborates Reel FX’s involvement and distinguishes the bundled comic from the DVD. NASA’s Inspector General report independently confirms filming for Retaliation at Michoud. The remaining individual Ninja Battles credit roll, live-action location mapping and awards archive review are open. **Sign-off pending.**
+
+Resume with Pack 939’s home-video variants and specialist craft nominations. The open points for Packs 933, 935 and 937 need reconciliation before final sign-off. The remaining priority packs and the second-pass sign-off group have had the baseline comparison only.
 
 ### Pack 939 — Gremlins
 
