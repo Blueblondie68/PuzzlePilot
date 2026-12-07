@@ -6670,6 +6670,742 @@ const questions = [
       "Source: https://www.davidbowie.com/2004"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23249",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who co-produced Tin Machine's debut album with the band?",
+    "answers": [
+      "Tim Palmer",
+      "Ken Scott",
+      "Mark Plati",
+      "David Richards"
+    ],
+    "correctAnswer": "Tim Palmer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/tin-machine"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23250",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which photographer took the images used for the three original formats of Tin Machine's debut album?",
+    "answers": [
+      "Nick Knight",
+      "Masayoshi Sukita",
+      "Greg Gorman",
+      "Edward Bell"
+    ],
+    "correctAnswer": "Masayoshi Sukita",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/tin-machine"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23251",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which pair of tracks was omitted from the original vinyl edition of Tin Machine's debut album?",
+    "answers": [
+      "Amazing and Bus Stop",
+      "Under the God and Pretty Thing",
+      "Run and Sacrifice Yourself",
+      "Crack City and Video Crime"
+    ],
+    "correctAnswer": "Run and Sacrifice Yourself",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional editions",
+      "Source: https://www.davidbowie.com/tin-machine"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23252",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which John Lennon composition appeared on Tin Machine's debut album?",
+    "answers": [
+      "Cold Turkey",
+      "Instant Karma!",
+      "Mind Games",
+      "Working Class Hero"
+    ],
+    "correctAnswer": "Working Class Hero",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/tin-machine"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23253",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which additional guitarist performed with Tin Machine at La Cigale in June 1989?",
+    "answers": [
+      "Kevin Armstrong",
+      "Adrian Belew",
+      "Earl Slick",
+      "Peter Frampton"
+    ],
+    "correctAnswer": "Kevin Armstrong",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2019/8/30/tin-machine-at-la-cigale-in-paris-1989"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23254",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bob Dylan song was included on Tin Machine's 2019 live release recorded at La Cigale?",
+    "answers": [
+      "Like a Rolling Stone",
+      "Maggie's Farm",
+      "All Along the Watchtower",
+      "Tangled Up in Blue"
+    ],
+    "correctAnswer": "Maggie's Farm",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/blog/2019/8/30/tin-machine-at-la-cigale-in-paris-1989"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23255",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which city was Tin Machine's 1989 La Cigale performance recorded?",
+    "answers": [
+      "Brussels",
+      "Amsterdam",
+      "Paris",
+      "Berlin"
+    ],
+    "correctAnswer": "Paris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring",
+      "Source: https://www.davidbowie.com/blog/2019/8/30/tin-machine-at-la-cigale-in-paris-1989"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23256",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who created the illustrations credited on Tin Machine II?",
+    "answers": [
+      "Terry Pastor",
+      "Guy Peellaert",
+      "Derek Boshier",
+      "Edward Bell"
+    ],
+    "correctAnswer": "Edward Bell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/tin-machine-ii"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23257",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who supplied the photography credited on Tin Machine II?",
+    "answers": [
+      "Sally Hershberger",
+      "Nick Knight",
+      "Masayoshi Sukita",
+      "Annie Leibovitz"
+    ],
+    "correctAnswer": "Sally Hershberger",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/tin-machine-ii"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23258",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which record label released Tin Machine II in the United States in 1991?",
+    "answers": [
+      "EMI America",
+      "Victory Music",
+      "RCA",
+      "Savage"
+    ],
+    "correctAnswer": "Victory Music",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Record labels",
+      "Source: https://www.davidbowie.com/blog/2020/6/5/tin-machine-ii-due-on-mov-next-month"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23259",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song written solely by Hunt Sales appeared on Tin Machine II?",
+    "answers": [
+      "Stateside",
+      "Betty Wrong",
+      "Sorry",
+      "Shopping for Girls"
+    ],
+    "correctAnswer": "Sorry",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/tin-machine-ii"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23260",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track was unlisted on the original Tin Machine II album?",
+    "answers": [
+      "A Big Hurt",
+      "Amlapura",
+      "One Shot",
+      "Hammerhead"
+    ],
+    "correctAnswer": "Hammerhead",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/tin-machine-ii"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23261",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Roxy Music composition appears on both Tin Machine II and the band's live album Oy Vey, Baby?",
+    "answers": [
+      "If There Is Something",
+      "Virginia Plain",
+      "Do the Strand",
+      "In Every Dream Home a Heartache"
+    ],
+    "correctAnswer": "If There Is Something",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/2004/2004/11/10/guide-to-the-music-of-db-book-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23262",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Tin Machine II single was performed during the band's final US television appearance on Saturday Night Live?",
+    "answers": [
+      "One Shot",
+      "Baby Universal",
+      "You Belong in Rock n' Roll",
+      "Under the God"
+    ],
+    "correctAnswer": "Baby Universal",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.davidbowie.com/blog/tag/2020%2BJanuary"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23263",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who played lead guitar on Bowie's 1990 Sound+Vision tour?",
+    "answers": [
+      "Reeves Gabrels",
+      "Mick Ronson",
+      "Adrian Belew",
+      "Peter Frampton"
+    ],
+    "correctAnswer": "Adrian Belew",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/about"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23264",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which choreographer provided art direction for Bowie's Sound+Vision tour?",
+    "answers": [
+      "Matthew Bourne",
+      "Michael Clark",
+      "Wayne McGregor",
+      "Édouard Lock"
+    ],
+    "correctAnswer": "Édouard Lock",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Tour production",
+      "Source: https://www.davidbowie.com/about"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23265",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which Canadian city did the 1990 Sound+Vision tour begin?",
+    "answers": [
+      "Quebec City",
+      "Montreal",
+      "Vancouver",
+      "Toronto"
+    ],
+    "correctAnswer": "Quebec City",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring",
+      "Source: https://www.davidbowie.com/blog?offset=1751810371608"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23266",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which compilation topped the UK album chart during Bowie's 1990 Sound+Vision tour?",
+    "answers": [
+      "Bowie Now",
+      "Changesbowie",
+      "Rare",
+      "Best of Bowie"
+    ],
+    "correctAnswer": "Changesbowie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/blog?offset=1751810371608"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23267",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which photographer took the principal cover photograph for Black Tie White Noise?",
+    "answers": [
+      "Frank Ockenfels 3",
+      "Steve Schapiro",
+      "Nick Knight",
+      "Brian Duffy"
+    ],
+    "correctAnswer": "Nick Knight",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/black-tie-white-noise"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23268",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which company was credited for the graphic design of both Tin Machine II and Black Tie White Noise?",
+    "answers": [
+      "Hipgnosis",
+      "Stylorouge",
+      "The Designers Republic",
+      "Reiner Design Consultants"
+    ],
+    "correctAnswer": "Reiner Design Consultants",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/black-tie-white-noise"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23269",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which jazz trumpeter contributed to Black Tie White Noise?",
+    "answers": [
+      "Lester Bowie",
+      "Miles Davis",
+      "Wynton Marsalis",
+      "Freddie Hubbard"
+    ],
+    "correctAnswer": "Lester Bowie",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23270",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which group originally recorded Nite Flights, later covered on Black Tie White Noise?",
+    "answers": [
+      "Roxy Music",
+      "The Walker Brothers",
+      "Cream",
+      "The Hollies"
+    ],
+    "correctAnswer": "The Walker Brothers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23271",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track on Black Tie White Noise was originally recorded by Morrissey for Your Arsenal?",
+    "answers": [
+      "I Feel Free",
+      "Miracle Goodnight",
+      "I Know It's Gonna Happen Someday",
+      "Nite Flights"
+    ],
+    "correctAnswer": "I Know It's Gonna Happen Someday",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23272",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track on Black Tie White Noise was omitted from the original vinyl edition but included on the twelve-track CD?",
+    "answers": [
+      "Pallas Athena",
+      "Jump They Say",
+      "Nite Flights",
+      "Looking for Lester"
+    ],
+    "correctAnswer": "Looking for Lester",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Formats",
+      "Source: https://www.davidbowie.com/black-tie-white-noise"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23273",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song was included as a bonus track on the original CD edition of Black Tie White Noise?",
+    "answers": [
+      "Lucy Can't Dance",
+      "Real Cool World",
+      "Pallas Athena",
+      "Miracle Goodnight"
+    ],
+    "correctAnswer": "Lucy Can't Dance",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Formats",
+      "Source: https://www.davidbowie.com/black-tie-white-noise"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23274",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which language was used for an alternative vocal version of Don't Let Me Down and Down, later included on the 2003 reissue?",
+    "answers": [
+      "Spanish",
+      "Indonesian",
+      "Italian",
+      "Japanese"
+    ],
+    "correctAnswer": "Indonesian",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional releases",
+      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23275",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which remixing duo provided the Dub Oddity version of Jump They Say?",
+    "answers": [
+      "The Chemical Brothers",
+      "Orbital",
+      "Leftfield",
+      "Pet Shop Boys"
+    ],
+    "correctAnswer": "Leftfield",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23276",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who co-produced The Buddha of Suburbia with Bowie?",
+    "answers": [
+      "Nile Rodgers",
+      "Tim Palmer",
+      "Mark Plati",
+      "David Richards"
+    ],
+    "correctAnswer": "David Richards",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/the-buddha-of-suburbia"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23277",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist appears on the closing version of the title track of The Buddha of Suburbia?",
+    "answers": [
+      "Lenny Kravitz",
+      "Slash",
+      "Reeves Gabrels",
+      "Adrian Belew"
+    ],
+    "correctAnswer": "Lenny Kravitz",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/the-buddha-of-suburbia"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23278",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who wrote the novel adapted for the BBC series The Buddha of Suburbia?",
+    "answers": [
+      "Salman Rushdie",
+      "Hanif Kureishi",
+      "Ian McEwan",
+      "Kazuo Ishiguro"
+    ],
+    "correctAnswer": "Hanif Kureishi",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.davidbowie.com/2007/2007/06/19/the-buddha-of-suburbia-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23279",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which photographer supplied the images used for the original American edition of The Buddha of Suburbia?",
+    "answers": [
+      "Nick Knight",
+      "John Jetford",
+      "Frank Ockenfels 3",
+      "Greg Gorman"
+    ],
+    "correctAnswer": "Frank Ockenfels 3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/the-buddha-of-suburbia"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23280",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "How many days did Bowie say he took to write and record The Buddha of Suburbia?",
+    "answers": [
+      "10",
+      "15",
+      "21",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording history",
+      "Source: https://www.davidbowie.com/2007/2007/06/19/the-buddha-of-suburbia-press-release"
+    ],
+    "dailyEligible": true
   }
 ];
 
