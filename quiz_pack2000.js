@@ -3459,7 +3459,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography"
+      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography",
+      "Source: https://www.tomjones.com/blog/discography/what-a-night"
     ],
     "dailyEligible": true
   },
@@ -3482,7 +3483,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography"
+      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography",
+      "Source: https://austriancharts.at/artist/Tom_Jones"
     ],
     "dailyEligible": true
   },
@@ -3490,14 +3492,14 @@ const questions = [
     "id": "music_23650",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which label released Tom Jones's 1983 album Don't Let Our Dreams Die Young?",
+    "question": "Which record label is credited on the original 1983 US release of Tom Jones's Don't Let Our Dreams Die Young?",
     "answers": [
-      "Polydor",
+      "Mercury",
       "Jive",
       "Epic",
       "Capitol"
     ],
-    "correctAnswer": "Polydor",
+    "correctAnswer": "Mercury",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -3505,7 +3507,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography"
+      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography",
+      "Source: https://music.apple.com/us/album/dont-let-our-dreams-die-young/1443597230",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
     ],
     "dailyEligible": true
   },
@@ -3528,7 +3532,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Country charts",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://www.musicvf.com/Tom%2BJones.songs"
     ],
     "dailyEligible": true
   },
@@ -3551,7 +3556,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Lady_Lay_Down"
+      "Source: https://en.wikipedia.org/wiki/Lady_Lay_Down",
+      "Source: https://www.swedishcharts.com/showitem.asp?cat=s&interpret=Tom+Jones&titel=Lady+Lay+Down"
     ],
     "dailyEligible": true
   },
@@ -3574,7 +3580,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Country charts",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://www.musicvf.com/Tom%2BJones.songs"
     ],
     "dailyEligible": true
   },
@@ -3597,7 +3604,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Country charts",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://www.musicvf.com/Tom%2BJones.songs"
     ],
     "dailyEligible": true
   },
@@ -3620,7 +3628,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Management",
-      "Source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/tom-jones"
+      "Source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/tom-jones",
+      "Source: https://www.tomjones.com/blog/tomography/1986-a-sad-loss"
     ],
     "dailyEligible": true
   },
@@ -3712,7 +3721,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Musical theatre",
-      "Source: https://en.wikipedia.org/wiki/Matador_(English_musical)"
+      "Source: https://en.wikipedia.org/wiki/Matador_(English_musical)",
+      "Source: https://www.tomjones.com/blog/discography/matador-the-musical-life-of-el-cordobes"
     ],
     "dailyEligible": true
   },
@@ -3743,14 +3753,14 @@ const questions = [
     "id": "music_23661",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which single from Matador followed A Boy from Nowhere into the UK chart in January 1988?",
+    "question": "Which single from Matador followed A Boy from Nowhere into the UK chart in December 1987 and continued charting in January 1988?",
     "answers": [
       "Move Closer",
       "At This Moment",
       "Till",
-      "Born to Be Me"
+      "I Was Born to Be Me"
     ],
-    "correctAnswer": "Born to Be Me",
+    "correctAnswer": "I Was Born to Be Me",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -3758,7 +3768,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Singles",
-      "Source: https://theartofnoiseonline.com/TOM-JONES.php"
+      "Source: https://theartofnoiseonline.com/TOM-JONES.php",
+      "Source: https://www.officialcharts.com/charts/singles-chart/19880117/7501/",
+      "Source: https://www.chartreign.com/song/140542?chart=uk-singles"
     ],
     "dailyEligible": true
   },
@@ -3850,7 +3862,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/at-this-moment-album_fhuepp.html"
     ],
     "dailyEligible": true
   },
@@ -3873,7 +3886,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Albums",
-      "Source: https://musicbrainz.org/release/f1354c69-9ba5-31f4-baf6-6f832e78e3e5"
+      "Source: https://musicbrainz.org/release/f1354c69-9ba5-31f4-baf6-6f832e78e3e5",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/at-this-moment-album_fhuepp.html"
     ],
     "dailyEligible": true
   },
@@ -3896,7 +3910,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/at-this-moment-album_fhuepp.html"
     ],
     "dailyEligible": true
   },
@@ -3919,7 +3934,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/at-this-moment-album_fhuepp.html"
     ],
     "dailyEligible": true
   },
@@ -3942,7 +3958,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/at-this-moment-album_fhuepp.html"
     ],
     "dailyEligible": true
   },
@@ -3965,7 +3982,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/at-this-moment-album_fhuepp.html"
     ],
     "dailyEligible": true
   },
@@ -3988,7 +4006,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/at-this-moment-album_fhuepp.html"
     ],
     "dailyEligible": true
   },
