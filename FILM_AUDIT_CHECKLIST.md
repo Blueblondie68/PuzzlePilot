@@ -451,6 +451,10 @@ Expansion added 16 questions, IDs `film_15664`–`film_15679`, for 44 total. Exp
 
 Expansion added 18 questions, IDs `film_15595`–`film_15612`, for 50 total. Expanded all six films with supporting characters, the sequel cuts, source-quest casting and music. Outstanding research includes regional cuts of The Source, anime production history and independently sourced award records.
 
+**Final coverage review in progress.** Added two questions, `film_16378`–`film_16379`, for 52 total. The animation credits and contemporary production reporting identify Madhouse. The Japanese theatrical listing establishes a 2008 director’s-cut release of the same anime feature. The Source’s regional edit differences and independent awards corroboration remain open. **Sign-off pending.**
+
+Resume with Pack 951’s later television-film score credits and home-video production records. Packs 933–949 (odd) retain individually documented research gaps. The other 49 requested packs have had the baseline comparison only.
+
 ### Pack 951 — Home Alone
 
 32 new questions, IDs `film_15563`–`film_15594`. All six released features, including both television films and the Disney+ entry. Covers the separate families, disguises and misadventures, the original film’s Oscar recognition and the New York locations. Advertisements and the independent web-series appearance remain outside the pack.

@@ -1101,5 +1101,49 @@ module.exports = [
             "Voice cast",
             "Source: https://manhwaindex.com/anime/highlander-the-search-for-vengeance"
         ]
-    }
+    },
+        {
+            "id": "film_16378",
+            "question": "Which Japanese studio handled animation production for Highlander: The Search for Vengeance?",
+            "answers": [
+                "Production I.G",
+                "Studio Bones",
+                "Madhouse",
+                "Gonzo"
+            ],
+            "correctAnswer": "Madhouse",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Highlander: The Search for Vengeance",
+            "category": "Film",
+            "tags": [
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Production",
+                "Source: https://www.imdb.com/title/tt0465657/companycredits/"
+            ]
+        },
+        {
+            "id": "film_16379",
+            "question": "In which country was the director’s cut of Highlander: The Search for Vengeance given a theatrical release in 2008?",
+            "answers": [
+                "United States",
+                "France",
+                "United Kingdom",
+                "Japan"
+            ],
+            "correctAnswer": "Japan",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Highlander: The Search for Vengeance",
+            "category": "Film",
+            "tags": [
+                "Highlander franchise",
+                "Film: Highlander: The Search for Vengeance",
+                "2007",
+                "Release editions",
+                "Source: https://www.imdb.com/title/tt0465657/companycredits/"
+            ]
+        }
 ];
