@@ -8006,6 +8006,420 @@ const questions = [
       "Recording source: https://shop.decca.com/products/along-came-jones-cd"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23850",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Funny Familiar Forgotten Feelings, recorded by Tom Jones in 1967?",
+    "answers": [
+      "Jimmy Webb",
+      "Paul Anka",
+      "Mickey Newbury",
+      "Curly Putman"
+    ],
+    "correctAnswer": "Mickey Newbury",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23851",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which country singer-songwriter composed A Field of Yellow Daisies, recorded by Tom Jones in 1967?",
+    "answers": [
+      "Glen Campbell",
+      "Johnny Cash",
+      "Roger Miller",
+      "Charlie Rich"
+    ],
+    "correctAnswer": "Charlie Rich",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23852",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Mohair Sam, covered by Tom Jones on Green, Green Grass of Home?",
+    "answers": [
+      "Dallas Frazier",
+      "Merle Travis",
+      "Stan Jones",
+      "Curly Putman"
+    ],
+    "correctAnswer": "Dallas Frazier",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23853",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriter composed Two Brothers, recorded on Tom Jones's 1967 Green, Green Grass of Home album?",
+    "answers": [
+      "Barry Mason",
+      "Irving Gordon",
+      "Hal David",
+      "Don Black"
+    ],
+    "correctAnswer": "Irving Gordon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23854",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who produced Tom Jones's recording of Riders in the Sky on Green, Green Grass of Home?",
+    "answers": [
+      "Johnny Bristol",
+      "Bill Justis",
+      "Peter Sullivan",
+      "Gordon Mills"
+    ],
+    "correctAnswer": "Peter Sullivan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23855",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track closes the original 14-track UK album Green, Green Grass of Home?",
+    "answers": [
+      "Cool Water",
+      "Mohair Sam",
+      "Ring of Fire",
+      "Detroit City"
+    ],
+    "correctAnswer": "Detroit City",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23856",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musical director worked on Tom Jones's 1966 album A-Tom-ic Jones?",
+    "answers": [
+      "Les Reed",
+      "Johnny Harris",
+      "Mike Vickers",
+      "Charles Blackwell"
+    ],
+    "correctAnswer": "Les Reed",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23857",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of the second track on A-Tom-ic Jones: Face of a ___.",
+    "answers": [
+      "Dreamer",
+      "Loser",
+      "Winner",
+      "Stranger"
+    ],
+    "correctAnswer": "Loser",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23858",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a track on A-Tom-ic Jones: These Things You Don't ___.",
+    "answers": [
+      "See",
+      "Say",
+      "Forget",
+      "Know"
+    ],
+    "correctAnswer": "Forget",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23859",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track opens side two of the original UK LP A-Tom-ic Jones?",
+    "answers": [
+      "Key to My Heart",
+      "A Little You",
+      "Where Do You Belong",
+      "To Make a Big Man Cry"
+    ],
+    "correctAnswer": "To Make a Big Man Cry",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23860",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track appeared on the B-side of the original UK Decca single Thunderball?",
+    "answers": [
+      "Key to My Heart",
+      "Untrue",
+      "Breathless",
+      "Hide and Seek"
+    ],
+    "correctAnswer": "Key to My Heart",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "B-sides",
+      "Source: https://www.45cat.com/45_list_view_record.php?li=53&ls=first&pagestart=1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23861",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who conducted Tom Jones's original recording of Not Responsible?",
+    "answers": [
+      "Kenny Woodman",
+      "Johnny Harris",
+      "Les Reed",
+      "Johnnie Spence"
+    ],
+    "correctAnswer": "Johnny Harris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23862",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote the English-language adaptation of Help Yourself recorded by Tom Jones?",
+    "answers": [
+      "Don Black",
+      "Hal David",
+      "Jack Fishman",
+      "Barry Mason"
+    ],
+    "correctAnswer": "Jack Fishman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23863",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who was musical director on Tom Jones's original recording of Help Yourself?",
+    "answers": [
+      "Johnny Harris",
+      "Charles Blackwell",
+      "Mike Vickers",
+      "Kenny Woodman"
+    ],
+    "correctAnswer": "Kenny Woodman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23864",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote the English adaptation of Love Me Tonight, recorded by Tom Jones in 1969?",
+    "answers": [
+      "Barry Mason",
+      "Jack Fishman",
+      "Don Black",
+      "Gordon Mills"
+    ],
+    "correctAnswer": "Barry Mason",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23865",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriter composed Tom Jones's 1973 single Letter to Lucille?",
+    "answers": [
+      "Neil Sedaka",
+      "Tony Macaulay",
+      "Les Reed",
+      "Paul Anka"
+    ],
+    "correctAnswer": "Tony Macaulay",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23866",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Somethin' 'Bout You Baby I Like, recorded by Tom Jones in 1974?",
+    "answers": [
+      "Kris Kristofferson",
+      "Paul Williams",
+      "Richard Supa",
+      "Jimmy Webb"
+    ],
+    "correctAnswer": "Richard Supa",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23867",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which engineer is credited on Tom Jones's recording of Thunderball?",
+    "answers": [
+      "Ken Scott",
+      "Glyn Johns",
+      "Geoff Emerick",
+      "Bill Price"
+    ],
+    "correctAnswer": "Bill Price",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+    ],
+    "dailyEligible": true
   }
 ];
 
