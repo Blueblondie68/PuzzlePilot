@@ -1656,6 +1656,880 @@ const questions = [
       "Source: https://store.davidbowie.com/products/the-width-of-a-circle-2cd"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23031",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who co-produced the original Ziggy Stardust album with David Bowie?",
+    "answers": [
+      "Tony Visconti",
+      "Harry Maslin",
+      "Ken Scott",
+      "Gus Dudgeon"
+    ],
+    "correctAnswer": "Ken Scott",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23032",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who photographed the original Ziggy Stardust album sleeve?",
+    "answers": [
+      "Mick Rock",
+      "Brian Duffy",
+      "Vernon Dewhurst",
+      "Brian Ward"
+    ],
+    "correctAnswer": "Brian Ward",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23033",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who coloured Brian Ward's photographs for the original Ziggy Stardust sleeve?",
+    "answers": [
+      "Terry Pastor",
+      "Guy Peellaert",
+      "George Underwood",
+      "Philip Castle"
+    ],
+    "correctAnswer": "Terry Pastor",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23034",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "On which London street was the original Ziggy Stardust cover photographed?",
+    "answers": [
+      "Denmark Street",
+      "Heddon Street",
+      "Carnaby Street",
+      "Wardour Street"
+    ],
+    "correctAnswer": "Heddon Street",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork locations",
+      "Source: https://www.davidbowie.com/2015/2015/08/05/alternative-ziggy-stardust-sleeve-revealed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23035",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What business name appeared on the sign above Bowie on the original Ziggy Stardust cover?",
+    "answers": [
+      "Main Artery",
+      "Trident",
+      "K. West",
+      "RCA"
+    ],
+    "correctAnswer": "K. West",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/blog?offset=1658761376743"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23036",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who played drums in the Spiders from Mars during the Ziggy Stardust era?",
+    "answers": [
+      "Aynsley Dunbar",
+      "Dennis Davis",
+      "Tony Newman",
+      "Mick Woodmansey"
+    ],
+    "correctAnswer": "Mick Woodmansey",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Band personnel",
+      "Source: https://www.davidbowie.com/blog?offset=1658761376743"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23037",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who wrote It Ain't Easy, the cover version included on the original Ziggy Stardust album?",
+    "answers": [
+      "Ron Davies",
+      "Ray Davies",
+      "Lou Reed",
+      "Iggy Pop"
+    ],
+    "correctAnswer": "Ron Davies",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/blog?offset=1658761376743"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23038",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song opens side two of the original UK Ziggy Stardust LP?",
+    "answers": [
+      "Soul Love",
+      "Lady Stardust",
+      "Star",
+      "Moonage Daydream"
+    ],
+    "correctAnswer": "Lady Stardust",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/blog/2022/6/16/ziggy-stardust-is-fifty-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23039",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song was the B-side of the original 1972 Starman single?",
+    "answers": [
+      "Moonage Daydream",
+      "Lady Stardust",
+      "Suffragette City",
+      "Star"
+    ],
+    "correctAnswer": "Suffragette City",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/2002/2002/04/28/starman-released-30-years-ago-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23040",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which pub in Tolworth did the first official Ziggy Stardust UK tour begin in February 1972?",
+    "answers": [
+      "The Marquee",
+      "The Half Moon",
+      "The Red Lion",
+      "The Toby Jug"
+    ],
+    "correctAnswer": "The Toby Jug",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring",
+      "Source: https://www.davidbowie.com/2002/2002/02/10/first-ziggy-tour-kicks-off-thirty-years-ago-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23041",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which town did Bowie unveil Ziggy at a warm-up concert on 29 January 1972?",
+    "answers": [
+      "Aylesbury",
+      "Harlow",
+      "Croydon",
+      "Guildford"
+    ],
+    "correctAnswer": "Aylesbury",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring",
+      "Source: https://www.davidbowie.com/blog/2022/1/29/ziggys-first-show-is-fifty-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23042",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which BBC music programme featured the television debut of Bowie and the Spiders in February 1972?",
+    "answers": [
+      "Top of the Pops",
+      "The Old Grey Whistle Test",
+      "Disco 2",
+      "Lift Off with Ayshea"
+    ],
+    "correctAnswer": "The Old Grey Whistle Test",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.davidbowie.com/blog/2022/2/8/ziggy-and-the-spiders-tv-debut-this-day-in-1972"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23043",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song was recorded for the February 1972 Old Grey Whistle Test appearance but not broadcast until a decade later?",
+    "answers": [
+      "Five Years",
+      "Queen Bitch",
+      "Oh! You Pretty Things",
+      "Changes"
+    ],
+    "correctAnswer": "Oh! You Pretty Things",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.davidbowie.com/blog/2022/2/8/ziggy-and-the-spiders-tv-debut-this-day-in-1972"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23044",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which non-album single followed Starman in September 1972?",
+    "answers": [
+      "The Jean Genie",
+      "Drive-In Saturday",
+      "Changes",
+      "John, I'm Only Dancing"
+    ],
+    "correctAnswer": "John, I'm Only Dancing",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://www.davidbowie.com/2014/2014/09/01/when-ziggy-anchored-john-in-the-uk-chart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23045",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the UK chart peak of the original John, I'm Only Dancing single?",
+    "answers": [
+      "12",
+      "3",
+      "6",
+      "10"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/2014/2014/09/01/when-ziggy-anchored-john-in-the-uk-chart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23046",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the title of the early Ziggy Stardust album running order issued on vinyl for Record Store Day in 2024?",
+    "answers": [
+      "Divine Symmetry",
+      "Waiting in the Sky (Before the Starman Came to Earth)",
+      "The Width of a Circle",
+      "The Mercury Demos"
+    ],
+    "correctAnswer": "Waiting in the Sky (Before the Starman Came to Earth)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23047",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which studio were the December 1971 tapes used for Waiting in the Sky prepared?",
+    "answers": [
+      "Olympic Studios",
+      "Morgan Studios",
+      "Trident Studios",
+      "Advision Studios"
+    ],
+    "correctAnswer": "Trident Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23048",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the name of Bowie's Beckenham home where a 1971 acoustic demo of Ziggy Stardust was recorded?",
+    "answers": [
+      "Kenwood House",
+      "Hook End Manor",
+      "Tittenhurst Park",
+      "Haddon Hall"
+    ],
+    "correctAnswer": "Haddon Hall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Demos",
+      "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23049",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which American city's Music Hall hosted the October 1972 concert featured on the 2024 Rock 'n' Roll Star! box set?",
+    "answers": [
+      "Boston",
+      "Cleveland",
+      "Detroit",
+      "Chicago"
+    ],
+    "correctAnswer": "Boston",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23050",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Who song appears in an uptempo Ziggy-era version on Rock 'n' Roll Star! and in a slower version on Pin Ups?",
+    "answers": [
+      "Anyway, Anyhow, Anywhere",
+      "I Can't Explain",
+      "My Generation",
+      "Substitute"
+    ],
+    "correctAnswer": "I Can't Explain",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23051",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 2024 archival set contains Bowie's early Ziggy demos, rehearsals and alternative studio takes?",
+    "answers": [
+      "Divine Symmetry",
+      "Conversation Piece",
+      "Rock 'n' Roll Star!",
+      "The Gouster"
+    ],
+    "correctAnswer": "Rock 'n' Roll Star!",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Box sets",
+      "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23052",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which venue was the concert for Bowie's Live Santa Monica '72 recorded?",
+    "answers": [
+      "Hollywood Bowl",
+      "The Forum",
+      "Shrine Auditorium",
+      "Santa Monica Civic Auditorium"
+    ],
+    "correctAnswer": "Santa Monica Civic Auditorium",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/2008/2008/04/10/david-bowie-santa-monica-72-due-end-of-june"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23053",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie studio album was his first to reach number one in the UK albums chart?",
+    "answers": [
+      "Aladdin Sane",
+      "Hunky Dory",
+      "Diamond Dogs",
+      "Pin Ups"
+    ],
+    "correctAnswer": "Aladdin Sane",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/blog/2023/1/9/aladdin-sane-50th-anniversary-picture-disc-and-half-speed-mastered-lps"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23054",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which single from Aladdin Sane reached number three in the UK in 1973?",
+    "answers": [
+      "The Jean Genie",
+      "Drive-In Saturday",
+      "Time",
+      "The Prettiest Star"
+    ],
+    "correctAnswer": "Drive-In Saturday",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/blog/2023/1/9/aladdin-sane-50th-anniversary-picture-disc-and-half-speed-mastered-lps"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23055",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which photographer created the famous lightning-bolt portrait used on Aladdin Sane?",
+    "answers": [
+      "Mick Rock",
+      "Brian Ward",
+      "Brian Duffy",
+      "Terry O'Neill"
+    ],
+    "correctAnswer": "Brian Duffy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/aladdin-sane"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23056",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which of these artists shares the Aladdin Sane design credit with Brian Duffy and Celia Philo?",
+    "answers": [
+      "Terry Pastor",
+      "Guy Peellaert",
+      "George Underwood",
+      "Philip Castle"
+    ],
+    "correctAnswer": "Philip Castle",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/aladdin-sane"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23057",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song opens the original Aladdin Sane album?",
+    "answers": [
+      "Watch That Man",
+      "Time",
+      "Panic in Detroit",
+      "Cracked Actor"
+    ],
+    "correctAnswer": "Watch That Man",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/aladdin-sane"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23058",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song closes the original Aladdin Sane album?",
+    "answers": [
+      "The Prettiest Star",
+      "Lady Grinning Soul",
+      "Time",
+      "Cracked Actor"
+    ],
+    "correctAnswer": "Lady Grinning Soul",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/aladdin-sane"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23059",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which pianist's distinctive playing is heard on the title track of Aladdin Sane and Lady Grinning Soul?",
+    "answers": [
+      "Rick Wakeman",
+      "Roy Bittan",
+      "Mike Garson",
+      "Peter Robinson"
+    ],
+    "correctAnswer": "Mike Garson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2023/1/9/aladdin-sane-50th-anniversary-picture-disc-and-half-speed-mastered-lps"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23060",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song from Aladdin Sane is presented as a single edit on the bonus disc of its 2003 anniversary edition?",
+    "answers": [
+      "Watch That Man",
+      "Panic in Detroit",
+      "Lady Grinning Soul",
+      "Time"
+    ],
+    "correctAnswer": "Time",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Single versions",
+      "Source: https://www.davidbowie.com/2003/2003/05/19/virgin-records-to-release-30th-anniversary-edition-of-classic-david-bowie-album-aladdin-sane"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23061",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which city was the November 1972 live version of Drive-In Saturday used on the Aladdin Sane 30th-anniversary edition recorded?",
+    "answers": [
+      "Cleveland",
+      "Boston",
+      "Santa Monica",
+      "New York"
+    ],
+    "correctAnswer": "Cleveland",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/2003/2003/05/19/virgin-records-to-release-30th-anniversary-edition-of-classic-david-bowie-album-aladdin-sane"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23062",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which London venue did Bowie retire Ziggy Stardust in July 1973?",
+    "answers": [
+      "Royal Albert Hall",
+      "Hammersmith Odeon",
+      "Earls Court",
+      "London Palladium"
+    ],
+    "correctAnswer": "Hammersmith Odeon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring",
+      "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23063",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who directed the documentary of Bowie's final Ziggy Stardust concert?",
+    "answers": [
+      "Martin Scorsese",
+      "Alan Yentob",
+      "D. A. Pennebaker",
+      "Brett Morgen"
+    ],
+    "correctAnswer": "D. A. Pennebaker",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Concert films",
+      "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23064",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who remixed the soundtrack for the 2003 reissue of the Ziggy Stardust concert film?",
+    "answers": [
+      "Ken Scott",
+      "Harry Maslin",
+      "Nile Rodgers",
+      "Tony Visconti"
+    ],
+    "correctAnswer": "Tony Visconti",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23065",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song followed Bowie's retirement announcement at the final Ziggy Stardust concert?",
+    "answers": [
+      "Rock 'n' Roll Suicide",
+      "Suffragette City",
+      "Time",
+      "White Light/White Heat"
+    ],
+    "correctAnswer": "Rock 'n' Roll Suicide",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring",
+      "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23066",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which year was the Ziggy Stardust motion picture soundtrack first officially issued?",
+    "answers": [
+      "1973",
+      "1983",
+      "1976",
+      "1980"
+    ],
+    "correctAnswer": "1983",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.davidbowie.com/2015/2015/08/28/five-years-box-album-6-ziggy-motion-picture-2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23067",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist joined Bowie for the Jean Genie/Love Me Do medley at the final Ziggy Stardust concert?",
+    "answers": [
+      "Jimmy Page",
+      "Eric Clapton",
+      "Jeff Beck",
+      "Pete Townshend"
+    ],
+    "correctAnswer": "Jeff Beck",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Guest musicians",
+      "Source: https://www.davidbowie.com/blog/2022/8/25/moonage-daydream-album-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23068",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which compilation released in 1976 had an early pressing containing the saxophone version of John, I'm Only Dancing by mistake?",
+    "answers": [
+      "Changestwobowie",
+      "Rare",
+      "The Best of Bowie",
+      "Changesonebowie"
+    ],
+    "correctAnswer": "Changesonebowie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional editions",
+      "Source: https://www.davidbowie.com/2015/2015/12/07/john-im-only-dancing-again-released-36-years-ago"
+    ],
+    "dailyEligible": true
   }
 ];
 
