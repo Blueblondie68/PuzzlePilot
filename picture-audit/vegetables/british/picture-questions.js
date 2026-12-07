@@ -192,5 +192,53 @@ module.exports = [
       "file": "pp_b2897f4d0564.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00016",
+    "category": "Food & Drink",
+    "topic": "Broccoli",
+    "question": "Which vegetable is pictured with a branching stalk and clusters of dark green flower buds?",
+    "answers": [
+      "Kale",
+      "Broccoli",
+      "Romanesco",
+      "Brussels sprouts"
+    ],
+    "correctAnswer": "Broccoli",
+    "difficulty": "Easy",
+    "tags": [
+      "Broccoli",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_4da2df2a8565.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00018",
+    "category": "Food & Drink",
+    "topic": "Jerusalem artichoke",
+    "question": "Which vegetable is pictured as a harvest of knobbly tubers?",
+    "answers": [
+      "Jerusalem artichoke",
+      "Salsify",
+      "Ginger",
+      "Celeriac"
+    ],
+    "correctAnswer": "Jerusalem artichoke",
+    "difficulty": "Hard",
+    "tags": [
+      "Jerusalem artichoke",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6c6ace483652.jpg"
+    },
+    "dailyEligible": true
   }
 ];

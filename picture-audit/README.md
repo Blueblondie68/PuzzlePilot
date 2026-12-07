@@ -23,3 +23,5 @@ The 112 group photo and the early Queen bassists remain on the rights checklist.
 - 7 added to the animals collection. [Questions and source checklist](animals/README.md)
 
 - 7 added to the fruit collection. [Questions and source checklist](fruit/README.md)
+
+- 4 added to the vegetables collection. [Questions and source checklist](vegetables/README.md)

@@ -28,3 +28,14 @@
 ## Open source leads
 
 The checked lotus root, taro, chayote, pak choi and bitter melon images were unavailable as playable JPEGs. Resume with clear photographs showing the harvested edible part. The fennel photograph reviewed shows a flowering plant with no bulb visible and was set aside. Common British varieties refers to crops familiar in Britain, irrespective of where the reference photograph was taken.
+
+## Expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Broccoli | vegpic_00016 | [Asset and credits](british/attribution.md) |
+| Chayote | vegpic_00017 | [Asset and credits](international/attribution.md) |
+| Jerusalem artichoke | vegpic_00018 | [Asset and credits](british/attribution.md) |
+| Fennel | vegpic_00019 | [Asset and credits](international/attribution.md) |
+
+Chayote and bulb fennel are now staged. The first bitter melon file showed a flower and the produce-market replacement could not be downloaded. Cauliflower, courgette, lotus root, taro and pak choi remain open.

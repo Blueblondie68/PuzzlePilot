@@ -168,5 +168,53 @@ module.exports = [
       "file": "pp_1bffaeb362cf.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00017",
+    "category": "Food & Drink",
+    "topic": "Chayote",
+    "question": "Which vegetable is pictured with a green, pear-shaped fruit and a crease at its wider end?",
+    "answers": [
+      "Pattypan squash",
+      "Kohlrabi",
+      "Chayote",
+      "Bottle gourd"
+    ],
+    "correctAnswer": "Chayote",
+    "difficulty": "Hard",
+    "tags": [
+      "Chayote",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5425e505be23.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00019",
+    "category": "Food & Drink",
+    "topic": "Fennel",
+    "question": "Which vegetable is pictured with a white bulb and pale green stalks?",
+    "answers": [
+      "Pak choi",
+      "Fennel",
+      "Celery",
+      "Leek"
+    ],
+    "correctAnswer": "Fennel",
+    "difficulty": "Medium",
+    "tags": [
+      "Fennel",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a5560fd96b64.jpg"
+    },
+    "dailyEligible": true
   }
 ];
