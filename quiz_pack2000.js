@@ -20,7 +20,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Early life",
-      "Source: https://www.tomjones.com/biography"
+      "Source: https://www.tomjones.com/biography",
+      "Source: https://www.tomjones.com/blog?offset=1371774344000"
     ],
     "dailyEligible": true
   },
@@ -158,7 +159,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Early bands",
-      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography"
+      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography",
+      "Source: https://www.biography.com/musicians/tom-jones"
     ],
     "dailyEligible": true
   },
@@ -181,7 +183,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Early bands",
-      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography"
+      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography",
+      "Source: https://www.biography.com/musicians/tom-jones"
     ],
     "dailyEligible": true
   },
@@ -250,7 +253,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Singles",
-      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography"
+      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography",
+      "Source: https://historyofwales.cymru/en/people/tom-jones"
     ],
     "dailyEligible": true
   },
@@ -296,7 +300,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Radio",
-      "Source: https://en.wikipedia.org/wiki/Tom_Jones_%28singer%29"
+      "Source: https://en.wikipedia.org/wiki/Tom_Jones_%28singer%29",
+      "Source: https://www.tomjones.com/blog/tomography/1965-number-1"
     ],
     "dailyEligible": true
   },
@@ -319,7 +324,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "UK charts",
-      "Source: https://historyofwales.cymru/en/people/tom-jones"
+      "Source: https://historyofwales.cymru/en/people/tom-jones",
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
     ],
     "dailyEligible": true
   },
@@ -342,7 +348,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://historyofwales.cymru/en/people/tom-jones"
+      "Source: https://historyofwales.cymru/en/people/tom-jones",
+      "Source: https://www.edsullivan.com/artists/tom-jones/"
     ],
     "dailyEligible": true
   },
@@ -354,10 +361,10 @@ const questions = [
     "answers": [
       "From the Heart",
       "13 Smash Hits",
-      "Along Came Tom Jones",
+      "Along Came Jones",
       "A-Tom-ic Jones"
     ],
-    "correctAnswer": "Along Came Tom Jones",
+    "correctAnswer": "Along Came Jones",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -365,7 +372,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Albums",
-      "Source: https://shop.decca.com/products/the-complete-decca-studio-albums-collection-17cd-box-set"
+      "Source: https://shop.decca.com/products/the-complete-decca-studio-albums-collection-17cd-box-set",
+      "Source: https://www.officialcharts.com/albums/tom-jones-along-came-jones/"
     ],
     "dailyEligible": true
   },
@@ -434,7 +442,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Awards",
-      "Source: https://www.grammy.com/artists/tom-jones/9834/"
+      "Source: https://www.grammy.com/artists/tom-jones/9834/",
+      "Source: https://www.grammy.com/awards/categories/best-new-artist/1966/"
     ],
     "dailyEligible": true
   },
@@ -480,7 +489,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://historyofwales.cymru/en/people/tom-jones"
+      "Source: https://historyofwales.cymru/en/people/tom-jones",
+      "Source: https://www.officialcharts.com/songs/tom-jones-green-green-grass-of-home/"
     ],
     "dailyEligible": true
   },
@@ -503,7 +513,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/11640/tom-jones/"
+      "Source: https://www.officialcharts.com/artist/11640/tom-jones/",
+      "Source: https://www.officialcharts.com/songs/tom-jones-green-green-grass-of-home/"
     ],
     "dailyEligible": true
   },
@@ -526,7 +537,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "UK charts",
-      "Source: https://historyofwales.cymru/en/people/tom-jones"
+      "Source: https://historyofwales.cymru/en/people/tom-jones",
+      "Source: https://www.officialcharts.com/songs/tom-jones-green-green-grass-of-home/"
     ],
     "dailyEligible": true
   },
@@ -534,7 +546,7 @@ const questions = [
     "id": "music_23525",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which of these Tom Jones singles reached number 35 on the UK Singles Chart in 1965?",
+    "question": "Which of these Tom Jones singles reached number 35 on the UK Singles Chart in January 1966?",
     "answers": [
       "Help Yourself",
       "Detroit City",
@@ -549,7 +561,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/11640/tom-jones/"
+      "Source: https://www.officialcharts.com/artist/11640/tom-jones/",
+      "Source: https://www.officialcharts.com/songs/tom-jones-thunderball/"
     ],
     "dailyEligible": true
   },
