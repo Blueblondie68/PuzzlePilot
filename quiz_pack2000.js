@@ -1035,6 +1035,650 @@ const questions = [
       "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23547",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the highest position reached by Delilah on the UK Singles Chart in 1968?",
+    "answers": [
+      "Number 5",
+      "Number 10",
+      "Number 2",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23548",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "For how many weeks did the Delilah studio album top the UK Albums Chart in 1968?",
+    "answers": [
+      "One",
+      "Four",
+      "Six",
+      "Two"
+    ],
+    "correctAnswer": "Two",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23549",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track from the Delilah album was written by Francis Lai and Don Black?",
+    "answers": [
+      "One Day Soon",
+      "Lingering On",
+      "My Elusive Dreams",
+      "Take Me"
+    ],
+    "correctAnswer": "One Day Soon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/delilah-tom-jones/0004228204862"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23550",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which German bandleader received a songwriting credit for Lingering On on the Delilah album?",
+    "answers": [
+      "Kurt Edelhagen",
+      "James Last",
+      "Bert Kaempfert",
+      "Max Greger"
+    ],
+    "correctAnswer": "James Last",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/delilah-tom-jones/0004228204862"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23551",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which of these albums features Tom Jones's recording of Weeping Annaleah?",
+    "answers": [
+      "From the Heart",
+      "Close Up",
+      "Delilah",
+      "Help Yourself"
+    ],
+    "correctAnswer": "Delilah",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23552",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who was the musical director on Tom Jones's recording of You Can't Stop Love?",
+    "answers": [
+      "Johnny Harris",
+      "Mike Vickers",
+      "Johnnie Spence",
+      "Les Reed"
+    ],
+    "correctAnswer": "Les Reed",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/delilah-tom-jones/0004228204862"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23553",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriters are credited on Tom Jones's recording of My Elusive Dreams on Delilah?",
+    "answers": [
+      "Curly Putman and Billy Sherrill",
+      "Les Reed and Barry Mason",
+      "Gordon Mills and Les Reed",
+      "Don Black and Francis Lai"
+    ],
+    "correctAnswer": "Curly Putman and Billy Sherrill",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/delilah-tom-jones/0004228204862"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23554",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song appeared on the B-side of the original British Decca single Help Yourself?",
+    "answers": [
+      "Breathless",
+      "Day By Day",
+      "Hide and Seek",
+      "Smile"
+    ],
+    "correctAnswer": "Day By Day",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "B-sides",
+      "Source: https://austriancharts.at/song/tom-jones/help-yourself-44"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23555",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the original Italian title of the song adapted as Help Yourself?",
+    "answers": [
+      "Quando quando quando",
+      "Volare",
+      "Gli occhi miei",
+      "Il mondo"
+    ],
+    "correctAnswer": "Gli occhi miei",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Song origins",
+      "Source: https://austriancharts.at/song/tom-jones/help-yourself-44"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23556",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Help Yourself reach on the UK Singles Chart in 1968?",
+    "answers": [
+      "Number 1",
+      "Number 2",
+      "Number 14",
+      "Number 5"
+    ],
+    "correctAnswer": "Number 5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23557",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who adapted Jacques Brel's song for the English-language version of If You Go Away recorded on Help Yourself?",
+    "answers": [
+      "Rod McKuen",
+      "Don Black",
+      "Barry Mason",
+      "Jack Fishman"
+    ],
+    "correctAnswer": "Rod McKuen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/help-yourself-tom-jones/0004228205592"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23558",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who was the musical director on Tom Jones's recording of If You Go Away?",
+    "answers": [
+      "Johnnie Spence",
+      "Mike Vickers",
+      "Les Reed",
+      "Johnny Harris"
+    ],
+    "correctAnswer": "Mike Vickers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/help-yourself-tom-jones/0004228205592"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23559",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which British pop singer co-wrote All I Can Say Is Goodbye, recorded for Help Yourself, with Ronnie Scott?",
+    "answers": [
+      "Billy Fury",
+      "Adam Faith",
+      "Marty Wilde",
+      "Cliff Richard"
+    ],
+    "correctAnswer": "Marty Wilde",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/help-yourself-tom-jones/0004228205592"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23560",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track from Help Yourself credits Jerry Chesnut as composer?",
+    "answers": [
+      "If I Promise",
+      "My Girl Maria",
+      "The House Song",
+      "So Afraid"
+    ],
+    "correctAnswer": "So Afraid",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/help-yourself-tom-jones/0004228205592"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23561",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which 1968 Tom Jones single reached number 14 on the UK Singles Chart?",
+    "answers": [
+      "A Minute of Your Time",
+      "Delilah",
+      "Help Yourself",
+      "Love Me Tonight"
+    ],
+    "correctAnswer": "A Minute of Your Time",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23562",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track backed Love Me Tonight on its original 1969 UK Decca single?",
+    "answers": [
+      "Breathless",
+      "Hide and Seek",
+      "Day By Day",
+      "Smile"
+    ],
+    "correctAnswer": "Hide and Seek",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "B-sides",
+      "Source: https://www.45cat.com/record/f12924"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23563",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who arranged the 1969 UK single Love Me Tonight according to its original release listing?",
+    "answers": [
+      "Johnny Harris",
+      "Les Reed",
+      "Johnnie Spence",
+      "Mike Vickers"
+    ],
+    "correctAnswer": "Johnnie Spence",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.45cat.com/record/f12924"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23564",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK chart peak of Without Love (There Is Nothing) in 1969–70?",
+    "answers": [
+      "Number 2",
+      "Number 5",
+      "Number 16",
+      "Number 10"
+    ],
+    "correctAnswer": "Number 10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23565",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which 1970 single by Tom Jones reached number five on the UK Singles Chart?",
+    "answers": [
+      "Daughter of Darkness",
+      "I (Who Have Nothing)",
+      "She's a Lady",
+      "Till"
+    ],
+    "correctAnswer": "Daughter of Darkness",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23566",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which US television network broadcast This Is Tom Jones?",
+    "answers": [
+      "PBS",
+      "ABC",
+      "NBC",
+      "CBS"
+    ],
+    "correctAnswer": "ABC",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tomjones.com/info"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23567",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which British television company produced This Is Tom Jones?",
+    "answers": [
+      "Thames",
+      "Yorkshire Television",
+      "ATV",
+      "Granada"
+    ],
+    "correctAnswer": "ATV",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tomjones.com/info"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23568",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "In which year did the television series This Is Tom Jones begin?",
+    "answers": [
+      "1965",
+      "1973",
+      "1977",
+      "1969"
+    ],
+    "correctAnswer": "1969",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.tomjones.com/info"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23569",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which award category earned Tom Jones a Golden Globe nomination in 1970 for his variety series?",
+    "answers": [
+      "Television actor – musical or comedy",
+      "Film actor – drama",
+      "Original song",
+      "Television actor – drama"
+    ],
+    "correctAnswer": "Television actor – musical or comedy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://goldenglobes.com/person/tom-jones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23570",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "For which achievement did This Is Tom Jones win an Emmy in 1970?",
+    "answers": [
+      "Costume design",
+      "Choreography",
+      "Make-up",
+      "Music direction"
+    ],
+    "correctAnswer": "Choreography",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.televisionacademy.com/shows/tom-jones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23571",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "At which hotel was the 1969 album Tom Jones Live in Las Vegas recorded?",
+    "answers": [
+      "Caesars Palace",
+      "Desert Inn",
+      "Flamingo",
+      "Sands"
+    ],
+    "correctAnswer": "Flamingo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Concert recordings",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=762861"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23572",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Otis Redding song appears on Tom Jones's 1969 Live in Las Vegas album?",
+    "answers": [
+      "These Arms of Mine",
+      "Try a Little Tenderness",
+      "Pain in My Heart",
+      "Hard to Handle"
+    ],
+    "correctAnswer": "Hard to Handle",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Live recordings",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=762861"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23573",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Bobby Bland song did Tom Jones perform on his 1969 Live in Las Vegas album?",
+    "answers": [
+      "Turn On Your Love Light",
+      "Stormy Monday Blues",
+      "Ain't No Love in the Heart of the City",
+      "Farther Up the Road"
+    ],
+    "correctAnswer": "Turn On Your Love Light",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Live recordings",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=762861"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23574",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the highest UK Albums Chart position of Tom Jones Live in Las Vegas?",
+    "answers": [
+      "Number 9",
+      "Number 2",
+      "Number 1",
+      "Number 5"
+    ],
+    "correctAnswer": "Number 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+    ],
+    "dailyEligible": true
   }
 ];
 
