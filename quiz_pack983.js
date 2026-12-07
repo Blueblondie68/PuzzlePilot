@@ -485,5 +485,71 @@ module.exports = [
             "Cast",
             "Source: https://en.wikipedia.org/wiki/Jack_Reacher:_Never_Go_Back"
         ]
-    }
+    },
+        {
+            "id": "film_16424",
+            "question": "Which category nominated Jack Reacher at the 2013 MTV Movie Awards?",
+            "answers": [
+                "Best Action Sequence",
+                "Best Villain",
+                "Best On-Screen Duo",
+                "Best Fight"
+            ],
+            "correctAnswer": "Best Action Sequence",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jack Reacher",
+            "category": "Film",
+            "tags": [
+                "Jack Reacher franchise",
+                "Film: Jack Reacher",
+                "2012",
+                "Awards",
+                "Source: https://www.imdb.com/title/tt0790724/awards/"
+            ]
+        },
+        {
+            "id": "film_16425",
+            "question": "Which Louisiana city supplied exterior locations that stood in for Washington, DC, in Jack Reacher: Never Go Back?",
+            "answers": [
+                "Lafayette",
+                "Shreveport",
+                "Baton Rouge",
+                "Lake Charles"
+            ],
+            "correctAnswer": "Baton Rouge",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jack Reacher: Never Go Back",
+            "category": "Film",
+            "tags": [
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Filming locations",
+                "Source: https://www.imdb.com/title/tt3393786/locations/"
+            ]
+        },
+        {
+            "id": "film_16426",
+            "question": "Which New Orleans square was used for the sequence after Reacher and Turner leave the internet café in Jack Reacher: Never Go Back?",
+            "answers": [
+                "Lafayette Square",
+                "Washington Square",
+                "Congo Square",
+                "Jackson Square"
+            ],
+            "correctAnswer": "Lafayette Square",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jack Reacher: Never Go Back",
+            "category": "Film",
+            "tags": [
+                "Jack Reacher franchise",
+                "Film: Jack Reacher: Never Go Back",
+                "2016",
+                "Filming locations",
+                "Source: https://www.imdb.com/title/tt3393786/locations/"
+            ]
+        }
 ];

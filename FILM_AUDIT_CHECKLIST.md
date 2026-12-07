@@ -601,6 +601,10 @@ Expansion added 5 questions, IDs `film_16318`–`film_16322`, for 19 total. Adde
 
 Expansion added 6 questions, IDs `film_16323`–`film_16328`, for 22 total. Expanded both adaptations with supporting cast, source novel and production credits. The projects’ specialist stunt awards and full location lists remain follow-up research.
 
+**Final coverage review in progress.** Added three questions, `film_16424`–`film_16426`, for 25 total. Reviewed the 2013 MTV Best Action Sequence nomination for the first film and the Baton Rouge and Lafayette Square listings for the sequel. The MTV nomination is an action-category credit. The remaining specialist stunt awards and complete location list still need verification. The streaming continuity stays outside this film pack. **Sign-off pending.**
+
+Resume with Pack 985’s location and awards records.
+
 ### Pack 985 — Jack Ryan
 
 24 new questions, IDs `film_16162`–`film_16185`. Covers the six released Jack Ryan features through Ghost War. Without Remorse shares the literary setting but is a separately led John Kelly film, and the episodic Prime Video series remains separate.
