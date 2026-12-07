@@ -5474,6 +5474,512 @@ const questions = [
       "Source: https://historyofwales.cymru/en/people/tom-jones"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23740",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which production duo worked on the majority of Tom Jones's 2008 album 24 Hours?",
+    "answers": [
+      "Stock Aitken Waterman",
+      "The Dust Brothers",
+      "Future Cut",
+      "The Neptunes"
+    ],
+    "correctAnswer": "Future Cut",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.tomjones.com/blog/discography/24-hours"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23741",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Bruce Springsteen composition did Tom Jones record for 24 Hours?",
+    "answers": [
+      "The River",
+      "Atlantic City",
+      "Tougher Than the Rest",
+      "The Hitter"
+    ],
+    "correctAnswer": "The Hitter",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.tomjones.com/blog/discography/24-hours"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23742",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which two U2 members worked with Tom Jones on Sugar Daddy?",
+    "answers": [
+      "Bono and The Edge",
+      "Adam Clayton and Larry Mullen Jr",
+      "Bono and Adam Clayton",
+      "The Edge and Larry Mullen Jr"
+    ],
+    "correctAnswer": "Bono and The Edge",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.tomjones.com/blog/discography/24-hours"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23743",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Albums Chart peak of 24 Hours in 2008?",
+    "answers": [
+      "Number 22",
+      "Number 32",
+      "Number 2",
+      "Number 12"
+    ],
+    "correctAnswer": "Number 32",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-24-hours/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23744",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which label is listed for 24 Hours on the Official UK Albums Chart?",
+    "answers": [
+      "Mercury",
+      "Gut",
+      "Parlophone",
+      "Island"
+    ],
+    "correctAnswer": "Parlophone",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.officialcharts.com/albums/tom-jones-24-hours/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23745",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which soul singer contributed production to Tom Jones's 24 Hours album alongside Future Cut and Nellee Hooper?",
+    "answers": [
+      "Mavis Staples",
+      "Gladys Knight",
+      "Roberta Flack",
+      "Betty Wright"
+    ],
+    "correctAnswer": "Betty Wright",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.allmusic.com/album/24-hours-mw0000802615"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23746",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which drummer and producer was the other half of Future Cut alongside Darren Lewis?",
+    "answers": [
+      "Iyiola Babalola",
+      "Ethan Johns",
+      "Steve Jordan",
+      "Trevor Horn"
+    ],
+    "correctAnswer": "Iyiola Babalola",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://musicbrainz.org/release/be40de37-1c89-3463-a31d-51ff891638a8"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23747",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which producer began a series of album collaborations with Tom Jones on Praise & Blame?",
+    "answers": [
+      "Daniel Lanois",
+      "Ethan Johns",
+      "Rick Rubin",
+      "T Bone Burnett"
+    ],
+    "correctAnswer": "Ethan Johns",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.tomjones.com/blog/discography/praise-blame"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23748",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What position did Praise & Blame reach on the UK Albums Chart in 2010?",
+    "answers": [
+      "Number 5",
+      "Number 10",
+      "Number 2",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-praise-blame/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23749",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which label released Praise & Blame in the United States?",
+    "answers": [
+      "Atlantic",
+      "Epic",
+      "Capitol",
+      "Lost Highway"
+    ],
+    "correctAnswer": "Lost Highway",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.tomjones.com/blog/news/us-release-of-praise-and-blame"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23750",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Bob Dylan composition opens Praise & Blame?",
+    "answers": [
+      "What Good Am I?",
+      "Every Grain of Sand",
+      "Not Dark Yet",
+      "Ring Them Bells"
+    ],
+    "correctAnswer": "What Good Am I?",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23751",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Lord Help, recorded by Tom Jones on Praise & Blame?",
+    "answers": [
+      "Etta James",
+      "Jessie Mae Hemphill",
+      "Memphis Minnie",
+      "Koko Taylor"
+    ],
+    "correctAnswer": "Jessie Mae Hemphill",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23752",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriter composed Did Trouble Me, recorded by Tom Jones on Praise & Blame?",
+    "answers": [
+      "Lucinda Williams",
+      "Rosanne Cash",
+      "Susan Werner",
+      "Gillian Welch"
+    ],
+    "correctAnswer": "Susan Werner",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23753",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which American gospel guitarist and singer wrote Strange Things, covered by Tom Jones in 2010?",
+    "answers": [
+      "Mahalia Jackson",
+      "Clara Ward",
+      "Mavis Staples",
+      "Sister Rosetta Tharpe"
+    ],
+    "correctAnswer": "Sister Rosetta Tharpe",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23754",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which blues musician co-wrote Burning Hell with Bernard Besman?",
+    "answers": [
+      "John Lee Hooker",
+      "Muddy Waters",
+      "Howlin' Wolf",
+      "B. B. King"
+    ],
+    "correctAnswer": "John Lee Hooker",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23755",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which country singer-songwriter wrote If I Give My Soul, recorded by Tom Jones in 2010?",
+    "answers": [
+      "Guy Clark",
+      "Billy Joe Shaver",
+      "Willie Nelson",
+      "Kris Kristofferson"
+    ],
+    "correctAnswer": "Billy Joe Shaver",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23756",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which engineer is credited with recording on Tom Jones's Praise & Blame album?",
+    "answers": [
+      "Ken Scott",
+      "Peter Rynston",
+      "Dominic Monks",
+      "Glyn Johns"
+    ],
+    "correctAnswer": "Dominic Monks",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23757",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who mastered Tom Jones's Praise & Blame?",
+    "answers": [
+      "Chris Gehringer",
+      "George Marino",
+      "Bernie Grundman",
+      "Bob Ludwig"
+    ],
+    "correctAnswer": "Bob Ludwig",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23758",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which singer contributed backing vocals to Did Trouble Me on Praise & Blame?",
+    "answers": [
+      "Gillian Welch",
+      "Emmylou Harris",
+      "Alison Krauss",
+      "Norah Jones"
+    ],
+    "correctAnswer": "Gillian Welch",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23759",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musician is credited on bass and vocals on Strange Things and If I Give My Soul on Praise & Blame?",
+    "answers": [
+      "Pino Palladino",
+      "Dave Bronze",
+      "Bob Moore",
+      "Tony Levin"
+    ],
+    "correctAnswer": "Dave Bronze",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23760",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which member of the Pierces contributed backing vocals to Ain't No Grave on Praise & Blame?",
+    "answers": [
+      "Jessica Staveley-Taylor",
+      "Camilla Staveley-Taylor",
+      "Allison Pierce",
+      "Catherine Pierce"
+    ],
+    "correctAnswer": "Allison Pierce",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23761",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song closes the standard 11-track edition of Praise & Blame?",
+    "answers": [
+      "Ain't No Grave",
+      "Don't Knock",
+      "Didn't It Rain",
+      "Run On"
+    ],
+    "correctAnswer": "Run On",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+    ],
+    "dailyEligible": true
   }
 ];
 
