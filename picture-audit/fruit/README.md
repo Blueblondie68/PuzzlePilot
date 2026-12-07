@@ -13,3 +13,14 @@
 | Star fruit | fruitpic_00007 | [Asset and credits](international/attribution.md) |
 
 British fruit here means varieties familiar in Britain. Pear and dragon fruit remain open pending suitable cleared photographs.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Pear | fruitpic_00008 | [Asset and credits](british/attribution.md) |
+| Apple | fruitpic_00009 | [Asset and credits](british/attribution.md) |
+| Dragon fruit | fruitpic_00010 | [Asset and credits](international/attribution.md) |
+| Kiwi fruit | fruitpic_00011 | [Asset and credits](international/attribution.md) |
+
+Pear and dragon fruit now have cleared photographs.

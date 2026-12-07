@@ -72,5 +72,53 @@ module.exports = [
       "file": "pp_fc7b65c1f784.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00008",
+    "category": "Food & Drink",
+    "topic": "Pear",
+    "question": "Which fruit is pictured with a broad rounded base tapering towards the stalk?",
+    "answers": [
+      "Pear",
+      "Peach",
+      "Plum",
+      "Apple"
+    ],
+    "correctAnswer": "Pear",
+    "difficulty": "Easy",
+    "tags": [
+      "Pear",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_7643185162cc.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00009",
+    "category": "Food & Drink",
+    "topic": "Apple",
+    "question": "Which fruit is pictured cut open to show its central core and brown pips?",
+    "answers": [
+      "Apricot",
+      "Peach",
+      "Apple",
+      "Nectarine"
+    ],
+    "correctAnswer": "Apple",
+    "difficulty": "Easy",
+    "tags": [
+      "Apple",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ba78700f83c2.jpg"
+    },
+    "dailyEligible": true
   }
 ];

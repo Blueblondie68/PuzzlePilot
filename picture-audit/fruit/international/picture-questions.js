@@ -96,5 +96,53 @@ module.exports = [
       "file": "pp_cdc11be550d2.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00010",
+    "category": "Food & Drink",
+    "topic": "Dragon fruit",
+    "question": "Which fruit is pictured with pink skin, green-tipped scales and white flesh speckled with black seeds?",
+    "answers": [
+      "Dragon fruit",
+      "Soursop",
+      "Guava",
+      "Cherimoya"
+    ],
+    "correctAnswer": "Dragon fruit",
+    "difficulty": "Medium",
+    "tags": [
+      "Dragon fruit",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_afedd4190940.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00011",
+    "category": "Food & Drink",
+    "topic": "Kiwi fruit",
+    "question": "Which fruit is pictured cut open to show green flesh and a ring of tiny black seeds?",
+    "answers": [
+      "Kiwi fruit",
+      "Guava",
+      "Fig",
+      "Feijoa"
+    ],
+    "correctAnswer": "Kiwi fruit",
+    "difficulty": "Easy",
+    "tags": [
+      "Kiwi fruit",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_f726e16697d0.jpg"
+    },
+    "dailyEligible": true
   }
 ];
