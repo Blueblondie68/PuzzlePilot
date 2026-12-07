@@ -2888,7 +2888,9 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Record labels",
-      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)"
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)",
+      "Source: https://www.tomjones.com/blog/discography/say-youll-stay-until-tomorrow",
+      "Source: https://www.chartvault.fm/album/7424/say-youll-stay-until-tomorrow-tom-jones"
     ],
     "dailyEligible": true
   },
@@ -2911,7 +2913,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Country charts",
-      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow"
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow",
+      "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1977/Billboard%201977-02-26.pdf#page=71"
     ],
     "dailyEligible": true
   },
@@ -2934,7 +2937,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Songwriting",
-      "Source: https://www.the-independent.com/news/obituaries/barry-mason-obituary-songwriter-delilah-the-last-waltz-tom-jones-b1843078.html"
+      "Source: https://www.the-independent.com/news/obituaries/barry-mason-obituary-songwriter-delilah-the-last-waltz-tom-jones-b1843078.html",
+      "Source: https://www.charts.nz/showitem.asp?cat=s&interpret=Tom+Jones&titel=Say+You%27ll+Stay+Until+Tomorrow"
     ],
     "dailyEligible": true
   },
@@ -2957,7 +2961,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Film music",
-      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)"
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)",
+      "Source: https://catalog.afi.com/Film/56171-THE-PINKPANTHERSTRIKESAGAIN"
     ],
     "dailyEligible": true
   },
@@ -2980,7 +2985,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)"
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)",
+      "Source: https://www.tomjones.com/blog/discography/say-youll-stay-until-tomorrow"
     ],
     "dailyEligible": true
   },
@@ -3049,7 +3055,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Recording locations",
-      "Source: https://www.tomjones.com/blog/discography/darlin"
+      "Source: https://www.tomjones.com/blog/discography/darlin",
+      "Source: https://countrydiscoghraphy2.blogspot.com/2017/09/tom-jones-country-only.html"
     ],
     "dailyEligible": true
   },
@@ -3072,7 +3079,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Backing vocals",
-      "Source: https://www.tomjones.com/blog/discography/darlin"
+      "Source: https://www.tomjones.com/blog/discography/darlin",
+      "Source: https://countrydiscoghraphy2.blogspot.com/2017/09/tom-jones-country-only.html"
     ],
     "dailyEligible": true
   },
@@ -3095,7 +3103,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Recording credits",
-      "Source: https://www.tomjones.com/blog/discography/darlin"
+      "Source: https://www.tomjones.com/blog/discography/darlin",
+      "Source: https://countrydiscoghraphy2.blogspot.com/2017/09/tom-jones-country-only.html"
     ],
     "dailyEligible": true
   },
@@ -3118,7 +3127,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Recording credits",
-      "Source: https://www.tomjones.com/blog/discography/darlin"
+      "Source: https://www.tomjones.com/blog/discography/darlin",
+      "Source: https://countrydiscoghraphy2.blogspot.com/2017/09/tom-jones-country-only.html"
     ],
     "dailyEligible": true
   },
@@ -3187,7 +3197,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Record labels",
-      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)",
+      "Source: https://uk.rarevinyl.com/collections/pop/products/tom-jones-country-dutch-vinyl-lp-album-record-6337-247-894868"
     ],
     "dailyEligible": true
   },
@@ -3233,7 +3244,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-country-hits-20th-century-masters-the-millennium-collection-tom-jones/p7tvi752br3ta"
     ],
     "dailyEligible": true
   },
@@ -3256,7 +3268,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)",
+      "Source: https://uk.rarevinyl.com/collections/pop/products/tom-jones-country-dutch-vinyl-lp-album-record-6337-247-894868"
     ],
     "dailyEligible": true
   },
@@ -3279,7 +3292,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)",
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-country-hits-20th-century-masters-the-millennium-collection-tom-jones/p7tvi752br3ta"
     ],
     "dailyEligible": true
   },
@@ -3302,7 +3316,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Recording credits",
-      "Source: https://www.tomjones.com/blog/discography/tom-jones-country"
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-country",
+      "Source: https://www.tomjones.com/blog/tag/Discography"
     ],
     "dailyEligible": true
   },
@@ -3348,7 +3363,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Recording credits",
-      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
+      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio",
+      "Source: https://www.allmusic.com/album/love-is-on-the-radio-mw0000202654"
     ],
     "dailyEligible": true
   },
@@ -3356,7 +3372,7 @@ const questions = [
     "id": "music_23645",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Who mastered the original 1984 album Love Is on the Radio?",
+    "question": "Who is credited as the mastering engineer for Love Is on the Radio in Tom Jones's official online discography?",
     "answers": [
       "Suha Gur",
       "Bob Ludwig",
@@ -3371,7 +3387,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Production",
-      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
+      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio",
+      "Source: https://labibledelawestcoast.blogspot.com/2016/07/tom-jones-love-is-on-radio-1984-soft.html"
     ],
     "dailyEligible": true
   },
@@ -3394,7 +3411,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Recording credits",
-      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
+      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio",
+      "Source: https://www.allmusic.com/album/love-is-on-the-radio-mw0000202654"
     ],
     "dailyEligible": true
   },
@@ -3417,7 +3435,8 @@ const questions = [
       "Artist: Tom Jones",
       "Country",
       "Album tracks",
-      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
+      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio",
+      "Source: https://en.wikipedia.org/wiki/Love_Is_on_the_Radio_(album)"
     ],
     "dailyEligible": true
   },
