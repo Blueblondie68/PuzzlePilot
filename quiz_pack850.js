@@ -7948,7 +7948,7 @@ const questions = [
     "id": "music_23303",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "What position did Earthling reach on the UK album chart?",
+    "question": "What was the UK album chart peak of Earthling?",
     "answers": [
       "1",
       "3",
@@ -8009,7 +8009,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
-      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box",
+      "Source: https://www.illustrated-db-discography.nl/cdsingle/dmw.htm"
     ],
     "dailyEligible": true
   },
@@ -8132,7 +8133,7 @@ const questions = [
     "id": "music_23311",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which song from hours… appeared in the 1999 film Stigmata?",
+    "question": "Which song from hours… was used in a different version in the 1999 film Stigmata?",
     "answers": [
       "Survive",
       "Something in the Air",
@@ -8147,7 +8148,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Soundtracks",
-      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
+      "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box",
+      "Source: https://www.davidbowie.com/1999/1999/05/14/stigmata-track"
     ],
     "dailyEligible": true
   },
@@ -8170,7 +8172,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Box sets",
-      "Source: https://www.davidbowie.com/hours"
+      "Source: https://www.davidbowie.com/hours",
+      "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
   },
@@ -8354,7 +8357,9 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
-      "Source: https://store.davidbowie.com/products/glastonbury-2000-3-lp"
+      "Source: https://store.davidbowie.com/products/glastonbury-2000-3-lp",
+      "Source: https://www.mikegarson.com/2024/06/25/glastonbury-2000-with-davidbowie/",
+      "Source: https://www.rhino.com/product/glastonbury-2000"
     ],
     "dailyEligible": true
   },
