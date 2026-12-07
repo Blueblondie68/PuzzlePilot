@@ -837,5 +837,27 @@ module.exports = [
                 "Awards",
                 "Source: https://en.wikipedia.org/wiki/Gremlins#Accolades"
             ]
+        },
+        {
+            "id": "film_16455",
+            "question": "In which Saturn Award category were Rick Baker, Ken Pepiot and Dennis Michelson nominated for Gremlins 2: The New Batch?",
+            "answers": [
+                "Best Music",
+                "Best Make-up",
+                "Best Production Design",
+                "Best Special Effects"
+            ],
+            "correctAnswer": "Best Special Effects",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Gremlins 2: The New Batch",
+            "category": "Film",
+            "tags": [
+                "Gremlins franchise",
+                "Film: Gremlins 2: The New Batch",
+                "1990",
+                "Awards",
+                "Source: https://en.wikipedia.org/wiki/Saturn_Award_for_Best_Special_Effects"
+            ]
         }
 ];

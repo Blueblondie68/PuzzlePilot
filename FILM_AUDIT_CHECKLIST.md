@@ -417,6 +417,8 @@ Expansion added 10 questions, IDs `film_15699`–`film_15708`, for 34 total. Add
 
 **Final coverage review in progress.** Added four questions, `film_16359`–`film_16362`, for 38. Joe Dante’s account confirms the replacement VHS sequence and its Chisum footage. A Blu-ray review independently identifies the alternate home-video sequence as a bonus feature. The first film’s Saturn effects and supporting-actress wins were recorded. The full sequel craft nomination record remains open. The VHS sequence is an edition variant. **Sign-off pending.**
 
+**Signed off for both released features.** Added one question, `film_16455`, for 39. The sequel’s Saturn effects team nomination completes the named craft follow-up. The director’s account and the disc review confirm the theatrical/VHS sequence distinction and its inclusion as a DVD/Blu-ray extra. Variations of this bonus sequence are editions of the same film. No separately documented release requiring its own questions was identified.
+
 ### Pack 941 — Grown Ups
 
 17 new questions, IDs `film_15428`–`film_15444`. Both released features, including the school-team reunion, the move back home, the family subplots, supporting cast, Massachusetts filming and the scores.
@@ -651,4 +653,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 937’s Ninja Battles screen credits and live-action awards and location mapping. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 937’s Ninja Battles screen credits and live-action awards and location mapping. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
