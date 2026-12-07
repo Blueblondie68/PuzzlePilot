@@ -554,14 +554,14 @@ module.exports = [
     },
     {
         "id": "film_13554",
-        "question": "Which film won the Animated Feature Oscar for which Brother Bear was nominated?",
+        "question": "Which film joined Brother Bear and Finding Nemo as the third Animated Feature nominee at the 2004 Oscars?",
         "answers": [
             "The Triplets of Belleville",
             "Spirited Away",
-            "Finding Nemo",
+            "Sinbad: Legend of the Seven Seas",
             "Shrek 2"
         ],
-        "correctAnswer": "Finding Nemo",
+        "correctAnswer": "The Triplets of Belleville",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Brother Bear",

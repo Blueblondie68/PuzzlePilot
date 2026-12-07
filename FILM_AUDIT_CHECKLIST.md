@@ -204,6 +204,8 @@ Brother Bear (2003) and Brother Bear 2 (2006). 44 questions, IDs `film_13529`–
 
 Deeper expansion added 35 questions, IDs `film_14337`–`film_14371`, for 79 total. Expanded both films with wilderness research, the limited theatrical release, DVD commentary and deleted material, multiple supporting voice roles, the amulet deadline and village confrontation, soundtrack credits, and Annie, Satellite and BMI recognition. The annotated DVD extras are covered under the original feature. The sequel award search yielded no verified new nomination.
 
+**Signed off for the two released features.** Reviewed all 79 questions across the original and sequel for coverage of story, cast, production, music and documented awards. Disney’s title and archive pages confirm the film scope and direct-to-DVD sequel. The Academy archive corroborates the original film’s nomination. Reframed `film_13554` to test the third animated feature nominee, since Pack 923 already tests Finding Nemo’s Oscar win. No ID or allocation changed and no new question was needed. The targeted sequel awards search yielded no corroborated award suitable for a question.
+
 ### Pack 877 — Bruce Almighty / Evan Almighty
 
 Bruce Almighty (2003), Evan Almighty (2007), and the three related 2008 Indian adaptations God Tussi Great Ho, Krishnarjuna and Arai En 305-il Kadavul. 55 questions, IDs `film_13573`–`film_13627`. Covers Bruce’s newsroom and prayer stories, Evan’s congressional and family arcs, the ark’s effects, music and awards, and the separate stories, cast and production of the Indian adaptations. The adaptations are documented as unofficial or loosely inspired. ID and wording checks passed, with no same-fact matches in the franchise title and character search.
@@ -638,3 +640,7 @@ Expansion added 8 questions, IDs `film_16337`–`film_16344`, for 25 total. Adde
 Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Expanded the four released films with secondary storylines, cast, filming locations and score. Sony’s Open World announcement was checked on 5 December 2026. Its announced December cinema opening was still forthcoming. Animated television episodes remain separate.
 
 **Final coverage review in progress.** Added three award questions, `film_16440`–`film_16442`, for 39 total. Verified the original film’s Saturn supporting-actress win, Nickelodeon’s Favourite Movie win for Welcome to the Jungle and the 2021 Saturn fantasy nomination for The Next Level. Zathura’s effects and other recognised craft credits still need corroboration. Sony’s US release schedule lists Open World for 25 December 2026. It is forthcoming as of 7 December and outside this released-film review. The animated series remains outside the agreed scope. **Sign-off pending.**
+
+## Final review resume point
+
+Signed off to date: Packs 875 and 989. The earlier research passes remain open wherever noted. Resume with Pack 933’s early-special cue mapping and original CGI end credits, then return to the other recorded priority gaps. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
