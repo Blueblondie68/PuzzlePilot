@@ -3358,6 +3358,558 @@ const questions = [
       "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23648",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which record label issued Tom Jones's 1977 album What a Night?",
+    "answers": [
+      "Jive",
+      "Capitol",
+      "Epic",
+      "Mercury"
+    ],
+    "correctAnswer": "Epic",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23649",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which American record label released Tom Jones's album Rescue Me?",
+    "answers": [
+      "Epic",
+      "Decca",
+      "Jive",
+      "MCA"
+    ],
+    "correctAnswer": "MCA",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23650",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which label released Tom Jones's 1983 album Don't Let Our Dreams Die Young?",
+    "answers": [
+      "Polydor",
+      "Jive",
+      "Epic",
+      "Capitol"
+    ],
+    "correctAnswer": "Polydor",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.allmusic.com/artist/tom-jones-mn0000609396/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23651",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the US country singles chart peak of Tom Jones's Darlin'?",
+    "answers": [
+      "Number 31",
+      "Number 19",
+      "Number 2",
+      "Number 8"
+    ],
+    "correctAnswer": "Number 19",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Country charts",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23652",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriting duo wrote Lady Lay Down, recorded by Tom Jones for Darlin'?",
+    "answers": [
+      "Roger Cook and Roger Greenaway",
+      "Barry Mann and Cynthia Weil",
+      "Rafe Van Hoy and Don Cook",
+      "Les Reed and Barry Mason"
+    ],
+    "correctAnswer": "Rafe Van Hoy and Don Cook",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Lady_Lay_Down"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23653",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Tom Jones's Touch Me (I'll Be Your Fool Once More) reach on the US country singles chart?",
+    "answers": [
+      "Number 1",
+      "Number 16",
+      "Number 26",
+      "Number 4"
+    ],
+    "correctAnswer": "Number 4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Country charts",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23654",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did A Woman's Touch by Tom Jones reach on the US country singles chart?",
+    "answers": [
+      "Number 16",
+      "Number 4",
+      "Number 26",
+      "Number 34"
+    ],
+    "correctAnswer": "Number 16",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Country charts",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23655",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who took over as Tom Jones's manager after Gordon Mills died in 1986?",
+    "answers": [
+      "Mike Leander",
+      "Mark Woodward",
+      "Peter Sullivan",
+      "Les Reed"
+    ],
+    "correctAnswer": "Mark Woodward",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Management",
+      "Source: https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/tom-jones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23656",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musical concept album features Tom Jones's recording of A Boy from Nowhere?",
+    "answers": [
+      "Time",
+      "Metropolis",
+      "Matador",
+      "Chess"
+    ],
+    "correctAnswer": "Matador",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Musical theatre",
+      "Source: https://www.tomjones.com/blog/discography/matador-the-musical-life-of-el-cordobes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23657",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which pair wrote the music and lyrics for the Matador concept album featuring Tom Jones?",
+    "answers": [
+      "Andrew Lloyd Webber and Tim Rice",
+      "Benny Andersson and Björn Ulvaeus",
+      "Claude-Michel Schönberg and Alain Boublil",
+      "Mike Leander and Edward Seago"
+    ],
+    "correctAnswer": "Mike Leander and Edward Seago",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Musical theatre",
+      "Source: https://www.tomjones.com/blog/discography/matador-the-musical-life-of-el-cordobes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23658",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "At which London studio was the 1987 Matador concept album recorded?",
+    "answers": [
+      "Olympic Sound Studios",
+      "Abbey Road Studios",
+      "Trident Studios",
+      "AIR Studios"
+    ],
+    "correctAnswer": "Olympic Sound Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording locations",
+      "Source: https://www.tomjones.com/blog/discography/matador-the-musical-life-of-el-cordobes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23659",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Spanish bullfighter inspired the story of Matador, the musical associated with A Boy from Nowhere?",
+    "answers": [
+      "Juan Belmonte",
+      "El Cordobés",
+      "Manolete",
+      "El Juli"
+    ],
+    "correctAnswer": "El Cordobés",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Musical theatre",
+      "Source: https://en.wikipedia.org/wiki/Matador_(English_musical)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23660",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Singles Chart peak of A Boy from Nowhere in 1987?",
+    "answers": [
+      "Number 5",
+      "Number 12",
+      "Number 2",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/tom-jones-a-boy-from-nowhere/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23661",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which single from Matador followed A Boy from Nowhere into the UK chart in January 1988?",
+    "answers": [
+      "Move Closer",
+      "At This Moment",
+      "Till",
+      "Born to Be Me"
+    ],
+    "correctAnswer": "Born to Be Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Singles",
+      "Source: https://theartofnoiseonline.com/TOM-JONES.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23662",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Channel 4 television programme helped inspire Art of Noise to collaborate with Tom Jones after seeing him perform Kiss?",
+    "answers": [
+      "The Last Resort",
+      "The Tube",
+      "The Word",
+      "The Big Breakfast"
+    ],
+    "correctAnswer": "The Last Resort",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://theartofnoiseonline.com/TOM-JONES.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23663",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which MTV Video Music Award did Art of Noise and Tom Jones win for Kiss?",
+    "answers": [
+      "Video of the Year",
+      "Breakthrough Video",
+      "Best New Artist",
+      "Best Choreography"
+    ],
+    "correctAnswer": "Breakthrough Video",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.tomjones.com/blog/tomography/1988-a-change-of-direction"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23664",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Singles Chart peak of the Art of Noise collaboration Kiss in 1988?",
+    "answers": [
+      "Number 12",
+      "Number 20",
+      "Number 5",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/art-of-noise-featuring-duane-eddy-kiss-ft-tom-jones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23665",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which record label released Tom Jones's 1989 album At This Moment?",
+    "answers": [
+      "Epic",
+      "Decca",
+      "Mercury",
+      "Jive"
+    ],
+    "correctAnswer": "Jive",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23666",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which alternative title was used for Tom Jones's album At This Moment?",
+    "answers": [
+      "Move Closer",
+      "Close Up",
+      "The Lead and How to Swing It",
+      "Love Is on the Radio"
+    ],
+    "correctAnswer": "Move Closer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Albums",
+      "Source: https://musicbrainz.org/release/f1354c69-9ba5-31f4-baf6-6f832e78e3e5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23667",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which singer wrote Move Closer, covered by Tom Jones on At This Moment?",
+    "answers": [
+      "Deniece Williams",
+      "Phyllis Nelson",
+      "Anita Baker",
+      "Dionne Warwick"
+    ],
+    "correctAnswer": "Phyllis Nelson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23668",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote I'm Counting on You, recorded by Tom Jones for At This Moment?",
+    "answers": [
+      "Billy Joel",
+      "Neil Diamond",
+      "Chris de Burgh",
+      "Paul Anka"
+    ],
+    "correctAnswer": "Chris de Burgh",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23669",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Art of Noise member produced Touch My Heart for Tom Jones's 1989 album?",
+    "answers": [
+      "Trevor Horn",
+      "Paul Morley",
+      "J. J. Jeczalik",
+      "Anne Dudley"
+    ],
+    "correctAnswer": "Anne Dudley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23670",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who produced and arranged Who's Gonna Take You Home Tonight on At This Moment?",
+    "answers": [
+      "Martin Page",
+      "Peter Collins",
+      "Barry Eastmond",
+      "Timmy Allen"
+    ],
+    "correctAnswer": "Martin Page",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23671",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriter composed the title track of Tom Jones's 1989 album At This Moment?",
+    "answers": [
+      "Jimmy Webb",
+      "Billy Vera",
+      "Billy Joel",
+      "Paul Anka"
+    ],
+    "correctAnswer": "Billy Vera",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
   }
 ];
 
