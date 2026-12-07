@@ -8834,6 +8834,328 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/Tom_(Tom_Jones_album)"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23886",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song backed Tom Jones's original 1967 UK single I'm Coming Home?",
+    "answers": [
+      "Untrue",
+      "Breathless",
+      "The Lonely One",
+      "Smile"
+    ],
+    "correctAnswer": "The Lonely One",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "B-sides",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=574474"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23887",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track appeared on the reverse of Tom Jones's 1967 UK single Detroit City?",
+    "answers": [
+      "The Lonely One",
+      "Day by Day",
+      "Hide and Seek",
+      "If I Had You"
+    ],
+    "correctAnswer": "If I Had You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "B-sides",
+      "Source: https://eil.com/shop/artistlist.asp?artistname=Tom-Jones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23888",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Gordon Mills composition appeared on the B-side of Delilah?",
+    "answers": [
+      "Smile",
+      "Untrue",
+      "Breathless",
+      "The Lonely One"
+    ],
+    "correctAnswer": "Smile",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "B-sides",
+      "Source: https://www.45cat.com/record/me389"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23889",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Simply Red singer performed Ain't That a Lot of Love with Tom Jones on Reload?",
+    "answers": [
+      "Tony Hadley",
+      "Mick Hucknall",
+      "Paul Carrack",
+      "Peter Cox"
+    ],
+    "correctAnswer": "Mick Hucknall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23890",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musician wrote Sometimes We Cry and performed it with Tom Jones on Reload?",
+    "answers": [
+      "Joe Cocker",
+      "Eric Clapton",
+      "Van Morrison",
+      "Paul McCartney"
+    ],
+    "correctAnswer": "Van Morrison",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23891",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which member of the Divine Comedy co-produced their recording of All Mine with Tom Jones?",
+    "answers": [
+      "Joby Talbot",
+      "Simon Little",
+      "Tim Weller",
+      "Neil Hannon"
+    ],
+    "correctAnswer": "Neil Hannon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23892",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who co-produced the Reload recording of Are You Gonna Go My Way alongside Steve Power?",
+    "answers": [
+      "Guy Chambers",
+      "Stephen Hague",
+      "Tore Johansson",
+      "Mousse T."
+    ],
+    "correctAnswer": "Guy Chambers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23893",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Japanese musician produced the Reload collaboration with Simply Red?",
+    "answers": [
+      "Kitaro",
+      "Gota Yashiki",
+      "Ryuichi Sakamoto",
+      "Haruomi Hosono"
+    ],
+    "correctAnswer": "Gota Yashiki",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23894",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which producer worked on both Never Tear Us Apart and Baby It's Cold Outside for Reload?",
+    "answers": [
+      "Jon Jacobs",
+      "Tore Johansson",
+      "TommyD",
+      "Guy Chambers"
+    ],
+    "correctAnswer": "TommyD",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23895",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which production collective worked on Looking Out My Window for Reload?",
+    "answers": [
+      "Future Cut",
+      "The Neptunes",
+      "Stock Aitken Waterman",
+      "D'Influence"
+    ],
+    "correctAnswer": "D'Influence",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23896",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Singles Chart peak of Tom Jones's collaboration with Chicane, Stoned in Love?",
+    "answers": [
+      "Number 7",
+      "Number 3",
+      "Number 12",
+      "Number 18"
+    ],
+    "correctAnswer": "Number 7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/chicane-ft-tom-jones-stoned-in-love/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23897",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "On which 2007 Chicane studio album does Stoned in Love featuring Tom Jones appear?",
+    "answers": [
+      "Giants",
+      "Somersault",
+      "Behind the Sun",
+      "Far from the Maddening Crowds"
+    ],
+    "correctAnswer": "Somersault",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://djchicane.bandcamp.com/track/stoned-in-love"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23898",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a song from Tom Jones's 1973 album The Body and Soul of Tom Jones: Letter to ___.",
+    "answers": [
+      "Maria",
+      "Linda",
+      "Lucille",
+      "Suzanne"
+    ],
+    "correctAnswer": "Lucille",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23899",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of a track on A-Tom-ic Jones: True Love Comes Only Once in a ___.",
+    "answers": [
+      "Dream",
+      "Year",
+      "Day",
+      "Lifetime"
+    ],
+    "correctAnswer": "Lifetime",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+    ],
+    "dailyEligible": true
   }
 ];
 
