@@ -2806,6 +2806,558 @@ const questions = [
       "Source: https://www.tvmaze.com/shows/52443/this-is-tom-jones/episodeguide"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23624",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which label released Tom Jones's album Say You'll Stay Until Tomorrow in the United States in 1977?",
+    "answers": [
+      "Mercury",
+      "Capitol",
+      "Epic",
+      "Decca"
+    ],
+    "correctAnswer": "Epic",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Record labels",
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23625",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which single gave Tom Jones a number one on Billboard's country singles chart in February 1977?",
+    "answers": [
+      "Darlin'",
+      "Lady Lay Down",
+      "A Woman's Touch",
+      "Say You'll Stay Until Tomorrow"
+    ],
+    "correctAnswer": "Say You'll Stay Until Tomorrow",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Country charts",
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23626",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who co-wrote Say You'll Stay Until Tomorrow with Barry Mason?",
+    "answers": [
+      "Roger Greenaway",
+      "Les Reed",
+      "Roger Cook",
+      "Tony Hatch"
+    ],
+    "correctAnswer": "Roger Greenaway",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Songwriting",
+      "Source: https://www.the-independent.com/news/obituaries/barry-mason-obituary-songwriter-delilah-the-last-waltz-tom-jones-b1843078.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23627",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Pink Panther film featured the song Come to Me, included on Tom Jones's 1977 album?",
+    "answers": [
+      "Trail of the Pink Panther",
+      "The Pink Panther Strikes Again",
+      "The Return of the Pink Panther",
+      "Revenge of the Pink Panther"
+    ],
+    "correctAnswer": "The Pink Panther Strikes Again",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Film music",
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23628",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who produced Tom Jones's 1977 album Say You'll Stay Until Tomorrow?",
+    "answers": [
+      "Bill Justis",
+      "Steve Dorff",
+      "Gordon Mills",
+      "Johnny Bristol"
+    ],
+    "correctAnswer": "Gordon Mills",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23629",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Say You'll Stay Until Tomorrow reach on Billboard's Top Country Albums chart?",
+    "answers": [
+      "Number 1",
+      "Number 12",
+      "Number 21",
+      "Number 3"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Country charts",
+      "Source: https://en.wikipedia.org/wiki/Say_You'll_Stay_Until_Tomorrow_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23630",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which two producers are credited on Tom Jones's 1981 album Darlin'?",
+    "answers": [
+      "Bill Justis and Steve Popovich",
+      "Gordon Mills and Peter Sullivan",
+      "Johnny Bristol and Steve Dorff",
+      "Les Reed and Mike Vickers"
+    ],
+    "correctAnswer": "Bill Justis and Steve Popovich",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Production",
+      "Source: https://www.tomjones.com/blog/discography/darlin"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23631",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Nashville recording studio was used for Tom Jones's album Darlin'?",
+    "answers": [
+      "Woodland Sound Studios",
+      "Sound Emporium",
+      "RCA Studio B",
+      "Quadrafonic Sound"
+    ],
+    "correctAnswer": "Sound Emporium",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Recording locations",
+      "Source: https://www.tomjones.com/blog/discography/darlin"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23632",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which vocal group famous for backing Elvis Presley contributed to Darlin'?",
+    "answers": [
+      "The Statler Brothers",
+      "The Oak Ridge Boys",
+      "The Jordanaires",
+      "The Anita Kerr Singers"
+    ],
+    "correctAnswer": "The Jordanaires",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Backing vocals",
+      "Source: https://www.tomjones.com/blog/discography/darlin"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23633",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which instrument did Charlie McCoy play on Tom Jones's Darlin' album?",
+    "answers": [
+      "Steel guitar",
+      "Drums",
+      "Trumpet",
+      "Harmonica"
+    ],
+    "correctAnswer": "Harmonica",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/darlin"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23634",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musician played bass on Darlin' alongside Tim Smith?",
+    "answers": [
+      "Bob Moore",
+      "Harold Bradley",
+      "David Briggs",
+      "Jerry Carrigan"
+    ],
+    "correctAnswer": "Bob Moore",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/darlin"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23635",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Welsh valley completes the title of the final track on Darlin': Come Home ___ Boy?",
+    "answers": [
+      "Rhymney",
+      "Rhondda",
+      "Taff",
+      "Ebbw"
+    ],
+    "correctAnswer": "Rhondda",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Missing title word",
+      "Source: https://www.tomjones.com/blog/discography/darlin"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23636",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which studio in Los Angeles was used to mix the 1981 album Darlin'?",
+    "answers": [
+      "Capitol Studios",
+      "United Western Recorders",
+      "Britannia Studios",
+      "Sunset Sound Recorders"
+    ],
+    "correctAnswer": "Britannia Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Recording locations",
+      "Source: https://www.tomjones.com/blog/discography/darlin"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23637",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which label originally released Tom Jones Country in 1982?",
+    "answers": [
+      "Epic",
+      "Parlophone",
+      "Decca",
+      "Mercury"
+    ],
+    "correctAnswer": "Mercury",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Record labels",
+      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23638",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote I Don't Want to Be Alone Tonight, the opening track on Tom Jones Country?",
+    "answers": [
+      "Shel Silverstein",
+      "Jerry Fuller",
+      "Jack Clement",
+      "Al Downing"
+    ],
+    "correctAnswer": "Shel Silverstein",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23639",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote A Woman's Touch, recorded by Tom Jones in 1982?",
+    "answers": [
+      "Jack Williams",
+      "Jerry Fuller",
+      "Shel Silverstein",
+      "Steve Gibb"
+    ],
+    "correctAnswer": "Jerry Fuller",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23640",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriter wrote It'll Be Me, the closing track on Tom Jones Country?",
+    "answers": [
+      "Kris Kristofferson",
+      "Jimmy Webb",
+      "Jack Clement",
+      "Curly Putman"
+    ],
+    "correctAnswer": "Jack Clement",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23641",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Touch Me (I'll Be Your Fool Once More), recorded on Tom Jones Country?",
+    "answers": [
+      "Jerry Fuller",
+      "Jack Clement",
+      "Steve Gibb",
+      "Al Downing"
+    ],
+    "correctAnswer": "Al Downing",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Country_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23642",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which arranger worked on Tom Jones Country alongside Tony Migliore and Dennise McCarthy?",
+    "answers": [
+      "Gene Page",
+      "Johnnie Spence",
+      "Les Reed",
+      "Johnny Harris"
+    ],
+    "correctAnswer": "Gene Page",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-country"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23643",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who arranged and conducted the 1984 album Love Is on the Radio?",
+    "answers": [
+      "Johnny Harris",
+      "Steve Dorff",
+      "Gene Page",
+      "Bill Justis"
+    ],
+    "correctAnswer": "Steve Dorff",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23644",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which instrument did Joel Peskin play on Love Is on the Radio?",
+    "answers": [
+      "Drums",
+      "Harmonica",
+      "Saxophone",
+      "Bass"
+    ],
+    "correctAnswer": "Saxophone",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23645",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who mastered the original 1984 album Love Is on the Radio?",
+    "answers": [
+      "Suha Gur",
+      "Bob Ludwig",
+      "George Marino",
+      "Johnny Golden"
+    ],
+    "correctAnswer": "Johnny Golden",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Production",
+      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23646",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which guitarist is credited with acoustic guitar on Tom Jones's Love Is on the Radio?",
+    "answers": [
+      "Fred Tackett",
+      "Harold Bradley",
+      "Jimmy Capps",
+      "Billy Sanford"
+    ],
+    "correctAnswer": "Fred Tackett",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23647",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which 1984 Tom Jones album features the track I'm an Old Rock and Roller (Dancin' to a Different Beat)?",
+    "answers": [
+      "At This Moment",
+      "Love Is on the Radio",
+      "Darlin'",
+      "Tom Jones Country"
+    ],
+    "correctAnswer": "Love Is on the Radio",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Country",
+      "Album tracks",
+      "Source: https://www.tomjones.com/blog/discography/love-is-on-the-radio"
+    ],
+    "dailyEligible": true
   }
 ];
 
