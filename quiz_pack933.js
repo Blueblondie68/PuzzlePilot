@@ -1299,5 +1299,49 @@ module.exports = [
                 "Music",
                 "Source: https://watch.plex.tv/en-GB/movie/garfields-pet-force-2009/credits"
             ]
+        },
+        {
+            "id": "film_16478",
+            "question": "Who sings the track ‘Long About Midnight’ on Epic’s Here Comes Garfield soundtrack album?",
+            "answers": [
+                "Lorenzo Music",
+                "Gregg Berger",
+                "Lou Rawls",
+                "Desirée Goyette"
+            ],
+            "correctAnswer": "Lou Rawls",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Here Comes Garfield",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Here Comes Garfield",
+                "1982",
+                "Music",
+                "Source: https://www.youtube.com/watch?v=8UP3oAU61p0"
+            ]
+        },
+        {
+            "id": "film_16479",
+            "question": "Which producer is listed alongside director Mark A. Z. Dippé in the Korean Film Council’s release entry for Garfield’s Pet Force?",
+            "answers": [
+                "Lee Mendelson",
+                "Phil Roman",
+                "Jim Davis",
+                "Lee Young-ki"
+            ],
+            "correctAnswer": "Lee Young-ki",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Garfield’s Pet Force",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Garfield’s Pet Force",
+                "2009",
+                "Production",
+                "Source: https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20119137"
+            ]
         }
 ];
