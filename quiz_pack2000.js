@@ -5980,6 +5980,466 @@ const questions = [
       "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23762",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Albums Chart peak of Tom Jones's 2012 album Spirit in the Room?",
+    "answers": [
+      "Number 4",
+      "Number 16",
+      "Number 8",
+      "Number 2"
+    ],
+    "correctAnswer": "Number 8",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-spirit-in-the-room/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23763",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "At which recording studio did Tom Jones record Spirit in the Room?",
+    "answers": [
+      "Abbey Road Studios",
+      "Trident Studios",
+      "AIR Studios",
+      "Real World Studios"
+    ],
+    "correctAnswer": "Real World Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording locations",
+      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23764",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which member of Warpaint played drums on Tom Jones's Spirit in the Room?",
+    "answers": [
+      "Stella Mozgawa",
+      "Emily Kokal",
+      "Theresa Wayman",
+      "Jenny Lee Lindberg"
+    ],
+    "correctAnswer": "Stella Mozgawa",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23765",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which keyboard player contributed to Spirit in the Room alongside producer Ethan Johns?",
+    "answers": [
+      "Nicky Hopkins",
+      "Richard Causon",
+      "Jools Holland",
+      "Benmont Tench"
+    ],
+    "correctAnswer": "Richard Causon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23766",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which musician played bass on Spirit in the Room alongside Sam Dixon?",
+    "answers": [
+      "Bob Moore",
+      "Tony Levin",
+      "Ian Jennings",
+      "Pino Palladino"
+    ],
+    "correctAnswer": "Ian Jennings",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.tomjones.com/blog/discography/spirit-in-the-room-4"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23767",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which American record label announced the US release of Spirit in the Room in 2013?",
+    "answers": [
+      "Lost Highway Records",
+      "Capitol Records",
+      "Epic Records",
+      "Rounder Records"
+    ],
+    "correctAnswer": "Rounder Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.tomjones.com/blog/news/rounder-records-releases-spirit-in-the-room-in-the-us"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23768",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Leonard Cohen composition opens the standard UK edition of Spirit in the Room?",
+    "answers": [
+      "Tower of Song",
+      "Hallelujah",
+      "Suzanne",
+      "Bird on the Wire"
+    ],
+    "correctAnswer": "Tower of Song",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23769",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote (I Want to) Come Home, recorded by Tom Jones on Spirit in the Room?",
+    "answers": [
+      "George Harrison",
+      "Paul McCartney",
+      "Paul Simon",
+      "John Lennon"
+    ],
+    "correctAnswer": "Paul McCartney",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23770",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which American folk singer wrote Hit or Miss, covered by Tom Jones on Spirit in the Room?",
+    "answers": [
+      "Judy Collins",
+      "Nina Simone",
+      "Odetta",
+      "Joan Baez"
+    ],
+    "correctAnswer": "Odetta",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23771",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Paul Simon composition appears on Spirit in the Room?",
+    "answers": [
+      "American Tune",
+      "Still Crazy After All These Years",
+      "Graceland",
+      "Love and Blessings"
+    ],
+    "correctAnswer": "Love and Blessings",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23772",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who co-wrote Bad as Me with Tom Waits, recorded by Tom Jones on Spirit in the Room?",
+    "answers": [
+      "Kathleen Brennan",
+      "Carole King",
+      "Diane Warren",
+      "Lucinda Williams"
+    ],
+    "correctAnswer": "Kathleen Brennan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23773",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which British folk-rock musician wrote Dimming of the Day, covered by Tom Jones in 2012?",
+    "answers": [
+      "John Martyn",
+      "Richard Thompson",
+      "Ralph McTell",
+      "Bert Jansch"
+    ],
+    "correctAnswer": "Richard Thompson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23774",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song on the released UK edition of Spirit in the Room was co-written by Tom Jones and Ethan Johns?",
+    "answers": [
+      "Hit or Miss",
+      "Soul of a Man",
+      "Travelling Shoes",
+      "Charlie Darwin"
+    ],
+    "correctAnswer": "Travelling Shoes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23775",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote All Blues Hail Mary, recorded by Tom Jones for Spirit in the Room?",
+    "answers": [
+      "Tom Waits",
+      "Paul Simon",
+      "Bob Dylan",
+      "Joe Henry"
+    ],
+    "correctAnswer": "Joe Henry",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23776",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which vocal ensemble contributed to Tom Jones's recording of Charlie Darwin?",
+    "answers": [
+      "Stile Antico",
+      "The Sixteen",
+      "The King's Singers",
+      "The Tallis Scholars"
+    ],
+    "correctAnswer": "Stile Antico",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23777",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which instrument did Ian Jennings play on the Spirit in the Room track Love and Blessings?",
+    "answers": [
+      "Drums",
+      "Double bass",
+      "Electric guitar",
+      "Piano"
+    ],
+    "correctAnswer": "Double bass",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23778",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which keyboard instrument did Richard Causon play alongside piano on the track Tower of Song?",
+    "answers": [
+      "Hammond organ",
+      "Clavinet",
+      "Wurlitzer electric piano",
+      "Mellotron"
+    ],
+    "correctAnswer": "Wurlitzer electric piano",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/6126172c-e8f3-4ac2-a79c-42d055b1620c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23779",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which contestant won the first series of The Voice UK under Tom Jones's coaching in 2012?",
+    "answers": [
+      "Bo Bruce",
+      "Vince Kidd",
+      "Tyler James",
+      "Leanne Mitchell"
+    ],
+    "correctAnswer": "Leanne Mitchell",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.walltowall.co.uk/news-item.aspx?content=630"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23780",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which former James Brown song did Tom Jones's finalist Leanne Mitchell sing as a solo performance in the 2012 final of The Voice UK?",
+    "answers": [
+      "It's a Man's Man's Man's World",
+      "I Got You (I Feel Good)",
+      "Papa's Got a Brand New Bag",
+      "Get Up (I Feel Like Being a) Sex Machine"
+    ],
+    "correctAnswer": "It's a Man's Man's Man's World",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.digitalspy.com/tv/reality-tv/a385107/leanne-mitchell-wins-the-voice-uk/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23781",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which royal celebration featured Tom Jones at a concert outside Buckingham Palace on 4 June 2012?",
+    "answers": [
+      "The Silver Jubilee",
+      "The Diamond Jubilee",
+      "The Golden Jubilee",
+      "The Platinum Jubilee"
+    ],
+    "correctAnswer": "The Diamond Jubilee",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Concerts",
+      "Source: https://www.tomjones.com/blog/news/the-queen%E2%80%99s-diamond-jubilee-concert"
+    ],
+    "dailyEligible": true
   }
 ];
 
