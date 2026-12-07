@@ -408,6 +408,8 @@ Expansion added 14 questions, IDs `film_15254`–`film_15267`, for 42 total. Ext
 
 Expansion added 12 questions, IDs `film_15268`–`film_15279`, for 43 total. Added supporting cast and production credits for all five films, plus the original’s source story, the remake’s Toronto location and Saturn recognition.
 
+**Signed off.** 43 questions across all five films after distinguishing the two title matches by year. BBFC confirms Curse of the Fly and its director as a distinct entry. The original trilogy’s Delambre stories and the remake cycle’s Brundle stories have separate coverage, with the latter’s documented make-up win retained. https://www.bbfc.co.uk/release/curse-of-the-fly-q29sbgvjdglvbjpwwc0yndm5ode
+
 ### Pack 929 — Friday the 13th
 
 27 new questions, IDs `film_15098`–`film_15124`. Supplement to Pack 918, covering distinct facts across the twelve features, the official Sweet Revenge short and documentary coverage. Pack 918 remains the main franchise pack. Previously audited character identities, plot beats and award facts were excluded from this supplemental set.
@@ -746,4 +748,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 921, 923, 925, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 927 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 921, 923, 925, 927, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 929 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
