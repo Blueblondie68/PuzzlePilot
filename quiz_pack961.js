@@ -551,5 +551,49 @@ module.exports = [
             "Filming locations",
             "Source: https://en.wikipedia.org/wiki/Hostel:_Part_III"
         ]
-    }
+    },
+        {
+            "id": "film_16396",
+            "question": "Which two presentations of Hostel were included together on the 2007 Blu-ray reviewed by DVD Talk?",
+            "answers": [
+                "The television cut and a workprint",
+                "The theatrical cut and a 3D conversion",
+                "The unrated version and Eli Roth’s director’s cut",
+                "The theatrical cut and a television cut"
+            ],
+            "correctAnswer": "The unrated version and Eli Roth’s director’s cut",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hostel",
+            "category": "Film",
+            "tags": [
+                "Hostel franchise",
+                "Film: Hostel",
+                "2005",
+                "Home video",
+                "Source: https://www.dvdtalk.com/reviews/31072/hostel-directors-cut/"
+            ]
+        },
+        {
+            "id": "film_16397",
+            "question": "In which film category was Hostel nominated at the 2006 Fangoria Chainsaw Awards?",
+            "answers": [
+                "Best Foreign Film",
+                "Best With Less",
+                "Best Screenplay",
+                "Killer Movie"
+            ],
+            "correctAnswer": "Killer Movie",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hostel",
+            "category": "Film",
+            "tags": [
+                "Hostel franchise",
+                "Film: Hostel",
+                "2005",
+                "Awards",
+                "Source: https://www.dreadcentral.com/news/640/chainsaw-awards-winners/"
+            ]
+        }
 ];

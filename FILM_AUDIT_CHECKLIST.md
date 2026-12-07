@@ -505,6 +505,10 @@ Expansion added 6 questions, IDs `film_16024`–`film_16029`, for 22 total. Adde
 
 Expansion added 7 questions, IDs `film_16030`–`film_16036`, for 25 total. Expanded the trilogy’s cast and the Czech filming base. Individual unrated-cut changes and specialist horror awards remain follow-up research.
 
+**Final coverage review in progress.** Added two questions, `film_16396`–`film_16397`, for 27 total. The contemporaneous Blu-ray review distinguishes the unrated presentation from the director’s cut and identifies the final scene as the point of divergence between those two editions. Contemporary Chainsaw Awards reporting confirms the original’s Killer Movie nomination. Further sequel edition changes and awards records remain open. **Sign-off pending.**
+
+Resume with Pack 963’s location records and contemporary nominations. Packs 933–961 (odd) retain individually documented research gaps. The other 43 requested packs have had the baseline comparison only.
+
 ### Pack 963 — Hot Shots!
 
 15 new questions, IDs `film_15816`–`film_15830`. Both theatrical parodies, covering the original aviation story, the rescue mission sequel, supporting characters, crossover jokes and scores.
