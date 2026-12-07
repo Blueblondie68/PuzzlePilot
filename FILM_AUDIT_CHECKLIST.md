@@ -469,6 +469,10 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 
 Expansion added 8 questions, IDs `film_16010`–`film_16017`, for 29 total. Expanded all three films with supporting performers, animal subplots, and music. The original’s animal training records and the sequel’s award and location records remain follow-up research.
 
+**Final coverage review in progress.** Added two questions, `film_16384`–`film_16385`, for 31 total. Disney’s production record identifies Vancouver as an additional location for the sequel. American Humane confirms monitoring for the 1993 film. Original animal-training records, detailed sequel locations and award records remain open. **Sign-off pending.**
+
+Resume with Pack 955’s effects awards and alternate park presentations. Packs 933–953 (odd) retain individually documented research gaps. The other 47 requested packs have had the baseline comparison only.
+
 ### Pack 955 — Honey, I Shrunk the Kids
 
 23 new questions, IDs `film_15742`–`film_15764`. All three released features and the Disney parks attraction film Honey, I Shrunk the Audience. The episodic television adaptation and unreleased revival remain separate.

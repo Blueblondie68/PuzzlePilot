@@ -639,5 +639,49 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Homeward_Bound_II:_Lost_in_San_Francisco"
         ]
-    }
+    },
+        {
+            "id": "film_16384",
+            "question": "Which Canadian city was used alongside San Francisco for location filming on Homeward Bound II: Lost in San Francisco?",
+            "answers": [
+                "Toronto",
+                "Montreal",
+                "Calgary",
+                "Vancouver"
+            ],
+            "correctAnswer": "Vancouver",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Homeward Bound II: Lost in San Francisco",
+            "category": "Film",
+            "tags": [
+                "Homeward Bound franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Filming locations",
+                "Source: https://d23.com/a-to-z/homeward-bound-ii-lost-in-san-francisco-film/"
+            ]
+        },
+        {
+            "id": "film_16385",
+            "question": "Which organisation monitored the animal performers in Homeward Bound: The Incredible Journey under its No Animals Were Harmed programme?",
+            "answers": [
+                "American Humane Society",
+                "World Animal Protection",
+                "National Audubon Society",
+                "American Kennel Club"
+            ],
+            "correctAnswer": "American Humane Society",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Homeward Bound: The Incredible Journey",
+            "category": "Film",
+            "tags": [
+                "Homeward Bound franchise",
+                "Film: Homeward Bound: The Incredible Journey",
+                "1993",
+                "Production",
+                "Source: https://www.americanhumane.org/production/homeward-bound-the-incredible-journey/"
+            ]
+        }
 ];
