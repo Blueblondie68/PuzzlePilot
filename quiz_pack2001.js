@@ -1135,7 +1135,8 @@ const questions = [
       "Country pop",
       "Awards",
       "Source: https://www.cmt.com/info-page/c9wsgc/dasha",
-      "Source: https://tasteofcountry.com/dasha-peoples-choice-country-awards-female-song-of-the-year-2024/"
+      "Source: https://tasteofcountry.com/dasha-peoples-choice-country-awards-female-song-of-the-year-2024/",
+      "Source: https://musicrow.com/2024/09/peoples-choice-country-awards-dedicates-night-to-fans-during-second-annual-ceremony/"
     ],
     "dailyEligible": true
   },
@@ -1158,7 +1159,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Awards",
-      "Source: https://www.grammy.com/news/dasha-austin-singer-big-year-interview/"
+      "Source: https://www.grammy.com/news/dasha-austin-singer-big-year-interview/",
+      "Source: https://musicrow.com/2024/09/peoples-choice-country-awards-dedicates-night-to-fans-during-second-annual-ceremony/"
     ],
     "dailyEligible": true
   },
@@ -1181,7 +1183,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Live performances",
-      "Source: https://countrynow.com/dasha-earns-standing-ovation-during-opry-debut/"
+      "Source: https://countrynow.com/dasha-earns-standing-ovation-during-opry-debut/",
+      "Source: https://en.wikipedia.org/wiki/Austin_(Dasha_song)"
     ],
     "dailyEligible": true
   },
@@ -1204,7 +1207,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Live performances",
-      "Source: https://countrynow.com/dasha-earns-standing-ovation-during-opry-debut/"
+      "Source: https://countrynow.com/dasha-earns-standing-ovation-during-opry-debut/",
+      "Source: https://en.wikipedia.org/wiki/Austin_(Dasha_song)"
     ],
     "dailyEligible": true
   },
@@ -1227,7 +1231,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Tours",
-      "Source: https://www.cmt.com/info-page/c9wsgc/dasha"
+      "Source: https://www.cmt.com/info-page/c9wsgc/dasha",
+      "Source: https://barefootcountrymusicfest.com/lineup/dasha/"
     ],
     "dailyEligible": true
   },
@@ -1275,7 +1280,8 @@ const questions = [
       "Country pop",
       "Charts",
       "Source: https://www.yahoo.com/entertainment/hot-100-first-timers-dasha-220418394.html",
-      "Source: https://musicrow.com/2024/03/dasha-signs-with-warner-records/"
+      "Source: https://musicrow.com/2024/03/dasha-signs-with-warner-records/",
+      "Source: https://www.musicconnection.com/rising-sensation-dasha-signs-to-warner-records/"
     ],
     "dailyEligible": true
   },
@@ -1298,7 +1304,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Record labels",
-      "Source: https://musicrow.com/2024/03/dasha-signs-with-warner-records/"
+      "Source: https://musicrow.com/2024/03/dasha-signs-with-warner-records/",
+      "Source: https://www.musicconnection.com/rising-sensation-dasha-signs-to-warner-records/"
     ],
     "dailyEligible": true
   },
@@ -1322,7 +1329,9 @@ const questions = [
       "Country pop",
       "Tours",
       "Source: https://www.cmt.com/info-page/c9wsgc/dasha",
-      "Source: https://www.concertarchives.org/bands/dasha?page=2&year=2025"
+      "Source: https://www.concertarchives.org/bands/dasha?page=2&year=2025",
+      "Source: https://countrynow.com/thomas-rhett-announces-2025-better-in-boots-tour/",
+      "Source: https://www.antimusic.com/p/25/0929thomas_rhett_wraps_2025_better_in_boots_tour.shtml"
     ],
     "dailyEligible": true
   },
@@ -1346,7 +1355,9 @@ const questions = [
       "Country pop",
       "Tours",
       "Source: https://www.cmt.com/info-page/c9wsgc/dasha",
-      "Source: https://www.concertarchives.org/bands/dasha?page=2&year=2025"
+      "Source: https://www.concertarchives.org/bands/dasha?page=2&year=2025",
+      "Source: https://www.ovoarena.co.uk/events/detail/kane-brown",
+      "Source: https://www.fomomagazine.co.uk/fomo-articles/country-singer-dasha-performs-at-londons-ovo-arena"
     ],
     "dailyEligible": true
   },
@@ -1369,7 +1380,9 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Tours",
-      "Source: https://www.concertarchives.org/bands/dasha?year=2025"
+      "Source: https://www.concertarchives.org/bands/dasha?year=2025",
+      "Source: https://www.ovoarena.co.uk/events/detail/kane-brown",
+      "Source: https://musicandtournews.com/live-review-kane-brown-dasha-and-dylan-schneider-ovo-arena-wembley/"
     ],
     "dailyEligible": true
   },
@@ -1393,7 +1406,8 @@ const questions = [
       "Country pop",
       "Remixes",
       "Source: https://www.itsdashabitch.com/",
-      "Source: https://music.apple.com/us/song/1814728298"
+      "Source: https://music.apple.com/us/song/1814728298",
+      "Source: https://music.apple.com/us/album/not-at-this-party-david-guetta-remix-single/1814727732"
     ],
     "dailyEligible": true
   },
@@ -1416,7 +1430,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Missing title word",
-      "Source: https://music.apple.com/us/album/mad-about-it-single/6767425271"
+      "Source: https://music.apple.com/us/album/mad-about-it-single/6767425271",
+      "Source: https://www.itsdashabitch.com/?frontpage=true"
     ],
     "dailyEligible": true
   },
@@ -1440,7 +1455,8 @@ const questions = [
       "Country pop",
       "Songwriting",
       "Source: https://countrystandardtime.com/news/newsitem.asp?xid=16172",
-      "Source: https://www.krty.com/dasha-drops-the-video-for-her-pop-country-single-memo/"
+      "Source: https://www.krty.com/dasha-drops-the-video-for-her-pop-country-single-memo/",
+      "Source: https://earone.com/song/be1d1fbb98/memo-dasha?locale=en"
     ],
     "dailyEligible": true
   },
@@ -1464,7 +1480,9 @@ const questions = [
       "Country pop",
       "Missing title word",
       "Source: https://music.apple.com/us/album/something-to-believe-in-single/6829038605",
-      "Source: https://helpbringcountrymusictotheuk.wordpress.com/2026/11/08/dasha-wants-something-to-believe-in-with-original-christmas-song/"
+      "Source: https://helpbringcountrymusictotheuk.wordpress.com/2026/11/08/dasha-wants-something-to-believe-in-with-original-christmas-song/",
+      "Source: https://entertainment-focus.com/2026/11/06/dasha-reconnects-with-the-magic-of-christmas-on-new-single-something-to-believe-in/",
+      "Source: https://themusicuniverse.com/dasha-wants-something-to-believe-in-with-christmas-original/"
     ],
     "dailyEligible": true
   },
@@ -1487,7 +1505,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Releases",
-      "Source: https://music.apple.com/us/album/something-to-believe-in-single/6829038605"
+      "Source: https://music.apple.com/us/album/something-to-believe-in-single/6829038605",
+      "Source: https://www.itsdashabitch.com/"
     ],
     "dailyEligible": true
   },
@@ -1511,7 +1530,9 @@ const questions = [
       "Country pop",
       "Career",
       "Source: https://www.cmt.com/info-page/c9wsgc/dasha",
-      "Source: https://www.countryschatter.com/2025/03/cmt-reveals-next-women-of-country-class-of-2025/?rel=author"
+      "Source: https://www.countryschatter.com/2025/03/cmt-reveals-next-women-of-country-class-of-2025/?rel=author",
+      "Source: https://www.cmt.com/info-page/pqys8q/cmt-next-women-of-country-class-of-2025",
+      "Source: https://musicrow.com/2025/03/cmt-reveals-next-women-of-country-class-of-2025/"
     ],
     "dailyEligible": true
   },
