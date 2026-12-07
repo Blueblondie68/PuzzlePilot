@@ -480,5 +480,77 @@ module.exports = [
       "file": "pp_8b0b7f219fbd.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00033",
+    "category": "Science & Nature",
+    "topic": "Whooper swan",
+    "question": "Which swan is pictured with a long neck and a yellow wedge on its black bill?",
+    "answers": [
+      "Black swan",
+      "Trumpeter swan",
+      "Whooper swan",
+      "Mute swan"
+    ],
+    "correctAnswer": "Whooper swan",
+    "difficulty": "Medium",
+    "tags": [
+      "Whooper swan",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_87d37052195c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00034",
+    "category": "Science & Nature",
+    "topic": "Mandarin duck",
+    "question": "Which duck is pictured with bright orange sail-like feathers on its back?",
+    "answers": [
+      "Shoveler",
+      "Mandarin duck",
+      "Wigeon",
+      "Mallard"
+    ],
+    "correctAnswer": "Mandarin duck",
+    "difficulty": "Easy",
+    "tags": [
+      "Mandarin duck",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_92aaf4451426.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00035",
+    "category": "Science & Nature",
+    "topic": "Kestrel",
+    "question": "Which falcon is pictured taking off with its long wings spread and talons extended?",
+    "answers": [
+      "Kestrel",
+      "Peregrine",
+      "Hobby",
+      "Merlin"
+    ],
+    "correctAnswer": "Kestrel",
+    "difficulty": "Medium",
+    "tags": [
+      "Kestrel",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_fd8f91e6d703.jpg"
+    },
+    "dailyEligible": true
   }
 ];

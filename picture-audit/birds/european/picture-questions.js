@@ -120,5 +120,29 @@ module.exports = [
       "file": "pp_5a4aca192166.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00036",
+    "category": "Science & Nature",
+    "topic": "Dalmatian pelican",
+    "question": "Which pelican is pictured with pale plumage and shaggy feathers on the back of its head?",
+    "answers": [
+      "Brown pelican",
+      "Dalmatian pelican",
+      "Australian pelican",
+      "Pink-backed pelican"
+    ],
+    "correctAnswer": "Dalmatian pelican",
+    "difficulty": "Hard",
+    "tags": [
+      "Dalmatian pelican",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_46f1090459cb.jpg"
+    },
+    "dailyEligible": true
   }
 ];

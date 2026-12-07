@@ -64,3 +64,14 @@ The barn owl, toco toucan and other unavailable downloads remain open. The lapwi
 | Toco toucan | birdpic_00032 | [Asset and credits](worldwide/attribution.md) |
 
 The earlier toco toucan download has been replaced with a licensed photograph.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Whooper swan | birdpic_00033 | [Asset and credits](british/attribution.md) |
+| Mandarin duck | birdpic_00034 | [Asset and credits](british/attribution.md) |
+| Kestrel | birdpic_00035 | [Asset and credits](british/attribution.md) |
+| Dalmatian pelican | birdpic_00036 | [Asset and credits](european/attribution.md) |
+
+A licensed Dalmatian pelican photograph is now staged.
