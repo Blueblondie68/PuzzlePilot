@@ -72,5 +72,29 @@ module.exports = [
       "file": "pp_ad55268baec3.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00023",
+    "category": "Science & Nature",
+    "topic": "Shetland pony",
+    "question": "Which pony breed is pictured with short legs and a thick mane?",
+    "answers": [
+      "Dartmoor pony",
+      "Welsh cob",
+      "New Forest pony",
+      "Shetland pony"
+    ],
+    "correctAnswer": "Shetland pony",
+    "difficulty": "Medium",
+    "tags": [
+      "Shetland pony",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_cd7091f174c5.jpg"
+    },
+    "dailyEligible": true
   }
 ];

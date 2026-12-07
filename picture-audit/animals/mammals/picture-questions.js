@@ -120,5 +120,29 @@ module.exports = [
       "file": "pp_8324ed14229e.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00017",
+    "category": "Science & Nature",
+    "topic": "Capybara",
+    "question": "Which South American rodent is pictured with a blunt muzzle and small rounded ears?",
+    "answers": [
+      "Coypu",
+      "Agouti",
+      "Mara",
+      "Capybara"
+    ],
+    "correctAnswer": "Capybara",
+    "difficulty": "Easy",
+    "tags": [
+      "Capybara",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ed730b083568.jpg"
+    },
+    "dailyEligible": true
   }
 ];

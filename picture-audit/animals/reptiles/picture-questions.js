@@ -48,5 +48,29 @@ module.exports = [
       "file": "pp_c71e4cb3f5f3.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00018",
+    "category": "Science & Nature",
+    "topic": "Green iguana",
+    "question": "Which lizard is pictured with a row of spines along its back and a long tapering tail?",
+    "answers": [
+      "Marine iguana",
+      "Water monitor",
+      "Chinese water dragon",
+      "Green iguana"
+    ],
+    "correctAnswer": "Green iguana",
+    "difficulty": "Medium",
+    "tags": [
+      "Green iguana",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_fe94e911e9cf.jpg"
+    },
+    "dailyEligible": true
   }
 ];

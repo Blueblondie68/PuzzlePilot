@@ -51,3 +51,17 @@
 The checked marine iguana, leafy seadragon and clownfish JPEGs were unavailable. The red fox source includes a separate commercial-contact notice and is held pending a clearer alternative. Resolve the image source before drafting from these leads.
 
 Dalmatian and Border Collie were excluded because Pack 441 already tests both breeds through photographs.
+
+## Expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Capybara | animalpic_00017 | [Asset and credits](mammals/attribution.md) |
+| Green iguana | animalpic_00018 | [Asset and credits](reptiles/attribution.md) |
+| Fire salamander | animalpic_00019 | [Asset and credits](amphibians/attribution.md) |
+| Common frog | animalpic_00020 | [Asset and credits](amphibians/attribution.md) |
+| Lionfish | animalpic_00021 | [Asset and credits](fish/attribution.md) |
+| Peacock butterfly | animalpic_00022 | [Asset and credits](insects/attribution.md) |
+| Shetland pony | animalpic_00023 | [Asset and credits](domestic/attribution.md) |
+
+The checked stag beetle, meerkat and gharial photographs remain open pending a usable download and verified attribution.

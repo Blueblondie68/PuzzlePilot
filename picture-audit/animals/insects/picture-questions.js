@@ -48,5 +48,29 @@ module.exports = [
       "file": "pp_15e42728bebc.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00022",
+    "category": "Science & Nature",
+    "topic": "Peacock butterfly",
+    "question": "Which butterfly is pictured with large eyespots on its reddish wings?",
+    "answers": [
+      "Red admiral",
+      "Painted lady",
+      "Small tortoiseshell",
+      "Peacock butterfly"
+    ],
+    "correctAnswer": "Peacock butterfly",
+    "difficulty": "Easy",
+    "tags": [
+      "Peacock butterfly",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e2229d4e86df.jpg"
+    },
+    "dailyEligible": true
   }
 ];

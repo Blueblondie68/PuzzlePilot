@@ -48,5 +48,53 @@ module.exports = [
       "file": "pp_7e335f6962a7.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00019",
+    "category": "Science & Nature",
+    "topic": "Fire salamander",
+    "question": "Which amphibian is pictured with glossy black skin and bright yellow markings?",
+    "answers": [
+      "Marbled newt",
+      "Alpine newt",
+      "Fire salamander",
+      "Common toad"
+    ],
+    "correctAnswer": "Fire salamander",
+    "difficulty": "Medium",
+    "tags": [
+      "Fire salamander",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ef892b73d4d4.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00020",
+    "category": "Science & Nature",
+    "topic": "Common frog",
+    "question": "Which amphibian is pictured with a dark patch behind its eye and smooth brown skin?",
+    "answers": [
+      "Common toad",
+      "Great crested newt",
+      "Common frog",
+      "Natterjack toad"
+    ],
+    "correctAnswer": "Common frog",
+    "difficulty": "Medium",
+    "tags": [
+      "Common frog",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_7c8b915c4376.jpg"
+    },
+    "dailyEligible": true
   }
 ];

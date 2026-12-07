@@ -48,5 +48,29 @@ module.exports = [
       "file": "pp_0a210c8c0f68.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00021",
+    "category": "Science & Nature",
+    "topic": "Lionfish",
+    "question": "Which fish is pictured with striped markings and fan-like pectoral fins?",
+    "answers": [
+      "Clownfish",
+      "Lionfish",
+      "Porcupinefish",
+      "Stonefish"
+    ],
+    "correctAnswer": "Lionfish",
+    "difficulty": "Medium",
+    "tags": [
+      "Lionfish",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5ca83994cdcd.jpg"
+    },
+    "dailyEligible": true
   }
 ];
