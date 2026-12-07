@@ -332,6 +332,8 @@ Downton Abbey (2019 film) (2019), Downton Abbey: A New Era (2022), Downton Abbey
 
 Deeper expansion added 16 questions, IDs `film_14812`–`film_14827`, for 56 total. Expanded the three theatrical films with royal household roles, Violet’s private conversation, the Montmirail family connection, the finale’s theatre and supporting cast, the French villa and Ripon locations, costume recognition and the finale’s score. The scope remains films only.
 
+**Signed off.** 56 questions across all three released features. Focus Features confirms the finale and its succession context. The visit, sound-film and villa arcs, and the finale’s financial and family stories are covered alongside production, locations, costume and music. Television episodes remain separate. https://www.focusfeatures.com/downton-abbey-the-grand-finale
+
 ### Pack 909 — Dumb and Dumber
 
 Dumb and Dumber (1994), Dumb and Dumberer: When Harry Met Lloyd (2003), Dumb and Dumber To (2014). 37 questions, IDs `film_14300`–`film_14336`. Covers the original road trip and kidnapping, the high-school prequel and its grant scam, and the sequel’s adoption, convention and kidney storylines. Includes supporting cast, production, songs, scores and the original film’s MTV recognition. The animated television series remains separate. No same-fact candidates surfaced in the franchise search.
@@ -728,4 +730,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 907 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 909 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
