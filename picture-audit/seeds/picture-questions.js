@@ -144,5 +144,29 @@ module.exports = [
       "file": "pp_a4f6fa698738.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "seedpic_00007",
+    "category": "Food & Drink",
+    "topic": "Fennel seeds",
+    "question": "Which culinary seeds are pictured with curved greenish bodies, pale lengthwise ridges and a millimetre scale beside them?",
+    "answers": [
+      "Pumpkin seeds",
+      "Fennel seeds",
+      "Annatto seeds",
+      "Poppy seeds"
+    ],
+    "correctAnswer": "Fennel seeds",
+    "difficulty": "Hard",
+    "tags": [
+      "Fennel seeds",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_0772896153ab.jpg"
+    },
+    "dailyEligible": true
   }
 ];

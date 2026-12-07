@@ -32,3 +32,7 @@ The poppy photograph shows the cream-coloured culinary variety. Linseeds are sho
 | Annatto seeds | seedpic_00006 | [Asset and credits](attribution.md) |
 
 The cumin photograph includes identifying packaging. Fennel and mustard seeds remain open for sufficiently distinctive close-ups.
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Fennel seeds | seedpic_00007 | [Asset and credits](attribution.md) |
