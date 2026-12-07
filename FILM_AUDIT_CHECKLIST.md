@@ -541,6 +541,10 @@ Expansion added 13 questions, IDs `film_15960`–`film_15972`, for 38 total. Add
 
 Expansion added 14 questions, IDs `film_15987`–`film_16000`, for 41 total. Added more pilot and reunion casting, both solo features’ supporting cast and filming, and characters from the animated films. The second pilot’s full supporting cast, alternate edits and further award verification remain open.
 
+**Final coverage review in progress.** Added three questions, `film_16408`–`film_16410`, for 44 total. The Paley Center’s catalogue confirms Julie Griffith and Dr Bonifant’s performers and the second pilot’s CBS broadcast. Its catalogue links the two titles to the same film. Alternate edits and further award verification remain open. **Sign-off pending.**
+
+Resume with Pack 971’s craft awards and the television specials’ music cues. Packs 933–969 (odd) retain individually documented research gaps. The other 39 requested packs have had the baseline comparison only.
+
 ### Pack 971 — Ice Age
 
 31 new questions, IDs `film_15905`–`film_15935`. Six released features, both television specials, and the individually released Scrat and Sid shorts. Scrat Tales, the studio farewell and the announced next feature remain documented follow-up scope.

@@ -903,5 +903,71 @@ module.exports = [
             "Voice cast",
             "Source: https://en.wikipedia.org/wiki/Hulk:_Where_Monsters_Dwell"
         ]
-    }
+    },
+        {
+            "id": "film_16408",
+            "question": "Who played Julie Griffith in the 1977 television film The Return of the Incredible Hulk?",
+            "answers": [
+                "Mariette Hartley",
+                "Susan Sullivan",
+                "Elizabeth Gracen",
+                "Laurie Prange"
+            ],
+            "correctAnswer": "Laurie Prange",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "The Return of the Incredible Hulk",
+            "category": "Film",
+            "tags": [
+                "Hulk franchise",
+                "Film: The Return of the Incredible Hulk",
+                "1977",
+                "Supporting cast",
+                "Source: https://www.paleycenter.org/collection/item?item=B%3A33421"
+            ]
+        },
+        {
+            "id": "film_16409",
+            "question": "Who played Dr Bonifant in the 1977 television film The Return of the Incredible Hulk?",
+            "answers": [
+                "Gerald McRaney",
+                "William Daniels",
+                "Jack Colvin",
+                "John McLiam"
+            ],
+            "correctAnswer": "William Daniels",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "The Return of the Incredible Hulk",
+            "category": "Film",
+            "tags": [
+                "Hulk franchise",
+                "Film: The Return of the Incredible Hulk",
+                "1977",
+                "Supporting cast",
+                "Source: https://www.paleycenter.org/collection/item?item=B%3A33421"
+            ]
+        },
+        {
+            "id": "film_16410",
+            "question": "On which US network did The Return of the Incredible Hulk first air in November 1977?",
+            "answers": [
+                "NBC",
+                "ABC",
+                "CBS",
+                "PBS"
+            ],
+            "correctAnswer": "CBS",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "The Return of the Incredible Hulk",
+            "category": "Film",
+            "tags": [
+                "Hulk franchise",
+                "Film: The Return of the Incredible Hulk",
+                "1977",
+                "Broadcast",
+                "Source: https://www.paleycenter.org/collection/item?item=B%3A33421"
+            ]
+        }
 ];
