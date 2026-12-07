@@ -47,8 +47,9 @@ The latest transmission located on 7 December 2026 was [40th Anniversary, Part 2
 | 2015 | 1196 | 154 | `tv_66060`–`tv_66213` | Covered 48 regular BBC One broadcasts, two Red Button specials, the RTS win and BAFTA nomination. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2015--pack-1196) records outstanding cases, credits and locations. |
 | 2016 | 1198 | 107 | `tv_66214`–`tv_66320` | Covered 43 regular broadcasts, counting the double-length 30th anniversary episode as one transmission, two specials and a BAFTA Cymru nomination. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2016--pack-1198) records outstanding source and coverage gaps. |
 | 2017 | 1200 | 94 | `tv_66321`–`tv_66414` | Covered 45 regular broadcasts and the BAFTA nomination, including the single-take finale One, Charlie and Duffy’s wedding, and the French refugee camp story. The [episode checklist](CASUALTY_EPISODE_COVERAGE.md#2017--pack-1200) records open guest, patient, source and production gaps. |
+| 2018 | 1202 | 107 | `tv_66415`–`tv_66521` | Covered 44 regular broadcasts and three awards results, including Connie’s London treatment, the ED blog, Robyn and Glen, the NHS’s 70th anniversary, and the ambulance crash. The [episode checklist](CASUALTY_EPISODE_COVERAGE.md#2018--pack-1202) records remaining guest, patient and production research. |
 
-Resume with Series 32, Episode 18, on 6 January 2018 in Pack 1202. The next candidate ID is `tv_66415`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
+Resume with Series 33, Episode 18, on 5 January 2019 in Pack 1204. The next candidate ID is `tv_66522`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
 
 ## Second-pass coverage review
 
@@ -62,3 +63,4 @@ All staged years are queued, including years that previously received an expansi
 | 2015 | 1196 | Pending for remaining episode gaps, cast and craft awards |
 | 2016 | 1198 | Pending for independent recap, credits, filming and awards gaps |
 | 2017 | 1200 | Pending for deeper guest credits, patient and production research, and award checks |
+| 2018 | 1202 | Pending for deeper independent episode and guest research and remaining awards checks |
