@@ -437,7 +437,9 @@ Packs 933, 935, 937, 939 and 941 retain individually documented open research.
 
 Expansion added 18 questions, IDs `film_15646`–`film_15663`, for 55 total. Expanded the three features, Holiday Special and Groot shorts with supporting roles, story arcs, music and Oscar recognition. Outstanding research includes the remaining individual short credits, LEGO voice casting and specialist effects awards.
 
-**Final coverage review in progress.** Added five questions, `film_16366`–`film_16370`, for 60 total. Checked the LEGO special’s Star-Lord and Gamora performers, added the setting of the final Groot short and verified the two specific VES nominations for Rocket and Knowhere in the Society’s 22nd awards announcement. The VES entries are nominations. Remaining research includes a full individual short credit comparison and the specialist effects records for the earlier two features. **Sign-off pending.**
+**Earlier review.** Added five questions, `film_16366`–`film_16370`, for 60 total. Checked the LEGO special’s Star-Lord and Gamora performers, added the setting of the final Groot short and verified the two specific VES nominations for Rocket and Knowhere in the Society’s 22nd awards announcement. The VES entries are nominations. Remaining research includes a full individual short credit comparison and the specialist effects records for the earlier two features.
+
+**Signed off.** 63 questions. Added film_16459–film_16461. The Art of VFX and Computer Graphics World reproduce the Visual Effects Society shortlists for the first two features. Marvel Music’s released tracks establish Daniele Luppi’s credit for the first Groot run, and the second run’s release credits him too. Public release records did not establish a complete individual crew roll for every short, so further episode-specific crew questions were omitted. Theme-park attractions and Avengers crossovers sit outside this pack.
 
 ### Pack 945 — Happy Feet
 
@@ -655,4 +657,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 943’s remaining short-film credits and earlier effects awards. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 945 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.

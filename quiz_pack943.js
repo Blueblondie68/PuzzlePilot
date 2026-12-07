@@ -1321,5 +1321,71 @@ module.exports = [
                 "Storyline",
                 "Source: https://www.rottentomatoes.com/tv/i_am_groot/s02"
             ]
+        },
+        {
+            "id": "film_16459",
+            "question": "Which character from the first Guardians of the Galaxy film earned a 2015 Visual Effects Society nomination for an animated performance?",
+            "answers": [
+                "Rocket",
+                "Howard the Duck",
+                "Groot",
+                "Thanos"
+            ],
+            "correctAnswer": "Rocket",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Guardians of the Galaxy",
+            "category": "Film",
+            "tags": [
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy",
+                "2014",
+                "Visual effects awards",
+                "Source: https://www.artofvfx.com/13th-annual-ves-awards-the-nominees/"
+            ]
+        },
+        {
+            "id": "film_16460",
+            "question": "Which sequence in Guardians of the Galaxy Vol. 2 earned a Visual Effects Society nomination for virtual cinematography?",
+            "answers": [
+                "The Ravager funeral",
+                "Yondu escaping from the Ravager ship",
+                "Quill playing catch with Ego",
+                "Groot dancing during the opening fight"
+            ],
+            "correctAnswer": "Groot dancing during the opening fight",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Guardians of the Galaxy Vol. 2",
+            "category": "Film",
+            "tags": [
+                "Guardians of the Galaxy franchise",
+                "Film: Guardians of the Galaxy Vol. 2",
+                "2017",
+                "Visual effects awards",
+                "Source: https://www.cgw.com/Press-Center/News/2018/VES-Announces-Nominees-For-16th-Annual-Awards.aspx"
+            ]
+        },
+        {
+            "id": "film_16461",
+            "question": "Who composed the music issued by Marvel Music for the first set of I Am Groot shorts?",
+            "answers": [
+                "Daniele Luppi",
+                "Christophe Beck",
+                "Tyler Bates",
+                "John Murphy"
+            ],
+            "correctAnswer": "Daniele Luppi",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "I Am Groot",
+            "category": "Film",
+            "tags": [
+                "Guardians of the Galaxy franchise",
+                "Film: I Am Groot",
+                "2022",
+                "Music",
+                "Source: https://music.apple.com/gb/album/i-am-groot-single/1637176038"
+            ]
         }
 ];
