@@ -616,43 +616,45 @@ Most regular episodes still need independent checks against full recaps or origi
 | 8 Feb | [Once in a Lifetime](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65951, 65952 | departure, rescues | Mudflats filming and safeguarding findings |
 | 15 Feb | [Valentine's Day Mascara](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65953, 65954 | storyline, guest cases | Bobby's outcome and magician's credit |
 | 22 Feb | [The Great Pretender](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65955, 65956 | family, guest cases | House site and teenage patient's details |
-| 1 Mar | [The Last Chance Saloon](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65957 | accidents | Sally's diagnosis and intruder's task |
+| 1 Mar | [The Last Chance Saloon](https://en.wikipedia.org/wiki/Casualty_series_28) [Credits](https://www.tvmaze.com/episodes/65056/casualty-28x27-the-last-chance-saloon) | 5 · 65957, 66019, 66020, 66021, 66022 | accidents, arrival, cast, guest cast | Sally's diagnosis and intruder's task |
 | 8 Mar | [Survivor's Guilt](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65958, 65959 | guest characters, career | Kenny's actor and B&B location |
 | 15 Mar | [Gravity](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65960, 65961 | family, accidents | Hostages and patient outcomes |
-| 22 Mar | [The Lies We Tell](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65962 | major incidents | Demonstration filming and prisoner credits |
+| 22 Mar | [The Lies We Tell](https://en.wikipedia.org/wiki/Casualty_series_28) [Credits](https://www.tvmaze.com/episodes/65059/casualty-28x30-the-lies-we-tell) | 4 · 65962, 66023, 66024, 66025 | major incidents, guest cast, storyline | Demonstration filming and prisoner credits |
 | 29 Mar | [Valves to Vagrants](https://en.wikipedia.org/wiki/Casualty_series_28) | 3 · 65963, 65964, 65965 | crossover, cast | Prisoner's treatment and production credits |
 | 5 Apr | [The Quiet Man](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65966, 65967 | patient cases | Train rescue filming and father and daughter cast |
-| 12 Apr | [Only the Lonely](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65968 | guest cases | Martha's and Jim's outcomes |
+| 12 Apr | [Only the Lonely](https://en.wikipedia.org/wiki/Casualty_series_28) [Credits](https://www.tvmaze.com/episodes/65062/casualty-28x33-only-the-lonely) | 3 · 65968, 66026, 66027 | guest cases, guest cast | Martha's and Jim's outcomes |
 | 19 Apr | [When Nothing Else Matters](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65969, 65970 | patient cases, storyline | Ketamine case outcome and brothers' credits |
-| 26 Apr | [Carrot Not Stick](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65971 | storyline | Hospice and beach filming |
-| 3 May | [Who Cares?](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65972 | patient outcomes | Disciplinary hearing and patient credits |
+| 26 Apr | [Carrot Not Stick](https://en.wikipedia.org/wiki/Casualty_series_28) [Credits](https://www.tvmaze.com/episodes/65064/casualty-28x35-carrot-not-stick) | 4 · 65971, 66028, 66029, 66030 | storyline, guest cast | Hospice and beach filming |
+| 3 May | [Who Cares?](https://en.wikipedia.org/wiki/Casualty_series_28) [Episode guide](https://watch.plex.tv/en-GB/show/casualty/season/28/episode/36) | 3 · 65972, 66058, 66059 | patient outcomes, career, production | Disciplinary hearing and patient credits |
 | 17 May | [Games for Boys](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65973, 65974 | patient outcomes, storyline | Wedding stunt and Ella's outcome |
-| 24 May | [The Family Way](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65975 | return | Siblings' case and bodybuilder's cast credit |
-| 31 May | [To Yourself Be True](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65976 | guest characters | Anna's condition and diagnosis |
-| 7 Jun | [The Dying Game](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65977 | major incidents | Care home location and resident credits |
+| 24 May | [The Family Way](https://en.wikipedia.org/wiki/Casualty_series_28) [Credits](https://www.tvmaze.com/episodes/65067/casualty-28x38-the-family-way) | 3 · 65975, 66031, 66032 | return, guest cast | Siblings' case and bodybuilder's cast credit |
+| 31 May | [To Yourself Be True](https://en.wikipedia.org/wiki/Casualty_series_28) [Credits](https://www.tvmaze.com/episodes/65068/casualty-28x39-to-yourself-be-true) | 4 · 65976, 66033, 66034, 66035 | guest characters, guest cast, accidents | Anna's condition and diagnosis |
+| 7 Jun | [The Dying Game](https://en.wikipedia.org/wiki/Casualty_series_28) [Credits](https://www.tvmaze.com/episodes/65069/casualty-28x40-the-dying-game) | 4 · 65977, 66036, 66037, 66038 | major incidents, guest cast, guest cases | Care home location and resident credits |
 | 14 Jun | [Unhinged](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65978, 65979 | major incidents, paramedics | Boiler casualties and the patient's outcome |
-| 22 Jun | [Falling – Part One](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65980 | major incidents | Helicopter filming and patient names |
+| 22 Jun | [Falling – Part One](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65980, 66039 | major incidents, career | Helicopter filming and patient names |
 | 29 Jun | [Falling – Part Two](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65981, 65982 | career, major incidents | Derailment location and Fletch's transfer credits |
-| 6 Jul | [In the Name of Love](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65983 | accidents | Race location and injured family's credits |
-| 12 Jul | [First Impressions](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65984 | storyline | Carjacking aftermath and guest roles |
+| 6 Jul | [In the Name of Love](https://en.wikipedia.org/wiki/Casualty_series_28) [Credits](https://www.tvmaze.com/episodes/65073/casualty-28x44-in-the-name-of-love) | 3 · 65983, 66040, 66041 | accidents, guest cast | Race location and injured family's credits |
+| 12 Jul | [First Impressions](https://en.wikipedia.org/wiki/Casualty_series_28) [Credits](https://www.tvmaze.com/episodes/65074/casualty-28x45-first-impressions) | 3 · 65984, 66042, 66043 | storyline, guest cast | Carjacking aftermath and guest roles |
 | 9 Aug | [The Love You Take](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65985, 65986 | family, storyline | Mark's treatment and guest credit |
-| 16 Aug | [The Sicilian Defence](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65987 | accidents | Brothers' diagnosis and cab case |
+| 16 Aug | [The Sicilian Defence](https://en.wikipedia.org/wiki/Casualty_series_28) [Episode guide](https://watch.plex.tv/en-GB/show/casualty/season/28) | 2 · 65987, 66044 | accidents, relationship | Brothers' diagnosis and cab case |
 | 23 Aug | [A Life Less Lived](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65988, 65989 | personal history, accidents | Scaffolding location and rescue outcome |
 | 30 Aug | [Learning to Fly](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 65990, 65991 | storyline, crossover | Cardiology follow-up and aviary site |
-| 6 Sep | [Fallen Stars](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 65992 | career | Fitness dispute and treatment outcomes |
+| 6 Sep | [Fallen Stars](https://en.wikipedia.org/wiki/Casualty_series_29) [Credits](https://www.tvmaze.com/episodes/65079/casualty-29x02-fallen-stars) | 3 · 65992, 66045, 66046 | career, guest cast | Fitness dispute and treatment outcomes |
 | 20 Sep | [Home](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 65993, 65994 | guest characters, guest cases | Andrea's actor and cardiac case outcome |
-| 27 Sep | [Go Out and Get Busy](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 65995 | major incidents | Wedding venue and rescue outcome |
+| 27 Sep | [Go Out and Get Busy](https://en.wikipedia.org/wiki/Casualty_series_29) [Credits](https://www.tvmaze.com/episodes/65081/casualty-29x04-go-out-and-get-busy) | 3 · 65995, 66047, 66048 | major incidents, guest cast, career | Wedding venue and rescue outcome |
 | 4 Oct | [Born Lucky](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 65996, 65997 | death, rescues | Minibus stunt location and other injuries |
 | 11 Oct | [The Last Call](https://en.wikipedia.org/wiki/Casualty_series_29) | 4 · 65998, 65999, 66000, 66001 | guest cases, return, arrival | Funeral and landfill sites and guest credits |
-| 18 Oct | [The Index Case](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 66002 | crossover | Patient's cause of death and Hailey's credit |
+| 18 Oct | [The Index Case](https://en.wikipedia.org/wiki/Casualty_series_29) [Credits](https://www.tvmaze.com/episodes/65084/casualty-29x07-the-index-case) | 3 · 66002, 66049, 66050 | crossover, guest cast | Patient's cause of death and Hailey's credit |
 | 18 Oct | [Radio Holby – Part One](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Radio_Holby) | 1 · 66016 | special episodes | Verify supporting roles |
-| 25 Oct | [Return to Sender](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 66003 | return | Hailey's complaint and supporting roles |
+| 25 Oct | [Return to Sender](https://en.wikipedia.org/wiki/Casualty_series_29) [Credits](https://www.tvmaze.com/episodes/65085/casualty-29x08-return-to-sender) | 3 · 66003, 66051, 66052 | return, guest cast | Hailey's complaint and supporting roles |
 | 25 Oct | [Radio Holby – Part Two](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Radio_Holby) | 1 · 66017 | production | Corroborate credits against the BBC release |
 | 1 Nov | [Entrenched](https://en.wikipedia.org/wiki/Casualty_series_29) | 3 · 66004, 66005, 66006 | career, major incidents, patient cases | Flare victim and boy's guest credits |
-| 15 Nov | [Deadfall](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 66007 | patient outcomes | Collision case and investigation outcome |
+| 15 Nov | [Deadfall](https://en.wikipedia.org/wiki/Casualty_series_29) [Credits](https://www.tvmaze.com/episodes/65087/casualty-29x10-deadfall) | 4 · 66007, 66053, 66054, 66055 | patient outcomes, guest cast, storyline | Collision case and investigation outcome |
 | 22 Nov | [Asylum](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 66008, 66009 | patient cases, storyline | Patient's outcome and beach filming |
-| 29 Nov | [Losing Grip](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 66010 | family | Grace's school and container rescue case |
+| 29 Nov | [Losing Grip](https://en.wikipedia.org/wiki/Casualty_series_29) [Credits](https://www.tvmaze.com/episodes/65089/casualty-29x12-losing-grip) | 3 · 66010, 66056, 66057 | family, cast, guest cast | Grace's school and container rescue case |
 | 6 Dec | [Feeling Good](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 66011, 66012 | family, guest cases | Overdose outcome and Taylor's credit |
 | 13 Dec | [Solomon's Song](https://en.wikipedia.org/wiki/Casualty_series_29) | 3 · 66013, 66014, 66015 | family, major incidents, departure | Cathedral location and patient outcomes |
 
 The [2014 BAFTA nomination](https://www.bafta.org/awards/television/?award-year=2014) is covered by ID 66018. Broader independent recap and end-credit checks remain open.
+
+The expansion added 41 questions. The existing question IDs and remaining research leads are retained above.

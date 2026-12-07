@@ -1854,4 +1854,988 @@ module.exports = [
             "Source: https://www.bafta.org/awards/television/?award-year=2014"
         ]
     }
+,
+    {
+        "id": "tv_66019",
+        "question": "Which nurse known as Lofty joins Casualty in ‘The Last Chance Saloon’?",
+        "answers": [
+            "Ben Harding",
+            "Adrian Fletcher",
+            "Max Walker",
+            "Ben Chiltern"
+        ],
+        "correctAnswer": "Ben Chiltern",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Arrival",
+            "Episode: The Last Chance Saloon",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65056/casualty-28x27-the-last-chance-saloon"
+        ]
+    },
+    {
+        "id": "tv_66020",
+        "question": "Who plays new nurse Lofty Chiltern from Casualty's ‘The Last Chance Saloon’?",
+        "answers": [
+            "Daniel Anthony",
+            "Jamie Davis",
+            "Alex Walkinshaw",
+            "Lee Mead"
+        ],
+        "correctAnswer": "Lee Mead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Cast",
+            "Episode: The Last Chance Saloon",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65056/casualty-28x27-the-last-chance-saloon"
+        ]
+    },
+    {
+        "id": "tv_66021",
+        "question": "Who plays Sally Jenks in Casualty's ‘The Last Chance Saloon’?",
+        "answers": [
+            "Bhavna Limbachia",
+            "Rebecca Egan",
+            "Donna Lavin",
+            "Sónia Balacó"
+        ],
+        "correctAnswer": "Donna Lavin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Last Chance Saloon",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65056/casualty-28x27-the-last-chance-saloon"
+        ]
+    },
+    {
+        "id": "tv_66022",
+        "question": "Which actress plays Suraya Afzal in Casualty's ‘The Last Chance Saloon’?",
+        "answers": [
+            "Preeya Kalidas",
+            "Amy Robbins",
+            "Jo Woodcock",
+            "Bhavna Limbachia"
+        ],
+        "correctAnswer": "Bhavna Limbachia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Last Chance Saloon",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65056/casualty-28x27-the-last-chance-saloon"
+        ]
+    },
+    {
+        "id": "tv_66023",
+        "question": "Who plays DCI Jackie Prior in Casualty's ‘The Lies We Tell’?",
+        "answers": [
+            "Katy Carmichael",
+            "Simone Saunders",
+            "Rebecca Sarker",
+            "Ruth Gemmell"
+        ],
+        "correctAnswer": "Rebecca Sarker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Lies We Tell",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65059/casualty-28x30-the-lies-we-tell"
+        ]
+    },
+    {
+        "id": "tv_66024",
+        "question": "Who plays Frankie MacFarland in Casualty's ‘The Lies We Tell’?",
+        "answers": [
+            "James Nelson-Joyce",
+            "Matt Kennard",
+            "Steve Money",
+            "David Maybrick"
+        ],
+        "correctAnswer": "James Nelson-Joyce",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Lies We Tell",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65059/casualty-28x30-the-lies-we-tell"
+        ]
+    },
+    {
+        "id": "tv_66025",
+        "question": "Who helps a prisoner repair his relationship with his mother in Casualty's ‘The Lies We Tell’?",
+        "answers": [
+            "Lily and Robyn",
+            "Connie and Tess",
+            "Rita and Zoe",
+            "Dixie and Tamzin"
+        ],
+        "correctAnswer": "Rita and Zoe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Storyline",
+            "Episode: The Lies We Tell",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65059/casualty-28x30-the-lies-we-tell"
+        ]
+    },
+    {
+        "id": "tv_66026",
+        "question": "Who plays Leo Wren, the young motorbike rider Dixie befriends in the 2014 Casualty episode ‘Only the Lonely’?",
+        "answers": [
+            "Charley Palmer Rothwell",
+            "Sam Barriscale",
+            "Rob Witcomb",
+            "Ryan Prescott"
+        ],
+        "correctAnswer": "Charley Palmer Rothwell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Only the Lonely",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65062/casualty-28x33-only-the-lonely"
+        ]
+    },
+    {
+        "id": "tv_66027",
+        "question": "Who plays Jim Marshall, in whose house a prank goes wrong in the 2014 Casualty episode ‘Only the Lonely’?",
+        "answers": [
+            "John Bowe",
+            "Rob Witcomb",
+            "Richard Dixon",
+            "Sam Barriscale"
+        ],
+        "correctAnswer": "Rob Witcomb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Only the Lonely",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65062/casualty-28x33-only-the-lonely"
+        ]
+    },
+    {
+        "id": "tv_66028",
+        "question": "Who plays Ginny Roxburgh-Berrow in Casualty's ‘Carrot Not Stick’?",
+        "answers": [
+            "Amanda Ryan",
+            "Jan Francis",
+            "Julie Peasgood",
+            "Summer Strallen"
+        ],
+        "correctAnswer": "Jan Francis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Carrot Not Stick",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65064/casualty-28x35-carrot-not-stick"
+        ]
+    },
+    {
+        "id": "tv_66029",
+        "question": "Who plays Stanley Hogg in Casualty's ‘Carrot Not Stick’?",
+        "answers": [
+            "David Bamber",
+            "Richard Dixon",
+            "David Tse",
+            "John Bowe"
+        ],
+        "correctAnswer": "John Bowe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Carrot Not Stick",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65064/casualty-28x35-carrot-not-stick"
+        ]
+    },
+    {
+        "id": "tv_66030",
+        "question": "Who helps Dixie get Leo to the beach in Casualty's ‘Carrot Not Stick’?",
+        "answers": [
+            "Jeff and Iain",
+            "Fletch and Cal",
+            "Ethan and Lily",
+            "Lofty and Max"
+        ],
+        "correctAnswer": "Lofty and Max",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Storyline",
+            "Episode: Carrot Not Stick",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65064/casualty-28x35-carrot-not-stick"
+        ]
+    },
+    {
+        "id": "tv_66031",
+        "question": "Who plays Ralph Myles in the 2014 Casualty episode ‘The Family Way’?",
+        "answers": [
+            "Robert Toretto",
+            "William Armstrong",
+            "John Guerrasio",
+            "Richard Dixon"
+        ],
+        "correctAnswer": "William Armstrong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Family Way",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65067/casualty-28x38-the-family-way"
+        ]
+    },
+    {
+        "id": "tv_66032",
+        "question": "Who plays Zed Ponzini in the 2014 Casualty episode ‘The Family Way’?",
+        "answers": [
+            "Taniel Yusef",
+            "Maia Decamillo",
+            "Amalia Vitale",
+            "Shaheen Khan"
+        ],
+        "correctAnswer": "Amalia Vitale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Family Way",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65067/casualty-28x38-the-family-way"
+        ]
+    },
+    {
+        "id": "tv_66033",
+        "question": "Who plays barrister Anna Steele in Casualty's ‘To Yourself Be True’?",
+        "answers": [
+            "Tracie Bennett",
+            "Shaheen Khan",
+            "Shelley Rees",
+            "Lisa Diveney"
+        ],
+        "correctAnswer": "Lisa Diveney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: To Yourself Be True",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65068/casualty-28x39-to-yourself-be-true"
+        ]
+    },
+    {
+        "id": "tv_66034",
+        "question": "Who plays Benjamin Mason in Casualty's ‘To Yourself Be True’?",
+        "answers": [
+            "Ryan Van Champion",
+            "Roger Griffiths",
+            "Archie Madekwe",
+            "Leo Staar"
+        ],
+        "correctAnswer": "Archie Madekwe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: To Yourself Be True",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65068/casualty-28x39-to-yourself-be-true"
+        ]
+    },
+    {
+        "id": "tv_66035",
+        "question": "Whom does Anna collide with as she storms out of court in Casualty's ‘To Yourself Be True’?",
+        "answers": [
+            "A jogger",
+            "A motorcyclist",
+            "A cyclist",
+            "A police officer"
+        ],
+        "correctAnswer": "A cyclist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Accidents",
+            "Episode: To Yourself Be True",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65068/casualty-28x39-to-yourself-be-true"
+        ]
+    },
+    {
+        "id": "tv_66036",
+        "question": "Who plays Amil Reddy in Casualty's ‘The Dying Game’?",
+        "answers": [
+            "Lloyd McGuire",
+            "Stephen Kennedy",
+            "Rudi Dharmalingam",
+            "Gary Pillai"
+        ],
+        "correctAnswer": "Rudi Dharmalingam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Dying Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65069/casualty-28x40-the-dying-game"
+        ]
+    },
+    {
+        "id": "tv_66037",
+        "question": "Which actress plays Sonja Egan in Casualty's ‘The Dying Game’?",
+        "answers": [
+            "Rebecca Sarker",
+            "Lisa Diveney",
+            "Heulwen Haf",
+            "Preeya Kalidas"
+        ],
+        "correctAnswer": "Preeya Kalidas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Dying Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65069/casualty-28x40-the-dying-game"
+        ]
+    },
+    {
+        "id": "tv_66038",
+        "question": "Which birthday is Fred celebrating when the care home catches fire in Casualty's ‘The Dying Game’?",
+        "answers": [
+            "His 100th",
+            "His 90th",
+            "His 75th",
+            "His 85th"
+        ],
+        "correctAnswer": "His 100th",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cases",
+            "Episode: The Dying Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65069/casualty-28x40-the-dying-game"
+        ]
+    },
+    {
+        "id": "tv_66039",
+        "question": "Who resigns as clinical lead after the helicopter emergency in the first part of Casualty's ‘Falling’?",
+        "answers": [
+            "Zoe Hanna",
+            "Rita Freeman",
+            "Connie Beauchamp",
+            "Tess Bateman"
+        ],
+        "correctAnswer": "Zoe Hanna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Career",
+            "Episode: Falling – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_66040",
+        "question": "Who plays race organiser Samantha Keeler on her first appearance in Casualty's ‘In the Name of Love’?",
+        "answers": [
+            "Tracie Bennett",
+            "Julie Peasgood",
+            "Michelle Collins",
+            "Rebecca Egan"
+        ],
+        "correctAnswer": "Michelle Collins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: In the Name of Love",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65073/casualty-28x44-in-the-name-of-love"
+        ]
+    },
+    {
+        "id": "tv_66041",
+        "question": "Who plays Anthony Kingston in Casualty's ‘In the Name of Love’?",
+        "answers": [
+            "Jack Hawkins",
+            "David Bamber",
+            "David Spinx",
+            "Ryan Prescott"
+        ],
+        "correctAnswer": "David Bamber",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: In the Name of Love",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65073/casualty-28x44-in-the-name-of-love"
+        ]
+    },
+    {
+        "id": "tv_66042",
+        "question": "Who plays Andrea Somerton when she appears in Casualty's ‘First Impressions’?",
+        "answers": [
+            "Rebecca Egan",
+            "Julie Peasgood",
+            "Michelle Collins",
+            "Lucy Evans"
+        ],
+        "correctAnswer": "Rebecca Egan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: First Impressions",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65074/casualty-28x45-first-impressions"
+        ]
+    },
+    {
+        "id": "tv_66043",
+        "question": "Who plays Terry French in Casualty's ‘First Impressions’?",
+        "answers": [
+            "David Spinx",
+            "David Sheath",
+            "Lewis Adler",
+            "David Bamber"
+        ],
+        "correctAnswer": "David Spinx",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: First Impressions",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://www.tvmaze.com/episodes/65074/casualty-28x45-first-impressions"
+        ]
+    },
+    {
+        "id": "tv_66044",
+        "question": "Who grows jealous of Jeff's relationship with Samantha in Casualty's ‘The Sicilian Defence’?",
+        "answers": [
+            "Tamzin",
+            "Connie",
+            "Lily",
+            "Rita"
+        ],
+        "correctAnswer": "Tamzin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Relationship",
+            "Episode: The Sicilian Defence",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/28"
+        ]
+    },
+    {
+        "id": "tv_66045",
+        "question": "Who plays Amber Newbold in Casualty's ‘Fallen Stars’?",
+        "answers": [
+            "Seraphina Beh",
+            "Shannon Murray",
+            "Helen Millar",
+            "Diane Martin"
+        ],
+        "correctAnswer": "Shannon Murray",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Fallen Stars",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65079/casualty-29x02-fallen-stars"
+        ]
+    },
+    {
+        "id": "tv_66046",
+        "question": "Who plays Freddie Newbold in Casualty's ‘Fallen Stars’?",
+        "answers": [
+            "Neil Grainger",
+            "Oengus MacNamara",
+            "David Sheath",
+            "Daniel Casey"
+        ],
+        "correctAnswer": "Daniel Casey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Fallen Stars",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65079/casualty-29x02-fallen-stars"
+        ]
+    },
+    {
+        "id": "tv_66047",
+        "question": "Who plays Anita Johar in Casualty's ‘Go Out and Get Busy’?",
+        "answers": [
+            "Kirsty Armstrong",
+            "Maya Sondhi",
+            "Lucy Thackeray",
+            "Diane Martin"
+        ],
+        "correctAnswer": "Maya Sondhi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Go Out and Get Busy",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65081/casualty-29x04-go-out-and-get-busy"
+        ]
+    },
+    {
+        "id": "tv_66048",
+        "question": "Which nurse is warned after recording false information in the allergy notes in Casualty's ‘Go Out and Get Busy’?",
+        "answers": [
+            "Rita",
+            "Tess",
+            "Robyn",
+            "Louise"
+        ],
+        "correctAnswer": "Robyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Career",
+            "Episode: Go Out and Get Busy",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65081/casualty-29x04-go-out-and-get-busy"
+        ]
+    },
+    {
+        "id": "tv_66049",
+        "question": "Who plays Hailey Blake when she makes a complaint about Connie in Casualty's ‘The Index Case’?",
+        "answers": [
+            "Sheila Reid",
+            "Katy Carmichael",
+            "Julia Swift",
+            "Helen Millar"
+        ],
+        "correctAnswer": "Katy Carmichael",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Index Case",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65084/casualty-29x07-the-index-case"
+        ]
+    },
+    {
+        "id": "tv_66050",
+        "question": "Who plays Timothy Blake in Casualty's ‘The Index Case’?",
+        "answers": [
+            "Lewis Adler",
+            "Neil Grainger",
+            "Gary Pillai",
+            "Nick Figgis"
+        ],
+        "correctAnswer": "Lewis Adler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: The Index Case",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65084/casualty-29x07-the-index-case"
+        ]
+    },
+    {
+        "id": "tv_66051",
+        "question": "Who plays Gwen Morgan in Casualty's ‘Return to Sender’?",
+        "answers": [
+            "Lucy Thackeray",
+            "Sheila Reid",
+            "Chelsee Healey",
+            "Simone Saunders"
+        ],
+        "correctAnswer": "Sheila Reid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Return to Sender",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65085/casualty-29x08-return-to-sender"
+        ]
+    },
+    {
+        "id": "tv_66052",
+        "question": "Who plays DCI Christine Simmons in Casualty's ‘Return to Sender’?",
+        "answers": [
+            "Rebecca Sarker",
+            "Ruth Gemmell",
+            "Simone Saunders",
+            "Kate Mills"
+        ],
+        "correctAnswer": "Simone Saunders",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Return to Sender",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65085/casualty-29x08-return-to-sender"
+        ]
+    },
+    {
+        "id": "tv_66053",
+        "question": "Who plays Valentine in Casualty's ‘Deadfall’?",
+        "answers": [
+            "James Daniel Wilson",
+            "Dylan Parsons",
+            "Oliver Watton",
+            "Gary Lucy"
+        ],
+        "correctAnswer": "Gary Lucy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Deadfall",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65087/casualty-29x10-deadfall"
+        ]
+    },
+    {
+        "id": "tv_66054",
+        "question": "Who plays Detective Sergeant Darling in Casualty's ‘Deadfall’?",
+        "answers": [
+            "Kate Copeland",
+            "Simone Saunders",
+            "Ruth Gemmell",
+            "Katharine Ingle"
+        ],
+        "correctAnswer": "Ruth Gemmell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Deadfall",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65087/casualty-29x10-deadfall"
+        ]
+    },
+    {
+        "id": "tv_66055",
+        "question": "Which doctor suspects murder after a man dies following a car crash in Casualty's ‘Deadfall’?",
+        "answers": [
+            "Lily",
+            "Cal",
+            "Charlie",
+            "Ethan"
+        ],
+        "correctAnswer": "Lily",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Storyline",
+            "Episode: Deadfall",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65087/casualty-29x10-deadfall"
+        ]
+    },
+    {
+        "id": "tv_66056",
+        "question": "Who plays Connie's daughter Grace in Casualty's ‘Losing Grip’?",
+        "answers": [
+            "Sophie Ross",
+            "Chelsee Healey",
+            "Abby Rakic-Platt",
+            "Emily Carey"
+        ],
+        "correctAnswer": "Emily Carey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Cast",
+            "Episode: Losing Grip",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65089/casualty-29x12-losing-grip"
+        ]
+    },
+    {
+        "id": "tv_66057",
+        "question": "Who plays Miles Stones in Casualty's ‘Losing Grip’?",
+        "answers": [
+            "Charlie G. Hawkins",
+            "Mark Letheren",
+            "Gary Lucy",
+            "Adam Paul Harvey"
+        ],
+        "correctAnswer": "Charlie G. Hawkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Episode: Losing Grip",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29",
+            "Source: https://www.tvmaze.com/episodes/65089/casualty-29x12-losing-grip"
+        ]
+    },
+    {
+        "id": "tv_66058",
+        "question": "How long does the Ambulance Trust suspend Dixie for in Casualty's ‘Who Cares?’",
+        "answers": [
+            "Six months",
+            "Three months",
+            "One week",
+            "One month"
+        ],
+        "correctAnswer": "Three months",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Career",
+            "Episode: Who Cares?",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/28/episode/36"
+        ]
+    },
+    {
+        "id": "tv_66059",
+        "question": "Who directed Casualty's ‘Who Cares?’",
+        "answers": [
+            "Steve Hughes",
+            "Graeme Harper",
+            "Ashley Way",
+            "Joss Agnew"
+        ],
+        "correctAnswer": "Ashley Way",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Production",
+            "Episode: Who Cares?",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/28/episode/36"
+        ]
+    }
 ];
