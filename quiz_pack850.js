@@ -7182,29 +7182,6 @@ const questions = [
     "dailyEligible": true
   },
   {
-    "id": "music_23270",
-    "category": "Music",
-    "topic": "David Bowie",
-    "question": "Which group originally recorded Nite Flights, later covered on Black Tie White Noise?",
-    "answers": [
-      "Roxy Music",
-      "The Walker Brothers",
-      "Cream",
-      "The Hollies"
-    ],
-    "correctAnswer": "The Walker Brothers",
-    "difficulty": "Hard",
-    "tags": [
-      "Music",
-      "David Bowie",
-      "Artist: David Bowie",
-      "Pop/Rock",
-      "Cover versions",
-      "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
-    ],
-    "dailyEligible": true
-  },
-  {
     "id": "music_23271",
     "category": "Music",
     "topic": "David Bowie",

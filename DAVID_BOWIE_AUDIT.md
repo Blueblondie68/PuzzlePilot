@@ -165,3 +165,35 @@ Compared music_23099–music_23178 (80 written questions) against 103,550 archiv
 ## Systematic archive similarity review, batch 4 — 7 December 2026
 
 Compared music_23179–music_23258 (80 written questions) against all 103,550 archived records using the same TF-IDF unigram/bigram cosine screening and thresholds. 8,284,000 comparisons; 21 flagged pairs examined. No repeated facts identified. Examples: the Power Station recording studio versus the band; David Mallet's different directing credits; Electric Lady Studios sessions for different artists; unrelated recordings titled Bang Bang; Scary Monsters single format versus artist or album identification. Chart-template similarities concern different singles. All 544 staged records unchanged. Cumulative screening 300/543 written questions, 104 flagged pairs across batches 1–4. Resume music_23259. Lexical screening cannot guarantee detection of every paraphrase. Deployment hold unchanged; nothing connected.
+
+## Systematic archive similarity review, batch 5 — 7 December 2026
+
+Compared original candidates music_23259–music_23338 (80) against all 103,550 archive records with the existing TF-IDF unigram/bigram cosine screening script: 8,284,000 comparisons, 49 flagged pairs. One duplicate fact: music_23270 asks which group originally recorded Nite Flights, already tested by archive music_1432 (The Walker Brothers). Removed this candidate from playable staged pack, preserving its complete record below and reserving its ID; do not reuse or connect. Other 48 pairs test distinct facts. Cumulative review 380/543 original candidates, 153 flagged pairs, one held duplicate. Active staged count 542 written + 1 picture = 543. Resume music_23339; 163 original written candidates remain. No replacement padding, no changes to existing bank. Lexical screening does not guarantee every paraphrase is detected. Deployment hold unchanged.
+
+Held record (not playable):
+
+```json
+{
+  "id": "music_23270",
+  "category": "Music",
+  "topic": "David Bowie",
+  "question": "Which group originally recorded Nite Flights, later covered on Black Tie White Noise?",
+  "answers": [
+    "Roxy Music",
+    "The Walker Brothers",
+    "Cream",
+    "The Hollies"
+  ],
+  "correctAnswer": "The Walker Brothers",
+  "difficulty": "Hard",
+  "tags": [
+    "Music",
+    "David Bowie",
+    "Artist: David Bowie",
+    "Pop/Rock",
+    "Cover versions",
+    "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
+  ],
+  "dailyEligible": true
+}
+```
