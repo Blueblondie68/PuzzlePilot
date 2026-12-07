@@ -495,3 +495,55 @@ The BAFTA nomination is covered by ID 65626.
 | 2 Apr | [Short Story – Part Two](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Short_Story) | 2 · 65728, 65729 | psychiatric ward special | Verify Carl’s screen credit |
 
 The BAFTA nomination is covered by ID 65730.
+
+## 2012 · Pack 1190
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 7 Jan | [Duty of Care](https://en.wikipedia.org/wiki/Casualty_series_26) | 8 · 65731, 65732, 65733, 65734, 65735, 65736, 65737, 65738 | arrival, cast, major incidents, production, guest cast | Resolve feature-length billing and identify additional road crash casualties |
+| 14 Jan | [Death and Doughnuts](https://en.wikipedia.org/wiki/Casualty_series_26) | 3 · 65739, 65740, 65741 | storyline, arrival, cast | Verify the kidnapping outcome and the rest of the returning family's credits |
+| 21 Jan | [Trust](https://en.wikipedia.org/wiki/Casualty_series_26) | 4 · 65742, 65743, 65744, 65745 | patient cases, guest cast, recurring cast | Confirm the amnesia patient's name and discharge outcome |
+| 28 Jan | [Hero Syndrome](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65746, 65747 | family, guest cases | Identify the homeless patient's actor and clinical outcome |
+| 4 Feb | [The One You Love](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65748, 65749 | patient cases, family | Verify the broadcast title variant and the mother and daughter credits |
+| 11 Feb | [Confidences](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65750, 65751 | patient cases, production | Corroborate the patient's name and examination outcome |
+| 18 Feb | [Love Is](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65752, 65753 | guest cast, guest characters | Confirm Rossy's reveal and Tara's family credits |
+| 25 Feb | [Grand Canyon](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65754, 65755 | family, career | Reconstruct Britney's placement and confirm additional patient roles |
+| 3 Mar | [Ricochet: How to Save a Life](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65756, 65757 | guest characters, major incidents | Verify the shooting site and gang guest cast |
+| 10 Mar | [Ricochet: Damage Control](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65758, 65759 | guest characters, production | Corroborate Jade's outcome and guest credit |
+| 17 Mar | [Ricochet: What Goes Around Comes Around](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65760, 65761 | storyline, production | Identify additional riot and hospital casualties and outcomes |
+| 24 Mar | [Lest Ye Be Judged](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65762, 65763 | career, storyline | Confirm the soldier's identity and treatment outcome |
+| 31 Mar | [Saturday Night Fever](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65764, 65765 | storyline, paramedics | Identify the detained patient's diagnosis and the baby's family |
+| 7 Apr | [When the Gloves Come Off](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65766, 65767 | rescues, relationship | Confirm the cave filming site and both patient outcomes |
+| 14 Apr | [Fools for Love](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65768, 65769 | guest characters, patient cases | Identify Alicia's diagnosis and corroborate Connor's credit |
+| 14 Apr | [Under Fire](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Under_Fire) | 2 · 65833, 65834 | special episodes, cast | Resolve conflicting 12 and 14 April listings and corroborate the barracks filming site |
+| 21 Apr | [Desperate Remedies](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65770, 65771 | career, relationship | Verify additional patient cases and Lloyd and Scarlett's conversation |
+| 28 Apr | [Appropriate Force](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65772, 65773 | storyline, returning cast | Corroborate the panel credits and Sam's hearing outcome |
+| 5 May | [Happily Ever After](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65774, 65775 | patient outcomes, relationship | Confirm why Luke died and identify his family cast |
+| 12 May | [Home Truths](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65776, 65777 | career, relationship | Identify the disabled patient and his daughter's guest credits |
+| 19 May | [Teenage Dreams](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65778, 65779 | major incidents, storyline | Confirm the school's filming location and collapse casualties |
+| 2 Jun | [All in a Day's Nightmare – Part One](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65780, 65781 | guest cases, storyline | Verify Clive's full family cast and police credits |
+| 8 Jun | [All in a Day's Nightmare – Part Two](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65782, 65783 | patient cases, departure | Confirm Matthew's transplant outcome and the internet predator's guest credit |
+| 7 Jul | [Zero Sum Game](https://en.wikipedia.org/wiki/Casualty_series_26) | 3 · 65784, 65785, 65786 | arrival, cast, patient cases | Identify Amy's diagnosis and Captain Morrison's guest credit |
+| 14 Jul | [Do the Right Thing](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65787, 65788 | guest characters, relationship | Corroborate the head injury sequence, cause of death and Wesley's guest credit |
+| 21 Jul | [#HolbyRiot – Part One](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65789, 65790 | major incidents, patient cases | Confirm Amber's cast credit, outcome and riot filming sites |
+| 21 Jul | [The Kids Aren’t Alright](https://www.imdb.com/title/tt2320740/) | 2 · 65835, 65836 | special episodes, production | Corroborate director credit and document the complete riot storyline |
+| 22 Jul | [#HolbyRiot – Part Two](https://en.wikipedia.org/wiki/Casualty_series_26) | 4 · 65791, 65792, 65793, 65794 | storyline, production, guest cast | Resolve surname spelling differences in the Aslam credits and verify stunt locations |
+| 18 Aug | [Kansas](https://en.wikipedia.org/wiki/Casualty_series_27) | 3 · 65795, 65796, 65797 | career, major incidents, filming | Identify the critically injured festivalgoers, triage outcomes and guest cast |
+| 25 Aug | [Cuckoo's Nest](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65798, 65799 | patient cases, guest characters | Verify Lucy's diagnosis and Alan's identity and treatment |
+| 1 Sep | [Rock, Paper, Scissors](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65800, 65801 | guest characters, relationship | Confirm Melanie's diagnosis, wedding subplot and cast |
+| 15 Sep | [An Amateur Sport](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65802, 65803 | accidents, guest characters | Identify Georgia's clinical outcome and swimming coach's cast credit |
+| 22 Sep | [I'll See You in My Dreams](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65804, 65805 | recurring characters, patient cases | Verify Snapper's guest credit and the storm filming sites |
+| 29 Sep | [Evolve or Be Extinct](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65806, 65807 | patient cases, storyline | Confirm Annie's actor and what precipitated Connor's injury |
+| 6 Oct | [Tough Love](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65808, 65809 | guest cases, departures | Verify the father's and son's clinical outcomes and guest actors |
+| 13 Oct | [The Kindness of Strangers](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65810, 65811 | patient cases, guest characters | Confirm Ruby's history and the cleaning-fluid patient's outcome |
+| 20 Oct | [Harvest Festival](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65812, 65813 | patient cases, major incidents | Verify the school and Bobby's family cast |
+| 27 Oct | [Seeing in the Dark](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65814, 65815 | accidents, storyline | Confirm the E. coli source and motorbike crash filming |
+| 3 Nov | [When Love Breaks Down](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65816, 65817 | returning characters, guest characters | Confirm Anna's diagnosis and additional guest credits |
+| 17 Nov | [Out of the Blue](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65818, 65819 | guest characters, storyline | Verify the genetic diagnosis, family credits and motorway location |
+| 24 Nov | [Sixteen Candles](https://en.wikipedia.org/wiki/Casualty_series_27) | 5 · 65820, 65821, 65822, 65823, 65824 | patient cases, guest characters, guest cast | Confirm the intruder's history and secondary patient outcomes |
+| 1 Dec | [My Aim Is True](https://en.wikipedia.org/wiki/Casualty_series_27) | 4 · 65825, 65826, 65827, 65828 | guest cases, arrival, guest cast | Confirm Amy's diagnosis and corroborate the party sequence |
+| 8 Dec | [The Blame Game](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65829, 65830 | accidents, storyline | Identify Jodie's injuries, the shopping centre and the guest cast |
+| 15 Dec | [I Saw Mommy Killing Santa Claus](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65831, 65832 | major incidents, patient outcomes | Locate the lake shoot and verify Connor's outcome |
+| 15 Dec | [Mistletoe and Rum](https://www.digitalspy.com/soaps/casualty/a444693/casualty-sunetra-sarker-directs-new-red-button-special/) | 2 · 65837, 65838 | production, special episodes | Confirm the pub location and supporting credits |
+
+The [BAFTA archive](https://www.bafta.org/awards/television/soap-and-continuing-drama/) lists Holby City among the 2012 nominees. Further research includes other awards and production credits, related-programme appearances and minor guests for episodes with summary-only coverage.
