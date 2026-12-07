@@ -8124,7 +8124,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=362994"
     ],
     "dailyEligible": true
   },
@@ -8132,14 +8133,14 @@ const questions = [
     "id": "music_23844",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Complete the title of a song on Close Up: Kiss an Angel Good ___.",
+    "question": "Complete the title of a song on the UK album Close Up: Kiss an Angel Good ___.",
     "answers": [
       "Evenin'",
       "Afternoon",
-      "Mornin'",
+      "Morning",
       "Night"
     ],
-    "correctAnswer": "Mornin'",
+    "correctAnswer": "Morning",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -8147,7 +8148,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=362994",
+      "Source: https://music.apple.com/us/album/tom-jones-close-up/1443220908"
     ],
     "dailyEligible": true
   },
@@ -8170,7 +8173,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=362994"
     ],
     "dailyEligible": true
   },
@@ -8193,7 +8197,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://www.qobuz.com/au-en/album/green-green-grass-of-home-tom-jones/0060255785165"
     ],
     "dailyEligible": true
   },
@@ -8216,7 +8221,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=362994"
     ],
     "dailyEligible": true
   },
@@ -8239,7 +8245,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://shop.decca.com/products/along-came-jones-cd"
+      "Source: https://shop.decca.com/products/along-came-jones-cd",
+      "Source: https://musicbrainz.org/release/350e280d-5f1c-4699-becb-da7a1c58bdcb"
     ],
     "dailyEligible": true
   },
@@ -8264,7 +8271,10 @@ const questions = [
       "Missing lyric word",
       "Source: https://en.wikisource.org/wiki/The_Skye_Boat_Song",
       "Public domain lyric: Harold Boulton (1884; died 1935)",
-      "Recording source: https://shop.decca.com/products/along-came-jones-cd"
+      "Recording source: https://shop.decca.com/products/along-came-jones-cd",
+      "Source: https://www.hyperion-records.co.uk/dw.asp?dc=W18513_GBLLH1543615",
+      "Source: https://www.bethsnotesplus.com/2016/04/skye-boat-song.html",
+      "Source: https://shop.decca.com/products/along-came-jones-cd"
     ],
     "dailyEligible": true
   },
@@ -8287,7 +8297,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165",
+      "Source: https://www.allmusic.com/album/green-green-grass-of-home-mw0000198363",
+      "Source: https://musicbase.net/cs/green-green-grass-of-home-0hsdb5y"
     ],
     "dailyEligible": true
   },
@@ -8310,7 +8322,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165",
+      "Source: https://www.allmusic.com/album/green-green-grass-of-home-mw0000198363",
+      "Source: https://musicbase.net/cs/green-green-grass-of-home-0hsdb5y"
     ],
     "dailyEligible": true
   },
@@ -8333,7 +8347,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165",
+      "Source: https://www.allmusic.com/album/green-green-grass-of-home-mw0000198363",
+      "Source: https://musicbase.net/cs/green-green-grass-of-home-0hsdb5y"
     ],
     "dailyEligible": true
   },
@@ -8356,7 +8372,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165",
+      "Source: https://www.allmusic.com/album/green-green-grass-of-home-mw0000198363",
+      "Source: https://musicbase.net/cs/green-green-grass-of-home-0hsdb5y"
     ],
     "dailyEligible": true
   },
@@ -8379,7 +8397,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165",
+      "Source: https://www.qobuz.com/au-en/album/green-green-grass-of-home-tom-jones/0060255785165",
+      "Source: https://musicbase.net/cs/green-green-grass-of-home-0hsdb5y"
     ],
     "dailyEligible": true
   },
@@ -8402,7 +8422,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165"
+      "Source: https://www.qobuz.com/us-en/album/green-green-grass-of-home-tom-jones/0060255785165",
+      "Source: https://www.qobuz.com/au-en/album/green-green-grass-of-home-tom-jones/0060255785165",
+      "Source: https://musicbase.net/cs/green-green-grass-of-home-0hsdb5y"
     ],
     "dailyEligible": true
   },
@@ -8425,7 +8447,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html"
+      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html",
+      "Source: https://en.wikipedia.org/wiki/A-tom-ic_Jones"
     ],
     "dailyEligible": true
   },
@@ -8448,7 +8471,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html"
+      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html",
+      "Source: https://energyflashrecords.co.uk/catalogue/title.phtml?product_id=222617"
     ],
     "dailyEligible": true
   },
@@ -8471,7 +8495,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html"
+      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html",
+      "Source: https://energyflashrecords.co.uk/catalogue/title.phtml?product_id=222617"
     ],
     "dailyEligible": true
   },
@@ -8494,7 +8519,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html"
+      "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html",
+      "Source: https://energyflashrecords.co.uk/catalogue/title.phtml?product_id=222617"
     ],
     "dailyEligible": true
   },
@@ -8517,7 +8543,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "B-sides",
-      "Source: https://www.45cat.com/45_list_view_record.php?li=53&ls=first&pagestart=1"
+      "Source: https://www.45cat.com/45_list_view_record.php?li=53&ls=first&pagestart=1",
+      "Source: https://www.soundlibrary.co.uk/DefaultSearchDetailedResults.aspx?Value=F+12292"
     ],
     "dailyEligible": true
   },
@@ -8540,7 +8567,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://www.youtube.com/watch?v=y1VvXvmK0lg"
     ],
     "dailyEligible": true
   },
@@ -8563,7 +8591,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://www.qobuz.com/us-en/album/help-yourself-tom-jones/0004228205592",
+      "Source: https://www.lescharts.com/showitem.asp?cat=s&interpret=Tom+Jones&titel=Help+Yourself"
     ],
     "dailyEligible": true
   },
