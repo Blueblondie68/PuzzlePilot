@@ -284,6 +284,8 @@ The Croods (2013), The Croods: A New Age (2020), Dear Diary: World’s First Pra
 
 Deeper expansion added 15 questions, IDs `film_14659`–`film_14673`, for 46 total. Expanded both features and the two home-video shorts with additional family and animal roles, the Bettermans’ inventions and family history, song performances, Annie recognition and the shorts’ framing. The unrelated extra To: Gerard and episodic series remain outside the pack.
 
+**Signed off.** 46 questions across both features and both sequel companion shorts. Universal’s home-video material supports the sequel’s split-family premise. The two shorts have individual framing and story coverage. The unrelated To: Gerard and episodic productions remain separate.
+
 ### Pack 897 — Deadpool
 
 Deadpool (2016), Deadpool: No Good Deed (2017), Deadpool 2 (2018), Once Upon a Deadpool (2018), Deadpool & Wolverine (2024). 38 questions, IDs `film_14040`–`film_14077`. Covers all three Deadpool-led features, the theatrically shown No Good Deed and the new material in Once Upon a Deadpool. X-Men Origins: Wolverine remains an X-Men-led title. Deadpool and Korg React is an advertisement for Free Guy. The existing director crossover and Blade-in-the-Void question were left out of the new facts.
@@ -716,4 +718,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 895 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 897 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
