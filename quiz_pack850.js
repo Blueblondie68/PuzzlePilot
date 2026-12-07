@@ -2530,6 +2530,834 @@ const questions = [
       "Source: https://www.davidbowie.com/2015/2015/12/07/john-im-only-dancing-again-released-36-years-ago"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23069",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1972 Lou Reed album did Bowie co-produce with Mick Ronson?",
+    "answers": [
+      "Transformer",
+      "Berlin",
+      "Sally Can't Dance",
+      "Coney Island Baby"
+    ],
+    "correctAnswer": "Transformer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23070",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which engineer is credited alongside Mike Stone on Lou Reed's Transformer?",
+    "answers": [
+      "Gus Dudgeon",
+      "Ken Scott",
+      "Tony Visconti",
+      "Harry Maslin"
+    ],
+    "correctAnswer": "Ken Scott",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.qobuz.com/gb-en/album/transformer-lou-reed/0886445151930"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23071",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1973 album by Iggy and the Stooges did Bowie help mix?",
+    "answers": [
+      "Fun House",
+      "The Stooges",
+      "Raw Power",
+      "Kill City"
+    ],
+    "correctAnswer": "Raw Power",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23072",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which management company took on Lou Reed, Mott the Hoople and Iggy and the Stooges during Bowie's Ziggy era?",
+    "answers": [
+      "Apple Corps",
+      "Track Records",
+      "Immediate Records",
+      "MainMan"
+    ],
+    "correctAnswer": "MainMan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Management",
+      "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23073",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who photographed the front cover of Pin Ups?",
+    "answers": [
+      "Justin de Villeneuve",
+      "Brian Duffy",
+      "Mick Rock",
+      "Terry O'Neill"
+    ],
+    "correctAnswer": "Justin de Villeneuve",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23074",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "For which fashion magazine was the Pin Ups cover photograph originally intended?",
+    "answers": [
+      "Elle",
+      "Vogue",
+      "Harper's Bazaar",
+      "Cosmopolitan"
+    ],
+    "correctAnswer": "Vogue",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23075",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which city was the photograph used for the Pin Ups sleeve taken?",
+    "answers": [
+      "London",
+      "Rome",
+      "Paris",
+      "New York"
+    ],
+    "correctAnswer": "Paris",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork locations",
+      "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23076",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who created the make-up masks worn by Bowie and Twiggy on the Pin Ups sleeve?",
+    "answers": [
+      "Philip Castle",
+      "Ray Campbell",
+      "Terry Pastor",
+      "Pierre Laroche"
+    ],
+    "correctAnswer": "Pierre Laroche",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23077",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who was responsible for the back-cover photography and design of Pin Ups?",
+    "answers": [
+      "Mick Rock",
+      "Brian Ward",
+      "Justin de Villeneuve",
+      "Guy Peellaert"
+    ],
+    "correctAnswer": "Mick Rock",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23078",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who designed the front-cover lettering on Pin Ups?",
+    "answers": [
+      "Terry Pastor",
+      "Ray Campbell",
+      "Pierre Laroche",
+      "George Underwood"
+    ],
+    "correctAnswer": "Ray Campbell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23079",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What UK chart position did Bowie's Sorrow reach in 1973?",
+    "answers": [
+      "1",
+      "5",
+      "3",
+      "10"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23080",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which drummer played on Bowie's Pin Ups album?",
+    "answers": [
+      "Mick Woodmansey",
+      "Dennis Davis",
+      "Tony Newman",
+      "Aynsley Dunbar"
+    ],
+    "correctAnswer": "Aynsley Dunbar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23081",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who played baritone saxophone on Pin Ups?",
+    "answers": [
+      "Ken Fordham",
+      "David Sanborn",
+      "Andy Mackay",
+      "Mel Collins"
+    ],
+    "correctAnswer": "Ken Fordham",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23082",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Syd Barrett composition did Bowie cover on Pin Ups?",
+    "answers": [
+      "Arnold Layne",
+      "See Emily Play",
+      "Bike",
+      "Matilda Mother"
+    ],
+    "correctAnswer": "See Emily Play",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/pin-ups"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23083",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song written by Harry Vanda and George Young appeared on Pin Ups?",
+    "answers": [
+      "Here Comes the Night",
+      "Rosalyn",
+      "Friday on My Mind",
+      "Sorrow"
+    ],
+    "correctAnswer": "Friday on My Mind",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/pin-ups"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23084",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song co-written by Roger Daltrey and Pete Townshend appeared on Pin Ups?",
+    "answers": [
+      "I Can't Explain",
+      "Substitute",
+      "My Generation",
+      "Anyway, Anyhow, Anywhere"
+    ],
+    "correctAnswer": "Anyway, Anyhow, Anywhere",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/pin-ups"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23085",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song written by Ray Davies closes the original Pin Ups LP?",
+    "answers": [
+      "Where Have All the Good Times Gone?",
+      "Waterloo Sunset",
+      "Dead End Street",
+      "You Really Got Me"
+    ],
+    "correctAnswer": "Where Have All the Good Times Gone?",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/pin-ups"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23086",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1973 album marked Bowie's final studio album collaboration with guitarist Mick Ronson and producer Ken Scott together?",
+    "answers": [
+      "Aladdin Sane",
+      "Pin Ups",
+      "Hunky Dory",
+      "Diamond Dogs"
+    ],
+    "correctAnswer": "Pin Ups",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/about"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23087",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Belgian artist painted the original Diamond Dogs sleeve?",
+    "answers": [
+      "Terry Pastor",
+      "Philip Castle",
+      "Guy Peellaert",
+      "George Underwood"
+    ],
+    "correctAnswer": "Guy Peellaert",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/diamond-dogs"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23088",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Whose photographs provided the reference for Guy Peellaert's Diamond Dogs illustration?",
+    "answers": [
+      "Brian Duffy",
+      "Mick Rock",
+      "Brian Ward",
+      "Terry O'Neill"
+    ],
+    "correctAnswer": "Terry O'Neill",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/diamond-dogs"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23089",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who created the photographic montage inside the Diamond Dogs gatefold sleeve?",
+    "answers": [
+      "Lee Black Childers",
+      "Justin de Villeneuve",
+      "Terry Pastor",
+      "Ray Campbell"
+    ],
+    "correctAnswer": "Lee Black Childers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/diamond-dogs"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23090",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which opening track introduces the dystopian setting of Diamond Dogs?",
+    "answers": [
+      "Big Brother",
+      "Future Legend",
+      "Candidate",
+      "1984"
+    ],
+    "correctAnswer": "Future Legend",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/diamond-dogs"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23091",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song links Sweet Thing with its reprise on Diamond Dogs?",
+    "answers": [
+      "Big Brother",
+      "Future Legend",
+      "Candidate",
+      "We Are the Dead"
+    ],
+    "correctAnswer": "Candidate",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/diamond-dogs"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23092",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track opens side two of the original Diamond Dogs LP?",
+    "answers": [
+      "1984",
+      "Big Brother",
+      "Rebel Rebel",
+      "Rock 'n' Roll With Me"
+    ],
+    "correctAnswer": "Rock 'n' Roll With Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23093",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track concludes the original Diamond Dogs LP?",
+    "answers": [
+      "Chant of the Ever-Circling Skeletal Family",
+      "Big Brother",
+      "We Are the Dead",
+      "Candidate"
+    ],
+    "correctAnswer": "Chant of the Ever-Circling Skeletal Family",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/diamond-dogs"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23094",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which country received a distinctive single edit of Diamond Dogs later included on Re:Call 2?",
+    "answers": [
+      "Japan",
+      "Australia",
+      "Canada",
+      "France"
+    ],
+    "correctAnswer": "Australia",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional singles",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23095",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which venue were the July 1974 performances used for David Live recorded?",
+    "answers": [
+      "Universal Amphitheatre",
+      "Nassau Coliseum",
+      "Tower Theatre",
+      "Madison Square Garden"
+    ],
+    "correctAnswer": "Tower Theatre",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/2014/2014/10/30/david-live-released-40-years-ago-today-probably"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23096",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song opens the original David Live double album?",
+    "answers": [
+      "Rebel Rebel",
+      "Moonage Daydream",
+      "Changes",
+      "1984"
+    ],
+    "correctAnswer": "1984",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23097",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1974 live album was Bowie's first officially released concert album?",
+    "answers": [
+      "David Live",
+      "Stage",
+      "Live Santa Monica '72",
+      "Cracked Actor"
+    ],
+    "correctAnswer": "David Live",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.davidbowie.com/2014/2014/10/30/david-live-released-40-years-ago-today-probably"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23098",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who directed the BBC documentary Cracked Actor, filmed during Bowie's 1974 tour?",
+    "answers": [
+      "D. A. Pennebaker",
+      "Alan Yentob",
+      "Brett Morgen",
+      "Julien Temple"
+    ],
+    "correctAnswer": "Alan Yentob",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.davidbowie.com/2013/2013/01/27/bbcs-cracked-actor-first-aired-this-day-in-1975"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23099",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which Los Angeles venue was Bowie's September 1974 performance for Cracked Actor (Live Los Angeles '74) recorded?",
+    "answers": [
+      "Hollywood Bowl",
+      "The Forum",
+      "Universal Amphitheatre",
+      "Shrine Auditorium"
+    ],
+    "correctAnswer": "Universal Amphitheatre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23100",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which future soul star sang backing vocals at the September 1974 concert released as Cracked Actor?",
+    "answers": [
+      "Lionel Richie",
+      "Barry White",
+      "Al Green",
+      "Luther Vandross"
+    ],
+    "correctAnswer": "Luther Vandross",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23101",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which saxophonist played on the September 1974 concert released as Cracked Actor?",
+    "answers": [
+      "David Sanborn",
+      "Mel Collins",
+      "Andy Mackay",
+      "Steve Gregory"
+    ],
+    "correctAnswer": "David Sanborn",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23102",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who played bass at the Los Angeles concert released as Cracked Actor?",
+    "answers": [
+      "Trevor Bolder",
+      "Doug Rauch",
+      "George Murray",
+      "Herbie Flowers"
+    ],
+    "correctAnswer": "Doug Rauch",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23103",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which drummer played at the Los Angeles concert released as Cracked Actor?",
+    "answers": [
+      "Dennis Davis",
+      "Aynsley Dunbar",
+      "Greg Errico",
+      "Mick Woodmansey"
+    ],
+    "correctAnswer": "Greg Errico",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring personnel",
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23104",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which year was Cracked Actor (Live Los Angeles '74) first officially released?",
+    "answers": [
+      "2005",
+      "2010",
+      "2020",
+      "2017"
+    ],
+    "correctAnswer": "2017",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
+    ],
+    "dailyEligible": true
   }
 ];
 
