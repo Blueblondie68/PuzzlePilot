@@ -543,13 +543,15 @@ Expansion added 14 questions, IDs `film_15987`–`film_16000`, for 41 total. Add
 
 **Final coverage review in progress.** Added three questions, `film_16408`–`film_16410`, for 44 total. The Paley Center’s catalogue confirms Julie Griffith and Dr Bonifant’s performers and the second pilot’s CBS broadcast. Its catalogue links the two titles to the same film. Alternate edits and further award verification remain open. **Sign-off pending.**
 
-Resume with Pack 971’s craft awards and the television specials’ music cues. Packs 933–969 (odd) retain individually documented research gaps. The other 39 requested packs have had the baseline comparison only.
+Packs 933–969 (odd) retain individually documented research gaps.
 
 ### Pack 971 — Ice Age
 
 31 new questions, IDs `film_15905`–`film_15935`. Six released features, both television specials, and the individually released Scrat and Sid shorts. Scrat Tales, the studio farewell and the announced next feature remain documented follow-up scope.
 
 Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Added all six Scrat Tales shorts and The End, plus feature, special and short-film Oscar coverage. Boiling Point remains unreleased with Disney listing February 2027. Remaining research includes specialist craft awards and music cues across the television specials.
+
+**Final coverage review in progress.** Added three questions, `film_16411`–`film_16413`, for 58 total. Verified the two television specials’ composer credits and Michael Thurmeier’s character animation Annie nomination for the original feature. Scene-level cue attribution and the remaining craft awards are open. **Sign-off pending.**
 
 ### Pack 973 — I Know What You Did Last Summer
 

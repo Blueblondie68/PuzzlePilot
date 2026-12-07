@@ -1211,5 +1211,71 @@ module.exports = [
             "Storyline",
             "Source: https://www.gamespot.com/articles/ice-age-scrat-finally-gets-his-acorn-in-blue-skys-final-video/1100-6502480/"
         ]
-    }
+    },
+        {
+            "id": "film_16411",
+            "question": "Who composed the score for Ice Age: A Mammoth Christmas?",
+            "answers": [
+                "John Paesano",
+                "David Newman",
+                "John Powell",
+                "Mark Mothersbaugh"
+            ],
+            "correctAnswer": "John Paesano",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Ice Age: A Mammoth Christmas",
+            "category": "Film",
+            "tags": [
+                "Ice Age franchise",
+                "Film: Ice Age: A Mammoth Christmas",
+                "2011",
+                "Music",
+                "Source: https://www.tvguide.com/movies/ice-age-a-mammoth-christmas/cast/2030304363/"
+            ]
+        },
+        {
+            "id": "film_16412",
+            "question": "Who is credited as composer on Ice Age: The Great Egg-Scapade?",
+            "answers": [
+                "John Paesano",
+                "John Powell",
+                "David Newman",
+                "Mark Mothersbaugh"
+            ],
+            "correctAnswer": "Mark Mothersbaugh",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Ice Age: The Great Egg-Scapade",
+            "category": "Film",
+            "tags": [
+                "Ice Age franchise",
+                "Film: Ice Age: The Great Egg-Scapade",
+                "2016",
+                "Music",
+                "Source: https://www.tvguide.com/movies/ice-age-the-great-egg-scapade/cast/2000221857/"
+            ]
+        },
+        {
+            "id": "film_16413",
+            "question": "Who received an Outstanding Character Animation Annie nomination for the original Ice Age?",
+            "answers": [
+                "Peter de Séve",
+                "Chris Wedge",
+                "Michael Thurmeier",
+                "David Newman"
+            ],
+            "correctAnswer": "Michael Thurmeier",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Ice Age",
+            "category": "Film",
+            "tags": [
+                "Ice Age franchise",
+                "Film: Ice Age",
+                "2002",
+                "Awards",
+                "Source: https://www.imdb.com/title/tt0268380/awards/"
+            ]
+        }
 ];
