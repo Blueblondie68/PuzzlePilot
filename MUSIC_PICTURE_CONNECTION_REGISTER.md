@@ -90,6 +90,11 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Bonnie Tyler | 848 | musicpic_00137 | pp_bc0b2cfafcf9.jpg | Written audit not certified complete |
 | Bowling for Soup | 848 | musicpic_00139 | pp_1692cd515f0f.jpg | Written audit not certified complete |
 
+| Boy George | 848 | musicpic_00140 | pp_cecc5936a539.jpg | Written audit not certified complete |
+| Boyz II Men | 848 | musicpic_00141 | pp_3fdd2dcfc61a.jpg | Written audit not certified complete |
+| Brad Wilk | 848 | musicpic_00158 | pp_142070d5581a.jpg | Written audit not certified complete |
+| Brandon Boyd | 848 | musicpic_00142 | pp_a6369e6317c3.jpg | Written audit not certified complete |
+
 ## Held candidates
 
 - ABC (`musicpic_00047`): possible existing allocation; reconcile before connecting.
@@ -128,3 +133,5 @@ Bloc Party: original Commons caption and CC BY-SA 3.0 licence verified; 1,058 ZI
 Blondie, Blossoms and B.o.B: independently checked Commons licence and caption metadata; removed Blondie’s conflicting source year from the question. B.o.B source carries a personality-rights notice for wider pre-launch rights review. Checked 1,058 ZIP pack files and nine post-ZIP changed master packs for literal IDs and filenames and picture-answer overlap, plus Activity credits. JPEG markers and dimensions checked and published asset Git blob hashes verified. Activity asset and credit commit `7ffbd55c1bb50506a2d0c85acd9d5f33d19ad0fa`. Full bank semantic review and actual display testing not certified. Render approval pending; expected total after synchronisation 105,004.
 
 Bon Iver, Bonnie Tyler and Bowling for Soup: independently checked Commons licence and caption metadata. Bon Iver source carries a personality-rights notice for wider pre-launch rights review. Checked 1,058 ZIP pack files and nine post-ZIP changed master packs for literal IDs and filenames; checked matching artist answers for picture-identification overlap, plus Activity credits. JPEG markers and dimensions checked and published asset Git blob hashes verified. Activity asset and credit commit `43ce774d59e0b760d20d399ba43fe8b952fe304a`. Full bank semantic review and actual display testing not certified. Render approval pending; expected total after synchronisation 105,007.
+
+Boy George, Boyz II Men, Brad Wilk and Brandon Boyd: original Commons licence versions independently checked; literal IDs and filenames checked against all 1,058 ZIP packs and nine changed master packs. Matching correct answers tested unrelated facts rather than picture identification. Activity credits checked, JPEG markers and dimensions validated and published asset Git blob hashes matched. Activity commit `31c37d2971b0bdae566ae799c33fc9869edced90`. Full semantic review and actual display testing not certified. Render approval pending; expected total 105,011.

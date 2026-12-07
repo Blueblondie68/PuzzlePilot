@@ -1975,6 +1975,106 @@ const questions = [
       "file": "pp_1692cd515f0f.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00140",
+    "category": "Music",
+    "topic": "Boy George",
+    "question": "Which British singer is pictured onstage wearing a bright orange hat?",
+    "answers": [
+      "Marc Almond",
+      "Boy George",
+      "Marilyn",
+      "Pete Burns"
+    ],
+    "correctAnswer": "Boy George",
+    "difficulty": "Medium",
+    "tags": [
+      "Boy George",
+      "Music",
+      "Picture Identification",
+      "Artist: Boy George",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_cecc5936a539.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00141",
+    "category": "Music",
+    "topic": "Boyz II Men",
+    "question": "Which American R&B group is pictured performing in Malaysia in 2007?",
+    "answers": [
+      "Jodeci",
+      "Boyz II Men",
+      "Dru Hill",
+      "112"
+    ],
+    "correctAnswer": "Boyz II Men",
+    "difficulty": "Medium",
+    "tags": [
+      "Boyz II Men",
+      "Music",
+      "Picture Identification",
+      "Artist: Boyz II Men",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_3fdd2dcfc61a.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00158",
+    "category": "Music",
+    "topic": "Brad Wilk",
+    "question": "Which drummer is pictured behind the kit during Rage Against the Machine's set at Optimus Alive in Lisbon in 2008?",
+    "answers": [
+      "Chad Smith",
+      "Matt Cameron",
+      "Tim Alexander",
+      "Brad Wilk"
+    ],
+    "correctAnswer": "Brad Wilk",
+    "difficulty": "Hard",
+    "tags": [
+      "Brad Wilk",
+      "Music",
+      "Picture Identification",
+      "Picture Round",
+      "Artist: Brad Wilk"
+    ],
+    "picture": {
+      "file": "pp_142070d5581a.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00142",
+    "category": "Music",
+    "topic": "Brandon Boyd",
+    "question": "Which rock singer is pictured holding out the microphone during an Incubus concert in San Sebastián?",
+    "answers": [
+      "Chino Moreno",
+      "Brandon Boyd",
+      "Gavin Rossdale",
+      "Chris Cornell"
+    ],
+    "correctAnswer": "Brandon Boyd",
+    "difficulty": "Medium",
+    "tags": [
+      "Brandon Boyd",
+      "Music",
+      "Picture Identification",
+      "Artist: Brandon Boyd",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a6369e6317c3.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 
