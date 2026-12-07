@@ -324,6 +324,8 @@ Dolphin Tale (2011), Dolphin Tale 2 (2014). 25 questions, IDs `film_14235`–`fi
 
 Deeper expansion added 12 questions, IDs `film_14800`–`film_14811`, for 37 total. Expanded both films with the prosthetic fitting, supporting family and staff roles, the operating aquarium as a filming location, Hope’s participation and two songs. American Humane’s production account verifies the aquarium and dolphin credits.
 
+**Signed off.** 37 questions across both films. American Humane independently confirms Winter and Hope appeared as themselves and worked with their usual trainers during the sequel. The prosthetic fitting, pairing requirement, aquarium location, cast and music are represented. https://www.americanhumane.org/production/dolphin-tale-2/
+
 ### Pack 907 — Downton Abbey
 
 Downton Abbey (2019 film) (2019), Downton Abbey: A New Era (2022), Downton Abbey: The Grand Finale (2025). 40 questions, IDs `film_14260`–`film_14299`. Covers all three theatrical films, with the royal visit, staff takeover, Barrow and Ellis, the villa and sound-film subplots, Violet’s death, Mary’s divorce, the Levinson losses and the transfer of the estate. The existing television-related performer question tests a separate fact, and television episodes and specials remain outside film scope.
@@ -726,4 +728,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 905 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 907 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
