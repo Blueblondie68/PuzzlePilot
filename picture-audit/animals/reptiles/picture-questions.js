@@ -144,5 +144,77 @@ module.exports = [
       "file": "pp_ea4d07d8ed07.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00045",
+    "category": "Science & Nature",
+    "topic": "Galápagos giant tortoise",
+    "question": "Which reptile is pictured with a domed shell and thick, scaly legs?",
+    "answers": [
+      "Pancake tortoise",
+      "Red-footed tortoise",
+      "Russian tortoise",
+      "Galápagos giant tortoise"
+    ],
+    "correctAnswer": "Galápagos giant tortoise",
+    "difficulty": "Medium",
+    "tags": [
+      "Galápagos giant tortoise",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_61e8daa718d1.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00046",
+    "category": "Science & Nature",
+    "topic": "Corn snake",
+    "question": "Which reptile is pictured in close-up with orange-red and black markings on its head?",
+    "answers": [
+      "Corn snake",
+      "Green tree python",
+      "Grass snake",
+      "Adder"
+    ],
+    "correctAnswer": "Corn snake",
+    "difficulty": "Medium",
+    "tags": [
+      "Corn snake",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_f4f5b6f9980b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00054",
+    "category": "Science & Nature",
+    "topic": "Frilled lizard",
+    "question": "Which lizard is pictured clinging to a tree trunk with a large folded collar of skin around its neck?",
+    "answers": [
+      "Bearded dragon",
+      "Thorny devil",
+      "Green iguana",
+      "Frilled lizard"
+    ],
+    "correctAnswer": "Frilled lizard",
+    "difficulty": "Medium",
+    "tags": [
+      "Frilled lizard",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_068d2feb2e56.jpg"
+    },
+    "dailyEligible": true
   }
 ];

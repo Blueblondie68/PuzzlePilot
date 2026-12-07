@@ -104,3 +104,23 @@ The emperor tamarin lead remains open pending a usable JPEG.
 | Atlas moth | animalpic_00041 | [Asset and credits](insects/attribution.md) |
 
 The Basset hound lead still needs a verified reuse grant. The frilled lizard photograph does not show its frill open and the giant salamander lead shows a preserved specimen. Live identification photographs remain open.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Holstein Friesian | animalpic_00042 | [Asset and credits](domestic/attribution.md) |
+| Hereford cattle | animalpic_00043 | [Asset and credits](domestic/attribution.md) |
+| Silkie chicken | animalpic_00044 | [Asset and credits](domestic/attribution.md) |
+| Galápagos giant tortoise | animalpic_00045 | [Asset and credits](reptiles/attribution.md) |
+| Corn snake | animalpic_00046 | [Asset and credits](reptiles/attribution.md) |
+| Common toad | animalpic_00047 | [Asset and credits](amphibians/attribution.md) |
+| Alpine newt | animalpic_00048 | [Asset and credits](amphibians/attribution.md) |
+| Copperband butterflyfish | animalpic_00049 | [Asset and credits](fish/attribution.md) |
+| European flounder | animalpic_00050 | [Asset and credits](fish/attribution.md) |
+| Elephant hawk-moth | animalpic_00051 | [Asset and credits](insects/attribution.md) |
+| Rose chafer | animalpic_00052 | [Asset and credits](insects/attribution.md) |
+| Large white butterfly | animalpic_00053 | [Asset and credits](insects/attribution.md) |
+| Frilled lizard | animalpic_00054 | [Asset and credits](reptiles/attribution.md) |
+
+The Basset hound now has a verified worldwide public-domain grant. The live frilled lizard is identifiable by its folded collar. Hold the natterjack profile until a clear dorsal stripe is visible. The giant salamander still needs a live photograph.

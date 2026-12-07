@@ -69,3 +69,5 @@ The latest expansion adds 36 questions across six collections. The staged totals
 Start the next pass with confirmed domestic breed photographs and live reptile and amphibian images. Review the cassowary and red-crowned crane alternatives, then look for close views of jackfruit, breadfruit and harvested samphire. Prioritise nuts and seeds with a shell, pod or scale visible. The subject checklists record the individual image leads and holds.
 
 - 12 more questions for birds. [Questions and source checklist](birds/README.md)
+
+- 13 more questions for animals. [Questions and source checklist](animals/README.md)

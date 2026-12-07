@@ -144,5 +144,77 @@ module.exports = [
       "file": "pp_1c143405da72.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00051",
+    "category": "Science & Nature",
+    "topic": "Elephant hawk-moth",
+    "question": "Which insect is pictured with pink and olive-green wings?",
+    "answers": [
+      "Elephant hawk-moth",
+      "Atlas moth",
+      "Garden tiger moth",
+      "Luna moth"
+    ],
+    "correctAnswer": "Elephant hawk-moth",
+    "difficulty": "Medium",
+    "tags": [
+      "Elephant hawk-moth",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_0c8cc2736522.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00052",
+    "category": "Science & Nature",
+    "topic": "Rose chafer",
+    "question": "Which insect is pictured with a metallic green body and pale wing-case markings on a thistle flower?",
+    "answers": [
+      "Rose chafer",
+      "Stag beetle",
+      "Cockchafer",
+      "Seven-spot ladybird"
+    ],
+    "correctAnswer": "Rose chafer",
+    "difficulty": "Medium",
+    "tags": [
+      "Rose chafer",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e6891bf01ef5.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00053",
+    "category": "Science & Nature",
+    "topic": "Large white butterfly",
+    "question": "Which insect is pictured with white wings and broad black patches at the tips of the forewings?",
+    "answers": [
+      "Brimstone",
+      "Green-veined white",
+      "Orange-tip",
+      "Large white butterfly"
+    ],
+    "correctAnswer": "Large white butterfly",
+    "difficulty": "Hard",
+    "tags": [
+      "Large white butterfly",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_139dcf9709e2.jpg"
+    },
+    "dailyEligible": true
   }
 ];

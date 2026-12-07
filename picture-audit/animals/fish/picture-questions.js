@@ -168,5 +168,53 @@ module.exports = [
       "file": "pp_1daff86c5756.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00049",
+    "category": "Science & Nature",
+    "topic": "Copperband butterflyfish",
+    "question": "Which fish is pictured with vertical copper-orange bands and an elongated snout?",
+    "answers": [
+      "Copperband butterflyfish",
+      "Clownfish",
+      "Royal gramma",
+      "Yellow tang"
+    ],
+    "correctAnswer": "Copperband butterflyfish",
+    "difficulty": "Medium",
+    "tags": [
+      "Copperband butterflyfish",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1e0852554c39.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00050",
+    "category": "Science & Nature",
+    "topic": "European flounder",
+    "question": "Which fish is pictured with both eyes on one side of a flattened, mottled body?",
+    "answers": [
+      "Common carp",
+      "Atlantic cod",
+      "European eel",
+      "European flounder"
+    ],
+    "correctAnswer": "European flounder",
+    "difficulty": "Hard",
+    "tags": [
+      "European flounder",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6dc91078624c.jpg"
+    },
+    "dailyEligible": true
   }
 ];

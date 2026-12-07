@@ -144,5 +144,53 @@ module.exports = [
       "file": "pp_1ac08547c46b.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00047",
+    "category": "Science & Nature",
+    "topic": "Common toad",
+    "question": "Which amphibian is pictured with warty brown skin and prominent glands behind its eyes?",
+    "answers": [
+      "Smooth newt",
+      "Common frog",
+      "Common toad",
+      "Marsh frog"
+    ],
+    "correctAnswer": "Common toad",
+    "difficulty": "Medium",
+    "tags": [
+      "Common toad",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ab5500e2ca4f.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00048",
+    "category": "Science & Nature",
+    "topic": "Alpine newt",
+    "question": "Which amphibian is pictured with a blue-grey back and speckled flanks?",
+    "answers": [
+      "Great crested newt",
+      "Fire salamander",
+      "Alpine newt",
+      "Smooth newt"
+    ],
+    "correctAnswer": "Alpine newt",
+    "difficulty": "Hard",
+    "tags": [
+      "Alpine newt",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_af6c75890926.jpg"
+    },
+    "dailyEligible": true
   }
 ];

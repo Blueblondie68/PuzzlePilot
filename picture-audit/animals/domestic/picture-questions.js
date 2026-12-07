@@ -144,5 +144,77 @@ module.exports = [
       "file": "pp_4a4649675ed4.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00042",
+    "category": "Science & Nature",
+    "topic": "Holstein Friesian",
+    "question": "Which breed is pictured with a black-and-white coat in this photograph of a calf?",
+    "answers": [
+      "Belted Galloway",
+      "Holstein Friesian",
+      "Hereford",
+      "Jersey"
+    ],
+    "correctAnswer": "Holstein Friesian",
+    "difficulty": "Medium",
+    "tags": [
+      "Holstein Friesian",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a1d62162e7df.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00043",
+    "category": "Science & Nature",
+    "topic": "Hereford cattle",
+    "question": "Which breed is pictured with reddish-brown bodies and white faces?",
+    "answers": [
+      "Hereford cattle",
+      "Aberdeen Angus",
+      "Belted Galloway",
+      "Jersey"
+    ],
+    "correctAnswer": "Hereford cattle",
+    "difficulty": "Medium",
+    "tags": [
+      "Hereford cattle",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_3c8c1ef5a13a.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00044",
+    "category": "Science & Nature",
+    "topic": "Silkie chicken",
+    "question": "Which breed is pictured with fluffy plumage and a prominent crest?",
+    "answers": [
+      "Silkie chicken",
+      "Leghorn",
+      "Orpington",
+      "Plymouth Rock"
+    ],
+    "correctAnswer": "Silkie chicken",
+    "difficulty": "Medium",
+    "tags": [
+      "Silkie chicken",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_b8d814a36647.jpg"
+    },
+    "dailyEligible": true
   }
 ];
