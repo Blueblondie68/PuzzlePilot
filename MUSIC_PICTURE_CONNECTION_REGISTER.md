@@ -54,6 +54,13 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Bad Bunny | 848 | musicpic_00104 | pp_984929f8c284.jpg | Written audit not certified complete |
 | Bad Manners | 848 | musicpic_00105 | pp_5f172b6f3cca.jpg | Written audit not certified complete |
 | Badly Drawn Boy | 848 | musicpic_00106 | pp_21bc13426a45.jpg | Written audit not certified complete |
+| Basement Jaxx | 848 | musicpic_00108 | pp_7150bcd05bb1.jpg | Written audit not certified complete |
+| Bastille | 848 | musicpic_00109 | pp_6c8d55e1e154.jpg | Written audit not certified complete |
+| Bauhaus | 848 | musicpic_00110 | pp_06550cfccaee.jpg | Written audit not certified complete |
+| B.B. King | 848 | musicpic_00101 | pp_c6186fe9e4ce.jpg | Written audit not certified complete |
+| Beach House | 848 | musicpic_00111 | pp_a96078993e9c.jpg | Written audit not certified complete |
+| Bebe Rexha | 848 | musicpic_00112 | pp_9dab48e22910.jpg | Written audit not certified complete |
+| Beck | 848 | musicpic_00113 | pp_a8ea24e6fbcb.jpg | Written audit not certified complete |
 
 ## Held candidates
 
@@ -77,3 +84,5 @@ Six additional questions (Andy Mackay–Anne-Marie): original Wikimedia Commons 
 Eight additional questions (Arcade Fire–Aston Barrett): original Commons licence versions verified; literal IDs and filenames checked against 1,058 ZIP packs and nine changed master packs; heuristic ZIP picture-answer overlap scan found no matches. JPEG markers, dimensions and cross-repository blob SHA equality validated. Original staged wording retained. Activity assets and credits: `5ff25e5306173cccae5636cd5afb1d08733d20e1`. Full semantic audit, independent confirmation of all caption details and live display test not certified; Render approval pending.
 
 Seven additional questions (Aswad–Badly Drawn Boy): all seven original Commons pages inspected for licence and caption metadata; Baby Lasagna and Badly Drawn Boy stems simplified; literal IDs and filenames checked against 1,058 ZIP packs and nine changed master packs, heuristic ZIP picture-answer scan found no matches; JPEG markers, dimensions and matching cross-repository blob hashes checked. Bananarama already credited, not reconnected. Badly Drawn Boy source carries a personality-rights notice; wider rights review remains a pre-launch requirement. Activity assets and credits: `75db00af45a0fdfae4aa22ba030cd9891727fda7`. Full semantic review and live display testing not certified. Render approval pending.
+
+Seven additional questions (Basement Jaxx–Beck): original Commons licence versions checked; literal IDs and filenames checked across 1,058 ZIP pack files and nine changed master packs; heuristic ZIP picture-answer scan found no matches; JPEG markers, dimensions and matching cross-repository blob hashes checked. The Bangles already credited, not reconnected. Beach House stem clarified. Activity assets and credits: `bc32840c4a470e542d34d8893227c009716101d2`. Full semantic audit and live display testing not certified. Render approval pending.

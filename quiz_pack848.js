@@ -1175,6 +1175,181 @@ const questions = [
       "file": "pp_21bc13426a45.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00108",
+    "category": "Music",
+    "topic": "Basement Jaxx",
+    "question": "Which British electronic duo is pictured in this photograph?",
+    "answers": [
+      "Orbital",
+      "Basement Jaxx",
+      "Groove Armada",
+      "The Chemical Brothers"
+    ],
+    "correctAnswer": "Basement Jaxx",
+    "difficulty": "Medium",
+    "tags": [
+      "Basement Jaxx",
+      "Music",
+      "Picture Identification",
+      "Artist: Basement Jaxx",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_7150bcd05bb1.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00109",
+    "category": "Music",
+    "topic": "Bastille",
+    "question": "Which band is fronted by the singer pictured here performing in Memphis in May 2022?",
+    "answers": [
+      "Imagine Dragons",
+      "Bastille",
+      "OneRepublic",
+      "Years & Years"
+    ],
+    "correctAnswer": "Bastille",
+    "difficulty": "Medium",
+    "tags": [
+      "Bastille",
+      "Music",
+      "Picture Identification",
+      "Artist: Bastille",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6c8d55e1e154.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00110",
+    "category": "Music",
+    "topic": "Bauhaus",
+    "question": "Which English band is fronted by Peter Murphy, pictured at a London concert in 2006?",
+    "answers": [
+      "The Mission",
+      "Bauhaus",
+      "The Sisters of Mercy",
+      "The Cult"
+    ],
+    "correctAnswer": "Bauhaus",
+    "difficulty": "Medium",
+    "tags": [
+      "Bauhaus",
+      "Music",
+      "Picture Identification",
+      "Artist: Bauhaus",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_06550cfccaee.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00101",
+    "category": "Music",
+    "topic": "B.B. King",
+    "question": "Which blues guitarist is pictured performing with his guitar Lucille?",
+    "answers": [
+      "Albert King",
+      "B.B. King",
+      "Freddie King",
+      "Buddy Guy"
+    ],
+    "correctAnswer": "B.B. King",
+    "difficulty": "Medium",
+    "tags": [
+      "B.B. King",
+      "Music",
+      "Picture Identification",
+      "Artist: B.B. King",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_c6186fe9e4ce.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00111",
+    "category": "Music",
+    "topic": "Beach House",
+    "question": "Which dream-pop duo features Victoria Legrand and Alex Scally, shown here?",
+    "answers": [
+      "Phantogram",
+      "Beach House",
+      "Cults",
+      "Still Corners"
+    ],
+    "correctAnswer": "Beach House",
+    "difficulty": "Medium",
+    "tags": [
+      "Beach House",
+      "Music",
+      "Picture Identification",
+      "Artist: Beach House",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a96078993e9c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00112",
+    "category": "Music",
+    "topic": "Bebe Rexha",
+    "question": "Which singer is pictured on the red carpet at the 2018 MTV Video Music Awards?",
+    "answers": [
+      "Rita Ora",
+      "Bebe Rexha",
+      "Ava Max",
+      "Zara Larsson"
+    ],
+    "correctAnswer": "Bebe Rexha",
+    "difficulty": "Medium",
+    "tags": [
+      "Bebe Rexha",
+      "Music",
+      "Picture Identification",
+      "Artist: Bebe Rexha",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_9dab48e22910.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00113",
+    "category": "Music",
+    "topic": "Beck",
+    "question": "Which American singer is pictured performing at a secret Los Angeles show in 2005?",
+    "answers": [
+      "Ben Folds",
+      "Beck",
+      "Conor Oberst",
+      "Ryan Adams"
+    ],
+    "correctAnswer": "Beck",
+    "difficulty": "Medium",
+    "tags": [
+      "Beck",
+      "Music",
+      "Picture Identification",
+      "Artist: Beck",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a8ea24e6fbcb.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 
