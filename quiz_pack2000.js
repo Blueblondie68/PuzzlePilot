@@ -3910,6 +3910,512 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/At_This_Moment_(Tom_Jones_album)"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23672",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Northern Irish musician produced four songs for Tom Jones's 1991 album Carrying a Torch?",
+    "answers": [
+      "Neil Hannon",
+      "Paul Brady",
+      "Van Morrison",
+      "Gary Moore"
+    ],
+    "correctAnswer": "Van Morrison",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.tomjones.com/blog/discography/carrying-a-torch"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23673",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Tom Jones studio album contains the songs Some Peace of Mind and It Must Be You?",
+    "answers": [
+      "At This Moment",
+      "Reload",
+      "Mr Jones",
+      "Carrying a Torch"
+    ],
+    "correctAnswer": "Carrying a Torch",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.tomjones.com/blog/discography/carrying-a-torch"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23674",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriting partnership wrote Fool for Rock 'n' Roll for the Carrying a Torch album?",
+    "answers": [
+      "Terry Britten and Graham Lyle",
+      "Les Reed and Barry Mason",
+      "Burt Bacharach and Hal David",
+      "Roger Cook and Roger Greenaway"
+    ],
+    "correctAnswer": "Terry Britten and Graham Lyle",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23675",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who co-wrote Couldn't Say Goodbye with Albert Hammond, recorded by Tom Jones in 1991?",
+    "answers": [
+      "Joni Mitchell",
+      "Diane Warren",
+      "Carole King",
+      "Carly Simon"
+    ],
+    "correctAnswer": "Diane Warren",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23676",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which singer-songwriter wrote Give Me a Chance on Tom Jones's Carrying a Torch album?",
+    "answers": [
+      "Graham Parker",
+      "Elvis Costello",
+      "Paul Carrack",
+      "Nick Lowe"
+    ],
+    "correctAnswer": "Paul Carrack",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23677",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote Killer on the Sheets, recorded by Tom Jones on Carrying a Torch?",
+    "answers": [
+      "John Waite",
+      "John Hiatt",
+      "John Mellencamp",
+      "John Parr"
+    ],
+    "correctAnswer": "John Parr",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23678",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of the final track on Carrying a Torch: Old Flame ___.",
+    "answers": [
+      "Blue",
+      "Red",
+      "Gone",
+      "Bright"
+    ],
+    "correctAnswer": "Blue",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.tomjones.com/blog/discography/carrying-a-torch"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23679",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which record label released The Lead and How to Swing It in the US in 1994?",
+    "answers": [
+      "Chrysalis",
+      "Interscope",
+      "Epic",
+      "Mercury"
+    ],
+    "correctAnswer": "Interscope",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.tomjones.com/blog/tomography/1994-swinging-the-lead"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23680",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Singles Chart peak of If I Only Knew in 1994?",
+    "answers": [
+      "Number 5",
+      "Number 21",
+      "Number 11",
+      "Number 2"
+    ],
+    "correctAnswer": "Number 11",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/tom-jones-if-i-only-knew/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23681",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which record label is listed by Official Charts for the UK single If I Only Knew?",
+    "answers": [
+      "Decca",
+      "Island",
+      "Jive",
+      "ZTT"
+    ],
+    "correctAnswer": "ZTT",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.officialcharts.com/songs/tom-jones-if-i-only-knew/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23682",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which band is credited with writing If I Only Knew, recorded by Tom Jones in 1994?",
+    "answers": [
+      "Rise Robots Rise",
+      "The Wolfgang Press",
+      "The Shamen",
+      "Jesus Jones"
+    ],
+    "correctAnswer": "Rise Robots Rise",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23683",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which singer contributed vocals to Tom Jones's I Wanna Get Back with You?",
+    "answers": [
+      "Alanis Morissette",
+      "Tori Amos",
+      "Kate Bush",
+      "Sarah McLachlan"
+    ],
+    "correctAnswer": "Tori Amos",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23684",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which songwriter composed I Wanna Get Back with You, recorded by Tom Jones with Tori Amos?",
+    "answers": [
+      "Linda Perry",
+      "Desmond Child",
+      "Diane Warren",
+      "Carole King"
+    ],
+    "correctAnswer": "Diane Warren",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23685",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Yazoo song was covered by Tom Jones on The Lead and How to Swing It?",
+    "answers": [
+      "Only You",
+      "Don't Go",
+      "Nobody's Diary",
+      "Situation"
+    ],
+    "correctAnswer": "Situation",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23686",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which ELO member wrote Lift Me Up for Tom Jones's 1994 album?",
+    "answers": [
+      "Jeff Lynne",
+      "Bev Bevan",
+      "Richard Tandy",
+      "Roy Wood"
+    ],
+    "correctAnswer": "Jeff Lynne",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23687",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which American producer co-wrote Fly Away with Carol Duboc and Levi Little for Tom Jones's 1994 album?",
+    "answers": [
+      "Dallas Austin",
+      "Teddy Riley",
+      "Babyface",
+      "Jimmy Jam"
+    ],
+    "correctAnswer": "Teddy Riley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23688",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which 10cc co-founder is credited on guitar and keyboards on Tom Jones's If I Only Knew?",
+    "answers": [
+      "Eric Stewart",
+      "Graham Gouldman",
+      "Lol Creme",
+      "Kevin Godley"
+    ],
+    "correctAnswer": "Lol Creme",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23689",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which capital city hosted the inaugural MTV Europe Music Awards, presented by Tom Jones in 1994?",
+    "answers": [
+      "London",
+      "Paris",
+      "Rome",
+      "Berlin"
+    ],
+    "correctAnswer": "Berlin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.tomjones.com/blog?category=Tomography&offset=820455570000"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23690",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Irish traditional music group recorded Tennessee Waltz/Tennessee Mazurka with Tom Jones?",
+    "answers": [
+      "The Chieftains",
+      "The Dubliners",
+      "Clannad",
+      "The Bothy Band"
+    ],
+    "correctAnswer": "The Chieftains",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.thechieftains.com/long-black-veil/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23691",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "On which 1995 album by The Chieftains does Tom Jones's Tennessee Waltz/Tennessee Mazurka appear?",
+    "answers": [
+      "Santiago",
+      "The Long Black Veil",
+      "Tears of Stone",
+      "Water from the Well"
+    ],
+    "correctAnswer": "The Long Black Veil",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.thechieftains.com/long-black-veil/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23692",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which instrument did Matt Molloy play on The Chieftains' recording of Tennessee Waltz/Tennessee Mazurka with Tom Jones?",
+    "answers": [
+      "Harp",
+      "Bodhrán",
+      "Flute",
+      "Fiddle"
+    ],
+    "correctAnswer": "Flute",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/gb-en/album/the-long-black-veil-the-chieftains/0090266270224"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23693",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "In which episode of The Simpsons did Tom Jones guest-star in 1992?",
+    "answers": [
+      "Homer at the Bat",
+      "Lisa's Pony",
+      "A Streetcar Named Marge",
+      "Marge Gets a Job"
+    ],
+    "correctAnswer": "Marge Gets a Job",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://tv.apple.com/gb/episode/marge-gets-a-job/umc.cmc.2wdq5hktft4qa4giwiei0m06q?showId=umc.cmc.1kfo3z1jtaj8ff6wsh9cvxbwu"
+    ],
+    "dailyEligible": true
   }
 ];
 
