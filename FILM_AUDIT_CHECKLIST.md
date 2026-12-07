@@ -621,13 +621,15 @@ Expansion added 14 questions, IDs `film_16248`–`film_16261`, for 35 total. Add
 
 **Final coverage review in progress.** Added two questions, `film_16430`–`film_16431`, for 37 total. Release-version records distinguish Jake’s fate in the original US and revised home-video endings of The Revenge. AFI confirms the visual effects Golden Raspberry. Wider sequel edition and specialist nomination records remain open. Unrelated films marketed under Jaws titles remain outside scope. **Sign-off pending.**
 
-Resume with Pack 989’s filming and award records.
+
 
 ### Pack 989 — Johnny English
 
 17 new questions, IDs `film_16207`–`film_16223`. All three theatrical films. Includes the stolen Crown Jewels, Vortex, the cyberattack sequel, the returning cast and the principal directors and scores.
 
 Expansion added 8 questions, IDs `film_16337`–`film_16344`, for 25 total. Added supporting agents, the coronation and virtual-reality plots, and music across all three films. Some location and award research remains open. This is the final franchise in this expansion pass, after all five prioritised packs and the other titles.
+
+**Signed off for the three released theatrical films.** Added eight questions, `film_16432`–`film_16439`, for 33 total. Reconciled a location and a documented award result or nomination for each feature, including the production design guild’s own record for the 2018 film. The original already covered the coronation resolution. The two sequels now include their climax details, alongside the existing cast, directors and music. St Albans Cathedral independently confirms hosting the first film. Remaining unlisted location minutiae and promotional awards do not present a material coverage gap.
 
 ### Pack 991 — Jumanji
 

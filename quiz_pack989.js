@@ -551,5 +551,181 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
         ]
-    }
+    },
+        {
+            "id": "film_16432",
+            "question": "Which cathedral doubled for the interior of Westminster Abbey during the coronation in Johnny English?",
+            "answers": [
+                "Ely Cathedral",
+                "Wells Cathedral",
+                "Canterbury Cathedral",
+                "St Albans Cathedral"
+            ],
+            "correctAnswer": "St Albans Cathedral",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Johnny English",
+            "category": "Film",
+            "tags": [
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Filming locations",
+                "Source: https://www.imdb.com/title/tt0274166/locations/"
+            ]
+        },
+        {
+            "id": "film_16433",
+            "question": "In which category was Johnny English nominated at the 2004 Empire Awards?",
+            "answers": [
+                "Best Director",
+                "Best Debut",
+                "Best Actor",
+                "Best British Film"
+            ],
+            "correctAnswer": "Best British Film",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Johnny English",
+            "category": "Film",
+            "tags": [
+                "Johnny English franchise",
+                "Film: Johnny English",
+                "2003",
+                "Awards",
+                "Source: https://www.imdb.com/title/tt0274166/awards/"
+            ]
+        },
+        {
+            "id": "film_16434",
+            "question": "Which London studio was used for Johnny English Reborn?",
+            "answers": [
+                "Elstree Studios",
+                "Pinewood Studios",
+                "Ealing Studios",
+                "Shepperton Studios"
+            ],
+            "correctAnswer": "Ealing Studios",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Johnny English Reborn",
+            "category": "Film",
+            "tags": [
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Production",
+                "Source: https://www.comedy.co.uk/film/johnny_english_reborn/"
+            ]
+        },
+        {
+            "id": "film_16435",
+            "question": "In which category was Johnny English Reborn nominated at the 2012 Evening Standard British Film Awards?",
+            "answers": [
+                "Blockbuster of the Year",
+                "Most Promising Newcomer",
+                "Best Screenplay",
+                "Best Film"
+            ],
+            "correctAnswer": "Blockbuster of the Year",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Johnny English Reborn",
+            "category": "Film",
+            "tags": [
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Awards",
+                "Source: https://www.imdb.com/title/tt1634122/awards/"
+            ]
+        },
+        {
+            "id": "film_16436",
+            "question": "Which Gloucestershire castle provided the G12 summit setting in Johnny English Strikes Again?",
+            "answers": [
+                "Sudeley Castle",
+                "St Briavels Castle",
+                "Thornbury Castle",
+                "Berkeley Castle"
+            ],
+            "correctAnswer": "Berkeley Castle",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Johnny English Strikes Again",
+            "category": "Film",
+            "tags": [
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Filming locations",
+                "Source: https://www.comedy.co.uk/film/johnny_english_3/"
+            ]
+        },
+        {
+            "id": "film_16437",
+            "question": "Who was the production designer honoured by the British Film Designers Guild for Johnny English Strikes Again?",
+            "answers": [
+                "Mark Tildesley",
+                "Ben Collins",
+                "Liz Griffiths",
+                "Simon Bowles"
+            ],
+            "correctAnswer": "Simon Bowles",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Johnny English Strikes Again",
+            "category": "Film",
+            "tags": [
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Awards",
+                "Source: https://britishfilmdesigners.com/press-article/winners-announced-for-the-british-film-designers-guild-awards-2018/"
+            ]
+        },
+        {
+            "id": "film_16438",
+            "question": "Which disguised gadget does English use during his final confrontation with Ambrose on a cable car in Johnny English Reborn?",
+            "answers": [
+                "A briefcase",
+                "A walking stick",
+                "A fountain pen",
+                "An umbrella"
+            ],
+            "correctAnswer": "An umbrella",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Johnny English Reborn",
+            "category": "Film",
+            "tags": [
+                "Johnny English franchise",
+                "Film: Johnny English Reborn",
+                "2011",
+                "Storyline",
+                "Source: https://en.wikipedia.org/wiki/Johnny_English_Reborn"
+            ]
+        },
+        {
+            "id": "film_16439",
+            "question": "What does English use to smash Volta’s phone and stop the cyberattack at the summit in Johnny English Strikes Again?",
+            "answers": [
+                "A shield",
+                "A sword",
+                "A candlestick",
+                "A suit of armour"
+            ],
+            "correctAnswer": "A sword",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Johnny English Strikes Again",
+            "category": "Film",
+            "tags": [
+                "Johnny English franchise",
+                "Film: Johnny English Strikes Again",
+                "2018",
+                "Storyline",
+                "Source: https://en.wikipedia.org/wiki/Johnny_English_Strikes_Again"
+            ]
+        }
 ];
