@@ -4968,6 +4968,512 @@ const questions = [
       "Source: https://www.tomjones.com/blog/reviews/pechanga-concert-review"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23718",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which member of the Fugees collaborated with Tom Jones on Mr Jones in 2002?",
+    "answers": [
+      "Lauryn Hill",
+      "John Forté",
+      "Wyclef Jean",
+      "Pras Michel"
+    ],
+    "correctAnswer": "Wyclef Jean",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Collaborations",
+      "Source: https://www.tomjones.com/blog/discography/mr-jones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23719",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which producer worked alongside Wyclef Jean on Mr Jones?",
+    "answers": [
+      "Teddy Riley",
+      "Trevor Horn",
+      "Stephen Hague",
+      "Jerry Duplessis"
+    ],
+    "correctAnswer": "Jerry Duplessis",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/ie-en/album/mr-jones-tom-jones/0503319721072"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23720",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which label originally released Mr Jones in the UK?",
+    "answers": [
+      "V2",
+      "Gut",
+      "Jive",
+      "Island"
+    ],
+    "correctAnswer": "V2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Record labels",
+      "Source: https://www.tomjones.com/blog/discography/mr-jones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23721",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Albums Chart peak of Mr Jones in 2002?",
+    "answers": [
+      "Number 44",
+      "Number 36",
+      "Number 5",
+      "Number 11"
+    ],
+    "correctAnswer": "Number 36",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-mr-jones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23722",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the title of the second track on Mr Jones: Younger ___.",
+    "answers": [
+      "Times",
+      "Dreams",
+      "Days",
+      "Years"
+    ],
+    "correctAnswer": "Days",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23723",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which track follows Holiday on the original Mr Jones album?",
+    "answers": [
+      "The Letter",
+      "Jezebel",
+      "This Is My Life",
+      "Whatever It Takes"
+    ],
+    "correctAnswer": "Whatever It Takes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23724",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who played saxophone on Younger Days on the Mr Jones album?",
+    "answers": [
+      "Robert Aaron",
+      "David Sanborn",
+      "Candy Dulfer",
+      "Maceo Parker"
+    ],
+    "correctAnswer": "Robert Aaron",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23725",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who mastered the original Mr Jones album?",
+    "answers": [
+      "Bernie Grundman",
+      "Chris Gehringer",
+      "Bob Ludwig",
+      "George Marino"
+    ],
+    "correctAnswer": "Chris Gehringer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23726",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which of Tom Jones's earlier recordings was revisited on the closing track of Mr Jones?",
+    "answers": [
+      "Help Yourself",
+      "Till",
+      "I (Who Have Nothing)",
+      "Delilah"
+    ],
+    "correctAnswer": "I (Who Have Nothing)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.qobuz.com/ie-en/album/mr-jones-tom-jones/0503319721072"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23727",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which award did Tom Jones receive at the 2003 BRIT Awards?",
+    "answers": [
+      "British Male Solo Artist",
+      "British Album of the Year",
+      "British Single of the Year",
+      "Outstanding Contribution to Music"
+    ],
+    "correctAnswer": "Outstanding Contribution to Music",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.guinnessworldrecords.com/world-records/oldest-winner-of-a-brit-award"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23728",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the UK Albums Chart peak of Tom Jones's joint album with Jools Holland in 2004?",
+    "answers": [
+      "Number 5",
+      "Number 1",
+      "Number 12",
+      "Number 20"
+    ],
+    "correctAnswer": "Number 5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/tom-jones-jools-holland-tom-jones-jools-holland/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23729",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Howlin' Wolf song was covered on the Tom Jones & Jools Holland album?",
+    "answers": [
+      "Little Red Rooster",
+      "200lbs of Heavenly Joy",
+      "Smokestack Lightnin'",
+      "Spoonful"
+    ],
+    "correctAnswer": "200lbs of Heavenly Joy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23730",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song is paired with Good Morning Blues in a medley on Tom Jones & Jools Holland?",
+    "answers": [
+      "Flying Home",
+      "Jumpin' at the Woodside",
+      "One O'Clock Jump",
+      "April in Paris"
+    ],
+    "correctAnswer": "One O'Clock Jump",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23731",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which song opens the Tom Jones & Jools Holland album?",
+    "answers": [
+      "Linda Lu",
+      "Roberta",
+      "End of the Road",
+      "Life's Too Short"
+    ],
+    "correctAnswer": "Life's Too Short",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Album tracks",
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23732",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Complete the track title from the Tom Jones & Jools Holland album: Baptism by ___.",
+    "answers": [
+      "Fire",
+      "Water",
+      "Light",
+      "Love"
+    ],
+    "correctAnswer": "Fire",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Missing title word",
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23733",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Australian singer toured with Tom Jones on Together in Concert in 2005?",
+    "answers": [
+      "Daryl Braithwaite",
+      "John Farnham",
+      "Jimmy Barnes",
+      "Rick Springfield"
+    ],
+    "correctAnswer": "John Farnham",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Tours",
+      "Source: https://www.johnfarnham.info/gigs-john-tom.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23734",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who produced the 2005 Together in Concert live album by Tom Jones and John Farnham?",
+    "answers": [
+      "Ethan Johns",
+      "Jerry Duplessis",
+      "Ross Fraser",
+      "Steve Power"
+    ],
+    "correctAnswer": "Ross Fraser",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/John_Farnham_%26_Tom_Jones_%E2%80%93_Together_in_Concert"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23735",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which AC/DC song closes the 2005 Together in Concert album by Tom Jones and John Farnham?",
+    "answers": [
+      "Highway to Hell",
+      "Back in Black",
+      "Thunderstruck",
+      "It's a Long Way to the Top (If You Wanna Rock 'n' Roll)"
+    ],
+    "correctAnswer": "It's a Long Way to the Top (If You Wanna Rock 'n' Roll)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Live recordings",
+      "Source: https://en.wikipedia.org/wiki/John_Farnham_%26_Tom_Jones_%E2%80%93_Together_in_Concert"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23736",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which position did Together in Concert by John Farnham and Tom Jones reach on the Australian Albums Chart?",
+    "answers": [
+      "Number 3",
+      "Number 1",
+      "Number 8",
+      "Number 15"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Australian charts",
+      "Source: https://en.wikipedia.org/wiki/John_Farnham_%26_Tom_Jones_%E2%80%93_Together_in_Concert"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23737",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "In which year did Tom Jones receive his knighthood?",
+    "answers": [
+      "2012",
+      "2006",
+      "1999",
+      "2003"
+    ],
+    "correctAnswer": "2006",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Honours",
+      "Source: https://www.tomjones.com/bio"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23738",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "At which royal residence was Tom Jones knighted in 2006?",
+    "answers": [
+      "Holyroodhouse",
+      "Sandringham House",
+      "Buckingham Palace",
+      "Windsor Castle"
+    ],
+    "correctAnswer": "Buckingham Palace",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Honours",
+      "Source: https://www.tomjones.com/blog/news/arise-sir-tom-jones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23739",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which honour had Tom Jones received in 1999 before his knighthood?",
+    "answers": [
+      "MBE",
+      "CBE",
+      "Companion of Honour",
+      "OBE"
+    ],
+    "correctAnswer": "OBE",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Honours",
+      "Source: https://historyofwales.cymru/en/people/tom-jones"
+    ],
+    "dailyEligible": true
   }
 ];
 
