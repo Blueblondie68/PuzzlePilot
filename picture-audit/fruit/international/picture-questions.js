@@ -144,5 +144,101 @@ module.exports = [
       "file": "pp_f726e16697d0.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00012",
+    "category": "Food & Drink",
+    "topic": "Pineapple",
+    "question": "Which fruit is pictured with a crown of stiff leaves and a patterned rind?",
+    "answers": [
+      "Breadfruit",
+      "Jackfruit",
+      "Cherimoya",
+      "Pineapple"
+    ],
+    "correctAnswer": "Pineapple",
+    "difficulty": "Easy",
+    "tags": [
+      "Pineapple",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_398d847bc9af.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00013",
+    "category": "Food & Drink",
+    "topic": "Banana",
+    "question": "Which fruit is pictured in a large harvested bunch of curved fingers?",
+    "answers": [
+      "Papaya",
+      "Passion fruit",
+      "Mango",
+      "Banana"
+    ],
+    "correctAnswer": "Banana",
+    "difficulty": "Easy",
+    "tags": [
+      "Banana",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_49dc64e5e2ab.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00014",
+    "category": "Food & Drink",
+    "topic": "Lychee",
+    "question": "Which fruit is pictured with a rough red skin and translucent white flesh?",
+    "answers": [
+      "Lychee",
+      "Rambutan",
+      "Mangosteen",
+      "Longan"
+    ],
+    "correctAnswer": "Lychee",
+    "difficulty": "Medium",
+    "tags": [
+      "Lychee",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8304f696d5ba.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00015",
+    "category": "Food & Drink",
+    "topic": "Coconut",
+    "question": "Which fruit is pictured split open to reveal white flesh inside a hard brown shell?",
+    "answers": [
+      "Coconut",
+      "Breadfruit",
+      "Mangosteen",
+      "Jackfruit"
+    ],
+    "correctAnswer": "Coconut",
+    "difficulty": "Easy",
+    "tags": [
+      "Coconut",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_65c3135edb20.jpg"
+    },
+    "dailyEligible": true
   }
 ];

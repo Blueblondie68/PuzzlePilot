@@ -24,3 +24,14 @@ British fruit here means varieties familiar in Britain. Pear and dragon fruit re
 | Kiwi fruit | fruitpic_00011 | [Asset and credits](international/attribution.md) |
 
 Pear and dragon fruit now have cleared photographs.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Pineapple | fruitpic_00012 | [Asset and credits](international/attribution.md) |
+| Banana | fruitpic_00013 | [Asset and credits](international/attribution.md) |
+| Lychee | fruitpic_00014 | [Asset and credits](international/attribution.md) |
+| Coconut | fruitpic_00015 | [Asset and credits](international/attribution.md) |
+
+The mango lead needs a clearer photograph of the cut fruit.
