@@ -49,3 +49,14 @@ The mango lead needs a clearer photograph of the cut fruit.
 | Quince | fruitpic_00022 | [Asset and credits](british/attribution.md) |
 
 Mango now has a usable whole-and-cut image. Jackfruit and breadfruit need closer photographs of the edible fruit.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Jackfruit | fruitpic_00023 | [Asset and credits](international/attribution.md) |
+| Pomelo | fruitpic_00024 | [Asset and credits](international/attribution.md) |
+| Longan | fruitpic_00025 | [Asset and credits](international/attribution.md) |
+| Physalis | fruitpic_00026 | [Asset and credits](international/attribution.md) |
+
+Jackfruit, longan and physalis now have usable photographs. Breadfruit and tamarind remain open for clear photographs with verified reuse rights.

@@ -384,5 +384,101 @@ module.exports = [
       "file": "pp_c1a93fa4e600.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00023",
+    "category": "Food & Drink",
+    "topic": "Jackfruit",
+    "question": "Which fruit is pictured as a dish of separated golden-yellow bulbs?",
+    "answers": [
+      "Durian",
+      "Soursop",
+      "Jackfruit",
+      "Breadfruit"
+    ],
+    "correctAnswer": "Jackfruit",
+    "difficulty": "Hard",
+    "tags": [
+      "Jackfruit",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_d77289e3f1f8.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00024",
+    "category": "Food & Drink",
+    "topic": "Pomelo",
+    "question": "Which fruit is pictured cut open to show its unusually thick white pith?",
+    "answers": [
+      "Clementine",
+      "Lime",
+      "Blood orange",
+      "Pomelo"
+    ],
+    "correctAnswer": "Pomelo",
+    "difficulty": "Medium",
+    "tags": [
+      "Pomelo",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_512f5a4d727f.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00025",
+    "category": "Food & Drink",
+    "topic": "Longan",
+    "question": "Which fruit is pictured with a thin tan shell peeled back to reveal translucent flesh?",
+    "answers": [
+      "Rambutan",
+      "Lychee",
+      "Mangosteen",
+      "Longan"
+    ],
+    "correctAnswer": "Longan",
+    "difficulty": "Medium",
+    "tags": [
+      "Longan",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5c91b6b924af.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "fruitpic_00026",
+    "category": "Food & Drink",
+    "topic": "Physalis",
+    "question": "Which fruit is pictured with a small orange berry inside a papery husk?",
+    "answers": [
+      "Physalis",
+      "Gooseberry",
+      "Redcurrant",
+      "Loquat"
+    ],
+    "correctAnswer": "Physalis",
+    "difficulty": "Medium",
+    "tags": [
+      "Physalis",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_fabe18670169.jpg"
+    },
+    "dailyEligible": true
   }
 ];
