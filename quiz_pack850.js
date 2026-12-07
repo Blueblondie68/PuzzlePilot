@@ -11914,6 +11914,581 @@ const questions = [
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23477",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which London concert venue hosted Lou Reed's first UK appearance, as a guest of Bowie in July 1972?",
+    "answers": [
+      "Royal Festival Hall",
+      "Royal Albert Hall",
+      "Hammersmith Odeon",
+      "Rainbow Theatre"
+    ],
+    "correctAnswer": "Royal Festival Hall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23478",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Lou Reed composition opens Mott the Hoople's Bowie-produced All the Young Dudes album?",
+    "answers": [
+      "Vicious",
+      "Sweet Jane",
+      "Perfect Day",
+      "Satellite of Love"
+    ],
+    "correctAnswer": "Sweet Jane",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23479",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Velvet Underground song inspired Bowie's early unreleased recording Little Toy Soldier?",
+    "answers": [
+      "Heroin",
+      "Sunday Morning",
+      "Venus in Furs",
+      "Femme Fatale"
+    ],
+    "correctAnswer": "Venus in Furs",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Early recordings",
+      "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23480",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Mick Ronson solo album features White Light/White Heat, a song reportedly recorded during Bowie's Pin Ups sessions?",
+    "answers": [
+      "Slaughter on 10th Avenue",
+      "Heaven and Hull",
+      "Just Like This",
+      "Play Don't Worry"
+    ],
+    "correctAnswer": "Play Don't Worry",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23481",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track on Lou Reed's Transformer features particularly high backing vocals by Bowie, praised by Reed in the notes for NYC Man?",
+    "answers": [
+      "Satellite of Love",
+      "Vicious",
+      "Perfect Day",
+      "Andy's Chest"
+    ],
+    "correctAnswer": "Satellite of Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23482",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which former saxophone tutor of Bowie's played the saxophone solo on Lou Reed's Walk on the Wild Side?",
+    "answers": [
+      "Mel Collins",
+      "Ronnie Ross",
+      "David Sanborn",
+      "Andy Mackay"
+    ],
+    "correctAnswer": "Ronnie Ross",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23483",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which charity benefited from the BBC's 1997 all-star recording of Perfect Day featuring Bowie?",
+    "answers": [
+      "Comic Relief",
+      "War Child",
+      "BBC Children in Need",
+      "The Prince's Trust"
+    ],
+    "correctAnswer": "BBC Children in Need",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Charity recordings",
+      "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23484",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song from Lou Reed's album New York did he perform with Bowie at Bowie's 50th birthday concert?",
+    "answers": [
+      "Romeo Had Juliette",
+      "Busload of Faith",
+      "Last Great American Whale",
+      "Dirty Boulevard"
+    ],
+    "correctAnswer": "Dirty Boulevard",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live collaborations",
+      "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23485",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which London industrial site was used to film Bowie and Mick Jagger's Dancing in the Street music video?",
+    "answers": [
+      "Spillers Millennium Mills",
+      "Battersea Power Station",
+      "Lots Road Power Station",
+      "Tate & Lyle Silvertown Refinery"
+    ],
+    "correctAnswer": "Spillers Millennium Mills",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.davidbowie.com/blog/2020/7/13/bowie-and-jagger-and-that-video"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23486",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who directed the 1985 Dancing in the Street video featuring Bowie and Mick Jagger?",
+    "answers": [
+      "Julien Temple",
+      "David Mallet",
+      "Mick Rock",
+      "Alan Yentob"
+    ],
+    "correctAnswer": "David Mallet",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.davidbowie.com/blog/2020/7/13/bowie-and-jagger-and-that-video"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23487",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie single from Lodger was released in the UK in a limited green vinyl edition?",
+    "answers": [
+      "Boys Keep Swinging",
+      "Yassassin",
+      "D.J.",
+      "Look Back in Anger"
+    ],
+    "correctAnswer": "D.J.",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Single formats",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23488",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which country received a 1979 promotional picture-disc edition of Boys Keep Swinging?",
+    "answers": [
+      "France",
+      "Germany",
+      "Italy",
+      "Spain"
+    ],
+    "correctAnswer": "Spain",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional releases",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23489",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who was the assistant engineer during the Swiss recording sessions for Lodger?",
+    "answers": [
+      "Eugene Chaplin",
+      "Greg Caruso",
+      "Larry Alexander",
+      "Jeff Hendrickson"
+    ],
+    "correctAnswer": "Eugene Chaplin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23490",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist shares the writing credit for Lodger's D.J. with Bowie and Brian Eno?",
+    "answers": [
+      "Adrian Belew",
+      "Carlos Alomar",
+      "Robert Fripp",
+      "Earl Slick"
+    ],
+    "correctAnswer": "Carlos Alomar",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23491",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 1979 recording was released as a previously unreleased bonus track on the 1992 CD reissue of Scary Monsters?",
+    "answers": [
+      "Crystal Japan",
+      "Alabama Song",
+      "Panic in Detroit",
+      "Space Oddity"
+    ],
+    "correctAnswer": "Panic in Detroit",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23492",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Scary Monsters track was issued as a Japanese A-side with Fashion on the reverse?",
+    "answers": [
+      "Teenage Wildlife",
+      "Kingdom Come",
+      "Up the Hill Backwards",
+      "It's No Game (Part 1)"
+    ],
+    "correctAnswer": "It's No Game (Part 1)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional releases",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23493",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which single from Scary Monsters was originally issued in the UK with three alternative covers and sets of Bowie-designed stamps?",
+    "answers": [
+      "Ashes to Ashes",
+      "Fashion",
+      "Up the Hill Backwards",
+      "Scary Monsters (And Super Creeps)"
+    ],
+    "correctAnswer": "Ashes to Ashes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Single formats",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23494",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Iggy Pop song was co-written with Bowie for the former's solo career and is titled Play It ___?",
+    "answers": [
+      "Cool",
+      "Safe",
+      "Again",
+      "Loud"
+    ],
+    "correctAnswer": "Safe",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/2014/2014/11/18/more-nhc-releases-out-today-including-1cd-version"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23495",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: Eight Line ___.",
+    "answers": [
+      "Song",
+      "Letter",
+      "Poem",
+      "Story"
+    ],
+    "correctAnswer": "Poem",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/hunky-dory/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23496",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: Song for Bob ___.",
+    "answers": [
+      "Marley",
+      "Geldof",
+      "Seger",
+      "Dylan"
+    ],
+    "correctAnswer": "Dylan",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/hunky-dory/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23497",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: The Bewlay ___.",
+    "answers": [
+      "Brothers",
+      "Sisters",
+      "Boys",
+      "Twins"
+    ],
+    "correctAnswer": "Brothers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/hunky-dory/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23498",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: We Are the ___.",
+    "answers": [
+      "Living",
+      "Dead",
+      "Lost",
+      "Young"
+    ],
+    "correctAnswer": "Dead",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/diamond-dogs"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23499",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: African Night ___.",
+    "answers": [
+      "Train",
+      "Sky",
+      "Flight",
+      "Dance"
+    ],
+    "correctAnswer": "Flight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23500",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: Fantastic ___.",
+    "answers": [
+      "Journey",
+      "Adventure",
+      "Dream",
+      "Voyage"
+    ],
+    "correctAnswer": "Voyage",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23501",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Complete the David Bowie song title: Teenage ___.",
+    "answers": [
+      "Wildlife",
+      "Dreams",
+      "Rebellion",
+      "Romance"
+    ],
+    "correctAnswer": "Wildlife",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+    ],
+    "dailyEligible": true
   }
 ];
 
