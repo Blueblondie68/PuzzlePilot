@@ -268,6 +268,8 @@ The Conjuring (2013), The Conjuring 2 (2016), The Nun (2018), The Conjuring: The
 
 Deeper expansion added 27 questions, IDs `film_14613`–`film_14639`, for 74 total. Expanded all six covered films with subsidiary haunting scenes, family roles, the exorcism and case details, performances, French and American locations, a song placement and Saturn recognition. Annabelle’s standalone films remain in Pack 940.
 
+**Signed off.** 74 questions across six films. Warner’s nine-film theatrical count reconciles with the three Annabelle entries in Pack 940. The four Warren-led films and two Nun features have individual story and cast coverage. Promotional shorts and incidental links outside Warner’s slate remain outside scope. https://www.theconjuringmovie.com/
+
 ### Pack 893 — Crocodile Dundee
 
 Crocodile Dundee (1986), Crocodile Dundee II (1988), Crocodile Dundee in Los Angeles (2001), The Very Excellent Mr. Dundee (2020), Love of an Icon: The Legend of Crocodile Dundee (2025). 33 questions, IDs `film_13976`–`film_14008`. Covers the three Dundee features, the related Paul Hogan comedy and the 2025 making-of documentary. The 1986 rerelease cut remains an edition of the original. The existing Paul Hogan as Mick identification was excluded, and short tourism advertisements are outside the narrative and documentary film scope.
@@ -712,4 +714,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 891 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 893 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
