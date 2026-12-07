@@ -5652,7 +5652,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.tomjones.com/blog/discography/24-hours"
+      "Source: https://www.tomjones.com/blog/discography/24-hours",
+      "Source: https://www.u2songs.com/discography/jones_tom_24_hours_album",
+      "Source: https://www.tomjones.com/blog/news/uk-24-hours-new-album-released-17-nov"
     ],
     "dailyEligible": true
   },
@@ -5675,7 +5677,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.tomjones.com/blog/discography/24-hours"
+      "Source: https://www.tomjones.com/blog/discography/24-hours",
+      "Source: https://www.u2songs.com/discography/jones_tom_24_hours_album"
     ],
     "dailyEligible": true
   },
@@ -5698,7 +5701,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.tomjones.com/blog/discography/24-hours"
+      "Source: https://www.tomjones.com/blog/discography/24-hours",
+      "Source: https://www.u2songs.com/discography/jones_tom_24_hours_album"
     ],
     "dailyEligible": true
   },
@@ -5767,7 +5771,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.allmusic.com/album/24-hours-mw0000802615"
+      "Source: https://www.allmusic.com/album/24-hours-mw0000802615",
+      "Source: https://bettywrightofficial.com/pages/discography-producer"
     ],
     "dailyEligible": true
   },
@@ -5775,7 +5780,7 @@ const questions = [
     "id": "music_23746",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which drummer and producer was the other half of Future Cut alongside Darren Lewis?",
+    "question": "Which producer, also known as Tunde Babalola, worked alongside Darren Lewis as Future Cut on 24 Hours?",
     "answers": [
       "Iyiola Babalola",
       "Ethan Johns",
@@ -5790,7 +5795,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://musicbrainz.org/release/be40de37-1c89-3463-a31d-51ff891638a8"
+      "Source: https://musicbrainz.org/release/be40de37-1c89-3463-a31d-51ff891638a8",
+      "Source: https://indielondon.co.uk/music/mu_uncut_intro.html",
+      "Source: https://futurecut.bandcamp.com/"
     ],
     "dailyEligible": true
   },
@@ -5813,7 +5820,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.tomjones.com/blog/discography/praise-blame"
+      "Source: https://www.tomjones.com/blog/discography/praise-blame",
+      "Source: https://www.allmusic.com/album/r1840274/credits"
     ],
     "dailyEligible": true
   },
@@ -5859,7 +5867,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://www.tomjones.com/blog/news/us-release-of-praise-and-blame"
+      "Source: https://www.tomjones.com/blog/news/us-release-of-praise-and-blame",
+      "Source: https://www.allmusic.com/album/r1840274/credits"
     ],
     "dailyEligible": true
   },
@@ -5882,7 +5891,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -5905,7 +5915,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -5928,7 +5939,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -5951,7 +5963,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -5974,7 +5987,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -5997,7 +6011,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -6020,7 +6035,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -6043,7 +6059,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -6066,7 +6083,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -6074,7 +6092,7 @@ const questions = [
     "id": "music_23759",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which musician is credited on bass and vocals on Strange Things and If I Give My Soul on Praise & Blame?",
+    "question": "Which musician is credited on bass on both Strange Things and If I Give My Soul on Praise & Blame?",
     "answers": [
       "Pino Palladino",
       "Dave Bronze",
@@ -6089,7 +6107,10 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html",
+      "Source: https://www.youtube.com/watch?v=96UuuZr9yBE",
+      "Source: https://www.tomjones.com/blog/news/us-release-of-praise-and-blame"
     ],
     "dailyEligible": true
   },
@@ -6112,7 +6133,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
@@ -6135,7 +6157,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987"
+      "Source: https://www.qobuz.com/ie-en/album/praise-blame-tom-jones/0060252744987",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/praise-blame-album_ffhcuh.html"
     ],
     "dailyEligible": true
   },
