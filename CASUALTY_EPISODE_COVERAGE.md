@@ -162,3 +162,57 @@ The 2004 BAFTA ceremony and the factual programmes Making It at Holby and Casual
 | 24 Dec | [Deny Thy Father – Part One](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65057, 65058, 65059 | crossover, major incidents, filming locations | Corroborate specific tunnel and vehicle unit credits |
 | 27 Dec | [Deny Thy Father – Part Two](https://www.holby.tv/series-8-holby/) | 2 · 65060, 65061 | death, production | Confirm individual rescue and patient credits |
 | 31 Dec | [Out of Your Depth](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65062, 65063 | patient cases, accidents | Pool filming location and guest credits |
+
+## 2006 · Pack 1178
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 7 Jan | [Poisoned Love](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65064, 65065 | storyline, career | GP surgery cast and newborn case |
+| 14 Jan | [Crossing the Line](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65066, 65067 | patient cases, accidents | Road-sweeper location and family guest credits |
+| 21 Jan | [The Things We Do for Love](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65068, 65069, 65070 | accidents, family, storyline | Confirm bungee stunt location and performers |
+| 28 Jan | [It's a Man Thing](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65071, 65072 | patient cases, accidents | Confirm guest cast in the motorbike case |
+| 4 Feb | [Trust in Me](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65073, 65074 | birth, accidents | Verify roadside filming and supporting cast |
+| 11 Feb | [Out of the Past](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65075, 65076, 65077 | family, accidents, departure | Confirm family and pharmacist credits |
+| 18 Feb | [The Lost Boys](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65078, 65079 | accidents, storyline | Railway location and supporting cast |
+| 25 Feb | [Worlds Apart](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65080, 65081 | relationship, guest characters | Confirm the outpatient clinic and minor guest case |
+| 4 Mar | [Nobody's Perfect](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65082, 65083 | patient cases, career | Corroborate Daisy and her family’s outcome |
+| 11 Mar | [Heroes and Villains](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65084, 65085 | career, storyline | Verify crash location and patient credits |
+| 18 Mar | [Family Matters](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65086, 65087 | patient cases, major incidents | Band and maternity guest credits |
+| 25 Mar | [Walk Before You Run](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65088, 65089, 65090 | patient cases, rescues, accidents | Charity course site and family credits |
+| 1 Apr | [Going Under](https://en.wikipedia.org/wiki/Casualty_series_20) | 4 · 65091, 65092, 65093, 65094 | arrival, patient cases, accidents, cast | Check party guest credits and Alice’s scenes |
+| 8 Apr | [Blind Spots](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65095, 65096 | patient cases, family | Confirm skate park filming and lorry case credits |
+| 15 Apr | [First Impressions](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65097, 65098, 65099 | guest characters, patient cases, relationship | Verify football club location and guest credits |
+| 22 Apr | [Lost and Found](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65100, 65101, 65102 | family, patient cases, storyline | Confirm pier filming and family credits |
+| 29 Apr | [No Way Back](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65103, 65104 | rescues, patient cases | Factory filming and supporting cast |
+| 6 May | [A Problem Halved](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65105, 65106 | storyline, production | Confirm Sol’s role and individual case credits |
+| 13 May | [Secrets and Lies](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65107, 65108 | guest characters, patient cases | Guest credits for the church and seagull cases |
+| 27 May | [Target Man](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65109, 65110 | departure, patient cases | Verify guest cast and location |
+| 3 Jun | [All at Sea](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65111, 65112 | career, guest characters | Check younger patient and interview credits |
+| 10 Jun | [Abide With Me](https://en.wikipedia.org/wiki/Casualty_series_20) | 4 · 65113, 65114, 65115, 65116 | arrival, major incidents, storyline, cast | Funeral route and location |
+| 17 Jun | [Silent Ties](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65117, 65118 | rescues, patient cases | Farmhouse site and young guest cast |
+| 22 Jul | [Needle](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65119, 65120 | storyline, personal history | Verify the DJ and army veteran guest credits |
+| 29 Jul | [Perfect Day](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65121, 65122 | patient cases, career | Confirm the car stunt location and guest names |
+| 5 Aug | [Happy Hour](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65123, 65124 | guest characters, storyline | Wine bar location and school-leaver cast |
+| 12 Aug | [The Truth Game](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65125, 65126 | patient cases, relationship | Corroborate wedding and supporting guest credits |
+| 19 Aug | [Last Orders](https://en.wikipedia.org/wiki/Casualty_series_20) | 2 · 65127, 65128 | patient cases, relationship | Fishing location and Brownie credits |
+| 26 Aug | [Get What You Deserve](https://en.wikipedia.org/wiki/Casualty_series_20) | 3 · 65129, 65130, 65131 | storyline, career | Barn filming site and additional credits |
+| 23 Sep | [Different Worlds – Part One](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65132, 65133, 65134 | anniversary, filming locations, production | Exact clinic location and guest credits |
+| 24 Sep | [Different Worlds – Part Two](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65135, 65136, 65137 | patient cases, family | Confirm Cambodian guest cast and rescue sites |
+| 30 Sep | [Waste of Space](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65138, 65139, 65140, 65141 | arrival, patient cases, cast | Verify local filming and supporting case credits |
+| 1 Oct | [Heads Together](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65142, 65143 | career, accidents | Confirm surrogacy family guest credits |
+| 14 Oct | [Sons and Lovers](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65144, 65145 | return, family | Confirm supporting patient and club cast |
+| 21 Oct | [Angels and Demons](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65146, 65147 | patient cases, storyline | Corroborate pastoral care and exorcism case credits |
+| 28 Oct | [What You See Is What You Get](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65148, 65149 | patient cases, relationship | Verify farm and picnic location |
+| 4 Nov | [Born to be Wild](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65150, 65151 | career, storyline | Corroborate ceremony and biker credits |
+| 11 Nov | [To Be a Parent](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65152, 65153 | major incidents, storyline | Check factory and police family credits |
+| 18 Nov | [It's Now or Never](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65154, 65155 | departure, guest characters | Confirm departure location and supporting cast |
+| 25 Nov | [All Through the Night](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65156, 65157 | patient cases, storyline | Verify police cast and fountain site |
+| 2 Dec | [No Place Like...](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65158, 65159 | major incidents, patient cases | Café filming location and guest credits |
+| 9 Dec | [The Edge of Fear](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65160, 65161 | major incidents, accidents | Pantomime venue and quarantined guest credits |
+| 16 Dec | [In Good Faith](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65162, 65163 | patient cases, guest characters | Verify health-centre location and constituent credit |
+| 23 Dec | [Killing Me Softly](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65164, 65165, 65166 | production, special episodes, rescues | Frozen lake filming location and guest cast |
+| 24 Dec | [Silent Night](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65167, 65168, 65169, 65170 | death, patient outcomes, guest cast | Corroborate additional Christmas cast and timings |
+| 30 Dec | [The Sunny Side of the Street – Part One](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65171, 65172 | storyline, major incidents | Confirm prison van and protest guest credits |
+| 31 Dec | [The Sunny Side of the Street – Part Two](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65173, 65174 | career, patient outcomes | Fire scene filming and supporting case credits |
+
+The Continuing Drama nomination at the 2006 BAFTAs and Greg Fallon’s 21 November appearance in Holby City’s The Unforgiven are covered by IDs 65175–65177. The BAFTA win belongs to the 2007 ceremony.
