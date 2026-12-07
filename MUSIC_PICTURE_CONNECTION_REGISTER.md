@@ -69,6 +69,16 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Benson Boone | 848 | musicpic_00119 | pp_29d75c6d581c.jpg | Written audit not certified complete |
 | Berlin | 848 | musicpic_00120 | pp_407bda1c30af.jpg | Written audit not certified complete |
 | Bert Jansch | 848 | musicpic_00121 | pp_4ec390aa406e.jpg | Written audit not certified complete |
+| Beth Ditto | 848 | musicpic_00122 | pp_3b3986f3b00f.jpg | Written audit not certified complete |
+| Better Than Ezra | 848 | musicpic_00123 | pp_bf80503b159c.jpg | Written audit not certified complete |
+| Beyoncé | 848 | musicpic_00124 | pp_1ba838428005.jpg | Written audit not certified complete |
+| Big Country | 848 | musicpic_00125 | pp_27863d58d2f9.jpg | Written audit not certified complete |
+| Billie Joe Armstrong | 848 | musicpic_00126 | pp_45215005a495.jpg | Written audit not certified complete |
+| Billy Cobham | 848 | musicpic_00127 | pp_2ce46cb3cb94.jpg | Written audit not certified complete |
+| Billy Gibbons | 848 | musicpic_00128 | pp_2acd0aa4f031.jpg | Written audit not certified complete |
+| Billy Idol | 848 | musicpic_00129 | pp_de7696af3c3d.jpg | Written audit not certified complete |
+| Birdy | 848 | musicpic_00130 | pp_53ad22d9b868.jpg | Written audit not certified complete |
+| Black Eyed Peas | 848 | musicpic_00131 | pp_def1ec5ae9d5.jpg | Written audit not certified complete |
 
 ## Held candidates
 
@@ -96,3 +106,5 @@ Seven additional questions (Aswad–Badly Drawn Boy): all seven original Commons
 Seven additional questions (Basement Jaxx–Beck): original Commons licence versions checked; literal IDs and filenames checked across 1,058 ZIP pack files and nine changed master packs; heuristic ZIP picture-answer scan found no matches; JPEG markers, dimensions and matching cross-repository blob hashes checked. The Bangles already credited, not reconnected. Beach House stem clarified. Activity assets and credits: `bc32840c4a470e542d34d8893227c009716101d2`. Full semantic audit and live display testing not certified. Render approval pending.
 
 Eight additional questions (Becky Hill–Bert Jansch): Commons licence versions independently checked; no literal ID or filename collisions across 1,058 ZIP pack files and nine changed master packs; heuristic ZIP picture-answer scan found no matches. JPEG markers, dimensions and matching cross-repository blob hashes checked. Staged wording retained. Activity assets and credits: `59e99fea0c42b4b7e92f1a7eac72f4be26256c1a`. Independent caption-detail review, full semantic audit and live display testing not certified. Render approval pending.
+
+Ten additional questions (Beth Ditto–Black Eyed Peas): all ten original Commons licence versions independently verified; literal IDs and filenames checked across 1,058 ZIP pack files and nine changed master packs; heuristic ZIP picture-answer scan found no matches. JPEG markers, dimensions and matching cross-repository blob hashes checked. Staged wording retained. Activity assets and credits: `bdc3ff3b814bf51da791c0c8300d943f5eec5874`. Independent caption-detail review, full semantic audit and live display testing not certified. Render approval pending; expected total after synchronisation 105,000.

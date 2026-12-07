@@ -1550,6 +1550,256 @@ const questions = [
       "file": "pp_4ec390aa406e.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00122",
+    "category": "Music",
+    "topic": "Beth Ditto",
+    "question": "Which American singer is pictured holding a microphone onstage?",
+    "answers": [
+      "Karen O",
+      "Beth Ditto",
+      "Alison Mosshart",
+      "Brittany Howard"
+    ],
+    "correctAnswer": "Beth Ditto",
+    "difficulty": "Medium",
+    "tags": [
+      "Beth Ditto",
+      "Music",
+      "Picture Identification",
+      "Artist: Beth Ditto",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_3b3986f3b00f.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00123",
+    "category": "Music",
+    "topic": "Better Than Ezra",
+    "question": "Which alternative rock band is pictured at the House of Blues in New Orleans in 2022?",
+    "answers": [
+      "Gin Blossoms",
+      "Better Than Ezra",
+      "Toad the Wet Sprocket",
+      "Collective Soul"
+    ],
+    "correctAnswer": "Better Than Ezra",
+    "difficulty": "Medium",
+    "tags": [
+      "Better Than Ezra",
+      "Music",
+      "Picture Identification",
+      "Artist: Better Than Ezra",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_bf80503b159c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00124",
+    "category": "Music",
+    "topic": "Beyoncé",
+    "question": "Which singer is pictured performing on a grand piano in Montréal during her 2013 tour?",
+    "answers": [
+      "Rihanna",
+      "Beyoncé",
+      "Alicia Keys",
+      "Jennifer Lopez"
+    ],
+    "correctAnswer": "Beyoncé",
+    "difficulty": "Medium",
+    "tags": [
+      "Beyoncé",
+      "Music",
+      "Picture Identification",
+      "Artist: Beyoncé",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1ba838428005.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00125",
+    "category": "Music",
+    "topic": "Big Country",
+    "question": "Which Scottish rock band is pictured performing at Finland’s Provinssirock festival in 1986?",
+    "answers": [
+      "The Alarm",
+      "Big Country",
+      "Simple Minds",
+      "Runrig"
+    ],
+    "correctAnswer": "Big Country",
+    "difficulty": "Medium",
+    "tags": [
+      "Big Country",
+      "Music",
+      "Picture Identification",
+      "Artist: Big Country",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_27863d58d2f9.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00126",
+    "category": "Music",
+    "topic": "Billie Joe Armstrong",
+    "question": "Which Green Day singer is pictured in this close-up at the microphone?",
+    "answers": [
+      "Mike Dirnt",
+      "Billie Joe Armstrong",
+      "Tré Cool",
+      "Jason White"
+    ],
+    "correctAnswer": "Billie Joe Armstrong",
+    "difficulty": "Medium",
+    "tags": [
+      "Billie Joe Armstrong",
+      "Music",
+      "Picture Identification",
+      "Artist: Billie Joe Armstrong",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_45215005a495.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00127",
+    "category": "Music",
+    "topic": "Billy Cobham",
+    "question": "Which jazz drummer is pictured performing at WOMAD in Reading in 2005?",
+    "answers": [
+      "Lenny White",
+      "Billy Cobham",
+      "Tony Williams",
+      "Jack DeJohnette"
+    ],
+    "correctAnswer": "Billy Cobham",
+    "difficulty": "Medium",
+    "tags": [
+      "Billy Cobham",
+      "Music",
+      "Picture Identification",
+      "Artist: Billy Cobham",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_2ce46cb3cb94.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00128",
+    "category": "Music",
+    "topic": "Billy Gibbons",
+    "question": "Which ZZ Top guitarist is pictured playing an electric guitar?",
+    "answers": [
+      "Dusty Hill",
+      "Billy Gibbons",
+      "Frank Beard",
+      "Elwood Francis"
+    ],
+    "correctAnswer": "Billy Gibbons",
+    "difficulty": "Medium",
+    "tags": [
+      "Billy Gibbons",
+      "Music",
+      "Picture Identification",
+      "Artist: Billy Gibbons",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_2acd0aa4f031.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00129",
+    "category": "Music",
+    "topic": "Billy Idol",
+    "question": "Which British singer is pictured performing at Seattle’s Climate Pledge Arena in 2025?",
+    "answers": [
+      "Adam Ant",
+      "Billy Idol",
+      "Iggy Pop",
+      "Billy Duffy"
+    ],
+    "correctAnswer": "Billy Idol",
+    "difficulty": "Medium",
+    "tags": [
+      "Billy Idol",
+      "Music",
+      "Picture Identification",
+      "Artist: Billy Idol",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_de7696af3c3d.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00130",
+    "category": "Music",
+    "topic": "Birdy",
+    "question": "Which British singer-songwriter is pictured singing at a keyboard?",
+    "answers": [
+      "Gabrielle Aplin",
+      "Birdy",
+      "Dodie",
+      "Freya Ridings"
+    ],
+    "correctAnswer": "Birdy",
+    "difficulty": "Medium",
+    "tags": [
+      "Birdy",
+      "Music",
+      "Picture Identification",
+      "Artist: Birdy",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_53ad22d9b868.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00131",
+    "category": "Music",
+    "topic": "Black Eyed Peas",
+    "question": "Which American group is pictured onstage in this 2006 concert photograph?",
+    "answers": [
+      "The Fugees",
+      "Black Eyed Peas",
+      "Outkast",
+      "De La Soul"
+    ],
+    "correctAnswer": "Black Eyed Peas",
+    "difficulty": "Medium",
+    "tags": [
+      "Black Eyed Peas",
+      "Music",
+      "Picture Identification",
+      "Artist: Black Eyed Peas",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_def1ec5ae9d5.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 
