@@ -7740,7 +7740,8 @@ const questions = [
       "Pop",
       "Recording credits",
       "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
-      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h"
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h",
+      "Source: https://www.qobuz.com/gb-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
     ],
     "dailyEligible": true
   },
@@ -7764,7 +7765,8 @@ const questions = [
       "Pop",
       "Production",
       "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
-      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h"
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h",
+      "Source: https://www.qobuz.com/gb-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
     ],
     "dailyEligible": true
   },
@@ -7788,7 +7790,8 @@ const questions = [
       "Pop",
       "Recording credits",
       "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
-      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h"
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h",
+      "Source: https://www.qobuz.com/gb-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
     ],
     "dailyEligible": true
   },
@@ -8448,7 +8451,8 @@ const questions = [
       "Pop",
       "Recording credits",
       "Source: https://www.popsike.com/TOM-JONES-ATOMIC-JONES-ORIGINAL-UK-ALBUM-SIGNED-cira-196566/265191853700.html",
-      "Source: https://en.wikipedia.org/wiki/A-tom-ic_Jones"
+      "Source: https://en.wikipedia.org/wiki/A-tom-ic_Jones",
+      "Source: https://djwondersean.com/albums/a-tom-ic-jones-tom-jones/"
     ],
     "dailyEligible": true
   },
@@ -8689,7 +8693,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa"
+      "Source: https://www.qobuz.com/us-en/album/the-best-of-tom-jones-tom-jones/b5yxit3z397qa",
+      "Source: https://musicbrainz.org/release/89536b73-17fa-46b5-83ea-44a30c3efa11"
     ],
     "dailyEligible": true
   },
@@ -8783,7 +8788,8 @@ const questions = [
       "Pop",
       "Album credits",
       "Source: https://www.chartsurfer.de/artist/tom-jones/13-smash-hits-album_ffrcrp.html",
-      "Source: https://musicbase.net/cs/13-smash-hits"
+      "Source: https://musicbase.net/cs/13-smash-hits",
+      "Source: https://www.vinylzone.ru/catalog/old-pop/34479/"
     ],
     "dailyEligible": true
   },
@@ -9298,7 +9304,8 @@ const questions = [
       "Production",
       "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
       "Source: https://www.allmusic.com/album/reload-mw0000067704",
-      "Source: https://www.groovespin.com/album/tom-jones-reload-89665"
+      "Source: https://www.groovespin.com/album/tom-jones-reload-89665",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
     ],
     "dailyEligible": true
   },
@@ -9397,7 +9404,8 @@ const questions = [
       "Production",
       "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
       "Source: https://www.allmusic.com/album/reload-mw0000067704",
-      "Source: https://www.groovespin.com/album/tom-jones-reload-89665"
+      "Source: https://www.groovespin.com/album/tom-jones-reload-89665",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
     ],
     "dailyEligible": true
   },
@@ -9468,7 +9476,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://www.wholelottavinyl.com/record/tom-jones-the-body-and-soul-ca50265e"
     ],
     "dailyEligible": true
   },
@@ -9491,7 +9500,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=228621",
+      "Source: https://www.swedishcharts.com/showitem.asp?cat=a&interpret=Tom+Jones&titel=A-Tom-ic+Jones"
     ],
     "dailyEligible": true
   },
