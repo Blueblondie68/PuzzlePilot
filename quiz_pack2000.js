@@ -7383,6 +7383,305 @@ const questions = [
       "Source: https://www.rte.ie/entertainment/2026/0909/1590914-imbruglia-doesnt-understand-tom-joness-the-voice-exit/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23823",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which Bob Dylan composition was added as a studio recording on the Hourglass Edition of Surrounded by Time?",
+    "answers": [
+      "Ring Them Bells",
+      "Make You Feel My Love",
+      "Not Dark Yet",
+      "Every Grain of Sand"
+    ],
+    "correctAnswer": "Not Dark Yet",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Archive releases",
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23824",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who wrote One Hell of a Life, included on the bonus disc of Surrounded by Time: The Hourglass Edition?",
+    "answers": [
+      "Gillian Welch",
+      "Susan Werner",
+      "Malvina Reynolds",
+      "Katell Keineg"
+    ],
+    "correctAnswer": "Katell Keineg",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23825",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "At which London venue were the four live tracks on the Hourglass Edition of Surrounded by Time recorded?",
+    "answers": [
+      "Shepherd's Bush Empire",
+      "Royal Albert Hall",
+      "London Palladium",
+      "Hammersmith Apollo"
+    ],
+    "correctAnswer": "Shepherd's Bush Empire",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Concert recordings",
+      "Source: https://www.roanrecords.co.uk/product/tom-jones-surrounded-by-time-the-hourglass-edition/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23826",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which music journalist interviewed Tom Jones for the bonus disc of the Hourglass Edition of Surrounded by Time?",
+    "answers": [
+      "David Hepworth",
+      "Pete Paphides",
+      "Mark Radcliffe",
+      "Paul Morley"
+    ],
+    "correctAnswer": "Pete Paphides",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Interviews",
+      "Source: https://www.roanrecords.co.uk/product/tom-jones-surrounded-by-time-the-hourglass-edition/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23827",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who is credited with mixing the four live tracks on the Hourglass Edition of Surrounded by Time?",
+    "answers": [
+      "Bob Clearmountain",
+      "Steve Power",
+      "Matteo Cifelli",
+      "Dominic Monks"
+    ],
+    "correctAnswer": "Matteo Cifelli",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23828",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Who received an additional production credit on all four live tracks on the Hourglass Edition of Surrounded by Time?",
+    "answers": [
+      "Rick Rubin",
+      "Jerry Duplessis",
+      "Peter Sullivan",
+      "Gary Wallis"
+    ],
+    "correctAnswer": "Gary Wallis",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23829",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which singer contributed backing vocals to Tom Jones's One Hell of a Life alongside Delilah and Georgina Johns?",
+    "answers": [
+      "Izzie Yardley",
+      "Imelda May",
+      "Gillian Welch",
+      "Cerys Matthews"
+    ],
+    "correctAnswer": "Izzie Yardley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23830",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which organisation presented Tom Jones with its Howie Richmond Hitmaker Award in 2009?",
+    "answers": [
+      "British Phonographic Industry",
+      "Songwriters Hall of Fame",
+      "Recording Academy",
+      "Rock and Roll Hall of Fame"
+    ],
+    "correctAnswer": "Songwriters Hall of Fame",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.songhall.org/shof-gala/2009-award-and-induction-ceremony"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23831",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "In which city was the 2009 Songwriters Hall of Fame awards dinner honouring Tom Jones held?",
+    "answers": [
+      "Nashville",
+      "Chicago",
+      "New York",
+      "Los Angeles"
+    ],
+    "correctAnswer": "New York",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.songhall.org/news/sir-tom-jones-to-receive-howie-richmond-hitmaker-award"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23832",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which award was presented to Tom Jones at a London charity dinner in 2010?",
+    "answers": [
+      "Mercury Prize",
+      "Polar Music Prize",
+      "Ivor Novello Award for Best Song Musically and Lyrically",
+      "Music Industry Trusts' Award"
+    ],
+    "correctAnswer": "Music Industry Trusts' Award",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Awards",
+      "Source: https://www.tomjones.com/blog/news/stars-salute-tom-jones-in-london"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23833",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "Which singer performed alongside Tom Jones at the 2014 Australian Football League Grand Final?",
+    "answers": [
+      "Ed Sheeran",
+      "Robbie Williams",
+      "Elton John",
+      "Sam Smith"
+    ],
+    "correctAnswer": "Ed Sheeran",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Concerts",
+      "Source: https://www.tomjones.com/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23834",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "In which month of 2026 did Tom Jones publicly confirm his departure as a full-time coach on The Voice UK?",
+    "answers": [
+      "December",
+      "September",
+      "January",
+      "April"
+    ],
+    "correctAnswer": "September",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Television",
+      "Source: https://www.radiotimes.com/tv/entertainment/tom-jones-the-voice-uk-exit-statement-newsupdate/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23835",
+    "category": "Music",
+    "topic": "Tom Jones",
+    "question": "What was the name of Tom Jones's 2026 tour that included a scheduled headline concert in Scarborough?",
+    "answers": [
+      "Reload Live",
+      "Over the Top and Back",
+      "Come Gather Round",
+      "The Hourglass Tour"
+    ],
+    "correctAnswer": "Come Gather Round",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Tom Jones",
+      "Artist: Tom Jones",
+      "Pop",
+      "Tours",
+      "Source: https://www.northyorks.gov.uk/your-north-yorkshire-june-2026/seaside-venue-set-record-breaking-season-28-gigs"
+    ],
+    "dailyEligible": true
   }
 ];
 
