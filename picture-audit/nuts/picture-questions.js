@@ -288,5 +288,53 @@ module.exports = [
       "file": "pp_3a63b4eba29b.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00013",
+    "category": "Food & Drink",
+    "topic": "Pecan",
+    "question": "Which culinary nut is pictured as elongated ridged kernel halves?",
+    "answers": [
+      "Cashew",
+      "Macadamia",
+      "Brazil nut",
+      "Pecan"
+    ],
+    "correctAnswer": "Pecan",
+    "difficulty": "Medium",
+    "tags": [
+      "Pecan",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_006274c0fcdf.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00014",
+    "category": "Food & Drink",
+    "topic": "Pili nut",
+    "question": "Which nut from the Philippines is pictured with elongated, tapered shells?",
+    "answers": [
+      "Walnut",
+      "Chestnut",
+      "Pili nut",
+      "Hazelnut"
+    ],
+    "correctAnswer": "Pili nut",
+    "difficulty": "Hard",
+    "tags": [
+      "Pili nut",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_924031cdfc21.jpg"
+    },
+    "dailyEligible": true
   }
 ];

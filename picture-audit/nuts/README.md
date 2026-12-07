@@ -46,3 +46,14 @@ Pine nuts are shown in context in a pinyon cone. Pecan remains open while the al
 | Subject | Question ID | Attribution |
 | --- | --- | --- |
 | Bunya nuts | nutpic_00012 | [Asset and credits](attribution.md) |
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Pecan | nutpic_00013 | [Asset and credits](attribution.md) |
+| Pili nut | nutpic_00014 | [Asset and credits](attribution.md) |
+| Pecan | nutpic_00013 | [Asset and credits](attribution.md) |
+| Pili nut | nutpic_00014 | [Asset and credits](attribution.md) |
+
+Pecan now has a credited photograph of kernel halves. Water caltrop remains open for a photograph showing the distinctive horns.
