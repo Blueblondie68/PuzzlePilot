@@ -793,5 +793,49 @@ module.exports = [
                 "Music",
                 "Source: https://www.imdb.com/title/tt0377471/soundtrack/"
             ]
+        },
+        {
+            "id": "film_16450",
+            "question": "Which Henry Mancini cue is credited through the Touch of Evil excerpt shown in Get Shorty?",
+            "answers": [
+                "Tana’s Theme",
+                "Baby Elephant Walk",
+                "The Pink Panther Theme",
+                "Moon River"
+            ],
+            "correctAnswer": "Tana’s Theme",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Get Shorty",
+            "category": "Film",
+            "tags": [
+                "Get Shorty franchise",
+                "Film: Get Shorty",
+                "1995",
+                "Music",
+                "Source: https://www.imdb.com/title/tt0113161/soundtrack/"
+            ]
+        },
+        {
+            "id": "film_16451",
+            "question": "Which Black Eyed Peas song is playing at the club where Chili and Edie dance in Be Cool?",
+            "answers": [
+                "Sexy",
+                "Hey Mama",
+                "Let’s Get It Started",
+                "Shut Up"
+            ],
+            "correctAnswer": "Sexy",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Be Cool",
+            "category": "Film",
+            "tags": [
+                "Get Shorty franchise",
+                "Film: Be Cool",
+                "2005",
+                "Music",
+                "Source: https://www.newyorker.com/magazine/2005/03/07/devilment"
+            ]
         }
 ];

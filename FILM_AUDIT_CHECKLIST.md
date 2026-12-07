@@ -395,6 +395,8 @@ Expansion added 8 questions, IDs `film_15680`–`film_15687`, for 30 total. Expa
 
 Return to the remaining Garfield and Get Shorty cue and production leads before sign-off.
 
+**Follow-up.** Added two questions, `film_16450`–`film_16451`, for 38 total. The Get Shorty music credits tie Mancini’s cue to the Touch of Evil excerpt. Contemporary criticism confirms the Black Eyed Peas performance at Chili and Edie’s club in Be Cool. The soundtrack listings and venue sources establish the principal sourced placements and locations. Remaining uncorroborated scene-specific cue and site assignments are still open. **Sign-off pending.**
+
 ### Pack 937 — G.I. Joe
 
 30 new questions, IDs `film_15374`–`film_15403`. The 1987 animated film, three live-action features, both Reel FX films, the Ninja Battles short and the compiled Resolute film. The Transformers crossover tease remains with its host film.
@@ -647,4 +649,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 955 and 989. The earlier research passes remain open wherever noted. Continue the residual Garfield cue and end-credit verification, then reconcile Pack 935’s remaining scene-level music and location records. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 937’s Ninja Battles screen credits and live-action awards and location mapping. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
