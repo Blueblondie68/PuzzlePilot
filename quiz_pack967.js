@@ -925,5 +925,49 @@ module.exports = [
                 "Awards",
                 "Source: https://www.imdb.com/title/tt0892769/awards"
             ]
+        },
+        {
+            "id": "film_16468",
+            "question": "Which craft earned Fabio Lignini an Annie Award for How to Train Your Dragon 2?",
+            "answers": [
+                "Editing",
+                "Storyboarding",
+                "Character animation",
+                "Production design"
+            ],
+            "correctAnswer": "Character animation",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "How to Train Your Dragon 2",
+            "category": "Film",
+            "tags": [
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon 2",
+                "2014",
+                "Animation awards",
+                "Source: https://www.awn.com/news/how-train-your-dragon-2-tops-42nd-annual-annie-awards"
+            ]
+        },
+        {
+            "id": "film_16469",
+            "question": "Which release in the How to Train Your Dragon franchise won the International Film Music Critics Association’s animated feature score award for 2019?",
+            "answers": [
+                "How to Train Your Dragon 2",
+                "How to Train Your Dragon",
+                "The Homecoming special",
+                "The Hidden World"
+            ],
+            "correctAnswer": "The Hidden World",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "How to Train Your Dragon: The Hidden World",
+            "category": "Film",
+            "tags": [
+                "How to Train Your Dragon franchise",
+                "Film: How to Train Your Dragon: The Hidden World",
+                "2019",
+                "Music awards",
+                "Source: https://filmmusiccritics.org/2020/02/ifmca-award-winners-2019/"
+            ]
         }
 ];

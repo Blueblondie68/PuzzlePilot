@@ -569,7 +569,9 @@ Packs 933–965 (odd) retain individually documented research gaps.
 
 Expansion added 13 questions, IDs `film_15960`–`film_15972`, for 38 total. Added the first two Rescue Riders specials and the ambient Snoggletog Log, plus supporting characters, music, locations and Golden Globe recognition across the features. Remaining research includes Huttsgalor Holiday, specialist animation nominations and additional individual short credits.
 
-**Final coverage review in progress.** Added four questions, `film_16404`–`film_16407`, for 42 total. Netflix confirms the stand-alone Huttsgalor Holiday special and its Odinyule plot. TIFF verifies the directors of Book of Dragons and Gift of the Night Fury. Added the original feature’s character animation Annie win. Later specialist award records and the remaining short credits remain open. Episodic productions stay outside scope. **Sign-off pending.**
+**Earlier review.** Added four questions, `film_16404`–`film_16407`, for 42 total. Netflix confirms the stand-alone Huttsgalor Holiday special and its Odinyule plot. TIFF verifies the directors of Book of Dragons and Gift of the Night Fury. Added the original feature’s character animation Annie win. Later specialist award records and the remaining short credits remain open. Episodic productions stay outside scope.
+
+**Signed off.** 44 questions. Added film_16468–film_16469 from the Annie results and the IFMCA’s own award record, extending craft coverage to both animated feature sequels. Earlier Netflix and TIFF sources establish the holiday special and two standalone short directing credits. The public synopsis and archive records did not establish a full crew breakdown for every short. Episodic productions remain outside scope.
 
 ### Pack 969 — Hulk
 
@@ -677,4 +679,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965 and 989. The earlier research passes remain open wherever noted. Resume at Pack 967 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967 and 989. The earlier research passes remain open wherever noted. Resume at Pack 969 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
