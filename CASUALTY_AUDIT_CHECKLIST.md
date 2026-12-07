@@ -45,4 +45,14 @@ The latest transmission located on 7 December 2026 was [40th Anniversary, Part 2
 | 2013 | 1192 | 100 | `tv_65839`–`tv_65938` | Reviewed 46 BBC One episodes and three webisodes. Coverage includes the student nurses, Yvonne’s death and Jordan’s departure, Ash’s return, the prison riot, Rita’s debut, Iain’s backstory, and Sam and Tom’s wedding. Further leads are in the [episode checklist](CASUALTY_EPISODE_COVERAGE.md#2013--pack-1192). |
 | 2014 | 1194 | 121 | `tv_65939`–`tv_66059` | Reviewed 44 BBC One episodes, both Radio Holby webisodes and the BAFTA nomination. Coverage includes Ethan and Cal, Connie’s transfer, crossovers, Jeff’s death and the Christmas service. Remaining clinical outcomes, cast, filming and corroboration are recorded in the [episode checklist](CASUALTY_EPISODE_COVERAGE.md#2014--pack-1194). |
 
-Resume with Next Year’s Words on 3 January 2015 in Pack 1196. The next candidate ID is `tv_66060`. After the remaining broadcast years, return to 1986–2002 for episode-level expansion without changing valid questions, IDs or pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
+Resume with Next Year’s Words on 3 January 2015 in Pack 1196. The next candidate ID is `tv_66060`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
+
+## Second-pass coverage review
+
+All staged years are queued, including years that previously received an expansion. Start with 1986, Pack 1138, then work through the existing annual allocations. Review minor and recurring characters, patient names and outcomes, guest cast, production, filming, crossovers and specials against detailed recaps and credits. Record unresolved evidence and episode-level gaps. Set no target count.
+
+| Broadcast years | Packs | Review status |
+| --- | --- | --- |
+| 1986–2002 | 1138–1170 | Pending for every annual pack |
+| 2003–2013 | 1172–1192 | Pending for every annual pack |
+| 2014 | 1194 | Initial expansion staged; further outcomes, filming and documented gaps pending |
