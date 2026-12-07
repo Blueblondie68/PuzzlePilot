@@ -65,3 +65,13 @@ Dalmatian and Border Collie were excluded because Pack 441 already tests both br
 | Shetland pony | animalpic_00023 | [Asset and credits](domestic/attribution.md) |
 
 The checked stag beetle, meerkat and gharial photographs remain open pending a usable download and verified attribution.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Meerkat | animalpic_00024 | [Asset and credits](mammals/attribution.md) |
+| European stag beetle | animalpic_00025 | [Asset and credits](insects/attribution.md) |
+| Gharial | animalpic_00026 | [Asset and credits](reptiles/attribution.md) |
+
+The meerkat, European stag beetle and gharial leads are now represented by playable photographs.

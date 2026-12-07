@@ -144,5 +144,29 @@ module.exports = [
       "file": "pp_ed730b083568.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00024",
+    "category": "Science & Nature",
+    "topic": "Meerkat",
+    "question": "Which member of the mongoose family is pictured standing upright with dark patches around its eyes?",
+    "answers": [
+      "Meerkat",
+      "Banded mongoose",
+      "Yellow mongoose",
+      "Dwarf mongoose"
+    ],
+    "correctAnswer": "Meerkat",
+    "difficulty": "Easy",
+    "tags": [
+      "Meerkat",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6c7dc2202dd5.jpg"
+    },
+    "dailyEligible": true
   }
 ];

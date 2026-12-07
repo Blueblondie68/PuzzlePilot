@@ -72,5 +72,29 @@ module.exports = [
       "file": "pp_fe94e911e9cf.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00026",
+    "category": "Science & Nature",
+    "topic": "Gharial",
+    "question": "Which crocodilian is pictured with a very narrow snout and a bulbous tip?",
+    "answers": [
+      "Gharial",
+      "Spectacled caiman",
+      "Nile crocodile",
+      "American alligator"
+    ],
+    "correctAnswer": "Gharial",
+    "difficulty": "Hard",
+    "tags": [
+      "Gharial",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8cf421e7b93d.jpg"
+    },
+    "dailyEligible": true
   }
 ];

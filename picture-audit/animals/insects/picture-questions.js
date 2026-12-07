@@ -72,5 +72,29 @@ module.exports = [
       "file": "pp_e2229d4e86df.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00025",
+    "category": "Science & Nature",
+    "topic": "European stag beetle",
+    "question": "Which beetle is pictured with large antler-like jaws?",
+    "answers": [
+      "Cockchafer",
+      "European stag beetle",
+      "Great diving beetle",
+      "Rose chafer"
+    ],
+    "correctAnswer": "European stag beetle",
+    "difficulty": "Medium",
+    "tags": [
+      "European stag beetle",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_9ee7c51aef89.jpg"
+    },
+    "dailyEligible": true
   }
 ];
