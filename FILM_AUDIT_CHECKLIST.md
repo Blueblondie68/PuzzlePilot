@@ -491,7 +491,9 @@ Expansion added 17 questions, IDs `film_15629`–`film_15645`, for 49 total. Exp
 
 Expansion added 8 questions, IDs `film_16010`–`film_16017`, for 29 total. Expanded all three films with supporting performers, animal subplots, and music. The original’s animal training records and the sequel’s award and location records remain follow-up research.
 
-**Final coverage review in progress.** Added two questions, `film_16384`–`film_16385`, for 31 total. Disney’s production record identifies Vancouver as an additional location for the sequel. American Humane confirms monitoring for the 1993 film. Original animal-training records, detailed sequel locations and award records remain open. **Sign-off pending.**
+**Earlier review.** Added two questions, `film_16384`–`film_16385`, for 31 total. Disney’s production record identifies Vancouver as an additional location for the sequel. American Humane confirms monitoring for the 1993 film. Original animal-training records, detailed sequel locations and award records remain open.
+
+**Signed off.** 34 questions. Added film_16463–film_16465 from AFI’s contemporary production account, San Francisco’s location records and American Humane’s report on the sequel. These cover the original director’s handling of animal cues, a verified San Francisco site and the Canadian animal monitoring. The reviewed award records did not independently establish a sequel award result, so none was added.
 
 Packs 933–953 (odd) retain individually documented research gaps.
 
@@ -665,4 +667,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 953 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 957 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.

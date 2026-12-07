@@ -683,5 +683,71 @@ module.exports = [
                 "Production",
                 "Source: https://www.americanhumane.org/production/homeward-bound-the-incredible-journey/"
             ]
+        },
+        {
+            "id": "film_16463",
+            "question": "How did director Fletcher Markle avoid accidentally giving the trained animals commands while discussing scenes for The Incredible Journey?",
+            "answers": [
+                "He gave all directions in French",
+                "He spelt out words the animals might recognise",
+                "He used a whistle for every instruction",
+                "He discussed every scene away from the set"
+            ],
+            "correctAnswer": "He spelt out words the animals might recognise",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "The Incredible Journey",
+            "category": "Film",
+            "tags": [
+                "Homeward Bound franchise",
+                "Film: The Incredible Journey",
+                "1963",
+                "Animal production",
+                "Source: https://catalog.afi.com/Film/22410-THE-INCREDIBLE-JOURNEY?cxt=filmography"
+            ]
+        },
+        {
+            "id": "film_16464",
+            "question": "Which Fisherman’s Wharf attraction appears in San Francisco’s filming-location records for Homeward Bound II?",
+            "answers": [
+                "The Hyde Street Pier",
+                "Ghirardelli Square",
+                "Pier 39",
+                "The Maritime Museum"
+            ],
+            "correctAnswer": "Pier 39",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Homeward Bound II: Lost in San Francisco",
+            "category": "Film",
+            "tags": [
+                "Homeward Bound franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Filming locations",
+                "Source: https://data.sf.gov/api/views/w32p-4svs/rows.pdf?accessType=DOWNLOAD"
+            ]
+        },
+        {
+            "id": "film_16465",
+            "question": "Which organisation monitored the animal action during the Canadian shoot for Homeward Bound II?",
+            "answers": [
+                "American Humane",
+                "British Columbia SPCA",
+                "Toronto Humane Society",
+                "Royal Society for the Prevention of Cruelty to Animals"
+            ],
+            "correctAnswer": "British Columbia SPCA",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Homeward Bound II: Lost in San Francisco",
+            "category": "Film",
+            "tags": [
+                "Homeward Bound franchise",
+                "Film: Homeward Bound II: Lost in San Francisco",
+                "1996",
+                "Animal production",
+                "Source: https://www.americanhumane.org/production/homeward-bound-ii-lost-in-san-francisco/"
+            ]
         }
 ];
