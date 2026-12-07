@@ -8589,7 +8589,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
-      "Source: https://www.davidbowie.com/about/"
+      "Source: https://www.davidbowie.com/about/",
+      "Source: https://www.davidbowie.com/2002/2002/05/15/david-on-the-ledge"
     ],
     "dailyEligible": true
   },
@@ -8612,7 +8613,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
-      "Source: https://theshoprecords.com/en/release/david-bowie-heathen"
+      "Source: https://www.davidbowie.com/2002/2002/05/15/david-on-the-ledge"
     ],
     "dailyEligible": true
   },
@@ -8635,7 +8636,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Festivals",
-      "Source: https://www.davidbowie.com/about/"
+      "Source: https://www.davidbowie.com/about/",
+      "Source: https://www.southbankcentre.co.uk/magazine/david-bowies-meltdown-revisited/"
     ],
     "dailyEligible": true
   },
@@ -8773,7 +8775,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
-      "Source: https://www.davidbowie.com/reality"
+      "Source: https://www.davidbowie.com/reality",
+      "Source: https://www.davidbowie.com/2003/2003/07/08/bowies-new-album-is-now-a-reality"
     ],
     "dailyEligible": true
   },
@@ -8957,7 +8960,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://www.davidbowie.com/2005/2005/09/16/bowie-joins-arcade-fire-in-central-park"
+      "Source: https://www.davidbowie.com/2005/2005/09/16/bowie-joins-arcade-fire-in-central-park",
+      "Source: https://www.davidbowie.com/2005/2005/09/07/bowie-steals-the-show-at-fashion-rocks"
     ],
     "dailyEligible": true
   },
@@ -8965,7 +8969,7 @@ const questions = [
     "id": "music_23347",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which pianist accompanied Bowie on Life on Mars? at the 2005 Fashion Rocks concert?",
+    "question": "Which pianist accompanied Bowie on the song Life on Mars? during the 2005 Fashion Rocks concert?",
     "answers": [
       "Rick Wakeman",
       "Mike Garson",
@@ -9187,7 +9191,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
-      "Source: https://www.davidbowie.com/about"
+      "Source: https://www.davidbowie.com/about",
+      "Source: https://www.davidbowie.com/2013/2013/11/05/new-tracks-on-tnd-extra-digital-only-ep"
     ],
     "dailyEligible": true
   },
@@ -9233,7 +9238,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.davidbowie.com/about"
+      "Source: https://www.davidbowie.com/about",
+      "Source: https://www.theguardian.com/music/2013/sep/11/david-bowie-mercury-prize-2013-shortlist"
     ],
     "dailyEligible": true
   },
