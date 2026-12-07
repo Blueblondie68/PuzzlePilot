@@ -124,3 +124,9 @@ The Basset hound lead still needs a verified reuse grant. The frilled lizard pho
 | Frilled lizard | animalpic_00054 | [Asset and credits](reptiles/attribution.md) |
 
 The Basset hound now has a verified worldwide public-domain grant. The live frilled lizard is identifiable by its folded collar. Hold the natterjack profile until a clear dorsal stripe is visible. The giant salamander still needs a live photograph.
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Japanese giant salamander | animalpic_00055 | [Asset and credits](./amphibians/attribution.md) |
+
+A live Japanese giant salamander photographed at Suma Aquarium replaces the preserved-specimen lead. An existing Basset hound question was found during the cross-bank check, so the newly cleared photograph was held.

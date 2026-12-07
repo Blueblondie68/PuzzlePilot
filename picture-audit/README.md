@@ -79,3 +79,18 @@ Start the next pass with confirmed domestic breed photographs and live reptile a
 - 2 more questions for seeds. [Questions and source checklist](seeds/README.md)
 
 - 2 more questions for nuts. [Questions and source checklist](nuts/README.md)
+
+## Latest resume point
+
+This pass added 38 picture questions, bringing the six staged collections to 195.
+
+| Collection | Added | Staged total |
+| --- | ---: | ---: |
+| Birds | 12 | 57 |
+| Animals | 14 | 55 |
+| Fruit | 4 | 26 |
+| Vegetables | 4 | 34 |
+| Seeds | 2 | 9 |
+| Nuts | 2 | 14 |
+
+Resume with visually distinct domestic breeds, a dorsal view of the natterjack toad and a red-crowned crane with verified attribution. Seek close produce photographs for breadfruit, tamarind, jicama and samphire. Keep sesame and water caltrop open until the distinguishing features are visible.

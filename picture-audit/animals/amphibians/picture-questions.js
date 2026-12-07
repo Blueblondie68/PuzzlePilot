@@ -192,5 +192,29 @@ module.exports = [
       "file": "pp_af6c75890926.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00055",
+    "category": "Science & Nature",
+    "topic": "Japanese giant salamander",
+    "question": "Which amphibian is pictured at Suma Aquarium with a broad, flattened head and mottled skin?",
+    "answers": [
+      "Great crested newt",
+      "Japanese giant salamander",
+      "Axolotl",
+      "Fire salamander"
+    ],
+    "correctAnswer": "Japanese giant salamander",
+    "difficulty": "Hard",
+    "tags": [
+      "Japanese giant salamander",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_721b85607cc0.jpg"
+    },
+    "dailyEligible": true
   }
 ];
