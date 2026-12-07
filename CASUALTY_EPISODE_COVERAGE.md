@@ -767,3 +767,55 @@ The [RTS win](https://rts.org.uk/award/rts-programme-awards-2015) and [BAFTA nom
 | 31 Dec | [New Me, New Year, New You](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66315, 66316 | patient cases, career | Verify hypothermia outcome and remaining guest credits |
 
 The [BAFTA Cymru nomination](https://www.bafta.org/awards/cymru/?award-year=2016) is covered by ID 66320. Further awards work includes confirming the Screen Nation result and checking programme and craft archives. Most regular episodes still need detailed independent recap or original credits coverage.
+
+## 2017 · Pack 1200
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 7 Jan | [What Lurks in the Heart](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66321, 66322 | career, storyline | Verify Dylan and Seb’s named cases |
+| 14 Jan | [Back to School](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66323, 66324 | major incidents, guest cases | Verify nightclub filming, both patient outcomes and cast |
+| 21 Jan | [Little Sister](https://en.wikipedia.org/wiki/Casualty_series_31) [Source 2](https://www.holby.tv/goodbye-gemma/) | 3 · 66325, 66326, 66327 | arrival, guest cases, cast | Confirm Belle’s guest credit and safeguarding outcome |
+| 28 Jan | [Crazy Little Thing Called Love](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66328, 66329 | guest characters, accidents | Verify Martin’s treatment and family credits |
+| 4 Feb | [The Stag, the Dog and the Sheep](https://en.wikipedia.org/wiki/Casualty_series_31) | 3 · 66330, 66331, 66332 | wedding, guest cases, storyline | Identify the cannon patient and verify wedding production |
+| 11 Feb | [You Are Your Only Limit](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66333, 66334 | patient outcomes, storyline | Verify hearing credits and Grace’s clinical outcome |
+| 18 Feb | [Binge Britain](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66335, 66336 | family, guest cases | Confirm Kim’s prognosis and rehab subplot |
+| 25 Feb | [Slipping Under](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66337, 66338 | career, storyline | Verify correctional setting, overdose outcome and guest credits |
+| 4 Mar | [It Starts with the Shoes](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66339, 66340 | family, patient cases | Verify mother and daughter’s names and outcome |
+| 11 Mar | [The Good Samaritan](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66341, 66342 | guest cases, storyline | Verify Arnie’s treatment and Sally’s guest credit |
+| 18 Mar | [Mobile](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66343, 66344 | setting, storyline | Identify additional clinical cases and confirm graveyard location |
+| 25 Mar | [Five Days](https://en.wikipedia.org/wiki/Casualty_series_31) | 3 · 66345, 66346, 66347 | family, special episodes, patient cases | Verify neonatal outcome and video diary production credits |
+| 1 Apr | [Sleeping with the Enemy](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66348 | career | Confirm staff interviews and named patient cases |
+| 8 Apr | [Child of Mine](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66349 | accidents | Locate the barn shoot and check Keira’s outcome |
+| 15 Apr | [When the Whistle Blows](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66350 | career | Verify the patient stories affected by the strike |
+| 22 Apr | [Reap the Whirlwind – Part One](https://en.wikipedia.org/wiki/Casualty_series_31) [Source 2](https://en.wikipedia.org/wiki/List_of_Casualty_characters) | 3 · 66351, 66352, 66353 | family, guest cast | Confirm Roy’s treatment and the pub incident location |
+| 29 Apr | [Reap the Whirlwind – Part Two](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66354 | storyline | Verify Lily’s diagnosis and police cast |
+| 6 May | [Break Point](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66355 | guest characters | Verify the lifeguard’s outcome and family names |
+| 20 May | [End of the Road](https://en.wikipedia.org/wiki/Casualty_series_31) | 2 · 66356, 66357 | family, guest characters | Verify Hugo’s family outcome and Paterson case |
+| 3 Jun | [Roadman](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66358 | family | Verify school filming and pupil credits |
+| 10 Jun | [Swift Vengeance Waits](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66359 | storyline | Identify rally injuries and verify guest credits |
+| 17 Jun | [Do Not Stand at My Grave and Weep](https://en.wikipedia.org/wiki/Casualty_series_31) [Source 2](https://downloads.bbc.co.uk/writersroom/scripts/casualty-s31-ep38-do-not-stand-at-my-grave-and-weep.pdf) | 5 · 66360, 66361, 66362, 66363, 66364 | patient cases, special episodes, guest characters, guest cases | Compare Sean and Sky’s script material with broadcast dialogue and end credits |
+| 24 Jun | [It Had to Be You](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66365 | patient cases | Identify the teenager and treatment outcome |
+| 1 Jul | [War of the Roses](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66366 | career | Verify the minor injuries and paramedic incident |
+| 8 Jul | [Man Up](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66367 | relationships | Verify the bride’s diagnosis and wedding credits |
+| 15 Jul | [Somewhere Between Silences − Part One](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66368 | accidents | Verify the family caught up in the shop raid |
+| 22 Jul | [Somewhere Between Silences − Part Two](https://en.wikipedia.org/wiki/Casualty_series_31) | 1 · 66369 | family | Verify Scott’s treatment sequence and further guest roles |
+| 29 Jul | [One](https://en.wikipedia.org/wiki/Casualty_series_31) [Source 2](https://en.wikipedia.org/wiki/One_(Casualty)) [Source 3](https://rts.org.uk/article/breaking-records-casulty-director-jon-sen) | 11 · 66370, 66371, 66372, 66373, 66374, 66375, 66376, 66377, 66378, 66379, 66380 | rescues, guest characters, production, guest cast, patient outcomes | Verify other casualty outcomes, production and related anniversary material |
+| 19 Aug | [Series 32, Episode 1](https://thetvdb.com/series/casualty/seasons/official/32) [Source 2](https://www.digitalspy.com/soaps/casualty/a835640/casualty-return-two-parter-france-episode-spoilers/) | 3 · 66381, 66382, 66383 | setting, guest characters, family | Corroborate filming location and Sanosi’s and Mariam’s guest credits |
+| 26 Aug | [Series 32, Episode 2](https://thetvdb.com/series/casualty/seasons/official/32) | 2 · 66384, 66385 | storyline, setting | Verify Mariam’s clinical outcome and the home attack |
+| 2 Sep | [Series 32, Episode 3](https://thetvdb.com/series/casualty/seasons/official/32) | 2 · 66386, 66387 | relationships, guest characters | Verify inquest result and boat stunt site |
+| 16 Sep | [Series 32, Episode 4](https://thetvdb.com/series/casualty/seasons/official/32) | 3 · 66388, 66389, 66390 | family, career, guest cases | Verify Kamal’s treatment and driving lesson case |
+| 23 Sep | [Series 32, Episode 5](https://thetvdb.com/series/casualty/seasons/official/32) | 2 · 66391, 66392 | return, guest characters | Verify crash patient outcome and Iona and Margie’s casting |
+| 30 Sep | [Series 32, Episode 6](https://thetvdb.com/series/casualty/seasons/official/32) | 1 · 66393 | career | Verify Connie’s scan results and other cases |
+| 7 Oct | [Series 32, Episode 7](https://thetvdb.com/series/casualty/seasons/official/32) | 1 · 66394 | storyline | Verify Sanosi’s case and other supporting roles |
+| 14 Oct | [Series 32, Episode 8](https://thetvdb.com/series/casualty/seasons/official/32) | 2 · 66395, 66396 | accidents, storyline | Verify Connie’s procedure and the driving instructor’s credit |
+| 21 Oct | [Series 32, Episode 9](https://thetvdb.com/series/casualty/seasons/official/32) | 1 · 66397 | guest characters | Verify Tara’s case and identify other guests |
+| 28 Oct | [Series 32, Episode 10](https://thetvdb.com/series/casualty/seasons/official/32) | 1 · 66398 | relationships | Verify Marty’s case and foster-care patient’s outcome |
+| 4 Nov | [Series 32, Episode 11](https://thetvdb.com/series/casualty/seasons/official/32) [Source 2](https://en.wikipedia.org/wiki/Neet_Mohan) | 3 · 66399, 66400, 66401 | arrival, departure, cast | Verify Rash’s first cases, mother’s credit and Lily’s departure |
+| 11 Nov | [Series 32, Episode 12](https://thetvdb.com/series/casualty/seasons/official/32) | 2 · 66402, 66403 | storyline, family | Verify the vigilante case and Rash’s supporting characters |
+| 18 Nov | [Series 32, Episode 13](https://thetvdb.com/series/casualty/seasons/official/32) [Source 2](https://bbcinsight.pages.dev/programmes/articles/c14h0SFNKpxbv49PX6RS6w/sharon-gless-joins-casualty) | 3 · 66404, 66405, 66406 | return, guest characters, guest cast | Verify Glen’s full clinical history and christening credits |
+| 25 Nov | [Series 32, Episode 14](https://thetvdb.com/series/casualty/seasons/official/32) | 2 · 66407, 66408 | career, guest cases | Identify the priest and verify treatment and chemotherapy details |
+| 2 Dec | [Series 32, Episode 15](https://thetvdb.com/series/casualty/seasons/official/32) | 1 · 66409 | arrival | Verify Ethan’s exam outcome and Polly’s credit |
+| 9 Dec | [Series 32, Episode 16](https://thetvdb.com/series/casualty/seasons/official/32) | 1 · 66410 | guest cases | Verify Rash’s former girlfriend and her treatment, and Elle’s storyline |
+| 23 Dec | [Series 32, Episode 17](https://thetvdb.com/series/casualty/seasons/official/32) | 3 · 66411, 66412, 66413 | family, guest cast, crossover | Verify Sally’s supporting guest roles and Christmas treatment outcomes |
+
+ID 66414 covers the [BAFTA nomination](https://www.bafta.org/awards/television/?award-year=2017). Most regular episodes still need deeper independent recap and cast checks. Other programme, cast and craft awards and related-programme appearances remain open.
