@@ -487,6 +487,10 @@ Expansion added 9 questions, IDs `film_16001`–`film_16009`, for 32 total. Adde
 
 Expansion added 6 questions, IDs `film_16018`–`film_16023`, for 23 total. Expanded the mystery’s supporting cast, the production location and the sequel’s voice cast and score. Further animation production and nomination records remain open.
 
+**Final coverage review in progress.** Added three questions, `film_16389`–`film_16391`, for 26 total. AFI confirms the first film’s production company. Animation World Network’s interview with the sequel’s production team verifies the studio and animation supervisor. The Alliance of Women Film Journalists’ own roster confirms the sequel’s EDA special-mention nomination. Animation-specific nomination records for the two features remain open. **Sign-off pending.**
+
+Resume with Pack 959’s soundtrack placements and filming locations. Packs 933–957 (odd) retain individually documented research gaps. The other 45 requested packs have had the baseline comparison only.
+
 ### Pack 959 — Horrible Bosses
 
 16 new questions, IDs `film_15782`–`film_15797`. Both released films, including the fake kidnapping, the bosses and criminal adviser, supporting cast, directors and music.

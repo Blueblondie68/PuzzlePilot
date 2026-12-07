@@ -507,5 +507,71 @@ module.exports = [
             "Music",
             "Source: https://en.wikipedia.org/wiki/Hoodwinked_Too!_Hood_vs._Evil"
         ]
-    }
+    },
+        {
+            "id": "film_16389",
+            "question": "Which production company is credited by the AFI catalogue for the original Hoodwinked!?",
+            "answers": [
+                "DNA Productions",
+                "Blue Sky Studios",
+                "Kanbar Entertainment",
+                "Aardman Animations"
+            ],
+            "correctAnswer": "Kanbar Entertainment",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hoodwinked!",
+            "category": "Film",
+            "tags": [
+                "Hoodwinked franchise",
+                "Film: Hoodwinked!",
+                "2005",
+                "Production",
+                "Source: https://catalog.afi.com/Film/63456-HOODWINKED"
+            ]
+        },
+        {
+            "id": "film_16390",
+            "question": "Which studio, formerly known as Starz Animation Toronto, animated Hoodwinked Too! Hood vs. Evil?",
+            "answers": [
+                "Arc Productions",
+                "Bardel Entertainment",
+                "Mainframe Entertainment",
+                "Cinesite"
+            ],
+            "correctAnswer": "Arc Productions",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hoodwinked Too! Hood vs. Evil",
+            "category": "Film",
+            "tags": [
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Production",
+                "Source: https://www.awn.com/animationworld/more-animated-hoodwinked-too"
+            ]
+        },
+        {
+            "id": "film_16391",
+            "question": "Who supervised the animation on Hoodwinked Too! Hood vs. Evil at Arc Productions?",
+            "answers": [
+                "Preston Stutzman",
+                "Paul Kohout",
+                "David K. Lovegren",
+                "Matthew Teevan"
+            ],
+            "correctAnswer": "Paul Kohout",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hoodwinked Too! Hood vs. Evil",
+            "category": "Film",
+            "tags": [
+                "Hoodwinked franchise",
+                "Film: Hoodwinked Too! Hood vs. Evil",
+                "2011",
+                "Production",
+                "Source: https://www.awn.com/animationworld/more-animated-hoodwinked-too"
+            ]
+        }
 ];
