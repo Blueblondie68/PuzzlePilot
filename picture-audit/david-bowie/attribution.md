@@ -1,0 +1,3 @@
+# Photo credits
+
+- `pp_203ded2e4493.jpg` (`musicpic_00258`): [David-Bowie Chicago 2002-08-08 photoby Adam-Bielawski-cropped.jpg](https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg) by Adam Bielawski, 8 August 2002. Source is a cropped version of the original photograph with subsequent levels adjustments, as documented in the Commons file history. Quiz copy: re-encoded JPEG, 342 × 400 pixels; unchanged dimensions from the Commons cropped source. Licensed under [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/); the quiz image is also distributed under CC BY-SA 3.0. Provide this credit, source and licence to users alongside the image or in accessible credits. No endorsement implied.
