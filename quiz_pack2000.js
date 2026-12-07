@@ -4558,7 +4558,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://musicbrainz.org/release/abf970c4-df85-447d-acdf-f973f3e4cf6b"
     ],
     "dailyEligible": true
   },
@@ -4719,7 +4720,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4742,7 +4744,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4765,7 +4768,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4788,7 +4792,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4811,7 +4816,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4834,7 +4840,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4857,7 +4864,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4880,7 +4888,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4903,7 +4912,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4926,7 +4936,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4934,7 +4945,7 @@ const questions = [
     "id": "music_23711",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Who co-produced Sexbomb as well as receiving a writing credit alongside Errol Rennalls on Reload?",
+    "question": "Who produced Sexbomb and received a writing credit alongside Errol Rennalls on Reload?",
     "answers": [
       "Tore Johansson",
       "Stephen Hague",
@@ -4949,7 +4960,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372",
+      "Source: https://musicbrainz.org/release/88bcd3f7-952d-4298-9f55-4514dfbb4d62"
     ],
     "dailyEligible": true
   },
@@ -4972,7 +4985,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -4995,7 +5009,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.qobuz.com/be-nl/album/reload-tom-jones/0004400677372"
     ],
     "dailyEligible": true
   },
@@ -5018,7 +5033,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album artwork",
-      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html"
+      "Source: https://www.chartsurfer.de/artist/tom-jones/reload-album_frrprp.html",
+      "Source: https://www.allmusic.com/album/reload-special-edition-mw0000067704"
     ],
     "dailyEligible": true
   },
@@ -5064,7 +5080,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Film",
-      "Source: https://www.tomjones.com/bio"
+      "Source: https://www.tomjones.com/bio",
+      "Source: https://www.rottentomatoes.com/m/mars_attacks/cast-and-crew"
     ],
     "dailyEligible": true
   },
@@ -5087,7 +5104,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Film music",
-      "Source: https://www.tomjones.com/blog/reviews/pechanga-concert-review"
+      "Source: https://www.tomjones.com/blog/reviews/pechanga-concert-review",
+      "Source: https://www.allmusic.com/album/r307874",
+      "Source: https://www.comedy.co.uk/film/the_full_monty/trivia/"
     ],
     "dailyEligible": true
   },
