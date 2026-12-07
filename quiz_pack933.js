@@ -1211,5 +1211,93 @@ module.exports = [
                 "Production",
                 "Source: https://www.tvguide.com/movies/garfields-pet-force/cast/2000198967/"
             ]
+        },
+        {
+            "id": "film_16443",
+            "question": "Which singer performs both ‘This Is the Night’ and ‘Scaredy Cat’ in Garfield’s Halloween Adventure?",
+            "answers": [
+                "Lorenzo Music",
+                "Desirée Goyette",
+                "Thom Huge",
+                "Lou Rawls"
+            ],
+            "correctAnswer": "Lou Rawls",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Garfield’s Halloween Adventure",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Garfield’s Halloween Adventure",
+                "1985",
+                "Music",
+                "Source: https://www.youtube.com/watch?v=X3FJePrGZb8"
+            ]
+        },
+        {
+            "id": "film_16444",
+            "question": "Which song is credited to Lou Rawls and Thom Huge as performers in Garfield in the Rough?",
+            "answers": [
+                "Get Me Some ’R and ’R",
+                "When I’m Out in the Rough",
+                "Camping Is My Life",
+                "So Long, Old Friend"
+            ],
+            "correctAnswer": "When I’m Out in the Rough",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Garfield in the Rough",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Garfield in the Rough",
+                "1984",
+                "Music",
+                "Source: https://www.imdb.com/title/tt0166205/soundtrack/"
+            ]
+        },
+        {
+            "id": "film_16445",
+            "question": "Who is credited as the editor of Garfield’s Fun Fest?",
+            "answers": [
+                "Dan Chuba",
+                "Rob Neal",
+                "Michael Kelly",
+                "Aaron Seelman"
+            ],
+            "correctAnswer": "Aaron Seelman",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Garfield’s Fun Fest",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Garfield’s Fun Fest",
+                "2008",
+                "Production",
+                "Source: https://watch.plex.tv/en-GB/movie/garfields-fun-fest/credits"
+            ]
+        },
+        {
+            "id": "film_16446",
+            "question": "Who composed the original score for Garfield’s Pet Force?",
+            "answers": [
+                "Kenneth Burgomaster",
+                "Ed Bogas",
+                "Christophe Beck",
+                "Mark Mothersbaugh"
+            ],
+            "correctAnswer": "Kenneth Burgomaster",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Garfield’s Pet Force",
+            "category": "Film",
+            "tags": [
+                "Garfield franchise",
+                "Film: Garfield’s Pet Force",
+                "2009",
+                "Music",
+                "Source: https://watch.plex.tv/en-GB/movie/garfields-pet-force-2009/credits"
+            ]
         }
 ];

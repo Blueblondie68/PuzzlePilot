@@ -383,6 +383,8 @@ Expansion added 16 questions, IDs `film_15613`–`film_15628`, for 50 total. Exp
 
 Pack 933 adds five questions, `film_16345`–`film_16349`, for 55 total. The Epic album catalogue corroborates its release label and the recording of ‘Move Me’. Production credit checks cover Digiart on Gets Real, Jim Davis’s dual credit on Fun Fest and Wonjae Lee on Pet Force, with the Korean Film Council record used to distinguish the later local release from the 2009 title. The commercial soundtrack and the television broadcast cues are distinct records. The remaining early-special cue mapping and a fuller check of the original end credits for the CGI trilogy are open. **Sign-off pending.**
 
+**Follow-up.** Added four questions, `film_16443`–`film_16446`, for 59 total. The official Garfield channel corroborates the two Halloween recordings. The camping special’s soundtrack listing distinguishes the Rawls and Huge duet. Crew records supply the Fun Fest editing credit and Pet Force score. This extends the broadcast music record beyond the commercial album. The remaining cues that lack reliable placement or end-credit confirmation are still open. **Sign-off pending.**
+
 ### Pack 935 — Get Shorty / Be Cool
 
 22 new questions, IDs `film_15352`–`film_15373`. Both Elmore Leonard adaptations, covering the debt and airport schemes, the music industry sequel, performers and cameos, production, and the acting Golden Globe. The later television adaptation is separate.
@@ -643,4 +645,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875 and 989. The earlier research passes remain open wherever noted. Resume with Pack 933’s early-special cue mapping and original CGI end credits, then return to the other recorded priority gaps. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875 and 989. The earlier research passes remain open wherever noted. Continue the residual Garfield cue and end-credit verification, then reconcile Pack 935’s remaining scene-level music and location records. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
