@@ -1035,5 +1035,27 @@ module.exports = [
                 "Filming locations",
                 "Source: https://www.thebottleyard.com/portfolio-items/hellboy/"
             ]
+        },
+        {
+            "id": "film_16462",
+            "question": "Which country hosted principal photography for Hellboy: The Crooked Man?",
+            "answers": [
+                "Romania",
+                "Slovakia",
+                "Bulgaria",
+                "Poland"
+            ],
+            "correctAnswer": "Bulgaria",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hellboy: The Crooked Man",
+            "category": "Film",
+            "tags": [
+                "Hellboy franchise",
+                "Film: Hellboy: The Crooked Man",
+                "2024",
+                "Filming locations",
+                "Source: https://www.cinemaexpress.com/english/news/2023/May/16/hellboy-the-crooked-man-wraps-filming-43517.html"
+            ]
         }
 ];

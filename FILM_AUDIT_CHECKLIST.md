@@ -459,7 +459,9 @@ Packs 933–945 (odd) retain individually documented open research.
 
 Expansion added 16 questions, IDs `film_15664`–`film_15679`, for 44 total. Expanded all six features and Iron Shoes with supporting cast, the animated score and director credits, and the Prague and Budapest productions. Outstanding research includes speciality award nominations and the later reboot’s location breakdown.
 
-**Final coverage review in progress.** Added three questions, `film_16375`–`film_16377`, for 47 total. The Academy’s official record confirms the two credited artists on the 2008 sequel’s make-up nomination. The Bottle Yard’s production record confirms Wells Cathedral and the Bristol night shoot for the 2019 reboot. The Crooked Man production listing describes planned locations. Actual scene locations and the remaining specialist awards still need corroboration. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16375`–`film_16377`, for 47 total. The Academy’s official record confirms the two credited artists on the 2008 sequel’s make-up nomination. The Bottle Yard’s production record confirms Wells Cathedral and the Bristol night shoot for the 2019 reboot. The Crooked Man production listing describes planned locations. Actual scene locations and the remaining specialist awards still need corroboration.
+
+**Signed off.** 48 questions. Added film_16462 using the contemporary wrap report, which confirms Bulgaria as the principal-photography country. The Czech and UK locations and Academy make-up nomination remain covered. The reviewed release and trade records did not confirm a scene-by-scene Bulgarian location list, so specific sites were omitted. The unfinished animated sequel remains outside scope.
 
 ### Pack 949 — Highlander
 
@@ -659,4 +661,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 947 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 949 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
