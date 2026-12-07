@@ -5129,7 +5129,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.tomjones.com/blog/discography/mr-jones"
+      "Source: https://www.tomjones.com/blog/discography/mr-jones",
+      "Source: https://www.qobuz.com/ie-en/album/mr-jones-tom-jones/0503319721072"
     ],
     "dailyEligible": true
   },
@@ -5175,7 +5176,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://www.tomjones.com/blog/discography/mr-jones"
+      "Source: https://www.tomjones.com/blog/discography/mr-jones",
+      "Source: https://www.qobuz.com/ie-en/album/mr-jones-tom-jones/0503319721072"
     ],
     "dailyEligible": true
   },
@@ -5183,7 +5185,7 @@ const questions = [
     "id": "music_23721",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "What was the UK Albums Chart peak of Mr Jones in 2002?",
+    "question": "What was the peak of Mr Jones on the main Official UK Albums Chart in 2002?",
     "answers": [
       "Number 44",
       "Number 36",
@@ -5221,7 +5223,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366"
+      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366",
+      "Source: https://www.qobuz.com/ie-en/album/mr-jones-tom-jones/0503319721072"
     ],
     "dailyEligible": true
   },
@@ -5244,7 +5247,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366"
+      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366",
+      "Source: https://www.qobuz.com/ie-en/album/mr-jones-tom-jones/0503319721072"
     ],
     "dailyEligible": true
   },
@@ -5267,7 +5271,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366"
+      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366",
+      "Source: https://www.bibleinmylanguage.com/tom-jones-mr-jones-v2-audio-cd-2002-vvr1021078/"
     ],
     "dailyEligible": true
   },
@@ -5290,7 +5295,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366"
+      "Source: https://aukro.cz/cd-tom-jones-mr-jones-7136288366",
+      "Source: https://www.bibleinmylanguage.com/tom-jones-mr-jones-v2-audio-cd-2002-vvr1021078/"
     ],
     "dailyEligible": true
   },
@@ -5336,7 +5342,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Awards",
-      "Source: https://www.guinnessworldrecords.com/world-records/oldest-winner-of-a-brit-award"
+      "Source: https://www.guinnessworldrecords.com/world-records/oldest-winner-of-a-brit-award",
+      "Source: https://www.brits.co.uk/history/the-brits-2003/"
     ],
     "dailyEligible": true
   },
@@ -5382,7 +5389,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland"
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland",
+      "Source: https://dutchcharts.nl/showitem.asp?cat=a&interpret=Tom+Jones+%26+Jools+Holland&titel=Tom+Jones+%26+Jools+Holland"
     ],
     "dailyEligible": true
   },
@@ -5405,7 +5413,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland"
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland",
+      "Source: https://dutchcharts.nl/showitem.asp?cat=a&interpret=Tom+Jones+%26+Jools+Holland&titel=Tom+Jones+%26+Jools+Holland"
     ],
     "dailyEligible": true
   },
@@ -5428,7 +5437,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland"
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland",
+      "Source: https://dutchcharts.nl/showitem.asp?cat=a&interpret=Tom+Jones+%26+Jools+Holland&titel=Tom+Jones+%26+Jools+Holland"
     ],
     "dailyEligible": true
   },
@@ -5451,7 +5461,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland"
+      "Source: https://www.tomjones.com/blog/discography/tom-jones-jools-holland",
+      "Source: https://dutchcharts.nl/showitem.asp?cat=a&interpret=Tom+Jones+%26+Jools+Holland&titel=Tom+Jones+%26+Jools+Holland"
     ],
     "dailyEligible": true
   },
@@ -5497,7 +5508,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/John_Farnham_%26_Tom_Jones_%E2%80%93_Together_in_Concert"
+      "Source: https://en.wikipedia.org/wiki/John_Farnham_%26_Tom_Jones_%E2%80%93_Together_in_Concert",
+      "Source: https://www.allmusic.com/album/together-in-concert-john-farnham-tom-jones-mw0000340663"
     ],
     "dailyEligible": true
   },
@@ -5520,7 +5532,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Live recordings",
-      "Source: https://en.wikipedia.org/wiki/John_Farnham_%26_Tom_Jones_%E2%80%93_Together_in_Concert"
+      "Source: https://en.wikipedia.org/wiki/John_Farnham_%26_Tom_Jones_%E2%80%93_Together_in_Concert",
+      "Source: https://australian-charts.com/album/john-farnham-tom-jones/together-in-concert-50241"
     ],
     "dailyEligible": true
   },
@@ -5543,7 +5556,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Australian charts",
-      "Source: https://en.wikipedia.org/wiki/John_Farnham_%26_Tom_Jones_%E2%80%93_Together_in_Concert"
+      "Source: https://en.wikipedia.org/wiki/John_Farnham_%26_Tom_Jones_%E2%80%93_Together_in_Concert",
+      "Source: https://australian-charts.com/album/john-farnham-tom-jones/together-in-concert-50241"
     ],
     "dailyEligible": true
   },
@@ -5566,7 +5580,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Honours",
-      "Source: https://www.tomjones.com/bio"
+      "Source: https://www.tomjones.com/bio",
+      "Source: https://historyofwales.cymru/en/people/tom-jones"
     ],
     "dailyEligible": true
   },
@@ -5589,7 +5604,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Honours",
-      "Source: https://www.tomjones.com/blog/news/arise-sir-tom-jones"
+      "Source: https://www.tomjones.com/blog/news/arise-sir-tom-jones",
+      "Source: https://historyofwales.cymru/en/people/tom-jones"
     ],
     "dailyEligible": true
   },
@@ -5612,7 +5628,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Honours",
-      "Source: https://historyofwales.cymru/en/people/tom-jones"
+      "Source: https://historyofwales.cymru/en/people/tom-jones",
+      "Source: https://www.tomjones.com/blog/tomography/1999-royal-recognition"
     ],
     "dailyEligible": true
   },
