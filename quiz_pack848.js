@@ -250,6 +250,206 @@ const questions = [
       "file": "pp_8e064578f4c9.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00066",
+    "category": "Music",
+    "topic": "Alex Turner",
+    "question": "Which singer and guitarist is pictured performing at the Music Hall of Williamsburg in 2011?",
+    "answers": [
+      "Miles Kane",
+      "Alex Turner",
+      "Alex Kapranos",
+      "Matt Bellamy"
+    ],
+    "correctAnswer": "Alex Turner",
+    "difficulty": "Medium",
+    "tags": [
+      "Alex Turner",
+      "Music",
+      "Picture Identification",
+      "Artist: Alex Turner",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6b926c9d1b3c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00067",
+    "category": "Music",
+    "topic": "Alex Van Halen",
+    "question": "Which drummer is pictured performing live in 2012?",
+    "answers": [
+      "Tommy Lee",
+      "Alex Van Halen",
+      "Eric Singer",
+      "Matt Sorum"
+    ],
+    "correctAnswer": "Alex Van Halen",
+    "difficulty": "Medium",
+    "tags": [
+      "Alex Van Halen",
+      "Music",
+      "Picture Identification",
+      "Artist: Alex Van Halen",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_02d2b4959dae.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00068",
+    "category": "Music",
+    "topic": "Alexander O'Neal",
+    "question": "Which American soul singer is pictured performing in Bristol in 2014?",
+    "answers": [
+      "Freddie Jackson",
+      "Alexander O'Neal",
+      "Peabo Bryson",
+      "James Ingram"
+    ],
+    "correctAnswer": "Alexander O'Neal",
+    "difficulty": "Medium",
+    "tags": [
+      "Alexander O'Neal",
+      "Music",
+      "Picture Identification",
+      "Artist: Alexander O'Neal",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_2778fe6ed130.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00069",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which British singer is pictured performing on her All Night Long Tour?",
+    "answers": [
+      "Leona Lewis",
+      "Alexandra Burke",
+      "Rita Ora",
+      "Rebecca Ferguson"
+    ],
+    "correctAnswer": "Alexandra Burke",
+    "difficulty": "Medium",
+    "tags": [
+      "Alexandra Burke",
+      "Music",
+      "Picture Identification",
+      "Artist: Alexandra Burke",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8f71fa12aa46.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00070",
+    "category": "Music",
+    "topic": "Alice Cooper",
+    "question": "Which rock singer is pictured performing in West Palm Beach in 2023?",
+    "answers": [
+      "Rob Zombie",
+      "Alice Cooper",
+      "Ozzy Osbourne",
+      "Gene Simmons"
+    ],
+    "correctAnswer": "Alice Cooper",
+    "difficulty": "Medium",
+    "tags": [
+      "Alice Cooper",
+      "Music",
+      "Picture Identification",
+      "Artist: Alice Cooper",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_f6edb4d2fabe.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00071",
+    "category": "Music",
+    "topic": "Alice in Chains",
+    "question": "Which Seattle rock band is pictured performing in this concert photograph?",
+    "answers": [
+      "Soundgarden",
+      "Alice in Chains",
+      "Pearl Jam",
+      "Mudhoney"
+    ],
+    "correctAnswer": "Alice in Chains",
+    "difficulty": "Medium",
+    "tags": [
+      "Alice in Chains",
+      "Music",
+      "Picture Identification",
+      "Artist: Alice in Chains",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8f3271841bd0.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00072",
+    "category": "Music",
+    "topic": "Alicia Keys",
+    "question": "Which American R&B singer is pictured performing in Frankfurt?",
+    "answers": [
+      "Ashanti",
+      "Alicia Keys",
+      "Brandy",
+      "Mýa"
+    ],
+    "correctAnswer": "Alicia Keys",
+    "difficulty": "Medium",
+    "tags": [
+      "Alicia Keys",
+      "Music",
+      "Picture Identification",
+      "Artist: Alicia Keys",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_4d06e551d3a1.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00073",
+    "category": "Music",
+    "topic": "Alison Mosshart",
+    "question": "Which singer is pictured performing with Dean Fertita at Glastonbury in 2009?",
+    "answers": [
+      "Karen O",
+      "Alison Mosshart",
+      "PJ Harvey",
+      "Brody Dalle"
+    ],
+    "correctAnswer": "Alison Mosshart",
+    "difficulty": "Medium",
+    "tags": [
+      "Alison Mosshart",
+      "Music",
+      "Picture Identification",
+      "Artist: Alison Mosshart",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_55bde9be4fc3.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 
