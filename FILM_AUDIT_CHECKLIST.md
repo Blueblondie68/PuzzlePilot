@@ -447,7 +447,9 @@ Expansion added 18 questions, IDs `film_15646`–`film_15663`, for 55 total. Exp
 
 Expansion added 7 questions, IDs `film_15714`–`film_15720`, for 28 total. Added voices, the colony leadership, the sequel’s musical performance and BAFTA recognition. Outstanding research includes the original film’s studio workflow and the credits of its unfinished home-video material.
 
-**Final coverage review in progress.** Added four questions, `film_16371`–`film_16374`, for 32 total. Animal Logic’s production credits and the SIGGRAPH catalogue document studio responsibilities, the animation director and the digital crowd toolset. Contemporary DVD coverage verifies George Miller’s introduction to the unfinished whale sequence. It is a home-video extra. Individual voice credits for that unfinished sequence still need a reliable screen-credit source. **Sign-off pending.**
+**Earlier review.** Added four questions, `film_16371`–`film_16374`, for 32 total. Animal Logic’s production credits and the SIGGRAPH catalogue document studio responsibilities, the animation director and the digital crowd toolset. Contemporary DVD coverage verifies George Miller’s introduction to the unfinished whale sequence. It is a home-video extra. Individual voice credits for that unfinished sequence still need a reliable screen-credit source.
+
+**Signed off.** 32 questions. The feature credits, SIGGRAPH workflow account and contemporary Sound & Vision disc review support the studio and home-video coverage. Publicly available disc reviews establish the deleted sequence and its release context. A reliable voice roll for the unfinished material was unavailable, so individual performers in that scene were left out.
 
 Packs 933–945 (odd) retain individually documented open research.
 
@@ -657,4 +659,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 945 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 947 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
