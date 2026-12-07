@@ -7643,7 +7643,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Archive releases",
-      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
+      "Source: https://www.udiscovermusic.com/news/tom-jones-sings-bob-dylan-not-dark-yet/"
     ],
     "dailyEligible": true
   },
@@ -7666,7 +7667,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h"
     ],
     "dailyEligible": true
   },
@@ -7689,7 +7691,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Concert recordings",
-      "Source: https://www.roanrecords.co.uk/product/tom-jones-surrounded-by-time-the-hourglass-edition/"
+      "Source: https://www.roanrecords.co.uk/product/tom-jones-surrounded-by-time-the-hourglass-edition/",
+      "Source: https://www.roughtrade.com/en-gb/product/tom-jones/surrounded-by-time-the-hourglass-edition"
     ],
     "dailyEligible": true
   },
@@ -7712,7 +7715,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Interviews",
-      "Source: https://www.roanrecords.co.uk/product/tom-jones-surrounded-by-time-the-hourglass-edition/"
+      "Source: https://www.roanrecords.co.uk/product/tom-jones-surrounded-by-time-the-hourglass-edition/",
+      "Source: https://www.roughtrade.com/en-gb/product/tom-jones/surrounded-by-time-the-hourglass-edition"
     ],
     "dailyEligible": true
   },
@@ -7735,7 +7739,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h"
     ],
     "dailyEligible": true
   },
@@ -7758,7 +7763,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h"
     ],
     "dailyEligible": true
   },
@@ -7766,7 +7772,7 @@ const questions = [
     "id": "music_23829",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which singer contributed backing vocals to Tom Jones's One Hell of a Life alongside Delilah and Georgina Johns?",
+    "question": "Which singer contributed backing vocals to Tom Jones's One Hell of a Life alongside Delilah Johns and Georgina Johns?",
     "answers": [
       "Izzie Yardley",
       "Imelda May",
@@ -7781,7 +7787,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+      "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
+      "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h"
     ],
     "dailyEligible": true
   },
@@ -7804,7 +7811,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Awards",
-      "Source: https://www.songhall.org/shof-gala/2009-award-and-induction-ceremony"
+      "Source: https://www.songhall.org/shof-gala/2009-award-and-induction-ceremony",
+      "Source: https://www.songhall.org/news/sir-tom-jones-to-receive-howie-richmond-hitmaker-award"
     ],
     "dailyEligible": true
   },
@@ -7827,7 +7835,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Awards",
-      "Source: https://www.songhall.org/news/sir-tom-jones-to-receive-howie-richmond-hitmaker-award"
+      "Source: https://www.songhall.org/news/sir-tom-jones-to-receive-howie-richmond-hitmaker-award",
+      "Source: https://www.songhall.org/shof-gala/2009-award-and-induction-ceremony"
     ],
     "dailyEligible": true
   },
@@ -7850,7 +7859,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Awards",
-      "Source: https://www.tomjones.com/blog/news/stars-salute-tom-jones-in-london"
+      "Source: https://www.tomjones.com/blog/news/stars-salute-tom-jones-in-london",
+      "Source: https://www.mitsaward.co.uk/about"
     ],
     "dailyEligible": true
   },
@@ -7873,7 +7883,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Concerts",
-      "Source: https://www.tomjones.com/biography"
+      "Source: https://www.tomjones.com/biography",
+      "Source: https://www.afl.com.au/news/444891/2014-toyota-afl-grand-final-full-running-sheet"
     ],
     "dailyEligible": true
   },
@@ -7896,7 +7907,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.radiotimes.com/tv/entertainment/tom-jones-the-voice-uk-exit-statement-newsupdate/"
+      "Source: https://www.radiotimes.com/tv/entertainment/tom-jones-the-voice-uk-exit-statement-newsupdate/",
+      "Source: https://www.the-independent.com/arts-entertainment/tv/news/itv-voice-tom-jones-cheryl-stacey-solomon-b3048708.html"
     ],
     "dailyEligible": true
   },
@@ -7919,7 +7931,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Tours",
-      "Source: https://www.northyorks.gov.uk/your-north-yorkshire-june-2026/seaside-venue-set-record-breaking-season-28-gigs"
+      "Source: https://www.northyorks.gov.uk/your-north-yorkshire-june-2026/seaside-venue-set-record-breaking-season-28-gigs",
+      "Source: https://www.hellorayo.co.uk/greatest-hits/york-north-yorkshire/news/tom-jones-returns-scarborough-open-air-theatre"
     ],
     "dailyEligible": true
   },
@@ -7942,7 +7955,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.tomjones.com/blog/discography/the-definitive-tom-jones-1962-2002"
+      "Source: https://www.tomjones.com/blog/discography/the-definitive-tom-jones-1962-2002",
+      "Source: https://www.officialcharts.com/songs/tom-jones-young-new-mexican-puppeteer/",
+      "Source: https://www.swedishcharts.com/showitem.asp?cat=s&interpret=Tom+Jones&titel=The+Young+New+Mexican+Puppeteer"
     ],
     "dailyEligible": true
   },
@@ -7965,7 +7980,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://shop.decca.com/products/along-came-jones-cd"
+      "Source: https://shop.decca.com/products/along-came-jones-cd",
+      "Source: https://www.universalmusic.it/popular-music/album/along-came-jones_36751915700/"
     ],
     "dailyEligible": true
   },
@@ -7988,7 +8004,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://shop.decca.com/products/along-came-jones-cd"
+      "Source: https://shop.decca.com/products/along-came-jones-cd",
+      "Source: https://www.universalmusic.it/popular-music/album/along-came-jones_36751915700/"
     ],
     "dailyEligible": true
   },
@@ -8011,7 +8028,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://musicbrainz.org/release/82b31ad8-d3df-406b-a9d6-fc09495f282b"
     ],
     "dailyEligible": true
   },
@@ -8019,7 +8037,7 @@ const questions = [
     "id": "music_23840",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Complete the title of a track on Green, Green Grass of Home: I Wish I Could Say ___ to You.",
+    "question": "Complete the title of a track on Green, Green Grass of Home: (I Wish I Could) Say ___ to You.",
     "answers": [
       "Goodbye",
       "Hello",
@@ -8034,7 +8052,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://musicbrainz.org/release/82b31ad8-d3df-406b-a9d6-fc09495f282b"
     ],
     "dailyEligible": true
   },
@@ -8057,7 +8076,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.tomjones.com/blog/discography/the-definitive-tom-jones-1962-2002"
+      "Source: https://www.tomjones.com/blog/discography/the-definitive-tom-jones-1962-2002",
+      "Source: https://www.officialcharts.com/songs/tom-jones-a-minute-of-your-time/"
     ],
     "dailyEligible": true
   },
@@ -8080,7 +8100,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://shop.decca.com/products/along-came-jones-cd"
+      "Source: https://shop.decca.com/products/along-came-jones-cd",
+      "Source: https://www.universalmusic.it/popular-music/album/along-came-jones_36751915700/"
     ],
     "dailyEligible": true
   },
