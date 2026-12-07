@@ -601,9 +601,11 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 
 Expansion added 7 questions, IDs `film_16311`–`film_16317`, for 26 total. Added supporting parts and music across the released features. Remaining work includes the 2006 film’s fuller secondary narrative, the 2025 film’s specialist award records and separately assessing television coverage.
 
-**Final coverage review in progress.** Added two questions, `film_16414`–`film_16415`, for 28 total. The retrospective confirms the Colorado town and the ski-lift scene in the 2006 film. The 2025 film’s specialist award records and fuller secondary casting remain open. The episodic adaptation stays outside the feature audit. **Sign-off pending.**
+**Earlier review.** Added two questions, `film_16414`–`film_16415`, for 28 total. The retrospective confirms the Colorado town and the ski-lift scene in the 2006 film. The 2025 film’s specialist award records and fuller secondary casting remain open. The episodic adaptation stays outside the feature audit.
 
 Pack 975 remains in the later final sign-off pass.
+
+**Signed off.** 29 questions. Added film_16472 from Sony’s UK screen credits. The 2006 film’s setting and ski-lift sequence were already corroborated. The four features have plot and cast coverage. Searches of the available specialist award and trade records did not establish a further 2025 feature award suitable for a question. The television adaptation remains separate.
 
 ### Pack 975 — The Incredibles
 
@@ -683,4 +685,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971 and 989. The earlier research passes remain open wherever noted. Resume at Pack 973 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973 and 989. The earlier research passes remain open wherever noted. Resume at Pack 977 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.

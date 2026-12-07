@@ -617,5 +617,27 @@ module.exports = [
                 "Storyline",
                 "Source: https://www.yahoo.com/entertainment/article/i-know-what-you-did-last-summer-movies-recap-082100839.html"
             ]
+        },
+        {
+            "id": "film_16472",
+            "question": "Who shares the screenplay credit with Jennifer Kaytin Robinson on the 2025 I Know What You Did Last Summer?",
+            "answers": [
+                "Kevin Williamson",
+                "Leah McKendrick",
+                "Neal H. Moritz",
+                "Sam Lansky"
+            ],
+            "correctAnswer": "Sam Lansky",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "I Know What You Did Last Summer",
+            "category": "Film",
+            "tags": [
+                "I Know What You Did Last Summer franchise",
+                "Film: I Know What You Did Last Summer",
+                "2025",
+                "Screenwriting",
+                "Source: https://www.sonypictures.co.uk/movies/i-know-what-you-did-last-summer"
+            ]
         }
 ];
