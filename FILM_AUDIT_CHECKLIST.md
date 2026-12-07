@@ -523,6 +523,10 @@ Expansion added 6 questions, IDs `film_16037`–`film_16042`, for 21 total. Expa
 
 Expansion added 14 questions, IDs `film_15973`–`film_15986`, for 36 total. Expanded all four features and three shorts with supporting characters, the transformation effects and related production credits. The original feature’s Golden Globe nomination was added. Specialist animation awards and individual home-video production features remain follow-up research.
 
+**Final coverage review in progress.** Added three questions, `film_16401`–`film_16403`, for 39 total. Sony’s contemporaneous announcement verifies both feature craft nominations and the Goodnight, Mr. Foot nomination. Sony’s home-video announcement confirms the short was also included with the feature on disc. Additional sequel awards and individual home-video production features remain open. **Sign-off pending.**
+
+Resume with Pack 967’s Huttsgalor Holiday, individual short credits and specialist animation nominations. Packs 933–965 (odd) retain individually documented research gaps. The other 41 requested packs have had the baseline comparison only.
+
 ### Pack 967 — How to Train Your Dragon
 
 25 new questions, IDs `film_15853`–`film_15877`. The animated trilogy and 2025 live-action remake, with four narrative shorts and the Homecoming special. The ambient Snoggletog Log and Rescue Riders spin-off specials remain follow-up research. Episodic series remain separate.

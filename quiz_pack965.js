@@ -793,5 +793,71 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Monster_Pets"
         ]
-    }
+    },
+        {
+            "id": "film_16401",
+            "question": "Who received an Annie nomination for production design on the original Hotel Transylvania?",
+            "answers": [
+                "Genndy Tartakovsky",
+                "Carlos Grangel",
+                "Carter Goodrich",
+                "Marcelo Vignali"
+            ],
+            "correctAnswer": "Marcelo Vignali",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hotel Transylvania",
+            "category": "Film",
+            "tags": [
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Awards",
+                "Source: https://sony.mediaroom.com/2012-12-04-Sony-Pictures-Animation-Sony-Pictures-Imageworks-Score-Studio-Record-16-Annie-Award-Nominations-On-Anniversary-Year"
+            ]
+        },
+        {
+            "id": "film_16402",
+            "question": "Who received the editorial Annie nomination for Hotel Transylvania?",
+            "answers": [
+                "Anne Lockhart",
+                "Sarah Smith",
+                "Catherine Apple",
+                "Kristen Anderson-Lopez"
+            ],
+            "correctAnswer": "Catherine Apple",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hotel Transylvania",
+            "category": "Film",
+            "tags": [
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania",
+                "2012",
+                "Awards",
+                "Source: https://sony.mediaroom.com/2012-12-04-Sony-Pictures-Animation-Sony-Pictures-Imageworks-Score-Studio-Record-16-Annie-Award-Nominations-On-Anniversary-Year"
+            ]
+        },
+        {
+            "id": "film_16403",
+            "question": "Which category nominated Goodnight, Mr. Foot at the 40th Annie Awards?",
+            "answers": [
+                "Best Animated Short Subject",
+                "Character Animation in a Feature Production",
+                "Music in a Feature Production",
+                "Best Animated Feature"
+            ],
+            "correctAnswer": "Best Animated Short Subject",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Goodnight, Mr. Foot",
+            "category": "Film",
+            "tags": [
+                "Hotel Transylvania franchise",
+                "Film: Goodnight, Mr. Foot",
+                "2012",
+                "Awards",
+                "Source: https://sony.mediaroom.com/2012-12-04-Sony-Pictures-Animation-Sony-Pictures-Imageworks-Score-Studio-Record-16-Annie-Award-Nominations-On-Anniversary-Year"
+            ]
+        }
 ];
