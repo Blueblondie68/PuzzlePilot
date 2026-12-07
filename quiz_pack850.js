@@ -11151,7 +11151,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Honours",
-      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+      "Source: https://www.grammy.com/artists/david-bowie/4819/",
+      "Source: https://www.grammy.com/awards/hall-of-fame-award/"
     ],
     "dailyEligible": true
   },
@@ -11205,7 +11206,7 @@ const questions = [
     "id": "music_23443",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which New Zealand singer performed Life on Mars? during the 2016 BRIT Awards tribute to Bowie?",
+    "question": "Which New Zealand singer performed the song Life on Mars? during the 2016 BRIT Awards tribute to Bowie?",
     "answers": [
       "Kimbra",
       "Lorde",
@@ -11220,7 +11221,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "BRIT Awards",
-      "Source: https://www.brits.co.uk/news/2016/british-male-solo-artist-nominees-announced/"
+      "Source: https://www.davidbowie.com/2016/2016/02/25/standing-ovation-for-brits-bowie-tribute",
+      "Source: https://www.itv.com/news/2016-02-25/stars-pay-tribute-to-david-bowie-at-brit-awards"
     ],
     "dailyEligible": true
   },
@@ -11611,7 +11613,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.davidbowie.com/2003/2003/03/18/changes-afoot-on-the-bbc-tonight"
+      "Source: https://www.davidbowie.com/2015/2015/01/07/changes-45-released-43-years-ago-today",
+      "Source: https://www.45cat.com/record/rca2160"
     ],
     "dailyEligible": true
   },
@@ -11818,7 +11821,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cultural impact",
-      "Source: https://www.davidbowie.com/blog/2019/5/8/space-oddity-50th-anniversary-2-x-7-vinyl-box-with-tv-remixes"
+      "Source: https://www.davidbowie.com/blog/2019/5/8/space-oddity-50th-anniversary-2-x-7-vinyl-box-with-tv-remixes",
+      "Source: https://www.asc-csa.gc.ca/eng/blog/2016/08/29/12-wonderful-chris-hadfield-moments-in-space.asp"
     ],
     "dailyEligible": true
   },
@@ -12309,7 +12313,7 @@ const questions = [
     "id": "music_23491",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which 1979 recording was released as a previously unreleased bonus track on the 1992 CD reissue of Scary Monsters?",
+    "question": "Which song was rerecorded in 1979 and first officially released in that version as a bonus track on the 1992 Scary Monsters CD reissue?",
     "answers": [
       "Crystal Japan",
       "Alabama Song",
@@ -12324,7 +12328,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Archival releases",
-      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
+      "Source: https://musicbrainz.org/release/968b7e86-4645-3417-b6c0-59d8c2b9862f"
     ],
     "dailyEligible": true
   },
@@ -12378,7 +12383,7 @@ const questions = [
     "id": "music_23494",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which Iggy Pop song was co-written with Bowie for the former's solo career and is titled Play It ___?",
+    "question": "Complete the title of the song Bowie co-wrote with Iggy Pop for the 1980 album Soldier: Play It ___.",
     "answers": [
       "Cool",
       "Safe",
@@ -12393,7 +12398,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://www.davidbowie.com/2014/2014/11/18/more-nhc-releases-out-today-including-1cd-version"
+      "Source: https://www.allmusic.com/album/soldier-mw0000067115",
+      "Source: https://musicbrainz.org/release/aa29d9e5-15b3-40d0-9644-b7da3310d21e"
     ],
     "dailyEligible": true
   },
