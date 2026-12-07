@@ -705,5 +705,71 @@ module.exports = [
             "Storyline",
             "Source: https://www.primevideo.com/detail/0SECUE0M0XPUAT47K4JWQT6573?tr=gb"
         ]
-    }
+    },
+        {
+            "id": "film_16427",
+            "question": "Who shared the Sound Effects Editing Oscar for The Hunt for Red October with George Watters II?",
+            "answers": [
+                "Cecelia Hall",
+                "Kay Rose",
+                "Gloria S. Borders",
+                "Stephen Hunter Flick"
+            ],
+            "correctAnswer": "Cecelia Hall",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "The Hunt for Red October",
+            "category": "Film",
+            "tags": [
+                "Jack Ryan franchise",
+                "Film: The Hunt for Red October",
+                "1990",
+                "Awards",
+                "Source: https://www.oscars.org/oscars/ceremonies/1991/R"
+            ]
+        },
+        {
+            "id": "film_16428",
+            "question": "Who shared the Sound Effects Editing Oscar nomination for Clear and Present Danger with Bruce Stambler?",
+            "answers": [
+                "George Watters II",
+                "John Leveque",
+                "Randy Thom",
+                "Stephen Hunter Flick"
+            ],
+            "correctAnswer": "John Leveque",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Clear and Present Danger",
+            "category": "Film",
+            "tags": [
+                "Jack Ryan franchise",
+                "Film: Clear and Present Danger",
+                "1994",
+                "Awards",
+                "Source: https://www.oscars.org/oscars/ceremonies/1995/P--T"
+            ]
+        },
+        {
+            "id": "film_16429",
+            "question": "Which English city’s business district stood in for Moscow in Jack Ryan: Shadow Recruit?",
+            "answers": [
+                "Leeds",
+                "Manchester",
+                "Liverpool",
+                "Birmingham"
+            ],
+            "correctAnswer": "Liverpool",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Jack Ryan: Shadow Recruit",
+            "category": "Film",
+            "tags": [
+                "Jack Ryan franchise",
+                "Film: Jack Ryan: Shadow Recruit",
+                "2014",
+                "Filming locations",
+                "Source: https://liverpoolfilmoffice.tv/press/insider-special-never-mind-chris-pine-keira-knightly-liverpool-star-new-jack-ryan-movie/"
+            ]
+        }
 ];

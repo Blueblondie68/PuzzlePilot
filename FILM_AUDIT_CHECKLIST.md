@@ -603,13 +603,15 @@ Expansion added 6 questions, IDs `film_16323`–`film_16328`, for 22 total. Expa
 
 **Final coverage review in progress.** Added three questions, `film_16424`–`film_16426`, for 25 total. Reviewed the 2013 MTV Best Action Sequence nomination for the first film and the Baton Rouge and Lafayette Square listings for the sequel. The MTV nomination is an action-category credit. The remaining specialist stunt awards and complete location list still need verification. The streaming continuity stays outside this film pack. **Sign-off pending.**
 
-Resume with Pack 985’s location and awards records.
+
 
 ### Pack 985 — Jack Ryan
 
 24 new questions, IDs `film_16162`–`film_16185`. Covers the six released Jack Ryan features through Ghost War. Without Remorse shares the literary setting but is a separately led John Kelly film, and the episodic Prime Video series remains separate.
 
 Expansion added 8 questions, IDs `film_16329`–`film_16336`, for 32 total. Expanded all six films with supporting cast, separate music credits and Ghost War’s MI6 connection. Ghost War’s availability was confirmed on Prime Video. Full location and awards records remain follow-up research.
+
+**Final coverage review in progress.** Added three questions, `film_16427`–`film_16429`, for 35 total. The Academy confirms the shared sound effects editing win for The Hunt for Red October and the shared nomination for Clear and Present Danger. Liverpool Film Office confirms where the Moscow business district scenes were filmed for Shadow Recruit. The other features’ location and awards records remain open. **Sign-off pending.**
 
 ### Pack 987 — Jaws
 
