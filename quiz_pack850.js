@@ -4190,7 +4190,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album history",
-      "Source: https://www.davidbowie.com/blog/tag/2017%2BAugust"
+      "Source: https://www.davidbowie.com/blog/2017/8/23/anciant-album-focus-low"
     ],
     "dailyEligible": true
   },
@@ -4236,7 +4236,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
-      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
+      "Source: https://www.davidbowie.com/blog/2017/8/23/anciant-album-focus-low"
     ],
     "dailyEligible": true
   },
@@ -4259,7 +4259,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Production",
-      "Source: https://www.davidbowie.com/2013/2013/01/14/happy-birthday-low"
+      "Source: https://www.davidbowie.com/blog/2017/8/23/anciant-album-focus-low"
     ],
     "dailyEligible": true
   },
@@ -4290,7 +4290,7 @@ const questions = [
     "id": "music_23145",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which instrumental closes the original Low album?",
+    "question": "Which track closes the original Low album?",
     "answers": [
       "Speed of Life",
       "Subterraneans",
@@ -4351,7 +4351,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Singles",
-      "Source: https://www.davidbowie.com/blog?offset=1507421940610"
+      "Source: https://www.davidbowie.com/blog/2017/8/23/anciant-album-focus-low"
     ],
     "dailyEligible": true
   },
@@ -4474,7 +4474,7 @@ const questions = [
     "id": "music_23153",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which instrumental backed the original UK single Heroes?",
+    "question": "Which track backed the original UK single Heroes?",
     "answers": [
       "Sense of Doubt",
       "V-2 Schneider",
@@ -4627,7 +4627,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Production",
-      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
+      "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger",
+      "Source: https://bsiderecords.co/david-bowie-lodger-cd-record.html"
     ],
     "dailyEligible": true
   },
@@ -4926,7 +4927,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://www.davidbowie.com/blog/2022/5/18/farwell-to-ricky-gardiner-listen-to-him-now"
+      "Source: https://www.davidbowie.com/blog/2022/5/18/farwell-to-ricky-gardiner-listen-to-him-now",
+      "Source: https://www.musicradar.com/news/iggy-pop-david-bowie-ricky-gardiner-the-passenger-interview"
     ],
     "dailyEligible": true
   },
@@ -5110,7 +5112,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Compilations",
-      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
+      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018",
+      "Source: https://media.rhino.com/press-release/david-bowie-three-record-store-day-exclusives-available-april-21"
     ],
     "dailyEligible": true
   },
