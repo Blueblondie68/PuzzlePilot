@@ -6684,7 +6684,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902",
+      "Source: https://www.allmusic.com/album/release/long-lost-suitcase-mr0004495583"
     ],
     "dailyEligible": true
   },
@@ -6707,7 +6708,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902",
+      "Source: https://www.allmusic.com/album/release/long-lost-suitcase-mr0004495583",
+      "Source: https://www.tomjones.com/blog/news/us-release-tom-jones-long-lost-suitcase"
     ],
     "dailyEligible": true
   },
@@ -6730,7 +6733,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902",
+      "Source: https://www.allmusic.com/album/release/long-lost-suitcase-mr0004495583",
+      "Source: https://www.tomjones.com/blog/news/us-release-tom-jones-long-lost-suitcase"
     ],
     "dailyEligible": true
   },
@@ -6753,7 +6758,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902",
+      "Source: https://www.allmusic.com/album/release/long-lost-suitcase-mr0004495583",
+      "Source: https://www.tomjones.com/blog/news/us-release-tom-jones-long-lost-suitcase"
     ],
     "dailyEligible": true
   },
@@ -6776,7 +6783,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902",
+      "Source: https://www.allmusic.com/album/release/long-lost-suitcase-mr0004495583",
+      "Source: https://www.tomjones.com/blog/news/us-release-tom-jones-long-lost-suitcase"
     ],
     "dailyEligible": true
   },
@@ -6799,7 +6808,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://www.tomjones.com/blog/news/mix-magazine-singin-with-the-band"
+      "Source: https://www.tomjones.com/blog/news/mix-magazine-singin-with-the-band",
+      "Source: https://www.allmusic.com/album/release/long-lost-suitcase-mr0004495583"
     ],
     "dailyEligible": true
   },
@@ -6822,7 +6832,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902"
+      "Source: https://www.allmusic.com/album/long-lost-suitcase-mw0002877902",
+      "Source: https://www.allmusic.com/album/release/long-lost-suitcase-mr0004495583"
     ],
     "dailyEligible": true
   },
@@ -6983,7 +6994,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Autobiography",
-      "Source: https://www.penguin.co.uk/books/279887/over-the-top-and-back-by-jones-tom/9781405920483"
+      "Source: https://www.penguin.co.uk/books/279887/over-the-top-and-back-by-jones-tom/9781405920483",
+      "Source: https://www.penguin.co.uk/books/279887/over-the-top-and-back-by-jones-tom/9780718180706"
     ],
     "dailyEligible": true
   },
@@ -7006,7 +7018,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Autobiography",
-      "Source: https://www.tomjones.com/blog/news/audiobook-release-tom-jones-over-the-top-and-back"
+      "Source: https://www.tomjones.com/blog/news/audiobook-release-tom-jones-over-the-top-and-back",
+      "Source: https://www.penguin.co.uk/books/279887/over-the-top-and-back-by-jones-tom/9780718180720"
     ],
     "dailyEligible": true
   },
@@ -7014,7 +7027,7 @@ const questions = [
     "id": "music_23798",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which charity benefited from Tom Jones's special BBC television event in 2015?",
+    "question": "Which charity benefited from Tom Jones and Rob Brydon's One Big Night television special in 2015?",
     "answers": [
       "Sport Relief",
       "The Prince's Trust",
@@ -7029,7 +7042,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tomjones.com/biography"
+      "Source: https://www.tomjones.com/biography",
+      "Source: https://www.whattowatch.com/news/tom-jones-and-rob-brydon-host-one-big-night-for-bbc-children-in-need-172917"
     ],
     "dailyEligible": true
   },
@@ -7052,7 +7066,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tomjones.com/biography"
+      "Source: https://www.tomjones.com/biography",
+      "Source: https://www.sussexexpress.co.uk/news/magazine-the-voice-returns-with-added-rita-885087"
     ],
     "dailyEligible": true
   },
@@ -7075,7 +7090,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.itv.com/thevoice/articles/ruti-is-our-winner"
+      "Source: https://www.itv.com/thevoice/articles/ruti-is-our-winner",
+      "Source: https://www.itv.com/news/anglia/2018-04-09/i-wasnt-expecting-this-says-shocked-essex-winner-of-the-voice-uk"
     ],
     "dailyEligible": true
   },
@@ -7098,7 +7114,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://news.stv.tv/entertainment/registered-nurse-anthonia-edwards-crowned-champion-of-the-voice-uk"
+      "Source: https://news.stv.tv/entertainment/registered-nurse-anthonia-edwards-crowned-champion-of-the-voice-uk",
+      "Source: https://www.radiotimes.com/tv/entertainment/the-voice-uk-2022-winner-anthonia-edwards-newsupdate/"
     ],
     "dailyEligible": true
   },
@@ -7121,7 +7138,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://news.stv.tv/entertainment/registered-nurse-anthonia-edwards-crowned-champion-of-the-voice-uk"
+      "Source: https://news.stv.tv/entertainment/registered-nurse-anthonia-edwards-crowned-champion-of-the-voice-uk",
+      "Source: https://www.radiotimes.com/tv/entertainment/the-voice-uk-2022-winner-anthonia-edwards-newsupdate/"
     ],
     "dailyEligible": true
   },
