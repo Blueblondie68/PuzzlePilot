@@ -5205,7 +5205,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
+      "Source: https://www.theguardian.com/music/2023/jan/28/tom-verlaine-frontman-and-guitarist-of-us-band-television-dies-at-73"
     ],
     "dailyEligible": true
   },
@@ -5274,7 +5275,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
+      "Source: https://www.davidbowie.com/lodger"
     ],
     "dailyEligible": true
   },
@@ -5320,7 +5322,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.davidbowie.com/2011/2011/01/02/scary-monsters-single-released-thirty-years-ago"
+      "Source: https://www.davidbowie.com/2011/2011/01/02/scary-monsters-single-released-thirty-years-ago",
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
   },
@@ -5343,7 +5346,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
+      "Source: https://www.davidbowie.com/2016/2016/12/05/limited-edition-japanese-picture-disc-details"
     ],
     "dailyEligible": true
   },
@@ -5351,7 +5355,7 @@ const questions = [
     "id": "music_23191",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which single from Scary Monsters reached number five on the UK chart?",
+    "question": "Which single from Scary Monsters peaked at number five on the UK singles chart?",
     "answers": [
       "Up the Hill Backwards",
       "Fashion",
@@ -5366,7 +5370,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
+      "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
+      "Source: https://www.officialcharts.com/songs/david-bowie-fashion/"
     ],
     "dailyEligible": true
   },
@@ -5374,7 +5379,7 @@ const questions = [
     "id": "music_23192",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which Bowie single was his first to be issued in cassette single format?",
+    "question": "Which Bowie single was his first to be issued in cassette single format in the UK?",
     "answers": [
       "Fashion",
       "Ashes to Ashes",
@@ -5757,7 +5762,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Session musicians",
-      "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
+      "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now",
+      "Source: https://www.rhino.com/article/david-bowie-lets-dance-demo-available-now-for-first-time-in-celebration-of-his-birthday"
     ],
     "dailyEligible": true
   },
@@ -5872,7 +5878,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.davidbowie.com/blog/2018/3/18/bowie-said-lets-dance-on-this-day-in-1983"
+      "Source: https://www.davidbowie.com/blog/2018/3/18/bowie-said-lets-dance-on-this-day-in-1983",
+      "Source: https://www.officialcharts.com/songs/david-bowie-lets-dance/"
     ],
     "dailyEligible": true
   },
@@ -5918,7 +5925,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Production",
-      "Source: https://www.davidbowie.com/blog?offset=1519998240261"
+      "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018",
+      "Source: https://recordstoreday.com/SpecialRelease/10070"
     ],
     "dailyEligible": true
   },
