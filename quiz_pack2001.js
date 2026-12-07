@@ -1556,7 +1556,9 @@ const questions = [
       "Country pop",
       "Music videos",
       "Source: https://people.com/dasha-austin-music-video-jxdn-behind-the-scenes-exclusive-8637896",
-      "Source: https://pmstudio.com/music/20240426-22736"
+      "Source: https://pmstudio.com/music/20240426-22736",
+      "Source: https://www.youtube.com/watch?v=FyjnbSsZ2tc",
+      "Source: https://entertainment-focus.com/2024/04/24/dasha-releases-the-official-video-for-austin/"
     ],
     "dailyEligible": true
   },
@@ -1579,7 +1581,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Music videos",
-      "Source: https://people.com/dasha-austin-music-video-jxdn-behind-the-scenes-exclusive-8637896"
+      "Source: https://people.com/dasha-austin-music-video-jxdn-behind-the-scenes-exclusive-8637896",
+      "Source: https://countrynow.com/watch-dasha-unveils-cinematic-music-video-for-breakout-hit-austin/"
     ],
     "dailyEligible": true
   },
@@ -1602,7 +1605,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Music videos",
-      "Source: https://people.com/dasha-austin-music-video-jxdn-behind-the-scenes-exclusive-8637896"
+      "Source: https://people.com/dasha-austin-music-video-jxdn-behind-the-scenes-exclusive-8637896",
+      "Source: https://themusicuniverse.com/dasha-makes-her-cinematic-debut-with-austin-video/"
     ],
     "dailyEligible": true
   },
@@ -1625,7 +1629,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Live performances",
-      "Source: https://countrynow.com/watch-dasha-unveils-cinematic-music-video-for-breakout-hit-austin/"
+      "Source: https://countrynow.com/watch-dasha-unveils-cinematic-music-video-for-breakout-hit-austin/",
+      "Source: https://www.pmstudio.com/music/20240426-22736"
     ],
     "dailyEligible": true
   },
@@ -1649,7 +1654,8 @@ const questions = [
       "Country pop",
       "Production",
       "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga",
-      "Source: https://musicbrainz.org/release/2ed5d593-f422-4b56-94a8-2b52c4e2b1f5"
+      "Source: https://musicbrainz.org/release/2ed5d593-f422-4b56-94a8-2b52c4e2b1f5",
+      "Source: https://lyricsweb.com/album/dasha/what-happens-now"
     ],
     "dailyEligible": true
   },
@@ -1673,7 +1679,8 @@ const questions = [
       "Country pop",
       "Songwriting",
       "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga",
-      "Source: https://musicbrainz.org/release/2ed5d593-f422-4b56-94a8-2b52c4e2b1f5"
+      "Source: https://musicbrainz.org/release/2ed5d593-f422-4b56-94a8-2b52c4e2b1f5",
+      "Source: https://lyricsweb.com/album/dasha/what-happens-now"
     ],
     "dailyEligible": true
   },
@@ -1696,7 +1703,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
     ],
     "dailyEligible": true
   },
@@ -1719,7 +1727,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
     ],
     "dailyEligible": true
   },
@@ -1742,7 +1751,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Production",
-      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
     ],
     "dailyEligible": true
   },
@@ -1765,7 +1775,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
     ],
     "dailyEligible": true
   },
@@ -1788,7 +1799,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/gb-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://music.apple.com/us/song/1801439329"
     ],
     "dailyEligible": true
   },
@@ -1812,7 +1824,9 @@ const questions = [
       "Country pop",
       "Tracks",
       "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
-      "Source: https://arteest.co/album/dasha-dirty-blonde"
+      "Source: https://arteest.co/album/dasha-dirty-blonde",
+      "Source: https://orcd.co/dashadirtyblonde",
+      "Source: https://vulpecamusic.com/bands/dasha/albums/dirty-blonde/"
     ],
     "dailyEligible": true
   },
@@ -1836,7 +1850,8 @@ const questions = [
       "Country pop",
       "Missing title word",
       "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
-      "Source: https://arteest.co/album/dasha-dirty-blonde"
+      "Source: https://arteest.co/album/dasha-dirty-blonde",
+      "Source: https://orcd.co/dashadirtyblonde"
     ],
     "dailyEligible": true
   },
@@ -1860,7 +1875,8 @@ const questions = [
       "Country pop",
       "Tracks",
       "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
-      "Source: https://arteest.co/album/dasha-dirty-blonde"
+      "Source: https://arteest.co/album/dasha-dirty-blonde",
+      "Source: https://orcd.co/dashadirtyblonde"
     ],
     "dailyEligible": true
   },
@@ -1884,7 +1900,9 @@ const questions = [
       "Country pop",
       "Collaborations",
       "Source: https://prep.sonymusicnashville.com/artist/kane-brown/",
-      "Source: https://countrynow.com/kane-brown-taps-tourmates-ashley-cooke-mitchell-tenpenny-scotty-mccreery-dasha-for-says-i-can-the-high-road-tour-version/"
+      "Source: https://countrynow.com/kane-brown-taps-tourmates-ashley-cooke-mitchell-tenpenny-scotty-mccreery-dasha-for-says-i-can-the-high-road-tour-version/",
+      "Source: https://music.apple.com/us/album/says-i-can-the-high-road-tour-version-feat-dasha-single/1793203226",
+      "Source: https://themusicuniverse.com/kane-brown-releases-says-i-can-the-high-road-tour-version/"
     ],
     "dailyEligible": true
   },
@@ -1908,7 +1926,8 @@ const questions = [
       "Country pop",
       "Collaborations",
       "Source: https://prep.sonymusicnashville.com/artist/kane-brown/",
-      "Source: https://countrynow.com/kane-brown-taps-tourmates-ashley-cooke-mitchell-tenpenny-scotty-mccreery-dasha-for-says-i-can-the-high-road-tour-version/"
+      "Source: https://countrynow.com/kane-brown-taps-tourmates-ashley-cooke-mitchell-tenpenny-scotty-mccreery-dasha-for-says-i-can-the-high-road-tour-version/",
+      "Source: https://music.apple.com/us/album/says-i-can-the-high-road-tour-version-feat-dasha-single/1793203226"
     ],
     "dailyEligible": true
   },
@@ -1932,7 +1951,9 @@ const questions = [
       "Country pop",
       "Cover versions",
       "Source: https://music.apple.com/us/song/1847786079",
-      "Source: https://www.officialcharts.com/songs/chris-rea-driving-home-for-christmas/"
+      "Source: https://www.officialcharts.com/songs/chris-rea-driving-home-for-christmas/",
+      "Source: https://themusicuniverse.com/dasha-reinvents-uk-holiday-hit-driving-home-for-christmas/",
+      "Source: https://christmas.chrisrea.com/?frontpage=true"
     ],
     "dailyEligible": true
   }
