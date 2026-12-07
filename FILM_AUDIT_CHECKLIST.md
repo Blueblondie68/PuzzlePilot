@@ -368,6 +368,8 @@ Expansion added 19 questions, IDs `film_15175`–`film_15193`, for 59 total. Add
 
 Expansion added 16 questions, IDs `film_15194`–`film_15209`, for 50 total. Extended all six films with minor cast, Georgetown locations, the first and third films’ music, and distinct supporting characters in the competing prequels and Believer.
 
+**Signed off.** 50 questions across six titles. Arrow’s transfer notes and Shout’s release corroborate the reconstructed Legion cut as a version of the third film. The two Merrin prequels are separately produced films, with distinct characters and credits. The episodic adaptation and the project’s documentaries remain separate. https://s1.thcdn.com/design-assets/documents/arrowfilms/EXORCIST_III_BOOKLET_CROPPED.pdf
+
 ### Pack 919 — Fantastic Four
 
 33 new questions, IDs `film_14946`–`film_14978`. Four released features plus contextual coverage of the completed, officially unreleased 1994 film and its making-of documentary. Ensemble-film cameos are left with their respective titles.
@@ -736,4 +738,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 917 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 919 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
