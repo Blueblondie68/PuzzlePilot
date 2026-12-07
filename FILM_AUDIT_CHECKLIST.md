@@ -591,7 +591,9 @@ Packs 933–969 (odd) retain individually documented research gaps.
 
 Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Added all six Scrat Tales shorts and The End, plus feature, special and short-film Oscar coverage. Boiling Point remains unreleased with Disney listing February 2027. Remaining research includes specialist craft awards and music cues across the television specials.
 
-**Final coverage review in progress.** Added three questions, `film_16411`–`film_16413`, for 58 total. Verified the two television specials’ composer credits and Michael Thurmeier’s character animation Annie nomination for the original feature. Scene-level cue attribution and the remaining craft awards are open. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16411`–`film_16413`, for 58 total. Verified the two television specials’ composer credits and Michael Thurmeier’s character animation Annie nomination for the original feature. Scene-level cue attribution and the remaining craft awards are open.
+
+**Signed off.** 59 questions. Added film_16471 from ASIFA-Hollywood’s contemporaneously published nomination list, extending craft coverage beyond the original feature. Both specials have verified composer credits. The available sources did not establish a reliable full cue-by-scene inventory, so cue placements without corroboration were omitted. Boiling Point remains outside the released scope.
 
 ### Pack 973 — I Know What You Did Last Summer
 
@@ -681,4 +683,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969 and 989. The earlier research passes remain open wherever noted. Resume at Pack 971 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971 and 989. The earlier research passes remain open wherever noted. Resume at Pack 973 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.

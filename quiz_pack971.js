@@ -1277,5 +1277,27 @@ module.exports = [
                 "Awards",
                 "Source: https://www.imdb.com/title/tt0268380/awards/"
             ]
+        },
+        {
+            "id": "film_16471",
+            "question": "Which character’s performance earned an Annie Award voice acting nomination for Ice Age: Dawn of the Dinosaurs?",
+            "answers": [
+                "Manny",
+                "Diego",
+                "Buck",
+                "Sid"
+            ],
+            "correctAnswer": "Sid",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Ice Age: Dawn of the Dinosaurs",
+            "category": "Film",
+            "tags": [
+                "Ice Age franchise",
+                "Film: Ice Age: Dawn of the Dinosaurs",
+                "2009",
+                "Animation awards",
+                "Source: https://www.awn.com/news/37th-annual-annie-award-nominations-announced"
+            ]
         }
 ];
