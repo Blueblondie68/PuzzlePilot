@@ -659,7 +659,9 @@ Expansion added 6 questions, IDs `film_16323`–`film_16328`, for 22 total. Expa
 
 Expansion added 8 questions, IDs `film_16329`–`film_16336`, for 32 total. Expanded all six films with supporting cast, separate music credits and Ghost War’s MI6 connection. Ghost War’s availability was confirmed on Prime Video. Full location and awards records remain follow-up research.
 
-**Final coverage review in progress.** Added three questions, `film_16427`–`film_16429`, for 35 total. The Academy confirms the shared sound effects editing win for The Hunt for Red October and the shared nomination for Clear and Present Danger. Liverpool Film Office confirms where the Moscow business district scenes were filmed for Shadow Recruit. The other features’ location and awards records remain open. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16427`–`film_16429`, for 35 total. The Academy confirms the shared sound effects editing win for The Hunt for Red October and the shared nomination for Clear and Present Danger. Liverpool Film Office confirms where the Moscow business district scenes were filmed for Shadow Recruit. The other features’ location and awards records remain open.
+
+**Signed off.** 36 questions. Added film_16475 from the Dubai Media Office production statement. It supplements the Liverpool Film Office location and the Academy awards records. Additional individual addresses without comparable corroboration were omitted. The separately led Without Remorse and the episodic series remain outside this pack.
 
 ### Pack 987 — Jaws
 
@@ -689,4 +691,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981, 983 and 989. The earlier research passes remain open wherever noted. Resume at Pack 985 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981, 983, 985 and 989. The earlier research passes remain open wherever noted. Resume at Pack 987 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.

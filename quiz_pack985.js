@@ -771,5 +771,27 @@ module.exports = [
                 "Filming locations",
                 "Source: https://liverpoolfilmoffice.tv/press/insider-special-never-mind-chris-pine-keira-knightly-liverpool-star-new-jack-ryan-movie/"
             ]
+        },
+        {
+            "id": "film_16475",
+            "question": "Which emirate’s media council confirmed that key scenes from Jack Ryan: Ghost War were filmed there?",
+            "answers": [
+                "Dubai",
+                "Abu Dhabi",
+                "Ajman",
+                "Sharjah"
+            ],
+            "correctAnswer": "Dubai",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Tom Clancy’s Jack Ryan: Ghost War",
+            "category": "Film",
+            "tags": [
+                "Jack Ryan franchise",
+                "Film: Tom Clancy’s Jack Ryan: Ghost War",
+                "2026",
+                "Filming locations",
+                "Source: https://www.mediaoffice.ae/en/news/2026/may/21-05/dubai-media-council-and-dubai-film-development-committee-strengthen-global-film-industry"
+            ]
         }
 ];
