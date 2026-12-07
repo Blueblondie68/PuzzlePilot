@@ -8901,6 +8901,834 @@ const questions = [
       "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23346",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Arcade Fire song did Bowie perform with the group at Fashion Rocks and Central Park in September 2005?",
+    "answers": [
+      "Wake Up",
+      "Rebellion (Lies)",
+      "No Cars Go",
+      "Keep the Car Running"
+    ],
+    "correctAnswer": "Wake Up",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/2005/2005/09/16/bowie-joins-arcade-fire-in-central-park"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23347",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which pianist accompanied Bowie on Life on Mars? at the 2005 Fashion Rocks concert?",
+    "answers": [
+      "Rick Wakeman",
+      "Mike Garson",
+      "Roy Bittan",
+      "Jason Lindner"
+    ],
+    "correctAnswer": "Mike Garson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://www.davidbowie.com/2005/2005/09/07/bowie-steals-the-show-at-fashion-rocks"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23348",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which venue did Bowie make his final public UK performance as a guest of David Gilmour in May 2006?",
+    "answers": [
+      "Royal Festival Hall",
+      "Barbican Centre",
+      "Royal Albert Hall",
+      "Wembley Arena"
+    ],
+    "correctAnswer": "Royal Albert Hall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://www.davidbowie.com/2016/2016/05/29/bowie-surprise-guest-at-gilmour-gig"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23349",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which early Pink Floyd single did Bowie sing with David Gilmour at the Royal Albert Hall in 2006?",
+    "answers": [
+      "See Emily Play",
+      "Apples and Oranges",
+      "It Would Be So Nice",
+      "Arnold Layne"
+    ],
+    "correctAnswer": "Arnold Layne",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/2006/2006/05/31/more-exclusive-bowie-pix-from-rah-and-reviews"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23350",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song from Pink Floyd's The Wall did Bowie share vocals on with David Gilmour in May 2006?",
+    "answers": [
+      "Comfortably Numb",
+      "Hey You",
+      "Mother",
+      "Run Like Hell"
+    ],
+    "correctAnswer": "Comfortably Numb",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/2006/2006/05/31/more-exclusive-bowie-pix-from-rah-and-reviews"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23351",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which single announced Bowie's return to releasing new studio music on his 66th birthday?",
+    "answers": [
+      "Valentine's Day",
+      "Where Are We Now?",
+      "Love Is Lost",
+      "The Stars (Are Out Tonight)"
+    ],
+    "correctAnswer": "Where Are We Now?",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://www.davidbowie.com/2013/2013/01/08/new-website-album-single-and-video-for-the-birthday-boy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23352",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track closes the standard fourteen-track edition of The Next Day?",
+    "answers": [
+      "You Feel So Lonely You Could Die",
+      "Dancing Out in Space",
+      "Heat",
+      "Boss of Me"
+    ],
+    "correctAnswer": "Heat",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/the-next-day"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23353",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which of these tracks was a bonus track on the deluxe edition of The Next Day rather than part of the standard album?",
+    "answers": [
+      "Dirty Boys",
+      "Heat",
+      "Love Is Lost",
+      "So She"
+    ],
+    "correctAnswer": "So She",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Deluxe editions",
+      "Source: https://www.davidbowie.com/the-next-day"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23354",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which actress played Bowie's wife in the video for The Stars (Are Out Tonight)?",
+    "answers": [
+      "Tilda Swinton",
+      "Cate Blanchett",
+      "Julianne Moore",
+      "Helena Bonham Carter"
+    ],
+    "correctAnswer": "Tilda Swinton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.davidbowie.com/blog/2023/2/26/the-stars-are-out-tonight-video-is-ten"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23355",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who directed Bowie's video for The Stars (Are Out Tonight)?",
+    "answers": [
+      "Sophie Muller",
+      "Floria Sigismondi",
+      "David Mallet",
+      "Johan Renck"
+    ],
+    "correctAnswer": "Floria Sigismondi",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.davidbowie.com/blog/2023/2/26/the-stars-are-out-tonight-video-is-ten"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23356",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which LCD Soundsystem musician remixed Bowie's Love Is Lost for The Next Day Extra?",
+    "answers": [
+      "Al Doyle",
+      "Pat Mahoney",
+      "James Murphy",
+      "Tyler Pope"
+    ],
+    "correctAnswer": "James Murphy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/about"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23357",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which minimalist composer is named in the subtitle of James Murphy's remix of Love Is Lost?",
+    "answers": [
+      "Philip Glass",
+      "John Adams",
+      "Terry Riley",
+      "Steve Reich"
+    ],
+    "correctAnswer": "Steve Reich",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/2013/2013/11/05/new-tracks-on-tnd-extra-digital-only-ep"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23358",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which album earned Bowie a nomination for the Mercury Prize in 2013?",
+    "answers": [
+      "The Next Day",
+      "Reality",
+      "Heathen",
+      "hours…"
+    ],
+    "correctAnswer": "The Next Day",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.davidbowie.com/about"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23359",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who played tenor saxophone and flute on Blackstar?",
+    "answers": [
+      "David Sanborn",
+      "Donny McCaslin",
+      "Mel Collins",
+      "Lester Bowie"
+    ],
+    "correctAnswer": "Donny McCaslin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blackstar/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23360",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who played keyboards, piano and Wurlitzer organ on Blackstar?",
+    "answers": [
+      "Mike Garson",
+      "Henry Hey",
+      "Jason Lindner",
+      "Rick Wakeman"
+    ],
+    "correctAnswer": "Jason Lindner",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blackstar/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23361",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who played bass on the original Blackstar sessions?",
+    "answers": [
+      "Gail Ann Dorsey",
+      "George Murray",
+      "Carmine Rojas",
+      "Tim Lefebvre"
+    ],
+    "correctAnswer": "Tim Lefebvre",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blackstar/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23362",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who played drums and percussion on Blackstar?",
+    "answers": [
+      "Mark Guiliana",
+      "Sterling Campbell",
+      "Zachary Alford",
+      "Dennis Davis"
+    ],
+    "correctAnswer": "Mark Guiliana",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blackstar/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23363",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which jazz guitarist contributed to Blackstar?",
+    "answers": [
+      "John Scofield",
+      "Ben Monder",
+      "Pat Metheny",
+      "Bill Frisell"
+    ],
+    "correctAnswer": "Ben Monder",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blackstar/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23364",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which backing vocalist is credited on Blackstar?",
+    "answers": [
+      "Ava Cherry",
+      "Robin Clark",
+      "Erin Tonkon",
+      "Dana Gillespie"
+    ],
+    "correctAnswer": "Erin Tonkon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blackstar/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23365",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song closes the original Blackstar studio album?",
+    "answers": [
+      "Dollar Days",
+      "Girl Loves Me",
+      "Lazarus",
+      "I Can't Give Everything Away"
+    ],
+    "correctAnswer": "I Can't Give Everything Away",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/blackstar/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23366",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song had already been recorded with Donny McCaslin before Bowie enlisted his quartet for Blackstar?",
+    "answers": [
+      "Sue (Or in a Season of Crime)",
+      "Dollar Days",
+      "Girl Loves Me",
+      "Lazarus"
+    ],
+    "correctAnswer": "Sue (Or in a Season of Crime)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording history",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23367",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song was recorded first for Blackstar, according to Tony Visconti's 2025 recollections?",
+    "answers": [
+      "Blackstar",
+      "'Tis a Pity She Was a Whore",
+      "Lazarus",
+      "Dollar Days"
+    ],
+    "correctAnswer": "'Tis a Pity She Was a Whore",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording history",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23368",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which playwright co-wrote Lazarus with Bowie?",
+    "answers": [
+      "Martin McDonagh",
+      "Conor McPherson",
+      "Enda Walsh",
+      "Tom Stoppard"
+    ],
+    "correctAnswer": "Enda Walsh",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23369",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who directed the original stage production of Lazarus?",
+    "answers": [
+      "Stephen Daldry",
+      "Sam Mendes",
+      "Trevor Nunn",
+      "Ivo van Hove"
+    ],
+    "correctAnswer": "Ivo van Hove",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23370",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which New York theatre hosted the original production of Lazarus?",
+    "answers": [
+      "New York Theatre Workshop",
+      "Public Theater",
+      "Lincoln Center Theater",
+      "Playwrights Horizons"
+    ],
+    "correctAnswer": "New York Theatre Workshop",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23371",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who produced the original Lazarus cast recording and served as its musical director?",
+    "answers": [
+      "Tony Visconti",
+      "Henry Hey",
+      "Mark Plati",
+      "Brian Eno"
+    ],
+    "correctAnswer": "Henry Hey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23372",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who portrayed Valentine in the original Lazarus musical?",
+    "answers": [
+      "Michael C. Hall",
+      "Charlie Pollock",
+      "Michael Esper",
+      "Nicholas Christopher"
+    ],
+    "correctAnswer": "Michael Esper",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cast",
+      "Source: https://www.davidbowie.com/2016/2016/10/28/lazarus-in-at-1-on-official-uk-vinyl-chart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23373",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who portrayed the Girl in the original Lazarus musical?",
+    "answers": [
+      "Cristin Milioti",
+      "Krystina Alabado",
+      "Brynn Williams",
+      "Sophia Anne Caruso"
+    ],
+    "correctAnswer": "Sophia Anne Caruso",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cast",
+      "Source: https://www.davidbowie.com/2016/2016/10/28/lazarus-in-at-1-on-official-uk-vinyl-chart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23374",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who portrayed Elly in the original New York production of Lazarus?",
+    "answers": [
+      "Cristin Milioti",
+      "Sophia Anne Caruso",
+      "Krystina Alabado",
+      "Lynn Craig"
+    ],
+    "correctAnswer": "Cristin Milioti",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cast",
+      "Source: https://www.davidbowie.com/2015/2015/12/07/three-extra-performances-for-lazarus-on-sale-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23375",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which member of the original Lazarus cast performed its title song at the 2016 Mercury Prize ceremony?",
+    "answers": [
+      "Michael Esper",
+      "Michael C. Hall",
+      "Charlie Pollock",
+      "Nicholas Christopher"
+    ],
+    "correctAnswer": "Michael C. Hall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23376",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What position did the original Lazarus cast recording reach in the UK Official Albums Chart in October 2016?",
+    "answers": [
+      "1",
+      "3",
+      "10",
+      "20"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/2016/2016/10/28/lazarus-in-at-1-on-official-uk-vinyl-chart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23377",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which EP released on Bowie's birthday in 2017 collected his recordings of four songs written for Lazarus?",
+    "answers": [
+      "The Next Day Extra",
+      "Baal",
+      "Brilliant Adventure",
+      "No Plan"
+    ],
+    "correctAnswer": "No Plan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Posthumous releases",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23378",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which of these songs was included on the 2017 No Plan EP but not on the original Blackstar album?",
+    "answers": [
+      "Killing a Little Time",
+      "Girl Loves Me",
+      "Dollar Days",
+      "Sue (Or in a Season of Crime)"
+    ],
+    "correctAnswer": "Killing a Little Time",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Posthumous releases",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23379",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which year was Bowie honoured with the Recording Academy's Lifetime Achievement Award?",
+    "answers": [
+      "1996",
+      "2006",
+      "2002",
+      "2016"
+    ],
+    "correctAnswer": "2006",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23380",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which mastering engineer shared the 2017 Best Engineered Album, Non-Classical Grammy for Blackstar?",
+    "answers": [
+      "Bob Ludwig",
+      "George Marino",
+      "Joe LaPorta",
+      "Ted Jensen"
+    ],
+    "correctAnswer": "Joe LaPorta",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2017/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23381",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which musical instrument did Fima Ephron play in the original Lazarus house band?",
+    "answers": [
+      "Trombone",
+      "Saxophone",
+      "Drums",
+      "Bass"
+    ],
+    "correctAnswer": "Bass",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Theatre",
+      "Source: https://www.davidbowie.com/blog/2018/3/19/one-off-lazarus-experience-tickets-on-sale-tomorrow"
+    ],
+    "dailyEligible": true
   }
 ];
 
