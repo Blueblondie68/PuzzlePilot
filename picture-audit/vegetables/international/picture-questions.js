@@ -360,5 +360,101 @@ module.exports = [
       "file": "pp_227644fd4257.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00031",
+    "category": "Food & Drink",
+    "topic": "Edamame",
+    "question": "Which vegetable is pictured as green soybean pods with the seeds still inside?",
+    "answers": [
+      "Broad beans",
+      "Edamame",
+      "Okra",
+      "Runner beans"
+    ],
+    "correctAnswer": "Edamame",
+    "difficulty": "Medium",
+    "tags": [
+      "Edamame",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_c29c47d8c362.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00032",
+    "category": "Food & Drink",
+    "topic": "Chicory",
+    "question": "Which vegetable is pictured with tightly packed pale leaves fading to yellow at the tips?",
+    "answers": [
+      "Celery",
+      "Fennel",
+      "Pak choi",
+      "Chicory"
+    ],
+    "correctAnswer": "Chicory",
+    "difficulty": "Medium",
+    "tags": [
+      "Chicory",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_3273654e90c3.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00033",
+    "category": "Food & Drink",
+    "topic": "Fiddleheads",
+    "question": "Which vegetable is pictured as tightly coiled young fern fronds?",
+    "answers": [
+      "Fiddleheads",
+      "Samphire",
+      "Water spinach",
+      "Asparagus"
+    ],
+    "correctAnswer": "Fiddleheads",
+    "difficulty": "Hard",
+    "tags": [
+      "Fiddleheads",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_49ff89878bdf.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00034",
+    "category": "Food & Drink",
+    "topic": "Kabocha squash",
+    "question": "Which vegetable is pictured cut to show orange flesh beneath dark green skin?",
+    "answers": [
+      "Butternut squash",
+      "Kabocha squash",
+      "Chayote",
+      "Pattypan squash"
+    ],
+    "correctAnswer": "Kabocha squash",
+    "difficulty": "Medium",
+    "tags": [
+      "Kabocha squash",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5e69e2b10822.jpg"
+    },
+    "dailyEligible": true
   }
 ];

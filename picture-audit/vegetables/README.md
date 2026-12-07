@@ -71,3 +71,14 @@ White asparagus, celery and globe artichoke show their edible parts.
 | Red cabbage | vegpic_00030 | [Asset and credits](british/attribution.md) |
 
 Lotus root and taro are now represented. The samphire candidate shows the habitat rather than a clear view of the edible shoots.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Edamame | vegpic_00031 | [Asset and credits](international/attribution.md) |
+| Chicory | vegpic_00032 | [Asset and credits](international/attribution.md) |
+| Fiddleheads | vegpic_00033 | [Asset and credits](international/attribution.md) |
+| Kabocha squash | vegpic_00034 | [Asset and credits](international/attribution.md) |
+
+Hold the samphire habitat image until a close photograph of the shoots is available. Jicama and purple sweet potato still need photographs displaying diagnostic details.

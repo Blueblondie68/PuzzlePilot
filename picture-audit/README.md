@@ -73,3 +73,5 @@ Start the next pass with confirmed domestic breed photographs and live reptile a
 - 13 more questions for animals. [Questions and source checklist](animals/README.md)
 
 - 4 more questions for fruit. [Questions and source checklist](fruit/README.md)
+
+- 4 more questions for vegetables. [Questions and source checklist](vegetables/README.md)
