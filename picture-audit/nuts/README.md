@@ -18,3 +18,16 @@
 | Pistachio | nutpic_00006 | [Asset and credits](attribution.md) |
 
 This collection uses culinary names. Images show identifiable shells or kernels.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Chestnut | nutpic_00007 | [Asset and credits](attribution.md) |
+| Macadamia | nutpic_00008 | [Asset and credits](attribution.md) |
+| Peanut | nutpic_00009 | [Asset and credits](attribution.md) |
+| Chestnut | nutpic_00007 | [Asset and credits](attribution.md) |
+| Macadamia | nutpic_00008 | [Asset and credits](attribution.md) |
+| Peanut | nutpic_00009 | [Asset and credits](attribution.md) |
+
+Peanuts are included under their culinary name and shown in and out of the pod. The pecan lead remains open for a photograph with verified UK reuse rights.

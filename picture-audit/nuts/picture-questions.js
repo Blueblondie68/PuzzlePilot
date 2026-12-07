@@ -144,5 +144,77 @@ module.exports = [
       "file": "pp_669bfebdd136.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00007",
+    "category": "Food & Drink",
+    "topic": "Chestnut",
+    "question": "Which nut is pictured inside a densely spined husk?",
+    "answers": [
+      "Chestnut",
+      "Almond",
+      "Hazelnut",
+      "Walnut"
+    ],
+    "correctAnswer": "Chestnut",
+    "difficulty": "Easy",
+    "tags": [
+      "Chestnut",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_b3a5bd6c3975.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00008",
+    "category": "Food & Drink",
+    "topic": "Macadamia",
+    "question": "Which nut is pictured with pale, nearly spherical kernels?",
+    "answers": [
+      "Macadamia",
+      "Almond",
+      "Pecan",
+      "Cashew"
+    ],
+    "correctAnswer": "Macadamia",
+    "difficulty": "Medium",
+    "tags": [
+      "Macadamia",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_66484966726b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00009",
+    "category": "Food & Drink",
+    "topic": "Peanut",
+    "question": "Which culinary nut is pictured in a reticulated pod alongside shelled kernels?",
+    "answers": [
+      "Almond",
+      "Pistachio",
+      "Peanut",
+      "Hazelnut"
+    ],
+    "correctAnswer": "Peanut",
+    "difficulty": "Easy",
+    "tags": [
+      "Peanut",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_f5ebca11ae39.jpg"
+    },
+    "dailyEligible": true
   }
 ];
