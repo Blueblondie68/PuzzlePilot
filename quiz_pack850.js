@@ -5911,6 +5911,765 @@ const questions = [
       "Source: https://www.davidbowie.com/blog?offset=1519998240261"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23216",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who co-produced Tonight with David Bowie and Hugh Padgham?",
+    "answers": [
+      "Derek Bramble",
+      "Nile Rodgers",
+      "David Richards",
+      "Ken Scott"
+    ],
+    "correctAnswer": "Derek Bramble",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/tonight"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23217",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song opens Bowie's 1984 album Tonight?",
+    "answers": [
+      "Blue Jean",
+      "Loving the Alien",
+      "Tumble and Twirl",
+      "Tonight"
+    ],
+    "correctAnswer": "Loving the Alien",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/tonight"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23218",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which singer joined Bowie on the closing track of Tonight?",
+    "answers": [
+      "Tina Turner",
+      "Mick Jagger",
+      "Iggy Pop",
+      "Lou Reed"
+    ],
+    "correctAnswer": "Iggy Pop",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/tonight"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23219",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist shares a songwriting credit on Dancing with the Big Boys with Bowie and Iggy Pop?",
+    "answers": [
+      "Earl Slick",
+      "Peter Frampton",
+      "Reeves Gabrels",
+      "Carlos Alomar"
+    ],
+    "correctAnswer": "Carlos Alomar",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/tonight"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23220",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who designed and illustrated the sleeve of Tonight?",
+    "answers": [
+      "Mick Haggerty",
+      "Derek Boshier",
+      "Terry Pastor",
+      "Guy Peellaert"
+    ],
+    "correctAnswer": "Mick Haggerty",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/tonight"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23221",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song on Tonight was written by Jerry Leiber and Mike Stoller?",
+    "answers": [
+      "Don't Look Down",
+      "I Keep Forgettin'",
+      "Neighborhood Threat",
+      "God Only Knows"
+    ],
+    "correctAnswer": "I Keep Forgettin'",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/tonight"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23222",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which director filmed the official Serious Moonlight concert film in Vancouver in 1983?",
+    "answers": [
+      "Julien Temple",
+      "D. A. Pennebaker",
+      "David Mallet",
+      "Alan Yentob"
+    ],
+    "correctAnswer": "David Mallet",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Concert films",
+      "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23223",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the name of the documentary following Bowie's 1983 tour in Singapore, Bangkok and Hong Kong?",
+    "answers": [
+      "Cracked Actor",
+      "Glass Spider",
+      "Moonage Daydream",
+      "Ricochet"
+    ],
+    "correctAnswer": "Ricochet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Tour documentaries",
+      "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23224",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song begins the musical performance on the Serious Moonlight concert DVD?",
+    "answers": [
+      "Look Back in Anger",
+      "Modern Love",
+      "Fashion",
+      "Golden Years"
+    ],
+    "correctAnswer": "Look Back in Anger",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23225",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song closes the 2018 Serious Moonlight (Live '83) album, but does not appear in the concert segment of the 2006 DVD?",
+    "answers": [
+      "Fame",
+      "Modern Love",
+      "Rebel Rebel",
+      "Young Americans"
+    ],
+    "correctAnswer": "Modern Love",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23226",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who supplied the concert photographs for the Serious Moonlight live album in the 2018 box set?",
+    "answers": [
+      "Greg Gorman",
+      "Mick Rock",
+      "Denis O'Regan",
+      "Steve Schapiro"
+    ],
+    "correctAnswer": "Denis O'Regan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23227",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which Vancouver venue was Bowie's Serious Moonlight concert film recorded in 1983?",
+    "answers": [
+      "BC Place",
+      "Queen Elizabeth Theatre",
+      "Orpheum Theatre",
+      "Pacific National Exhibition Coliseum"
+    ],
+    "correctAnswer": "Pacific National Exhibition Coliseum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Tour venues",
+      "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23228",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song opened Bowie's four-song set at Live Aid at Wembley in 1985?",
+    "answers": [
+      "TVC 15",
+      "Rebel Rebel",
+      "Modern Love",
+      "Heroes"
+    ],
+    "correctAnswer": "TVC 15",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live Aid",
+      "Source: https://www.davidbowie.com/blog/2025/7/13/live-aid-at-wembley-40th-anniversary"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23229",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Cars song accompanied the film about the Ethiopian famine introduced by Bowie after his Live Aid set?",
+    "answers": [
+      "Just What I Needed",
+      "Drive",
+      "You Might Think",
+      "Magic"
+    ],
+    "correctAnswer": "Drive",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live Aid",
+      "Source: https://www.davidbowie.com/blog/2025/7/13/live-aid-at-wembley-40th-anniversary"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23230",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie composition from Labyrinth was performed by the actors voicing the Fireys rather than by Bowie?",
+    "answers": [
+      "Magic Dance",
+      "Within You",
+      "Chilly Down",
+      "Underground"
+    ],
+    "correctAnswer": "Chilly Down",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/blog/tag/2017%2BJune"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23231",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Red Dwarf actor was one of the singers of Chilly Down on the Labyrinth soundtrack?",
+    "answers": [
+      "Chris Barrie",
+      "Craig Charles",
+      "Robert Llewellyn",
+      "Danny John-Jules"
+    ],
+    "correctAnswer": "Danny John-Jules",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Soundtracks",
+      "Source: https://www.davidbowie.com/blog/tag/2017%2BJune"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23232",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the UK chart peak of the Labyrinth soundtrack album in 1986?",
+    "answers": [
+      "21",
+      "11",
+      "31",
+      "41"
+    ],
+    "correctAnswer": "21",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.davidbowie.com/blog/2026/6/27/labyrinth-40th-tell-us-about-your-journey"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23233",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who co-produced Bowie's original 1987 album Never Let Me Down?",
+    "answers": [
+      "Hugh Padgham",
+      "David Richards",
+      "Nile Rodgers",
+      "Derek Bramble"
+    ],
+    "correctAnswer": "David Richards",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/never-let-me-down"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23234",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who photographed the original Never Let Me Down album sleeve?",
+    "answers": [
+      "Denis O'Regan",
+      "Mick Rock",
+      "Greg Gorman",
+      "Brian Duffy"
+    ],
+    "correctAnswer": "Greg Gorman",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/never-let-me-down"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23235",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song on Never Let Me Down was co-written by Bowie and Erdal Kızılçay?",
+    "answers": [
+      "Time Will Crawl",
+      "Beat of Your Drum",
+      "Zeroes",
+      "Too Dizzy"
+    ],
+    "correctAnswer": "Too Dizzy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/never-let-me-down"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23236",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Iggy Pop song co-written with Ivan Kral did Bowie cover on Never Let Me Down?",
+    "answers": [
+      "Bang Bang",
+      "The Passenger",
+      "Nightclubbing",
+      "Sister Midnight"
+    ],
+    "correctAnswer": "Bang Bang",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Cover versions",
+      "Source: https://www.davidbowie.com/never-let-me-down"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23237",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who produced the 2018 reconstruction of Never Let Me Down?",
+    "answers": [
+      "Tony Visconti",
+      "Mario McNulty",
+      "David Richards",
+      "Nile Rodgers"
+    ],
+    "correctAnswer": "Mario McNulty",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23238",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 2008 Bowie compilation included the reworking of Time Will Crawl that inspired the 2018 reconstruction of Never Let Me Down?",
+    "answers": [
+      "Nothing Has Changed",
+      "Best of Bowie",
+      "iSelect",
+      "The Singles Collection"
+    ],
+    "correctAnswer": "iSelect",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Compilations",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23239",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which New York recording studio was the new instrumentation for Never Let Me Down recorded in 2018?",
+    "answers": [
+      "The Power Station",
+      "The Hit Factory",
+      "Sigma Sound Studios",
+      "Electric Lady Studios"
+    ],
+    "correctAnswer": "Electric Lady Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23240",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who arranged the strings for the 2018 reconstruction of Never Let Me Down?",
+    "answers": [
+      "Nico Muhly",
+      "Philip Glass",
+      "Mick Ronson",
+      "Paul Buckmaster"
+    ],
+    "correctAnswer": "Nico Muhly",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Arrangements",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23241",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guest artist appears on the 2018 reconstruction of Shining Star (Makin' My Love)?",
+    "answers": [
+      "Tina Turner",
+      "Laurie Anderson",
+      "Annie Lennox",
+      "Debbie Harry"
+    ],
+    "correctAnswer": "Laurie Anderson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23242",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which bassist from Bowie's Blackstar sessions played on the 2018 reconstruction of Never Let Me Down?",
+    "answers": [
+      "George Murray",
+      "Carmine Rojas",
+      "Tim Lefebvre",
+      "Trevor Bolder"
+    ],
+    "correctAnswer": "Tim Lefebvre",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23243",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which drummer contributed new percussion to the 2018 reconstruction of Never Let Me Down?",
+    "answers": [
+      "Dennis Davis",
+      "Aynsley Dunbar",
+      "Tony Thompson",
+      "Sterling Campbell"
+    ],
+    "correctAnswer": "Sterling Campbell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23244",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 2018 box set first included the reconstructed Never Let Me Down album?",
+    "answers": [
+      "Loving the Alien (1983–1988)",
+      "A New Career in a New Town (1977–1982)",
+      "Who Can I Be Now? (1974–1976)",
+      "Brilliant Adventure (1992–2001)"
+    ],
+    "correctAnswer": "Loving the Alien (1983–1988)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Box sets",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23245",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which Canadian city was the 1987 concert released on the Glass Spider live album recorded?",
+    "answers": [
+      "Vancouver",
+      "Montreal",
+      "Toronto",
+      "Ottawa"
+    ],
+    "correctAnswer": "Montreal",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23246",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Bowie compilation of period remixes included a Groucho Mix of Day-In Day-Out?",
+    "answers": [
+      "Re:Call 2",
+      "The Gouster",
+      "Dance",
+      "Bowie Now"
+    ],
+    "correctAnswer": "Dance",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Remixes",
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23247",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Under what Spanish title was Bowie's Spanish-language recording of Day-In Day-Out first issued digitally in 2007?",
+    "answers": [
+      "Amor de día",
+      "La noche",
+      "Bajo el sol",
+      "Al Alba"
+    ],
+    "correctAnswer": "Al Alba",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Regional releases",
+      "Source: https://www.davidbowie.com/2007/2007/03/30/emi-to-issue-17-db-digital-eps-plus-tm-vids-and-more"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23248",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which charity single did Bowie help perform with the other Wembley musicians at the end of Live Aid?",
+    "answers": [
+      "We Are the World",
+      "Do They Know It's Christmas?",
+      "Let It Be",
+      "You'll Never Walk Alone"
+    ],
+    "correctAnswer": "Do They Know It's Christmas?",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live Aid",
+      "Source: https://www.davidbowie.com/2004"
+    ],
+    "dailyEligible": true
   }
 ];
 
