@@ -969,5 +969,71 @@ module.exports = [
                 "Filming locations",
                 "Source: https://oig.nasa.gov/wp-content/uploads/2024/02/ig-14-020.pdf#page=27"
             ]
+        },
+        {
+            "id": "film_16452",
+            "question": "Which city in the Czech Republic hosted filming for G.I. Joe: The Rise of Cobra?",
+            "answers": [
+                "Brno",
+                "Bratislava",
+                "Budapest",
+                "Prague"
+            ],
+            "correctAnswer": "Prague",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "G.I. Joe: The Rise of Cobra",
+            "category": "Film",
+            "tags": [
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Filming locations",
+                "Source: https://filmcommission.gov.cz/en/film/gijoe/"
+            ]
+        },
+        {
+            "id": "film_16453",
+            "question": "Which Hyōgo Prefecture city did the Japan Film Commission identify as a filming location for Snake Eyes: G.I. Joe Origins?",
+            "answers": [
+                "Nagoya",
+                "Himeji",
+                "Nara",
+                "Kyoto"
+            ],
+            "correctAnswer": "Himeji",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Snake Eyes: G.I. Joe Origins",
+            "category": "Film",
+            "tags": [
+                "G.I. Joe franchise",
+                "Film: Snake Eyes: G.I. Joe Origins",
+                "2021",
+                "Filming locations",
+                "Source: https://www.japanfc.org/news/g-k-joe_snakeeyes_released.html"
+            ]
+        },
+        {
+            "id": "film_16454",
+            "question": "Who received the Worst Supporting Actress Golden Raspberry for G.I. Joe: The Rise of Cobra?",
+            "answers": [
+                "Rachel Nichols",
+                "Diane Kruger",
+                "Sienna Miller",
+                "Karolína Kurková"
+            ],
+            "correctAnswer": "Sienna Miller",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "G.I. Joe: The Rise of Cobra",
+            "category": "Film",
+            "tags": [
+                "G.I. Joe franchise",
+                "Film: G.I. Joe: The Rise of Cobra",
+                "2009",
+                "Awards",
+                "Source: https://www.movienco.co.uk/films/g-i-joe-the-rise-of-cobra/awards/"
+            ]
         }
 ];

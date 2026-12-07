@@ -407,6 +407,8 @@ Expansion added 11 questions, IDs `film_15688`–`film_15698`, for 41 total. Add
 
 The open points for Packs 933, 935 and 937 need reconciliation before final sign-off.
 
+**Signed off within the agreed film scope.** Added three questions, `film_16452`–`film_16454`, for 47. Combines Czech and Japanese film commission records with the earlier NASA-confirmed Louisiana location and the original live-action film’s recorded award result. The earlier Ninja Battles review confirms the DVD, comic and animation company. The individual DVD crew credits are reported by secondary records, but an independently verifiable screen-credit roll was unavailable for this review. Those names were omitted. Toy packaging and unrelated episodic entries remain outside the film scope.
+
 ### Pack 939 — Gremlins
 
 24 new questions, IDs `film_15404`–`film_15427`. Both released theatrical films, including the sequel’s animated framing sequences. The episodic animated prequels, advertisements, unofficial fan films and unreleased sequel are outside this pack.
@@ -649,4 +651,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 937’s Ninja Battles screen credits and live-action awards and location mapping. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 955 and 989. The earlier research passes remain open wherever noted. Resume at Pack 937’s Ninja Battles screen credits and live-action awards and location mapping. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
