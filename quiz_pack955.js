@@ -705,5 +705,71 @@ module.exports = [
             "Storyline",
             "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
         ]
-    }
+    },
+        {
+            "id": "film_16386",
+            "question": "Which BAFTA did Honey, I Shrunk the Kids win at the 1991 Film Awards?",
+            "answers": [
+                "Best Editing",
+                "Achievement in Special Visual Effects",
+                "Achievement in Production Design",
+                "Best Make Up Artist"
+            ],
+            "correctAnswer": "Achievement in Special Visual Effects",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Honey, I Shrunk the Kids",
+            "category": "Film",
+            "tags": [
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Kids",
+                "1989",
+                "Awards",
+                "Source: https://www.bafta.org/awards/film/?award-year=1991"
+            ]
+        },
+        {
+            "id": "film_16387",
+            "question": "What title did the version of Honey, I Shrunk the Audience with specially filmed sequences use at Tokyo Disneyland?",
+            "answers": [
+                "MicroAdventure",
+                "Magic Journeys",
+                "Muppet*Vision 3D",
+                "Captain EO"
+            ],
+            "correctAnswer": "MicroAdventure",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Honey, I Shrunk the Audience",
+            "category": "Film",
+            "tags": [
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Audience",
+                "1994",
+                "Release editions",
+                "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
+            ]
+        },
+        {
+            "id": "film_16388",
+            "question": "Which Disney resort presented Honey, I Shrunk the Audience under the name Chérie, J’ai Rétréci le Public?",
+            "answers": [
+                "Tokyo Disney Resort",
+                "Disneyland Resort in California",
+                "Walt Disney World",
+                "Disneyland Paris"
+            ],
+            "correctAnswer": "Disneyland Paris",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Honey, I Shrunk the Audience",
+            "category": "Film",
+            "tags": [
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Shrunk the Audience",
+                "1994",
+                "Release editions",
+                "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
+            ]
+        }
 ];

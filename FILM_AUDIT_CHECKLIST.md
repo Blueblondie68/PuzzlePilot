@@ -471,13 +471,15 @@ Expansion added 8 questions, IDs `film_16010`–`film_16017`, for 29 total. Expa
 
 **Final coverage review in progress.** Added two questions, `film_16384`–`film_16385`, for 31 total. Disney’s production record identifies Vancouver as an additional location for the sequel. American Humane confirms monitoring for the 1993 film. Original animal-training records, detailed sequel locations and award records remain open. **Sign-off pending.**
 
-Resume with Pack 955’s effects awards and alternate park presentations. Packs 933–953 (odd) retain individually documented research gaps. The other 47 requested packs have had the baseline comparison only.
+Packs 933–953 (odd) retain individually documented research gaps.
 
 ### Pack 955 — Honey, I Shrunk the Kids
 
 23 new questions, IDs `film_15742`–`film_15764`. All three released features and the Disney parks attraction film Honey, I Shrunk the Audience. The episodic television adaptation and unreleased revival remain separate.
 
 Expansion added 9 questions, IDs `film_16001`–`film_16009`, for 32 total. Added supporting family and laboratory roles, Mexico City production and the parks film’s premise. Effects award records and alternate park presentations remain follow-up research.
+
+**Final coverage review in progress.** Added three questions, `film_16386`–`film_16388`, for 35 total. BAFTA’s 1991 ceremony record confirms the original’s effects win. Disney’s archive identifies the Tokyo edition with newly filmed sequences and the Paris presentation. Both are presentations of the same park film. The attraction’s California opening is also documented by Disney. The sequel’s specialist effects records still need corroboration. **Sign-off pending.**
 
 ### Pack 957 — Hoodwinked
 
