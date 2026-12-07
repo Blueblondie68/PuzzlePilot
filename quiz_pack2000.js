@@ -7742,7 +7742,9 @@ const questions = [
       "Recording credits",
       "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
       "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h",
-      "Source: https://www.qobuz.com/gb-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+      "Source: https://www.qobuz.com/gb-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
+      "Supporting context (not track-specific): https://peaveycommercialaudio.com/2018/10/26/tactus-with-tom-jones/",
+      "Supporting context (not track-specific): https://www.audiotechnology.com/news/londons-la-boutique-studio-benefits-from-digigrid"
     ],
     "dailyEligible": true
   },
@@ -7767,7 +7769,9 @@ const questions = [
       "Production",
       "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
       "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h",
-      "Source: https://www.qobuz.com/gb-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+      "Source: https://www.qobuz.com/gb-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
+      "Supporting context (not track-specific): https://www.tomjones.com/info",
+      "Supporting context (not track-specific): https://www.audiotechnology.com/news/londons-la-boutique-studio-benefits-from-digigrid"
     ],
     "dailyEligible": true
   },
@@ -7792,7 +7796,9 @@ const questions = [
       "Recording credits",
       "Source: https://www.qobuz.com/ie-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
       "Source: https://www.qobuz.com/us-en/album/surrounded-by-time-tom-jones/cdbzcj1dcuj5h",
-      "Source: https://www.qobuz.com/gb-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc"
+      "Source: https://www.qobuz.com/gb-en/album/surrounded-by-time-tom-jones/jil76hj48mtwc",
+      "Supporting context (not track-specific): https://www.purbeckvalleyfolkfestival.co.uk/artists/izzie-yardley/",
+      "Supporting context (not track-specific): https://www.countrymusic.co.uk/performer/izzie-yardley/"
     ],
     "dailyEligible": true
   },
