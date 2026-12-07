@@ -316,6 +316,8 @@ Dr. Strange (1978 television film) (1978), Doctor Strange: The Sorcerer Supreme 
 
 Deeper expansion added 20 questions, IDs `film_14780`–`film_14799`, for 59 total. Expanded the television film, animated film and both MCU features with supporting roles, early production, musical cues, the street attack, the Illuminati, visual effects and Saturn recognition. The established Avengers crossover boundary remains in place.
 
+**Signed off.** 59 questions across the CBS film, Lionsgate animation and the two MCU leads. Year and release-context wording distinguishes the early film and the MCU debut. The Dormammu encounters in separate continuities, score and effects records are represented. Infinity War facts remain allocated to the ensemble pack.
+
 ### Pack 905 — Dolphin Tale
 
 Dolphin Tale (2011), Dolphin Tale 2 (2014). 25 questions, IDs `film_14235`–`film_14259`. Covers both theatrical films, the prosthetic-tail and fundraiser stories, Sawyer and Kyle, Winter’s pool mate, Mandy and Mavis, the SEA Semester subplot, the returning cast, both scores and the original film’s Genesis nomination. No same-fact candidates surfaced in the title and character comparison.
@@ -724,4 +726,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 903 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 905 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
