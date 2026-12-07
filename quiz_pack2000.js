@@ -1076,7 +1076,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/",
+      "Source: https://www.officialcharts.com/songs/tom-jones-delilah/"
     ],
     "dailyEligible": true
   },
@@ -1099,7 +1100,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/",
+      "Source: https://www.officialcharts.com/albums/tom-jones-delilah/"
     ],
     "dailyEligible": true
   },
@@ -1168,7 +1170,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.lpdiscography.com/?interpret=548&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=548&page=discography",
+      "Source: https://www.qobuz.com/us-en/album/delilah-tom-jones/0004228204862"
     ],
     "dailyEligible": true
   },
@@ -1237,7 +1240,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "B-sides",
-      "Source: https://austriancharts.at/song/tom-jones/help-yourself-44"
+      "Source: https://austriancharts.at/song/tom-jones/help-yourself-44",
+      "Source: https://www.lescharts.com/showitem.asp?cat=s&interpret=Tom+Jones&titel=Help+Yourself",
+      "Source: https://vedettesbritanniques.retrojeunesse60.com/tom.jones.htm"
     ],
     "dailyEligible": true
   },
@@ -1260,7 +1265,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Song origins",
-      "Source: https://austriancharts.at/song/tom-jones/help-yourself-44"
+      "Source: https://austriancharts.at/song/tom-jones/help-yourself-44",
+      "Source: https://www.lescharts.com/showitem.asp?cat=s&interpret=Tom+Jones&titel=Help+Yourself"
     ],
     "dailyEligible": true
   },
@@ -1383,7 +1389,7 @@ const questions = [
     "id": "music_23561",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which 1968 Tom Jones single reached number 14 on the UK Singles Chart?",
+    "question": "Which Tom Jones single first charted in December 1968 and reached number 14 on the UK Singles Chart?",
     "answers": [
       "A Minute of Your Time",
       "Delilah",
@@ -1398,7 +1404,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/",
+      "Source: https://www.officialcharts.com/songs/tom-jones-a-minute-of-your-time/"
     ],
     "dailyEligible": true
   },
@@ -1513,7 +1520,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tomjones.com/info"
+      "Source: https://www.tomjones.com/info",
+      "Source: https://tvpopdiaries.co.uk/thisistom.html"
     ],
     "dailyEligible": true
   },
@@ -1536,7 +1544,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tomjones.com/info"
+      "Source: https://www.tomjones.com/info",
+      "Source: https://tvpopdiaries.co.uk/thisistom.html"
     ],
     "dailyEligible": true
   },
@@ -1559,7 +1568,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://www.tomjones.com/info"
+      "Source: https://www.tomjones.com/info",
+      "Source: https://tvpopdiaries.co.uk/thisistom.html"
     ],
     "dailyEligible": true
   },
@@ -1582,7 +1592,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Awards",
-      "Source: https://goldenglobes.com/person/tom-jones/"
+      "Source: https://goldenglobes.com/person/tom-jones/",
+      "Source: https://goldenglobes.com/tv-show/this-is-tom-jones/"
     ],
     "dailyEligible": true
   },
@@ -1628,7 +1639,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Concert recordings",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=762861"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=762861",
+      "Source: https://www.wholelottavinyl.com/record/tom-jones-live-in-las-vegas-8b199c84"
     ],
     "dailyEligible": true
   },
@@ -1651,7 +1663,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Live recordings",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=762861"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=762861",
+      "Source: https://www.wholelottavinyl.com/record/tom-jones-live-in-las-vegas-8b199c84"
     ],
     "dailyEligible": true
   },
@@ -1674,7 +1687,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Live recordings",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=762861"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=762861",
+      "Source: https://www.wholelottavinyl.com/record/tom-jones-live-in-las-vegas-8b199c84"
     ],
     "dailyEligible": true
   },
@@ -1697,7 +1711,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/"
+      "Source: https://www.officialcharts.com/artist/11640/TOM-JONES/",
+      "Source: https://www.officialcharts.com/albums/tom-jones-tom-jones-live-in-las-vegas/"
     ],
     "dailyEligible": true
   },
