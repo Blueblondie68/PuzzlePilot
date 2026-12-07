@@ -4030,7 +4030,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Production",
-      "Source: https://www.tomjones.com/blog/discography/carrying-a-torch"
+      "Source: https://www.tomjones.com/blog/discography/carrying-a-torch",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/carrying-a-torch-album_fhupgf.html"
     ],
     "dailyEligible": true
   },
@@ -4053,7 +4054,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Album tracks",
-      "Source: https://www.tomjones.com/blog/discography/carrying-a-torch"
+      "Source: https://www.tomjones.com/blog/discography/carrying-a-torch",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/carrying-a-torch-album_fhupgf.html"
     ],
     "dailyEligible": true
   },
@@ -4076,7 +4078,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/carrying-a-torch-album_fhupgf.html"
     ],
     "dailyEligible": true
   },
@@ -4099,7 +4102,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/carrying-a-torch-album_fhupgf.html"
     ],
     "dailyEligible": true
   },
@@ -4122,7 +4126,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/carrying-a-torch-album_fhupgf.html"
     ],
     "dailyEligible": true
   },
@@ -4145,7 +4150,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)"
+      "Source: https://en.wikipedia.org/wiki/Carrying_a_Torch_(Tom_Jones_album)",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/carrying-a-torch-album_fhupgf.html"
     ],
     "dailyEligible": true
   },
@@ -4153,7 +4159,7 @@ const questions = [
     "id": "music_23678",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Complete the title of the final track on Carrying a Torch: Old Flame ___.",
+    "question": "Complete the title of the final track on Carrying a Torch, as listed in Tom Jones's official online discography: Old Flame ___.",
     "answers": [
       "Blue",
       "Red",
@@ -4168,7 +4174,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Missing title word",
-      "Source: https://www.tomjones.com/blog/discography/carrying-a-torch"
+      "Source: https://www.tomjones.com/blog/discography/carrying-a-torch",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/carrying-a-torch-album_fhupgf.html",
+      "Source: https://www.allmusic.com/album/carrying-a-torch-mw0001191372"
     ],
     "dailyEligible": true
   },
@@ -4191,7 +4199,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Record labels",
-      "Source: https://www.tomjones.com/blog/tomography/1994-swinging-the-lead"
+      "Source: https://www.tomjones.com/blog/tomography/1994-swinging-the-lead",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/the-lead-and-how-to-swing-it-album_frghfu.html"
     ],
     "dailyEligible": true
   },
@@ -4260,7 +4269,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/the-lead-and-how-to-swing-it-album_frghfu.html"
     ],
     "dailyEligible": true
   },
@@ -4283,7 +4293,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/the-lead-and-how-to-swing-it-album_frghfu.html"
     ],
     "dailyEligible": true
   },
@@ -4306,7 +4317,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/the-lead-and-how-to-swing-it-album_frghfu.html"
     ],
     "dailyEligible": true
   },
@@ -4329,7 +4341,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/the-lead-and-how-to-swing-it-album_frghfu.html"
     ],
     "dailyEligible": true
   },
@@ -4337,7 +4350,7 @@ const questions = [
     "id": "music_23686",
     "category": "Music",
     "topic": "Tom Jones",
-    "question": "Which ELO member wrote Lift Me Up for Tom Jones's 1994 album?",
+    "question": "Which ELO member wrote and produced Tom Jones's 1994 recording of Lift Me Up?",
     "answers": [
       "Jeff Lynne",
       "Bev Bevan",
@@ -4352,7 +4365,9 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/the-lead-and-how-to-swing-it-album_frghfu.html",
+      "Source: https://musicbrainz.org/release/c2c5e14e-aaa6-447b-a030-6df0fb391c6a"
     ],
     "dailyEligible": true
   },
@@ -4375,7 +4390,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/the-lead-and-how-to-swing-it-album_frghfu.html"
     ],
     "dailyEligible": true
   },
@@ -4398,7 +4414,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It"
+      "Source: https://en.wikipedia.org/wiki/The_Lead_and_How_to_Swing_It",
+      "Source: https://www.chartsurfer.de/artist/tom-jones/the-lead-and-how-to-swing-it-album_frghfu.html"
     ],
     "dailyEligible": true
   },
@@ -4421,7 +4438,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Awards",
-      "Source: https://www.tomjones.com/blog?category=Tomography&offset=820455570000"
+      "Source: https://www.tomjones.com/blog?category=Tomography&offset=820455570000",
+      "Source: https://thetvdb.com/series/mtv-europe-music-awards/episodes/4438876"
     ],
     "dailyEligible": true
   },
@@ -4444,7 +4462,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.thechieftains.com/long-black-veil/"
+      "Source: https://www.thechieftains.com/long-black-veil/",
+      "Source: https://www.prestomusic.com/jazz/products/8338279--the-long-black-veil"
     ],
     "dailyEligible": true
   },
@@ -4467,7 +4486,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Collaborations",
-      "Source: https://www.thechieftains.com/long-black-veil/"
+      "Source: https://www.thechieftains.com/long-black-veil/",
+      "Source: https://www.prestomusic.com/jazz/products/8338279--the-long-black-veil"
     ],
     "dailyEligible": true
   },
@@ -4490,7 +4510,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/gb-en/album/the-long-black-veil-the-chieftains/0090266270224"
+      "Source: https://www.qobuz.com/gb-en/album/the-long-black-veil-the-chieftains/0090266270224",
+      "Source: https://www.prestomusic.com/jazz/products/8338279--the-long-black-veil"
     ],
     "dailyEligible": true
   },
@@ -4513,7 +4534,8 @@ const questions = [
       "Artist: Tom Jones",
       "Pop",
       "Television",
-      "Source: https://tv.apple.com/gb/episode/marge-gets-a-job/umc.cmc.2wdq5hktft4qa4giwiei0m06q?showId=umc.cmc.1kfo3z1jtaj8ff6wsh9cvxbwu"
+      "Source: https://tv.apple.com/gb/episode/marge-gets-a-job/umc.cmc.2wdq5hktft4qa4giwiei0m06q?showId=umc.cmc.1kfo3z1jtaj8ff6wsh9cvxbwu",
+      "Source: https://www.simpsonsarchive.com/episodeguide/season4.html"
     ],
     "dailyEligible": true
   },
