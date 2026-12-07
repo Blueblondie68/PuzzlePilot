@@ -36,3 +36,14 @@ The cumin photograph includes identifying packaging. Fennel and mustard seeds re
 | Subject | Question ID | Attribution |
 | --- | --- | --- |
 | Fennel seeds | seedpic_00007 | [Asset and credits](attribution.md) |
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Caraway seeds | seedpic_00008 | [Asset and credits](attribution.md) |
+| Fenugreek seeds | seedpic_00009 | [Asset and credits](attribution.md) |
+| Caraway seeds | seedpic_00008 | [Asset and credits](attribution.md) |
+| Fenugreek seeds | seedpic_00009 | [Asset and credits](attribution.md) |
+
+Fenugreek and caraway have usable close-ups. The sesame photograph still lacks the detail needed for confident identification.

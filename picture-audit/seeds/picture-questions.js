@@ -168,5 +168,53 @@ module.exports = [
       "file": "pp_0772896153ab.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "seedpic_00008",
+    "category": "Food & Drink",
+    "topic": "Caraway seeds",
+    "question": "Which seeds are pictured with elongated brown bodies that curve and taper?",
+    "answers": [
+      "Caraway seeds",
+      "Poppy seeds",
+      "Pumpkin seeds",
+      "Coriander seeds"
+    ],
+    "correctAnswer": "Caraway seeds",
+    "difficulty": "Hard",
+    "tags": [
+      "Caraway seeds",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_b83913ecac84.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "seedpic_00009",
+    "category": "Food & Drink",
+    "topic": "Fenugreek seeds",
+    "question": "Which seeds are pictured as small angular yellow-brown seeds with a deep groove?",
+    "answers": [
+      "Linseeds",
+      "Fenugreek seeds",
+      "Sunflower seeds",
+      "Poppy seeds"
+    ],
+    "correctAnswer": "Fenugreek seeds",
+    "difficulty": "Hard",
+    "tags": [
+      "Fenugreek seeds",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_9fd573e3b6bb.jpg"
+    },
+    "dailyEligible": true
   }
 ];
