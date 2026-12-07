@@ -649,9 +649,9 @@ Expansion added 5 questions, IDs `film_16318`–`film_16322`, for 19 total. Adde
 
 Expansion added 6 questions, IDs `film_16323`–`film_16328`, for 22 total. Expanded both adaptations with supporting cast, source novel and production credits. The projects’ specialist stunt awards and full location lists remain follow-up research.
 
-**Final coverage review in progress.** Added three questions, `film_16424`–`film_16426`, for 25 total. Reviewed the 2013 MTV Best Action Sequence nomination for the first film and the Baton Rouge and Lafayette Square listings for the sequel. The MTV nomination is an action-category credit. The remaining specialist stunt awards and complete location list still need verification. The streaming continuity stays outside this film pack. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16424`–`film_16426`, for 25 total. Reviewed the 2013 MTV Best Action Sequence nomination for the first film and the Baton Rouge and Lafayette Square listings for the sequel. The MTV nomination is an action-category credit. The remaining specialist stunt awards and complete location list still need verification. The streaming continuity stays outside this film pack.
 
-
+**Signed off.** 25 questions across both films. The later film’s named Louisiana locations and the original film’s MTV action nomination are covered. The reviewed Taurus records did not corroborate a further specialist stunt award. Full location inventories would require production documentation beyond the published records. The later streaming series remains a separate continuity.
 
 ### Pack 985 — Jack Ryan
 
@@ -689,4 +689,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981 and 989. The earlier research passes remain open wherever noted. Resume at Pack 983 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981, 983 and 989. The earlier research passes remain open wherever noted. Resume at Pack 985 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
