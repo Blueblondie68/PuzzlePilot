@@ -969,5 +969,27 @@ module.exports = [
                 "Broadcast",
                 "Source: https://www.paleycenter.org/collection/item?item=B%3A33421"
             ]
+        },
+        {
+            "id": "film_16470",
+            "question": "Which organisation honoured Danny Elfman for his Hulk score at its 2004 Film and Television Awards?",
+            "answers": [
+                "BAFTA",
+                "The Recording Academy",
+                "ASCAP",
+                "BMI"
+            ],
+            "correctAnswer": "BMI",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hulk",
+            "category": "Film",
+            "tags": [
+                "Hulk franchise",
+                "Film: Hulk",
+                "2003",
+                "Music awards",
+                "Source: https://www.bmi.com/news/2004_bmi_film_tv_awards"
+            ]
         }
 ];
