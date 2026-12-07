@@ -197,3 +197,9 @@ Held record (not playable):
   "dailyEligible": true
 }
 ```
+
+## Systematic archive similarity review — completed 7 December 2026
+
+Screened the remaining 163 candidates, music_23339–music_23501, against all 103,550 archived records using the established TF-IDF unigram/bigram cosine method (threshold >=0.45, or identical normalized answer with score >=0.25). 16,878,650 comparisons; 104 flagged pairs reviewed. No additional duplicate facts: chart templates concern different recordings; Absolute Beginners film role differs from song identification; Dancing in the Street filming site and director differ from artist identification; Ashes to Ashes stamps differ from the television title reference.
+
+Reran all six batches together: 543 original written candidates, 103,550 archived records, 56,227,650 comparisons, 257 flagged pairs. Confirmed archived music_1432 asks 'Which artist recorded Nite Flights?' (The Walker Brothers), matching held candidate music_23270 (cosine 0.577). Remaining 256 flagged pairs test distinct facts. Archive-wide lexical similarity screening complete; no guarantee against all possible semantic paraphrases. 542 playable written questions plus one staged picture = 543; held ID music_23270 reserved. No further question changes. Recheck current master/staging allocations and changed content before eventual connection; picture rendering and user-facing credit display remain to be tested. Render deployment hold remains in place. Nothing connected to master or Render.
