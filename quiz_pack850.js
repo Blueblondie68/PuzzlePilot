@@ -3358,6 +3358,811 @@ const questions = [
       "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_23105",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who photographed the original Young Americans album cover?",
+    "answers": [
+      "Steve Schapiro",
+      "Brian Duffy",
+      "Eric Stephen Jacobs",
+      "Terry O'Neill"
+    ],
+    "correctAnswer": "Eric Stephen Jacobs",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/young-americans"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23106",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who produced the majority of Young Americans, apart from the two tracks recorded with John Lennon?",
+    "answers": [
+      "Ken Scott",
+      "Gus Dudgeon",
+      "Nile Rodgers",
+      "Tony Visconti"
+    ],
+    "correctAnswer": "Tony Visconti",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/young-americans"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23107",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which producer worked with Bowie on the Young Americans tracks Fame and Across the Universe?",
+    "answers": [
+      "Harry Maslin",
+      "Ken Scott",
+      "Tony Visconti",
+      "David Richards"
+    ],
+    "correctAnswer": "Harry Maslin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/young-americans"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23108",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "At which Philadelphia recording studio did Bowie record much of Young Americans?",
+    "answers": [
+      "Electric Lady",
+      "Sigma Sound",
+      "Cherokee",
+      "Trident"
+    ],
+    "correctAnswer": "Sigma Sound",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/2014/2014/12/08/young-americans-is-next-40th-anniversary-picture-disc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23109",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which New York recording studio hosted Bowie's session with John Lennon that produced Fame?",
+    "answers": [
+      "The Hit Factory",
+      "Record Plant Los Angeles",
+      "Electric Lady",
+      "Sigma Sound"
+    ],
+    "correctAnswer": "Electric Lady",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://www.davidbowie.com/about/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23110",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist shares the songwriting credit for Fame with Bowie and John Lennon?",
+    "answers": [
+      "Earl Slick",
+      "Mick Ronson",
+      "Adrian Belew",
+      "Carlos Alomar"
+    ],
+    "correctAnswer": "Carlos Alomar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/2015/2015/04/27/fame-is-next-40th-anniversary-picture-disc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23111",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Young Americans song shares a writing credit between Bowie and Luther Vandross?",
+    "answers": [
+      "Fascination",
+      "Win",
+      "Right",
+      "Can You Hear Me?"
+    ],
+    "correctAnswer": "Fascination",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/young-americans"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23112",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the original title of Luther Vandross's composition that Bowie adapted as Fascination?",
+    "answers": [
+      "Never Too Much",
+      "Funky Music (Is a Part of Me)",
+      "The Glow of Love",
+      "Give Me the Reason"
+    ],
+    "correctAnswer": "Funky Music (Is a Part of Me)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/2005/2005/07/02/luther-vandross-dies-aged-54"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23113",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which Young Americans track appeared on the B-side of the original Fame single?",
+    "answers": [
+      "Win",
+      "Can You Hear Me?",
+      "Right",
+      "Fascination"
+    ],
+    "correctAnswer": "Right",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.davidbowie.com/2015/2015/04/27/fame-is-next-40th-anniversary-picture-disc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23114",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which television programme featured Bowie performing Golden Years in November 1975?",
+    "answers": [
+      "American Bandstand",
+      "Midnight Special",
+      "Top of the Pops",
+      "Soul Train"
+    ],
+    "correctAnswer": "Soul Train",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.davidbowie.com/2015/2015/04/27/fame-is-next-40th-anniversary-picture-disc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23115",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which bassist was part of the band assembled for the Fame recording session, according to Tony Visconti?",
+    "answers": [
+      "Emir Ksasan",
+      "George Murray",
+      "Trevor Bolder",
+      "Herbie Flowers"
+    ],
+    "correctAnswer": "Emir Ksasan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2020/9/20/fame-1-on-billboard-hot-100-45-years-ago-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23116",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which drummer took part in Bowie's Fame session with John Lennon?",
+    "answers": [
+      "Aynsley Dunbar",
+      "Dennis Davis",
+      "Mick Woodmansey",
+      "Greg Errico"
+    ],
+    "correctAnswer": "Dennis Davis",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog/2020/9/20/fame-1-on-billboard-hot-100-45-years-ago-today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23117",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which backing vocalist performed alongside Luther Vandross and Robin Clark on Young Americans?",
+    "answers": [
+      "Dana Gillespie",
+      "Cyndi Lauper",
+      "Ava Cherry",
+      "Merry Clayton"
+    ],
+    "correctAnswer": "Ava Cherry",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://www.davidbowie.com/blog?offset=1751574023527"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23118",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track opens the second side of the original Young Americans LP?",
+    "answers": [
+      "Win",
+      "Fascination",
+      "Across the Universe",
+      "Somebody Up There Likes Me"
+    ],
+    "correctAnswer": "Somebody Up There Likes Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23119",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "What was the title of the unreleased 1974 album that evolved into Young Americans?",
+    "answers": [
+      "The Gouster",
+      "The Leon Suites",
+      "Metrobolist",
+      "Toy"
+    ],
+    "correctAnswer": "The Gouster",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Unreleased albums",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23120",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which 2016 career-spanning box set first issued The Gouster as a complete album?",
+    "answers": [
+      "Five Years (1969–1973)",
+      "Who Can I Be Now? (1974–1976)",
+      "A New Career in a New Town (1977–1982)",
+      "Loving the Alien (1983–1988)"
+    ],
+    "correctAnswer": "Who Can I Be Now? (1974–1976)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Box sets",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23121",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track from The Gouster first appeared as a single in 1979?",
+    "answers": [
+      "It's Gonna Be Me",
+      "Who Can I Be Now?",
+      "John, I'm Only Dancing (Again)",
+      "Win"
+    ],
+    "correctAnswer": "John, I'm Only Dancing (Again)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23122",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which track from The Gouster first appeared on the 1990 Young Americans reissue and received an alternative mix with strings in 2007?",
+    "answers": [
+      "Right",
+      "Fame",
+      "Fascination",
+      "It's Gonna Be Me"
+    ],
+    "correctAnswer": "It's Gonna Be Me",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23123",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which photographer's work was used for the 2016 Re:Call 2 sleeve featuring the Station to Station sessions?",
+    "answers": [
+      "Geoff MacCormack",
+      "Mick Rock",
+      "Steve Schapiro",
+      "Brian Ward"
+    ],
+    "correctAnswer": "Geoff MacCormack",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23124",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Under which name was Geoff MacCormack also credited as Bowie's backing vocalist?",
+    "answers": [
+      "Earl Slick",
+      "Warren Peace",
+      "Ava Cherry",
+      "Mike Garson"
+    ],
+    "correctAnswer": "Warren Peace",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Collaborators",
+      "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23125",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who co-produced Station to Station with Bowie?",
+    "answers": [
+      "Tony Visconti",
+      "Ken Scott",
+      "Harry Maslin",
+      "Brian Eno"
+    ],
+    "correctAnswer": "Harry Maslin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.davidbowie.com/station-to-station"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23126",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which studio in Los Angeles was used to record Station to Station in 1975?",
+    "answers": [
+      "Sunset Sound",
+      "Gold Star Studios",
+      "Sound City",
+      "Cherokee Studios"
+    ],
+    "correctAnswer": "Cherokee Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Recording locations",
+      "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23127",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who took the photograph used on the Station to Station album sleeve?",
+    "answers": [
+      "Steve Schapiro",
+      "Eric Stephen Jacobs",
+      "Mick Rock",
+      "Brian Duffy"
+    ],
+    "correctAnswer": "Steve Schapiro",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/station-to-station"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23128",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which E Street Band keyboard player contributed to Station to Station?",
+    "answers": [
+      "Danny Federici",
+      "Roy Bittan",
+      "David Sancious",
+      "Charles Giordano"
+    ],
+    "correctAnswer": "Roy Bittan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23129",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which bassist played on Station to Station?",
+    "answers": [
+      "Trevor Bolder",
+      "Willie Weeks",
+      "George Murray",
+      "Doug Rauch"
+    ],
+    "correctAnswer": "George Murray",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23130",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which guitarist, alongside Carlos Alomar, played on Station to Station?",
+    "answers": [
+      "Mick Ronson",
+      "Adrian Belew",
+      "Peter Frampton",
+      "Earl Slick"
+    ],
+    "correctAnswer": "Earl Slick",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Session musicians",
+      "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23131",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song begins the second side of the original Station to Station LP?",
+    "answers": [
+      "TVC 15",
+      "Stay",
+      "Golden Years",
+      "Word on a Wing"
+    ],
+    "correctAnswer": "TVC 15",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23132",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which composer co-wrote Wild Is the Wind with lyricist Ned Washington?",
+    "answers": [
+      "Henry Mancini",
+      "Dimitri Tiomkin",
+      "Bernard Herrmann",
+      "Elmer Bernstein"
+    ],
+    "correctAnswer": "Dimitri Tiomkin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.davidbowie.com/station-to-station"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23133",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which single followed Golden Years as the second release from Station to Station?",
+    "answers": [
+      "Stay",
+      "Wild Is the Wind",
+      "TVC 15",
+      "Word on a Wing"
+    ],
+    "correctAnswer": "TVC 15",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://www.davidbowie.com/2016/2016/03/07/tvc-15-rsd-40th-anniversary-picture-disc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23134",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "By what name is Bowie's 1976 Station to Station tour also known?",
+    "answers": [
+      "Serious Moonlight",
+      "Sound+Vision",
+      "Glass Spider",
+      "Isolar"
+    ],
+    "correctAnswer": "Isolar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Touring",
+      "Source: https://www.davidbowie.com/2016/2016/09/13/wcibn-album-focus-live-nassau-coliseum-76-2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23135",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which New York locality was the 1976 concert issued as Live Nassau Coliseum '76 recorded?",
+    "answers": [
+      "Uniondale",
+      "Buffalo",
+      "Albany",
+      "Rochester"
+    ],
+    "correctAnswer": "Uniondale",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/2016/2016/09/13/wcibn-album-focus-live-nassau-coliseum-76-2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23136",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Who wrote the sleeve notes for the 2010 Station to Station special edition?",
+    "answers": [
+      "Kevin Cann",
+      "Cameron Crowe",
+      "Paul Morley",
+      "Nicholas Pegg"
+    ],
+    "correctAnswer": "Cameron Crowe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Archival releases",
+      "Source: https://www.davidbowie.com/2010/2010/07/01/s2s-special-and-deluxe-edition-boxes-due-in-september"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23137",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which song from the Nassau concert was included in an extended alternative mix on the 2010 digital download?",
+    "answers": [
+      "Fame",
+      "Changes",
+      "Panic in Detroit",
+      "Rebel Rebel"
+    ],
+    "correctAnswer": "Panic in Detroit",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Live recordings",
+      "Source: https://www.davidbowie.com/2010/2010/07/01/s2s-special-and-deluxe-edition-boxes-due-in-september"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23138",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "Which photographer contributed live Nassau concert photographs to the 2010 Station to Station deluxe edition?",
+    "answers": [
+      "Terry O'Neill",
+      "Brian Duffy",
+      "Vernon Dewhurst",
+      "Andrew Kent"
+    ],
+    "correctAnswer": "Andrew Kent",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Artwork",
+      "Source: https://www.davidbowie.com/2010/2010/07/01/s2s-special-and-deluxe-edition-boxes-due-in-september"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_23139",
+    "category": "Music",
+    "topic": "David Bowie",
+    "question": "In which year did Station to Station receive its 50th-anniversary half-speed mastered vinyl edition?",
+    "answers": [
+      "2026",
+      "2024",
+      "2025",
+      "2027"
+    ],
+    "correctAnswer": "2026",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "David Bowie",
+      "Artist: David Bowie",
+      "Pop/Rock",
+      "Anniversary releases",
+      "Source: https://www.davidbowie.com/blog/2026/1/23/station-to-station-50th-anniversary-vinyl-out-now"
+    ],
+    "dailyEligible": true
   }
 ];
 
