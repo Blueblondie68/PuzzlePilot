@@ -546,4 +546,60 @@ The BAFTA nomination is covered by ID 65730.
 | 15 Dec | [I Saw Mommy Killing Santa Claus](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65831, 65832 | major incidents, patient outcomes | Locate the lake shoot and verify Connor's outcome |
 | 15 Dec | [Mistletoe and Rum](https://www.digitalspy.com/soaps/casualty/a444693/casualty-sunetra-sarker-directs-new-red-button-special/) | 2 · 65837, 65838 | production, special episodes | Confirm the pub location and supporting credits |
 
-The [BAFTA archive](https://www.bafta.org/awards/television/soap-and-continuing-drama/) lists Holby City among the 2012 nominees. Further research includes other awards and production credits, related-programme appearances and minor guests for episodes with summary-only coverage.
+The [BAFTA archive](https://www.bafta.org/awards/television/soap-and-continuing-drama/) lists Holby City among the 2012 nominees. [Nurse Factor](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Nurse_Factor), released 28 December 2012, remains to be researched for Pack 1190 (zero questions). Further research includes other awards and production credits, related-programme appearances and minor guests for episodes with summary-only coverage.
+
+## 2013 · Pack 1192
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 5 Jan | [Rabbits in Headlights](https://www.holby.tv/s27-e17/) | 3 · 65839, 65840, 65841 | major incidents, arrival, production | Coach passengers and crash filming site |
+| 5 Jan | [Gone in Sixty Seconds](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Gone_in_Sixty_Seconds) | 2 · 65933, 65934 | special episodes, production | Verify coach filming site and cast credits |
+| 12 Jan | [Smoke and Mirrors](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65842, 65843 | family, departure | Student incident and bereavement credits |
+| 19 Jan | [No Other Medicine](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65844, 65845 | patient outcomes, guest characters | Lauren's condition and Wayne's outcome |
+| 26 Jan | [Broken Heart Syndrome](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65846, 65847 | patient cases, storyline | Youth institute scenes and alternate surname spellings |
+| 2 Feb | [Life Goes On](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65848, 65849 | storyline, departure | Danny's treatment and links to Holby City |
+| 9 Feb | [If Not for You](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65850, 65851 | return, patient cases | Rabies result and Craig's guest credit |
+| 16 Feb | [Ostrich Syndrome](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65852, 65853 | patient cases, major incidents | Leukaemia case and supporting credits |
+| 23 Feb | [Though Lovers Be Lost](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65854, 65855 | career, production | Elderly patient and son's outcomes |
+| 2 Mar | [Brave New World](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65856, 65857 | storyline, patient cases | Race and explosion filming sites |
+| 9 Mar | [Cross Roads](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65858, 65859 | patient cases, career | Brain injury outcome and guest cast |
+| 16 Mar | [With and Without You](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65860, 65861 | career, storyline | Marital dispute and respite case credits |
+| 23 Mar | [And the Walls Come Tumbling Down](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65862, 65863 | accidents, guest characters | Fairground location and casualties |
+| 30 Mar | [Punch Drunk Love](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65864, 65865 | guest cases, relationships | Boxer's diagnosis and guest cast |
+| 6 Apr | [Hidden](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65866, 65867 | guest cases, patient cases | School injuries and boy's diagnosis |
+| 13 Apr | [Unsilenced](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65868, 65869 | storyline, guest cases | Safeguarding outcome and guest roles |
+| 20 Apr | [Family Matters](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65870, 65871 | family, patient cases | Crash injuries and depression case credits |
+| 27 Apr | [Human Resources](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65872, 65873 | guest characters, guest cases | Godfrey's diagnosis and robbery outcomes |
+| 4 May | [The Morning After](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65874, 65875 | cast, accidents | Police case and infant treatment |
+| 11 May | [Isolated Incident](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65876, 65877 | patient cases, storyline | Toxic substance and patient outcome |
+| 25 May | [The Milk of Human Kindness](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65878, 65879 | patient cases, storyline | Infant diagnosis and additional cases |
+| 1 Jun | [Love Is the Drug](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65880, 65881 | storyline, production | Stabbing victim and long-term illness credits |
+| 8 Jun | [You Always Hurt the One You Love](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65882, 65883 | departure, guest cases | Poisoning case and mouse owner's credit |
+| 15 Jun | [Garage Flowers](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65884, 65885 | guest cases, storyline | Dementia case and paternity outcome |
+| 22 Jun | [What Goes Up](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65886, 65887 | patient cases, storyline | Tower-block filming and surgical outcome |
+| 29 Jun | [Letting Go](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65888, 65889 | accidents, storyline | Family names and shop robbery credits |
+| 6 Jul | [A History of Violence](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65890, 65891 | guest cases, storyline | Child protection outcome and guest cast |
+| 13 Jul | [Secrets and Lies](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65892, 65893 | major incidents, patient cases | Prison filming site and passenger injuries |
+| 20 Jul | [Mistakes Happen](https://en.wikipedia.org/wiki/Casualty_series_27) | 2 · 65894, 65895 | storyline, family | Prison riot and sisters' treatment |
+| 3 Aug | [Bedside Manners](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65896, 65897 | guest cases, rescues | Baby-carrier robbery guest credits |
+| 10 Aug | [Once There Was a Way Home – Part One](https://en.wikipedia.org/wiki/Casualty_series_28) | 3 · 65898, 65899, 65900 | arrival, accidents, cast | Hoarding case outcome and full credits |
+| 17 Aug | [Once There Was a Way Home – Part Two](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65901, 65902 | career, rescues | Immigration case and crash survivor credits |
+| 24 Aug | [What You Believe](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65903, 65904 | rescues, guest cases | Water rescue location and patient outcomes |
+| 31 Aug | [Waiting for a Star to Fall](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65905, 65906 | major incidents, rescues | Bus stunt location and Lucy's cast credit |
+| 14 Sep | [Scars](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65907, 65908 | guest cases, relationships | Brothers' outcomes and guest credits |
+| 21 Sep | [Gloves Off](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65909, 65910 | accidents, guest characters | Dee's diagnosis and guest actor |
+| 28 Sep | [The Longest Day](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65911, 65912 | patient cases, storyline | Peter's deterioration and treatment |
+| 5 Oct | [Love Hurts](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65913, 65914 | guest cases, production | Birth outcome and crash guest credits |
+| 12 Oct | [The Memory of Water](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65915, 65916 | patient cases, accidents | Andrew's outcome and surfer cast |
+| 19 Oct | [Crush Syndrome](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65917, 65918 | rescues, storyline | Yard filming and rescue outcome |
+| 26 Oct | [Three's a Crowd](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65919, 65920 | guest cases, storyline | Wedding guest and plumbing cases |
+| 2 Nov | [Badge of Honour](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65921, 65922 | guest cast, guest cases | Officer's outcome and Callum's treatment |
+| 2 Nov | [Scars and Nightmares](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Scars_and_Nightmares) | 2 · 65935, 65936 | special episodes, guest characters | Verify centre location and Kenny’s credit |
+| 16 Nov | [Rock and a Hard Place](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65923, 65924 | guest cases, patient cases | Rugby diagnoses and funeral cast |
+| 23 Nov | [Between the Cracks](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65925, 65926 | accidents, career | George and Skelly's full credits |
+| 30 Nov | [No Place Like Home](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65927, 65928 | guest characters, patient cases | Tommy's treatment and George's outcome |
+| 7 Dec | [What a Wonderful Life](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65929, 65930 | career, guest cases | Brothers' injuries and dance venue |
+| 14 Dec | [Away in a Manger](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65931, 65932 | wedding, guest cases | Wedding and barn locations and Peter's outcome |
+| 14 Dec | [The Spirit of Christmas](https://en.wikipedia.org/wiki/List_of_Casualty_specials#The_Spirit_of_Christmas) | 2 · 65937, 65938 | special episodes, production | Verify Ania’s credit and shooting location |
+
+Most regular episodes still need independent checks against full recaps or original credits. Other awards, production locations and related-programme appearances remain open.
