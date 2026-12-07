@@ -1825,6 +1825,81 @@ const questions = [
       "file": "pp_ea8a6839f458.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00132",
+    "category": "Music",
+    "topic": "Blondie",
+    "question": "Which band is fronted by Debbie Harry, pictured here singing in New York?",
+    "answers": [
+      "Talking Heads",
+      "Blondie",
+      "The Go-Go’s",
+      "The Pretenders"
+    ],
+    "correctAnswer": "Blondie",
+    "difficulty": "Medium",
+    "tags": [
+      "Blondie",
+      "Music",
+      "Picture Identification",
+      "Artist: Blondie",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5431edc8501b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00134",
+    "category": "Music",
+    "topic": "Blossoms",
+    "question": "Which Stockport band is pictured onstage at the Forum in Kentish Town in December 2015?",
+    "answers": [
+      "Courteeners",
+      "Blossoms",
+      "The Coral",
+      "The Charlatans"
+    ],
+    "correctAnswer": "Blossoms",
+    "difficulty": "Medium",
+    "tags": [
+      "Blossoms",
+      "Music",
+      "Picture Identification",
+      "Artist: Blossoms",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_11155ad75a23.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00102",
+    "category": "Music",
+    "topic": "B.o.B",
+    "question": "Which American rapper is pictured in this 2008 photograph?",
+    "answers": [
+      "T.I.",
+      "B.o.B",
+      "Ludacris",
+      "Kid Cudi"
+    ],
+    "correctAnswer": "B.o.B",
+    "difficulty": "Medium",
+    "tags": [
+      "B.o.B",
+      "Music",
+      "Picture Identification",
+      "Artist: B.o.B",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1eac6697495e.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 
