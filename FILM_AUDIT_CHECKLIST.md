@@ -360,6 +360,8 @@ Expansion added 18 questions, IDs `film_15157`–`film_15174`, for 46 total. Add
 
 Expansion added 19 questions, IDs `film_15175`–`film_15193`, for 59 total. Added supporting plot and cast from the short and all six features, the theatrical ending of Army of Darkness, the 2024 Fangoria acting prize and the Evil Dead Burn soundtrack.
 
+**Signed off.** 59 questions. The proof-of-concept short and all six released features have individual coverage. Warner’s streaming announcement independently confirms Evil Dead Burn’s released status. Evil Dead Wrath remains forthcoming, with an announced April 2028 date. The television series remains outside the feature pass. https://press.wbd.com/us/media-release/evil-dead-burn-begins-streaming-exclusively-hbo-max-october-2
+
 ### Pack 917 — The Exorcist
 
 34 new questions, IDs `film_14912`–`film_14945`. Six released features, including both distinct versions of Merrin’s prequel and the director’s cut of the third film. Documentary features about the original and the unrelated television continuity are outside this narrative film pack.
@@ -734,4 +736,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 915 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 917 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
