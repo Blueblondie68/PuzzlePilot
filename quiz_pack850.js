@@ -10148,7 +10148,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Film",
-      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+      "Source: https://catalog.afi.com/Film/69902-YELLOWBEARD?cxt=filmography",
+      "Source: https://watch.plex.tv/en-GB/person/david-bowie?context.unit=HC"
     ],
     "dailyEligible": true
   },
@@ -10171,7 +10172,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Music videos",
-      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+      "Source: https://www.davidbowie.com/1996/1996/03/03/jazzin-for-blue-jean"
     ],
     "dailyEligible": true
   },
@@ -10194,7 +10195,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Film",
-      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+      "Source: https://catalog.afi.com/Film/57719-INTO-THENIGHT"
     ],
     "dailyEligible": true
   },
@@ -10263,7 +10264,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Television",
-      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+      "Source: https://www.tvmaze.com/characters/798880/dream-on-sir-roland-moorecock"
     ],
     "dailyEligible": true
   },
@@ -10286,7 +10287,7 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Film",
-      "Source: https://www.fandango.com/people/david-bowie-76137/film-credits"
+      "Source: https://catalog.afi.com/Film/59304-THE-LINGUINI-INCIDENT"
     ],
     "dailyEligible": true
   },
@@ -10355,7 +10356,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Film",
-      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances",
+      "Source: https://www.bowiewonderworld.com/faq.htm"
     ],
     "dailyEligible": true
   },
@@ -10378,7 +10380,9 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Film",
-      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances",
+      "Source: https://www.bowiewonderworld.com/faq.htm",
+      "Source: https://www.bbfc.co.uk/release/everybody-loves-sunshine-q29sbgvjdglvbjpwwc0zmdmzmty"
     ],
     "dailyEligible": true
   },
@@ -10470,7 +10474,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Animation",
-      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances",
+      "Source: https://www.imdb.com/title/tt0344854/fullcredits"
     ],
     "dailyEligible": true
   },
@@ -10493,7 +10498,9 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Film",
-      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances",
+      "Source: https://www.rottentomatoes.com/m/august/cast-and-crew",
+      "Source: https://www.imdb.com/name/nm0000309?language=en"
     ],
     "dailyEligible": true
   },
@@ -10524,7 +10531,7 @@ const questions = [
     "id": "music_23414",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "What position did the original 1969 release of Space Oddity reach on the UK singles chart?",
+    "question": "What was the UK singles chart peak of Space Oddity during its original 1969 chart run?",
     "answers": [
       "5",
       "1",
@@ -10700,7 +10707,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/",
+      "Source: https://www.officialcharts.com/songs/david-bowie-young-americans/"
     ],
     "dailyEligible": true
   },
@@ -10723,7 +10731,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/",
+      "Source: https://www.davidbowie.com/blog/2020/9/20/fame-1-on-billboard-hot-100-45-years-ago-today"
     ],
     "dailyEligible": true
   },
@@ -10746,7 +10755,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/",
+      "Source: https://www.officialcharts.com/songs/david-bowie-space-oddity-1975/"
     ],
     "dailyEligible": true
   },
@@ -10769,7 +10779,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/"
+      "Source: https://www.officialcharts.com/artist/19138/DAVID-BOWIE/",
+      "Source: https://www.officialcharts.com/songs/david-bowie-golden-years/"
     ],
     "dailyEligible": true
   },
@@ -10838,7 +10849,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/david-bowie-sees-off-sia-to-replace-himself-at-number-1__13758/"
+      "Source: https://www.officialcharts.com/chart-news/david-bowie-sees-off-sia-to-replace-himself-at-number-1__13758/",
+      "Source: https://www.officialcharts.com/Charts/albums-chart/20160205/7502/"
     ],
     "dailyEligible": true
   },
@@ -10861,7 +10873,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Grammy nominations",
-      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+      "Source: https://www.grammy.com/artists/david-bowie/4819/",
+      "Source: https://www.grammy.com/songs/peter-and-the-wolf-album/"
     ],
     "dailyEligible": true
   },
@@ -10884,7 +10897,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Grammy nominations",
-      "Source: https://www.grammy.com/artists/david-bowie/4819/"
+      "Source: https://www.grammy.com/artists/david-bowie/4819/",
+      "Source: https://www.grammy.com/songs/peter-and-the-wolf-album/"
     ],
     "dailyEligible": true
   },
