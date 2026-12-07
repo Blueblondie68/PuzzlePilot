@@ -6156,7 +6156,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live albums",
-      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
+      "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october",
+      "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
     ],
     "dailyEligible": true
   },
@@ -6256,7 +6257,7 @@ const questions = [
     "id": "music_23230",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which Bowie composition from Labyrinth was performed by the actors voicing the Fireys rather than by Bowie?",
+    "question": "Which Bowie composition on the Labyrinth soundtrack features lead vocals by the actors voicing the Fireys?",
     "answers": [
       "Magic Dance",
       "Within You",
@@ -6271,7 +6272,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Soundtracks",
-      "Source: https://www.davidbowie.com/blog/tag/2017%2BJune"
+      "Source: https://www.davidbowie.com/blog/tag/2017%2BJune",
+      "Source: https://sessiondays.com/2018/04/28/1986-soundtrack-labyrinth/"
     ],
     "dailyEligible": true
   },
@@ -6294,7 +6296,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Soundtracks",
-      "Source: https://www.davidbowie.com/blog/tag/2017%2BJune"
+      "Source: https://www.davidbowie.com/blog/tag/2017%2BJune",
+      "Source: https://www.dannyjohnjules.com/labyrinth-30th-anniversary-were-back/"
     ],
     "dailyEligible": true
   },
@@ -6302,14 +6305,14 @@ const questions = [
     "id": "music_23232",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "What was the UK chart peak of the Labyrinth soundtrack album in 1986?",
+    "question": "According to the Official Albums Chart, what was the UK peak of the Labyrinth soundtrack in 1986?",
     "answers": [
-      "21",
+      "38",
       "11",
       "31",
       "41"
     ],
-    "correctAnswer": "21",
+    "correctAnswer": "38",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -6317,7 +6320,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.davidbowie.com/blog/2026/6/27/labyrinth-40th-tell-us-about-your-journey"
+      "Source: https://www.officialcharts.com/albums/trevor-jones-and-david-bowie-labyrinth-ost/",
+      "Source: https://www.officialcharts.com/charts/albums-chart/19860706/7502/"
     ],
     "dailyEligible": true
   },
@@ -6685,7 +6689,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live Aid",
-      "Source: https://www.davidbowie.com/2004"
+      "Source: https://www.davidbowie.com/2004",
+      "Source: https://www.illustrated-db-discography.nl/SongDF.htm"
     ],
     "dailyEligible": true
   },
