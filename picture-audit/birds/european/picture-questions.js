@@ -192,5 +192,53 @@ module.exports = [
       "file": "pp_0801720c77fb.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00052",
+    "category": "Science & Nature",
+    "topic": "Eurasian eagle-owl",
+    "question": "Which bird is pictured with prominent ear tufts and orange eyes?",
+    "answers": [
+      "Snowy owl",
+      "Eurasian eagle-owl",
+      "Little owl",
+      "Barn owl"
+    ],
+    "correctAnswer": "Eurasian eagle-owl",
+    "difficulty": "Medium",
+    "tags": [
+      "Eurasian eagle-owl",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_dacf240a98b4.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00053",
+    "category": "Science & Nature",
+    "topic": "Eurasian spoonbill",
+    "question": "Which bird is pictured spreading its wings, with a wide flattened bill?",
+    "answers": [
+      "White stork",
+      "Little egret",
+      "Sacred ibis",
+      "Eurasian spoonbill"
+    ],
+    "correctAnswer": "Eurasian spoonbill",
+    "difficulty": "Medium",
+    "tags": [
+      "Eurasian spoonbill",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5ee31df6d44d.jpg"
+    },
+    "dailyEligible": true
   }
 ];

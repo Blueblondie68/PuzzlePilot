@@ -91,3 +91,22 @@ A licensed Dalmatian pelican photograph is now staged.
 | African grey parrot | birdpic_00045 | [Asset and credits](worldwide/attribution.md) |
 
 The cassowary lead showed a skull and the emu file had a conflicting rhea caption. The live cassowary alternative and red-crowned crane photograph remain open.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Common buzzard | birdpic_00046 | [Asset and credits](british/attribution.md) |
+| Pheasant | birdpic_00047 | [Asset and credits](british/attribution.md) |
+| Great cormorant | birdpic_00048 | [Asset and credits](british/attribution.md) |
+| Coot | birdpic_00049 | [Asset and credits](british/attribution.md) |
+| Moorhen | birdpic_00050 | [Asset and credits](british/attribution.md) |
+| Goldcrest | birdpic_00051 | [Asset and credits](british/attribution.md) |
+| Eurasian eagle-owl | birdpic_00052 | [Asset and credits](european/attribution.md) |
+| Eurasian spoonbill | birdpic_00053 | [Asset and credits](european/attribution.md) |
+| Southern cassowary | birdpic_00054 | [Asset and credits](worldwide/attribution.md) |
+| Keel-billed toucan | birdpic_00055 | [Asset and credits](worldwide/attribution.md) |
+| Bald eagle | birdpic_00056 | [Asset and credits](worldwide/attribution.md) |
+| Victoria crowned pigeon | birdpic_00057 | [Asset and credits](worldwide/attribution.md) |
+
+The cassowary now has a live photograph. The red-crowned crane and a clearer nuthatch image remain open.

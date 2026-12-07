@@ -672,5 +672,149 @@ module.exports = [
       "file": "pp_48b247f0bced.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00046",
+    "category": "Science & Nature",
+    "topic": "Common buzzard",
+    "question": "Which bird is pictured perched with a hooked bill and mottled brown plumage?",
+    "answers": [
+      "Common buzzard",
+      "Kestrel",
+      "Sparrowhawk",
+      "Peregrine"
+    ],
+    "correctAnswer": "Common buzzard",
+    "difficulty": "Medium",
+    "tags": [
+      "Common buzzard",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_7554a2f4a29b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00047",
+    "category": "Science & Nature",
+    "topic": "Pheasant",
+    "question": "Which bird is pictured with a red facial patch, blue-green head and white neck ring?",
+    "answers": [
+      "Pheasant",
+      "Grey partridge",
+      "Capercaillie",
+      "Red-legged partridge"
+    ],
+    "correctAnswer": "Pheasant",
+    "difficulty": "Easy",
+    "tags": [
+      "Pheasant",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_dd63713da287.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00048",
+    "category": "Science & Nature",
+    "topic": "Great cormorant",
+    "question": "Which bird is pictured with dark plumage and a hooked bill with yellow skin at its base?",
+    "answers": [
+      "Black-throated diver",
+      "Shag",
+      "Great cormorant",
+      "Gannet"
+    ],
+    "correctAnswer": "Great cormorant",
+    "difficulty": "Medium",
+    "tags": [
+      "Great cormorant",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_8465fd71c3e8.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00049",
+    "category": "Science & Nature",
+    "topic": "Coot",
+    "question": "Which bird is pictured with a white bill and frontal shield against dark plumage?",
+    "answers": [
+      "Water rail",
+      "Moorhen",
+      "Coot",
+      "Little grebe"
+    ],
+    "correctAnswer": "Coot",
+    "difficulty": "Easy",
+    "tags": [
+      "Coot",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e9eba615eb35.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00050",
+    "category": "Science & Nature",
+    "topic": "Moorhen",
+    "question": "Which bird is pictured with a red bill tipped in yellow and a white stripe along its flank?",
+    "answers": [
+      "Water rail",
+      "Coot",
+      "Moorhen",
+      "Dipper"
+    ],
+    "correctAnswer": "Moorhen",
+    "difficulty": "Easy",
+    "tags": [
+      "Moorhen",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_3c10b4a82a4c.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00051",
+    "category": "Science & Nature",
+    "topic": "Goldcrest",
+    "question": "Which bird is pictured with a bright crown stripe on its tiny olive-green head?",
+    "answers": [
+      "Goldcrest",
+      "Chiffchaff",
+      "Wren",
+      "Coal tit"
+    ],
+    "correctAnswer": "Goldcrest",
+    "difficulty": "Medium",
+    "tags": [
+      "Goldcrest",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5a7bea588ee1.jpg"
+    },
+    "dailyEligible": true
   }
 ];

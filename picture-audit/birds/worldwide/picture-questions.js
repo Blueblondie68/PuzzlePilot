@@ -216,5 +216,101 @@ module.exports = [
       "file": "pp_20a7293c81f7.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00054",
+    "category": "Science & Nature",
+    "topic": "Southern cassowary",
+    "question": "Which bird is pictured with a helmet-like casque and a blue neck?",
+    "answers": [
+      "Emu",
+      "Ostrich",
+      "Southern cassowary",
+      "Greater rhea"
+    ],
+    "correctAnswer": "Southern cassowary",
+    "difficulty": "Medium",
+    "tags": [
+      "Southern cassowary",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_35eea8f23147.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00055",
+    "category": "Science & Nature",
+    "topic": "Keel-billed toucan",
+    "question": "Which bird is pictured with a large multicoloured bill and a yellow throat?",
+    "answers": [
+      "Toco toucan",
+      "Great hornbill",
+      "Keel-billed toucan",
+      "Rhinoceros hornbill"
+    ],
+    "correctAnswer": "Keel-billed toucan",
+    "difficulty": "Medium",
+    "tags": [
+      "Keel-billed toucan",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e1c41ffc38a4.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00056",
+    "category": "Science & Nature",
+    "topic": "Bald eagle",
+    "question": "Which bird is pictured with a white head and a large yellow hooked bill?",
+    "answers": [
+      "Steller's sea eagle",
+      "Golden eagle",
+      "Osprey",
+      "Bald eagle"
+    ],
+    "correctAnswer": "Bald eagle",
+    "difficulty": "Easy",
+    "tags": [
+      "Bald eagle",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_cba08086fdbc.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00057",
+    "category": "Science & Nature",
+    "topic": "Victoria crowned pigeon",
+    "question": "Which bird is pictured with an elaborate lace-like crest and blue-grey plumage?",
+    "answers": [
+      "Rock dove",
+      "Woodpigeon",
+      "Nicobar pigeon",
+      "Victoria crowned pigeon"
+    ],
+    "correctAnswer": "Victoria crowned pigeon",
+    "difficulty": "Hard",
+    "tags": [
+      "Victoria crowned pigeon",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_847c5d71e8b2.jpg"
+    },
+    "dailyEligible": true
   }
 ];
