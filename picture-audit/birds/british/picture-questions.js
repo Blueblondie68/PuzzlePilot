@@ -816,5 +816,197 @@ module.exports = [
       "file": "pp_5a7bea588ee1.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00058",
+    "category": "Science & Nature",
+    "topic": "Coal tit",
+    "question": "Which tit is pictured with a white stripe down the back of its black head?",
+    "answers": [
+      "Great tit",
+      "Coal tit",
+      "Blue tit",
+      "Marsh tit"
+    ],
+    "correctAnswer": "Coal tit",
+    "difficulty": "Medium",
+    "tags": [
+      "Coal tit",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_048acd55a7b9.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00059",
+    "category": "Science & Nature",
+    "topic": "Greenfinch",
+    "question": "Which garden bird is pictured with olive-green plumage and yellow wing markings?",
+    "answers": [
+      "Greenfinch",
+      "Chaffinch",
+      "Siskin",
+      "Goldfinch"
+    ],
+    "correctAnswer": "Greenfinch",
+    "difficulty": "Medium",
+    "tags": [
+      "Greenfinch",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_0382c654021a.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00060",
+    "category": "Science & Nature",
+    "topic": "Song thrush",
+    "question": "Which garden bird is pictured with dark arrowhead-shaped spots on its pale breast?",
+    "answers": [
+      "Redwing",
+      "Song thrush",
+      "Fieldfare",
+      "Blackbird"
+    ],
+    "correctAnswer": "Song thrush",
+    "difficulty": "Medium",
+    "tags": [
+      "Song thrush",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_e99b612286ca.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00061",
+    "category": "Science & Nature",
+    "topic": "House sparrow",
+    "question": "Which garden bird is pictured with a grey crown and a dark bib?",
+    "answers": [
+      "Tree sparrow",
+      "Dunnock",
+      "House sparrow",
+      "Chaffinch"
+    ],
+    "correctAnswer": "House sparrow",
+    "difficulty": "Easy",
+    "tags": [
+      "House sparrow",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_83342d14d3b7.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00062",
+    "category": "Science & Nature",
+    "topic": "Northern gannet",
+    "question": "Which seabird is pictured in flight with black wingtips and a pale golden head?",
+    "answers": [
+      "Great skua",
+      "Northern gannet",
+      "Herring gull",
+      "Fulmar"
+    ],
+    "correctAnswer": "Northern gannet",
+    "difficulty": "Medium",
+    "tags": [
+      "Northern gannet",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_c634a51983f6.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00063",
+    "category": "Science & Nature",
+    "topic": "Herring gull",
+    "question": "Which gull is pictured with grey upperwings and a red spot near the tip of its yellow bill?",
+    "answers": [
+      "Lesser black-backed gull",
+      "Common gull",
+      "Black-headed gull",
+      "Herring gull"
+    ],
+    "correctAnswer": "Herring gull",
+    "difficulty": "Medium",
+    "tags": [
+      "Herring gull",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_39f28da62b55.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00064",
+    "category": "Science & Nature",
+    "topic": "Guillemot",
+    "question": "Which seabird is pictured with a slim pointed bill and a dark head above white underparts?",
+    "answers": [
+      "Razorbill",
+      "Little auk",
+      "Guillemot",
+      "Atlantic puffin"
+    ],
+    "correctAnswer": "Guillemot",
+    "difficulty": "Medium",
+    "tags": [
+      "Guillemot",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_7402061846b0.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "birdpic_00065",
+    "category": "Science & Nature",
+    "topic": "Razorbill",
+    "question": "Which seabird is pictured with a deep black bill crossed by a narrow white line?",
+    "answers": [
+      "Guillemot",
+      "Atlantic puffin",
+      "Black guillemot",
+      "Razorbill"
+    ],
+    "correctAnswer": "Razorbill",
+    "difficulty": "Medium",
+    "tags": [
+      "Razorbill",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_153b60a292cf.jpg"
+    },
+    "dailyEligible": true
   }
 ];

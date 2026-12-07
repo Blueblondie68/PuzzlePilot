@@ -110,3 +110,18 @@ The cassowary lead showed a skull and the emu file had a conflicting rhea captio
 | Victoria crowned pigeon | birdpic_00057 | [Asset and credits](worldwide/attribution.md) |
 
 The cassowary now has a live photograph. The red-crowned crane and a clearer nuthatch image remain open.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Coal tit | birdpic_00058 | [Asset and credits](british/attribution.md) |
+| Greenfinch | birdpic_00059 | [Asset and credits](british/attribution.md) |
+| Song thrush | birdpic_00060 | [Asset and credits](british/attribution.md) |
+| House sparrow | birdpic_00061 | [Asset and credits](british/attribution.md) |
+| Northern gannet | birdpic_00062 | [Asset and credits](british/attribution.md) |
+| Herring gull | birdpic_00063 | [Asset and credits](british/attribution.md) |
+| Guillemot | birdpic_00064 | [Asset and credits](british/attribution.md) |
+| Razorbill | birdpic_00065 | [Asset and credits](british/attribution.md) |
+
+The garden and seabird additions include a closer razorbill alternative. The red-crowned crane and nuthatch remain open.
