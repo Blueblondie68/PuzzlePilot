@@ -603,3 +603,56 @@ The [BAFTA archive](https://www.bafta.org/awards/television/soap-and-continuing-
 | 14 Dec | [The Spirit of Christmas](https://en.wikipedia.org/wiki/List_of_Casualty_specials#The_Spirit_of_Christmas) | 2 · 65937, 65938 | special episodes, production | Verify Ania’s credit and shooting location |
 
 Most regular episodes still need independent checks against full recaps or original credits. Other awards, production locations and related-programme appearances remain open.
+
+## 2014 · Pack 1194
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 4 Jan | [For Auld Lang Syne](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65939, 65940 | rescues, guest cases | Bar location and singer's credit |
+| 11 Jan | [Bad Timing](https://en.wikipedia.org/wiki/Casualty_series_28) | 3 · 65941, 65942, 65943 | relationships, guest cases, cast | Carol's diagnosis and teacher's outcome |
+| 18 Jan | [Brothers in Arms](https://en.wikipedia.org/wiki/Casualty_series_28) | 3 · 65944, 65945, 65946 | arrival, rescues, cast | Bridge stunt and both patient cases |
+| 25 Jan | [Keeping Schtum](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65947, 65948 | storyline, guest cases | Boy's diagnosis and alley guest credits |
+| 1 Feb | [Blood Is Thicker Than Water](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65949, 65950 | family, storyline | Dancer's family and safeguarding outcome |
+| 8 Feb | [Once in a Lifetime](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65951, 65952 | departure, rescues | Mudflats filming and safeguarding findings |
+| 15 Feb | [Valentine's Day Mascara](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65953, 65954 | storyline, guest cases | Bobby's outcome and magician's credit |
+| 22 Feb | [The Great Pretender](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65955, 65956 | family, guest cases | House site and teenage patient's details |
+| 1 Mar | [The Last Chance Saloon](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65957 | accidents | Sally's diagnosis and intruder's task |
+| 8 Mar | [Survivor's Guilt](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65958, 65959 | guest characters, career | Kenny's actor and B&B location |
+| 15 Mar | [Gravity](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65960, 65961 | family, accidents | Hostages and patient outcomes |
+| 22 Mar | [The Lies We Tell](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65962 | major incidents | Demonstration filming and prisoner credits |
+| 29 Mar | [Valves to Vagrants](https://en.wikipedia.org/wiki/Casualty_series_28) | 3 · 65963, 65964, 65965 | crossover, cast | Prisoner's treatment and production credits |
+| 5 Apr | [The Quiet Man](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65966, 65967 | patient cases | Train rescue filming and father and daughter cast |
+| 12 Apr | [Only the Lonely](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65968 | guest cases | Martha's and Jim's outcomes |
+| 19 Apr | [When Nothing Else Matters](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65969, 65970 | patient cases, storyline | Ketamine case outcome and brothers' credits |
+| 26 Apr | [Carrot Not Stick](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65971 | storyline | Hospice and beach filming |
+| 3 May | [Who Cares?](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65972 | patient outcomes | Disciplinary hearing and patient credits |
+| 17 May | [Games for Boys](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65973, 65974 | patient outcomes, storyline | Wedding stunt and Ella's outcome |
+| 24 May | [The Family Way](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65975 | return | Siblings' case and bodybuilder's cast credit |
+| 31 May | [To Yourself Be True](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65976 | guest characters | Anna's condition and diagnosis |
+| 7 Jun | [The Dying Game](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65977 | major incidents | Care home location and resident credits |
+| 14 Jun | [Unhinged](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65978, 65979 | major incidents, paramedics | Boiler casualties and the patient's outcome |
+| 22 Jun | [Falling – Part One](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65980 | major incidents | Helicopter filming and patient names |
+| 29 Jun | [Falling – Part Two](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65981, 65982 | career, major incidents | Derailment location and Fletch's transfer credits |
+| 6 Jul | [In the Name of Love](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65983 | accidents | Race location and injured family's credits |
+| 12 Jul | [First Impressions](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65984 | storyline | Carjacking aftermath and guest roles |
+| 9 Aug | [The Love You Take](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65985, 65986 | family, storyline | Mark's treatment and guest credit |
+| 16 Aug | [The Sicilian Defence](https://en.wikipedia.org/wiki/Casualty_series_28) | 1 · 65987 | accidents | Brothers' diagnosis and cab case |
+| 23 Aug | [A Life Less Lived](https://en.wikipedia.org/wiki/Casualty_series_28) | 2 · 65988, 65989 | personal history, accidents | Scaffolding location and rescue outcome |
+| 30 Aug | [Learning to Fly](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 65990, 65991 | storyline, crossover | Cardiology follow-up and aviary site |
+| 6 Sep | [Fallen Stars](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 65992 | career | Fitness dispute and treatment outcomes |
+| 20 Sep | [Home](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 65993, 65994 | guest characters, guest cases | Andrea's actor and cardiac case outcome |
+| 27 Sep | [Go Out and Get Busy](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 65995 | major incidents | Wedding venue and rescue outcome |
+| 4 Oct | [Born Lucky](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 65996, 65997 | death, rescues | Minibus stunt location and other injuries |
+| 11 Oct | [The Last Call](https://en.wikipedia.org/wiki/Casualty_series_29) | 4 · 65998, 65999, 66000, 66001 | guest cases, return, arrival | Funeral and landfill sites and guest credits |
+| 18 Oct | [The Index Case](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 66002 | crossover | Patient's cause of death and Hailey's credit |
+| 18 Oct | [Radio Holby – Part One](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Radio_Holby) | 1 · 66016 | special episodes | Verify supporting roles |
+| 25 Oct | [Return to Sender](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 66003 | return | Hailey's complaint and supporting roles |
+| 25 Oct | [Radio Holby – Part Two](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Radio_Holby) | 1 · 66017 | production | Corroborate credits against the BBC release |
+| 1 Nov | [Entrenched](https://en.wikipedia.org/wiki/Casualty_series_29) | 3 · 66004, 66005, 66006 | career, major incidents, patient cases | Flare victim and boy's guest credits |
+| 15 Nov | [Deadfall](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 66007 | patient outcomes | Collision case and investigation outcome |
+| 22 Nov | [Asylum](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 66008, 66009 | patient cases, storyline | Patient's outcome and beach filming |
+| 29 Nov | [Losing Grip](https://en.wikipedia.org/wiki/Casualty_series_29) | 1 · 66010 | family | Grace's school and container rescue case |
+| 6 Dec | [Feeling Good](https://en.wikipedia.org/wiki/Casualty_series_29) | 2 · 66011, 66012 | family, guest cases | Overdose outcome and Taylor's credit |
+| 13 Dec | [Solomon's Song](https://en.wikipedia.org/wiki/Casualty_series_29) | 3 · 66013, 66014, 66015 | family, major incidents, departure | Cathedral location and patient outcomes |
+
+The [2014 BAFTA nomination](https://www.bafta.org/awards/television/?award-year=2014) is covered by ID 66018. Broader independent recap and end-credit checks remain open.
