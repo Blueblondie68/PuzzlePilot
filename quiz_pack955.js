@@ -771,5 +771,71 @@ module.exports = [
                 "Release editions",
                 "Source: https://d23.com/a-to-z/honey-i-shrunk-the-audience-film/"
             ]
+        },
+        {
+            "id": "film_16447",
+            "question": "Which effects animator supplied animated lightning for Honey, I Blew Up the Kid?",
+            "answers": [
+                "John Dykstra",
+                "Dennis Muren",
+                "Phil Tippett",
+                "John Van Vliet"
+            ],
+            "correctAnswer": "John Van Vliet",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Honey, I Blew Up the Kid",
+            "category": "Film",
+            "tags": [
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, I Blew Up the Kid",
+                "1992",
+                "Production",
+                "Source: https://www.latimes.com/archives/la-xpm-1992-07-31-va-4269-story.html"
+            ]
+        },
+        {
+            "id": "film_16448",
+            "question": "What does Wayne mean to shrink before the machine accidentally shrinks him and Gordon in Honey, We Shrunk Ourselves?",
+            "answers": [
+                "A Tiki Man sculpture",
+                "A model aeroplane",
+                "An old television",
+                "A billiard table"
+            ],
+            "correctAnswer": "A Tiki Man sculpture",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Honey, We Shrunk Ourselves",
+            "category": "Film",
+            "tags": [
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, We Shrunk Ourselves",
+                "1997",
+                "Storyline",
+                "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
+            ]
+        },
+        {
+            "id": "film_16449",
+            "question": "How do Wayne and Gordon make Gordon’s voice loud enough to be heard during the party in Honey, We Shrunk Ourselves?",
+            "answers": [
+                "They find a toy megaphone",
+                "They activate a talking doll",
+                "They rewire the stereo",
+                "They use the telephone intercom"
+            ],
+            "correctAnswer": "They rewire the stereo",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Honey, We Shrunk Ourselves",
+            "category": "Film",
+            "tags": [
+                "Honey, I Shrunk the Kids franchise",
+                "Film: Honey, We Shrunk Ourselves",
+                "1997",
+                "Storyline",
+                "Source: https://en.wikipedia.org/wiki/Honey,_We_Shrunk_Ourselves"
+            ]
         }
 ];

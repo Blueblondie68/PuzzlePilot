@@ -485,6 +485,8 @@ Expansion added 9 questions, IDs `film_16001`–`film_16009`, for 32 total. Adde
 
 **Final coverage review in progress.** Added three questions, `film_16386`–`film_16388`, for 35 total. BAFTA’s 1991 ceremony record confirms the original’s effects win. Disney’s archive identifies the Tokyo edition with newly filmed sequences and the Paris presentation. Both are presentations of the same park film. The attraction’s California opening is also documented by Disney. The sequel’s specialist effects records still need corroboration. **Sign-off pending.**
 
+**Signed off for the three released films and the park film.** Added three questions, `film_16447`–`film_16449`, for 38 total. Contemporary reporting identifies the sequel’s animated lightning work. The available sequel award listing confirms genre and acting nominations but supplies no corroborated effects-category result. Disney’s records cover the third film’s direct-to-video release and the attraction’s original, Tokyo, California and Paris presentations. Added the third film’s accidental-shrink setup and the family’s amplified-voice solution. The park presentations are editions, and the episodic series is outside scope.
+
 ### Pack 957 — Hoodwinked
 
 17 new questions, IDs `film_15765`–`film_15781`. Both released animated features, covering the investigation structure, the recipe theft and the Hansel and Gretel sequel, principal voice cast, production and music.
@@ -645,4 +647,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875 and 989. The earlier research passes remain open wherever noted. Continue the residual Garfield cue and end-credit verification, then reconcile Pack 935’s remaining scene-level music and location records. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 955 and 989. The earlier research passes remain open wherever noted. Continue the residual Garfield cue and end-credit verification, then reconcile Pack 935’s remaining scene-level music and location records. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
