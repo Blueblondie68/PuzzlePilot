@@ -702,7 +702,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Production",
-      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha"
+      "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha",
+      "Source: https://rollingstoneindia.com/hear-dashas-sugary-new-single-better-than-she-did/"
     ],
     "dailyEligible": true
   },
@@ -726,7 +727,8 @@ const questions = [
       "Country pop",
       "Production",
       "Source: https://www.qobuz.com/ie-en/album/hiny-things-dasha/i0t3iaqv9njha",
-      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921",
+      "Source: https://www.hercampus.com/culture/dasha-musician-belmont-university-interview/"
     ],
     "dailyEligible": true
   },
@@ -892,7 +894,8 @@ const questions = [
       "Country pop",
       "Missing title word",
       "Source: https://arteest.co/album/dasha-dirty-blonde",
-      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl"
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
+      "Source: https://vulpecamusic.com/bands/dasha/albums/dirty-blonde/"
     ],
     "dailyEligible": true
   },
@@ -916,7 +919,8 @@ const questions = [
       "Country pop",
       "Missing title word",
       "Source: https://arteest.co/album/dasha-dirty-blonde",
-      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl"
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
+      "Source: https://vulpecamusic.com/bands/dasha/albums/dirty-blonde/"
     ],
     "dailyEligible": true
   },
@@ -940,7 +944,8 @@ const questions = [
       "Country pop",
       "Missing title word",
       "Source: https://arteest.co/album/dasha-dirty-blonde",
-      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl"
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
+      "Source: https://vulpecamusic.com/bands/dasha/albums/dirty-blonde/"
     ],
     "dailyEligible": true
   },
@@ -964,7 +969,8 @@ const questions = [
       "Country pop",
       "Tracks",
       "Source: https://arteest.co/album/dasha-dirty-blonde",
-      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl"
+      "Source: https://open.spotify.com/album/1niKeRF3MEl7pS3MJB3Hxl",
+      "Source: https://vulpecamusic.com/bands/dasha/albums/dirty-blonde/"
     ],
     "dailyEligible": true
   },
@@ -1104,7 +1110,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Songwriting",
-      "Source: https://musicrow.com/2025/10/dasha-releases-anna-ep/"
+      "Source: https://musicrow.com/2025/10/dasha-releases-anna-ep/",
+      "Source: https://www.qobuz.com/at-de/album/oh-anna-dasha/x7rn56h5e8btb"
     ],
     "dailyEligible": true
   },
