@@ -9400,7 +9400,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
-      "Source: https://www.davidbowie.com/blackstar/"
+      "Source: https://www.davidbowie.com/blackstar/",
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
     ],
     "dailyEligible": true
   },
@@ -9469,7 +9470,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Theatre",
-      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now"
+      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now",
+      "Source: https://www.nytw.org/show/lazarus/"
     ],
     "dailyEligible": true
   },
@@ -9492,7 +9494,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Theatre",
-      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now"
+      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now",
+      "Source: https://www.nytw.org/show/lazarus/"
     ],
     "dailyEligible": true
   },
@@ -9515,7 +9518,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Theatre",
-      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now"
+      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now",
+      "Source: https://www.nytw.org/show/lazarus/"
     ],
     "dailyEligible": true
   },
@@ -9538,7 +9542,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Theatre",
-      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now"
+      "Source: https://www.davidbowie.com/2016/2016/09/16/lazarus-cast-album-pre-order-live-now",
+      "Source: https://www.davidbowie.com/blog/2018/3/19/one-off-lazarus-experience-tickets-on-sale-tomorrow"
     ],
     "dailyEligible": true
   },
@@ -9607,7 +9612,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cast",
-      "Source: https://www.davidbowie.com/2015/2015/12/07/three-extra-performances-for-lazarus-on-sale-now"
+      "Source: https://www.davidbowie.com/2015/2015/12/07/three-extra-performances-for-lazarus-on-sale-now",
+      "Source: https://www.newyorktheatreguide.com/theatre-news/news/full-casting-announced-for-bowies-lazarus-at-nytw"
     ],
     "dailyEligible": true
   },
@@ -9653,7 +9659,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.davidbowie.com/2016/2016/10/28/lazarus-in-at-1-on-official-uk-vinyl-chart"
+      "Source: https://www.davidbowie.com/2016/2016/10/28/lazarus-in-at-1-on-official-uk-vinyl-chart",
+      "Source: https://www.officialcharts.com/charts/albums-chart/20161028/7502/"
     ],
     "dailyEligible": true
   },
@@ -9661,7 +9668,7 @@ const questions = [
     "id": "music_23377",
     "category": "Music",
     "topic": "David Bowie",
-    "question": "Which EP released on Bowie's birthday in 2017 collected his recordings of four songs written for Lazarus?",
+    "question": "Which EP released on what would have been Bowie's 70th birthday in 2017 collected his recordings of four songs written for Lazarus?",
     "answers": [
       "The Next Day Extra",
       "Baal",
@@ -9676,7 +9683,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Posthumous releases",
-      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
+      "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release",
+      "Source: https://www.theguardian.com/music/2017/jan/09/david-bowie-70th-birthday-ep-release-no-plan"
     ],
     "dailyEligible": true
   },
@@ -9929,7 +9937,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Theatre",
-      "Source: https://www.davidbowie.com/blog/2020/7/29/bowies-elephant-man-debut-40-years-ago-today"
+      "Source: https://www.davidbowie.com/blog/2020/7/29/bowies-elephant-man-debut-40-years-ago-today",
+      "Source: https://www.ibdb.com/broadway-production/the-elephant-man-3938"
     ],
     "dailyEligible": true
   },
@@ -9952,7 +9961,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Theatre",
-      "Source: https://www.davidbowie.com/blog/2020/7/29/bowies-elephant-man-debut-40-years-ago-today"
+      "Source: https://www.davidbowie.com/blog/2020/7/29/bowies-elephant-man-debut-40-years-ago-today",
+      "Source: https://www.ibdb.com/broadway-production/the-elephant-man-3938"
     ],
     "dailyEligible": true
   },
@@ -10021,7 +10031,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Film",
-      "Source: https://en.wikipedia.org/wiki/List_of_David_Bowie_performances"
+      "Source: https://www.janusfilms.com/films/2276",
+      "Source: https://bfidatadigipres.github.io/bowie%3Cbr%3Estarman%20and%20the%20silver%20screen/2022/01/02/christiane/"
     ],
     "dailyEligible": true
   },
@@ -10067,7 +10078,8 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Film",
-      "Source: https://www.fandango.com/people/david-bowie-76137/film-credits"
+      "Source: https://catalog.afi.com/Film/57992-THE-HUNGER",
+      "Source: https://www.rottentomatoes.com/m/the_hunger/cast-and-crew"
     ],
     "dailyEligible": true
   },
