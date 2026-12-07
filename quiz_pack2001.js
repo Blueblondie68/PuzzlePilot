@@ -21,7 +21,9 @@ const questions = [
       "Country pop",
       "Biography",
       "Source: https://www.officialcharts.com/songs/dasha-austin/",
-      "Source: https://www.allmusic.com/artist/dasha-mn0003989717"
+      "Source: https://www.allmusic.com/artist/dasha-mn0003989717",
+      "Source: https://www.officialcharts.com/artist/dasha/",
+      "Source: https://www.usmagazine.com/celebrities/dasha/"
     ],
     "dailyEligible": true
   },
@@ -45,7 +47,9 @@ const questions = [
       "Country pop",
       "Biography",
       "Source: https://www.opry.com/artists/dasha",
-      "Source: https://www.bmi.com/spotlight/bmi-indie-spotlight-dasha"
+      "Source: https://www.bmi.com/spotlight/bmi-indie-spotlight-dasha",
+      "Source: https://www.officialcharts.com/artist/dasha/",
+      "Source: https://www.usmagazine.com/celebrities/dasha/"
     ],
     "dailyEligible": true
   },
@@ -68,7 +72,9 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Biography",
-      "Source: https://www.allmusic.com/artist/dasha-mn0003989717"
+      "Source: https://www.allmusic.com/artist/dasha-mn0003989717",
+      "Source: https://www.officialcharts.com/artist/dasha/",
+      "Source: https://www.usmagazine.com/celebrities/dasha/"
     ],
     "dailyEligible": true
   },
@@ -92,7 +98,9 @@ const questions = [
       "Country pop",
       "Biography",
       "Source: https://www.bmi.com/spotlight/bmi-indie-spotlight-dasha",
-      "Source: https://www.virginradio.co.uk/music/146238/who-is-dasha-austin-texas-real-name"
+      "Source: https://www.virginradio.co.uk/music/146238/who-is-dasha-austin-texas-real-name",
+      "Source: https://www.officialcharts.com/artist/dasha/",
+      "Source: https://www.grammy.com/news/dasha-austin-singer-big-year-interview/"
     ],
     "dailyEligible": true
   },
@@ -116,7 +124,9 @@ const questions = [
       "Country pop",
       "Albums",
       "Source: https://www.bmi.com/spotlight/bmi-indie-spotlight-dasha",
-      "Source: https://www.allmusic.com/artist/dasha-mn0003989717"
+      "Source: https://www.allmusic.com/artist/dasha-mn0003989717",
+      "Source: https://www.grammy.com/news/dasha-austin-singer-big-year-interview/",
+      "Source: https://www.theguardian.com/music/article/2024/may/24/ten-gallon-hits-why-country-is-the-biggest-pop-music-craze-of-2024"
     ],
     "dailyEligible": true
   },
@@ -140,7 +150,8 @@ const questions = [
       "Country pop",
       "Missing title word",
       "Source: https://www.bmi.com/spotlight/bmi-indie-spotlight-dasha",
-      "Source: https://www.virginradio.co.uk/music/146238/who-is-dasha-austin-texas-real-name"
+      "Source: https://www.virginradio.co.uk/music/146238/who-is-dasha-austin-texas-real-name",
+      "Source: https://www.sweetyhigh.com/read/dasha-shiny-things-ep-breakdown-031921"
     ],
     "dailyEligible": true
   },
@@ -164,7 +175,9 @@ const questions = [
       "Country pop",
       "Career",
       "Source: https://www.officialcharts.com/artist/dasha/",
-      "Source: https://www.opry.com/artists/dasha"
+      "Source: https://www.opry.com/artists/dasha",
+      "Source: https://www.grammy.com/news/dasha-austin-singer-big-year-interview/",
+      "Source: https://www.theguardian.com/music/article/2024/may/24/ten-gallon-hits-why-country-is-the-biggest-pop-music-craze-of-2024"
     ],
     "dailyEligible": true
   },
@@ -257,7 +270,8 @@ const questions = [
       "Country pop",
       "Production",
       "Source: https://www.officialcharts.com/songs/dasha-austin/",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650"
     ],
     "dailyEligible": true
   },
@@ -281,7 +295,8 @@ const questions = [
       "Country pop",
       "Songwriting",
       "Source: https://www.officialcharts.com/songs/dasha-austin/",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650"
     ],
     "dailyEligible": true
   },
@@ -304,7 +319,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650"
     ],
     "dailyEligible": true
   },
@@ -374,7 +390,8 @@ const questions = [
       "Country pop",
       "Tracks",
       "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://warnermusic-ie-4.nds.acquia-psi.com/news/2024/pop-country-sensation-dasha-releases-what-happens-now-deluxe/"
     ],
     "dailyEligible": true
   },
@@ -398,7 +415,8 @@ const questions = [
       "Country pop",
       "Missing title word",
       "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
-      "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650"
+      "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650",
+      "Source: https://warnermusic-ie-4.nds.acquia-psi.com/news/2024/pop-country-sensation-dasha-releases-what-happens-now-deluxe/"
     ],
     "dailyEligible": true
   },
@@ -421,7 +439,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Missing title word",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://warnermusic-ie-4.nds.acquia-psi.com/news/2024/pop-country-sensation-dasha-releases-what-happens-now-deluxe/"
     ],
     "dailyEligible": true
   },
@@ -444,7 +463,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650"
     ],
     "dailyEligible": true
   },
@@ -467,7 +487,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Production",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650"
     ],
     "dailyEligible": true
   },
@@ -490,7 +511,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Production",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650"
     ],
     "dailyEligible": true
   },
@@ -513,7 +535,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.allmusic.com/album/what-happens-now--mw0004258650"
     ],
     "dailyEligible": true
   },
@@ -536,7 +559,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Recording credits",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://www.youtube.com/watch?v=Fo7seGoBjE0"
     ],
     "dailyEligible": true
   },
@@ -559,7 +583,8 @@ const questions = [
       "Artist: Dasha",
       "Country pop",
       "Tracks",
-      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga"
+      "Source: https://www.qobuz.com/dk-en/album/what-happens-now-dasha/w7lt81g5pmxga",
+      "Source: https://warnermusic-ie-4.nds.acquia-psi.com/news/2024/pop-country-sensation-dasha-releases-what-happens-now-deluxe/"
     ],
     "dailyEligible": true
   },
