@@ -859,5 +859,27 @@ module.exports = [
                 "Awards",
                 "Source: https://sony.mediaroom.com/2012-12-04-Sony-Pictures-Animation-Sony-Pictures-Imageworks-Score-Studio-Record-16-Annie-Award-Nominations-On-Anniversary-Year"
             ]
+        },
+        {
+            "id": "film_16467",
+            "question": "Which craft earned Scott Wills an Annie Award nomination for Hotel Transylvania 3: Summer Vacation?",
+            "answers": [
+                "Voice acting",
+                "Character animation",
+                "Production design",
+                "Editing"
+            ],
+            "correctAnswer": "Production design",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Hotel Transylvania 3: Summer Vacation",
+            "category": "Film",
+            "tags": [
+                "Hotel Transylvania franchise",
+                "Film: Hotel Transylvania 3: Summer Vacation",
+                "2018",
+                "Animation awards",
+                "Source: https://annieawards.org/static/file/46th-Annie-Awards-Program-final.pdf#page=17"
+            ]
         }
 ];

@@ -557,7 +557,9 @@ Expansion added 6 questions, IDs `film_16037`–`film_16042`, for 21 total. Expa
 
 Expansion added 14 questions, IDs `film_15973`–`film_15986`, for 36 total. Expanded all four features and three shorts with supporting characters, the transformation effects and related production credits. The original feature’s Golden Globe nomination was added. Specialist animation awards and individual home-video production features remain follow-up research.
 
-**Final coverage review in progress.** Added three questions, `film_16401`–`film_16403`, for 39 total. Sony’s contemporaneous announcement verifies both feature craft nominations and the Goodnight, Mr. Foot nomination. Sony’s home-video announcement confirms the short was also included with the feature on disc. Additional sequel awards and individual home-video production features remain open. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16401`–`film_16403`, for 39 total. Sony’s contemporaneous announcement verifies both feature craft nominations and the Goodnight, Mr. Foot nomination. Sony’s home-video announcement confirms the short was also included with the feature on disc. Additional sequel awards and individual home-video production features remain open.
+
+**Signed off.** 40 questions. Added film_16467 from ASIFA-Hollywood’s 46th Annie Awards programme. The coverage includes all four films and three standalone shorts, with Sony’s disc release record for Goodnight, Mr. Foot. Additional behind-the-scenes featurettes are release supplements. Individual credits for undocumented supplements were omitted.
 
 Packs 933–965 (odd) retain individually documented research gaps.
 
@@ -675,4 +677,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963 and 989. The earlier research passes remain open wherever noted. Resume at Pack 965 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965 and 989. The earlier research passes remain open wherever noted. Resume at Pack 967 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
