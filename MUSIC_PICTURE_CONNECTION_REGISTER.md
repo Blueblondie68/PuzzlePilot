@@ -80,6 +80,8 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Birdy | 848 | musicpic_00130 | pp_53ad22d9b868.jpg | Written audit not certified complete |
 | Black Eyed Peas | 848 | musicpic_00131 | pp_def1ec5ae9d5.jpg | Written audit not certified complete |
 
+| Bloc Party | 848 | musicpic_00133 | pp_ea8a6839f458.jpg | Written audit not certified complete |
+
 ## Held candidates
 
 - ABC (`musicpic_00047`): possible existing allocation; reconcile before connecting.
@@ -108,3 +110,5 @@ Seven additional questions (Basement Jaxx–Beck): original Commons licence vers
 Eight additional questions (Becky Hill–Bert Jansch): Commons licence versions independently checked; no literal ID or filename collisions across 1,058 ZIP pack files and nine changed master packs; heuristic ZIP picture-answer scan found no matches. JPEG markers, dimensions and matching cross-repository blob hashes checked. Staged wording retained. Activity assets and credits: `59e99fea0c42b4b7e92f1a7eac72f4be26256c1a`. Independent caption-detail review, full semantic audit and live display testing not certified. Render approval pending.
 
 Ten additional questions (Beth Ditto–Black Eyed Peas): all ten original Commons licence versions independently verified; literal IDs and filenames checked across 1,058 ZIP pack files and nine changed master packs; heuristic ZIP picture-answer scan found no matches. JPEG markers, dimensions and matching cross-repository blob hashes checked. Staged wording retained. Activity assets and credits: `bdc3ff3b814bf51da791c0c8300d943f5eec5874`. Independent caption-detail review, full semantic audit and live display testing not certified. Render approval pending; expected total after synchronisation 105,000.
+
+Bloc Party: original Commons caption and CC BY-SA 3.0 licence verified; 1,058 ZIP packs and nine changed master packs checked for literal ID and filename collisions, existing Bloc Party song and vocalist questions reviewed for overlap, and Activity credits checked. JPEG markers, dimensions (565 × 650), and matching Git blob hashes verified. Activity asset and credit: `b5a0f08ee97322605c08172f8ee9f00a3fad3b45`. Full bank semantic review and actual display test not certified. Render approval pending; expected total after synchronisation 105,001.
