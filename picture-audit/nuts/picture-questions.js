@@ -336,5 +336,29 @@ module.exports = [
       "file": "pp_924031cdfc21.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "nutpic_00015",
+    "category": "Food & Drink",
+    "topic": "Candlenut",
+    "question": "Which Indonesian culinary nut is pictured as pale, wrinkled kernels?",
+    "answers": [
+      "Pistachio",
+      "Pecan",
+      "Brazil nut",
+      "Candlenut"
+    ],
+    "correctAnswer": "Candlenut",
+    "difficulty": "Hard",
+    "tags": [
+      "Candlenut",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_54c4ce86f8d3.jpg"
+    },
+    "dailyEligible": true
   }
 ];
