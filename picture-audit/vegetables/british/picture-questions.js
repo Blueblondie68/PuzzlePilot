@@ -288,5 +288,53 @@ module.exports = [
       "file": "pp_11780019417e.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00024",
+    "category": "Food & Drink",
+    "topic": "Asparagus",
+    "question": "Which vegetable is served as white spears in the centre of this plate?",
+    "answers": [
+      "Spring onions",
+      "Asparagus",
+      "Tenderstem broccoli",
+      "Runner beans"
+    ],
+    "correctAnswer": "Asparagus",
+    "difficulty": "Easy",
+    "tags": [
+      "Asparagus",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1b398aac0614.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00025",
+    "category": "Food & Drink",
+    "topic": "Celery",
+    "question": "Which vegetable is pictured with long ribbed stalks and clusters of green leaves?",
+    "answers": [
+      "Celery",
+      "Swiss chard",
+      "Leek",
+      "Fennel"
+    ],
+    "correctAnswer": "Celery",
+    "difficulty": "Easy",
+    "tags": [
+      "Celery",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a7d6a8c0b4d5.jpg"
+    },
+    "dailyEligible": true
   }
 ];

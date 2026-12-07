@@ -264,5 +264,29 @@ module.exports = [
       "file": "pp_00958140a006.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "vegpic_00026",
+    "category": "Food & Drink",
+    "topic": "Globe artichoke",
+    "question": "Which vegetable is pictured as a round flower bud with overlapping green bracts?",
+    "answers": [
+      "Cabbage",
+      "Romanesco",
+      "Kohlrabi",
+      "Globe artichoke"
+    ],
+    "correctAnswer": "Globe artichoke",
+    "difficulty": "Medium",
+    "tags": [
+      "Globe artichoke",
+      "Food & Drink",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1ae842686fc0.jpg"
+    },
+    "dailyEligible": true
   }
 ];

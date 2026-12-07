@@ -50,3 +50,13 @@ Chayote and bulb fennel are now staged. The first bitter melon file showed a flo
 | Bitter melon | vegpic_00023 | [Asset and credits](international/attribution.md) |
 
 These cauliflower, courgette, pak choi and bitter melon sources show the edible parts. The bitter melon market label was cropped out.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Asparagus | vegpic_00024 | [Asset and credits](british/attribution.md) |
+| Celery | vegpic_00025 | [Asset and credits](british/attribution.md) |
+| Globe artichoke | vegpic_00026 | [Asset and credits](international/attribution.md) |
+
+White asparagus, celery and globe artichoke show their edible parts.
