@@ -393,11 +393,13 @@ Pack 933 adds five questions, `film_16345`–`film_16349`, for 55 total. The Epi
 
 Expansion added 8 questions, IDs `film_15680`–`film_15687`, for 30 total. Expanded both films with supporting performers, cameos and label and plot details. The full needle-drop lists and individual filming sites remain research gaps.
 
-**Final coverage review in progress.** Pack 935 adds six questions, `film_16350`–`film_16355`, for 36 total. Checked the Vista Theatre and Ivy restaurant listings for Get Shorty and Canter’s Deli and Mansfield concert filming for Be Cool. Canter’s own venue history confirms the production. Compared credited recordings against the available soundtrack album information and added distinct music facts for both films. The full scene-by-scene cue and location reconciliation remains open. **Sign-off pending.**
+**Earlier review.** Pack 935 adds six questions, `film_16350`–`film_16355`, for 36 total. Checked the Vista Theatre and Ivy restaurant listings for Get Shorty and Canter’s Deli and Mansfield concert filming for Be Cool. Canter’s own venue history confirms the production. Compared credited recordings against the available soundtrack album information and added distinct music facts for both films. The full scene-by-scene cue and location reconciliation remains open.
 
 Return to the remaining Garfield and Get Shorty cue and production leads before sign-off.
 
-**Follow-up.** Added two questions, `film_16450`–`film_16451`, for 38 total. The Get Shorty music credits tie Mancini’s cue to the Touch of Evil excerpt. Contemporary criticism confirms the Black Eyed Peas performance at Chili and Edie’s club in Be Cool. The soundtrack listings and venue sources establish the principal sourced placements and locations. Remaining uncorroborated scene-specific cue and site assignments are still open. **Sign-off pending.**
+**Follow-up.** Added two questions, `film_16450`–`film_16451`, for 38 total. The Get Shorty music credits tie Mancini’s cue to the Touch of Evil excerpt. Contemporary criticism confirms the Black Eyed Peas performance at Chili and Edie’s club in Be Cool. The soundtrack listings and venue sources establish the principal sourced placements and locations. Remaining uncorroborated scene-specific cue and site assignments are still open.
+
+**Signed off.** 38 questions across both films. Contemporary interviews with Christina Milian corroborate the live Aerosmith performance, and the 1996 Music & Media account distinguishes Lurie’s score from the credited Mancini excerpt. Venue and location records cover the named theatres, Canter’s Deli and the concert. Additional candidate addresses were not independently corroborated, and the soundtrack album cannot establish scene placement on its own. The television series remains separate.
 
 ### Pack 937 — G.I. Joe
 
@@ -695,4 +697,4 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 933, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 935 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+Signed off to date: Packs 875, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 877 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
