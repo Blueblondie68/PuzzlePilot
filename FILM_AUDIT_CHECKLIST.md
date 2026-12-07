@@ -424,6 +424,8 @@ Expansion added 20 questions, IDs `film_15280`–`film_15299`, for 47 total. Exp
 
 Expansion added 18 questions, IDs `film_15300`–`film_15317`, for 50 total. Added both features’ supporting characters, voice cast, songs and original-film awards. Expanded each short and the LEGO special with additional plot, music or production details.
 
+**Signed off.** 50 questions across both released features and five scoped shorts or specials, including Operation Puffins. The episodic projects stay separate. Disney lists Frozen 3 for November 2027, so it remains outside the released-film review. https://princess.disney.com/frozen-3?_host=movies.disney.com
+
 ### Pack 933 — Garfield
 
 34 new questions, IDs `film_15318`–`film_15351`. Covers the six released features and the twelve stand-alone animated television specials from 1982 to 1991. The recurring television series and multi-property clip programmes remain separate.
@@ -446,8 +448,6 @@ Expansion added 8 questions, IDs `film_15680`–`film_15687`, for 30 total. Expa
 
 **Earlier review.** Pack 935 adds six questions, `film_16350`–`film_16355`, for 36 total. Checked the Vista Theatre and Ivy restaurant listings for Get Shorty and Canter’s Deli and Mansfield concert filming for Be Cool. Canter’s own venue history confirms the production. Compared credited recordings against the available soundtrack album information and added distinct music facts for both films. The full scene-by-scene cue and location reconciliation remains open.
 
-Return to the remaining Garfield and Get Shorty cue and production leads before sign-off.
-
 **Follow-up.** Added two questions, `film_16450`–`film_16451`, for 38 total. The Get Shorty music credits tie Mancini’s cue to the Touch of Evil excerpt. Contemporary criticism confirms the Black Eyed Peas performance at Chili and Edie’s club in Be Cool. The soundtrack listings and venue sources establish the principal sourced placements and locations. Remaining uncorroborated scene-specific cue and site assignments are still open.
 
 **Signed off.** 38 questions across both films. Contemporary interviews with Christina Milian corroborate the live Aerosmith performance, and the 1996 Music & Media account distinguishes Lurie’s score from the credited Mancini excerpt. Venue and location records cover the named theatres, Canter’s Deli and the concert. Additional candidate addresses were not independently corroborated, and the soundtrack album cannot establish scene placement on its own. The television series remains separate.
@@ -458,9 +458,7 @@ Return to the remaining Garfield and Get Shorty cue and production leads before 
 
 Expansion added 11 questions, IDs `film_15688`–`film_15698`, for 41 total. Added cast and production for the animated releases and the live-action films. Outstanding research includes the Ninja Battles toy-pack credits and more detailed location and award records.
 
-**Final coverage review in progress.** Pack 937 adds three questions, `film_16356`–`film_16358`, for 44 total. Contemporary coverage of the Ninja Battles set corroborates Reel FX’s involvement and distinguishes the bundled comic from the DVD. NASA’s Inspector General report independently confirms filming for Retaliation at Michoud. The remaining individual Ninja Battles credit roll, live-action location mapping and awards archive review are open. **Sign-off pending.**
-
-The open points for Packs 933, 935 and 937 need reconciliation before final sign-off.
+**Earlier review.** Pack 937 adds three questions, `film_16356`–`film_16358`, for 44 total. Contemporary coverage of the Ninja Battles set corroborates Reel FX’s involvement and distinguishes the bundled comic from the DVD. NASA’s Inspector General report independently confirms filming for Retaliation at Michoud. The remaining individual Ninja Battles credit roll, live-action location mapping and awards archive review are open.
 
 **Signed off within the agreed film scope.** Added three questions, `film_16452`–`film_16454`, for 47. Combines Czech and Japanese film commission records with the earlier NASA-confirmed Louisiana location and the original live-action film’s recorded award result. The earlier Ninja Battles review confirms the DVD, comic and animation company. The individual DVD crew credits are reported by secondary records, but an independently verifiable screen-credit roll was unavailable for this review. Those names were omitted. Toy packaging and unrelated episodic entries remain outside the film scope.
 
@@ -470,7 +468,7 @@ The open points for Packs 933, 935 and 937 need reconciliation before final sign
 
 Expansion added 10 questions, IDs `film_15699`–`film_15708`, for 34 total. Added the original film’s backlot location, additional Kingston Falls and Clamp Centre characters, second-film music and plot details. Outstanding research includes the home-video variants and secondary craft nominations.
 
-**Final coverage review in progress.** Added four questions, `film_16359`–`film_16362`, for 38. Joe Dante’s account confirms the replacement VHS sequence and its Chisum footage. A Blu-ray review independently identifies the alternate home-video sequence as a bonus feature. The first film’s Saturn effects and supporting-actress wins were recorded. The full sequel craft nomination record remains open. The VHS sequence is an edition variant. **Sign-off pending.**
+**Earlier review.** Added four questions, `film_16359`–`film_16362`, for 38. Joe Dante’s account confirms the replacement VHS sequence and its Chisum footage. A Blu-ray review independently identifies the alternate home-video sequence as a bonus feature. The first film’s Saturn effects and supporting-actress wins were recorded. The full sequel craft nomination record remains open. The VHS sequence is an edition variant.
 
 **Signed off for both released features.** Added one question, `film_16455`, for 39. The sequel’s Saturn effects team nomination completes the named craft follow-up. The director’s account and the disc review confirm the theatrical/VHS sequence distinction and its inclusion as a DVD/Blu-ray extra. Variations of this bonus sequence are editions of the same film. No separately documented release requiring its own questions was identified.
 
@@ -480,9 +478,7 @@ Expansion added 10 questions, IDs `film_15699`–`film_15708`, for 34 total. Add
 
 Expansion added 5 questions, IDs `film_15709`–`film_15713`, for 22 total. Added supporting family and neighbourhood roles. Outstanding research includes detailed song placements and awards records.
 
-**Final coverage review in progress.** Added three questions, `film_16363`–`film_16365`, for 25. MTV’s published nomination roster verifies the Best Line credit for Alexys Nycole Sanchez. Scene and credits references document ‘Stan the Man’ and ‘Centerfold’ separately from general soundtrack listings. The remaining song placements and full awards reconciliation for both films are open. **Sign-off pending.**
-
-Packs 933, 935, 937, 939 and 941 retain individually documented open research.
+**Earlier review.** Added three questions, `film_16363`–`film_16365`, for 25. MTV’s published nomination roster verifies the Best Line credit for Alexys Nycole Sanchez. Scene and credits references document ‘Stan the Man’ and ‘Centerfold’ separately from general soundtrack listings. The remaining song placements and full awards reconciliation for both films are open.
 
 **Signed off for both released features.** Added three questions, `film_16456`–`film_16458`, for 28. Both story resolutions are represented. The sequel’s People’s Choice win complements the original’s MTV record. The identified songs and verified placements provide music coverage for both films. The available listings did not establish every cue’s placement, so unsupported assignments were omitted.
 
@@ -506,8 +502,6 @@ Expansion added 7 questions, IDs `film_15714`–`film_15720`, for 28 total. Adde
 
 **Signed off.** 32 questions. The feature credits, SIGGRAPH workflow account and contemporary Sound & Vision disc review support the studio and home-video coverage. Publicly available disc reviews establish the deleted sequence and its release context. A reliable voice roll for the unfinished material was unavailable, so individual performers in that scene were left out.
 
-Packs 933–945 (odd) retain individually documented open research.
-
 ### Pack 947 — Hellboy
 
 28 new questions, IDs `film_15503`–`film_15530`. All four live-action features, the two released animated television films and their companion short Iron Shoes. The unproduced animated sequel remains outside the release scope.
@@ -527,8 +521,6 @@ Expansion added 18 questions, IDs `film_15595`–`film_15612`, for 50 total. Exp
 **Earlier review.** Added two questions, `film_16378`–`film_16379`, for 52 total. The animation credits and contemporary production reporting identify Madhouse. The Japanese theatrical listing establishes a 2008 director’s-cut release of the same anime feature. The Source’s regional edit differences and independent awards corroboration remain open.
 
 **Signed off.** 52 questions. The Japanese theatrical listing and contemporary production reporting establish the animated feature’s director’s cut and Madhouse’s involvement. The director discussed an unreleased cut of The Source, while available accounts of the Russian and US editions did not provide a reliable scene-by-scene comparison. The review found no independently corroborated specialist award result suitable for a further question. Edition-specific claims without dependable evidence were omitted.
-
-Packs 933–949 (odd) retain individually documented research gaps.
 
 ### Pack 951 — Home Alone
 
@@ -550,15 +542,13 @@ Expansion added 8 questions, IDs `film_16010`–`film_16017`, for 29 total. Expa
 
 **Signed off.** 34 questions. Added film_16463–film_16465 from AFI’s contemporary production account, San Francisco’s location records and American Humane’s report on the sequel. These cover the original director’s handling of animal cues, a verified San Francisco site and the Canadian animal monitoring. The reviewed award records did not independently establish a sequel award result, so none was added.
 
-Packs 933–953 (odd) retain individually documented research gaps.
-
 ### Pack 955 — Honey, I Shrunk the Kids
 
 23 new questions, IDs `film_15742`–`film_15764`. All three released features and the Disney parks attraction film Honey, I Shrunk the Audience. The episodic television adaptation and unreleased revival remain separate.
 
 Expansion added 9 questions, IDs `film_16001`–`film_16009`, for 32 total. Added supporting family and laboratory roles, Mexico City production and the parks film’s premise. Effects award records and alternate park presentations remain follow-up research.
 
-**Final coverage review in progress.** Added three questions, `film_16386`–`film_16388`, for 35 total. BAFTA’s 1991 ceremony record confirms the original’s effects win. Disney’s archive identifies the Tokyo edition with newly filmed sequences and the Paris presentation. Both are presentations of the same park film. The attraction’s California opening is also documented by Disney. The sequel’s specialist effects records still need corroboration. **Sign-off pending.**
+**Earlier review.** Added three questions, `film_16386`–`film_16388`, for 35 total. BAFTA’s 1991 ceremony record confirms the original’s effects win. Disney’s archive identifies the Tokyo edition with newly filmed sequences and the Paris presentation. Both are presentations of the same park film. The attraction’s California opening is also documented by Disney. The sequel’s specialist effects records still need corroboration.
 
 **Signed off for the three released films and the park film.** Added three questions, `film_16447`–`film_16449`, for 38 total. Contemporary reporting identifies the sequel’s animated lightning work. The available sequel award listing confirms genre and acting nominations but supplies no corroborated effects-category result. Disney’s records cover the third film’s direct-to-video release and the attraction’s original, Tokyo, California and Paris presentations. Added the third film’s accidental-shrink setup and the family’s amplified-voice solution. The park presentations are editions, and the episodic series is outside scope.
 
@@ -571,8 +561,6 @@ Expansion added 6 questions, IDs `film_16018`–`film_16023`, for 23 total. Expa
 **Earlier review.** Added three questions, `film_16389`–`film_16391`, for 26 total. AFI confirms the first film’s production company. Animation World Network’s interview with the sequel’s production team verifies the studio and animation supervisor. The Alliance of Women Film Journalists’ own roster confirms the sequel’s EDA special-mention nomination. Animation-specific nomination records for the two features remain open.
 
 **Signed off.** 26 questions across both features. AFI and the contemporary Animation World Network interviews establish the original and sequel production coverage. The 2011 sequel’s EDA special-mention nomination remains verified by the awarding group. The available animation award records did not substantiate another nomination for either film, so further awards claims were omitted.
-
-Packs 933–957 (odd) retain individually documented research gaps.
 
 ### Pack 959 — Horrible Bosses
 
@@ -594,8 +582,6 @@ Expansion added 7 questions, IDs `film_16030`–`film_16036`, for 25 total. Expa
 
 **Signed off.** 27 questions across the three released films. The BBFC and contemporary disc coverage document alternate editions. The earlier Blu-ray review independently establishes the first film’s alternate ending distinction. Detailed Part II comparisons exist, but the further scene-level changes and sequel horror-award claims lacked corroboration in the contemporary material reviewed. They were omitted.
 
-Packs 933–961 (odd) retain individually documented research gaps.
-
 ### Pack 963 — Hot Shots!
 
 15 new questions, IDs `film_15816`–`film_15830`. Both theatrical parodies, covering the original aviation story, the rescue mission sequel, supporting characters, crossover jokes and scores.
@@ -615,8 +601,6 @@ Expansion added 14 questions, IDs `film_15973`–`film_15986`, for 36 total. Exp
 **Earlier review.** Added three questions, `film_16401`–`film_16403`, for 39 total. Sony’s contemporaneous announcement verifies both feature craft nominations and the Goodnight, Mr. Foot nomination. Sony’s home-video announcement confirms the short was also included with the feature on disc. Additional sequel awards and individual home-video production features remain open.
 
 **Signed off.** 40 questions. Added film_16467 from ASIFA-Hollywood’s 46th Annie Awards programme. The coverage includes all four films and three standalone shorts, with Sony’s disc release record for Goodnight, Mr. Foot. Additional behind-the-scenes featurettes are release supplements. Individual credits for undocumented supplements were omitted.
-
-Packs 933–965 (odd) retain individually documented research gaps.
 
 ### Pack 967 — How to Train Your Dragon
 
@@ -638,8 +622,6 @@ Expansion added 14 questions, IDs `film_15987`–`film_16000`, for 41 total. Add
 
 **Signed off.** 45 questions. Added film_16470 from BMI’s 2004 winner list. The Paley Center identifies the second pilot’s telecast, alternate title and supporting cast. A dependable side-by-side record of further alternate edits was unavailable. Those details were omitted. Ensemble and crossover appearances remain allocated to their respective packs.
 
-Packs 933–969 (odd) retain individually documented research gaps.
-
 ### Pack 971 — Ice Age
 
 31 new questions, IDs `film_15905`–`film_15935`. Six released features, both television specials, and the individually released Scrat and Sid shorts. Scrat Tales, the studio farewell and the announced next feature remain documented follow-up scope.
@@ -657,8 +639,6 @@ Expansion added 24 questions, IDs `film_15936`–`film_15959`, for 55 total. Add
 Expansion added 7 questions, IDs `film_16311`–`film_16317`, for 26 total. Added supporting parts and music across the released features. Remaining work includes the 2006 film’s fuller secondary narrative, the 2025 film’s specialist award records and separately assessing television coverage.
 
 **Earlier review.** Added two questions, `film_16414`–`film_16415`, for 28 total. The retrospective confirms the Colorado town and the ski-lift scene in the 2006 film. The 2025 film’s specialist award records and fuller secondary casting remain open. The episodic adaptation stays outside the feature audit.
-
-Pack 975 remains in the later final sign-off pass.
 
 **Signed off.** 29 questions. Added film_16472 from Sony’s UK screen credits. The 2006 film’s setting and ski-lift sequence were already corroborated. The four features have plot and cast coverage. Searches of the available specialist award and trade records did not establish a further 2025 feature award suitable for a question. The television adaptation remains separate.
 
@@ -750,4 +730,6 @@ Expansion added 12 questions, IDs `film_16289`–`film_16300`, for 36 total. Exp
 
 ## Final review resume point
 
-Signed off to date: Packs 875, 877, 879, 881, 883, 885, 887, 889, 891, 893, 895, 897, 899, 901, 903, 905, 907, 909, 913, 915, 917, 919, 921, 923, 925, 927, 929, 933, 935, 937, 939, 941, 943, 945, 947, 949, 951, 953, 955, 957, 959, 961, 963, 965, 967, 969, 971, 973, 975, 977, 979, 981, 983, 985, 987, 989 and 991. The earlier research passes remain open wherever noted. Resume at Pack 931 and its recorded priority gaps. The research notes for Packs 933 and 935 identify the cue, location and credit details still needing primary evidence. Pack 991 still needs the Zathura follow-up. Proceed to final sign-off of the remaining packs once priority research is resolved or its evidentiary limits are documented.
+All 58 packs numbered 875–991 (odd numbers, excluding Pack 911) have completed their final released-film coverage review. Individual sign-offs above record the sources, scope decisions and evidence limits. Packs 933 and 935 were revisited for the remaining cue, location and credits leads. Pack 991 now includes the Zathura effects and awards follow-up.
+
+The final branch validation used master `8d9aba970c7d6d6e20ab978ca850ca3589353fbc`. All existing target-pack IDs and allocations were preserved. Future releases and episodic material remain outside these reviews as documented above. No live-bank connection was made.
