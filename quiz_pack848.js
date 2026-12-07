@@ -450,6 +450,206 @@ const questions = [
       "file": "pp_55bde9be4fc3.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00076",
+    "category": "Music",
+    "topic": "Amy Grant",
+    "question": "Which American singer is pictured playing guitar on the 20th-anniversary Lead Me On tour?",
+    "answers": [
+      "Kathy Troccoli",
+      "Amy Grant",
+      "Sandi Patty",
+      "Twila Paris"
+    ],
+    "correctAnswer": "Amy Grant",
+    "difficulty": "Medium",
+    "tags": [
+      "Amy Grant",
+      "Music",
+      "Picture Identification",
+      "Artist: Amy Grant",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_eda96bda64b3.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00074",
+    "category": "Music",
+    "topic": "Amy Lee",
+    "question": "Which rock singer is pictured holding a microphone with one arm raised onstage?",
+    "answers": [
+      "Hayley Williams",
+      "Amy Lee",
+      "Lacey Sturm",
+      "Sharon den Adel"
+    ],
+    "correctAnswer": "Amy Lee",
+    "difficulty": "Medium",
+    "tags": [
+      "Amy Lee",
+      "Music",
+      "Picture Identification",
+      "Artist: Amy Lee",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_b5defc59fbdd.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00077",
+    "category": "Music",
+    "topic": "Amy Macdonald",
+    "question": "Which Scottish singer is pictured at the Pinkpop festival in 2008?",
+    "answers": [
+      "KT Tunstall",
+      "Amy Macdonald",
+      "Nina Nesbitt",
+      "Emeli Sandé"
+    ],
+    "correctAnswer": "Amy Macdonald",
+    "difficulty": "Medium",
+    "tags": [
+      "Amy Macdonald",
+      "Music",
+      "Picture Identification",
+      "Artist: Amy Macdonald",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_2eb974d6e77e.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00075",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which British singer is pictured at the microphone in this 2007 photograph?",
+    "answers": [
+      "Duffy",
+      "Amy Winehouse",
+      "Lily Allen",
+      "Paloma Faith"
+    ],
+    "correctAnswer": "Amy Winehouse",
+    "difficulty": "Medium",
+    "tags": [
+      "Amy Winehouse",
+      "Music",
+      "Picture Identification",
+      "Artist: Amy Winehouse",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_99fba4cb412f.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00078",
+    "category": "Music",
+    "topic": "Andrea Bocelli",
+    "question": "Which Italian tenor is pictured in this photograph?",
+    "answers": [
+      "Vittorio Grigolo",
+      "Andrea Bocelli",
+      "Alessandro Safina",
+      "Salvatore Licitra"
+    ],
+    "correctAnswer": "Andrea Bocelli",
+    "difficulty": "Medium",
+    "tags": [
+      "Andrea Bocelli",
+      "Music",
+      "Picture Identification",
+      "Artist: Andrea Bocelli",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6b1ef1033579.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00079",
+    "category": "Music",
+    "topic": "Andy Bell",
+    "question": "Which singer is pictured performing with Erasure at Delamere Forest in 2011?",
+    "answers": [
+      "Marc Almond",
+      "Andy Bell",
+      "Jimmy Somerville",
+      "Neil Tennant"
+    ],
+    "correctAnswer": "Andy Bell",
+    "difficulty": "Medium",
+    "tags": [
+      "Andy Bell",
+      "Music",
+      "Picture Identification",
+      "Artist: Andy Bell",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_9d35afcc612b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00080",
+    "category": "Music",
+    "topic": "Andy Fairweather Low",
+    "question": "Which Welsh singer is pictured at the 2015 BBC Radio 2 Folk Awards?",
+    "answers": [
+      "Dave Edmunds",
+      "Andy Fairweather Low",
+      "Mike Peters",
+      "Shakin’ Stevens"
+    ],
+    "correctAnswer": "Andy Fairweather Low",
+    "difficulty": "Medium",
+    "tags": [
+      "Andy Fairweather Low",
+      "Music",
+      "Picture Identification",
+      "Artist: Andy Fairweather Low",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_7867d0887cd5.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "musicpic_00084",
+    "category": "Music",
+    "topic": "Andy Fletcher",
+    "question": "Which Depeche Mode member is pictured at the keyboards at Bilbao BBK Live in 2009?",
+    "answers": [
+      "Martin Gore",
+      "Andy Fletcher",
+      "Alan Wilder",
+      "Vince Clarke"
+    ],
+    "correctAnswer": "Andy Fletcher",
+    "difficulty": "Medium",
+    "tags": [
+      "Andy Fletcher",
+      "Music",
+      "Picture Identification",
+      "Artist: Andy Fletcher",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_504ba7eaf6c0.jpg"
+    },
+    "dailyEligible": true
   }
 ];
 

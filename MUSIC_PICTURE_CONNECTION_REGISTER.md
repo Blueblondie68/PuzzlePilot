@@ -25,6 +25,14 @@ Incremental register started 7 December 2026; earlier connected pictures must be
 | Alice in Chains | 848 | musicpic_00071 | pp_8f3271841bd0.jpg | Written audit not certified complete |
 | Alicia Keys | 848 | musicpic_00072 | pp_4d06e551d3a1.jpg | Written audit not certified complete |
 | Alison Mosshart | 848 | musicpic_00073 | pp_55bde9be4fc3.jpg | Written audit not certified complete |
+| Amy Grant | 848 | musicpic_00076 | pp_eda96bda64b3.jpg | Written audit not certified complete |
+| Amy Lee | 848 | musicpic_00074 | pp_b5defc59fbdd.jpg | Written audit not certified complete |
+| Amy Macdonald | 848 | musicpic_00077 | pp_2eb974d6e77e.jpg | Written audit not certified complete |
+| Amy Winehouse | 848 | musicpic_00075 | pp_99fba4cb412f.jpg | Written audit not certified complete |
+| Andrea Bocelli | 848 | musicpic_00078 | pp_6b1ef1033579.jpg | Written audit not certified complete |
+| Andy Bell | 848 | musicpic_00079 | pp_9d35afcc612b.jpg | Written audit not certified complete |
+| Andy Fairweather Low | 848 | musicpic_00080 | pp_7867d0887cd5.jpg | Written audit not certified complete |
+| Andy Fletcher | 848 | musicpic_00084 | pp_504ba7eaf6c0.jpg | Written audit not certified complete |
 
 ## Held candidates
 
@@ -38,3 +46,5 @@ Six new questions: ZIP 1,058 pack files literal ID and filename scan and picture
 Four additional questions: scanned 1,058 ZIP pack files and nine post-ZIP changed master packs for literal IDs and filenames; checked original Commons licence metadata against staged credits. Three stems clarified to match source descriptions. JPEG markers, dimensions and cross-repository blob hashes checked. Activity assets and credits: `857919a73f92743974007f1e8fbcddcf10f73bfd`. Full semantic audit and actual display test not certified; Render approval pending.
 
 Eight additional questions (Alex Turner–Alison Mosshart): literal ID and filename checks against 1,058 ZIP packs, nine changed master packs and Activity credits; Commons source descriptions and licences reviewed; three stems simplified; JPEG markers, dimensions and blob SHA equality checked. Activity assets and credits: `f13f3a6fd26c54c4f39f923e23d0fe6035b6d0d5`. Full semantic audit and live display test not certified; Render approval pending.
+
+Eight additional questions (Amy Grant–Andy Fletcher): checked literal IDs and filenames against nine changed master packs and Activity credits; reviewed recorded staged attribution; validated JPEG markers, dimensions and cross-repository blob SHA equality. Eleven earlier A-artist images already had Activity credits and were not reconnected; reconcile their exact question pack locations separately. Activity assets and credits: `82a767b4567877ad7d483c05f08977f91967cfde`. Full bank semantic audit, independent source recheck and live display test not certified; Render approval pending.
