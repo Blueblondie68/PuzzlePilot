@@ -96,5 +96,53 @@ module.exports = [
       "file": "pp_7c8b915c4376.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00036",
+    "category": "Science & Nature",
+    "topic": "Red-eyed tree frog",
+    "question": "Which animal is pictured with bright red eyes and orange feet?",
+    "answers": [
+      "Common frog",
+      "Red-eyed tree frog",
+      "White's tree frog",
+      "Fire-bellied toad"
+    ],
+    "correctAnswer": "Red-eyed tree frog",
+    "difficulty": "Easy",
+    "tags": [
+      "Red-eyed tree frog",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_bdf8f3403699.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00037",
+    "category": "Science & Nature",
+    "topic": "Blue poison dart frog",
+    "question": "Which animal is pictured with vivid blue skin and irregular dark spots?",
+    "answers": [
+      "Blue poison dart frog",
+      "Fire salamander",
+      "Marbled newt",
+      "Red-eyed tree frog"
+    ],
+    "correctAnswer": "Blue poison dart frog",
+    "difficulty": "Medium",
+    "tags": [
+      "Blue poison dart frog",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1ac08547c46b.jpg"
+    },
+    "dailyEligible": true
   }
 ];

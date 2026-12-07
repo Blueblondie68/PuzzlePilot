@@ -96,5 +96,77 @@ module.exports = [
       "file": "pp_64a628c3327b.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00038",
+    "category": "Science & Nature",
+    "topic": "Weedy seadragon",
+    "question": "Which animal is pictured with an elongated snout and small leaf-like appendages?",
+    "answers": [
+      "Lionfish",
+      "Weedy seadragon",
+      "Ocean sunfish",
+      "Clownfish"
+    ],
+    "correctAnswer": "Weedy seadragon",
+    "difficulty": "Hard",
+    "tags": [
+      "Weedy seadragon",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_5700c0e6f2a5.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00039",
+    "category": "Science & Nature",
+    "topic": "Leafy seadragon",
+    "question": "Which animal is pictured with large leaf-like appendages that resemble seaweed?",
+    "answers": [
+      "Ribbon eel",
+      "Common seahorse",
+      "Weedy seadragon",
+      "Leafy seadragon"
+    ],
+    "correctAnswer": "Leafy seadragon",
+    "difficulty": "Medium",
+    "tags": [
+      "Leafy seadragon",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_6f07cfd0058b.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00040",
+    "category": "Science & Nature",
+    "topic": "Mandarinfish",
+    "question": "Which animal is pictured with bright blue and orange swirls?",
+    "answers": [
+      "Royal gramma",
+      "Clownfish",
+      "Copperband butterflyfish",
+      "Mandarinfish"
+    ],
+    "correctAnswer": "Mandarinfish",
+    "difficulty": "Hard",
+    "tags": [
+      "Mandarinfish",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1daff86c5756.jpg"
+    },
+    "dailyEligible": true
   }
 ];

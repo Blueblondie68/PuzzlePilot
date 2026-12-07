@@ -120,5 +120,29 @@ module.exports = [
       "file": "pp_103ffb47beb8.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00035",
+    "category": "Science & Nature",
+    "topic": "Panther chameleon",
+    "question": "Which animal is pictured in close-up with turret-like eyes and vivid red and green scales?",
+    "answers": [
+      "Panther chameleon",
+      "Leopard gecko",
+      "Green iguana",
+      "Bearded dragon"
+    ],
+    "correctAnswer": "Panther chameleon",
+    "difficulty": "Medium",
+    "tags": [
+      "Panther chameleon",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_ea4d07d8ed07.jpg"
+    },
+    "dailyEligible": true
   }
 ];

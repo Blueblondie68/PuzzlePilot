@@ -96,5 +96,53 @@ module.exports = [
       "file": "pp_cd7091f174c5.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00032",
+    "category": "Science & Nature",
+    "topic": "Jacob sheep",
+    "question": "Which animal is pictured with a piebald fleece and multiple horns?",
+    "answers": [
+      "Herdwick sheep",
+      "Southdown sheep",
+      "Suffolk sheep",
+      "Jacob sheep"
+    ],
+    "correctAnswer": "Jacob sheep",
+    "difficulty": "Hard",
+    "tags": [
+      "Jacob sheep",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_a7498bc5de32.jpg"
+    },
+    "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00033",
+    "category": "Science & Nature",
+    "topic": "Anglo-Nubian goat",
+    "question": "Which animal is pictured with long pendulous ears and a convex nose?",
+    "answers": [
+      "British Alpine goat",
+      "Saanen goat",
+      "Anglo-Nubian goat",
+      "Toggenburg goat"
+    ],
+    "correctAnswer": "Anglo-Nubian goat",
+    "difficulty": "Hard",
+    "tags": [
+      "Anglo-Nubian goat",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_4a4649675ed4.jpg"
+    },
+    "dailyEligible": true
   }
 ];

@@ -87,3 +87,20 @@ The meerkat, European stag beetle and gharial leads are now represented by playa
 | Red admiral | animalpic_00031 | [Asset and credits](insects/attribution.md) |
 
 The emperor tamarin lead remains open pending a usable JPEG.
+
+## December expansion
+
+| Subject | Question ID | Attribution |
+| --- | --- | --- |
+| Jacob sheep | animalpic_00032 | [Asset and credits](domestic/attribution.md) |
+| Anglo-Nubian goat | animalpic_00033 | [Asset and credits](domestic/attribution.md) |
+| Fennec fox | animalpic_00034 | [Asset and credits](mammals/attribution.md) |
+| Panther chameleon | animalpic_00035 | [Asset and credits](reptiles/attribution.md) |
+| Red-eyed tree frog | animalpic_00036 | [Asset and credits](amphibians/attribution.md) |
+| Blue poison dart frog | animalpic_00037 | [Asset and credits](amphibians/attribution.md) |
+| Weedy seadragon | animalpic_00038 | [Asset and credits](fish/attribution.md) |
+| Leafy seadragon | animalpic_00039 | [Asset and credits](fish/attribution.md) |
+| Mandarinfish | animalpic_00040 | [Asset and credits](fish/attribution.md) |
+| Atlas moth | animalpic_00041 | [Asset and credits](insects/attribution.md) |
+
+The Basset hound lead still needs a verified reuse grant. The frilled lizard photograph does not show its frill open and the giant salamander lead shows a preserved specimen. Live identification photographs remain open.

@@ -216,5 +216,29 @@ module.exports = [
       "file": "pp_916ef626ba9b.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00034",
+    "category": "Science & Nature",
+    "topic": "Fennec fox",
+    "question": "Which animal is pictured with oversized ears and pale sandy fur?",
+    "answers": [
+      "Arctic fox",
+      "Red fox",
+      "Fennec fox",
+      "Raccoon dog"
+    ],
+    "correctAnswer": "Fennec fox",
+    "difficulty": "Easy",
+    "tags": [
+      "Fennec fox",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_4bdaa62925e8.jpg"
+    },
+    "dailyEligible": true
   }
 ];

@@ -120,5 +120,29 @@ module.exports = [
       "file": "pp_d65cbc32fefb.jpg"
     },
     "dailyEligible": true
+  },
+  {
+    "id": "animalpic_00041",
+    "category": "Science & Nature",
+    "topic": "Atlas moth",
+    "question": "Which animal is pictured with translucent wing windows and patterned tips?",
+    "answers": [
+      "Luna moth",
+      "Oak hawk-moth",
+      "Atlas moth",
+      "Emperor moth"
+    ],
+    "correctAnswer": "Atlas moth",
+    "difficulty": "Medium",
+    "tags": [
+      "Atlas moth",
+      "Science & Nature",
+      "Picture Identification",
+      "Picture Round"
+    ],
+    "picture": {
+      "file": "pp_1c143405da72.jpg"
+    },
+    "dailyEligible": true
   }
 ];
