@@ -859,5 +859,49 @@ module.exports = [
                 "Awards",
                 "Source: https://www.imdb.com/title/tt7975244/awards/"
             ]
+        },
+        {
+            "id": "film_16476",
+            "question": "Which effects studio worked with Jon Favreau and Joe Bauer on the star fields surrounding the house in Zathura?",
+            "answers": [
+                "Double Negative",
+                "Weta Digital",
+                "Framestore",
+                "Digital Dimension"
+            ],
+            "correctAnswer": "Digital Dimension",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Zathura: A Space Adventure",
+            "category": "Film",
+            "tags": [
+                "Jumanji franchise",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Visual effects",
+                "Source: https://www.postmagazine.com/press-center/animation/2005/digital-dimension-makes-space-for-zathura/"
+            ]
+        },
+        {
+            "id": "film_16477",
+            "question": "Which young performer received a Saturn Award nomination for Zathura: A Space Adventure?",
+            "answers": [
+                "Kristen Stewart",
+                "Jonah Bobo",
+                "Dax Shepard",
+                "Josh Hutcherson"
+            ],
+            "correctAnswer": "Josh Hutcherson",
+            "difficulty": "Hard",
+            "dailyEligible": true,
+            "topic": "Zathura: A Space Adventure",
+            "category": "Film",
+            "tags": [
+                "Jumanji franchise",
+                "Film: Zathura: A Space Adventure",
+                "2005",
+                "Acting awards",
+                "Source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/hutcherson-josh-1992"
+            ]
         }
 ];
