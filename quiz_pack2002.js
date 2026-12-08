@@ -4995,6 +4995,880 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/Rock_'n'_Roll_Juvenile"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24211",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer co-wrote Dreamin' with Alan Tarney?",
+    "answers": [
+      "Chris Rea",
+      "Elton John",
+      "Gilbert O'Sullivan",
+      "Leo Sayer"
+    ],
+    "correctAnswer": "Leo Sayer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24212",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote the title track of I'm No Hero with Alan Tarney?",
+    "answers": [
+      "Trevor Spencer",
+      "Bruce Welch",
+      "Terry Britten",
+      "B. A. Robertson"
+    ],
+    "correctAnswer": "Trevor Spencer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24213",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which drummer played on I'm No Hero?",
+    "answers": [
+      "Roger Pope",
+      "Trevor Spencer",
+      "Brian Bennett",
+      "Graham Jarvis"
+    ],
+    "correctAnswer": "Trevor Spencer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24214",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Eurovision winner released a version of Give a Little Bit More in the UK in 1980?",
+    "answers": [
+      "Dana",
+      "Lulu",
+      "Johnny Logan",
+      "Sandie Shaw"
+    ],
+    "correctAnswer": "Johnny Logan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24215",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which film soundtrack included Cliff Richard and Olivia Newton-John's duet Suddenly?",
+    "answers": [
+      "Grease",
+      "Two of a Kind",
+      "The Jazz Singer",
+      "Xanadu"
+    ],
+    "correctAnswer": "Xanadu",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film music",
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24216",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the UK singles chart peak of Dreamin'?",
+    "answers": [
+      "Number 8",
+      "Number 4",
+      "Number 10",
+      "Number 15"
+    ],
+    "correctAnswer": "Number 8",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24217",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the closing track on I'm No Hero: Every_____.",
+    "answers": [
+      "where",
+      "man",
+      "day",
+      "thing"
+    ],
+    "correctAnswer": "man",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24218",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song opens the original I'm No Hero album?",
+    "answers": [
+      "A Heart Will Break",
+      "Anything I Can Do",
+      "Take Another Look",
+      "In the Night"
+    ],
+    "correctAnswer": "Take Another Look",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24219",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote Wired for Sound with Alan Tarney?",
+    "answers": [
+      "Leo Sayer",
+      "Mike Batt",
+      "Dave Townsend",
+      "B. A. Robertson"
+    ],
+    "correctAnswer": "B. A. Robertson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24220",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Buckinghamshire shopping centre was used for the Wired for Sound music video?",
+    "answers": [
+      "Milton Keynes Shopping Centre",
+      "Eden Shopping Centre",
+      "The Centre, Slough",
+      "Friars Square"
+    ],
+    "correctAnswer": "Milton Keynes Shopping Centre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24221",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song backed Wired for Sound on the original UK single?",
+    "answers": [
+      "A Little in Love",
+      "Hold On",
+      "Keep on Looking",
+      "Under the Influence"
+    ],
+    "correctAnswer": "Hold On",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24222",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Britpop band covered Wired for Sound for a version later issued with their 1999 Going for Gold compilation?",
+    "answers": [
+      "Sleeper",
+      "Ocean Colour Scene",
+      "Shed Seven",
+      "Cast"
+    ],
+    "correctAnswer": "Shed Seven",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24223",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What UK chart position did the single Wired for Sound reach?",
+    "answers": [
+      "Number 1",
+      "Number 8",
+      "Number 10",
+      "Number 4"
+    ],
+    "correctAnswer": "Number 4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24224",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote The Only Way Out, the opening track of Now You See Me, Now You Don't?",
+    "answers": [
+      "Ray Martinez",
+      "Chris Eaton",
+      "Paul Field",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Ray Martinez",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24225",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which composer provided the new melody for Cliff's 1982 recording Little Town?",
+    "answers": [
+      "John Rutter",
+      "Chris Eaton",
+      "Mike Batt",
+      "Craig Pruess"
+    ],
+    "correctAnswer": "Chris Eaton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24226",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Christian trio originally recorded Thief in the Night before Cliff Richard covered it?",
+    "answers": [
+      "The Imperials",
+      "The Archers",
+      "Nutshell",
+      "The Second Chapter of Acts"
+    ],
+    "correctAnswer": "Nutshell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24227",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which traditional song was arranged by Cliff Richard and Craig Pruess for Now You See Me, Now You Don't?",
+    "answers": [
+      "Scarborough Fair",
+      "Greensleeves",
+      "The Skye Boat Song",
+      "The Water Is Wide"
+    ],
+    "correctAnswer": "The Water Is Wide",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Arrangements",
+      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24228",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which musician played saxophone on Now You See Me, Now You Don't?",
+    "answers": [
+      "Mel Collins",
+      "Andy Mackay",
+      "Dick Parry",
+      "Raphael Ravenscroft"
+    ],
+    "correctAnswer": "Mel Collins",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24229",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who conducted the orchestra on Cliff Richard's recording of Little Town?",
+    "answers": [
+      "Andrew Powell",
+      "Martyn Ford",
+      "Richard Hewson",
+      "Norrie Paramor"
+    ],
+    "correctAnswer": "Martyn Ford",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24230",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song appeared on the B-side of The Only Way Out?",
+    "answers": [
+      "Galadriel",
+      "Too Close to Heaven",
+      "Under the Influence",
+      "Love and a Helping Hand"
+    ],
+    "correctAnswer": "Under the Influence",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24231",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a 1982 album track: Son of _____.",
+    "answers": [
+      "Lightning",
+      "Fire",
+      "Rain",
+      "Thunder"
+    ],
+    "correctAnswer": "Thunder",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24232",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which London concert hall was Dressed for the Occasion recorded?",
+    "answers": [
+      "Royal Albert Hall",
+      "Royal Festival Hall",
+      "Barbican Hall",
+      "Wembley Arena"
+    ],
+    "correctAnswer": "Royal Albert Hall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.allmusic.com/album/dressed-for-the-occasion-mw0000741535"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24233",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which orchestra accompanied Cliff Richard on Dressed for the Occasion?",
+    "answers": [
+      "BBC Symphony Orchestra",
+      "London Philharmonic Orchestra",
+      "London Symphony Orchestra",
+      "Royal Philharmonic Orchestra"
+    ],
+    "correctAnswer": "London Philharmonic Orchestra",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.allmusic.com/album/dressed-for-the-occasion-mw0000741535"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24234",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who conducted the orchestra on Dressed for the Occasion?",
+    "answers": [
+      "John Williams",
+      "Norrie Paramor",
+      "Richard Hewson",
+      "Martyn Ford"
+    ],
+    "correctAnswer": "Richard Hewson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.allmusic.com/album/dressed-for-the-occasion-mw0000741535"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24235",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was paired with True Love Ways on Cliff Richard's 1983 single?",
+    "answers": [
+      "Hold On",
+      "Lucille",
+      "Under the Influence",
+      "Galadriel"
+    ],
+    "correctAnswer": "Galadriel",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/True_Love_Ways"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24236",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which songwriter both wrote and produced Please Don't Fall in Love?",
+    "answers": [
+      "Mike Batt",
+      "Alan Tarney",
+      "Terry Britten",
+      "Bruce Welch"
+    ],
+    "correctAnswer": "Mike Batt",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24237",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which songwriting partnership wrote Baby You're Dynamite?",
+    "answers": [
+      "Roger Cook and Roger Greenaway",
+      "Doug Flett and Guy Fletcher",
+      "Terry Britten and Sue Shifrin",
+      "Alan Tarney and Trevor Spencer"
+    ],
+    "correctAnswer": "Doug Flett and Guy Fletcher",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24238",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Eurovision-winning group released its own version of The Golden Days Are Over in 1984?",
+    "answers": [
+      "ABBA",
+      "Herreys",
+      "Bucks Fizz",
+      "Brotherhood of Man"
+    ],
+    "correctAnswer": "Bucks Fizz",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24239",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song backed Please Don't Fall in Love on its 1983 single?",
+    "answers": [
+      "Lucille",
+      "Hold On",
+      "Love Stealer",
+      "Too Close to Heaven"
+    ],
+    "correctAnswer": "Too Close to Heaven",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24240",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who produced Baby You're Dynamite?",
+    "answers": [
+      "Bruce Welch",
+      "Mike Batt",
+      "Craig Pruess",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Bruce Welch",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24241",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a song on Silver: Locked Inside Your _____.",
+    "answers": [
+      "Dream",
+      "Prison",
+      "Heart",
+      "Room"
+    ],
+    "correctAnswer": "Prison",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24242",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Dire Straits guitarist played on She Means Nothing to Me?",
+    "answers": [
+      "Jack Sonni",
+      "Hal Lindes",
+      "Mark Knopfler",
+      "David Knopfler"
+    ],
+    "correctAnswer": "Mark Knopfler",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/The_Rock_Connection"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24243",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which member of the Everly Brothers duetted with Cliff on She Means Nothing to Me?",
+    "answers": [
+      "Don Everly",
+      "Isaac Everly",
+      "Ike Everly",
+      "Phil Everly"
+    ],
+    "correctAnswer": "Phil Everly",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/The_Rock_Connection"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24244",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What UK chart position did She Means Nothing to Me reach?",
+    "answers": [
+      "Number 9",
+      "Number 1",
+      "Number 4",
+      "Number 15"
+    ],
+    "correctAnswer": "Number 9",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/The_Rock_Connection"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24245",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote Shooting from the Heart on The Rock Connection?",
+    "answers": [
+      "Terry Britten",
+      "Roger Greenaway",
+      "Alan Tarney",
+      "Roger Cook"
+    ],
+    "correctAnswer": "Roger Greenaway",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Rock_Connection"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24246",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which member of 10cc played drums on several tracks of The Rock Connection?",
+    "answers": [
+      "Paul Burgess",
+      "Graham Gouldman",
+      "Stuart Tosh",
+      "Kevin Godley"
+    ],
+    "correctAnswer": "Stuart Tosh",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/The_Rock_Connection"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24247",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song co-written by Cliff Richard and Dave Cooke appears on The Rock Connection?",
+    "answers": [
+      "Heart User",
+      "Lovers and Friends",
+      "Makin' History",
+      "Over You"
+    ],
+    "correctAnswer": "Over You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Rock_Connection"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24248",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the opening track on The Rock Connection: Heart _____.",
+    "answers": [
+      "User",
+      "Breaker",
+      "Beat",
+      "Stealer"
+    ],
+    "correctAnswer": "User",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/The_Rock_Connection"
+    ],
+    "dailyEligible": true
   }
 ];
 
