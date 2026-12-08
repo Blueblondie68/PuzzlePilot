@@ -12318,21 +12318,21 @@ const questions = [
     "id": "music_24519",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Complete the title of Cliff Richard's 1977 autobiography: Which One's _____?",
+    "question": "How many copies of his autobiography did Cliff Richard sign in one hour at Selfridges in 1977?",
     "answers": [
-      "Harry",
-      "Richard",
-      "Mine",
-      "Cliff"
+      "333",
+      "150",
+      "250",
+      "500"
     ],
-    "correctAnswer": "Cliff",
-    "difficulty": "Easy",
+    "correctAnswer": "333",
+    "difficulty": "Hard",
     "tags": [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Books",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -12666,7 +12666,7 @@ const questions = [
     "id": "music_24534",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What was the peak of the Wired for Sound album on the UK albums chart, rather than the singles chart?",
+    "question": "What was the peak position of the 1981 album Wired for Sound on the UK Official Albums Chart?",
     "answers": [
       "Number 2",
       "Number 8",
@@ -12898,7 +12898,8 @@ const questions = [
       "Pop/Rock",
       "Covers",
       "Source: https://en.wikipedia.org/wiki/Kinda_Latin",
-      "Source: https://www.lpdiscography.com/?interpret=667&page=discography"
+      "Source: https://www.lpdiscography.com/?interpret=667&page=discography",
+      "Source: https://www.officialcharts.com/songs/unit-four-plus-two-concrete-and-clay/"
     ],
     "dailyEligible": true
   },
@@ -12921,7 +12922,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Musical styles",
-      "Source: https://en.wikipedia.org/wiki/Kinda_Latin"
+      "Source: https://en.wikipedia.org/wiki/Kinda_Latin",
+      "Source: https://en.wikipedia.org/wiki/One_Note_Samba"
     ],
     "dailyEligible": true
   },
@@ -12929,7 +12931,7 @@ const questions = [
     "id": "music_24545",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which 1968 album marked a decade since Cliff Richard's recording debut and alternated his songs with Shadows instrumentals?",
+    "question": "Which 1968 album by Cliff Richard and The Shadows alternated Cliff's tracks with tracks credited to The Shadows?",
     "answers": [
       "Sincerely",
       "Established 1958",
@@ -12945,7 +12947,8 @@ const questions = [
       "Pop/Rock",
       "Albums",
       "Source: https://www.rocky-52.net/chanteursr/richard_cliff_albums.htm",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=70974"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=70974",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=24"
     ],
     "dailyEligible": true
   },
@@ -12953,7 +12956,7 @@ const questions = [
     "id": "music_24546",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Complete the title of a Shadows instrumental on Established 1958: Voyage to the Bottom of the _____.",
+    "question": "Complete the title of a Shadows track on Established 1958: Voyage to the Bottom of the _____.",
     "answers": [
       "Ocean",
       "Pool",
@@ -12993,7 +12996,8 @@ const questions = [
       "Pop/Rock",
       "Honours",
       "Source: https://www.rhino.com/article/this-day-in-95-cliff-richard-gets-knighted",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.upi.com/Archives/1995/06/17/Queens-honors-awarded/7641803361600/"
     ],
     "dailyEligible": true
   },
@@ -13017,7 +13021,8 @@ const questions = [
       "Pop/Rock",
       "Honours",
       "Source: https://www.rhino.com/article/this-day-in-95-cliff-richard-gets-knighted",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.upi.com/Archives/1995/06/17/Queens-honors-awarded/7641803361600/"
     ],
     "dailyEligible": true
   }
