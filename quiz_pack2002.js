@@ -2246,6 +2246,955 @@ const questions = [
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24092",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the opening track on Me and My Shadows?",
+    "answers": [
+      "You and I",
+      "Evergreen Tree",
+      "She's Gone",
+      "I'm Gonna Get You"
+    ],
+    "correctAnswer": "I'm Gonna Get You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24093",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote I'm Gonna Get You with Hank Marvin?",
+    "answers": [
+      "Jet Harris",
+      "Bruce Welch",
+      "Tony Meehan",
+      "Ian Samwell"
+    ],
+    "correctAnswer": "Jet Harris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24094",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which songwriter wrote Choppin' 'n' Changin' for Me and My Shadows?",
+    "answers": [
+      "Sid Tepper",
+      "Ian Samwell",
+      "Pete Chester",
+      "Otis Blackwell"
+    ],
+    "correctAnswer": "Ian Samwell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24095",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track on Me and My Shadows did Cliff co-write with Jet Harris?",
+    "answers": [
+      "Tell Me",
+      "We Have It Made",
+      "I Love You So",
+      "She's Gone"
+    ],
+    "correctAnswer": "I Love You So",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24096",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Otis Blackwell composition did Cliff record for Me and My Shadows?",
+    "answers": [
+      "All Shook Up",
+      "Don't Be Cruel",
+      "Return to Sender",
+      "You're Just the One to Do It"
+    ],
+    "correctAnswer": "You're Just the One to Do It",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24097",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a track on Me and My Shadows: Evergreen _____.",
+    "answers": [
+      "Tree",
+      "Love",
+      "Heart",
+      "Dream"
+    ],
+    "correctAnswer": "Tree",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24098",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many numbered EPs were issued from Me and My Shadows?",
+    "answers": [
+      "Five",
+      "Three",
+      "Two",
+      "Four"
+    ],
+    "correctAnswer": "Three",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24099",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which number did Me and My Shadows reach on the UK albums chart?",
+    "answers": [
+      "4",
+      "6",
+      "2",
+      "1"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows",
+      "Source: https://hitstory.app/artist/cliff-richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24100",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which position did the imported single Gee Whizz It's You reach in the UK?",
+    "answers": [
+      "Number 1",
+      "Number 2",
+      "Number 10",
+      "Number 4"
+    ],
+    "correctAnswer": "Number 4",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24101",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1961 album opens with Cliff and The Shadows performing What'd I Say?",
+    "answers": [
+      "Listen to Cliff!",
+      "21 Today",
+      "Cliff Sings",
+      "Me and My Shadows"
+    ],
+    "correctAnswer": "Listen to Cliff!",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24102",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Rodgers and Hart song beginning with the name of a colour appears on Listen to Cliff!?",
+    "answers": [
+      "The Lady Is a Tramp",
+      "Blue Moon",
+      "My Funny Valentine",
+      "Lover"
+    ],
+    "correctAnswer": "Blue Moon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24103",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song from Listen to Cliff! was written by Alex North and Hy Zaret?",
+    "answers": [
+      "First Lesson in Love",
+      "True Love Will Come to You",
+      "Unchained Melody",
+      "Idle Gossip"
+    ],
+    "correctAnswer": "Unchained Melody",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24104",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Lerner and Loewe song appears on Listen to Cliff!?",
+    "answers": [
+      "On the Street Where You Live",
+      "I've Grown Accustomed to Her Face",
+      "If Ever I Would Leave You",
+      "Almost Like Being in Love"
+    ],
+    "correctAnswer": "Almost Like Being in Love",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Musicals",
+      "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24105",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote First Lesson in Love with Pete Chester?",
+    "answers": [
+      "Bruce Welch",
+      "Jet Harris",
+      "Hank Marvin",
+      "Tony Meehan"
+    ],
+    "correctAnswer": "Bruce Welch",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24106",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many numbered EPs were issued from Listen to Cliff!?",
+    "answers": [
+      "Five",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "correctAnswer": "Two",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24107",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which UK chart position did Listen to Cliff! reach?",
+    "answers": [
+      "Number 3",
+      "Number 7",
+      "Number 2",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!",
+      "Source: https://hitstory.app/artist/cliff-richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24108",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was Cliff Richard's first UK number-one album?",
+    "answers": [
+      "Cliff",
+      "Me and My Shadows",
+      "Cliff Sings",
+      "21 Today"
+    ],
+    "correctAnswer": "21 Today",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/21_Today",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24109",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which traditional celebratory song opens 21 Today?",
+    "answers": [
+      "Happy Birthday to You",
+      "Auld Lang Syne",
+      "For He's a Jolly Good Fellow",
+      "Congratulations"
+    ],
+    "correctAnswer": "Happy Birthday to You",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/21_Today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24110",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song written by Chuck Berry appears on 21 Today?",
+    "answers": [
+      "Sweet Little Sixteen",
+      "Forty Days (To Come Back Home)",
+      "Maybellene",
+      "Johnny B. Goode"
+    ],
+    "correctAnswer": "Forty Days (To Come Back Home)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/21_Today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24111",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Johnny Otis composition appears on 21 Today?",
+    "answers": [
+      "The Wallflower",
+      "Every Beat of My Heart",
+      "Tough Enough",
+      "Willie and the Hand Jive"
+    ],
+    "correctAnswer": "Tough Enough",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/21_Today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24112",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 21 Today track did Cliff write with Hank Marvin and Bruce Welch?",
+    "answers": [
+      "Outsider",
+      "Poor Boy",
+      "Y'Arriva",
+      "Without You"
+    ],
+    "correctAnswer": "Without You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/21_Today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24113",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which album included Cliff's recording of Tea for Two in 1961?",
+    "answers": [
+      "21 Today",
+      "Listen to Cliff!",
+      "Me and My Shadows",
+      "Cliff Sings"
+    ],
+    "correctAnswer": "21 Today",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/21_Today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24114",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a track from 21 Today: Fifty Years for Every _____.",
+    "answers": [
+      "Dream",
+      "Kiss",
+      "Smile",
+      "Tear"
+    ],
+    "correctAnswer": "Kiss",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/21_Today"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24115",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1962 album title specifies a running time of just over half an hour?",
+    "answers": [
+      "The Young Ones",
+      "Summer Holiday",
+      "32 Minutes and 17 Seconds with Cliff Richard",
+      "Cliff's Hit Album"
+    ],
+    "correctAnswer": "32 Minutes and 17 Seconds with Cliff Richard",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24116",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the UK chart peak of 32 Minutes and 17 Seconds with Cliff Richard?",
+    "answers": [
+      "Number 1",
+      "Number 2",
+      "Number 6",
+      "Number 3"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard",
+      "Source: https://hitstory.app/artist/cliff-richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24117",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote It'll Be Me, the opening track of 32 Minutes and 17 Seconds?",
+    "answers": [
+      "Jack Clement",
+      "Bruce Welch",
+      "Ian Samwell",
+      "Norrie Paramor"
+    ],
+    "correctAnswer": "Jack Clement",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24118",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track on 32 Minutes and 17 Seconds was written by Bruce Welch alone?",
+    "answers": [
+      "I'm Walkin' the Blues",
+      "So I've Been Told",
+      "It'll Be Me",
+      "How Long Is Forever"
+    ],
+    "correctAnswer": "So I've Been Told",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24119",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What alternative title was used for the Canadian edition of 32 Minutes and 17 Seconds?",
+    "answers": [
+      "Ready Steady Cliff",
+      "Cliff's Greatest",
+      "On Your Marks...Get Set...Lets Go!",
+      "Cliff in Canada"
+    ],
+    "correctAnswer": "On Your Marks...Get Set...Lets Go!",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "International releases",
+      "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24120",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1962 Cliff Richard album features his cover of Spanish Harlem?",
+    "answers": [
+      "21 Today",
+      "Listen to Cliff!",
+      "Me and My Shadows",
+      "32 Minutes and 17 Seconds with Cliff Richard"
+    ],
+    "correctAnswer": "32 Minutes and 17 Seconds with Cliff Richard",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard",
+      "Source: https://www.lpdiscography.com/?interpret=667&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24121",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a track on 32 Minutes and 17 Seconds: When My Dreamboat Comes _____.",
+    "answers": [
+      "Home",
+      "Back",
+      "In",
+      "Along"
+    ],
+    "correctAnswer": "Home",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.lpdiscography.com/?interpret=667&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24122",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was paired with I'm the Lonely One on its 1964 single?",
+    "answers": [
+      "The Night",
+      "Watch What You Do with My Baby",
+      "True Lovin'",
+      "A Matter of Moments"
+    ],
+    "correctAnswer": "Watch What You Do with My Baby",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24123",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song accompanied The Twelfth of Never on its 1964 single?",
+    "answers": [
+      "Just Another Guy",
+      "Look Before You Love",
+      "I'm Afraid to Go Home",
+      "I'm in Love with You"
+    ],
+    "correctAnswer": "I'm Afraid to Go Home",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24124",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track was paired with On My Word in 1965?",
+    "answers": [
+      "Somebody Loses",
+      "The Night",
+      "Just Another Guy",
+      "Just a Little Bit Too Late"
+    ],
+    "correctAnswer": "Just a Little Bit Too Late",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24125",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track was paired with Time in Between in 1965?",
+    "answers": [
+      "Look Before You Love",
+      "The Night",
+      "True Lovin'",
+      "Just Another Guy"
+    ],
+    "correctAnswer": "Look Before You Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24126",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track was paired with Blue Turns to Grey in 1966?",
+    "answers": [
+      "La La La Song",
+      "Somebody Loses",
+      "The Night",
+      "Our Story Book"
+    ],
+    "correctAnswer": "Somebody Loses",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24127",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was paired with Visions on its 1966 single?",
+    "answers": [
+      "Somebody Loses",
+      "Sweet Little Jesus Boy",
+      "What Would I Do (For the Love of a Girl)",
+      "Finders Keepers"
+    ],
+    "correctAnswer": "What Would I Do (For the Love of a Girl)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24128",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track accompanied Time Drags By on its 1966 single?",
+    "answers": [
+      "Somebody Loses",
+      "Finders Keepers",
+      "Our Story Book",
+      "La La La Song"
+    ],
+    "correctAnswer": "La La La Song",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24129",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which film title appears on the reverse of the 1966 single In the Country?",
+    "answers": [
+      "Finders Keepers",
+      "Wonderful Life",
+      "Summer Holiday",
+      "Take Me High"
+    ],
+    "correctAnswer": "Finders Keepers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24130",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was paired with It's All Over in 1967?",
+    "answers": [
+      "Sweet Little Jesus Boy",
+      "Why Wasn't I Born Rich",
+      "Our Story Book",
+      "I Get the Feelin'"
+    ],
+    "correctAnswer": "Why Wasn't I Born Rich",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24131",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track was paired with I'll Come Runnin' in 1967?",
+    "answers": [
+      "Somebody Loses",
+      "La La La Song",
+      "I Get the Feelin'",
+      "Our Story Book"
+    ],
+    "correctAnswer": "I Get the Feelin'",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24132",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song accompanied The Day I Met Marie on its 1967 single?",
+    "answers": [
+      "I Get the Feelin'",
+      "The Night",
+      "Somebody Loses",
+      "Our Story Book"
+    ],
+    "correctAnswer": "Our Story Book",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
   }
 ];
 
