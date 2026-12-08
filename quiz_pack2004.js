@@ -20,7 +20,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Biography",
-      "Source: https://www.brits.co.uk/news/2022/meet-our-2022-rising-stars/"
+      "Source: https://www.brits.co.uk/news/2022/meet-our-2022-rising-stars/",
+      "Source: https://www.grammy.com/news/who-is-lola-young-messy-singer-new-album-videos/"
     ],
     "dailyEligible": true
   },
@@ -43,7 +44,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Career",
-      "Source: https://www.hellorayo.co.uk/hits-radio-chilled/entertainment/music/lola-young"
+      "Source: https://www.hellorayo.co.uk/hits-radio-chilled/entertainment/music/lola-young",
+      "Source: https://www.grammy.com/news/who-is-lola-young-messy-singer-new-album-videos/"
     ],
     "dailyEligible": true
   },
@@ -89,7 +91,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "EPs",
-      "Source: https://www.hellorayo.co.uk/hits-radio-chilled/entertainment/music/lola-young"
+      "Source: https://www.hellorayo.co.uk/hits-radio-chilled/entertainment/music/lola-young",
+      "Source: https://www.grammy.com/news/who-is-lola-young-messy-singer-new-album-videos/"
     ],
     "dailyEligible": true
   },
@@ -112,7 +115,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "EPs",
-      "Source: https://www.hellorayo.co.uk/hits-radio-chilled/entertainment/music/lola-young"
+      "Source: https://www.hellorayo.co.uk/hits-radio-chilled/entertainment/music/lola-young",
+      "Source: https://www.grammy.com/news/who-is-lola-young-messy-singer-new-album-videos/"
     ],
     "dailyEligible": true
   },
@@ -212,7 +216,7 @@ const questions = [
     "id": "music_24660",
     "category": "Music",
     "topic": "Lola Young",
-    "question": "Which collection did Lola Young release on 26 May 2023 as her debut album?",
+    "question": "What was the title of Lola Young's debut studio album, released on 26 May 2023?",
     "answers": [
       "My Mind Wanders and Sometimes Leaves Completely",
       "This Wasn't Meant for You Anyway",
@@ -227,7 +231,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Albums",
-      "Source: https://shop.lola-young.com/products/my-mind-wanders-and-sometimes-leaves-completely-standard-cd"
+      "Source: https://shop.lola-young.com/products/my-mind-wanders-and-sometimes-leaves-completely-standard-cd",
+      "Source: https://www.qobuz.com/us-en/album/my-mind-wanders-and-sometimes-leaves-completely-lola-young/jzaou9lf0o7gb"
     ],
     "dailyEligible": true
   },
@@ -603,7 +608,7 @@ const questions = [
     "id": "music_24677",
     "category": "Music",
     "topic": "Lola Young",
-    "question": "Which producer known as Solomonophonic worked on I'm Only F**king Myself?",
+    "question": "What is the real name of Solomonophonic, a producer credited on I'm Only F**king Myself?",
     "answers": [
       "Paul Epworth",
       "Mark Ronson",
@@ -618,7 +623,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Production",
-      "Source: https://www.officialcharts.com/albums/lola-young-im-only-fking-myself/"
+      "Source: https://www.officialcharts.com/albums/lola-young-im-only-fking-myself/",
+      "Source: https://www.universalmusic.it/popular-music/album/im-only-f-king-myself_38131050935/"
     ],
     "dailyEligible": true
   },
@@ -641,7 +647,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.grammy.com/artists/lola-young/61535/"
+      "Source: https://www.grammy.com/artists/lola-young/61535/",
+      "Source: https://www.grammy.com/video/lola-young-wins-best-pop-solo-performance-messy/"
     ],
     "dailyEligible": true
   },
@@ -825,7 +832,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Recording",
-      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza",
+      "Source: https://www.universalmusic.it/popular-music/album/this-wasnt-meant-for-you-anyway_37210522176/"
     ],
     "dailyEligible": true
   },
@@ -848,7 +856,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Recording",
-      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza",
+      "Source: https://www.universalmusic.it/popular-music/album/this-wasnt-meant-for-you-anyway_37210522176/"
     ],
     "dailyEligible": true
   },
@@ -871,7 +880,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Recording",
-      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza",
+      "Source: https://www.universalmusic.it/popular-music/album/this-wasnt-meant-for-you-anyway_37210522176/"
     ],
     "dailyEligible": true
   },
@@ -894,7 +904,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Recording",
-      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza",
+      "Source: https://www.universalmusic.it/popular-music/album/this-wasnt-meant-for-you-anyway_37210522176/"
     ],
     "dailyEligible": true
   },
@@ -917,7 +928,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Recording",
-      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza",
+      "Source: https://www.universalmusic.it/popular-music/album/this-wasnt-meant-for-you-anyway_37210522176/"
     ],
     "dailyEligible": true
   },
@@ -940,7 +952,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Recording",
-      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza",
+      "Source: https://www.universalmusic.it/popular-music/album/this-wasnt-meant-for-you-anyway_37210522176/"
     ],
     "dailyEligible": true
   },
@@ -1078,7 +1091,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.officialcharts.com/chart-news/ivors-2025-winners/"
+      "Source: https://www.officialcharts.com/chart-news/ivors-2025-winners/",
+      "Source: https://ivorsacademy.com/news/winners-of-the-ivors-with-amazon-music-2026-announced/"
     ],
     "dailyEligible": true
   },
@@ -1293,7 +1307,7 @@ const questions = [
     "id": "music_24707",
     "category": "Music",
     "topic": "Lola Young",
-    "question": "Which musician is credited with spoken word alongside Lola Young on the final interlude of I'm Only F**king Myself?",
+    "question": "Who is credited with spoken word alongside Lola Young on the final interlude of I'm Only F**king Myself?",
     "answers": [
       "Mandisa Apena",
       "Tia Shek",
@@ -1316,7 +1330,7 @@ const questions = [
     "id": "music_24708",
     "category": "Music",
     "topic": "Lola Young",
-    "question": "Complete the title of the 2025 Lola Young album track: Sad Sob _____.",
+    "question": "Complete the title of the 2025 Lola Young album track: Sad Sob _____! :)",
     "answers": [
       "Story",
       "Song",
@@ -1354,7 +1368,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "EPs",
-      "Source: https://readdork.com/album/lola-young-intro"
+      "Source: https://readdork.com/album/lola-young-intro",
+      "Source: https://vulpecamusic.com/bands/lola-young/albums/intro/"
     ],
     "dailyEligible": true
   },
@@ -1447,7 +1462,8 @@ const questions = [
       "Pop/Rock",
       "EPs",
       "Source: https://lolayoung.lnk.to/AfterMidnight_EP",
-      "Source: https://singers.beyouth.me/artist/lola-young"
+      "Source: https://singers.beyouth.me/artist/lola-young",
+      "Source: https://music.apple.com/us/album/blue-2am/1577868029?i=1577868030"
     ],
     "dailyEligible": true
   },
@@ -1471,7 +1487,8 @@ const questions = [
       "Pop/Rock",
       "Missing Word",
       "Source: https://lolayoung.lnk.to/AfterMidnight_EP",
-      "Source: https://singers.beyouth.me/artist/lola-young"
+      "Source: https://singers.beyouth.me/artist/lola-young",
+      "Source: https://music.apple.com/us/album/blue-2am/1577868029?i=1577868030"
     ],
     "dailyEligible": true
   },
@@ -1572,7 +1589,7 @@ const questions = [
     "id": "music_24719",
     "category": "Music",
     "topic": "Lola Young",
-    "question": "Who is credited as the main producer of Annabel's House?",
+    "question": "Who is credited as producer of Annabel's House on Lola Young's 2023 debut album?",
     "answers": [
       "Cass Lowe",
       "Charlie Perry",
@@ -1749,7 +1766,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Live performances",
-      "Source: https://www.nme.com/news/music/lola-young-plays-first-show-since-touring-break-cant-wait-to-put-new-music-out-3932877"
+      "Source: https://www.nme.com/news/music/lola-young-plays-first-show-since-touring-break-cant-wait-to-put-new-music-out-3932877",
+      "Source: https://www.officialcharts.com/chart-news/lola-young-london-palladium-tickets-how-when-return-messy/"
     ],
     "dailyEligible": true
   },
@@ -1844,7 +1862,8 @@ const questions = [
       "Pop/Rock",
       "Tours",
       "Source: https://www.jambase.com/article/lola-young-tour-dates-2027-everything-begins",
-      "Source: https://readdork.com/news/lola-young-heading-back-europe-2027-six"
+      "Source: https://readdork.com/news/lola-young-heading-back-europe-2027-six",
+      "Source: https://www.setlist.fm/news/10-26/lola-young-returns-to-the-stage-with-2027-everything-begins-tour-13d69df1"
     ],
     "dailyEligible": true
   },
@@ -1867,7 +1886,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Tours",
-      "Source: https://www.jambase.com/article/lola-young-tour-dates-2027-everything-begins"
+      "Source: https://www.jambase.com/article/lola-young-tour-dates-2027-everything-begins",
+      "Source: https://seatgeek.com/blog/lola-young-announced-everything-begins-tour-dates-opener-presales-tickets"
     ],
     "dailyEligible": true
   },
@@ -1875,7 +1895,7 @@ const questions = [
     "id": "music_24732",
     "category": "Music",
     "topic": "Lola Young",
-    "question": "Which video platform partnered with Lola Young for the November 2026 release of her London Palladium concert recording?",
+    "question": "Which video platform partnered with Lola Young for the 28 November 2026 livestream of her March London Palladium concert?",
     "answers": [
       "Netflix",
       "Twitch",
@@ -1891,7 +1911,8 @@ const questions = [
       "Pop/Rock",
       "Live performances",
       "Source: https://www.musicweek.com/live/read/youtube-to-host-livestream-of-lola-young-s-london-palladium-show/095608",
-      "Source: https://readdork.com/news/lola-young-heading-back-europe-2027-six"
+      "Source: https://readdork.com/news/lola-young-heading-back-europe-2027-six",
+      "Source: https://www.music-news.com/news/Underground/192515/Lola-Young-announces-global-YouTube-livestream-of-London-Palladium-show"
     ],
     "dailyEligible": true
   },
@@ -1937,7 +1958,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.brits.co.uk/news/2026/brits-2026-nominees-announced/"
+      "Source: https://www.brits.co.uk/news/2026/brits-2026-nominees-announced/",
+      "Source: https://www.brits.co.uk/news/2026/the-brit-awards-2026-winners/"
     ],
     "dailyEligible": true
   },
@@ -2144,7 +2166,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Awards",
-      "Source: https://bbc.com.im/news/articles/c74rvezve80o"
+      "Source: https://bbc.com.im/news/articles/c74rvezve80o",
+      "Source: https://www.euronews.com/culture/2026/05/22/rosalia-lily-allen-and-cmat-triumph-at-ivor-novello-songwriting-awards"
     ],
     "dailyEligible": true
   }
