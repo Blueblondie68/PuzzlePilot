@@ -12,7 +12,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2000 | 3001 | 62 questions · all broadcasts indexed |
 | 2001 | 3002 | 113 questions · all broadcasts indexed |
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
-| 2003 | 3004 | 182 questions · through 5 August |
+| 2003 | 3004 | 235 questions · through 30 September |
 | 2004 | 3005 | Reserved |
 | 2005 | 3006 | Reserved |
 | 2006 | 3007 | Reserved |
@@ -216,6 +216,14 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 22 Jul | [S05E42 The Parent Trap](https://www.tvmaze.com/episodes/232097/holby-city-5x42-the-parent-trap) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69236, tv_69237, tv_69238, tv_69239, tv_69240, tv_69241 | career, guest cast, patient cases, staff storylines | Verify supporting case outcomes and original filming locations. |
 | 29 Jul | [S05E43 Carpe Diem](https://www.tvmaze.com/episodes/232098/holby-city-5x43-carpe-diem) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69242, tv_69243, tv_69244, tv_69245, tv_69246, tv_69247 | guest cases, guest cast, patient cases, relationships | Verify supporting case outcomes and original filming locations. |
 | 05 Aug | [S05E44 Home](https://www.tvmaze.com/episodes/232099/holby-city-5x44-home) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69248, tv_69249, tv_69250, tv_69251, tv_69252, tv_69253 | family, guest cast, patient cases, relationships, staff storylines | Verify supporting case outcomes and original filming locations. |
+| 06 Aug | [S05E45 On the Inside](https://www.tvmaze.com/episodes/232100/holby-city-5x45-on-the-inside) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69254, tv_69255, tv_69256, tv_69257, tv_69258, tv_69259, tv_69260 | departures, guest cast, patient cases, production, relationships | Verify Pam’s and Linda’s recovery and the identity and outcome of the road crash patient. |
+| 12 Aug | [S05E46 House of Cards](https://www.tvmaze.com/episodes/232101/holby-city-5x46-house-of-cards) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69261, tv_69262, tv_69263, tv_69264, tv_69265, tv_69266, tv_69267 | career, guest cast, patient cases, relationships | Verify the cooling method, Alan’s surgical outcome and the maternity delivery. |
+| 19 Aug | [S05E47 To Err is Human](https://www.tvmaze.com/episodes/232102/holby-city-5x47-to-err-is-human) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69268, tv_69269, tv_69270, tv_69271, tv_69272, tv_69273, tv_69274 | career, family, guest cast, investigation, patient cases, patient outcomes, production | Verify the pedestrian’s additional injury and final outcome, and the crash filming site. |
+| 02 Sep | [S05E48 All That You Leave Behind](https://www.tvmaze.com/episodes/232103/holby-city-5x48-all-that-you-leave-behind) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69275, tv_69276, tv_69277, tv_69278, tv_69279, tv_69280 | career, guest cast, patient cases, patient outcomes, relationships | Verify Stella’s recovery and the outcome of Crystal Fallon’s maternity case. |
+| 09 Sep | [S05E49 A Friend in Need](https://www.tvmaze.com/episodes/232104/holby-city-5x49-a-friend-in-need) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69281, tv_69282, tv_69283, tv_69284, tv_69285, tv_69286 | departures, guest cast, investigation, patient cases, patient outcomes | Verify Chloe’s recovery, the outcome of Amir’s paternity enquiry and the lottery amount. |
+| 16 Sep | [S05E50 Love nor Money](https://www.tvmaze.com/episodes/232105/holby-city-5x50-love-nor-money) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69287, tv_69288, tv_69289, tv_69290, tv_69291, tv_69292, tv_69293 | characters, guest cast, incidents, patient cases, patient outcomes, relationships | Verify Caroline’s pregnancy outcome, Nina’s delivery and the on-screen connection, if any, to the Casualty rail incident. |
+| 23 Sep | [S05E51 Just Getting By](https://www.tvmaze.com/episodes/232106/holby-city-5x51-just-getting-by) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69294, tv_69295, tv_69296, tv_69297, tv_69298, tv_69299 | events, family, guest cast, patient cases, patient outcomes | Verify the charity ball filming venue and the longer-term outcome for Jodie and her baby. |
+| 30 Sep | [S05E52 Accidents Will Happen](https://www.tvmaze.com/episodes/232107/holby-city-5x52-accidents-will-happen) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69300, tv_69301, tv_69302, tv_69303, tv_69304, tv_69305, tv_69306 | family, guest cast, investigation, patient cases, relationships | Verify Billy’s reconciliation, Dean’s postoperative outcome and the birthday party filming venue. |
 
 ## Research depth
 
@@ -223,4 +231,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2003, Pack 3004. Continue with Series 5 Episode 45, On the Inside, first broadcast 6 August 2003. Next candidate ID is tv_69254.
+2003, Pack 3004. Continue with Series 6 Episode 1, Façade, first broadcast 7 October 2003. Next candidate ID is tv_69307.

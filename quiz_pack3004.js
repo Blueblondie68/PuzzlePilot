@@ -4378,5 +4378,1277 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232099/holby-city-5x44-home"
         ]
+    },
+    {
+        "id": "tv_69254",
+        "question": "In Holby City’s ‘On the Inside’, which surgeon leaves after intervening in an operation against instructions?",
+        "answers": [
+            "Tom Campbell-Gore",
+            "Alex Adams",
+            "Alistair Taylor",
+            "Ed Keating"
+        ],
+        "correctAnswer": "Alex Adams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Departures",
+            "Episode: On the Inside",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232100/holby-city-5x45-on-the-inside"
+        ]
+    },
+    {
+        "id": "tv_69255",
+        "question": "In Holby City’s ‘On the Inside’, who helps Owen Davis finally sign his divorce papers?",
+        "answers": [
+            "Rosie Sattar",
+            "Lisa Fox",
+            "Tricia Williams",
+            "Sandy Harper"
+        ],
+        "correctAnswer": "Tricia Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: On the Inside",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232100/holby-city-5x45-on-the-inside"
+        ]
+    },
+    {
+        "id": "tv_69256",
+        "question": "In Holby City’s ‘On the Inside’, which complication leads to Pam Wilkinson delivering by Caesarean section?",
+        "answers": [
+            "Placenta praevia",
+            "Gestational diabetes",
+            "Pre-eclampsia",
+            "Hyperemesis gravidarum"
+        ],
+        "correctAnswer": "Pre-eclampsia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: On the Inside",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232100/holby-city-5x45-on-the-inside"
+        ]
+    },
+    {
+        "id": "tv_69257",
+        "question": "In Holby City’s ‘On the Inside’, which cosmetic procedure brings Linda Donnelly to Holby after a holiday in Spain?",
+        "answers": [
+            "Liposuction",
+            "Otoplasty",
+            "Rhinoplasty",
+            "Blepharoplasty"
+        ],
+        "correctAnswer": "Liposuction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: On the Inside",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232100/holby-city-5x45-on-the-inside"
+        ]
+    },
+    {
+        "id": "tv_69258",
+        "question": "In Holby City’s ‘On the Inside’, who plays Linda's sister Karen Donnelly?",
+        "answers": [
+            "Caroline Carver",
+            "Kerry Godliman",
+            "Claire Cox",
+            "Kerrie Taylor"
+        ],
+        "correctAnswer": "Kerry Godliman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: On the Inside",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232100/holby-city-5x45-on-the-inside"
+        ]
+    },
+    {
+        "id": "tv_69259",
+        "question": "In Holby City’s ‘On the Inside’, who plays expectant mother Pam Wilkinson?",
+        "answers": [
+            "Susannah York",
+            "Mandana Jones",
+            "Diana Hardcastle",
+            "Indira Joshi"
+        ],
+        "correctAnswer": "Diana Hardcastle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: On the Inside",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232100/holby-city-5x45-on-the-inside"
+        ]
+    },
+    {
+        "id": "tv_69260",
+        "question": "In Holby City’s ‘On the Inside’, who wrote the episode in which Alex Adams decides to leave Holby?",
+        "answers": [
+            "Andrea Earl",
+            "Paul Coates",
+            "Len Collin",
+            "Nick Saltrese"
+        ],
+        "correctAnswer": "Nick Saltrese",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Production",
+            "Episode: On the Inside",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232100/holby-city-5x45-on-the-inside"
+        ]
+    },
+    {
+        "id": "tv_69261",
+        "question": "In Holby City’s ‘House of Cards’, which post does Ric Griffin take up permanently?",
+        "answers": [
+            "Medical School Dean",
+            "Chief Executive",
+            "Clinical Director",
+            "Director of Nursing"
+        ],
+        "correctAnswer": "Clinical Director",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: House of Cards",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232101/holby-city-5x46-house-of-cards"
+        ]
+    },
+    {
+        "id": "tv_69262",
+        "question": "In Holby City’s ‘House of Cards’, which organisation does Lisa Fox agree to represent at the hospital?",
+        "answers": [
+            "Royal College of Midwives",
+            "British Medical Association",
+            "General Medical Council",
+            "Royal College of Nursing"
+        ],
+        "correctAnswer": "Royal College of Nursing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: House of Cards",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232101/holby-city-5x46-house-of-cards"
+        ]
+    },
+    {
+        "id": "tv_69263",
+        "question": "In Holby City’s ‘House of Cards’, what is Nat Hussein's family relationship to Mubbs?",
+        "answers": [
+            "She is a distant cousin",
+            "She is his stepsister",
+            "She is his aunt",
+            "She is his niece"
+        ],
+        "correctAnswer": "She is a distant cousin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: House of Cards",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232101/holby-city-5x46-house-of-cards"
+        ]
+    },
+    {
+        "id": "tv_69264",
+        "question": "In Holby City’s ‘House of Cards’, why does Zubin try to cool heart patient Alan Knox before surgery?",
+        "answers": [
+            "He has developed muscle cramps during rehabilitation",
+            "He has burned his hands",
+            "He is having an allergic reaction to a dressing",
+            "His temperature is too high for a general anaesthetic"
+        ],
+        "correctAnswer": "His temperature is too high for a general anaesthetic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: House of Cards",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232101/holby-city-5x46-house-of-cards"
+        ]
+    },
+    {
+        "id": "tv_69265",
+        "question": "In Holby City’s ‘House of Cards’, what injury brings Patrick Sanders to hospital?",
+        "answers": [
+            "A ruptured Achilles tendon",
+            "A broken jaw",
+            "A dislocated hip",
+            "A crushed arm"
+        ],
+        "correctAnswer": "A crushed arm",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: House of Cards",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232101/holby-city-5x46-house-of-cards"
+        ]
+    },
+    {
+        "id": "tv_69266",
+        "question": "In Holby City’s ‘House of Cards’, who plays heart patient Alan Knox?",
+        "answers": [
+            "Gresby Nash",
+            "Bill Ward",
+            "Neal Barry",
+            "Matthew Cottle"
+        ],
+        "correctAnswer": "Matthew Cottle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: House of Cards",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232101/holby-city-5x46-house-of-cards"
+        ]
+    },
+    {
+        "id": "tv_69267",
+        "question": "In Holby City’s ‘House of Cards’, who plays maternity patient Dee Parr?",
+        "answers": [
+            "Claire Cox",
+            "Diana Hayden",
+            "Pooky Quesnel",
+            "Bridget Fry"
+        ],
+        "correctAnswer": "Claire Cox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: House of Cards",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232101/holby-city-5x46-house-of-cards"
+        ]
+    },
+    {
+        "id": "tv_69268",
+        "question": "In Holby City’s ‘To Err is Human’, which device is found to be working correctly in the investigation into Sara Palmer's death?",
+        "answers": [
+            "A defibrillator",
+            "A ventilator",
+            "A morphine pump",
+            "A dialysis machine"
+        ],
+        "correctAnswer": "A morphine pump",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: To Err is Human",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232102/holby-city-5x47-to-err-is-human"
+        ]
+    },
+    {
+        "id": "tv_69269",
+        "question": "In Holby City’s ‘To Err is Human’, whose personal assistant does Tricia Williams apply to become?",
+        "answers": [
+            "Zubin Khan's",
+            "Ed Keating's",
+            "Ric Griffin's",
+            "Owen Davis's"
+        ],
+        "correctAnswer": "Ric Griffin's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: To Err is Human",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232102/holby-city-5x47-to-err-is-human"
+        ]
+    },
+    {
+        "id": "tv_69270",
+        "question": "In Holby City’s ‘To Err is Human’, which injury does pedestrian Val Brennon sustain in the road crash?",
+        "answers": [
+            "A torn rotator cuff",
+            "A broken kneecap",
+            "A fractured collarbone",
+            "A ruptured spleen"
+        ],
+        "correctAnswer": "A ruptured spleen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: To Err is Human",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232102/holby-city-5x47-to-err-is-human"
+        ]
+    },
+    {
+        "id": "tv_69271",
+        "question": "In Holby City’s ‘To Err is Human’, how did Zubin Khan's wife die five years before the events of the episode?",
+        "answers": [
+            "She died in a house fire",
+            "She was killed by a drunk driver",
+            "She drowned at sea",
+            "She died in a train crash"
+        ],
+        "correctAnswer": "She was killed by a drunk driver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: To Err is Human",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232102/holby-city-5x47-to-err-is-human"
+        ]
+    },
+    {
+        "id": "tv_69272",
+        "question": "In Holby City’s ‘To Err is Human’, whose baby dies after a crash brings on premature labour?",
+        "answers": [
+            "Val Brennon's",
+            "Sonia Shaw's",
+            "Sara Palmer's",
+            "Kim Betchley's"
+        ],
+        "correctAnswer": "Sonia Shaw's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: To Err is Human",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232102/holby-city-5x47-to-err-is-human"
+        ]
+    },
+    {
+        "id": "tv_69273",
+        "question": "In Holby City’s ‘To Err is Human’, which singer plays crash victim Val Brennon?",
+        "answers": [
+            "Eva Pope",
+            "Michelle Gayle",
+            "Anita Dobson",
+            "Ruby Turner"
+        ],
+        "correctAnswer": "Ruby Turner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: To Err is Human",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232102/holby-city-5x47-to-err-is-human"
+        ]
+    },
+    {
+        "id": "tv_69274",
+        "question": "In Holby City’s ‘To Err is Human’, who directed the episode involving road crash victims Len, Sonia and Val?",
+        "answers": [
+            "David Jackson",
+            "Luke Watson",
+            "Dominic Keavey",
+            "Michael Offer"
+        ],
+        "correctAnswer": "David Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Production",
+            "Episode: To Err is Human",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232102/holby-city-5x47-to-err-is-human"
+        ]
+    },
+    {
+        "id": "tv_69275",
+        "question": "In Holby City’s ‘All That You Leave Behind’, who tells Ric Griffin she is quitting after an interview led by Helen Grant?",
+        "answers": [
+            "Kelly Yorke",
+            "Rosie Sattar",
+            "Kath Fox",
+            "Lisa Fox"
+        ],
+        "correctAnswer": "Kath Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: All That You Leave Behind",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232103/holby-city-5x48-all-that-you-leave-behind"
+        ]
+    },
+    {
+        "id": "tv_69276",
+        "question": "In Holby City’s ‘All That You Leave Behind’, which woman do Rosie and Sami Sattar set up on a blind date with Mubbs?",
+        "answers": [
+            "Louise Jenkins",
+            "Rubinda Shah",
+            "Uma Karim",
+            "Crystal Fallon"
+        ],
+        "correctAnswer": "Uma Karim",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: All That You Leave Behind",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232103/holby-city-5x48-all-that-you-leave-behind"
+        ]
+    },
+    {
+        "id": "tv_69277",
+        "question": "In Holby City’s ‘All That You Leave Behind’, what does Stella Chadwick swallow that leads to emergency surgery?",
+        "answers": [
+            "Two razor blades",
+            "Two drawing pins",
+            "Two batteries",
+            "Two coins"
+        ],
+        "correctAnswer": "Two razor blades",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: All That You Leave Behind",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232103/holby-city-5x48-all-that-you-leave-behind"
+        ]
+    },
+    {
+        "id": "tv_69278",
+        "question": "In Holby City’s ‘All That You Leave Behind’, which ward takes Stella Chadwick after surgery?",
+        "answers": [
+            "Maternity",
+            "AAU",
+            "Keller",
+            "Darwin"
+        ],
+        "correctAnswer": "Keller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: All That You Leave Behind",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232103/holby-city-5x48-all-that-you-leave-behind"
+        ]
+    },
+    {
+        "id": "tv_69279",
+        "question": "In Holby City’s ‘All That You Leave Behind’, who plays dancer Crystal Fallon?",
+        "answers": [
+            "Michelle Gayle",
+            "Clare Wayland",
+            "Anne Orwin",
+            "Meera Kumar"
+        ],
+        "correctAnswer": "Michelle Gayle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: All That You Leave Behind",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232103/holby-city-5x48-all-that-you-leave-behind"
+        ]
+    },
+    {
+        "id": "tv_69280",
+        "question": "In Holby City’s ‘All That You Leave Behind’, who plays prisoner Stella Chadwick?",
+        "answers": [
+            "Anne Orwin",
+            "Sheila Burrell",
+            "Rachel Davies",
+            "Coralie Rose"
+        ],
+        "correctAnswer": "Anne Orwin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: All That You Leave Behind",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232103/holby-city-5x48-all-that-you-leave-behind"
+        ]
+    },
+    {
+        "id": "tv_69281",
+        "question": "In Holby City’s ‘A Friend in Need’, where does Sandy Harper go after winning the lottery?",
+        "answers": [
+            "Spain",
+            "South Africa",
+            "Canada",
+            "Australia"
+        ],
+        "correctAnswer": "Australia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Departures",
+            "Episode: A Friend in Need",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232104/holby-city-5x49-a-friend-in-need"
+        ]
+    },
+    {
+        "id": "tv_69282",
+        "question": "In Holby City’s ‘A Friend in Need’, what brings Sara Palmer's daughter Chloe to Holby for surgery?",
+        "answers": [
+            "A detached retina",
+            "A fractured ankle",
+            "A collapsed lung",
+            "A severe abscess"
+        ],
+        "correctAnswer": "A severe abscess",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: A Friend in Need",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232104/holby-city-5x49-a-friend-in-need"
+        ]
+    },
+    {
+        "id": "tv_69283",
+        "question": "In Holby City’s ‘A Friend in Need’, why is Chloe Palmer's room particularly upsetting to her family?",
+        "answers": [
+            "It is opposite the operating theatre",
+            "It is where her father was given a terminal diagnosis",
+            "It is where her mother died",
+            "It is where Chloe previously lost a baby"
+        ],
+        "correctAnswer": "It is where her mother died",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: A Friend in Need",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232104/holby-city-5x49-a-friend-in-need"
+        ]
+    },
+    {
+        "id": "tv_69284",
+        "question": "In Holby City’s ‘A Friend in Need’, what does Ric discover while operating on Amir Irani for appendicitis?",
+        "answers": [
+            "An abdominal aortic aneurysm",
+            "Terminal abdominal cancer",
+            "A kidney stone",
+            "A ruptured spleen"
+        ],
+        "correctAnswer": "Terminal abdominal cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: A Friend in Need",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232104/holby-city-5x49-a-friend-in-need"
+        ]
+    },
+    {
+        "id": "tv_69285",
+        "question": "In Holby City’s ‘A Friend in Need’, which doctor saves the life of maternity patient Ginny Osbourne?",
+        "answers": [
+            "Ric Griffin",
+            "Mubbs Hussein",
+            "Zubin Khan",
+            "Owen Davis"
+        ],
+        "correctAnswer": "Mubbs Hussein",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: A Friend in Need",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232104/holby-city-5x49-a-friend-in-need"
+        ]
+    },
+    {
+        "id": "tv_69286",
+        "question": "In Holby City’s ‘A Friend in Need’, who plays Chloe Palmer?",
+        "answers": [
+            "Mala Ghedia",
+            "Coralie Rose",
+            "Suzanne Harbison",
+            "Phoebe Thomas"
+        ],
+        "correctAnswer": "Phoebe Thomas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: A Friend in Need",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232104/holby-city-5x49-a-friend-in-need"
+        ]
+    },
+    {
+        "id": "tv_69287",
+        "question": "In Holby City’s ‘Love nor Money’, what incident leaves the wards struggling to cope with the number of patients?",
+        "answers": [
+            "A bridge collapse",
+            "A rail crash",
+            "A ferry collision",
+            "A factory explosion"
+        ],
+        "correctAnswer": "A rail crash",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Incidents",
+            "Episode: Love nor Money",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232105/holby-city-5x50-love-nor-money"
+        ]
+    },
+    {
+        "id": "tv_69288",
+        "question": "In Holby City’s ‘Love nor Money’, who pretends to be Mubbs's date when he introduces her to his parents?",
+        "answers": [
+            "Diane Lloyd",
+            "Lisa Fox",
+            "Tricia Williams",
+            "Rosie Sattar"
+        ],
+        "correctAnswer": "Rosie Sattar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Love nor Money",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232105/holby-city-5x50-love-nor-money"
+        ]
+    },
+    {
+        "id": "tv_69289",
+        "question": "In Holby City’s ‘Love nor Money’, where is Jason Rees's baby delivered as his wife is dying?",
+        "answers": [
+            "At the crash scene",
+            "At the family's home",
+            "In a hospital lift",
+            "In a maternity theatre"
+        ],
+        "correctAnswer": "At the crash scene",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: Love nor Money",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232105/holby-city-5x50-love-nor-money"
+        ]
+    },
+    {
+        "id": "tv_69290",
+        "question": "In Holby City’s ‘Love nor Money’, what is surgeon Bernie Farraday's nickname?",
+        "answers": [
+            "The General",
+            "The Professor",
+            "The Magician",
+            "The Butcher"
+        ],
+        "correctAnswer": "The Butcher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Characters",
+            "Episode: Love nor Money",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232105/holby-city-5x50-love-nor-money"
+        ]
+    },
+    {
+        "id": "tv_69291",
+        "question": "In Holby City’s ‘Love nor Money’, who plays surgeon Bernie Farraday?",
+        "answers": [
+            "Albert Moses",
+            "George Asprey",
+            "Jack Ellis",
+            "Peter Bowles"
+        ],
+        "correctAnswer": "Peter Bowles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Love nor Money",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232105/holby-city-5x50-love-nor-money"
+        ]
+    },
+    {
+        "id": "tv_69292",
+        "question": "In Holby City’s ‘Love nor Money’, who plays Caroline Dewer, a patient already known to Zubin?",
+        "answers": [
+            "Eva Pope",
+            "Anita Dobson",
+            "Deborah Sheridan-Taylor",
+            "Helen Masters"
+        ],
+        "correctAnswer": "Eva Pope",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Love nor Money",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232105/holby-city-5x50-love-nor-money"
+        ]
+    },
+    {
+        "id": "tv_69293",
+        "question": "In Holby City’s ‘Love nor Money’, what is Nina Hargreaves attending when she goes into premature labour?",
+        "answers": [
+            "A physiotherapy session",
+            "An antenatal class",
+            "A routine eye test",
+            "A hospital board meeting"
+        ],
+        "correctAnswer": "An antenatal class",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Love nor Money",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232105/holby-city-5x50-love-nor-money"
+        ]
+    },
+    {
+        "id": "tv_69294",
+        "question": "In Holby City’s ‘Just Getting By’, what happens to Beth Oliver after Ric changes her medication?",
+        "answers": [
+            "She is transferred for a kidney transplant",
+            "She is discharged the same day",
+            "She dies after a cardiac arrest",
+            "She leaves against medical advice"
+        ],
+        "correctAnswer": "She dies after a cardiac arrest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: Just Getting By",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232106/holby-city-5x51-just-getting-by"
+        ]
+    },
+    {
+        "id": "tv_69295",
+        "question": "In Holby City’s ‘Just Getting By’, what complication does Jodie Lewis suffer after her Caesarean section?",
+        "answers": [
+            "A stroke",
+            "An allergic reaction",
+            "A collapsed lung",
+            "Cardiac arrest"
+        ],
+        "correctAnswer": "Cardiac arrest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Just Getting By",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232106/holby-city-5x51-just-getting-by"
+        ]
+    },
+    {
+        "id": "tv_69296",
+        "question": "In Holby City’s ‘Just Getting By’, which relative does Jodie want her husband to get together with to help raise the baby?",
+        "answers": [
+            "Her sister Louise",
+            "Her niece Caroline",
+            "Her cousin Megan",
+            "Her aunt Beth"
+        ],
+        "correctAnswer": "Her sister Louise",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Just Getting By",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232106/holby-city-5x51-just-getting-by"
+        ]
+    },
+    {
+        "id": "tv_69297",
+        "question": "In Holby City’s ‘Just Getting By’, what does Ric bid £3,000 for at the charity ball?",
+        "answers": [
+            "A painting",
+            "A car",
+            "A holiday",
+            "A television"
+        ],
+        "correctAnswer": "A television",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Events",
+            "Episode: Just Getting By",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232106/holby-city-5x51-just-getting-by"
+        ]
+    },
+    {
+        "id": "tv_69298",
+        "question": "In Holby City’s ‘Just Getting By’, who plays surgeon Richard Smedley?",
+        "answers": [
+            "Neil Roberts",
+            "Mark Springer",
+            "Jack Ellis",
+            "Peter Bowles"
+        ],
+        "correctAnswer": "Jack Ellis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Just Getting By",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232106/holby-city-5x51-just-getting-by"
+        ]
+    },
+    {
+        "id": "tv_69299",
+        "question": "In Holby City’s ‘Just Getting By’, who plays patient Beth Oliver?",
+        "answers": [
+            "Katy Odey",
+            "Lisa Kay",
+            "Helen Masters",
+            "Ginny Holder"
+        ],
+        "correctAnswer": "Ginny Holder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Just Getting By",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232106/holby-city-5x51-just-getting-by"
+        ]
+    },
+    {
+        "id": "tv_69300",
+        "question": "In Holby City’s ‘Accidents Will Happen’, which birthday does Jess Griffin celebrate?",
+        "answers": [
+            "Her 25th",
+            "Her 30th",
+            "Her 18th",
+            "Her 21st"
+        ],
+        "correctAnswer": "Her 21st",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Accidents Will Happen",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232107/holby-city-5x52-accidents-will-happen"
+        ]
+    },
+    {
+        "id": "tv_69301",
+        "question": "In Holby City’s ‘Accidents Will Happen’, who walks in on Kelly Yorke kissing Ric Griffin at the party?",
+        "answers": [
+            "Chrissie Williams",
+            "Lisa Fox",
+            "Diane Lloyd",
+            "Tricia Williams"
+        ],
+        "correctAnswer": "Lisa Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Accidents Will Happen",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232107/holby-city-5x52-accidents-will-happen"
+        ]
+    },
+    {
+        "id": "tv_69302",
+        "question": "In Holby City’s ‘Accidents Will Happen’, what does Beth Oliver's post-mortem reveal was given through her drip in a large dose?",
+        "answers": [
+            "Heparin",
+            "Saline",
+            "Morphine",
+            "Insulin"
+        ],
+        "correctAnswer": "Insulin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: Accidents Will Happen",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232107/holby-city-5x52-accidents-will-happen"
+        ]
+    },
+    {
+        "id": "tv_69303",
+        "question": "In Holby City’s ‘Accidents Will Happen’, what brings Billy Harvey to Darwin Ward?",
+        "answers": [
+            "A broken hip",
+            "A bleeding ulcer",
+            "A suspected stroke",
+            "A severe angina attack"
+        ],
+        "correctAnswer": "A severe angina attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Accidents Will Happen",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232107/holby-city-5x52-accidents-will-happen"
+        ]
+    },
+    {
+        "id": "tv_69304",
+        "question": "In Holby City’s ‘Accidents Will Happen’, what do doctors find is causing Dean Shepherd's abdominal pain?",
+        "answers": [
+            "An inflamed pancreas",
+            "A twisted testicle",
+            "A kidney infection",
+            "A hole in the bowel associated with a tumour"
+        ],
+        "correctAnswer": "A hole in the bowel associated with a tumour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Accidents Will Happen",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232107/holby-city-5x52-accidents-will-happen"
+        ]
+    },
+    {
+        "id": "tv_69305",
+        "question": "In Holby City’s ‘Accidents Will Happen’, who plays Billy Harvey's estranged daughter Rachel?",
+        "answers": [
+            "Mali Harries",
+            "Sian Reeves",
+            "Ginny Holder",
+            "Helen Masters"
+        ],
+        "correctAnswer": "Sian Reeves",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Accidents Will Happen",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232107/holby-city-5x52-accidents-will-happen"
+        ]
+    },
+    {
+        "id": "tv_69306",
+        "question": "In Holby City’s ‘Accidents Will Happen’, who plays patient Dean Shepherd?",
+        "answers": [
+            "Matthew Gravelle",
+            "David Ryall",
+            "Gerard McArthur",
+            "Mark Springer"
+        ],
+        "correctAnswer": "Matthew Gravelle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Accidents Will Happen",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232107/holby-city-5x52-accidents-will-happen"
+        ]
     }
 ];
