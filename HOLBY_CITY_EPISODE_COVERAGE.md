@@ -12,7 +12,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2000 | 3001 | 62 questions · all broadcasts indexed |
 | 2001 | 3002 | 113 questions · all broadcasts indexed |
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
-| 2003 | 3004 | 60 questions · through 11 March |
+| 2003 | 3004 | 109 questions · through 13 May |
 | 2004 | 3005 | Reserved |
 | 2005 | 3006 | Reserved |
 | 2006 | 3007 | Reserved |
@@ -195,6 +195,15 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 25 Feb | [S05E21 Wonderland](https://www.tvmaze.com/episodes/232076/holby-city-5x21-wonderland) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69116, tv_69117, tv_69118, tv_69119, tv_69120 | guest cast, patient cases, production, relationships, staff storylines | Confirm the eventual result of Chrissie’s screening and the two heart patients’ outcomes. |
 | 04 Mar | [S05E22 When That Shark Bites](https://www.tvmaze.com/episodes/232077/holby-city-5x22-when-that-shark-bites) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69121, tv_69122, tv_69123, tv_69124, tv_69125 | guest cast, patient cases, patient outcomes, relationships | Confirm Cherry’s postoperative outcome and the circumstances in which Lisa sees the security tape. |
 | 11 Mar | [S05E23 One of Our Own](https://www.tvmaze.com/episodes/232078/holby-city-5x23-one-of-our-own) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69126, tv_69127, tv_69128, tv_69129, tv_69130, tv_69131 | births, guest cast, patient outcomes, relationships, staff storylines | Confirm Tony’s longer-term treatment and the outcome for Coral and her baby. |
+| 18 Mar | [S05E24 For Better For Worse](https://www.tvmaze.com/episodes/232079/holby-city-5x24-for-better-for-worse) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69132, tv_69133, tv_69134, tv_69135, tv_69136, tv_69137 | family, guest cast, patient cases, relationships, staff storylines | Verify Helen’s pregnancy outcome, Brian’s reconciliation and the original credit for his son. |
+| 25 Mar | [S05E25 A Tear in My Eye](https://www.tvmaze.com/episodes/232080/holby-city-5x25-a-tear-in-my-eye) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69138, tv_69139, tv_69140, tv_69141, tv_69142, tv_69143 | career, guest cast, patient cases, relationships | Verify Anne’s postoperative outcome and the location used for Danny’s confrontation with Sean. |
+| 01 Apr | [S05E26 ...As the Day is Long](https://www.tvmaze.com/episodes/232081/holby-city-5x26-as-the-day-is-long) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69144, tv_69145, tv_69146, tv_69147, tv_69148 | career, guest cast, patient cases | Verify the inquiry involving Lorna and the outcome of Sarah’s cancer assessment. |
+| 08 Apr | [S05E27 The One You Love: Part 1](https://www.tvmaze.com/episodes/232082/holby-city-5x27-the-one-you-love-1) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69149, tv_69150, tv_69151, tv_69152, tv_69153 | accidents, guest cast, patient cases, relationships | Verify Julita’s operative outcome and the original court filming location. |
+| 15 Apr | [S05E28 The One You Love: Part 2](https://www.tvmaze.com/episodes/232083/holby-city-5x28-the-one-you-love-2) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69154, tv_69155, tv_69156, tv_69157, tv_69158 | accidents, guest cast, patient cases, patient outcomes, staff storylines | Confirm the Keelans’ decision and the road-crash filming site. The crash aftermath is tracked under Desperate Measures. |
+| 22 Apr | [S05E29 Desperate Measures](https://www.tvmaze.com/episodes/232084/holby-city-5x29-desperate-measures) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69159, tv_69160, tv_69161, tv_69162, tv_69163, tv_69164 | births, deaths, guest cast, patient cases, rescues | Verify the crash filming location, Alan’s recovery and Julie’s delivery outcome. |
+| 29 Apr | [S05E30 Glass Half Empty](https://www.tvmaze.com/episodes/232085/holby-city-5x30-glass-half-empty) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69165, tv_69166, tv_69167, tv_69168, tv_69169, tv_69170 | career, departures, guest cast, patient cases, patient outcomes | Confirm Molly’s pregnancy decision and Andy’s postoperative recovery. |
+| 06 May | [S05E31 Going It Alone](https://www.tvmaze.com/episodes/232086/holby-city-5x31-going-it-alone) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69171, tv_69172, tv_69173, tv_69174, tv_69175 | deaths, guest cast, patient cases, staff storylines | Verify the genetic heart diagnosis, Sally’s treatment outcome and the original supporting credits. |
+| 13 May | [S05E32 By Any Other Name](https://www.tvmaze.com/episodes/232087/holby-city-5x32-by-any-other-name) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69176, tv_69177, tv_69178, tv_69179, tv_69180 | arrivals, guest cast, patient cases, staff storylines | Verify Lee’s treatment, Sarah’s discharge and the cause of Diane’s symptoms. |
 
 ## Research depth
 
@@ -202,4 +211,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2003, Pack 3004. Continue with Series 5 Episode 24, For Better For Worse, first broadcast 18 March 2003. Next candidate ID is tv_69132.
+2003, Pack 3004. Continue with Series 5 Episode 33, Think Again, first broadcast 20 May 2003. Next candidate ID is tv_69181.

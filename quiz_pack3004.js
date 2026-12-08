@@ -1450,5 +1450,1181 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232078/holby-city-5x23-one-of-our-own"
         ]
+    },
+    {
+        "id": "tv_69132",
+        "question": "In Holby City’s ‘For Better For Worse’, whose office do Sandy and Danny enter to retrieve the tape showing Sandy targeting staff lockers?",
+        "answers": [
+            "Chrissie's",
+            "Tom's",
+            "Ric's",
+            "Owen's"
+        ],
+        "correctAnswer": "Chrissie's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: For Better For Worse",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232079/holby-city-5x24-for-better-for-worse"
+        ]
+    },
+    {
+        "id": "tv_69133",
+        "question": "In Holby City’s ‘For Better For Worse’, what does Owen do after confronting Chrissie and Ed about the baby's paternity?",
+        "answers": [
+            "He tells Chrissie to resign",
+            "He asks Ed to move in",
+            "He leaves to work at the private hospital",
+            "He throws Chrissie out"
+        ],
+        "correctAnswer": "He throws Chrissie out",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: For Better For Worse",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232079/holby-city-5x24-for-better-for-worse"
+        ]
+    },
+    {
+        "id": "tv_69134",
+        "question": "In Holby City’s ‘For Better For Worse’, who plays Marcus Denby from the private hospital?",
+        "answers": [
+            "Benedict Sandiford",
+            "Ian McElhinney",
+            "Lee Boardman",
+            "Steven Hartley"
+        ],
+        "correctAnswer": "Steven Hartley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: For Better For Worse",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232079/holby-city-5x24-for-better-for-worse"
+        ]
+    },
+    {
+        "id": "tv_69135",
+        "question": "In Holby City’s ‘For Better For Worse’, what condition makes Helen Gaskell's pregnancy particularly risky?",
+        "answers": [
+            "Kidney failure",
+            "Cystic fibrosis",
+            "A heart valve infection",
+            "A brain aneurysm"
+        ],
+        "correctAnswer": "A brain aneurysm",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: For Better For Worse",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232079/holby-city-5x24-for-better-for-worse"
+        ]
+    },
+    {
+        "id": "tv_69136",
+        "question": "In Holby City’s ‘For Better For Worse’, who plays Seleena Chowdhury?",
+        "answers": [
+            "Josephine Welcome",
+            "Charlotte Randle",
+            "Georgia Channon",
+            "Koel Purie"
+        ],
+        "correctAnswer": "Koel Purie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: For Better For Worse",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232079/holby-city-5x24-for-better-for-worse"
+        ]
+    },
+    {
+        "id": "tv_69137",
+        "question": "In Holby City’s ‘For Better For Worse’, which seriously ill patient is visited by the son he has not seen for decades?",
+        "answers": [
+            "Brian Chapman",
+            "Marcus Denby",
+            "Peter Gaskell",
+            "Amir Chowdhury"
+        ],
+        "correctAnswer": "Brian Chapman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: For Better For Worse",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232079/holby-city-5x24-for-better-for-worse"
+        ]
+    },
+    {
+        "id": "tv_69138",
+        "question": "In Holby City’s ‘A Tear in My Eye’, which unit offers Lisa a job away from Maternity?",
+        "answers": [
+            "Outpatients",
+            "Emergency Admissions Unit",
+            "Cardiac Intensive Care",
+            "Paediatric Assessment Unit"
+        ],
+        "correctAnswer": "Emergency Admissions Unit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: A Tear in My Eye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232080/holby-city-5x25-a-tear-in-my-eye"
+        ]
+    },
+    {
+        "id": "tv_69139",
+        "question": "In Holby City’s ‘A Tear in My Eye’, what condition is Donna Bulman's baby diagnosed with?",
+        "answers": [
+            "Sickle cell disease",
+            "Cystic fibrosis",
+            "Congenital adrenal hyperplasia",
+            "Congenital hypothyroidism"
+        ],
+        "correctAnswer": "Congenital adrenal hyperplasia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: A Tear in My Eye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232080/holby-city-5x25-a-tear-in-my-eye"
+        ]
+    },
+    {
+        "id": "tv_69140",
+        "question": "In Holby City’s ‘A Tear in My Eye’, who plays Roger Ludlow, whose wife is being operated on by Tom?",
+        "answers": [
+            "Michael Nardone",
+            "Mo Sesay",
+            "Eric Sykes",
+            "Paul Opacic"
+        ],
+        "correctAnswer": "Eric Sykes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: A Tear in My Eye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232080/holby-city-5x25-a-tear-in-my-eye"
+        ]
+    },
+    {
+        "id": "tv_69141",
+        "question": "In Holby City’s ‘A Tear in My Eye’, which future regular on Casualty plays Tom's therapist Anita Forbes?",
+        "answers": [
+            "Amanda Mealing",
+            "Kirsty Mitchell",
+            "Kellie Shirley",
+            "Elinor Lawless"
+        ],
+        "correctAnswer": "Kirsty Mitchell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: A Tear in My Eye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232080/holby-city-5x25-a-tear-in-my-eye"
+        ]
+    },
+    {
+        "id": "tv_69142",
+        "question": "In Holby City’s ‘A Tear in My Eye’, which form of cancer does Anne Ludlow have alongside Alzheimer's disease?",
+        "answers": [
+            "Pancreatic cancer",
+            "Bowel cancer",
+            "Oesophageal cancer",
+            "Lung cancer"
+        ],
+        "correctAnswer": "Oesophageal cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: A Tear in My Eye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232080/holby-city-5x25-a-tear-in-my-eye"
+        ]
+    },
+    {
+        "id": "tv_69143",
+        "question": "In Holby City’s ‘A Tear in My Eye’, which man does Ben decide to break up with?",
+        "answers": [
+            "Mubbs Hussein",
+            "Owen Davis",
+            "John Philips",
+            "Tony Vincent"
+        ],
+        "correctAnswer": "Tony Vincent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: A Tear in My Eye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232080/holby-city-5x25-a-tear-in-my-eye"
+        ]
+    },
+    {
+        "id": "tv_69144",
+        "question": "In Holby City’s ‘...As the Day is Long’, what happens to Danny after he fights Dean Fuller?",
+        "answers": [
+            "He is demoted",
+            "He resigns",
+            "He is transferred to Darwin",
+            "He is suspended"
+        ],
+        "correctAnswer": "He is suspended",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: ...As the Day is Long",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232081/holby-city-5x26-as-the-day-is-long"
+        ]
+    },
+    {
+        "id": "tv_69145",
+        "question": "In Holby City’s ‘...As the Day is Long’, what condition is Alex trying to control with medication?",
+        "answers": [
+            "High blood sugar",
+            "Loss of hearing",
+            "A persistent cough",
+            "A hand tremor"
+        ],
+        "correctAnswer": "A hand tremor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: ...As the Day is Long",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232081/holby-city-5x26-as-the-day-is-long"
+        ]
+    },
+    {
+        "id": "tv_69146",
+        "question": "In Holby City’s ‘...As the Day is Long’, what illness does Diane discover has progressed in Sarah Eldritch?",
+        "answers": [
+            "Breast cancer",
+            "Kidney disease",
+            "Multiple sclerosis",
+            "Cervical cancer"
+        ],
+        "correctAnswer": "Breast cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: ...As the Day is Long",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232081/holby-city-5x26-as-the-day-is-long"
+        ]
+    },
+    {
+        "id": "tv_69147",
+        "question": "In Holby City’s ‘...As the Day is Long’, who plays soldier Lorna McKay?",
+        "answers": [
+            "Ann Bell",
+            "Cat Simmons",
+            "Alison King",
+            "Kirsty Mitchell"
+        ],
+        "correctAnswer": "Cat Simmons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: ...As the Day is Long",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232081/holby-city-5x26-as-the-day-is-long"
+        ]
+    },
+    {
+        "id": "tv_69148",
+        "question": "In Holby City’s ‘...As the Day is Long’, who plays Mitch Roper?",
+        "answers": [
+            "Michael Nardone",
+            "Mark Tonderai",
+            "Paul Opacic",
+            "Marc Bannerman"
+        ],
+        "correctAnswer": "Michael Nardone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: ...As the Day is Long",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232081/holby-city-5x26-as-the-day-is-long"
+        ]
+    },
+    {
+        "id": "tv_69149",
+        "question": "In Holby City’s ‘The One You Love: Part 1’, whom does Steve send flowers before asking her out?",
+        "answers": [
+            "Diane Lloyd",
+            "Lisa Fox",
+            "Anita Forbes",
+            "Chrissie Davis"
+        ],
+        "correctAnswer": "Diane Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: The One You Love: Part 1",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232082/holby-city-5x27-the-one-you-love-1"
+        ]
+    },
+    {
+        "id": "tv_69150",
+        "question": "In Holby City’s ‘The One You Love: Part 1’, what kind of operation does Julita Henson need?",
+        "answers": [
+            "Heart surgery",
+            "A hip replacement",
+            "A kidney transplant",
+            "An appendicectomy"
+        ],
+        "correctAnswer": "Heart surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: The One You Love: Part 1",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232082/holby-city-5x27-the-one-you-love-1"
+        ]
+    },
+    {
+        "id": "tv_69151",
+        "question": "In Holby City’s ‘The One You Love: Part 1’, what kind of work are the injured father, son and stepson doing when the accident happens?",
+        "answers": [
+            "Farming",
+            "Fishing",
+            "Building work",
+            "Road haulage"
+        ],
+        "correctAnswer": "Building work",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Accidents",
+            "Episode: The One You Love: Part 1",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232082/holby-city-5x27-the-one-you-love-1"
+        ]
+    },
+    {
+        "id": "tv_69152",
+        "question": "In Holby City’s ‘The One You Love: Part 1’, who plays Brian Taylor?",
+        "answers": [
+            "Charles Lawson",
+            "Ajay Chhabra",
+            "Nick Woodman",
+            "Myles Hoyle"
+        ],
+        "correctAnswer": "Charles Lawson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: The One You Love: Part 1",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232082/holby-city-5x27-the-one-you-love-1"
+        ]
+    },
+    {
+        "id": "tv_69153",
+        "question": "In Holby City’s ‘The One You Love: Part 1’, who plays Julita Henson?",
+        "answers": [
+            "Victoria Willing",
+            "Su-Lin Looi",
+            "Dearbhla Molloy",
+            "Marianne Le Duc"
+        ],
+        "correctAnswer": "Marianne Le Duc",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: The One You Love: Part 1",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232082/holby-city-5x27-the-one-you-love-1"
+        ]
+    },
+    {
+        "id": "tv_69154",
+        "question": "In Holby City’s ‘The One You Love: Part 2’, what verdicts does the jury return on the two charges against Kath?",
+        "answers": [
+            "Not guilty on both charges",
+            "Guilty on both charges",
+            "Guilty of murder only",
+            "Guilty of assisting a suicide only"
+        ],
+        "correctAnswer": "Not guilty on both charges",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: The One You Love: Part 2",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232083/holby-city-5x28-the-one-you-love-2"
+        ]
+    },
+    {
+        "id": "tv_69155",
+        "question": "In Holby City’s ‘The One You Love: Part 2’, what injury does the builder's stepson suffer during the operation Alex has to stop?",
+        "answers": [
+            "A collapsed lung",
+            "Permanent sight loss",
+            "Severe brain damage",
+            "A spinal fracture"
+        ],
+        "correctAnswer": "Severe brain damage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: The One You Love: Part 2",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232083/holby-city-5x28-the-one-you-love-2"
+        ]
+    },
+    {
+        "id": "tv_69156",
+        "question": "In Holby City’s ‘The One You Love: Part 2’, how were Gareth and Hannah Keelan's twins conceived?",
+        "answers": [
+            "Through donor insemination",
+            "Through surrogacy",
+            "Naturally",
+            "Through IVF"
+        ],
+        "correctAnswer": "Through IVF",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: The One You Love: Part 2",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232083/holby-city-5x28-the-one-you-love-2"
+        ]
+    },
+    {
+        "id": "tv_69157",
+        "question": "In Holby City’s ‘The One You Love: Part 2’, who plays Hannah Keelan?",
+        "answers": [
+            "Annie Miles",
+            "Dearbhla Molloy",
+            "Noma Dumezweni",
+            "Victoria Willing"
+        ],
+        "correctAnswer": "Noma Dumezweni",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: The One You Love: Part 2",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232083/holby-city-5x28-the-one-you-love-2"
+        ]
+    },
+    {
+        "id": "tv_69158",
+        "question": "In Holby City’s ‘The One You Love: Part 2’, which friend is involved in the road crash alongside Robbie Waring?",
+        "answers": [
+            "John Philips",
+            "Danny Shaughnessy",
+            "Tony Vincent",
+            "Alan Bridger"
+        ],
+        "correctAnswer": "Alan Bridger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Accidents",
+            "Episode: The One You Love: Part 2",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232083/holby-city-5x28-the-one-you-love-2"
+        ]
+    },
+    {
+        "id": "tv_69159",
+        "question": "In Holby City’s ‘Desperate Measures’, which midwife dies at the scene after being freed from the crash wreckage?",
+        "answers": [
+            "Owen Davis",
+            "Lisa Fox",
+            "Ben Saunders",
+            "Mubbs Hussein"
+        ],
+        "correctAnswer": "Ben Saunders",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Deaths",
+            "Episode: Desperate Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232084/holby-city-5x29-desperate-measures"
+        ]
+    },
+    {
+        "id": "tv_69160",
+        "question": "In Holby City’s ‘Desperate Measures’, which surgeon amputates Steve's leg to get him out of the wreckage?",
+        "answers": [
+            "Ed Keating",
+            "Alex Adams",
+            "Tom Campbell-Gore",
+            "Ric Griffin"
+        ],
+        "correctAnswer": "Ric Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Rescues",
+            "Episode: Desperate Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232084/holby-city-5x29-desperate-measures"
+        ]
+    },
+    {
+        "id": "tv_69161",
+        "question": "In Holby City’s ‘Desperate Measures’, how many possible fathers accompany Julie Redding when she comes in to have her baby?",
+        "answers": [
+            "Three",
+            "One",
+            "Two",
+            "Four"
+        ],
+        "correctAnswer": "Three",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Births",
+            "Episode: Desperate Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232084/holby-city-5x29-desperate-measures"
+        ]
+    },
+    {
+        "id": "tv_69162",
+        "question": "In Holby City’s ‘Desperate Measures’, who plays midwifery student Julie Redding?",
+        "answers": [
+            "Francesca Martinez",
+            "Noma Dumezweni",
+            "Cara Horgan",
+            "Raquel Cassidy"
+        ],
+        "correctAnswer": "Raquel Cassidy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Desperate Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232084/holby-city-5x29-desperate-measures"
+        ]
+    },
+    {
+        "id": "tv_69163",
+        "question": "In Holby City’s ‘Desperate Measures’, who plays the specialist Ethan Hope?",
+        "answers": [
+            "Nicholas Rowe",
+            "Tony Maudsley",
+            "Craig Parkinson",
+            "Don Warrington"
+        ],
+        "correctAnswer": "Don Warrington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Desperate Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232084/holby-city-5x29-desperate-measures"
+        ]
+    },
+    {
+        "id": "tv_69164",
+        "question": "In Holby City’s ‘Desperate Measures’, which crash casualty has a cardiac emergency after arriving in the assessment unit?",
+        "answers": [
+            "Ben Saunders",
+            "Alan Bridger",
+            "Robbie Waring",
+            "Steve Waring"
+        ],
+        "correctAnswer": "Alan Bridger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Desperate Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232084/holby-city-5x29-desperate-measures"
+        ]
+    },
+    {
+        "id": "tv_69165",
+        "question": "In Holby City’s ‘Glass Half Empty’, who does Ric put in charge of Steve's care on her first day back after the trial?",
+        "answers": [
+            "Lisa Fox",
+            "Kath Fox",
+            "Diane Lloyd",
+            "Jess Griffin"
+        ],
+        "correctAnswer": "Kath Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: Glass Half Empty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232085/holby-city-5x30-glass-half-empty"
+        ]
+    },
+    {
+        "id": "tv_69166",
+        "question": "In Holby City’s ‘Glass Half Empty’, what does Ethan Hope suspect is causing Alex's tremor?",
+        "answers": [
+            "A trapped nerve",
+            "Early-onset Parkinson's disease",
+            "Multiple sclerosis",
+            "Motor neurone disease"
+        ],
+        "correctAnswer": "Early-onset Parkinson's disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Glass Half Empty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232085/holby-city-5x30-glass-half-empty"
+        ]
+    },
+    {
+        "id": "tv_69167",
+        "question": "In Holby City’s ‘Glass Half Empty’, how many babies is Molly Jarratt carrying after IVF?",
+        "answers": [
+            "Three",
+            "Five",
+            "Two",
+            "Four"
+        ],
+        "correctAnswer": "Four",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Glass Half Empty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232085/holby-city-5x30-glass-half-empty"
+        ]
+    },
+    {
+        "id": "tv_69168",
+        "question": "In Holby City’s ‘Glass Half Empty’, who plays Molly Jarratt?",
+        "answers": [
+            "Lidija Zovkic",
+            "Francesca Martinez",
+            "Nicola Hornett",
+            "Justine Glenton"
+        ],
+        "correctAnswer": "Francesca Martinez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Glass Half Empty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232085/holby-city-5x30-glass-half-empty"
+        ]
+    },
+    {
+        "id": "tv_69169",
+        "question": "In Holby City’s ‘Glass Half Empty’, where is Lisa due to travel for Ben Saunders's funeral?",
+        "answers": [
+            "The Isle of Man",
+            "Scotland",
+            "Wales",
+            "Northern Ireland"
+        ],
+        "correctAnswer": "Scotland",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Departures",
+            "Episode: Glass Half Empty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232085/holby-city-5x30-glass-half-empty"
+        ]
+    },
+    {
+        "id": "tv_69170",
+        "question": "In Holby City’s ‘Glass Half Empty’, why does Ed decide against operating on Irina Grosna?",
+        "answers": [
+            "She refuses anaesthesia",
+            "She asks for a different surgeon",
+            "Her condition is cured by medication",
+            "She is too unwell for surgery"
+        ],
+        "correctAnswer": "She is too unwell for surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: Glass Half Empty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232085/holby-city-5x30-glass-half-empty"
+        ]
+    },
+    {
+        "id": "tv_69171",
+        "question": "In Holby City’s ‘Going It Alone’, who detains the attacker after Reg Vaughan is stabbed in the assessment unit?",
+        "answers": [
+            "Chrissie Davis",
+            "Kath Fox",
+            "Lisa Fox",
+            "Jess Griffin"
+        ],
+        "correctAnswer": "Lisa Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Going It Alone",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232086/holby-city-5x31-going-it-alone"
+        ]
+    },
+    {
+        "id": "tv_69172",
+        "question": "In Holby City’s ‘Going It Alone’, what is causing Sally O'Toole's abdominal pains?",
+        "answers": [
+            "Appendicitis",
+            "Gallstones",
+            "Crohn's disease",
+            "Coeliac disease"
+        ],
+        "correctAnswer": "Crohn's disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Going It Alone",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232086/holby-city-5x31-going-it-alone"
+        ]
+    },
+    {
+        "id": "tv_69173",
+        "question": "In Holby City’s ‘Going It Alone’, what causes Steve Waring's fatal collapse?",
+        "answers": [
+            "An allergic reaction",
+            "A pulmonary embolism",
+            "A stroke",
+            "A brain haemorrhage"
+        ],
+        "correctAnswer": "A pulmonary embolism",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Deaths",
+            "Episode: Going It Alone",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232086/holby-city-5x31-going-it-alone"
+        ]
+    },
+    {
+        "id": "tv_69174",
+        "question": "In Holby City’s ‘Going It Alone’, who plays Reg Vaughan?",
+        "answers": [
+            "Matthew Chambers",
+            "Emory Ruegg",
+            "Bob Flag",
+            "Sean Murray"
+        ],
+        "correctAnswer": "Bob Flag",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Going It Alone",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232086/holby-city-5x31-going-it-alone"
+        ]
+    },
+    {
+        "id": "tv_69175",
+        "question": "In Holby City’s ‘Going It Alone’, who plays Sally O'Toole?",
+        "answers": [
+            "Amy Stacy",
+            "Stella Madden",
+            "Charlotte Comer",
+            "Alison Newman"
+        ],
+        "correctAnswer": "Charlotte Comer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Going It Alone",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232086/holby-city-5x31-going-it-alone"
+        ]
+    },
+    {
+        "id": "tv_69176",
+        "question": "In Holby City’s ‘By Any Other Name’, which new midwife becomes involved in first-time mother Sarah Cullen's case?",
+        "answers": [
+            "Diane Lloyd",
+            "Chrissie Davis",
+            "Lisa Fox",
+            "Rosie Sattar"
+        ],
+        "correctAnswer": "Rosie Sattar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Arrivals",
+            "Episode: By Any Other Name",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232087/holby-city-5x32-by-any-other-name"
+        ]
+    },
+    {
+        "id": "tv_69177",
+        "question": "In Holby City’s ‘By Any Other Name’, what is Lee Walmsley diagnosed with after being admitted following an assault?",
+        "answers": [
+            "A kidney infection",
+            "Testicular cancer",
+            "A ruptured spleen",
+            "Bowel cancer"
+        ],
+        "correctAnswer": "Testicular cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: By Any Other Name",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232087/holby-city-5x32-by-any-other-name"
+        ]
+    },
+    {
+        "id": "tv_69178",
+        "question": "In Holby City’s ‘By Any Other Name’, who plays police officer Lee Walmsley?",
+        "answers": [
+            "Terence Hillier",
+            "Dafydd Hywel",
+            "Richard Harrington",
+            "Steven Hartley"
+        ],
+        "correctAnswer": "Richard Harrington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: By Any Other Name",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232087/holby-city-5x32-by-any-other-name"
+        ]
+    },
+    {
+        "id": "tv_69179",
+        "question": "In Holby City’s ‘By Any Other Name’, which country does Danny want to go back to for an indefinite working trip?",
+        "answers": [
+            "South Africa",
+            "Canada",
+            "Australia",
+            "New Zealand"
+        ],
+        "correctAnswer": "Australia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: By Any Other Name",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232087/holby-city-5x32-by-any-other-name"
+        ]
+    },
+    {
+        "id": "tv_69180",
+        "question": "In Holby City’s ‘By Any Other Name’, how long is Chrissie kept in for observation after complications with her pregnancy?",
+        "answers": [
+            "48 hours",
+            "24 hours",
+            "Six hours",
+            "A week"
+        ],
+        "correctAnswer": "24 hours",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: By Any Other Name",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232087/holby-city-5x32-by-any-other-name"
+        ]
     }
 ];
