@@ -944,56 +944,58 @@ Second-pass factual programme coverage adds tv_68347, tv_68348.
 
 | UK broadcast | Episode | Questions and IDs | Coverage | Further research |
 | --- | --- | --- | --- | --- |
-| 2 Jan | [All the Time in the World](https://www.holby.tv/s25-e18/) | 3 · 65627, 65628, 65629 | guest cast, storyline, special episodes | Independently verify the collision victims and former spy’s character name |
-| 8 Jan | [Epiphany](https://www.holby.tv/s25-e19/) | 3 · 65630, 65631, 65632 | storyline, guest characters, patient cases | Corroborate warehouse filming location and minor guest roles |
-| 15 Jan | [Altered States](https://www.holby.tv/s25-e20/) | 2 · 65633, 65634 | career, patient cases | Verify Barry’s guest credit and clinical outcome |
+| 2 Jan | [All the Time in the World](https://www.holby.tv/s25-e18/) | 4 · 65627, 65628, 65629, 68349 | guest cast, storyline, special episodes, career | Independently verify the collision victims and former spy’s character name |
+| 8 Jan | [Epiphany](https://www.holby.tv/s25-e19/) | 4 · 65630, 65631, 65632, 68350 | storyline, guest characters, patient cases | Corroborate warehouse filming location and minor guest roles |
+| 15 Jan | [Altered States](https://www.holby.tv/s25-e20/) | 3 · 65633, 65634, 68351 | career, patient cases, medical emergency | Verify Barry’s guest credit and clinical outcome |
 | 22 Jan | [Choose Your Illusion](https://www.holby.tv/s25-e21/) | 2 · 65635, 65636 | relationship, storyline | Verify the remaining cases and guest credits |
-| 29 Jan | [A Lion Roars](https://www.holby.tv/s25-e22/) | 2 · 65637, 65638 | family, major incidents | Verify rescue location and Anushka’s outcome |
-| 5 Feb | [Place of Safety](https://www.holby.tv/s25-e23/) | 2 · 65639, 65640 | guest cast, storyline | Confirm psychiatric ward location and further guest roles |
-| 12 Feb | [Duty of Care](https://www.holby.tv/s25-e24/) | 2 · 65641, 65642 | crossover, guest characters | Verify further details of Hanssen’s visit and Sophie’s case |
-| 19 Feb | [Till Death Us Do Part](https://en.wikipedia.org/wiki/Casualty_series_25) | 2 · 65643, 65644 | arrival, cast | Verify the supporting cast and cases around Miriam’s arrival |
-| 26 Feb | [Boys Will Be Boys](https://www.holby.tv/s25-e26/) | 2 · 65645, 65646 | guest characters, storyline | Identify the actor playing DI Collins and confirm the investigation outcome |
-| 5 Mar | [Less Than Zero](https://www.holby.tv/s25-e27/) | 2 · 65647, 65648 | rescues, guest characters | Corroborate rescue venue and Scarborough’s patient outcome |
-| 12 Mar | [Only Human](https://en.wikipedia.org/wiki/Casualty_series_25) | 3 · 65649, 65650, 65651 | arrival, cast, patient cases | Confirm individual cases beyond Dylan’s first shift |
-| 26 Mar | [Secrets and Lies](https://www.holby.tv/s25-e29/) | 2 · 65652, 65653 | patient cases, storyline | Corroborate the operation outcome and patient credits |
+| 29 Jan | [A Lion Roars](https://www.holby.tv/s25-e22/) | 3 · 65637, 65638, 68352 | family, major incidents, guest cast | Verify rescue location and Anushka’s outcome |
+| 5 Feb | [Place of Safety](https://www.holby.tv/s25-e23/) | 3 · 65639, 65640, 68353 | guest cast, storyline, patient relationships | Confirm psychiatric ward location and further guest roles |
+| 12 Feb | [Duty of Care](https://www.holby.tv/s25-e24/) | 3 · 65641, 65642, 68354 | crossover, guest characters, guest cast | Verify further details of Hanssen’s visit and Sophie’s case |
+| 19 Feb | [Till Death Us Do Part](https://en.wikipedia.org/wiki/Casualty_series_25) | 3 · 65643, 65644, 68355 | arrival, cast, patient cases | Verify the supporting cast and cases around Miriam’s arrival |
+| 26 Feb | [Boys Will Be Boys](https://www.holby.tv/s25-e26/) | 3 · 65645, 65646, 68356 | guest characters, storyline, guest cast | Identify the actor playing DI Collins and confirm the investigation outcome |
+| 5 Mar | [Less Than Zero](https://www.holby.tv/s25-e27/) | 3 · 65647, 65648, 68357 | rescues, guest characters, guest cast | Corroborate rescue venue and Scarborough’s patient outcome |
+| 12 Mar | [Only Human](https://en.wikipedia.org/wiki/Casualty_series_25) | 4 · 65649, 65650, 65651, 68358 | arrival, cast, patient cases, accident | Confirm individual cases beyond Dylan’s first shift |
+| 26 Mar | [Secrets and Lies](https://www.holby.tv/s25-e29/) | 3 · 65652, 65653, 68359 | patient cases, storyline, staff relationships | Corroborate the operation outcome and patient credits |
 | 2 Apr | [Just Because You're Paranoid](https://en.wikipedia.org/wiki/Casualty_series_25) | 2 · 65654, 65655 | patient cases, return | Identify the Lyme disease patient’s actor and confirm the outcome |
-| 9 Apr | [Starting Over](https://www.holby.tv/s25-e31/) | 2 · 65656, 65657 | family, career | Verify Maryam’s guest credit and additional cases |
-| 16 Apr | [A Real Shame](https://www.holby.tv/s25-e32/) | 2 · 65658, 65659 | patient outcomes, career | Corroborate the diagnoses and interviews surrounding Miriam’s departure |
-| 23 Apr | [Before the Fall](https://www.holby.tv/s25-e33/) | 2 · 65660, 65661 | personal history, patient cases | Verify guest case outcomes and full credits |
+| 9 Apr | [Starting Over](https://www.holby.tv/s25-e31/) | 3 · 65656, 65657, 68360 | family, career | Verify Maryam’s guest credit and additional cases |
+| 16 Apr | [A Real Shame](https://www.holby.tv/s25-e32/) | 3 · 65658, 65659, 68361 | patient outcomes, career, staff storyline | Corroborate the diagnoses and interviews surrounding Miriam’s departure |
+| 23 Apr | [Before the Fall](https://www.holby.tv/s25-e33/) | 3 · 65660, 65661, 68362 | personal history, patient cases, guest cast | Verify guest case outcomes and full credits |
 | 30 Apr | [Momentum](https://www.holby.tv/s25-e34/) | 3 · 65662, 65663, 65664 | special episodes, storyline, personal history | Verify filming location, basement set and guest credits |
-| 7 May | [Deception](https://www.holby.tv/s25-e35/) | 2 · 65665, 65666 | family, patient cases | Corroborate the family guest roles and clinical outcome |
-| 21 May | [A Quiet Life](https://www.holby.tv/s25-e36/) | 2 · 65667, 65668 | storyline | Identify further patient cases and guest credits |
-| 28 May | [When the Bough Breaks](https://www.holby.tv/s25-e37/) | 2 · 65669, 65670 | patient cases, storyline | Verify the liver case outcome and the full family guest cast |
-| 4 Jun | [The Gift of Life](https://www.holby.tv/s25-e38/) | 2 · 65671, 65672 | arrival, cast | Corroborate Linda’s return scenes and other named patients |
-| 11 Jun | [One Good Day](https://www.holby.tv/s25-e39/) | 2 · 65673, 65674 | career, storyline | Confirm the cases surrounding the appointment |
-| 18 Jun | [Keep on Running – Part One](https://www.holby.tv/s25-e40/) | 2 · 65675, 65676 | storyline, guest characters | Verify Karl’s guest role and outcomes |
+| 7 May | [Deception](https://www.holby.tv/s25-e35/) | 3 · 65665, 65666, 68363 | family, patient cases, career | Corroborate the family guest roles and clinical outcome |
+| 21 May | [A Quiet Life](https://www.holby.tv/s25-e36/) | 3 · 65667, 65668, 68364 | storyline, return | Identify further patient cases and guest credits |
+| 28 May | [When the Bough Breaks](https://www.holby.tv/s25-e37/) | 3 · 65669, 65670, 68365 | patient cases, storyline | Verify the liver case outcome and the full family guest cast |
+| 4 Jun | [The Gift of Life](https://www.holby.tv/s25-e38/) | 4 · 65671, 65672, 68366, 68367 | arrival, cast, guest cast | Corroborate Linda’s return scenes and other named patients |
+| 11 Jun | [One Good Day](https://www.holby.tv/s25-e39/) | 3 · 65673, 65674, 68368 | career, storyline, return | Confirm the cases surrounding the appointment |
+| 18 Jun | [Keep on Running – Part One](https://www.holby.tv/s25-e40/) | 3 · 65675, 65676, 68369 | storyline, guest characters, ambulance crew | Verify Karl’s guest role and outcomes |
 | 25 Jun | [Keep on Running – Part Two](https://www.holby.tv/s25-e41/) | 2 · 65677, 65678 | patient cases, career | Identify the stroke patient by name and actor |
-| 2 Jul | [Rogue](https://www.holby.tv/s25-e42/) | 2 · 65679, 65680 | guest cast, career | Corroborate guest role and follow-up clinical details |
+| 2 Jul | [Rogue](https://www.holby.tv/s25-e42/) | 3 · 65679, 65680, 68370 | guest cast, career, guest characters | Corroborate guest role and follow-up clinical details |
 | 9 Jul | [Divine Intervention](https://www.holby.tv/s25-e43/) | 3 · 65681, 65682, 65683 | guest cast, patient cases | Confirm both guest patient outcomes and full role names |
-| 16 Jul | [Pascal's Wager](https://en.wikipedia.org/wiki/Casualty_series_25) | 2 · 65684, 65685 | guest characters, storyline | Verify the pharmacy location and minor cast |
-| 23 Jul | [System Error](https://www.holby.tv/s25-e45/) | 2 · 65686, 65687 | career, storyline | Corroborate the supporting cases and probation scenes |
+| 16 Jul | [Pascal's Wager](https://en.wikipedia.org/wiki/Casualty_series_25) | 3 · 65684, 65685, 68371 | guest characters, storyline | Verify the pharmacy location and minor cast |
+| 23 Jul | [System Error](https://www.holby.tv/s25-e45/) | 4 · 65686, 65687, 68372, 68373 | career, storyline, guest cast | Corroborate the supporting cases and probation scenes |
 | 30 Jul | [When You're Smiling](https://en.wikipedia.org/wiki/Casualty_series_25) | 2 · 65688, 65689 | departure, storyline | Verify Kirsty’s last-shift cases and additional guest roles |
 | 6 Aug | [Thanks For Today](https://www.holby.tv/s25-e47/) | 2 · 65690, 65691 | major incidents, storyline | Locate the airport stunt filming and corroborate guest victims’ outcomes |
 | 13 Aug | [Partners](https://www.holby.tv/s26-e1/) | 2 · 65692, 65693 | arrival, storyline | Verify Omar and Tamzin’s supporting cast and rescue filming |
-| 20 Aug | [Starting Out](https://www.holby.tv/s26-e2/) | 2 · 65694, 65695 | arrival, guest cast | Identify the associated patient case outcomes and supporting credits |
-| 27 Aug | [Common Vector](https://www.holby.tv/s26-e3/) | 2 · 65696, 65697 | guest characters, storyline | Verify Evie’s guest credits and the wider case outcome |
+| 20 Aug | [Starting Out](https://www.holby.tv/s26-e2/) | 3 · 65694, 65695, 68374 | arrival, guest cast, guest characters | Identify the associated patient case outcomes and supporting credits |
+| 27 Aug | [Common Vector](https://www.holby.tv/s26-e3/) | 3 · 65696, 65697, 68375 | guest characters, storyline, patient cases | Verify Evie’s guest credits and the wider case outcome |
 | 3 Sep | [Memory Games](https://www.holby.tv/s26-e4/) | 3 · 65698, 65699, 65700 | guest cast, anniversary, personal history | Verify further anniversary material and the guest arc |
-| 17 Sep | [To Have and Have Not](https://www.holby.tv/s26-e5/) | 2 · 65701, 65702 | accidents, storyline | Corroborate rope ladder location and rescue outcomes |
+| 17 Sep | [To Have and Have Not](https://www.holby.tv/s26-e5/) | 3 · 65701, 65702, 68376 | accidents, storyline, patient cases | Corroborate rope ladder location and rescue outcomes |
 | 24 Sep | [Fixed](https://www.holby.tv/s26-e6/) | 2 · 65703, 65704 | guest cast, patient cases | Confirm the patient diagnosis and all associated cast credits |
-| 1 Oct | [Wild Horses](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65705, 65706 | departure, career | Verify the remaining ambulance crew appearances and rescue details |
-| 8 Oct | [Charlie's Angels](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65707, 65708 | storyline, production | Identify additional patient cases and confirm guest cast |
-| 15 Oct | [Mea Culpa](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65709, 65710 | arrival, cast | Find full credits and additional cases around Sam’s arrival |
-| 22 Oct | [Sanctuary](https://www.holby.tv/s26-e10/) | 2 · 65711, 65712 | patient cases, storyline | Verify the named patient and family cast |
-| 29 Oct | [Pound of Flesh](https://www.holby.tv/s26-e11/) | 2 · 65713, 65714 | family, guest characters | Corroborate the supporting patient cases and family cast |
-| 5 Nov | [Natural Selection](https://www.holby.tv/s26-e12/) | 2 · 65715, 65716 | guest characters | Confirm the control room’s filming site and Saskia’s surname |
+| 1 Oct | [Wild Horses](https://en.wikipedia.org/wiki/Casualty_series_26) | 3 · 65705, 65706, 68377 | departure, career, staff storyline | Verify the remaining ambulance crew appearances and rescue details |
+| 8 Oct | [Charlie's Angels](https://en.wikipedia.org/wiki/Casualty_series_26) | 3 · 65707, 65708, 68378 | storyline, production, guest characters | Identify additional patient cases and confirm guest cast |
+| 15 Oct | [Mea Culpa](https://en.wikipedia.org/wiki/Casualty_series_26) | 3 · 65709, 65710, 68379 | arrival, cast, rescue | Find full credits and additional cases around Sam’s arrival |
+| 22 Oct | [Sanctuary](https://www.holby.tv/s26-e10/) | 3 · 65711, 65712, 68380 | patient cases, storyline | Verify the named patient and family cast |
+| 29 Oct | [Pound of Flesh](https://www.holby.tv/s26-e11/) | 3 · 65713, 65714, 68381 | family, guest characters, family storyline | Corroborate the supporting patient cases and family cast |
+| 5 Nov | [Natural Selection](https://www.holby.tv/s26-e12/) | 3 · 65715, 65716, 68382 | guest characters, staff storyline | Confirm the control room’s filming site and Saskia’s surname |
 | 19 Nov | [No Goodbyes](https://www.holby.tv/s26-e13/) | 2 · 65717, 65718 | guest cast, storyline | Verify the guest cast and patient’s outcome |
 | 26 Nov | [The Ties That Bind](https://www.holby.tv/s26-e14/) | 2 · 65719, 65720 | patient cases, rescues | Confirm the shed location and lithium case guest credits |
-| 3 Dec | [Next of Kin – Part One](https://en.wikipedia.org/wiki/Casualty_series_26) | 2 · 65721, 65722 | storyline, production | Corroborate Linda’s storyline, character credits and fire set-up |
-| 10 Dec | [Next of Kin – Part Two](https://www.holby.tv/s26-e16/) | 4 · 65723, 65724, 65725, 65726 | major incidents, storyline, production, departures | Verify fire stunt locations and supporting cast |
+| 3 Dec | [Next of Kin – Part One](https://en.wikipedia.org/wiki/Casualty_series_26) | 3 · 65721, 65722, 68383 | storyline, production, guest characters | Corroborate Linda’s storyline, character credits and fire set-up |
+| 10 Dec | [Next of Kin – Part Two](https://www.holby.tv/s26-e16/) | 5 · 65723, 65724, 65725, 65726, 68384 | major incidents, storyline, production, departures, guest cast | Verify fire stunt locations and supporting cast |
 | 12 Mar | [Short Story – Part One](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Short_Story) | 1 · 65727 | psychiatric ward special | Verify the ward filming location and full cast |
 | 2 Apr | [Short Story – Part Two](https://en.wikipedia.org/wiki/List_of_Casualty_specials#Short_Story) | 2 · 65728, 65729 | psychiatric ward special | Verify Carl’s screen credit |
 
 The BAFTA nomination is covered by ID 65730.
+
+Second-pass factual programme coverage adds tv_68385, tv_68386.
 
 ## 2012 · Pack 1190
 
