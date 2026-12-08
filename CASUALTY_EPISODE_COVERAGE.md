@@ -230,6 +230,37 @@ The three existing BAFTA questions remain in the pack. The [Television results](
 
 The NTA winner was verified in the official archive and the Casualty shortlist in the [nomination history](https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Casualty).
 
+## 1996 · Pack 1158
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 6 Jan | [We Shall Overcome](https://www.holby.tv/s10-e17/) | 64331, 64332 | 67620, 67621 | Verify the protest location and original guest credits |
+| 13 Jan | [Land of Hope](https://www.holby.tv/s10-e18/) | 64333, 64334 | 67622, 67623 | Confirm the other walk-in cases and original guest credits |
+| 20 Jan | [For Your Own Good](https://www.holby.tv/s10-e19/) | 64335, 64336 | 67624, 67625 | Verify the farm location and the Cornish twins’ screen credits |
+| 27 Jan | [Asking for Miracles](https://www.holby.tv/s10-e20/) | 64337, 64338 | 67626, 67627 | Confirm the construction site and Kevin’s outcome |
+| 3 Feb | [Subject to Contract](https://www.holby.tv/s10-e21/) | 64339, 64340 | 67628, 67629 | Resolve Wilfred’s cause of death and the home’s filming location |
+| 10 Feb | [Cheatin’ Hearts](https://www.holby.tv/s10-e22/) | 64341, 64342 | 67630, 67631 | Identify the restaurant and verify the carjacking outcome |
+| 17 Feb | [That Way Lies Ruin](https://www.holby.tv/s10-e23/) | 64343, 64344 | 67632, 67633 | Resolve title variants and identify the airport filming site |
+| 24 Feb | [Night Moves](https://www.holby.tv/s10-e24/) | 64345, 64346, 64347, 64348, 64349 | 67634, 67635 | Verify Javed’s final diagnosis and the wedding venue |
+| 14 Sep | [Chain Reactions](https://www.holby.tv/s11-e1/) | 64350, 64351, 64352 | 67636, 67637 | Confirm remaining guest credits and Dorothea’s outcome |
+| 21 Sep | [Relative Values](https://www.holby.tv/s11-e2/) | 64353, 64354 | 67638 | Check the drivers’ credits and the sites for the road scenes |
+| 28 Sep | [It Ain’t Me, Babe](https://www.holby.tv/s11-e3/) [Additional source](https://www.pogdesign.co.uk/cat/Casualty/Season-11) | 64355, 64356 | 67639, 67661 | Confirm the climbing location and minor patient outcomes |
+| 5 Oct | [Thicker Than Water](https://www.holby.tv/s11-e4/) | 64357, 64358 | 67640, 67641 | Verify the club location and the brothers’ credits |
+| 12 Oct | [Waterwings](https://www.holby.tv/s11-e5/) | 64359, 64360 | 67642, 67643 | Identify the pool location and affected swimmers’ credits |
+| 19 Oct | [Still Waters](https://www.holby.tv/s11-e6/) | 64361, 64362 | 67644 | Verify the allotment location and other patient outcomes |
+| 26 Oct | [Nightfall](https://www.holby.tv/s11-e7/) [Additional source](https://holby.fandom.com/wiki/Nightfall) | 64363, 64364 | 67645, 67662 | Check the rescue location and the young patient’s original credit |
+| 2 Nov | [Vital Signs](https://www.holby.tv/s11-e8/) | 64365, 64366, 64367 | 67646, 67647 | Confirm the flying footage location and guest cast |
+| 9 Nov | [Another Day in Paradise](https://www.holby.tv/s11-e9/) | 64368, 64369 | 67648 | Verify the air ambulance landing location and the other casualties |
+| 16 Nov | [Flesh and Blood](https://www.holby.tv/s11-e10/) | 64370, 64371, 64372 | 67649, 67650 | Check the remaining patient outcomes and original guest credits |
+| 23 Nov | [Made in Britain](https://www.holby.tv/s11-e11/) [Additional source](https://holby.fandom.com/wiki/Made_in_Britain) | 64373, 64374, 64375 | 67651, 67663 | Identify the factory site and confirm Ruby and Tina’s credits |
+| 30 Nov | [Mother’s Little Helper](https://www.holby.tv/s11-e12/) [Additional source](https://holby.fandom.com/wiki/Mother%27s_Little_Helper) | 64376, 64377 | 67652, 67664 | Confirm the wedding location and Rachel’s original screen credit |
+| 7 Dec | [Trapped](https://www.holby.tv/s11-e13/) [Additional source](https://holby.fandom.com/wiki/Trapped_%28series_11%29) | 64378, 64379, 64380 | 67653, 67665 | Identify the river location and verify custody outcomes |
+| 14 Dec | [Do You Believe in Fairies?](https://www.holby.tv/s11-e14/) [Additional source](https://watch.plex.tv/en-GB/show/casualty/season/11/episode/14) | 64381 | 67654, 67655, 67656 | Check the greenhouse filming location and the young patient’s guest credit |
+| 21 Dec | [The Dying of the Light](https://www.holby.tv/s11-e15/) [Additional source](https://watch.plex.tv/en-GB/show/casualty/season/11/episode/15) | 64382, 64383, 64384 | 67657, 67666 | Confirm party location and the guest performer’s billing |
+| 28 Dec | [The Homecoming](https://www.holby.tv/s11-e16/) | 64385, 64386 | 67658, 67659 | Verify the remaining guest credits and patient outcomes |
+
+The Writers’ Guild nomination question (tv_67660) uses the year in the [retrospective award listing](https://www.imdb.com/title/tt0096555/awards/). The Guild’s [1996 archive heading](https://writersguild.org.uk/writers-guild-awards-1996/) gives an October 1997 ceremony date and lists winners. Confirm the original shortlist and ceremony date before using them in a question.
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.

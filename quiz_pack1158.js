@@ -1422,5 +1422,1147 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
         ]
+    },
+    {
+        "id": "tv_67620",
+        "question": "What kind of company has the trust invested in, prompting a protest in ‘We Shall Overcome’?",
+        "answers": [
+            "A private ambulance firm",
+            "A gambling company",
+            "A tobacco company",
+            "An arms company"
+        ],
+        "correctAnswer": "An arms company",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Hospital administration",
+            "Episode: We Shall Overcome",
+            "Source: https://www.holby.tv/s10-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67621",
+        "question": "Who wrote ‘We Shall Overcome’, the first Casualty broadcast of 1996?",
+        "answers": [
+            "Chris Reason",
+            "Lisa Evans",
+            "Billy Hamon",
+            "Joanne Maguire"
+        ],
+        "correctAnswer": "Chris Reason",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: We Shall Overcome",
+            "Source: https://www.holby.tv/s10-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67622",
+        "question": "What emergency does Zoe's father Ken suffer at home in ‘Land of Hope’?",
+        "answers": [
+            "An asthma attack",
+            "A stroke",
+            "A cardiac arrest",
+            "An epileptic seizure"
+        ],
+        "correctAnswer": "A cardiac arrest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Patient cases",
+            "Episode: Land of Hope",
+            "Source: https://www.holby.tv/s10-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67623",
+        "question": "Who wrote ‘Land of Hope’, the January 1996 episode in which Laura receives a proposal?",
+        "answers": [
+            "Lisa Evans",
+            "Chris Reason",
+            "Keith Temple",
+            "Billy Hamon"
+        ],
+        "correctAnswer": "Billy Hamon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Land of Hope",
+            "Source: https://www.holby.tv/s10-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67624",
+        "question": "What are the first names of the Cornish twins in ‘For Your Own Good’?",
+        "answers": [
+            "Hope and Monica",
+            "Karen and Danni",
+            "Anne and Rachel",
+            "Helen and Pam"
+        ],
+        "correctAnswer": "Hope and Monica",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest characters",
+            "Episode: For Your Own Good",
+            "Source: https://www.holby.tv/s10-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67625",
+        "question": "Who is nervous that the press will identify her as the source of the trust investment story in ‘For Your Own Good’?",
+        "answers": [
+            "Laura Milburn",
+            "Kate Wilson",
+            "Rachel Longworth",
+            "Jude Kocarnik"
+        ],
+        "correctAnswer": "Laura Milburn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Staff storylines",
+            "Episode: For Your Own Good",
+            "Source: https://www.holby.tv/s10-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67626",
+        "question": "What machine is Clive operating when his workmate Kevin is injured in ‘Asking for Miracles’?",
+        "answers": [
+            "An excavator",
+            "A mobile crane",
+            "A cement mixer",
+            "A forklift"
+        ],
+        "correctAnswer": "An excavator",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Accidents",
+            "Episode: Asking for Miracles",
+            "Source: https://www.holby.tv/s10-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67627",
+        "question": "Who wrote the January 1996 episode ‘Asking for Miracles’?",
+        "answers": [
+            "Chris Reason",
+            "Lisa Evans",
+            "Gillian Richmond",
+            "Joanne Maguire"
+        ],
+        "correctAnswer": "Joanne Maguire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Asking for Miracles",
+            "Source: https://www.holby.tv/s10-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67628",
+        "question": "What is the name of the 83-year-old man who dies after going to Holby for an X-ray in ‘Subject to Contract’?",
+        "answers": [
+            "Wilfred White",
+            "Rick Grant",
+            "Clive Wingate",
+            "Ted Piggott"
+        ],
+        "correctAnswer": "Wilfred White",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest characters",
+            "Episode: Subject to Contract",
+            "Source: https://www.holby.tv/s10-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67629",
+        "question": "Who wrote ‘Subject to Contract’, the February 1996 episode in which Mike discusses his new job with Rachel?",
+        "answers": [
+            "Keith Temple",
+            "Rob Gittins",
+            "Billy Hamon",
+            "Gillian Richmond"
+        ],
+        "correctAnswer": "Gillian Richmond",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Subject to Contract",
+            "Source: https://www.holby.tv/s10-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67630",
+        "question": "Whom does Karen Knight ask to investigate her suspicions about her fiancé in ‘Cheatin’ Hearts’?",
+        "answers": [
+            "Her neighbour Pam",
+            "Her colleague Monica",
+            "Her friend Danni",
+            "Her sister Helen"
+        ],
+        "correctAnswer": "Her friend Danni",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest characters",
+            "Episode: Cheatin’ Hearts",
+            "Source: https://www.holby.tv/s10-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67631",
+        "question": "Who wrote the February 1996 episode ‘Cheatin’ Hearts’?",
+        "answers": [
+            "David Joss Buckley",
+            "Keith Temple",
+            "Chris Reason",
+            "Rob Gittins"
+        ],
+        "correctAnswer": "Rob Gittins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Cheatin’ Hearts",
+            "Source: https://www.holby.tv/s10-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67632",
+        "question": "Where is the lift shaft into which the businessman falls in the Casualty episode first broadcast on 17 February 1996?",
+        "answers": [
+            "At a hotel",
+            "At a railway station",
+            "At an airport",
+            "At a shopping centre"
+        ],
+        "correctAnswer": "At an airport",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Accidents",
+            "Episode: That Way Lies Ruin",
+            "Source: https://www.holby.tv/s10-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67633",
+        "question": "Who wrote the Casualty episode broadcast on 17 February 1996 that features a businessman falling down a lift shaft?",
+        "answers": [
+            "Chris Reason",
+            "Keith Temple",
+            "Rob Gittins",
+            "David Joss Buckley"
+        ],
+        "correctAnswer": "Keith Temple",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: That Way Lies Ruin",
+            "Source: https://www.holby.tv/s10-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67634",
+        "question": "What does the team suspect is wrong with young Javed in ‘Night Moves’?",
+        "answers": [
+            "Meningitis",
+            "Asthma",
+            "Gastroenteritis",
+            "Appendicitis"
+        ],
+        "correctAnswer": "Appendicitis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Patient cases",
+            "Episode: Night Moves",
+            "Source: https://www.holby.tv/s10-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67635",
+        "question": "What injury does Ted Piggott sustain in his fall in ‘Night Moves’?",
+        "answers": [
+            "A broken ankle",
+            "A fractured wrist",
+            "A dislocated shoulder",
+            "A cut to his forehead"
+        ],
+        "correctAnswer": "A cut to his forehead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest cases",
+            "Episode: Night Moves",
+            "Source: https://www.holby.tv/s10-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67636",
+        "question": "How long is Mike Barratt's new Holby contract at the start of ‘Chain Reactions’?",
+        "answers": [
+            "One year",
+            "Three months",
+            "Six months",
+            "Two years"
+        ],
+        "correctAnswer": "Six months",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Career",
+            "Episode: Chain Reactions",
+            "Source: https://www.holby.tv/s11-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67637",
+        "question": "Who wrote ‘Chain Reactions’, which opens Casualty's eleventh series?",
+        "answers": [
+            "Chris Lang",
+            "Kate Lock",
+            "Rob Gittins",
+            "Andrew Holden"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Chain Reactions",
+            "Source: https://www.holby.tv/s11-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67638",
+        "question": "Who wrote the September 1996 episode ‘Relative Values’?",
+        "answers": [
+            "Manjit Singh",
+            "Andrew Holden",
+            "Chris Lang",
+            "Kate Lock"
+        ],
+        "correctAnswer": "Chris Lang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Relative Values",
+            "Source: https://www.holby.tv/s11-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67639",
+        "question": "Who wrote the September 1996 Casualty episode ‘It Ain’t Me, Babe’?",
+        "answers": [
+            "Simon Stirling",
+            "Rob Gittins",
+            "Chris Lang",
+            "Andrew Holden"
+        ],
+        "correctAnswer": "Rob Gittins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: It Ain’t Me, Babe",
+            "Source: https://www.holby.tv/s11-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-11"
+        ]
+    },
+    {
+        "id": "tv_67640",
+        "question": "How does Sam win the money he uses to help two young men get home in ‘Thicker Than Water’?",
+        "answers": [
+            "Playing bingo",
+            "Playing darts",
+            "Playing pool",
+            "Winning a raffle"
+        ],
+        "correctAnswer": "Playing pool",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Staff storylines",
+            "Episode: Thicker Than Water",
+            "Source: https://www.holby.tv/s11-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67641",
+        "question": "To which city does Sam help the two young men return in ‘Thicker Than Water’?",
+        "answers": [
+            "Edinburgh",
+            "Glasgow",
+            "Dundee",
+            "Aberdeen"
+        ],
+        "correctAnswer": "Glasgow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest cases",
+            "Episode: Thicker Than Water",
+            "Source: https://www.holby.tv/s11-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67642",
+        "question": "Who brings Gloria's packed suitcases to Holby in ‘Waterwings’?",
+        "answers": [
+            "Her sister",
+            "Her landlord",
+            "Her former colleague",
+            "Her boss"
+        ],
+        "correctAnswer": "Her landlord",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Staff storylines",
+            "Episode: Waterwings",
+            "Source: https://www.holby.tv/s11-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67643",
+        "question": "Who wrote ‘Waterwings’, the 1996 episode featuring a chemical spill at a swimming pool?",
+        "answers": [
+            "Simon Ashdown",
+            "Manjit Singh",
+            "Simon Stirling",
+            "Kate Lock"
+        ],
+        "correctAnswer": "Simon Stirling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Waterwings",
+            "Source: https://www.holby.tv/s11-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67644",
+        "question": "Who wrote the October 1996 episode ‘Still Waters’?",
+        "answers": [
+            "Manjit Singh",
+            "Simon Stirling",
+            "Barbara Machin",
+            "Simon Ashdown"
+        ],
+        "correctAnswer": "Manjit Singh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Still Waters",
+            "Source: https://www.holby.tv/s11-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67645",
+        "question": "Who wrote ‘Nightfall’, the October 1996 episode in which Josh takes medical advice by radio?",
+        "answers": [
+            "Andrew Holden",
+            "Chris Lang",
+            "Simon Ashdown",
+            "Manjit Singh"
+        ],
+        "correctAnswer": "Simon Ashdown",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Nightfall",
+            "Source: https://www.holby.tv/s11-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://holby.fandom.com/wiki/Nightfall"
+        ]
+    },
+    {
+        "id": "tv_67646",
+        "question": "Which service does pilot Jamie Holmer fly for in ‘Vital Signs’?",
+        "answers": [
+            "The Royal Air Force",
+            "The Royal Navy",
+            "The Army Air Corps",
+            "The Royal Canadian Air Force"
+        ],
+        "correctAnswer": "The Royal Air Force",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest characters",
+            "Episode: Vital Signs",
+            "Source: https://www.holby.tv/s11-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67647",
+        "question": "Who wrote ‘Vital Signs’, broadcast in November 1996?",
+        "answers": [
+            "Lilie Ferrari",
+            "Tony McHale",
+            "Barbara Machin",
+            "Simon Ashdown"
+        ],
+        "correctAnswer": "Barbara Machin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Vital Signs",
+            "Source: https://www.holby.tv/s11-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67648",
+        "question": "Who wrote ‘Another Day in Paradise’, first shown in November 1996?",
+        "answers": [
+            "Tony McHale",
+            "Lisa Evans",
+            "Barbara Machin",
+            "Lilie Ferrari"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Another Day in Paradise",
+            "Source: https://www.holby.tv/s11-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67649",
+        "question": "Which of Kate and Trevor's children are at Trevor's bedside when he dies in ‘Flesh and Blood’?",
+        "answers": [
+            "Laura, Andy and Nick",
+            "Lorna, Andy and Sam",
+            "Lorna, Andy and Nick",
+            "Lorna, Matt and Nick"
+        ],
+        "correctAnswer": "Lorna, Andy and Nick",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Family",
+            "Episode: Flesh and Blood",
+            "Source: https://www.holby.tv/s11-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67650",
+        "question": "Who wrote ‘Flesh and Blood’, the episode in which Trevor Wilson dies?",
+        "answers": [
+            "Lilie Ferrari",
+            "Lisa Evans",
+            "Tony McHale",
+            "Peter Mills"
+        ],
+        "correctAnswer": "Lilie Ferrari",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Flesh and Blood",
+            "Source: https://www.holby.tv/s11-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67651",
+        "question": "Who wrote ‘Made in Britain’, the November 1996 episode in which a new consultant starts work?",
+        "answers": [
+            "Andrew Holden",
+            "Peter Mills",
+            "Lisa Evans",
+            "Lilie Ferrari"
+        ],
+        "correctAnswer": "Lisa Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Made in Britain",
+            "Source: https://www.holby.tv/s11-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://holby.fandom.com/wiki/Made_in_Britain"
+        ]
+    },
+    {
+        "id": "tv_67652",
+        "question": "Who wrote the November 1996 episode ‘Mother’s Little Helper’?",
+        "answers": [
+            "Lisa Evans",
+            "Andrew Holden",
+            "Chris Lang",
+            "Peter Mills"
+        ],
+        "correctAnswer": "Peter Mills",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Mother’s Little Helper",
+            "Source: https://www.holby.tv/s11-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://holby.fandom.com/wiki/Mother%27s_Little_Helper"
+        ]
+    },
+    {
+        "id": "tv_67653",
+        "question": "Who wrote ‘Trapped’, the December 1996 Casualty episode featuring Candice Francis?",
+        "answers": [
+            "Chris Reason",
+            "Chris Lang",
+            "Andrew Holden",
+            "Peter Mills"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Trapped",
+            "Source: https://www.holby.tv/s11-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://holby.fandom.com/wiki/Trapped_%28series_11%29"
+        ]
+    },
+    {
+        "id": "tv_67654",
+        "question": "What does a young girl run into after being told Father Christmas does not exist in the 14 December 1996 episode?",
+        "answers": [
+            "A greenhouse",
+            "A shop window",
+            "A glass bus shelter",
+            "A mirror"
+        ],
+        "correctAnswer": "A greenhouse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest cases",
+            "Episode: Do You Believe in Fairies?",
+            "Source: https://www.holby.tv/s11-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/11/episode/14"
+        ]
+    },
+    {
+        "id": "tv_67655",
+        "question": "What instrument does a piano tuner smash before he injures himself in the episode broadcast on 14 December 1996?",
+        "answers": [
+            "A cello",
+            "A flute",
+            "A guitar",
+            "A violin"
+        ],
+        "correctAnswer": "A violin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest cases",
+            "Episode: Do You Believe in Fairies?",
+            "Source: https://www.holby.tv/s11-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/11/episode/14"
+        ]
+    },
+    {
+        "id": "tv_67656",
+        "question": "Who directed ‘Do You Believe in Fairies?’, broadcast in December 1996?",
+        "answers": [
+            "Indra Bhose",
+            "Tim Prager",
+            "Johnathan Young",
+            "Alan Bell"
+        ],
+        "correctAnswer": "Johnathan Young",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: Do You Believe in Fairies?",
+            "Source: https://www.holby.tv/s11-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/11/episode/14"
+        ]
+    },
+    {
+        "id": "tv_67657",
+        "question": "Who directed the December 1996 Christmas episode ‘The Dying of the Light’?",
+        "answers": [
+            "Johnathan Young",
+            "Tim Prager",
+            "Indra Bhose",
+            "Alan Bell"
+        ],
+        "correctAnswer": "Indra Bhose",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: The Dying of the Light",
+            "Source: https://www.holby.tv/s11-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/11/episode/15"
+        ]
+    },
+    {
+        "id": "tv_67658",
+        "question": "Who offers Jude support after she decides to have an abortion in ‘The Homecoming’?",
+        "answers": [
+            "Matt",
+            "Charlie",
+            "Richard",
+            "Josh"
+        ],
+        "correctAnswer": "Matt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Staff storylines",
+            "Episode: The Homecoming",
+            "Source: https://www.holby.tv/s11-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67659",
+        "question": "Who wrote ‘The Homecoming’, the final Casualty broadcast of 1996?",
+        "answers": [
+            "Peter Mills",
+            "Chris Lang",
+            "Andrew Holden",
+            "Chris Reason"
+        ],
+        "correctAnswer": "Chris Lang",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Production",
+            "Episode: The Homecoming",
+            "Source: https://www.holby.tv/s11-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11"
+        ]
+    },
+    {
+        "id": "tv_67660",
+        "question": "Which Casualty writer is listed as a Writers' Guild of Great Britain Original Drama Series nominee in 1996?",
+        "answers": [
+            "Andrew Holden",
+            "Barbara Machin",
+            "Lisa Evans",
+            "David Joss Buckley"
+        ],
+        "correctAnswer": "David Joss Buckley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0096555/awards/",
+            "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Casualty"
+        ]
+    },
+    {
+        "id": "tv_67661",
+        "question": "Which nurse works his first shift at Holby in ‘It Ain’t Me, Babe’?",
+        "answers": [
+            "Charlie Fairhead",
+            "Sam Colloby",
+            "Matt Hawley",
+            "Martin Ashford"
+        ],
+        "correctAnswer": "Sam Colloby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Arrivals",
+            "Episode: It Ain’t Me, Babe",
+            "Source: https://www.holby.tv/s11-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-11"
+        ]
+    },
+    {
+        "id": "tv_67662",
+        "question": "What intervention does Mike talk Josh through during the rescue in ‘Nightfall’?",
+        "answers": [
+            "Putting in a chest drain",
+            "Putting in a catheter",
+            "Repairing a broken jaw",
+            "Resetting a dislocated shoulder"
+        ],
+        "correctAnswer": "Putting in a chest drain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Patient cases",
+            "Episode: Nightfall",
+            "Source: https://www.holby.tv/s11-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://holby.fandom.com/wiki/Nightfall"
+        ]
+    },
+    {
+        "id": "tv_67663",
+        "question": "How does Ruby injure her arm in ‘Made in Britain’?",
+        "answers": [
+            "She is hit by a bus",
+            "She falls from a bicycle",
+            "It gets caught in a factory machine",
+            "She slips on a shop floor"
+        ],
+        "correctAnswer": "It gets caught in a factory machine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest cases",
+            "Episode: Made in Britain",
+            "Source: https://www.holby.tv/s11-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://holby.fandom.com/wiki/Made_in_Britain"
+        ]
+    },
+    {
+        "id": "tv_67664",
+        "question": "How does Sam communicate with the young Rachel after she is brought in following an animal attack in ‘Mother’s Little Helper’?",
+        "answers": [
+            "He writes her a letter",
+            "He uses a picture board",
+            "He asks her to lip-read",
+            "He uses sign language"
+        ],
+        "correctAnswer": "He uses sign language",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Staff storylines",
+            "Episode: Mother’s Little Helper",
+            "Source: https://www.holby.tv/s11-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://holby.fandom.com/wiki/Mother%27s_Little_Helper"
+        ]
+    },
+    {
+        "id": "tv_67665",
+        "question": "What do Jack and Charlie discover Candice has done before being found in the river in ‘Trapped’?",
+        "answers": [
+            "Swallowed drugs",
+            "Taken an overdose of sleeping tablets",
+            "Broken her leg",
+            "Drunk contaminated water"
+        ],
+        "correctAnswer": "Swallowed drugs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Guest cases",
+            "Episode: Trapped",
+            "Source: https://www.holby.tv/s11-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://holby.fandom.com/wiki/Trapped_%28series_11%29"
+        ]
+    },
+    {
+        "id": "tv_67666",
+        "question": "Who wins the staff fancy-dress competition in ‘The Dying of the Light’?",
+        "answers": [
+            "Kate",
+            "Gloria",
+            "Jude",
+            "Liz"
+        ],
+        "correctAnswer": "Liz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1996",
+            "Casualty (1996)",
+            "Staff storylines",
+            "Episode: The Dying of the Light",
+            "Source: https://www.holby.tv/s11-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_11",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/11/episode/15"
+        ]
     }
 ];
