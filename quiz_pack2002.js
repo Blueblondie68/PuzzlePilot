@@ -12020,6 +12020,52 @@ const questions = [
       "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24513",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What position did Cliff Richard and The Shadows' Reunited reach on the main UK Official Albums Chart in 2009?",
+    "answers": [
+      "Number 3",
+      "Number 4",
+      "Number 6",
+      "Number 10"
+    ],
+    "correctAnswer": "Number 4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-and-the-shadows-reunited/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24514",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the peak of I Cannot Give You My Love on the UK Official Singles Chart in December 2004?",
+    "answers": [
+      "Number 8",
+      "Number 10",
+      "Number 16",
+      "Number 13"
+    ],
+    "correctAnswer": "Number 13",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-i-cannot-give-you-my-love/"
+    ],
+    "dailyEligible": true
   }
 ];
 
