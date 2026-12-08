@@ -2301,5 +2301,771 @@ module.exports = [
             "Production",
             "Source: https://en.wikipedia.org/wiki/List_of_Casualty_specials#The_Spirit_of_Christmas"
         ]
+    },
+    {
+        "id": "tv_68418",
+        "question": "Who finds out that Aoife’s boyfriend is hiding something in Casualty’s ‘Smoke and Mirrors’?",
+        "answers": [
+            "Ally Hunter",
+            "Zoe Hanna",
+            "Robyn Miller",
+            "Rita Freeman"
+        ],
+        "correctAnswer": "Robyn Miller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Smoke and Mirrors",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68419",
+        "question": "Who played recurring character Norman Burnton, seen in Casualty’s ‘Ostrich Syndrome’?",
+        "answers": [
+            "Adrian Harris",
+            "Steven Hartley",
+            "Billy Geraghty",
+            "Thomas Pickles"
+        ],
+        "correctAnswer": "Adrian Harris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/135660/casualty-norman-burnton",
+            "Episode: Ostrich Syndrome",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68420",
+        "question": "Which nurse tries to give a woman looking after a son with a learning disability a break in Casualty’s ‘With and Without You’?",
+        "answers": [
+            "Rita Freeman",
+            "Linda Andrews",
+            "Tess Bateman",
+            "Robyn Miller"
+        ],
+        "correctAnswer": "Linda Andrews",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: With and Without You",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68421",
+        "question": "What is the first name of Robyn’s old school friend who goes to the fair with her in Casualty’s ‘And the Walls Come Tumbling Down’?",
+        "answers": [
+            "Jodie",
+            "Ally",
+            "Maya",
+            "Fran"
+        ],
+        "correctAnswer": "Fran",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: And the Walls Come Tumbling Down",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68422",
+        "question": "Who played Ruth Boswell in Casualty’s ‘And the Walls Come Tumbling Down’?",
+        "answers": [
+            "Anita Dobson",
+            "Liz May Brice",
+            "Gwen Taylor",
+            "Katherine Dow Blyton"
+        ],
+        "correctAnswer": "Anita Dobson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/65013/casualty-27x28-and-the-walls-come-tumbling-down",
+            "Episode: And the Walls Come Tumbling Down",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68423",
+        "question": "What injury prompts Jamie to question what a young boy’s stepfather knows in Casualty’s ‘Punch Drunk Love’?",
+        "answers": [
+            "A broken ankle",
+            "A head injury",
+            "A fractured collarbone",
+            "A hand burn"
+        ],
+        "correctAnswer": "A head injury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Punch Drunk Love",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68424",
+        "question": "Who played Rachel Farley in Casualty’s ‘Hidden’ in April 2013?",
+        "answers": [
+            "Anita Dobson",
+            "Liz May Brice",
+            "Kate Miles",
+            "Gwen Taylor"
+        ],
+        "correctAnswer": "Liz May Brice",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/65015/casualty-27x30-hidden",
+            "Episode: Hidden",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68425",
+        "question": "Which doctor tries to protect a girl she believes is at risk of female genital mutilation in Casualty’s ‘Unsilenced’?",
+        "answers": [
+            "Ruth Winters",
+            "Sam Nicholls",
+            "Zoe Hanna",
+            "Lily Chao"
+        ],
+        "correctAnswer": "Zoe Hanna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Unsilenced",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68426",
+        "question": "What kind of shop is broken into in Casualty’s ‘Human Resources’?",
+        "answers": [
+            "A bakery",
+            "A pharmacy",
+            "An off-licence",
+            "A newsagent"
+        ],
+        "correctAnswer": "An off-licence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Human Resources",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68427",
+        "question": "Which doctor’s judgement is questioned after a baby he discharges nearly dies in Casualty’s ‘The Morning After’?",
+        "answers": [
+            "Tom Kent",
+            "Nick Jordan",
+            "Dylan Keogh",
+            "Ash Ashford"
+        ],
+        "correctAnswer": "Tom Kent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: The Morning After",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68428",
+        "question": "Which nurse takes sides after suspecting a patient is being harassed by young people in Casualty’s ‘Isolated Incident’?",
+        "answers": [
+            "Linda Andrews",
+            "Rita Freeman",
+            "Tess Bateman",
+            "Robyn Miller"
+        ],
+        "correctAnswer": "Linda Andrews",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Isolated Incident",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68429",
+        "question": "What kind of premises does Lloyd investigate on his final shift in Casualty’s ‘You Always Hurt the One You Love’?",
+        "answers": [
+            "An unlicensed care home",
+            "An abandoned hospital",
+            "A cannabis factory",
+            "An illegal nightclub"
+        ],
+        "correctAnswer": "A cannabis factory",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: You Always Hurt the One You Love",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68430",
+        "question": "Who played Alan Rednall in Casualty’s ‘Garage Flowers’?",
+        "answers": [
+            "Reuben Johnson",
+            "Steven Hartley",
+            "Billy Geraghty",
+            "Adrian Harris"
+        ],
+        "correctAnswer": "Steven Hartley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/139255/casualty-alan-rednall",
+            "Episode: Garage Flowers",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68431",
+        "question": "Which nurse joins Dixie and Jeff on a call to the tower block in Casualty’s ‘What Goes Up’?",
+        "answers": [
+            "Lloyd",
+            "Fletch",
+            "Jamie",
+            "Tess"
+        ],
+        "correctAnswer": "Fletch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: What Goes Up",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68432",
+        "question": "Who visits her father Ash again in Casualty’s ‘Letting Go’?",
+        "answers": [
+            "Ally",
+            "Aoife",
+            "Robyn",
+            "Ella"
+        ],
+        "correctAnswer": "Ella",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Letting Go",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68433",
+        "question": "Which nurse learns what really happened to the little boy with an injured arm in Casualty’s ‘A History of Violence’?",
+        "answers": [
+            "Linda Andrews",
+            "Rita Freeman",
+            "Tess Bateman",
+            "Robyn Miller"
+        ],
+        "correctAnswer": "Robyn Miller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: A History of Violence",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68434",
+        "question": "Whose child does Tess discover she is expecting in Casualty’s ‘Mistakes Happen’?",
+        "answers": [
+            "Ash’s",
+            "Tom’s",
+            "Fletch’s",
+            "Jeff’s"
+        ],
+        "correctAnswer": "Fletch’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Mistakes Happen",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68435",
+        "question": "What knocks an elderly woman over before Dixie helps her in Casualty’s ‘Bedside Manners’?",
+        "answers": [
+            "A mobility scooter",
+            "A shopping trolley",
+            "A skateboard",
+            "A bicycle"
+        ],
+        "correctAnswer": "A bicycle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Accident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Bedside Manners",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68436",
+        "question": "Who played Tony O’Shaughnessey in Casualty’s ‘Bedside Manners’ in August 2013?",
+        "answers": [
+            "Thomas Pickles",
+            "Adrian Harris",
+            "Steven Hartley",
+            "Tom Bell"
+        ],
+        "correctAnswer": "Thomas Pickles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/137903/casualty-tony-oshaughnessey",
+            "Episode: Bedside Manners",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68437",
+        "question": "Which nurse befriends the asylum seeker in the first part of Casualty’s ‘Once There Was a Way Home’?",
+        "answers": [
+            "Jamie Collier",
+            "Fletch Fletcher",
+            "Robyn Miller",
+            "Tess Bateman"
+        ],
+        "correctAnswer": "Jamie Collier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Once There Was a Way Home – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68438",
+        "question": "What blocks the emergency department entrance when Zoe returns in the second part of Casualty’s ‘Once There Was a Way Home’?",
+        "answers": [
+            "A crane",
+            "A fallen tree",
+            "A skip",
+            "A bus"
+        ],
+        "correctAnswer": "A crane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Major incident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Once There Was a Way Home – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68439",
+        "question": "Who agrees to let Tom move in with her in Casualty’s ‘Scars’?",
+        "answers": [
+            "Sam Nicholls",
+            "Rita Freeman",
+            "Zoe Hanna",
+            "Lily Chao"
+        ],
+        "correctAnswer": "Sam Nicholls",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Scars",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68440",
+        "question": "Who takes the blame for Tess’s mistake in Casualty’s ‘The Longest Day’?",
+        "answers": [
+            "Jamie",
+            "Fletch",
+            "Jeff",
+            "Iain"
+        ],
+        "correctAnswer": "Fletch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: The Longest Day",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68441",
+        "question": "Which two members of staff try to understand a mother and daughter’s disagreement over saving the father in Casualty’s ‘The Memory of Water’?",
+        "answers": [
+            "Rita and Dixie",
+            "Fletch and Robyn",
+            "Ash and Tess",
+            "Tom and Sam"
+        ],
+        "correctAnswer": "Ash and Tess",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: The Memory of Water",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68442",
+        "question": "Who played Amy Godley in Casualty’s ‘The Memory of Water’?",
+        "answers": [
+            "April Pearson",
+            "Katherine Dow Blyton",
+            "Gwen Taylor",
+            "Daisy Ridley"
+        ],
+        "correctAnswer": "April Pearson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/65039/casualty-28x10-the-memory-of-water",
+            "Episode: The Memory of Water",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68443",
+        "question": "What suspected medical emergency are paramedics called to during Rita’s day with them in Casualty’s ‘Crush Syndrome’?",
+        "answers": [
+            "A heart attack",
+            "A stroke",
+            "A drug overdose",
+            "An asthma attack"
+        ],
+        "correctAnswer": "A drug overdose",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Medical emergency",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Crush Syndrome",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68444",
+        "question": "Who is preparing to propose to Sam while she treats a bride in Casualty’s ‘Three’s a Crowd’?",
+        "answers": [
+            "Tom Kent",
+            "Jeff Collier",
+            "Dylan Keogh",
+            "Iain Dean"
+        ],
+        "correctAnswer": "Tom Kent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Three's a Crowd",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68445",
+        "question": "Which former career comes back to haunt Iain when he meets two police officers in Casualty’s ‘Badge of Honour’?",
+        "answers": [
+            "The Army",
+            "The police",
+            "The fire service",
+            "The merchant navy"
+        ],
+        "correctAnswer": "The Army",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Personal history",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Badge of Honour",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68446",
+        "question": "Which new porter helps Sam with a policeman’s case in Casualty’s ‘Rock and a Hard Place’?",
+        "answers": [
+            "Jamie Collier",
+            "Noel Garcia",
+            "Big Mac",
+            "Max Walker"
+        ],
+        "correctAnswer": "Max Walker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Staff occupations",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Rock and a Hard Place",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68447",
+        "question": "Whose brother does Tommy pretend to be in Casualty’s ‘No Place Like Home’ in 2013?",
+        "answers": [
+            "Max’s",
+            "George’s",
+            "Jamie’s",
+            "Skelly’s"
+        ],
+        "correctAnswer": "Skelly’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: No Place Like Home",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68448",
+        "question": "Who played Evie Fletcher in Casualty’s festive episode ‘What a Wonderful Life’?",
+        "answers": [
+            "Zeni Sekabanja",
+            "Kaytlin Cox",
+            "Assly Zandry",
+            "Sarah Staniforth"
+        ],
+        "correctAnswer": "Sarah Staniforth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/133390/casualty-evie-fletcher",
+            "Episode: What a Wonderful Life",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68449",
+        "question": "Which school drama won Best Drama ahead of Casualty and Holby City at the 2013 Inside Soap Awards?",
+        "answers": [
+            "Teachers",
+            "Waterloo Road",
+            "Grange Hill",
+            "Educating Essex"
+        ],
+        "correctAnswer": "Waterloo Road",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Awards",
+            "Source: https://www.digitalspy.com/soaps/coronation-street/a525238/inside-soap-awards-2013-winners-list-in-full/"
+        ]
     }
 ];
