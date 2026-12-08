@@ -15,7 +15,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
-| 2006 | 3007 | 91 questions · through 23 May |
+| 2006 | 3007 | 131 questions · through 25 July |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
@@ -302,6 +302,13 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 09 May | [S08E30 Lead Us Not into Temptation](https://www.tvmaze.com/episodes/232262/holby-city-8x30-lead-us-not-into-temptation) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70006, tv_70007, tv_70008, tv_70009, tv_70010 | family, guest cast, patient cases | Verify Helena’s initial complication and the eventual disposition of the heart transplant case. |
 | 16 May | [S08E31 Games of Chance](https://www.tvmaze.com/episodes/232263/holby-city-8x31-games-of-chance) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70011, tv_70012, tv_70013, tv_70014 | guest cast, investigation, staff storylines | Verify the inquest venue, verdict wording and the Cooke patient outcome. |
 | 23 May | [S08E32 One Tender Kiss](https://www.tvmaze.com/episodes/232264/holby-city-8x32-one-tender-kiss) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70015, tv_70016, tv_70017, tv_70018, tv_70019 | career, guest cast, investigation, production | Verify the outcome of Diane’s recording attempt and the Hume and Berryman cases. |
+| 06 Jun | [S08E33 Abracadabra](https://www.tvmaze.com/episodes/232265/holby-city-8x33-abracadabra) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70020, tv_70021, tv_70022, tv_70023, tv_70024 | career, guest cast, investigation | The guides differ on the writer credit. Verify the original billing and the Fairbrother and Skinner patient outcomes. |
+| 07 Jun | [S08E34 Invasion](https://www.tvmaze.com/episodes/232266/holby-city-8x34-invasion) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70025, tv_70026, tv_70027, tv_70028, tv_70029, tv_70030 | guest cast, investigation, patient cases, relationships | Verify the cycling accident filming location and Pete’s recovery. The guides differ on Venetia’s surname. |
+| 29 Jun | [S08E35 Promises to Keep](https://www.tvmaze.com/episodes/232267/holby-city-8x35-promises-to-keep) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70031, tv_70032, tv_70033, tv_70034, tv_70035, tv_70036 | family, guest cast, patient cases, production, relationships | Verify Gina’s recovery after surgery and the outcomes for Evan and the Barrows. |
+| 06 Jul | [S08E36 The Truth Will Out](https://www.tvmaze.com/episodes/232268/holby-city-8x36-the-truth-will-out) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70037, tv_70038, tv_70039, tv_70040, tv_70041 | career, guest cast, investigation, patient cases, production | Verify Malcolm’s postoperative recovery and Chrissie’s screening results. |
+| 11 Jul | [S08E37 Extreme Measures](https://www.tvmaze.com/episodes/232269/holby-city-8x37-extreme-measures) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70042, tv_70043, tv_70044, tv_70045, tv_70046, tv_70047 | events, family, guest cast, production | Verify the charity dinner venue and the final outcomes for the guest patients. |
+| 18 Jul | [S08E38 I Am Not What I Am](https://www.tvmaze.com/episodes/232270/holby-city-8x38-i-am-not-what-i-am) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70048, tv_70049, tv_70050, tv_70051, tv_70052, tv_70053 | career, patient cases, patient outcomes, safeguarding, staff storylines | The cast list and detailed recap disagree for this episode. Patient questions use the detailed recap. Verify original billing and the twins’ final outcomes. |
+| 25 Jul | [S08E39 Looking After Number One](https://www.tvmaze.com/episodes/232271/holby-city-8x39-looking-after-number-one) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70054, tv_70055, tv_70056, tv_70057, tv_70058, tv_70059 | family, guest cast, patient cases | Verify Pheona’s recovery, Mabel’s bypass outcome and whether Bill needs a permanent pacemaker. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2004) · tv_69446.
 
@@ -392,4 +399,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2006, Pack 3007. Continue with Series 8 Episode 33, Abracadabra, first broadcast 6 June 2006. Next candidate ID is tv_70020.
+2006, Pack 3007. Continue with Series 8 Episode 40, Conscience, first broadcast 1 August 2006. Next candidate ID is tv_70060.

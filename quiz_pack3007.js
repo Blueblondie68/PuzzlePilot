@@ -2252,5 +2252,1015 @@ module.exports = [
             "Source: https://www.tvmaze.com/episodes/232264/holby-city-8x32-one-tender-kiss",
             "Source: https://www.tvheat.com/show/holby-city"
         ]
+    },
+    {
+        "id": "tv_70020",
+        "question": "In Holby City’s ‘Abracadabra’, who realises that Nick, rather than Diane, caused Helena Bosman’s surgical injury?",
+        "answers": [
+            "Chrissie Williams",
+            "Mickie Hendrie",
+            "Donna Jackson",
+            "Kyla Tyson"
+        ],
+        "correctAnswer": "Mickie Hendrie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Investigation",
+            "Episode: Abracadabra",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232265/holby-city-8x33-abracadabra",
+            "Source: https://www.holby.tv/s8-e33/",
+            "Source: https://www.holby.tv/category/holby-city-series/series-8-past-series-holby-city/",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70021",
+        "question": "In Holby City’s ‘Abracadabra’, whom does Mickie decide to tell about Nick’s part in Helena’s operation?",
+        "answers": [
+            "Joseph Byrne",
+            "Connie Beauchamp",
+            "Lord Byrne",
+            "Kyla Tyson"
+        ],
+        "correctAnswer": "Connie Beauchamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Investigation",
+            "Episode: Abracadabra",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232265/holby-city-8x33-abracadabra",
+            "Source: https://www.holby.tv/s8-e33/",
+            "Source: https://www.holby.tv/category/holby-city-series/series-8-past-series-holby-city/",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70022",
+        "question": "In Holby City’s ‘Abracadabra’, who covers for Ric and supervises Diane?",
+        "answers": [
+            "Joseph Byrne",
+            "Abra Durant",
+            "Elliot Hope",
+            "Nick Jordan"
+        ],
+        "correctAnswer": "Abra Durant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Career",
+            "Episode: Abracadabra",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232265/holby-city-8x33-abracadabra",
+            "Source: https://www.holby.tv/s8-e33/",
+            "Source: https://www.holby.tv/category/holby-city-series/series-8-past-series-holby-city/",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70023",
+        "question": "In Holby City’s ‘Abracadabra’, who plays Mike Fairbrother?",
+        "answers": [
+            "Paul Oldham",
+            "Eric Richard",
+            "Patrick Toomey",
+            "Martin Hancock"
+        ],
+        "correctAnswer": "Eric Richard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Abracadabra",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232265/holby-city-8x33-abracadabra",
+            "Source: https://www.holby.tv/s8-e33/",
+            "Source: https://www.holby.tv/category/holby-city-series/series-8-past-series-holby-city/",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70024",
+        "question": "In Holby City’s ‘Abracadabra’, who plays Carolyn Skinner?",
+        "answers": [
+            "Claire Cox",
+            "Madeleine Howard",
+            "Scarlet Mills-Zivanovic",
+            "Pooky Quesnel"
+        ],
+        "correctAnswer": "Madeleine Howard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Abracadabra",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232265/holby-city-8x33-abracadabra",
+            "Source: https://www.holby.tv/s8-e33/",
+            "Source: https://www.holby.tv/category/holby-city-series/series-8-past-series-holby-city/",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70025",
+        "question": "In Holby City’s ‘Invasion’, how does Pete Thornton sustain the injury that brings him to Holby?",
+        "answers": [
+            "A football tackle",
+            "A fall from a ladder",
+            "A cycling accident",
+            "A car fire"
+        ],
+        "correctAnswer": "A cycling accident",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Invasion",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232266/holby-city-8x34-invasion",
+            "Source: https://www.holby.tv/s8-e34/"
+        ]
+    },
+    {
+        "id": "tv_70026",
+        "question": "In Holby City’s ‘Invasion’, whom does Pete ask to take over his care because he dislikes Nick’s bedside manner?",
+        "answers": [
+            "Ric Griffin",
+            "Sam Strachan",
+            "Abra Durant",
+            "Joseph Byrne"
+        ],
+        "correctAnswer": "Abra Durant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Invasion",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232266/holby-city-8x34-invasion",
+            "Source: https://www.holby.tv/s8-e34/"
+        ]
+    },
+    {
+        "id": "tv_70027",
+        "question": "In Holby City’s ‘Invasion’, which patient received Helena Bosman’s heart, prompting a confrontation with Don?",
+        "answers": [
+            "Pete Thornton",
+            "Dillon Ellis",
+            "Justin Fuller",
+            "Lewis Peterson"
+        ],
+        "correctAnswer": "Dillon Ellis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Investigation",
+            "Episode: Invasion",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232266/holby-city-8x34-invasion",
+            "Source: https://www.holby.tv/s8-e34/"
+        ]
+    },
+    {
+        "id": "tv_70028",
+        "question": "In Holby City’s ‘Invasion’, whom does Kyla kiss after saying she wants things on her terms?",
+        "answers": [
+            "Dillon Ellis",
+            "Nick Jordan",
+            "Justin Fuller",
+            "Sam Strachan"
+        ],
+        "correctAnswer": "Justin Fuller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Relationships",
+            "Episode: Invasion",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232266/holby-city-8x34-invasion",
+            "Source: https://www.holby.tv/s8-e34/"
+        ]
+    },
+    {
+        "id": "tv_70029",
+        "question": "In Holby City’s ‘Invasion’, who plays Jill Pearce?",
+        "answers": [
+            "Pooky Quesnel",
+            "Maria Charles",
+            "Claire Cox",
+            "Fionnuala Ellwood"
+        ],
+        "correctAnswer": "Pooky Quesnel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Invasion",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232266/holby-city-8x34-invasion",
+            "Source: https://www.holby.tv/s8-e34/"
+        ]
+    },
+    {
+        "id": "tv_70030",
+        "question": "In Holby City’s ‘Invasion’, who plays Don Bosman?",
+        "answers": [
+            "Jesse Birdsall",
+            "Keir Charles",
+            "Richard Hawley",
+            "Oscar James"
+        ],
+        "correctAnswer": "Richard Hawley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Invasion",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232266/holby-city-8x34-invasion",
+            "Source: https://www.holby.tv/s8-e34/"
+        ]
+    },
+    {
+        "id": "tv_70031",
+        "question": "In Holby City’s ‘Promises to Keep’, what brings Gina Hope back to hospital?",
+        "answers": [
+            "A kidney infection",
+            "An infection at her tracheotomy site",
+            "A fractured rib",
+            "A blood clot in her leg"
+        ],
+        "correctAnswer": "An infection at her tracheotomy site",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Promises to Keep",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232267/holby-city-8x35-promises-to-keep",
+            "Source: https://www.holby.tv/s8-e35/"
+        ]
+    },
+    {
+        "id": "tv_70032",
+        "question": "In Holby City’s ‘Promises to Keep’, what does Harvey want to take Max to do?",
+        "answers": [
+            "Watch a play",
+            "Go swimming",
+            "Go fishing",
+            "Play football"
+        ],
+        "correctAnswer": "Go fishing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Family",
+            "Episode: Promises to Keep",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232267/holby-city-8x35-promises-to-keep",
+            "Source: https://www.holby.tv/s8-e35/"
+        ]
+    },
+    {
+        "id": "tv_70033",
+        "question": "In Holby City’s ‘Promises to Keep’, how does Evan claim to be related to hospital volunteer Marcia to conceal their history?",
+        "answers": [
+            "He says she is his stepmother",
+            "He says she is his sister",
+            "He says she is his aunt",
+            "He says she is his cousin"
+        ],
+        "correctAnswer": "He says she is his aunt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Relationships",
+            "Episode: Promises to Keep",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232267/holby-city-8x35-promises-to-keep",
+            "Source: https://www.holby.tv/s8-e35/"
+        ]
+    },
+    {
+        "id": "tv_70034",
+        "question": "In Holby City’s ‘Promises to Keep’, who plays Marcia Phillips?",
+        "answers": [
+            "Gillian Bevan",
+            "Rosalind Ayres",
+            "Ceri Lloyd",
+            "Devon Black"
+        ],
+        "correctAnswer": "Rosalind Ayres",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Promises to Keep",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232267/holby-city-8x35-promises-to-keep",
+            "Source: https://www.holby.tv/s8-e35/"
+        ]
+    },
+    {
+        "id": "tv_70035",
+        "question": "In Holby City’s ‘Promises to Keep’, who plays Everton Barrow?",
+        "answers": [
+            "Roger Griffiths",
+            "Victor Romero Evans",
+            "Tony Marshall",
+            "Daniel Ainsleigh"
+        ],
+        "correctAnswer": "Tony Marshall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Promises to Keep",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232267/holby-city-8x35-promises-to-keep",
+            "Source: https://www.holby.tv/s8-e35/"
+        ]
+    },
+    {
+        "id": "tv_70036",
+        "question": "In Holby City’s ‘Promises to Keep’, who wrote the episode in which Gina’s tracheotomy becomes infected?",
+        "answers": [
+            "Andrea Earl",
+            "Tony McHale",
+            "Nick Warburton",
+            "Len Collin"
+        ],
+        "correctAnswer": "Nick Warburton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Production",
+            "Episode: Promises to Keep",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232267/holby-city-8x35-promises-to-keep",
+            "Source: https://www.holby.tv/s8-e35/"
+        ]
+    },
+    {
+        "id": "tv_70037",
+        "question": "In Holby City’s ‘The Truth Will Out’, which condition is Nick operating on Malcolm Foster for when Lord Byrne observes him?",
+        "answers": [
+            "A bowel obstruction",
+            "A collapsed lung",
+            "An aneurysm",
+            "An infected tracheotomy"
+        ],
+        "correctAnswer": "An aneurysm",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: The Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232268/holby-city-8x36-the-truth-will-out",
+            "Source: https://www.holby.tv/s8-e36/"
+        ]
+    },
+    {
+        "id": "tv_70038",
+        "question": "In Holby City’s ‘The Truth Will Out’, who assists Nick with Malcolm’s operation while his father observes?",
+        "answers": [
+            "Joseph Byrne",
+            "Sam Strachan",
+            "Ric Griffin",
+            "Elliot Hope"
+        ],
+        "correctAnswer": "Joseph Byrne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Career",
+            "Episode: The Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232268/holby-city-8x36-the-truth-will-out",
+            "Source: https://www.holby.tv/s8-e36/"
+        ]
+    },
+    {
+        "id": "tv_70039",
+        "question": "In Holby City’s ‘The Truth Will Out’, what prompts the screening that reveals Mark has an inherited form of anaemia?",
+        "answers": [
+            "A complaint of chest pain",
+            "A needlestick injury",
+            "A fall in the staff room",
+            "A routine eye test"
+        ],
+        "correctAnswer": "A needlestick injury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Investigation",
+            "Episode: The Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232268/holby-city-8x36-the-truth-will-out",
+            "Source: https://www.holby.tv/s8-e36/"
+        ]
+    },
+    {
+        "id": "tv_70040",
+        "question": "In Holby City’s ‘The Truth Will Out’, who plays Malcolm Foster?",
+        "answers": [
+            "Tari Caple",
+            "David Foxxe",
+            "Neil Roberts",
+            "Steve Money"
+        ],
+        "correctAnswer": "David Foxxe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: The Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232268/holby-city-8x36-the-truth-will-out",
+            "Source: https://www.holby.tv/s8-e36/"
+        ]
+    },
+    {
+        "id": "tv_70041",
+        "question": "In Holby City’s ‘The Truth Will Out’, who wrote the episode in which Lord Byrne watches Nick operate?",
+        "answers": [
+            "Andrea Earl",
+            "Tony McHale",
+            "Nick Warburton",
+            "Bradley Quirk"
+        ],
+        "correctAnswer": "Andrea Earl",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Production",
+            "Episode: The Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232268/holby-city-8x36-the-truth-will-out",
+            "Source: https://www.holby.tv/s8-e36/"
+        ]
+    },
+    {
+        "id": "tv_70042",
+        "question": "In Holby City’s ‘Extreme Measures’, what event goes badly wrong before Nick helps Connie save the day?",
+        "answers": [
+            "A black-tie charity dinner",
+            "A charity cricket match",
+            "A wedding reception",
+            "A hospital open day"
+        ],
+        "correctAnswer": "A black-tie charity dinner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Events",
+            "Episode: Extreme Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232269/holby-city-8x37-extreme-measures",
+            "Source: https://www.holby.tv/s8-e37/"
+        ]
+    },
+    {
+        "id": "tv_70043",
+        "question": "In Holby City’s ‘Extreme Measures’, who offers to look after Max when Kyla is forced to bring him to work?",
+        "answers": [
+            "Sam Strachan",
+            "Lord Byrne",
+            "Justin Fuller",
+            "Nick Jordan"
+        ],
+        "correctAnswer": "Justin Fuller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Family",
+            "Episode: Extreme Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232269/holby-city-8x37-extreme-measures",
+            "Source: https://www.holby.tv/s8-e37/"
+        ]
+    },
+    {
+        "id": "tv_70044",
+        "question": "In Holby City’s ‘Extreme Measures’, what does Harvey threaten to fight for after the incident involving Justin?",
+        "answers": [
+            "Custody of Max",
+            "Joint ownership of Kyla’s home",
+            "Control of Max’s school",
+            "A transfer to a different hospital"
+        ],
+        "correctAnswer": "Custody of Max",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Family",
+            "Episode: Extreme Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232269/holby-city-8x37-extreme-measures",
+            "Source: https://www.holby.tv/s8-e37/"
+        ]
+    },
+    {
+        "id": "tv_70045",
+        "question": "In Holby City’s ‘Extreme Measures’, who plays Amber Simon?",
+        "answers": [
+            "Carryl Thomas",
+            "Sian Naiomi",
+            "Olivia Hill",
+            "Abigail Aston"
+        ],
+        "correctAnswer": "Carryl Thomas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Extreme Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232269/holby-city-8x37-extreme-measures",
+            "Source: https://www.holby.tv/s8-e37/"
+        ]
+    },
+    {
+        "id": "tv_70046",
+        "question": "In Holby City’s ‘Extreme Measures’, who plays Philip Lawlor?",
+        "answers": [
+            "Paul Reynolds",
+            "Neil Roberts",
+            "Andrew Maud",
+            "Louis Dempsey"
+        ],
+        "correctAnswer": "Neil Roberts",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Extreme Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232269/holby-city-8x37-extreme-measures",
+            "Source: https://www.holby.tv/s8-e37/"
+        ]
+    },
+    {
+        "id": "tv_70047",
+        "question": "In Holby City’s ‘Extreme Measures’, who directed the episode featuring the disastrous charity dinner?",
+        "answers": [
+            "Rob Evans",
+            "Colin Teague",
+            "Ian Barber",
+            "Peter Rose"
+        ],
+        "correctAnswer": "Colin Teague",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Production",
+            "Episode: Extreme Measures",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232269/holby-city-8x37-extreme-measures",
+            "Source: https://www.holby.tv/s8-e37/"
+        ]
+    },
+    {
+        "id": "tv_70048",
+        "question": "In Holby City’s ‘I Am Not What I Am’, what is Bradley’s real job when Donna mistakes him for a porter?",
+        "answers": [
+            "Consultant anaesthetist",
+            "Assistant General Manager",
+            "Hospital pharmacist",
+            "Ward sister"
+        ],
+        "correctAnswer": "Assistant General Manager",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Career",
+            "Episode: I Am Not What I Am",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232270/holby-city-8x38-i-am-not-what-i-am",
+            "Source: https://www.holby.tv/s8-e38/"
+        ]
+    },
+    {
+        "id": "tv_70049",
+        "question": "In Holby City’s ‘I Am Not What I Am’, why does Matt take part in a clinical trial?",
+        "answers": [
+            "He wants to treat an existing illness",
+            "He is covering for Dean",
+            "He needs money after facing eviction",
+            "He wants to qualify for a research fellowship"
+        ],
+        "correctAnswer": "He needs money after facing eviction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Staff storylines",
+            "Episode: I Am Not What I Am",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232270/holby-city-8x38-i-am-not-what-i-am",
+            "Source: https://www.holby.tv/s8-e38/"
+        ]
+    },
+    {
+        "id": "tv_70050",
+        "question": "In Holby City’s ‘I Am Not What I Am’, where does Matt collapse after taking the trial medication while on duty?",
+        "answers": [
+            "In the car park",
+            "In the canteen",
+            "In the hospital chapel",
+            "In theatre"
+        ],
+        "correctAnswer": "In theatre",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient outcomes",
+            "Episode: I Am Not What I Am",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232270/holby-city-8x38-i-am-not-what-i-am",
+            "Source: https://www.holby.tv/s8-e38/"
+        ]
+    },
+    {
+        "id": "tv_70051",
+        "question": "In Holby City’s ‘I Am Not What I Am’, who contacts social services about Kelly and her baby Leanne?",
+        "answers": [
+            "Lola Griffin",
+            "Donna Jackson",
+            "Kyla Tyson",
+            "Connie Beauchamp"
+        ],
+        "correctAnswer": "Kyla Tyson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Safeguarding",
+            "Episode: I Am Not What I Am",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232270/holby-city-8x38-i-am-not-what-i-am",
+            "Source: https://www.holby.tv/s8-e38/"
+        ]
+    },
+    {
+        "id": "tv_70052",
+        "question": "In Holby City’s ‘I Am Not What I Am’, what condition do staff find in pharmacist Richard Woolley?",
+        "answers": [
+            "An ulcer",
+            "A broken wrist",
+            "Pneumonia",
+            "Appendicitis"
+        ],
+        "correctAnswer": "An ulcer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: I Am Not What I Am",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232270/holby-city-8x38-i-am-not-what-i-am",
+            "Source: https://www.holby.tv/s8-e38/"
+        ]
+    },
+    {
+        "id": "tv_70053",
+        "question": "In Holby City’s ‘I Am Not What I Am’, why does Sarah interfere with her twin’s drain?",
+        "answers": [
+            "She is jealous that her sister has been offered a donor heart",
+            "She is trying to obey a nurse’s instructions",
+            "She wants to check her own transplant wound",
+            "She thinks the drain is connected to the wrong patient"
+        ],
+        "correctAnswer": "She is jealous that her sister has been offered a donor heart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient outcomes",
+            "Episode: I Am Not What I Am",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232270/holby-city-8x38-i-am-not-what-i-am",
+            "Source: https://www.holby.tv/s8-e38/"
+        ]
+    },
+    {
+        "id": "tv_70054",
+        "question": "In Holby City’s ‘Looking After Number One’, what does Bill Sheldon have fitted after collapsing with angina?",
+        "answers": [
+            "A temporary pacemaker",
+            "An artificial heart valve",
+            "A feeding tube",
+            "A catheter for dialysis"
+        ],
+        "correctAnswer": "A temporary pacemaker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Looking After Number One",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232271/holby-city-8x39-looking-after-number-one",
+            "Source: https://www.holby.tv/s8-e39/"
+        ]
+    },
+    {
+        "id": "tv_70055",
+        "question": "In Holby City’s ‘Looking After Number One’, what brings Pheona Allen to Holby?",
+        "answers": [
+            "Food poisoning",
+            "A bowel obstruction",
+            "A ruptured spleen",
+            "A fractured pelvis"
+        ],
+        "correctAnswer": "A bowel obstruction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Looking After Number One",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232271/holby-city-8x39-looking-after-number-one",
+            "Source: https://www.holby.tv/s8-e39/"
+        ]
+    },
+    {
+        "id": "tv_70056",
+        "question": "In Holby City’s ‘Looking After Number One’, who is revealed to have given Pheona laxatives?",
+        "answers": [
+            "Her stepmother",
+            "Her brother",
+            "Her father",
+            "Her aunt"
+        ],
+        "correctAnswer": "Her brother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Family",
+            "Episode: Looking After Number One",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232271/holby-city-8x39-looking-after-number-one",
+            "Source: https://www.holby.tv/s8-e39/"
+        ]
+    },
+    {
+        "id": "tv_70057",
+        "question": "In Holby City’s ‘Looking After Number One’, which operation has Mabel Phillips delayed because of her son’s psychiatric problems?",
+        "answers": [
+            "A hysterectomy",
+            "A kidney transplant",
+            "A hip replacement",
+            "A bypass"
+        ],
+        "correctAnswer": "A bypass",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Looking After Number One",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232271/holby-city-8x39-looking-after-number-one",
+            "Source: https://www.holby.tv/s8-e39/"
+        ]
+    },
+    {
+        "id": "tv_70058",
+        "question": "In Holby City’s ‘Looking After Number One’, who plays Mabel’s son Martin Phillips?",
+        "answers": [
+            "Ryan Sampson",
+            "Nabil Elouahabi",
+            "Charles Dale",
+            "Bertie Carvel"
+        ],
+        "correctAnswer": "Bertie Carvel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Looking After Number One",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232271/holby-city-8x39-looking-after-number-one",
+            "Source: https://www.holby.tv/s8-e39/"
+        ]
+    },
+    {
+        "id": "tv_70059",
+        "question": "In Holby City’s ‘Looking After Number One’, who plays air-conditioning contractor Seb Carter?",
+        "answers": [
+            "Bertie Carvel",
+            "Nabil Elouahabi",
+            "Charles Dale",
+            "Eamonn Hunt"
+        ],
+        "correctAnswer": "Nabil Elouahabi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Looking After Number One",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232271/holby-city-8x39-looking-after-number-one",
+            "Source: https://www.holby.tv/s8-e39/"
+        ]
     }
 ];
