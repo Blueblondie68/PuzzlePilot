@@ -2898,5 +2898,1227 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2004"
         ]
+    },
+    {
+        "id": "tv_68030",
+        "question": "Who finds the car park CCTV footage of Luke and Lara in Casualty’s ‘Ahead of the Game’?",
+        "answers": [
+            "Claire Guildford",
+            "Roxy Bird",
+            "Tess Bateman",
+            "Bex Reynolds"
+        ],
+        "correctAnswer": "Bex Reynolds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Ahead of the Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68031",
+        "question": "Who directed the January 2004 Casualty episode ‘Ahead of the Game’?",
+        "answers": [
+            "Keith Washington",
+            "Jane Powell",
+            "Gwennan Sage",
+            "Tania Diez"
+        ],
+        "correctAnswer": "Tania Diez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: Ahead of the Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68032",
+        "question": "Who played Gemma Terry in Casualty’s ‘Where There’s Life’ in January 2004?",
+        "answers": [
+            "Holly Earl",
+            "Georgia Henshaw",
+            "Chelsie Padley",
+            "Dani Harmer"
+        ],
+        "correctAnswer": "Georgia Henshaw",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Guest cast",
+            "Source: https://en.wikipedia.org/wiki/Georgia_Henshaw",
+            "Episode: Where There's Life",
+            "Source: https://www.holby.tv/baz-wilder/"
+        ]
+    },
+    {
+        "id": "tv_68033",
+        "question": "Who wrote the Casualty episode ‘No Weddings and a Funeral’?",
+        "answers": [
+            "Jim O’Hanlon",
+            "Chris Ould",
+            "Richard Vincent",
+            "Jason Sutton"
+        ],
+        "correctAnswer": "Richard Vincent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: No Weddings and a Funeral",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68034",
+        "question": "What does Comfort turn to after a child dies in the first part of Casualty’s ‘Emotional Rescue’?",
+        "answers": [
+            "Running",
+            "Shopping",
+            "Gambling",
+            "Alcohol"
+        ],
+        "correctAnswer": "Alcohol",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Emotional Rescue – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68035",
+        "question": "Who directed the second part of the 2004 Casualty story ‘Emotional Rescue’?",
+        "answers": [
+            "Jane Powell",
+            "Ian White",
+            "Michael Buffong",
+            "Gwennan Sage"
+        ],
+        "correctAnswer": "Gwennan Sage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: Emotional Rescue – Part Two",
+            "Source: https://www.holby.tv/s18-e22/"
+        ]
+    },
+    {
+        "id": "tv_68036",
+        "question": "Who wrote the February 2004 Casualty episode ‘Passions and Convictions’?",
+        "answers": [
+            "David Lane",
+            "Danny McCahon",
+            "Jim O’Hanlon",
+            "Paul Marx"
+        ],
+        "correctAnswer": "Jim O’Hanlon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: Passions and Convictions",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68037",
+        "question": "What animal is named after Lara as a Valentine’s Day present in Casualty’s ‘Fallen Hero’?",
+        "answers": [
+            "A penguin",
+            "A koala",
+            "A meerkat",
+            "A red panda"
+        ],
+        "correctAnswer": "A koala",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Fallen Hero",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68038",
+        "question": "What does Simon use when he returns to work in Casualty’s ‘Taking Care’?",
+        "answers": [
+            "A wheelchair",
+            "A hearing aid",
+            "A neck brace",
+            "A walking frame"
+        ],
+        "correctAnswer": "A wheelchair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Taking Care",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68039",
+        "question": "Who thinks Jim should be told about Nikki’s planned termination in Casualty’s ‘What Parents Do’?",
+        "answers": [
+            "Comfort Jones",
+            "Roxy Bird",
+            "Tess Bateman",
+            "Lara Stone"
+        ],
+        "correctAnswer": "Roxy Bird",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: What Parents Do",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68040",
+        "question": "Where does Jim find Nikki when he asks her to reconsider her decision in Casualty’s ‘Love and Loathing’?",
+        "answers": [
+            "A pharmacy",
+            "A railway station",
+            "An abortion clinic",
+            "A GP surgery"
+        ],
+        "correctAnswer": "An abortion clinic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff relationships",
+            "Source: https://www.imdb.com/title/tt0537376/",
+            "Episode: Love and Loathing",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68041",
+        "question": "Who wrote the March 2004 Casualty episode ‘Finding Faith’?",
+        "answers": [
+            "Julie Gearey",
+            "Catherine Tregenna",
+            "Emma Frost",
+            "Jo O’Keefe"
+        ],
+        "correctAnswer": "Catherine Tregenna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: Finding Faith",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68042",
+        "question": "Whose window does Tally break with a brick in Casualty’s ‘Parenthood’?",
+        "answers": [
+            "Harry’s",
+            "Abs’s",
+            "Lara’s",
+            "Simon’s"
+        ],
+        "correctAnswer": "Simon’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Parenthood",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68043",
+        "question": "Who directed the April 2004 Casualty episode ‘Another Perfect Day’?",
+        "answers": [
+            "S.J. Clarkson",
+            "Shani Grewal",
+            "Dominic Lees",
+            "Declan O’Dwyer"
+        ],
+        "correctAnswer": "Declan O’Dwyer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: Another Perfect Day",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68044",
+        "question": "What does Greg Millar demand from the ambulance crew in Casualty’s ‘I Love You, I Hate You’?",
+        "answers": [
+            "Money",
+            "Drugs",
+            "A lift out of Holby",
+            "A set of keys"
+        ],
+        "correctAnswer": "Drugs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Medical emergency",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: I Love You, I Hate You",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68045",
+        "question": "Who suspends Luke after the investigation into Greg’s death in Casualty’s ‘Forget Me Not’?",
+        "answers": [
+            "Josh Griffiths",
+            "Harry Harper",
+            "Charlie Fairhead",
+            "Jim Brodie"
+        ],
+        "correctAnswer": "Josh Griffiths",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Forget Me Not",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68046",
+        "question": "Who takes baby William away after Roxy says goodbye in Casualty’s ‘Forget Me Not’?",
+        "answers": [
+            "Nikki and Jim",
+            "The couple she acted as surrogate for",
+            "Roxy’s parents",
+            "A neonatal transport team"
+        ],
+        "correctAnswer": "The couple she acted as surrogate for",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Forget Me Not",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68047",
+        "question": "To whom does Abs reveal more than he intended during the prison riot episode ‘Lock Down’ in Casualty?",
+        "answers": [
+            "A solicitor",
+            "A union representative",
+            "A prison governor",
+            "A reporter"
+        ],
+        "correctAnswer": "A reporter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Lock Down",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68048",
+        "question": "In Casualty’s ‘Much Wants More’, what does the father of the boy who dies do to Abs?",
+        "answers": [
+            "Asks him to speak at the funeral",
+            "Offers him a job",
+            "Mistakes him for a police officer",
+            "Attacks him"
+        ],
+        "correctAnswer": "Attacks him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Much Wants More",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68049",
+        "question": "Whom does Lara take to Simon’s home for help when his drug use worsens in Casualty’s ‘Breaking Point’?",
+        "answers": [
+            "Harry Harper",
+            "Abs Denham",
+            "Josh Griffiths",
+            "Jim Brodie"
+        ],
+        "correctAnswer": "Abs Denham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Breaking Point",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68050",
+        "question": "What keepsake that Fin lost at the train crash site turns up in Casualty’s ‘Don’t Go There’?",
+        "answers": [
+            "An engagement ring",
+            "A wristwatch",
+            "A pendant",
+            "A family photograph"
+        ],
+        "correctAnswer": "An engagement ring",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Don't Go There",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68051",
+        "question": "What vehicle do the robbers take Lara and Nikki away in during the first part of Casualty’s ‘World Gone Wrong’?",
+        "answers": [
+            "A delivery van",
+            "A police car",
+            "An ambulance",
+            "A taxi"
+        ],
+        "correctAnswer": "An ambulance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Rescue",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: World Gone Wrong – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68052",
+        "question": "Who is brought to safety after the robbers are arrested following the chase in the second part of Casualty’s ‘World Gone Wrong’?",
+        "answers": [
+            "Roxy Bird",
+            "Tess Bateman",
+            "Lara Stone",
+            "Claire Guildford"
+        ],
+        "correctAnswer": "Lara Stone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Rescue",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: World Gone Wrong – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68053",
+        "question": "Who begins to blame herself for Nikki’s injuries in Casualty’s ‘The Good Father’?",
+        "answers": [
+            "Tess Bateman",
+            "Lara Stone",
+            "Comfort Jones",
+            "Bex Reynolds"
+        ],
+        "correctAnswer": "Lara Stone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: The Good Father",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68054",
+        "question": "Who directed Fin and Comfort’s wedding episode, ‘Dreams and Disappointments’, in Casualty?",
+        "answers": [
+            "Ian White",
+            "Christopher King",
+            "Chris Lovett",
+            "Marc Jobst"
+        ],
+        "correctAnswer": "Marc Jobst",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: Dreams and Disappointments",
+            "Source: https://www.holby.tv/20-facts-about-casualty/"
+        ]
+    },
+    {
+        "id": "tv_68055",
+        "question": "Whose resignation does Lara try to stop Harry from accepting in Casualty’s ‘And the Bride Wore Red’?",
+        "answers": [
+            "Josh Griffiths’s",
+            "Simon Kaminski’s",
+            "Finlay Newton’s",
+            "Jim Brodie’s"
+        ],
+        "correctAnswer": "Simon Kaminski’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: And the Bride Wore Red",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68056",
+        "question": "Whose orders does Nina disobey during the rescue in Casualty’s ‘A Dangerous Initiative’?",
+        "answers": [
+            "Josh Griffiths’s",
+            "Comfort Jones’s",
+            "Luke Warren’s",
+            "Finlay Newton’s"
+        ],
+        "correctAnswer": "Finlay Newton’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: A Dangerous Initiative",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68057",
+        "question": "Who played Ralph Michaels in Casualty’s ‘Inside Out’ in August 2004?",
+        "answers": [
+            "Peter Vaughan",
+            "Frank Windsor",
+            "Glyn Houston",
+            "Geoffrey Bayldon"
+        ],
+        "correctAnswer": "Geoffrey Bayldon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Guest cast",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/18/episode/43",
+            "Episode: Inside Out",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68058",
+        "question": "Which future EastEnders actor played Christy Skinner in Casualty’s ‘Inside Out’ in 2004?",
+        "answers": [
+            "Charlie Jones",
+            "Shaheen Jafargholi",
+            "James Forde",
+            "Jamie Borthwick"
+        ],
+        "correctAnswer": "Shaheen Jafargholi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Guest cast",
+            "Source: https://watch.plex.tv/en-GB/show/casualty/season/18/episode/43",
+            "Episode: Inside Out",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68059",
+        "question": "Who wrote the August 2004 Casualty episode ‘Who Cares?’?",
+        "answers": [
+            "Gregory Evans",
+            "Paul Ebbs",
+            "Jo O’Keefe",
+            "David Lloyd"
+        ],
+        "correctAnswer": "David Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: Who Cares?",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68060",
+        "question": "Whom does Luke kiss in Casualty’s ‘Love, Honour & Betray’, while Bex is trying to get back together with him?",
+        "answers": [
+            "Selena Donovan",
+            "Claire Guildford",
+            "Lara Stone",
+            "Nina Farr"
+        ],
+        "correctAnswer": "Claire Guildford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Love, Honour & Betray",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68061",
+        "question": "What does Simon reach for under the pilot’s seat just before the plane crashes in Casualty’s ‘Ring of Truth’?",
+        "answers": [
+            "His mobile phone",
+            "A packet of pills",
+            "The wedding rings",
+            "A flight map"
+        ],
+        "correctAnswer": "A packet of pills",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Accident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-18",
+            "Episode: Ring of Truth",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68062",
+        "question": "Which relative were Adam and Kayleigh visiting before they disappeared in the first part of Casualty’s ‘The Ties That Bind Us’?",
+        "answers": [
+            "Their mother",
+            "Their great-grandfather",
+            "Their grandmother",
+            "Their uncle"
+        ],
+        "correctAnswer": "Their great-grandfather",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Family storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: The Ties That Bind Us – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68063",
+        "question": "Which member of the ambulance crew is injured trying to reach Adam in the second part of Casualty’s ‘The Ties That Bind Us’?",
+        "answers": [
+            "Finlay Newton",
+            "Luke Warren",
+            "Nina Farr",
+            "Josh Griffiths"
+        ],
+        "correctAnswer": "Nina Farr",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Rescue",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: The Ties That Bind Us – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68064",
+        "question": "Which member of Fin’s family is among the girls he goes into the burning building to rescue in Casualty’s ‘Out With a Bang’?",
+        "answers": [
+            "His niece",
+            "His sister",
+            "His cousin",
+            "His daughter"
+        ],
+        "correctAnswer": "His daughter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Rescue",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Out With a Bang",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68065",
+        "question": "Where does Karl confront Fin over the rescue in Casualty’s ‘Love Labours... Lost’?",
+        "answers": [
+            "At a press conference",
+            "At a staff training session",
+            "At a council meeting",
+            "At a coroner’s hearing"
+        ],
+        "correctAnswer": "At a press conference",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Love's Labours... Lost",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68066",
+        "question": "Who does Comfort confide in about her pregnancy in Casualty’s ‘Facing Up’?",
+        "answers": [
+            "Claire Guildford",
+            "Selena Donovan",
+            "Bex Reynolds",
+            "Tess Bateman"
+        ],
+        "correctAnswer": "Tess Bateman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Family storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Facing Up",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68067",
+        "question": "Which colleague discovers Sam is Tess’s son after he arrives late for work in Casualty’s ‘A Life Lost’?",
+        "answers": [
+            "Bex Reynolds",
+            "Harry Harper",
+            "Charlie Fairhead",
+            "Selena Donovan"
+        ],
+        "correctAnswer": "Bex Reynolds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: A Life Lost",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68068",
+        "question": "Who breaks up the fight between Luke and Kate’s boyfriend in Casualty’s ‘When the Devil Drives’?",
+        "answers": [
+            "Josh Griffiths",
+            "Harry Harper",
+            "Abs Denham",
+            "Finlay Newton"
+        ],
+        "correctAnswer": "Josh Griffiths",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: When the Devil Drives",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68069",
+        "question": "Who is called to pronounce a death when the police find a body while searching for Fin in Casualty’s ‘Three’s a Crowd’?",
+        "answers": [
+            "Comfort Jones",
+            "Selena Donovan",
+            "Tess Bateman",
+            "Ellen Zitek"
+        ],
+        "correctAnswer": "Selena Donovan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Three's a Crowd",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68070",
+        "question": "What reason does Ellen give Abs for proposing to him in Casualty’s ‘Little White Lies’?",
+        "answers": [
+            "She has lost her job",
+            "Her visa is about to expire",
+            "She wants to share his flat",
+            "She wants to move back to Ukraine"
+        ],
+        "correctAnswer": "Her visa is about to expire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff relationships",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Little White Lies",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68071",
+        "question": "What does Tess show Comfort that leads her to confront Ruth in Casualty’s ‘Dangerous Games’?",
+        "answers": [
+            "A photo from the funeral",
+            "A text message from Fin",
+            "A newspaper article",
+            "A hospital visitor’s pass"
+        ],
+        "correctAnswer": "A newspaper article",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Family storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Dangerous Games",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68072",
+        "question": "What does Comfort learn about her unborn baby in Casualty’s ‘Horses for Courses’ after collapsing at Fin’s funeral?",
+        "answers": [
+            "She needs to deliver immediately",
+            "The baby is still alive",
+            "She is further along than she thought",
+            "She is expecting twins"
+        ],
+        "correctAnswer": "The baby is still alive",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Patient outcome",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Horses for Courses",
+            "Source: https://www.holby.tv/s19-e11/"
+        ]
+    },
+    {
+        "id": "tv_68073",
+        "question": "What medical emergency leads Harry to question Abs and Ellen in Casualty’s ‘Past Imperfect’?",
+        "answers": [
+            "A stroke",
+            "A pulmonary embolism",
+            "A seizure",
+            "A cardiac arrest"
+        ],
+        "correctAnswer": "A cardiac arrest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Patient cases",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Past Imperfect",
+            "Source: https://www.holby.tv/s19-e12/"
+        ]
+    },
+    {
+        "id": "tv_68074",
+        "question": "Where does Comfort confront Karl over Fin’s murder in Casualty’s ‘Responsibility’?",
+        "answers": [
+            "In a police interview room",
+            "At the ambulance station",
+            "On a rooftop",
+            "Beside Fin’s grave"
+        ],
+        "correctAnswer": "On a rooftop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Responsibility",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68075",
+        "question": "Whom does Abs tell the real reason for his planned marriage to Ellen in Casualty’s ‘Love Bites’?",
+        "answers": [
+            "Bex Reynolds",
+            "Tess Bateman",
+            "Claire Guildford",
+            "Selena Donovan"
+        ],
+        "correctAnswer": "Claire Guildford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff relationships",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Love Bites",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68076",
+        "question": "Who finds Sam tending a patient in Casualty’s ‘Who Knows Best’?",
+        "answers": [
+            "Harry Harper",
+            "Jim Brodie",
+            "Abs Denham",
+            "Josh Griffiths"
+        ],
+        "correctAnswer": "Abs Denham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Staff storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Who Knows Best",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68077",
+        "question": "Which doctor is struck off in Casualty’s ‘Forsaking All Others’, the episode in which Abs marries Ellen?",
+        "answers": [
+            "Guppy Sandhu",
+            "Harry Harper",
+            "Jim Brodie",
+            "Selena Donovan"
+        ],
+        "correctAnswer": "Jim Brodie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Career storyline",
+            "Source: https://thetvdb.com/series/casualty/allseasons/official",
+            "Episode: Forsaking All Others",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68078",
+        "question": "Who is taken hostage by a man seeking drugs in the first part of the 2004 Casualty@Holby City Christmas special?",
+        "answers": [
+            "Lara Stone",
+            "Bex Reynolds",
+            "Claire Guildford",
+            "Tess Bateman"
+        ],
+        "correctAnswer": "Bex Reynolds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Crossover",
+            "Source: https://www.thetvdb.com/series/casualty/episodes/58671",
+            "Episode: Casualty@Holby City – Part One",
+            "Source: https://www.holby.tv/s19-e17/"
+        ]
+    },
+    {
+        "id": "tv_68079",
+        "question": "Who directed the second part of the 2004 Casualty@Holby City Christmas special?",
+        "answers": [
+            "Shani Grewal",
+            "Ian White",
+            "Michael Offer",
+            "Dominic Lees"
+        ],
+        "correctAnswer": "Michael Offer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: Casualty@Holby City – Part Two",
+            "Source: https://www.holby.tv/s7-e11-hc/"
+        ]
+    },
+    {
+        "id": "tv_68080",
+        "question": "Which Casualty actor’s casting was followed in the 2004 documentary ‘Making It at Holby’, alongside Jaye Jacobs and Kelly Adams?",
+        "answers": [
+            "Simon Kassianides",
+            "Luke Bailey",
+            "Elyes Gabel",
+            "Louis Emerick"
+        ],
+        "correctAnswer": "Simon Kassianides",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2004",
+            "Casualty (2004)",
+            "Guest cast",
+            "Source: https://en.wikipedia.org/wiki/List_of_Holby_City_episodes_(series_13%E2%80%9323)"
+        ]
     }
 ];
