@@ -11534,7 +11534,8 @@ const questions = [
       "Pop/Rock",
       "Album tracks",
       "Source: https://eustore.rhino.com/products/christmas-with-cliff-1cd",
-      "Source: https://en.wikipedia.org/wiki/Christmas_with_Cliff"
+      "Source: https://en.wikipedia.org/wiki/Christmas_with_Cliff",
+      "Source: https://store.warnermusic.com.au/ms/products/christmas-with-cliff-limited-red-vinyl"
     ],
     "dailyEligible": true
   },
@@ -11565,7 +11566,7 @@ const questions = [
     "id": "music_24487",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Complete the title of the final track on Christmas with Cliff: Six Days After _____.",
+    "question": "Complete the title of the final track on the standard CD of Christmas with Cliff: Six Days After _____.",
     "answers": [
       "New Year",
       "Winter",
@@ -11675,7 +11676,8 @@ const questions = [
       "Pop/Rock",
       "Books",
       "Source: https://www.cliffrichard.org/career/",
-      "Source: https://www.cliffrichard.org/cliff-richard-a-head-full-of-music/"
+      "Source: https://www.cliffrichard.org/cliff-richard-a-head-full-of-music/",
+      "Source: https://iangittins.com/ghost-writer/"
     ],
     "dailyEligible": true
   },
@@ -11752,7 +11754,7 @@ const questions = [
     "id": "music_24495",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which producer arranged the orchestral recordings for Cliff with Strings – My Kinda Life?",
+    "question": "Which producer created the new orchestral arrangements on Cliff with Strings – My Kinda Life?",
     "answers": [
       "Sam Hollander",
       "Bruce Welch",
@@ -11813,7 +11815,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Cliff_with_Strings_%E2%80%93_My_Kinda_Life"
+      "Source: https://en.wikipedia.org/wiki/Cliff_with_Strings_%E2%80%93_My_Kinda_Life",
+      "Source: https://eustore.rhino.com/products/cliff-with-strings-my-kinda-life-1cd"
     ],
     "dailyEligible": true
   },
@@ -11821,7 +11824,7 @@ const questions = [
     "id": "music_24498",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What UK chart peak did Cliff with Strings – My Kinda Life achieve in 2023?",
+    "question": "What was the UK Official Albums Chart peak of Cliff with Strings – My Kinda Life in 2023?",
     "answers": [
       "Number 10",
       "Number 5",
@@ -11837,7 +11840,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://en.wikipedia.org/wiki/Cliff_with_Strings_%E2%80%93_My_Kinda_Life",
-      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-cliff-with-strings-my-kinda-life/"
     ],
     "dailyEligible": true
   },
@@ -11960,7 +11964,7 @@ const questions = [
     "id": "music_24504",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which record company released Only Number Ones in November 2026?",
+    "question": "Which record company did Cliff Richard approach with his idea for the album Only Number Ones?",
     "answers": [
       "Sony Music",
       "Universal Music",
@@ -11975,7 +11979,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Record labels",
-      "Source: https://www.cliffrichard.org/now-and-then-latest-news/"
+      "Source: https://www.cliffrichard.org/now-and-then-latest-news/",
+      "Source: https://cliffrichard.org/latest-album/"
     ],
     "dailyEligible": true
   },
@@ -11998,7 +12003,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
-      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/",
+      "Source: https://cliffrichard.org/latest-album/"
     ],
     "dailyEligible": true
   },
@@ -12021,7 +12027,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/",
+      "Source: https://cliffrichard.org/latest-album/"
     ],
     "dailyEligible": true
   },
@@ -12044,7 +12051,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/",
+      "Source: https://cliffrichard.org/latest-album/"
     ],
     "dailyEligible": true
   },
@@ -12067,7 +12075,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/",
+      "Source: https://cliffrichard.org/latest-album/"
     ],
     "dailyEligible": true
   },
@@ -12075,7 +12084,7 @@ const questions = [
     "id": "music_24509",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "How many of Cliff's own UK number-one singles were included on the deluxe edition of Only Number Ones?",
+    "question": "How many tracks of Cliff Richard's own UK number-one hits are listed on the second CD of Only Number Ones before the three bonus tracks?",
     "answers": [
       "14",
       "12",
@@ -12090,7 +12099,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Deluxe editions",
-      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/",
+      "Source: https://cliffrichard.org/latest-album/"
     ],
     "dailyEligible": true
   },
@@ -12113,7 +12123,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/"
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/",
+      "Source: https://www.officialcharts.com/charts/albums-chart/20261204/7502/"
     ],
     "dailyEligible": true
   },
@@ -12136,7 +12147,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/"
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/",
+      "Source: https://www.officialcharts.com/charts/albums-chart/20261204/7502/"
     ],
     "dailyEligible": true
   },
@@ -12159,7 +12171,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/"
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/",
+      "Source: https://www.officialcharts.com/charts/albums-chart/20261204/7502/"
     ],
     "dailyEligible": true
   },
