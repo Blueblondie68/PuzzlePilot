@@ -77,7 +77,7 @@ const questions = [
     "id": "music_24552",
     "category": "Music",
     "topic": "Alex Warren",
-    "question": "Which record company signed Alex Warren in August 2022?",
+    "question": "Which record company announced Alex Warren's signing in August 2022?",
     "answers": [
       "Island Records",
       "Columbia Records",
@@ -92,7 +92,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Career",
-      "Source: https://www.allmusic.com/artist/alex-warren-mn0001014965"
+      "Source: https://www.allmusic.com/artist/alex-warren-mn0001014965",
+      "Source: https://shorefire.com/releases/entry/alex-warren-announces-signing-and-debut-single-with-atlantic-records"
     ],
     "dailyEligible": true
   },
@@ -140,7 +141,8 @@ const questions = [
       "Pop/Rock",
       "Biography",
       "Source: https://www.allmusic.com/artist/alex-warren-mn0001014965",
-      "Source: https://www.hitsdailydouble.com/news/feature/alex-warren-ordinary-interview-2025-04-01"
+      "Source: https://www.hitsdailydouble.com/news/feature/alex-warren-ordinary-interview-2025-04-01",
+      "Source: https://people.com/alex-warren-recalls-hierarchy-of-hype-house-tiktok-group-11923712"
     ],
     "dailyEligible": true
   },
@@ -428,7 +430,7 @@ const questions = [
     "id": "music_24567",
     "category": "Music",
     "topic": "Alex Warren",
-    "question": "How many tracks were included on the expanded July 2025 edition of You'll Be Alright, Kid?",
+    "question": "How many tracks were included on the original full-length July 2025 album You'll Be Alright, Kid?",
     "answers": [
       "10",
       "15",
@@ -443,7 +445,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Albums",
-      "Source: https://www.officialcharts.com/chart-news/alex-warren-youll-be-alright-kid-number-1-album/"
+      "Source: https://www.officialcharts.com/chart-news/alex-warren-youll-be-alright-kid-number-1-album/",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
   },
@@ -514,7 +517,8 @@ const questions = [
       "Pop/Rock",
       "Awards",
       "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491",
-      "Source: https://www.mtv.com/info-page/prnkr6/winners-for-2025-mtv-video-music-awards"
+      "Source: https://www.mtv.com/info-page/prnkr6/winners-for-2025-mtv-video-music-awards",
+      "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-arena-tour-little-orphan-alex-live"
     ],
     "dailyEligible": true
   },
@@ -562,7 +566,8 @@ const questions = [
       "Pop/Rock",
       "Albums",
       "Source: https://shop.alexwarrenofficial.com/products/wildchild-cd",
-      "Source: https://music.apple.com/us/album/wildchild/6773456078"
+      "Source: https://music.apple.com/us/album/wildchild/6773456078",
+      "Source: https://www.warnermusic.ie/news/2026/lex-warren-announces-sophomore-studio-album-wildchild-out-august-28th"
     ],
     "dailyEligible": true
   },
@@ -679,7 +684,8 @@ const questions = [
       "Pop/Rock",
       "Singles",
       "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography",
-      "Source: https://www.youtube.com/watch?v=9wXV2fvXD6A"
+      "Source: https://www.youtube.com/watch?v=9wXV2fvXD6A",
+      "Source: https://shorefire.com/releases/entry/alex-warren-label-debut-single-headlights"
     ],
     "dailyEligible": true
   },
@@ -702,7 +708,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography"
+      "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography",
+      "Source: https://music.apple.com/us/album/screaming-underwater-single/1759617483"
     ],
     "dailyEligible": true
   },
@@ -725,7 +732,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography"
+      "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography",
+      "Source: https://music.apple.com/us/album/remember-me-happy-single/1759611663"
     ],
     "dailyEligible": true
   },
@@ -819,7 +827,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://musicbrainz.org/release/ca890800-a436-4965-968a-32fcc345d533",
-      "Source: https://dutchcharts.nl/artist/Alex_Warren"
+      "Source: https://dutchcharts.nl/artist/Alex_Warren",
+      "Source: https://music.apple.com/us/album/carry-you-home-feat-ella-henderson-single/1760836464"
     ],
     "dailyEligible": true
   },
@@ -843,7 +852,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://www.youtube.com/watch?v=4zcvNOJTC9s",
-      "Source: https://dutchcharts.nl/artist/Alex_Warren"
+      "Source: https://dutchcharts.nl/artist/Alex_Warren",
+      "Source: https://www.youtube.com/watch?v=QC_mOB2uBj4"
     ],
     "dailyEligible": true
   },
@@ -851,7 +861,7 @@ const questions = [
     "id": "music_24585",
     "category": "Music",
     "topic": "Alex Warren",
-    "question": "How many tracks were on the original 2024 release You'll Be Alright, Kid (Chapter 1)?",
+    "question": "How many tracks were on the original September 2024 edition of You'll Be Alright, Kid (Chapter 1), before Ordinary was added?",
     "answers": [
       "6",
       "8",
@@ -867,7 +877,8 @@ const questions = [
       "Pop/Rock",
       "Albums",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-chapter-1-alex-warren/sbe8jfsjrlkpb",
-      "Source: https://musicbrainz.org/release/69efc1d5-34e9-43c1-8aee-7d176a9798a5"
+      "Source: https://musicbrainz.org/release/69efc1d5-34e9-43c1-8aee-7d176a9798a5",
+      "Source: https://music.apple.com/us/album/youll-be-alright-kid-chapter-1/1768757362"
     ],
     "dailyEligible": true
   },
@@ -1399,7 +1410,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-record-breaker-longest-running-number-1-us-male-artist/",
-      "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-song-of-summer-2025/"
+      "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-song-of-summer-2025/",
+      "Source: https://www.officialcharts.com/chart-news/the-official-biggest-songs-of-2025/"
     ],
     "dailyEligible": true
   },
@@ -1453,7 +1465,7 @@ const questions = [
     "id": "music_24611",
     "category": "Music",
     "topic": "Alex Warren",
-    "question": "Which former Chic guitarist played electric guitar and contributed additional production to Emerald Eyes?",
+    "question": "Which guitarist played electric guitar and contributed additional production to Emerald Eyes on WILDCHILD?",
     "answers": [
       "John Mayer",
       "Mark Knopfler",
@@ -1859,7 +1871,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.reuters.com/business/media-telecom/olivia-dean-takes-home-best-new-artist-grammy-2026-02-02/"
+      "Source: https://www.reuters.com/business/media-telecom/olivia-dean-takes-home-best-new-artist-grammy-2026-02-02/",
+      "Source: https://www.grammy.com/news/2026-grammys-nominations-full-winners-nominees-list/"
     ],
     "dailyEligible": true
   },
@@ -1906,7 +1919,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Music videos",
-      "Source: https://www.youtube.com/watch?v=RGq8HhCxYrM"
+      "Source: https://www.youtube.com/watch?v=RGq8HhCxYrM",
+      "Source: https://www.warnermusic.ie/news/2026/lex-warren-announces-sophomore-studio-album-wildchild-out-august-28th"
     ],
     "dailyEligible": true
   },
@@ -1929,7 +1943,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Music videos",
-      "Source: https://www.youtube.com/watch?v=tVXXD7KXAec"
+      "Source: https://www.youtube.com/watch?v=tVXXD7KXAec",
+      "Source: https://sony-cinematography.com/sony-fx5-takes-a-vintage-anamorphic-look-into-the-night-for-alex-warren-s-rescuer/"
     ],
     "dailyEligible": true
   },
@@ -2114,7 +2129,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
-      "Source: https://content.iheartmedia.com/taxonomy/term/5666"
+      "Source: https://content.iheartmedia.com/taxonomy/term/5666",
+      "Source: https://news.iheart.com/content/2026-03-25-2026-iheartradio-music-awards-see-the-complete-list-of-winners-revealed/"
     ],
     "dailyEligible": true
   },
@@ -2137,7 +2153,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
-      "Source: https://content.iheartmedia.com/taxonomy/term/5666"
+      "Source: https://content.iheartmedia.com/taxonomy/term/5666",
+      "Source: https://news.iheart.com/featured/iheartradio-music-awards/content/2026-03-26-alex-warren-shares-inspirational-message-after-breakthrough-artist-win/"
     ],
     "dailyEligible": true
   },
@@ -2160,7 +2177,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Television",
-      "Source: https://www.paramountpressexpress.com/nickelodeon/shows/cbs-presents-nickelodeon-kids-choice-awards-kcas/releases/?view=113581-cbs-presents-nickelodeon-kids-choice-awards-2026-kcas-highlights-and-winners"
+      "Source: https://www.paramountpressexpress.com/nickelodeon/shows/cbs-presents-nickelodeon-kids-choice-awards-kcas/releases/?view=113581-cbs-presents-nickelodeon-kids-choice-awards-2026-kcas-highlights-and-winners",
+      "Source: https://people.com/kids-choice-awards-2026-complete-winners-list-12251293"
     ],
     "dailyEligible": true
   },
