@@ -713,6 +713,627 @@ const questions = [
       "Source: https://www.brits.co.uk/news/2026/the-brit-awards-2026-winners/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24682",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "How many tracks are on the original 2024 album This Wasn't Meant for You Anyway?",
+    "answers": [
+      "9",
+      "12",
+      "11",
+      "14"
+    ],
+    "correctAnswer": "11",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24683",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which track opens This Wasn't Meant for You Anyway?",
+    "answers": [
+      "Wish You Were Dead",
+      "Good Books",
+      "Messy",
+      "Walk On By"
+    ],
+    "correctAnswer": "Good Books",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24684",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "What is the title of the final track on This Wasn't Meant for You Anyway?",
+    "answers": [
+      "Outro",
+      "Crush",
+      "Intrusive Thoughts",
+      "You Noticed"
+    ],
+    "correctAnswer": "Outro",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24685",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Complete the title of a song on This Wasn't Meant for You Anyway: Walk On _____.",
+    "answers": [
+      "Home",
+      "Away",
+      "Through",
+      "By"
+    ],
+    "correctAnswer": "By",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24686",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which producer played synthesiser and sampler on Good Books?",
+    "answers": [
+      "Paul Epworth",
+      "Cass Lowe",
+      "Buddy Ross",
+      "Matt Zara"
+    ],
+    "correctAnswer": "Buddy Ross",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24687",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which producer also played piano and guitar on Wish You Were Dead?",
+    "answers": [
+      "Buddy Ross",
+      "Matt Zara",
+      "Carter Lang",
+      "Monsune"
+    ],
+    "correctAnswer": "Matt Zara",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24688",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which producer contributed keyboard and programming to Messy?",
+    "answers": [
+      "Monsune",
+      "Cass Lowe",
+      "Paul Epworth",
+      "Matt Zara"
+    ],
+    "correctAnswer": "Monsune",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24689",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which producer played guitar and contributed programming to Intrusive Thoughts?",
+    "answers": [
+      "Matt Zara",
+      "Carter Lang",
+      "Buddy Ross",
+      "Cass Lowe"
+    ],
+    "correctAnswer": "Cass Lowe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24690",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who mixed Intrusive Thoughts, rather than the majority of the other songs on This Wasn't Meant for You Anyway?",
+    "answers": [
+      "Nathan Phillips",
+      "Dale Becker",
+      "David Wrench",
+      "Tyler Karmen"
+    ],
+    "correctAnswer": "David Wrench",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24691",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which mastering engineer is credited on the closing track Outro?",
+    "answers": [
+      "Dale Becker",
+      "Jasper Ward",
+      "Nathan Phillips",
+      "Nate Mingo"
+    ],
+    "correctAnswer": "Jasper Ward",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/this-wasnt-meant-for-you-anyway-lola-young/qjbollnb53tza"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24692",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which rapper featured Lola Young on his track Like Him?",
+    "answers": [
+      "Tyler, the Creator",
+      "Kendrick Lamar",
+      "Travis Scott",
+      "J. Cole"
+    ],
+    "correctAnswer": "Tyler, the Creator",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.allmusic.com/artist/lola-young-mn0003886373"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24693",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "On which Tyler, the Creator album does Like Him appear?",
+    "answers": [
+      "Igor",
+      "Flower Boy",
+      "Call Me If You Get Lost",
+      "Chromakopia"
+    ],
+    "correctAnswer": "Chromakopia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://www.allmusic.com/artist/lola-young-mn0003886373"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24694",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which American rapper featured on Lola Young's 2024 single Charlie?",
+    "answers": [
+      "Lil Baby",
+      "Lil Nas X",
+      "Lil Yachty",
+      "Lil Uzi Vert"
+    ],
+    "correctAnswer": "Lil Yachty",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.allmusic.com/artist/lola-young-mn0003886373"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24695",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "How many tracks were on Lola Young's August 2021 After Midnight EP?",
+    "answers": [
+      "Three",
+      "Four",
+      "Five",
+      "Seven"
+    ],
+    "correctAnswer": "Four",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://music.apple.com/us/album/after-midnight-ep/1579989112"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24696",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Where did Lola Young finish in the BBC Sound of 2022 poll?",
+    "answers": [
+      "Fourth",
+      "First",
+      "Second",
+      "Fifth"
+    ],
+    "correctAnswer": "Fourth",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.officialcharts.com/artist/61410/lola-young/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24697",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which Ivor Novello award did Lola Young win in 2025?",
+    "answers": [
+      "Best Album",
+      "Best Contemporary Song",
+      "Best Original Film Score",
+      "Rising Star"
+    ],
+    "correctAnswer": "Rising Star",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.officialcharts.com/chart-news/ivors-2025-winners/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24698",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which Ivor Novello award did Messy win in 2026?",
+    "answers": [
+      "Best Album",
+      "Best Contemporary Song",
+      "PRS for Music Most Performed Work",
+      "Best Original Film Score"
+    ],
+    "correctAnswer": "PRS for Music Most Performed Work",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://ivorsacademy.com/news/winners-of-the-ivors-with-amazon-music-2026-announced/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24699",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "On which stage did Lola Young perform at Glastonbury in June 2025?",
+    "answers": [
+      "Pyramid",
+      "Woodsies",
+      "West Holts",
+      "The Park"
+    ],
+    "correctAnswer": "Woodsies",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://www.nme.com/news/music/glastonbury-2025-heres-everything-lola-young-played-on-the-woodsies-stage-3873193"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24700",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which singer did Lola Young support in Paris in June 2025 during the Hit Me Hard and Soft tour?",
+    "answers": [
+      "Billie Eilish",
+      "Dua Lipa",
+      "Olivia Rodrigo",
+      "Sabrina Carpenter"
+    ],
+    "correctAnswer": "Billie Eilish",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://news.pollstar.com/2025/06/02/lola-young-announces-north-american-headline-tour/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24701",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which song did Lola Young premiere during her 2025 Coachella appearance?",
+    "answers": [
+      "Messy",
+      "Conceited",
+      "Flicker of Light",
+      "One Thing"
+    ],
+    "correctAnswer": "One Thing",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://v13.net/2025/06/lola-young-confirms-2025-headlining-north-american-tour/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24702",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who is credited with spoken word on the opening interlude of I'm Only F**king Myself?",
+    "answers": [
+      "Tia Shek",
+      "William Brown",
+      "Mandisa Apena",
+      "Katie Harvey"
+    ],
+    "correctAnswer": "Mandisa Apena",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.universalmusic.it/popular-music/album/im-only-f-king-myself_38131050935/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24703",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which guitarist, besides Jared Solomon and Carter Lang, is credited on Post Sex Clarity?",
+    "answers": [
+      "Conner West",
+      "Jojo Faught",
+      "Adrian Simon",
+      "Buddy Ross"
+    ],
+    "correctAnswer": "Jojo Faught",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.universalmusic.it/popular-music/album/im-only-f-king-myself_38131050935/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24704",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which musician played pedal steel guitar on Why Do I Feel Better When I Hurt You?",
+    "answers": [
+      "Conner West",
+      "Adrian Simon",
+      "Jojo Faught",
+      "Carter Lang"
+    ],
+    "correctAnswer": "Conner West",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.universalmusic.it/popular-music/album/im-only-f-king-myself_38131050935/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24705",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which engineer mixed Spiders and Penny Out of Nothing?",
+    "answers": [
+      "Dale Becker",
+      "John Rooney",
+      "Maxime Le Guil",
+      "Nathan Phillips"
+    ],
+    "correctAnswer": "Nathan Phillips",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.universalmusic.it/popular-music/album/im-only-f-king-myself_38131050935/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24706",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who mastered the original 14-track edition of I'm Only F**king Myself?",
+    "answers": [
+      "Nathan Phillips",
+      "John Rooney",
+      "Dale Becker",
+      "Lui Guimaraes"
+    ],
+    "correctAnswer": "Dale Becker",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.universalmusic.it/popular-music/album/im-only-f-king-myself_38131050935/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24707",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which musician is credited with spoken word alongside Lola Young on the final interlude of I'm Only F**king Myself?",
+    "answers": [
+      "Mandisa Apena",
+      "Tia Shek",
+      "Katie Harvey",
+      "Noah McCorkle"
+    ],
+    "correctAnswer": "Tia Shek",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.universalmusic.it/popular-music/album/im-only-f-king-myself_38131050935/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24708",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Complete the title of the 2025 Lola Young album track: Sad Sob _____.",
+    "answers": [
+      "Story",
+      "Song",
+      "Tale",
+      "Cry"
+    ],
+    "correctAnswer": "Story",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.universalmusic.it/popular-music/album/im-only-f-king-myself_38131050935/"
+    ],
+    "dailyEligible": true
   }
 ];
 
