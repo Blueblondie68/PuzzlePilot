@@ -1853,8 +1853,7 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2014"
         ]
-    }
-,
+    },
     {
         "id": "tv_66019",
         "question": "Which nurse known as Lofty joins Casualty in ‘The Last Chance Saloon’?",
@@ -2836,6 +2835,674 @@ module.exports = [
             "Episode: Who Cares?",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_28",
             "Source: https://watch.plex.tv/en-GB/show/casualty/season/28/episode/36"
+        ]
+    },
+    {
+        "id": "tv_68450",
+        "question": "Where is the car hanging after the crash that tests Cal on his arrival in Casualty’s ‘Brothers in Arms’?",
+        "answers": [
+            "Above a railway cutting",
+            "Over a quarry edge",
+            "Off a bridge",
+            "From a building roof"
+        ],
+        "correctAnswer": "Off a bridge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Brothers in Arms",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68451",
+        "question": "What symptom puzzles Ethan and Cal in a patient in Casualty’s ‘Keeping Schtum’?",
+        "answers": [
+            "Double vision",
+            "Loss of voice",
+            "Loss of smell",
+            "Loss of hearing"
+        ],
+        "correctAnswer": "Loss of voice",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Keeping Schtum",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68452",
+        "question": "What sport are a man and his stepson competing in before both lose control in Casualty’s ‘Once in a Lifetime’?",
+        "answers": [
+            "Mountain biking",
+            "Skateboarding",
+            "Motocross",
+            "Skiing"
+        ],
+        "correctAnswer": "Mountain biking",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Accident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Once in a Lifetime",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68453",
+        "question": "Whose act does Lily help with after pensioner Yvonne is injured in Casualty’s ‘Valentine’s Day Mascara’?",
+        "answers": [
+            "A singer’s",
+            "A ventriloquist’s",
+            "A magician’s",
+            "A stand-up comedian’s"
+        ],
+        "correctAnswer": "A magician’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Valentine's Day Mascara",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68454",
+        "question": "Which porter tries to calm former soldier Kenny in Casualty’s ‘Gravity’?",
+        "answers": [
+            "Big Mac",
+            "Max Walker",
+            "Lofty",
+            "Noel Garcia"
+        ],
+        "correctAnswer": "Big Mac",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Personal history",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Gravity",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68455",
+        "question": "Who goes head to head with Ash at his disciplinary hearing in Casualty’s ‘The Lies We Tell’?",
+        "answers": [
+            "Rita Freeman",
+            "Connie Beauchamp",
+            "Lily Chao",
+            "Zoe Hanna"
+        ],
+        "correctAnswer": "Lily Chao",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: The Lies We Tell",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68456",
+        "question": "What condition does the biker’s wife have in Casualty’s ‘The Quiet Man’?",
+        "answers": [
+            "Multiple sclerosis",
+            "Dementia",
+            "Epilepsy",
+            "Motor neurone disease"
+        ],
+        "correctAnswer": "Dementia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: The Quiet Man",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68457",
+        "question": "How do the medics plan to get Jim out of his home in Casualty’s ‘Only the Lonely’?",
+        "answers": [
+            "Through a first-floor window",
+            "Through a rear fire exit",
+            "Through a skylight",
+            "Through the cellar door"
+        ],
+        "correctAnswer": "Through a first-floor window",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Rescue",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Only the Lonely",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68458",
+        "question": "Which substance causes Ella to have an allergic reaction at Robyn’s party in Casualty’s ‘When Nothing Else Matters’?",
+        "answers": [
+            "Ibuprofen",
+            "Penicillin",
+            "Morphine",
+            "Ketamine"
+        ],
+        "correctAnswer": "Ketamine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: When Nothing Else Matters",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68459",
+        "question": "Which nurse asks for extra shifts because he needs money in Casualty’s ‘Carrot Not Stick’?",
+        "answers": [
+            "Tess",
+            "Charlie",
+            "Lofty",
+            "Fletch"
+        ],
+        "correctAnswer": "Fletch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Carrot Not Stick",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68460",
+        "question": "What kind of restaurant is the scene of the accident involving feuding siblings in Casualty’s ‘The Family Way’?",
+        "answers": [
+            "Spanish",
+            "Italian",
+            "French",
+            "Greek"
+        ],
+        "correctAnswer": "Italian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Setting",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: The Family Way",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68461",
+        "question": "What is Ben doing when he collapses and is brought into the ED in Casualty’s ‘To Yourself Be True’?",
+        "answers": [
+            "Climbing",
+            "Swimming",
+            "Running",
+            "Cycling"
+        ],
+        "correctAnswer": "Running",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: To Yourself Be True",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68462",
+        "question": "Which Holby City chief executive does Connie speak to when she questions Zoe’s competence in Casualty’s ‘The Dying Game’?",
+        "answers": [
+            "Guy Self",
+            "Elliot Hope",
+            "Henrik Hanssen",
+            "Ric Griffin"
+        ],
+        "correctAnswer": "Guy Self",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Crossover",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: The Dying Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68463",
+        "question": "What are the metal thieves trying to steal before the train derails in the second part of Casualty’s ‘Falling’?",
+        "answers": [
+            "Copper",
+            "Steel",
+            "Lead",
+            "Aluminium"
+        ],
+        "correctAnswer": "Copper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Major incident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: Falling – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68464",
+        "question": "Which doctor’s handling of the carjacking victim concerns Connie in Casualty’s ‘First Impressions’?",
+        "answers": [
+            "Dylan Keogh",
+            "Ethan Hardy",
+            "Lily Chao",
+            "Cal Knight"
+        ],
+        "correctAnswer": "Cal Knight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: First Impressions",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68465",
+        "question": "What does Mark want Rita to discuss before he will accept treatment in Casualty’s ‘The Love You Take’?",
+        "answers": [
+            "Their daughter’s school",
+            "Their mortgage",
+            "A new job",
+            "Their divorce"
+        ],
+        "correctAnswer": "Their divorce",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-28",
+            "Episode: The Love You Take",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_28"
+        ]
+    },
+    {
+        "id": "tv_68466",
+        "question": "Who played Brendan Colver in Casualty’s ‘Learning to Fly’?",
+        "answers": [
+            "Jamie Davis",
+            "Samuel Davies",
+            "Adam Paul Harvey",
+            "Lee Mead"
+        ],
+        "correctAnswer": "Samuel Davies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/126349/casualty-brendan-colver",
+            "Episode: Learning to Fly",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68467",
+        "question": "Which condition does Cal help a schoolgirl come to terms with in Casualty’s ‘Fallen Stars’?",
+        "answers": [
+            "Hepatitis B",
+            "HIV",
+            "Epilepsy",
+            "Type 1 diabetes"
+        ],
+        "correctAnswer": "HIV",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-29",
+            "Episode: Fallen Stars",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68468",
+        "question": "What does the distressed young man who sneaks into the department have in Casualty’s ‘Home’?",
+        "answers": [
+            "An abscess in his mouth",
+            "A foreign body in his eye",
+            "A dislocated jaw",
+            "An infection in his ear"
+        ],
+        "correctAnswer": "An abscess in his mouth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-29",
+            "Episode: Home",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68469",
+        "question": "Who played Sophie La Mesurier in Casualty’s ‘Go Out and Get Busy’?",
+        "answers": [
+            "Katy Carmichael",
+            "Sarah Dunn",
+            "Sarah Earnshaw",
+            "Kirsty Armstrong"
+        ],
+        "correctAnswer": "Kirsty Armstrong",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/124400/casualty-sophie-la-mesurier",
+            "Episode: Go Out and Get Busy",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68470",
+        "question": "Who leaves his hospital bed to attend Jeff’s funeral in Casualty’s ‘The Last Call’?",
+        "answers": [
+            "Cal Knight",
+            "Iain Dean",
+            "Ash Ashford",
+            "Ethan Hardy"
+        ],
+        "correctAnswer": "Ethan Hardy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-29",
+            "Episode: The Last Call",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68471",
+        "question": "Which healthcare assistant helps a Burmese patient try to reunite with his daughter in Casualty’s ‘Asylum’?",
+        "answers": [
+            "Lofty",
+            "Big Mac",
+            "Robyn",
+            "Noel"
+        ],
+        "correctAnswer": "Big Mac",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-29",
+            "Episode: Asylum",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68472",
+        "question": "Who played Gloria Pots in Casualty’s ‘Losing Grip’?",
+        "answers": [
+            "Frances Tomelty",
+            "Katy Carmichael",
+            "Gwyneth Powell",
+            "Sarah Dunn"
+        ],
+        "correctAnswer": "Gwyneth Powell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/65089/casualty-29x12-losing-grip",
+            "Episode: Losing Grip",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68473",
+        "question": "Who played Kieran Batten in Casualty’s ‘Losing Grip’?",
+        "answers": [
+            "Samuel Davies",
+            "Charles De’Ath",
+            "Mark Letheren",
+            "Adam Paul Harvey"
+        ],
+        "correctAnswer": "Adam Paul Harvey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/65089/casualty-29x12-losing-grip",
+            "Episode: Losing Grip",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68474",
+        "question": "Who played Audrey Strachan in Casualty’s ‘Feeling Good’?",
+        "answers": [
+            "Katy Carmichael",
+            "Sarah Dunn",
+            "Gwyneth Powell",
+            "Frances Tomelty"
+        ],
+        "correctAnswer": "Frances Tomelty",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/65090/casualty-29x13-feeling-good",
+            "Episode: Feeling Good",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68475",
+        "question": "Who played Taylor Ashbey in Casualty’s ‘Feeling Good’?",
+        "answers": [
+            "Kirsty Armstrong",
+            "Sarah Earnshaw",
+            "Emily Carey",
+            "Sarah Dunn"
+        ],
+        "correctAnswer": "Sarah Dunn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/65090/casualty-29x13-feeling-good",
+            "Episode: Feeling Good",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68476",
+        "question": "Which programme beat Casualty and Emmerdale to the 2014 RTS Soap and Continuing Drama award?",
+        "answers": [
+            "Hollyoaks",
+            "Holby City",
+            "Coronation Street",
+            "EastEnders"
+        ],
+        "correctAnswer": "Coronation Street",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Awards",
+            "Source: https://rts.org.uk/award/rts-programme-awards-2014"
+        ]
+    },
+    {
+        "id": "tv_68477",
+        "question": "Which Casualty episode won a UK Sexual Health Award in 2014 for its storyline about female genital mutilation?",
+        "answers": [
+            "Family Matters",
+            "Unsilenced",
+            "Out of the Blue",
+            "Hidden"
+        ],
+        "correctAnswer": "Unsilenced",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2014",
+            "Casualty (2014)",
+            "Awards",
+            "Source: https://www.independenttalent.com/wp-admin/admin-ajax.php?action=get_clients_cv_pdf&client_id=2561"
         ]
     }
 ];
