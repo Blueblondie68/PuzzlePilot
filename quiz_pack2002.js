@@ -11255,6 +11255,771 @@ const questions = [
       "Source: https://www.officialcharts.com/chart-news/cliff-richard-breaks-all-time-official-albums-chart-record-with-new-album-music-the-air-that-i-breathe__31557/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24480",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which venue did Cliff Richard's delayed Great 80 Tour open in October 2021?",
+    "answers": [
+      "Newcastle City Hall",
+      "Royal Albert Hall",
+      "Birmingham Symphony Hall",
+      "Sheffield City Hall"
+    ],
+    "correctAnswer": "Sheffield City Hall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24481",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which city did Cliff celebrate his 81st birthday during the Great 80 Tour?",
+    "answers": [
+      "Newcastle",
+      "Sheffield",
+      "Glasgow",
+      "London"
+    ],
+    "correctAnswer": "Newcastle",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24482",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which autobiography by Cliff Richard appeared in paperback in March 2021?",
+    "answers": [
+      "Which One's Cliff?",
+      "The Dreamer",
+      "My Life, My Way",
+      "A Head Full of Music"
+    ],
+    "correctAnswer": "The Dreamer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Books",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24483",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Miami studio hosted the recordings for Christmas with Cliff in 2022?",
+    "answers": [
+      "Circle House Studios",
+      "Hit Factory New York",
+      "Criteria Studios",
+      "Middle Ear Studios"
+    ],
+    "correctAnswer": "Criteria Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://eustore.rhino.com/products/christmas-with-cliff-1cd",
+      "Source: https://en.wikipedia.org/wiki/Christmas_with_Cliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24484",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which producers were named in Rhino's announcement for Christmas with Cliff?",
+    "answers": [
+      "Alan Tarney and Bruce Welch",
+      "Larry Klein and Rupert Christie",
+      "Peter Wolf and Mike Batt",
+      "Sam Hollander and Chris Walden"
+    ],
+    "correctAnswer": "Sam Hollander and Chris Walden",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://eustore.rhino.com/products/christmas-with-cliff-1cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24485",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many entirely new songs were included on Christmas with Cliff alongside the festive standards?",
+    "answers": [
+      "Three",
+      "Two",
+      "Five",
+      "Seven"
+    ],
+    "correctAnswer": "Three",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://eustore.rhino.com/products/christmas-with-cliff-1cd",
+      "Source: https://en.wikipedia.org/wiki/Christmas_with_Cliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24486",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote First Christmas for Cliff's 2022 Christmas album?",
+    "answers": [
+      "Billy Hayes and Jay Johnson",
+      "Simon and Alison Goodall",
+      "Chris Eaton and AJ Brown",
+      "Eddie Pola and George Wyle"
+    ],
+    "correctAnswer": "Simon and Alison Goodall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Christmas_with_Cliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24487",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the final track on Christmas with Cliff: Six Days After _____.",
+    "answers": [
+      "New Year",
+      "Winter",
+      "Christmas",
+      "December"
+    ],
+    "correctAnswer": "Christmas",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://eustore.rhino.com/products/christmas-with-cliff-1cd",
+      "Source: https://en.wikipedia.org/wiki/Christmas_with_Cliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24488",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote Six Days After Christmas (Happy New Year) with Chris Eaton?",
+    "answers": [
+      "Simon Goodall",
+      "Jonny Pike",
+      "Sam Hollander",
+      "AJ Brown"
+    ],
+    "correctAnswer": "AJ Brown",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Christmas_with_Cliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24489",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What UK album chart peak did Christmas with Cliff achieve?",
+    "answers": [
+      "Number 2",
+      "Number 1",
+      "Number 5",
+      "Number 10"
+    ],
+    "correctAnswer": "Number 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://en.wikipedia.org/wiki/Christmas_with_Cliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24490",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which classical singer performed Saviour's Day with Cliff at her 50th Royal Albert Hall appearance in 2022?",
+    "answers": [
+      "Charlotte Church",
+      "Katherine Jenkins",
+      "Lesley Garrett",
+      "Sarah Brightman"
+    ],
+    "correctAnswer": "Katherine Jenkins",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24491",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote Cliff Richard's 2023 book A Head Full of Music?",
+    "answers": [
+      "Steve Turner",
+      "Philip Norman",
+      "Ian Gittins",
+      "Penny Junor"
+    ],
+    "correctAnswer": "Ian Gittins",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Books",
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.cliffrichard.org/cliff-richard-a-head-full-of-music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24492",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which gemstone featured in the title of Cliff Richard's 65th anniversary tour?",
+    "answers": [
+      "Ruby",
+      "Emerald",
+      "Diamond",
+      "Blue sapphire"
+    ],
+    "correctAnswer": "Blue sapphire",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24493",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which London venue hosted the first six dates of the Blue Sapphire Tour?",
+    "answers": [
+      "Hammersmith Eventim Apollo",
+      "Royal Albert Hall",
+      "London Palladium",
+      "Wembley Arena"
+    ],
+    "correctAnswer": "Hammersmith Eventim Apollo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24494",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which radio presenter hosted the Blackpool date of the Blue Sapphire Tour?",
+    "answers": [
+      "Tony Blackburn",
+      "Pete Price",
+      "Billy Sloan",
+      "Iain Dale"
+    ],
+    "correctAnswer": "Pete Price",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24495",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which producer arranged the orchestral recordings for Cliff with Strings – My Kinda Life?",
+    "answers": [
+      "Sam Hollander",
+      "Bruce Welch",
+      "Chris Walden",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Chris Walden",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Cliff_with_Strings_%E2%80%93_My_Kinda_Life"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24496",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which three early hits received newly recorded vocals for Cliff with Strings – My Kinda Life?",
+    "answers": [
+      "Move It, Carrie and Wired for Sound",
+      "Congratulations, Bachelor Boy and Living Doll",
+      "Living Doll, Carrie and My Kinda Life",
+      "Living Doll, Summer Holiday and The Young Ones"
+    ],
+    "correctAnswer": "Living Doll, Summer Holiday and The Young Ones",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Cliff_with_Strings_%E2%80%93_My_Kinda_Life"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24497",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which film duet with Olivia Newton-John received an orchestral arrangement on Cliff with Strings – My Kinda Life?",
+    "answers": [
+      "Suddenly",
+      "Had to Be",
+      "You're the One That I Want",
+      "Everybody's Someone"
+    ],
+    "correctAnswer": "Suddenly",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Cliff_with_Strings_%E2%80%93_My_Kinda_Life"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24498",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What UK chart peak did Cliff with Strings – My Kinda Life achieve in 2023?",
+    "answers": [
+      "Number 10",
+      "Number 5",
+      "Number 1",
+      "Number 2"
+    ],
+    "correctAnswer": "Number 5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Cliff_with_Strings_%E2%80%93_My_Kinda_Life",
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24499",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which historian interviewed Cliff for a BBC documentary about culture and creativity in 2024?",
+    "answers": [
+      "Michael Wood",
+      "Dan Snow",
+      "Simon Schama",
+      "David Starkey"
+    ],
+    "correctAnswer": "Simon Schama",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24500",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the name of Cliff Richard's 2025 tour: Can't Stop Me _____.",
+    "answers": [
+      "Today",
+      "Ever",
+      "Tonight",
+      "Now"
+    ],
+    "correctAnswer": "Now",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24501",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which guitarist reunited with Cliff for the first two Australian shows of his 2025 tour?",
+    "answers": [
+      "Hank Marvin",
+      "Bruce Welch",
+      "Brian May",
+      "Mark Knopfler"
+    ],
+    "correctAnswer": "Hank Marvin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24502",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which New Zealand city did Cliff finish his 2025 Australasian tour?",
+    "answers": [
+      "Dunedin",
+      "Christchurch",
+      "Auckland",
+      "Wellington"
+    ],
+    "correctAnswer": "Christchurch",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24503",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Welsh city hosted the opening UK date of Cliff's Can't Stop Me Now Tour in November 2025?",
+    "answers": [
+      "Newport",
+      "Bangor",
+      "Cardiff",
+      "Swansea"
+    ],
+    "correctAnswer": "Cardiff",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24504",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which record company released Only Number Ones in November 2026?",
+    "answers": [
+      "Sony Music",
+      "Universal Music",
+      "BMG",
+      "Warner Music"
+    ],
+    "correctAnswer": "Warner Music",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Record labels",
+      "Source: https://www.cliffrichard.org/now-and-then-latest-news/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24505",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many covers of UK chart-toppers are on the standard edition of Only Number Ones?",
+    "answers": [
+      "12",
+      "10",
+      "14",
+      "16"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24506",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 2017 Harry Styles hit did Cliff cover for Only Number Ones?",
+    "answers": [
+      "Adore You",
+      "Sign of the Times",
+      "Watermelon Sugar",
+      "As It Was"
+    ],
+    "correctAnswer": "Sign of the Times",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24507",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Jim Diamond UK number-one single appears on Only Number Ones?",
+    "answers": [
+      "I Won't Let You Down",
+      "Remember I Love You",
+      "I Should Have Known Better",
+      "Hi Ho Silver"
+    ],
+    "correctAnswer": "I Should Have Known Better",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24508",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which George Harrison solo hit is included on Only Number Ones?",
+    "answers": [
+      "Give Me Love",
+      "Got My Mind Set on You",
+      "All Those Years Ago",
+      "My Sweet Lord"
+    ],
+    "correctAnswer": "My Sweet Lord",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24509",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many of Cliff's own UK number-one singles were included on the deluxe edition of Only Number Ones?",
+    "answers": [
+      "14",
+      "12",
+      "16",
+      "18"
+    ],
+    "correctAnswer": "14",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Deluxe editions",
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-announces-48th-studio-album-only-number-ones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24510",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Whose record as the oldest male solo artist with a UK number-one album did Cliff surpass in December 2026?",
+    "answers": [
+      "Rod Stewart",
+      "Paul McCartney",
+      "Tom Jones",
+      "Bob Dylan"
+    ],
+    "correctAnswer": "Paul McCartney",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24511",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How old was Cliff Richard when Only Number Ones reached the UK album chart summit?",
+    "answers": [
+      "85",
+      "87",
+      "86",
+      "84"
+    ],
+    "correctAnswer": "86",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24512",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many UK number-one albums had Cliff achieved by 4 December 2026?",
+    "answers": [
+      "Six",
+      "Seven",
+      "Nine",
+      "Eight"
+    ],
+    "correctAnswer": "Eight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/"
+    ],
+    "dailyEligible": true
   }
 ];
 
