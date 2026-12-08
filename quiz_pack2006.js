@@ -345,7 +345,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Albums",
-      "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988"
+      "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988",
+      "Source: https://shopuk.iamchappellroan.com/collections/the-rise-and-fall-of-a-midwest-princess/products/the-rise-fall-of-a-midwest-princess-cd"
     ],
     "dailyEligible": true
   },
@@ -393,7 +394,8 @@ const questions = [
       "Pop",
       "Albums",
       "Source: https://www.iamchappellroan.com/albumcredits/",
-      "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988"
+      "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988",
+      "Source: https://shopuk.iamchappellroan.com/collections/the-rise-and-fall-of-a-midwest-princess/products/the-rise-fall-of-a-midwest-princess-cd"
     ],
     "dailyEligible": true
   },
@@ -899,7 +901,6 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
-      "Source: https://www.youtube.com/watch?v=ZEhSOz0VoqQ",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -947,7 +948,7 @@ const questions = [
       "Pop",
       "Collaborations",
       "Source: https://www.nme.com/news/music/olivia-rodrigo-teams-up-with-chappell-roan-for-expectations-remix-and-david-byrne-and-dan-nigro-for-video-3973347",
-      "Source: https://www.youtube.com/watch?v=gsZauX8gwxo"
+      "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/"
     ],
     "dailyEligible": true
   },
@@ -971,7 +972,7 @@ const questions = [
       "Pop",
       "Music videos",
       "Source: https://www.nme.com/news/music/olivia-rodrigo-teams-up-with-chappell-roan-for-expectations-remix-and-david-byrne-and-dan-nigro-for-video-3973347",
-      "Source: https://www.youtube.com/watch?v=gsZauX8gwxo"
+      "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/"
     ],
     "dailyEligible": true
   },
@@ -1041,6 +1042,653 @@ const questions = [
       "Pop",
       "Missing words",
       "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24882",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "At what age did Chappell Roan sign her first record deal?",
+    "answers": [
+      "21",
+      "17",
+      "15",
+      "19"
+    ],
+    "correctAnswer": "17",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Career",
+      "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24883",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "In which year did Chappell Roan leave Atlantic Records?",
+    "answers": [
+      "2019",
+      "2022",
+      "2020",
+      "2017"
+    ],
+    "correctAnswer": "2020",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Career",
+      "Source: https://www.allmusic.com/artist/mn0003654352",
+      "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24884",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which single marked Chappell Roan's return as an independent recording artist in early 2022?",
+    "answers": [
+      "HOT TO GO!",
+      "Good Luck, Babe!",
+      "The Giver",
+      "Naked in Manhattan"
+    ],
+    "correctAnswer": "Naked in Manhattan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Career",
+      "Source: https://www.allmusic.com/artist/mn0003654352"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24885",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which of these early Chappell Roan songs had a music video associated with the 2017 School Nights EP?",
+    "answers": [
+      "Good Hurt",
+      "The Subway",
+      "Coffee",
+      "After Midnight"
+    ],
+    "correctAnswer": "Good Hurt",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "EPs",
+      "Source: https://music.apple.com/us/album/school-nights-ep/1285415885"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24886",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "In which year did Chappell Roan release the standalone single School Nights through Atlantic?",
+    "answers": [
+      "2022",
+      "2018",
+      "2016",
+      "2020"
+    ],
+    "correctAnswer": "2018",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Singles",
+      "Source: https://music.apple.com/us/album/school-nights-single/1357335912"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24887",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who shares a songwriting credit with Chappell Roan and Dan Nigro on Naked in Manhattan?",
+    "answers": [
+      "Julia Michaels",
+      "Tove Lo",
+      "Skyler Stonestreet",
+      "Amy Allen"
+    ],
+    "correctAnswer": "Skyler Stonestreet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24888",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who co-produced Casual with Dan Nigro?",
+    "answers": [
+      "Mike Wise",
+      "Jonah Shy",
+      "Jack Antonoff",
+      "Ryan Linvill"
+    ],
+    "correctAnswer": "Ryan Linvill",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Production",
+      "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24889",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who co-produced Super Graphic Ultra Modern Girl with Dan Nigro?",
+    "answers": [
+      "Mike Wise",
+      "Ryan Linvill",
+      "Max Martin",
+      "Noah Conrad"
+    ],
+    "correctAnswer": "Mike Wise",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Production",
+      "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24890",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who is credited with playing drums on the studio recording of HOT TO GO!?",
+    "answers": [
+      "Benjamin Romans",
+      "Sterling Laws",
+      "Paul Cartwright",
+      "Jared Solomon"
+    ],
+    "correctAnswer": "Sterling Laws",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Musicians",
+      "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24891",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who mastered The Rise and Fall of a Midwest Princess?",
+    "answers": [
+      "Mitch McCarthy",
+      "Serban Ghenea",
+      "Randy Merrill",
+      "Tom Elmhirst"
+    ],
+    "correctAnswer": "Randy Merrill",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Production",
+      "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24892",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which of these songwriters is credited on After Midnight alongside Chappell Roan and Dan Nigro?",
+    "answers": [
+      "Justin Tranter",
+      "Morgan St. Jean",
+      "Skyler Stonestreet",
+      "Casey Smith"
+    ],
+    "correctAnswer": "Casey Smith",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24893",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who arranged the piano part on the studio recording of Coffee?",
+    "answers": [
+      "Eric Leva",
+      "Ryan Linvill",
+      "Paul Cartwright",
+      "Jared Solomon"
+    ],
+    "correctAnswer": "Eric Leva",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Musicians",
+      "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24894",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "On which television programme did Chappell Roan debut The Giver in November 2024?",
+    "answers": [
+      "The Late Show with Stephen Colbert",
+      "Saturday Night Live",
+      "The Tonight Show Starring Jimmy Fallon",
+      "Jimmy Kimmel Live!"
+    ],
+    "correctAnswer": "Saturday Night Live",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Television",
+      "Source: https://pitchfork.com/news/chappell-roan-sings-pink-pony-club-and-new-song-on-saturday-night-live-watch/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24895",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who hosted the Saturday Night Live episode on which Chappell Roan made her musical guest debut?",
+    "answers": [
+      "Steve Martin",
+      "Adam Driver",
+      "John Mulaney",
+      "Pete Davidson"
+    ],
+    "correctAnswer": "John Mulaney",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Television",
+      "Source: https://people.com/chappell-roan-performs-new-song-the-giver-during-first-snl-appearance-featuring-elaborate-sets-and-costumes-8732375"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24896",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who was Chappell Roan's creative director for her November 2024 Saturday Night Live debut?",
+    "answers": [
+      "Petra Collins",
+      "Hannah Lux Davis",
+      "Sophie Muller",
+      "Ramisha Sattar"
+    ],
+    "correctAnswer": "Ramisha Sattar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Production",
+      "Source: https://www.harpersbazaar.com/culture/art-books-music/a62802471/ramisha-sattar-chappell-roan-snl-interview-2024/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24897",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "How many Grammy nominations did Chappell Roan receive for the 2025 ceremony?",
+    "answers": [
+      "6",
+      "3",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Awards",
+      "Source: https://www.grammy.com/artists/chappell-roan/56864/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24898",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which award did Chappell Roan win at the 2024 MTV Video Music Awards?",
+    "answers": [
+      "Artist of the Year",
+      "Best New Artist",
+      "Video of the Year",
+      "Best Direction"
+    ],
+    "correctAnswer": "Best New Artist",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Awards",
+      "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24899",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Besides Record of the Year, in which category was The Subway nominated at the 2026 Grammys?",
+    "answers": [
+      "Song of the Year",
+      "Best Music Video",
+      "Best Pop Solo Performance",
+      "Best Country Song"
+    ],
+    "correctAnswer": "Best Pop Solo Performance",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Awards",
+      "Source: https://www.grammy.com/songs/the-subway/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24900",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "For which artist category was Chappell Roan nominated again at the 2026 BRIT Awards?",
+    "answers": [
+      "British Artist of the Year",
+      "International Group of the Year",
+      "Breakthrough Artist",
+      "International Artist of the Year"
+    ],
+    "correctAnswer": "International Artist of the Year",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Awards",
+      "Source: https://www.brits.co.uk/news/2026/brits-2026-nominees-announced/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24901",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which musical genre did Chappell Roan explore on her 2025 single The Giver?",
+    "answers": [
+      "Country",
+      "Reggae",
+      "Disco",
+      "Heavy metal"
+    ],
+    "correctAnswer": "Country",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Singles",
+      "Source: https://www.officialcharts.com/songs/chappell-roan-the-giver/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24902",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which touring festival billed Chappell Roan as its headliner in Australia in 2026?",
+    "answers": [
+      "Download Festival",
+      "Laneway Festival",
+      "Glastonbury",
+      "Isle of Wight Festival"
+    ],
+    "correctAnswer": "Laneway Festival",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Touring",
+      "Source: https://www.theguardian.com/culture/2025/sep/18/laneway-festival-2026-chappell-roan-leads-lineup-featuring-wet-leg-wolf-alice-and-pinkpantheress"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24903",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the name of Chappell Roan's two-night October 2026 benefit concert?",
+    "answers": [
+      "The Midwest Music Ball",
+      "The Guilty Pleasure Gala",
+      "The Super Graphic Spectacular",
+      "The Pink Pony Parade"
+    ],
+    "correctAnswer": "The Super Graphic Spectacular",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Live performances",
+      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/",
+      "Source: https://concerts.consequence.net/articles/chappell-roan-super-graphic-spectacular-trans-lgbtq-fundraiser"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24904",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which Los Angeles venue hosted The Super Graphic Spectacular in October 2026?",
+    "answers": [
+      "Hollywood Bowl",
+      "Greek Theatre",
+      "The Wiltern",
+      "Shrine Auditorium"
+    ],
+    "correctAnswer": "Shrine Auditorium",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Live performances",
+      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24905",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which organisation benefited from Chappell Roan's October 2026 Super Graphic Spectacular concerts?",
+    "answers": [
+      "The Midwest Princess Project",
+      "MusiCares",
+      "The Grammy Museum",
+      "The BRIT Trust"
+    ],
+    "correctAnswer": "The Midwest Princess Project",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Career",
+      "Source: https://concerts.consequence.net/articles/chappell-roan-super-graphic-spectacular-trans-lgbtq-fundraiser",
+      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24906",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which PinkPantheress song did she perform with Chappell Roan at the closing night of The Super Graphic Spectacular?",
+    "answers": [
+      "Break It Off",
+      "Tonight",
+      "Boy's a Liar",
+      "Pain"
+    ],
+    "correctAnswer": "Tonight",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Live performances",
+      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24907",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which Caroline Polachek song did she perform with Chappell Roan at the October 2026 Super Graphic Spectacular?",
+    "answers": [
+      "So Hot You're Hurting My Feelings",
+      "Welcome to My Island",
+      "Look at Me Now",
+      "Bunny Is a Rider"
+    ],
+    "correctAnswer": "Look at Me Now",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Live performances",
+      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24908",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which singer made a surprise appearance in Chappell Roan's first headline set at The Super Graphic Spectacular in October 2026?",
+    "answers": [
+      "Britney Spears",
+      "Katy Perry",
+      "Lady Gaga",
+      "Christina Aguilera"
+    ],
+    "correctAnswer": "Christina Aguilera",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Live performances",
+      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24909",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which British singer joined Chappell Roan to perform Picture You at The Super Graphic Spectacular in October 2026?",
+    "answers": [
+      "Lola Young",
+      "Olivia Dean",
+      "RAYE",
+      "Dua Lipa"
+    ],
+    "correctAnswer": "Lola Young",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Live performances",
+      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
     ],
     "dailyEligible": true
   }
