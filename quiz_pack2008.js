@@ -20,7 +20,8 @@ const questions = [
       "Dance",
       "Origins",
       "Source: https://decadesofdance.uk/guests/alex-party",
-      "Source: https://totparchive.co.uk/artist.php?name=alex-party"
+      "Source: https://totparchive.co.uk/artist.php?name=alex-party",
+      "Source: https://www.unitoneentertainment.co.uk/product/alex-party/"
     ],
     "dailyEligible": true
   },
@@ -44,7 +45,8 @@ const questions = [
       "Dance",
       "Line-up",
       "Source: https://exactia.co.uk/artist/alex-party/",
-      "Source: https://decadesofdance.uk/guests/alex-party"
+      "Source: https://decadesofdance.uk/guests/alex-party",
+      "Source: https://www.unitoneentertainment.co.uk/product/alex-party/"
     ],
     "dailyEligible": true
   },
@@ -52,7 +54,7 @@ const questions = [
     "id": "music_25022",
     "category": "Music",
     "topic": "Alex Party",
-    "question": "What surname is shared by the two brothers in Alex Party's production team?",
+    "question": "What surname is shared by Alex Party producers Paolo and Gianni?",
     "answers": [
       "Cappella",
       "Bortolotti",
@@ -67,7 +69,8 @@ const questions = [
       "Artist: Alex Party",
       "Dance",
       "Line-up",
-      "Source: https://decadesofdance.uk/guests/alex-party"
+      "Source: https://decadesofdance.uk/guests/alex-party",
+      "Source: https://www.unitoneentertainment.co.uk/product/alex-party/"
     ],
     "dailyEligible": true
   },
@@ -91,7 +94,8 @@ const questions = [
       "Dance",
       "Line-up",
       "Source: https://decadesofdance.uk/guests/alex-party",
-      "Source: https://exactia.co.uk/artist/alex-party/"
+      "Source: https://exactia.co.uk/artist/alex-party/",
+      "Source: https://www.unitoneentertainment.co.uk/product/alex-party/"
     ],
     "dailyEligible": true
   },
@@ -842,7 +846,8 @@ const questions = [
       "Artist: Alex Party",
       "Dance",
       "Compilations",
-      "Source: https://www.nowmusicwiki.com/index.php/Alex_Party_-_Don%27t_Give_Me_Your_Life"
+      "Source: https://www.nowmusicwiki.com/index.php/Alex_Party_-_Don%27t_Give_Me_Your_Life",
+      "Source: https://www.nowmusicwiki.com/index.php/Alex_Party"
     ],
     "dailyEligible": true
   },
@@ -958,6 +963,170 @@ const questions = [
       "Dance",
       "Missing words",
       "Source: https://goodymusicproduction.bandcamp.com/album/alex-party"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25061",
+    "category": "Music",
+    "topic": "Alex Party",
+    "question": "Which Alex Party single was named club record of the year in Music Week's March 1996 awards report?",
+    "answers": [
+      "Don't Give Me Your Life",
+      "Wrap Me Up",
+      "Read My Lips",
+      "Simple Things"
+    ],
+    "correctAnswer": "Don't Give Me Your Life",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Party",
+      "Artist: Alex Party",
+      "Dance",
+      "Awards",
+      "Source: https://www.worldradiohistory.com/UK/Music-Week/1996/Music-Week-1996-03-16.pdf#page=3",
+      "Source: https://www.unitoneentertainment.co.uk/product/alex-party/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25062",
+    "category": "Music",
+    "topic": "Alex Party",
+    "question": "Which rapper contributed to Don't Give Me Your Life, according to Music & Media's April 1995 report?",
+    "answers": [
+      "Ray Slijngaard",
+      "Turbo B",
+      "Ricardo da Force",
+      "Danny Johnston"
+    ],
+    "correctAnswer": "Danny Johnston",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Party",
+      "Artist: Alex Party",
+      "Dance",
+      "Vocals",
+      "Source: https://www.worldradiohistory.com/UK/Music-and-Media/90s/1995/MM-1995-04-22.pdf#page=26"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25063",
+    "category": "Music",
+    "topic": "Alex Party",
+    "question": "What was the peak of Don't Give Me Your Life on the Dutch Single Top 100 chart?",
+    "answers": [
+      "6",
+      "26",
+      "16",
+      "2"
+    ],
+    "correctAnswer": "16",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Party",
+      "Artist: Alex Party",
+      "Dance",
+      "International charts",
+      "Source: https://dutchcharts.nl/search.asp?cat=s&search=alex+party"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25064",
+    "category": "Music",
+    "topic": "Alex Party",
+    "question": "What was the peak of the 1996 version of Read My Lips on the Official UK Dance Singles Chart?",
+    "answers": [
+      "35",
+      "15",
+      "5",
+      "25"
+    ],
+    "correctAnswer": "15",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Party",
+      "Artist: Alex Party",
+      "Dance",
+      "UK dance charts",
+      "Source: https://www.officialcharts.com/artist/28431/alex-party/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25065",
+    "category": "Music",
+    "topic": "Alex Party",
+    "question": "Which numbered UK Now That's What I Call Music! compilation included Wrap Me Up?",
+    "answers": [
+      "32",
+      "28",
+      "30",
+      "34"
+    ],
+    "correctAnswer": "32",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Party",
+      "Artist: Alex Party",
+      "Dance",
+      "Compilations",
+      "Source: https://www.youtube.com/watch?v=kScgf9dJFfM",
+      "Source: https://www.nowmusicwiki.org/w/Now_That%27s_What_I_Call_Music%21_32_%28UK_series%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25066",
+    "category": "Music",
+    "topic": "Alex Party",
+    "question": "In which year did Shanie release her own remake of Don't Give Me Your Life?",
+    "answers": [
+      "1998",
+      "2002",
+      "2012",
+      "2008"
+    ],
+    "correctAnswer": "2008",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Party",
+      "Artist: Alex Party",
+      "Dance",
+      "Solo recordings",
+      "Source: https://www.nts.live/artists/97692-alex-party",
+      "Source: https://www.worldradiohistory.com/UK/Music-Week/2008/2008-01-26-Music-Week.pdf#page=39"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25067",
+    "category": "Music",
+    "topic": "Alex Party",
+    "question": "Which character-inspired remix name appears on Goody Music Production's 1996 Read My Lips release?",
+    "answers": [
+      "Scooby's Dance Mix",
+      "The Flintstones Mix",
+      "Ken's Snoop Doggy Doh Mix",
+      "The Simpsons Mix"
+    ],
+    "correctAnswer": "Ken's Snoop Doggy Doh Mix",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Party",
+      "Artist: Alex Party",
+      "Dance",
+      "Remixes",
+      "Source: https://goodymusicproduction.bandcamp.com/album/read-my-lips"
     ],
     "dailyEligible": true
   }
