@@ -8441,7 +8441,8 @@ const questions = [
       "Pop/Rock",
       "Record labels",
       "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
-      "Source: https://www.allmusic.com/album/wanted-mw0000463133"
+      "Source: https://www.allmusic.com/album/wanted-mw0000463133",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-wanted/"
     ],
     "dailyEligible": true
   },
@@ -8464,7 +8465,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Recording",
-      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
+      "Source: https://www.allmusic.com/album/wanted-mw0000463133"
     ],
     "dailyEligible": true
   },
@@ -8495,7 +8497,7 @@ const questions = [
     "id": "music_24358",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which UK albums chart position did Wanted reach?",
+    "question": "What was the UK Official Albums Chart peak of Wanted in 2001?",
     "answers": [
       "Number 3",
       "Number 7",
@@ -8510,7 +8512,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-wanted/"
     ],
     "dailyEligible": true
   },
@@ -8534,7 +8537,8 @@ const questions = [
       "Pop/Rock",
       "Songwriting",
       "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
-      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=65"
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=65",
+      "Source: https://www.allmusic.com/album/wanted-mw0000463133"
     ],
     "dailyEligible": true
   },
@@ -8557,7 +8561,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
+      "Source: https://www.allmusic.com/album/wanted-mw0000463133"
     ],
     "dailyEligible": true
   },
@@ -8581,7 +8586,8 @@ const questions = [
       "Pop/Rock",
       "Covers",
       "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
-      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=65"
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=65",
+      "Source: https://www.allmusic.com/album/wanted-mw0000463133"
     ],
     "dailyEligible": true
   },
@@ -8659,7 +8665,7 @@ const questions = [
     "id": "music_24365",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which pop group performed with Cliff Richard at the Queen's Golden Jubilee concert in 2002?",
+    "question": "Which pop group joined Cliff Richard for one of his songs at the 2002 Party at the Palace concert?",
     "answers": [
       "Atomic Kitten",
       "Westlife",
@@ -8720,7 +8726,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Record labels",
-      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas"
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-cliff-at-christmas/"
     ],
     "dailyEligible": true
   },
@@ -8744,7 +8751,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas",
-      "Source: https://www.qobuz.com/gb-en/album/cliff-at-christmas-cliff-richard/0825646248339"
+      "Source: https://www.qobuz.com/gb-en/album/cliff-at-christmas-cliff-richard/0825646248339",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=72"
     ],
     "dailyEligible": true
   },
@@ -8768,7 +8776,8 @@ const questions = [
       "Pop/Rock",
       "Songwriting",
       "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas",
-      "Source: https://www.qobuz.com/gb-en/album/cliff-at-christmas-cliff-richard/0825646248339"
+      "Source: https://www.qobuz.com/gb-en/album/cliff-at-christmas-cliff-richard/0825646248339",
+      "Source: https://www.qobuz.com/no-en/album/cliff-at-christmas-cliff-richard/0825646248339"
     ],
     "dailyEligible": true
   },
@@ -8799,7 +8808,7 @@ const questions = [
     "id": "music_24371",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What was the UK singles chart peak of Santa's List?",
+    "question": "What was the UK Official Singles Chart peak of Santa's List in 2003?",
     "answers": [
       "Number 5",
       "Number 1",
@@ -8814,7 +8823,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas"
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-santas-list/"
     ],
     "dailyEligible": true
   },
@@ -8822,7 +8832,7 @@ const questions = [
     "id": "music_24372",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What UK albums chart position did Cliff at Christmas reach?",
+    "question": "What was the UK Official Albums Chart peak of Cliff at Christmas in 2003?",
     "answers": [
       "Number 17",
       "Number 9",
@@ -8837,7 +8847,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas"
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-cliff-at-christmas/"
     ],
     "dailyEligible": true
   },
@@ -8860,7 +8871,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas"
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=72"
     ],
     "dailyEligible": true
   },
@@ -8960,7 +8972,7 @@ const questions = [
     "id": "music_24378",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Who produced the title single from Something's Goin' On?",
+    "question": "Who produced Somethin' Is Goin' On, the lead single from Cliff Richard's 2004 album Something's Goin' On?",
     "answers": [
       "Dann Huff",
       "Trey Bruce",
@@ -8975,7 +8987,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/Something%27s_Goin%27_On"
+      "Source: https://en.wikipedia.org/wiki/Something%27s_Goin%27_On",
+      "Source: https://www.allmusic.com/album/somethings-goin-on-mw0000479070/credits"
     ],
     "dailyEligible": true
   },
@@ -9007,7 +9020,7 @@ const questions = [
     "id": "music_24380",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which track backed the 2004 single I Cannot Give You My Love on the edition listed in Cliff Richard's official shop?",
+    "question": "Which song accompanied I Cannot Give You My Love on the 2004 CD single listed in Cliff Richard's official discography?",
     "answers": [
       "For Life",
       "She's All Mine",
@@ -9022,7 +9035,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.cliffrichard.org/shopping/index.cfm/1000"
+      "Source: https://www.cliffrichard.org/shopping/index.cfm/1000",
+      "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
   },
