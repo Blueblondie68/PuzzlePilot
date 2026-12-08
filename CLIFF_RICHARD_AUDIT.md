@@ -1,0 +1,13 @@
+# Cliff Richard — Pack 2002
+
+Status: staged, incomplete, pale pink. No live connection or Render deployment.
+
+- Initial 59 written questions: music_23995–music_24053 inclusive.
+- Pack 2002 not found in the supplied master ZIP or the compared branch file lists. Prior music audit ranges: David Bowie through music_23501, Tom Jones through music_23914, Dasha through music_23994.
+- Master ZIP (6): 1,063 quiz packs. Reviewed Cliff Richard references and selected song/title/fact terms against its pack files. Existing general-bank questions are preserved. Final full-bank semantic duplicate pass and staging-branch ID reconciliation still outstanding.
+- Initial coverage: 1958–1973, including early singles, B-sides, album titles, backing group, television, stage, films, awards, Eurovision, plus the December 2026 chart milestone. Missing title words included.
+- Sources: Cliff's official career chronology and discography, Official Charts, Abbey Road, Eurovision, and secondary corroboration where noted. Source tags retained in each question.
+- Schema checks: contiguous IDs, unique normalised question strings, four distinct answers, correct answer present, and source tag on every entry.
+
+## Resume
+Next candidate music_24054. Deepen 1958–1973 before proceeding chronologically from 1974. Check individual album track lists, songwriters, producers, session credits, film roles, TV series, both Eurovision entries, chart positions and tours, then later albums and singles through December 2026. Include further missing-word questions, collaborations, awards, gospel and stage work. Picture research is separate and must not block written audit. Do not connect to live bank. Retain the existing questions/IDs except necessary verified corrections.
