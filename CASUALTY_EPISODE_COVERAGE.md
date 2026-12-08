@@ -135,6 +135,37 @@
 
 The 1992 programme and craft awards were checked against the [BAFTA Television archive](https://www.bafta.org/awards/television/?award-year=1992) and the [BAFTA TV Craft archive](https://www.bafta.org/awards/tv-craft/?award-year=1992). The four existing awards questions are retained.
 
+## 1993 · Pack 1152
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 2 Jan | [The Ties That Bind](https://www.holby.tv/s7-e16/) | 64175, 64176 | 67479, 67480 | Katie’s diagnosis and custody outcome |
+| 9 Jan | [Life in the Fast Lane](https://www.holby.tv/s7-e17/) | 64177, 64178 | 67481, 67482 | Emily’s outcome and road filming |
+| 16 Jan | [Everybody Needs Somebody](https://www.holby.tv/s7-e18/) | 64179 | 67483, 67484 | Farm and ambulance filming |
+| 23 Jan | [Getting Involved](https://www.holby.tv/s7-e19/) | 64180, 64181 | 67485, 67486 | Tom’s outcome |
+| 30 Jan | [Dividing Loyalties](https://www.holby.tv/s7-e20/) | 64182, 64183 | 67487, 67488 | Conflicting title and Lee’s outcome |
+| 6 Feb | [Family Matters](https://www.holby.tv/s7-e21/) | 64184 | 67489, 67490 | Minor guest credits and criminal case outcome |
+| 13 Feb | [Child’s Play](https://www.holby.tv/s7-e22/) | 64185 | 67491, 67492 | Amy’s longer-term outcome |
+| 20 Feb | [No Cause for Concern](https://www.holby.tv/s7-e23/) | 64186, 64187 | 67493, 67494 | Cargo ship and crash locations |
+| 27 Feb | [Boiling Point](https://www.holby.tv/matt-bardock-previous/) | 64188, 64189, 64190, 64191 | 67495 | Fire unit credits and set location |
+| 18 Sep | [Cat in Hell](https://www.holby.tv/s8-e1/) | 64192, 64193, 64194 | 67496, 67497 | Rail crash filming and minor passengers |
+| 25 Sep | [Riders on the Storm](https://www.holby.tv/s8-e2/) | 64195, 64196 | 67498, 67499 | Storm rescue location and Maggie’s outcome |
+| 2 Oct | [The Final Word](https://www.holby.tv/s8-e3/) | 64197, 64198 | 67500, 67501 | Fairground filming and guest credits |
+| 9 Oct | [No Place to Hide](https://www.holby.tv/s8-e4/) | 64199, 64200 | 67502, 67503 | Children’s rescue and filming site |
+| 16 Oct | [Sunday, Bloody Sunday](https://www.holby.tv/s8-e5/) | 64201, 64202 | 67504, 67505 | Guest credits and criminal case outcome |
+| 23 Oct | [Good Friends](https://www.holby.tv/s8-e6/) | 64203, 64204 | 67506, 67507 | Reg’s family credits and steps filming |
+| 30 Oct | [Kill or Cure](https://www.holby.tv/s8-e7/) | 64205 | 67508, 67509 | Gym filming and Claire’s outcome |
+| 6 Nov | [Born Losers](https://www.holby.tv/s8-e8/) | 64206 | 67510 | Original writing credit and Willy’s outcome |
+| 13 Nov | [High Roller](https://www.holby.tv/s8-e9/) | 64207, 64208 | 67511, 67512 | Conflicting title and original guest credits |
+| 20 Nov | [Deceptions](https://www.holby.tv/s8-e10/) | 64209, 64210 | 67513, 67514 | Pub filming and Lenny’s outcome |
+| 27 Nov | [Give Us This Day](https://www.holby.tv/s8-e11/) | 64211, 64212 | 67515, 67516 | Emma’s final outcome and guest credits |
+| 4 Dec | [Wild Card](https://www.holby.tv/s8-e12/) | 64213 | 67517, 67518 | Original writing credit and family guest credits |
+| 11 Dec | [The Good Life](https://www.holby.tv/s8-e13/) | 64214, 64215 | 67519, 67520 | Baby Jessica’s outcome and guest credits |
+| 18 Dec | [Out to Lunch](https://www.holby.tv/s8-e14/) | 64216, 64217 | 67521, 67522 | Recap header is misdated. Verify restaurant location and final outcomes |
+| 26 Dec | [Comfort and Joy](https://www.holby.tv/s8-e15/) | 64218, 64219, 64220 | 67523, 67524, 67525 | Fire scene location and original guest credits |
+
+The original award questions are retained. [BAFTA Drama Series](https://www.bafta.org/awards/television/?award-year=1993) confirms the programme nomination and the [craft register](https://www.bafta.org/awards/tv-craft/?award-year=1993) records the other nominations.
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.

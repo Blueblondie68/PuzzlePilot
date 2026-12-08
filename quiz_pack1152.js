@@ -1398,5 +1398,1133 @@ module.exports = [
             "Source: https://www.holby.tv/s8-e15/",
             "Source: https://thetvdb.com/series/casualty/allseasons/official"
         ]
+    },
+    {
+        "id": "tv_67479",
+        "question": "Who takes Katie to Holby after she becomes ill in ‘The Ties That Bind’?",
+        "answers": [
+            "Her mother Joan",
+            "Her grandmother Norma",
+            "Her aunt Louise",
+            "Her father Laurence"
+        ],
+        "correctAnswer": "Her father Laurence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Family",
+            "Episode: The Ties That Bind",
+            "Source: https://www.holby.tv/s7-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67480",
+        "question": "What does Nikki tell Ash at the start of ‘The Ties That Bind’?",
+        "answers": [
+            "She has accepted a job abroad",
+            "She has sold their home",
+            "She has lost her job",
+            "She is pregnant"
+        ],
+        "correctAnswer": "She is pregnant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Relationships",
+            "Episode: The Ties That Bind",
+            "Source: https://www.holby.tv/s7-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67481",
+        "question": "Who recognises the hit-and-run driver after he is brought to Holby in ‘Life in the Fast Lane’?",
+        "answers": [
+            "Sara",
+            "Zoe",
+            "Pam",
+            "Emily"
+        ],
+        "correctAnswer": "Sara",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: Life in the Fast Lane",
+            "Source: https://www.holby.tv/s7-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67482",
+        "question": "What injury does Sara suffer when a driver hits three pedestrians in ‘Life in the Fast Lane’?",
+        "answers": [
+            "A broken leg",
+            "A broken jaw",
+            "A dislocated shoulder",
+            "A fractured wrist"
+        ],
+        "correctAnswer": "A broken leg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Patient cases",
+            "Episode: Life in the Fast Lane",
+            "Source: https://www.holby.tv/s7-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67483",
+        "question": "What does Kevin's sister Sonia do for a living in ‘Everybody Needs Somebody’?",
+        "answers": [
+            "She is a teacher",
+            "She is a paramedic",
+            "She is a barrister",
+            "She is a journalist"
+        ],
+        "correctAnswer": "She is a barrister",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest characters",
+            "Episode: Everybody Needs Somebody",
+            "Source: https://www.holby.tv/s7-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67484",
+        "question": "Which paramedic freezes at the sight of the farmer's injuries in ‘Everybody Needs Somebody’?",
+        "answers": [
+            "Josh",
+            "Rimmer",
+            "Ken",
+            "Jane"
+        ],
+        "correctAnswer": "Rimmer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Rescues",
+            "Episode: Everybody Needs Somebody",
+            "Source: https://www.holby.tv/s7-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67485",
+        "question": "What business do Tom's parents run in ‘Getting Involved’?",
+        "answers": [
+            "A taxi firm",
+            "A newsagent's",
+            "A sandwich shop",
+            "A bakery"
+        ],
+        "correctAnswer": "A sandwich shop",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest characters",
+            "Episode: Getting Involved",
+            "Source: https://www.holby.tv/s7-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67486",
+        "question": "What causes Hilda's death in ‘Getting Involved’?",
+        "answers": [
+            "An asthma attack",
+            "A heart attack",
+            "A stroke",
+            "A pulmonary embolism"
+        ],
+        "correctAnswer": "A stroke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Patient cases",
+            "Episode: Getting Involved",
+            "Source: https://www.holby.tv/s7-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67487",
+        "question": "To what nursing rank is Ash promoted in the 30 January 1993 episode of Casualty?",
+        "answers": [
+            "Senior staff nurse",
+            "Clinical nurse specialist",
+            "Nurse tutor",
+            "Charge nurse"
+        ],
+        "correctAnswer": "Senior staff nurse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Career",
+            "Episode: Dividing Loyalties",
+            "Source: https://www.holby.tv/s7-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67488",
+        "question": "What does Rob find in Philip Baker's facial wound in the 30 January 1993 Casualty episode?",
+        "answers": [
+            "A thorn",
+            "A splinter of wood",
+            "A fingernail",
+            "A shard of glass"
+        ],
+        "correctAnswer": "A fingernail",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: Dividing Loyalties",
+            "Source: https://www.holby.tv/s7-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67489",
+        "question": "Which of the two homeless men attacked in ‘Family Matters’ dies?",
+        "answers": [
+            "Neither man",
+            "Leonard",
+            "Both men",
+            "Wilf"
+        ],
+        "correctAnswer": "Leonard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: Family Matters",
+            "Source: https://www.holby.tv/s7-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67490",
+        "question": "Who wrote the February 1993 episode ‘Family Matters’?",
+        "answers": [
+            "Stephen Wyatt",
+            "Sam Snape",
+            "Robin Mukherjee",
+            "Bryan Elsley"
+        ],
+        "correctAnswer": "Robin Mukherjee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Production",
+            "Episode: Family Matters",
+            "Source: https://www.holby.tv/s7-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67491",
+        "question": "What birthday ritual leaves Amy paralysed in ‘Child’s Play’?",
+        "answers": [
+            "A game of musical chairs",
+            "A jumping contest",
+            "A blindfolded race",
+            "The bumps"
+        ],
+        "correctAnswer": "The bumps",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Accidents",
+            "Episode: Child’s Play",
+            "Source: https://www.holby.tv/s7-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67492",
+        "question": "Who wrote ‘Child’s Play’, the 1993 episode in which Charlie sees a psychiatrist?",
+        "answers": [
+            "Jacqueline Holborough",
+            "Catherine Johnson",
+            "Robin Mukherjee",
+            "Peter Bowker"
+        ],
+        "correctAnswer": "Jacqueline Holborough",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Production",
+            "Episode: Child’s Play",
+            "Source: https://www.holby.tv/s7-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67493",
+        "question": "In which city does Rob get a job in general surgery in ‘No Cause for Concern’?",
+        "answers": [
+            "Brighton",
+            "Portsmouth",
+            "Bournemouth",
+            "Southampton"
+        ],
+        "correctAnswer": "Southampton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Career",
+            "Episode: No Cause for Concern",
+            "Source: https://www.holby.tv/s7-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67494",
+        "question": "What is Han's rank aboard the cargo ship in ‘No Cause for Concern’?",
+        "answers": [
+            "Chief engineer",
+            "Ship's doctor",
+            "First officer",
+            "Captain"
+        ],
+        "correctAnswer": "First officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest characters",
+            "Episode: No Cause for Concern",
+            "Source: https://www.holby.tv/s7-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67495",
+        "question": "Where in the hospital does Terry start the fire in ‘Boiling Point’?",
+        "answers": [
+            "In the ambulance bay",
+            "In the operating theatre",
+            "In the canteen",
+            "In the basement"
+        ],
+        "correctAnswer": "In the basement",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Major incidents",
+            "Episode: Boiling Point",
+            "Source: https://www.holby.tv/matt-bardock-previous/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_67496",
+        "question": "Which city has Charlie been visiting on holiday before returning to Holby in ‘Cat in Hell’?",
+        "answers": [
+            "Lisbon",
+            "Athens",
+            "Rome",
+            "Istanbul"
+        ],
+        "correctAnswer": "Istanbul",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Staff storylines",
+            "Episode: Cat in Hell",
+            "Source: https://www.holby.tv/s8-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67497",
+        "question": "Whose appointment as clinical nurse specialist upsets Ash in ‘Cat in Hell’?",
+        "answers": [
+            "Helen Chatsworth's",
+            "Adele Beckford's",
+            "Karen Goodliffe's",
+            "Ken Hodges's"
+        ],
+        "correctAnswer": "Ken Hodges's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Career",
+            "Episode: Cat in Hell",
+            "Source: https://www.holby.tv/s8-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67498",
+        "question": "What does the car carrying Jim, Maggie and Joanna collide with in ‘Riders on the Storm’?",
+        "answers": [
+            "A collapsed wall",
+            "An overturned lorry",
+            "A power pylon",
+            "A falling tree"
+        ],
+        "correctAnswer": "A falling tree",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: Riders on the Storm",
+            "Source: https://www.holby.tv/s8-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67499",
+        "question": "Which porter joins Holby in ‘Riders on the Storm’?",
+        "answers": [
+            "Ken Hodges",
+            "Frankie Drummer",
+            "Kuba Trzcinski",
+            "Jimmy Powell"
+        ],
+        "correctAnswer": "Frankie Drummer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Arrivals",
+            "Episode: Riders on the Storm",
+            "Source: https://www.holby.tv/s8-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67500",
+        "question": "What kind of course does Jane enrol in during ‘The Final Word’?",
+        "answers": [
+            "Counselling",
+            "Physiotherapy",
+            "Administration",
+            "Nursing"
+        ],
+        "correctAnswer": "Administration",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Career",
+            "Episode: The Final Word",
+            "Source: https://www.holby.tv/s8-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67501",
+        "question": "What does Kevin sabotage before several teenagers are injured in ‘The Final Word’?",
+        "answers": [
+            "A motocross bike",
+            "A railway signal",
+            "A fairground ride",
+            "A hotel lift"
+        ],
+        "correctAnswer": "A fairground ride",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: The Final Word",
+            "Source: https://www.holby.tv/s8-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67502",
+        "question": "What is the name of Ken's former boyfriend who comes to see him in ‘No Place to Hide’?",
+        "answers": [
+            "Frankie",
+            "Peter",
+            "Chris",
+            "Colin"
+        ],
+        "correctAnswer": "Colin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Relationships",
+            "Episode: No Place to Hide",
+            "Source: https://www.holby.tv/s8-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67503",
+        "question": "Who suspends Norma after she insults him in ‘No Place to Hide’?",
+        "answers": [
+            "Mike Barratt",
+            "Charlie Fairhead",
+            "Mark Calder",
+            "Ken Hodges"
+        ],
+        "correctAnswer": "Mark Calder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Hospital administration",
+            "Episode: No Place to Hide",
+            "Source: https://www.holby.tv/s8-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67504",
+        "question": "What is the name of Kathy's father in ‘Sunday, Bloody Sunday’?",
+        "answers": [
+            "Mark",
+            "Peter",
+            "Chris",
+            "Ian"
+        ],
+        "correctAnswer": "Peter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest characters",
+            "Episode: Sunday, Bloody Sunday",
+            "Source: https://www.holby.tv/s8-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67505",
+        "question": "Who wrote the 1993 episode ‘Sunday, Bloody Sunday’?",
+        "answers": [
+            "Scott Cherry",
+            "Greg Snow",
+            "Neil McKay",
+            "Andrew Holden"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Production",
+            "Episode: Sunday, Bloody Sunday",
+            "Source: https://www.holby.tv/s8-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67506",
+        "question": "What is Norma chasing the boy for when she falls down the steps in ‘Good Friends’?",
+        "answers": [
+            "He stole her purse",
+            "He took her shopping",
+            "He knocked over her bicycle",
+            "He ran off with her video rental"
+        ],
+        "correctAnswer": "He stole her purse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Staff storylines",
+            "Episode: Good Friends",
+            "Source: https://www.holby.tv/s8-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67507",
+        "question": "What does Norma tell Duffy she has been struggling with in ‘Good Friends’?",
+        "answers": [
+            "Asthma",
+            "Insomnia following a night shift",
+            "The menopause",
+            "Migraines"
+        ],
+        "correctAnswer": "The menopause",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Patient cases",
+            "Episode: Good Friends",
+            "Source: https://www.holby.tv/s8-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67508",
+        "question": "In which sport does Claire Hollis train with her father in ‘Kill or Cure’?",
+        "answers": [
+            "Athletics",
+            "Swimming",
+            "Gymnastics",
+            "Ice skating"
+        ],
+        "correctAnswer": "Gymnastics",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: Kill or Cure",
+            "Source: https://www.holby.tv/s8-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67509",
+        "question": "What has Claire left at her mother's house before training in ‘Kill or Cure’?",
+        "answers": [
+            "Her inhaler",
+            "Her glasses",
+            "Her knee brace",
+            "Her hearing aid"
+        ],
+        "correctAnswer": "Her inhaler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Patient cases",
+            "Episode: Kill or Cure",
+            "Source: https://www.holby.tv/s8-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67510",
+        "question": "What part of his front door has Willy wired up in ‘Born Losers’?",
+        "answers": [
+            "The hinge",
+            "The letterbox",
+            "The handle",
+            "The knocker"
+        ],
+        "correctAnswer": "The handle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: Born Losers",
+            "Source: https://www.holby.tv/s8-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67511",
+        "question": "What injury does guest character Sandra suffer when a car hits the vehicle she is in during the 13 November 1993 episode?",
+        "answers": [
+            "A spinal fracture",
+            "A broken arm",
+            "A fractured jaw",
+            "A broken leg"
+        ],
+        "correctAnswer": "A broken leg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: High Roller",
+            "Source: https://www.holby.tv/s8-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67512",
+        "question": "Who invites guest character Sandra to watch a car race in the 13 November 1993 episode?",
+        "answers": [
+            "Her brother Chris",
+            "Her husband Kevin",
+            "Her neighbour Tom",
+            "Her colleague Mark"
+        ],
+        "correctAnswer": "Her neighbour Tom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest characters",
+            "Episode: High Roller",
+            "Source: https://www.holby.tv/s8-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67513",
+        "question": "What does Lenny use to make money in the pubs he visits in ‘Deceptions’?",
+        "answers": [
+            "Pool tables",
+            "Karaoke competitions",
+            "Darts tournaments",
+            "Quiz machines"
+        ],
+        "correctAnswer": "Quiz machines",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: Deceptions",
+            "Source: https://www.holby.tv/s8-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67514",
+        "question": "What career does Lenny's wife want to return to in ‘Deceptions’?",
+        "answers": [
+            "Singing",
+            "Nursing",
+            "Teaching",
+            "Acting"
+        ],
+        "correctAnswer": "Singing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest characters",
+            "Episode: Deceptions",
+            "Source: https://www.holby.tv/s8-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67515",
+        "question": "Who is the leader of the group Emma Hayes belongs to in ‘Give Us This Day’?",
+        "answers": [
+            "Tom",
+            "Peter",
+            "Ian",
+            "Abraham"
+        ],
+        "correctAnswer": "Abraham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest characters",
+            "Episode: Give Us This Day",
+            "Source: https://www.holby.tv/s8-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67516",
+        "question": "Who persuades Emma Hayes to let the team run tests in ‘Give Us This Day’?",
+        "answers": [
+            "Ken Hodges",
+            "Mark Calder",
+            "Tom Harley",
+            "Rob Khalefa"
+        ],
+        "correctAnswer": "Tom Harley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Patient cases",
+            "Episode: Give Us This Day",
+            "Source: https://www.holby.tv/s8-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67517",
+        "question": "What does seven-year-old Nicky fall off before being taken to Holby in ‘Wild Card’?",
+        "answers": [
+            "A climbing frame",
+            "A bicycle",
+            "A bunk bed",
+            "A garden swing"
+        ],
+        "correctAnswer": "A garden swing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Accidents",
+            "Episode: Wild Card",
+            "Source: https://www.holby.tv/s8-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67518",
+        "question": "What do the HIV test results show about Janice and her son in ‘Wild Card’?",
+        "answers": [
+            "Both test negative",
+            "Janice tests negative and her son tests positive",
+            "Both test positive",
+            "Janice tests positive and her son tests negative"
+        ],
+        "correctAnswer": "Janice tests positive and her son tests negative",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Patient cases",
+            "Episode: Wild Card",
+            "Source: https://www.holby.tv/s8-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67519",
+        "question": "Whom does Duffy encourage to consider taking over as sister in ‘The Good Life’?",
+        "answers": [
+            "Helen Chatsworth",
+            "Mary Skillet",
+            "Ash",
+            "Adele Beckford"
+        ],
+        "correctAnswer": "Adele Beckford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Career",
+            "Episode: The Good Life",
+            "Source: https://www.holby.tv/s8-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67520",
+        "question": "Who wrote ‘The Good Life’, the episode featuring Duffy's last shift before leaving Holby in 1993?",
+        "answers": [
+            "Neil McKay",
+            "Greg Snow",
+            "Scott Cherry",
+            "Susan Wilkins"
+        ],
+        "correctAnswer": "Susan Wilkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Production",
+            "Episode: The Good Life",
+            "Source: https://www.holby.tv/s8-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67521",
+        "question": "What is Gio's job at Les Sylphides in ‘Out to Lunch’?",
+        "answers": [
+            "Waiter",
+            "Pastry chef",
+            "Restaurant manager",
+            "Wine supplier"
+        ],
+        "correctAnswer": "Pastry chef",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest characters",
+            "Episode: Out to Lunch",
+            "Source: https://www.holby.tv/s8-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67522",
+        "question": "What does the meat chef hit Gio with to stop his attack on Victor in ‘Out to Lunch’?",
+        "answers": [
+            "A bread board",
+            "A saucepan",
+            "A serving tray",
+            "A rolling pin"
+        ],
+        "correctAnswer": "A bread board",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cases",
+            "Episode: Out to Lunch",
+            "Source: https://www.holby.tv/s8-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67523",
+        "question": "Which locum SHO starts work in the 1993 Boxing Day episode ‘Comfort and Joy’?",
+        "answers": [
+            "Dave Masters",
+            "Andrew Bower",
+            "Tom Harley",
+            "Rob Khalefa"
+        ],
+        "correctAnswer": "Dave Masters",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Arrivals",
+            "Episode: Comfort and Joy",
+            "Source: https://www.holby.tv/s8-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67524",
+        "question": "What injury does John sustain while demonstrating an exercise machine in ‘Comfort and Joy’?",
+        "answers": [
+            "A torn knee ligament",
+            "A broken wrist",
+            "A dislocated shoulder",
+            "A fractured rib"
+        ],
+        "correctAnswer": "A dislocated shoulder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Patient cases",
+            "Episode: Comfort and Joy",
+            "Source: https://www.holby.tv/s8-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67525",
+        "question": "Who wrote the 1993 Boxing Day episode ‘Comfort and Joy’?",
+        "answers": [
+            "Stephen Wyatt",
+            "Ginnie Hole",
+            "Jacqueline Holborough",
+            "Barbara Machin"
+        ],
+        "correctAnswer": "Barbara Machin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Production",
+            "Episode: Comfort and Joy",
+            "Source: https://www.holby.tv/s8-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
     }
 ];
