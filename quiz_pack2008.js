@@ -70,7 +70,8 @@ const questions = [
       "Dance",
       "Line-up",
       "Source: https://decadesofdance.uk/guests/alex-party",
-      "Source: https://www.unitoneentertainment.co.uk/product/alex-party/"
+      "Source: https://www.unitoneentertainment.co.uk/product/alex-party/",
+      "Source: https://www.islandfm.com/radio/music/alex-party/"
     ],
     "dailyEligible": true
   },
@@ -402,7 +403,8 @@ const questions = [
       "Artist: Alex Party",
       "Dance",
       "Remixes",
-      "Source: https://goodymusicproduction.bandcamp.com/album/read-my-lips"
+      "Source: https://goodymusicproduction.bandcamp.com/album/read-my-lips",
+      "Source: https://us.rarevinyl.com/products/alex-party-read-my-lips-uk-cd-single-cd5-syscd30-449562"
     ],
     "dailyEligible": true
   },
@@ -705,7 +707,8 @@ const questions = [
       "Dance",
       "Record labels",
       "Source: https://dnrvinyl.co.uk/product/alex-party-alex-party-2/",
-      "Source: https://energyflashrecords.co.uk/search.phtml?artistexact=Alex+Party"
+      "Source: https://energyflashrecords.co.uk/search.phtml?artistexact=Alex+Party",
+      "Source: https://www.ebay.co.uk/p/540310073"
     ],
     "dailyEligible": true
   },
@@ -847,7 +850,8 @@ const questions = [
       "Dance",
       "Compilations",
       "Source: https://www.nowmusicwiki.com/index.php/Alex_Party_-_Don%27t_Give_Me_Your_Life",
-      "Source: https://www.nowmusicwiki.com/index.php/Alex_Party"
+      "Source: https://www.nowmusicwiki.com/index.php/Alex_Party",
+      "Source: https://www.youtube.com/watch?v=7qNT6iSrg6M"
     ],
     "dailyEligible": true
   },
@@ -939,7 +943,8 @@ const questions = [
       "Artist: Alex Party",
       "Dance",
       "Career",
-      "Source: https://activetalentagency.com/roster/alex-party/"
+      "Source: https://activetalentagency.com/roster/alex-party/",
+      "Source: https://exactia.co.uk/artist/alex-party/"
     ],
     "dailyEligible": true
   },
@@ -1055,7 +1060,8 @@ const questions = [
       "Artist: Alex Party",
       "Dance",
       "UK dance charts",
-      "Source: https://www.officialcharts.com/artist/28431/alex-party/"
+      "Source: https://www.officialcharts.com/artist/28431/alex-party/",
+      "Source: https://www.officialcharts.com/songs/alex-party-read-my-lips/"
     ],
     "dailyEligible": true
   },
@@ -1087,7 +1093,7 @@ const questions = [
     "id": "music_25066",
     "category": "Music",
     "topic": "Alex Party",
-    "question": "In which year did Shanie release her own remake of Don't Give Me Your Life?",
+    "question": "In which year was Shanie's remake of Don't Give Me Your Life released with an accompanying music video?",
     "answers": [
       "1998",
       "2002",
@@ -1103,7 +1109,8 @@ const questions = [
       "Dance",
       "Solo recordings",
       "Source: https://www.nts.live/artists/97692-alex-party",
-      "Source: https://www.worldradiohistory.com/UK/Music-Week/2008/2008-01-26-Music-Week.pdf#page=39"
+      "Source: https://www.worldradiohistory.com/UK/Music-Week/2008/2008-01-26-Music-Week.pdf#page=39",
+      "Source: https://www.puredjs.com/artists/alex-party"
     ],
     "dailyEligible": true
   },
@@ -1126,7 +1133,32 @@ const questions = [
       "Artist: Alex Party",
       "Dance",
       "Remixes",
-      "Source: https://goodymusicproduction.bandcamp.com/album/read-my-lips"
+      "Source: https://goodymusicproduction.bandcamp.com/album/read-my-lips",
+      "Source: https://us.rarevinyl.com/products/alex-party-read-my-lips-uk-cd-single-cd5-syscd30-449562"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25068",
+    "category": "Music",
+    "topic": "Alex Party",
+    "question": "What was the peak position of Don't Give Me Your Life on Billboard's US dance club chart?",
+    "answers": [
+      "2",
+      "5",
+      "10",
+      "15"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Party",
+      "Artist: Alex Party",
+      "Dance",
+      "US charts",
+      "Source: https://www.musicvf.com/song.php?id=1659&title=Don%27t+Give+Me+Your+Life+by+Alex+Party",
+      "Source: https://en.wikipedia.org/wiki/Don%27t_Give_Me_Your_Life"
     ],
     "dailyEligible": true
   }
