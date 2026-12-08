@@ -3382,5 +3382,49 @@ module.exports = [
             "Awards",
             "Source: https://www.digitalspy.com/soaps/eastenders/a342413/inside-soap-awards-2011-the-full-winners-list/"
         ]
+    },
+    {
+        "id": "tv_68643",
+        "question": "Which Casualty episode earned Dana Fainaru the Writers' Guild's Best Continuing Drama award in 2011?",
+        "answers": [
+            "Place of Safety",
+            "A Quiet Life",
+            "A Lion Roars",
+            "Duty of Care"
+        ],
+        "correctAnswer": "Place of Safety",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2011",
+            "Casualty (2011)",
+            "Awards",
+            "Source: https://writersguild.org.uk/writers-guild-awards-2011/"
+        ]
+    },
+    {
+        "id": "tv_68644",
+        "question": "Which Casualty cast member won Entertainer of the Year at the 2011 Stonewall Awards?",
+        "answers": [
+            "Georgia Taylor",
+            "Suzanne Packer",
+            "Sunetra Sarker",
+            "Jane Hazlegrove"
+        ],
+        "correctAnswer": "Jane Hazlegrove",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2011",
+            "Casualty (2011)",
+            "Awards",
+            "Source: https://lgbthistoryuk.org/wiki/Stonewall_Awards_2011"
+        ]
     }
 ];

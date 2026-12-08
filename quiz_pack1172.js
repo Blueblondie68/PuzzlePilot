@@ -3966,5 +3966,144 @@ module.exports = [
             "Source: https://www.holby.tv/s18-e17/",
             "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
         ]
+    },
+    {
+        "id": "tv_68636",
+        "question": "Where is Lorna when she dies after the carjacking in Casualty's ‘Side Effects’?",
+        "answers": [
+            "At the roadside",
+            "In Resus",
+            "In intensive care",
+            "In the ambulance"
+        ],
+        "correctAnswer": "In Resus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Patient outcomes",
+            "Episode: S17E29 Side Effects",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_68637",
+        "question": "On which heritage railway was the 2003 Casualty double train crash in ‘End of the Line’ filmed?",
+        "answers": [
+            "Severn Valley Railway",
+            "West Somerset Railway",
+            "Bluebell Railway",
+            "Nene Valley Railway"
+        ],
+        "correctAnswer": "Nene Valley Railway",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Filming",
+            "Episode: S18E01 End of the Line Part One",
+            "Source: https://www.discoverpeterborough.co.uk/peterborough-on-screen-films-and-tv-shows-filmed-in-the-city/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68638",
+        "question": "Who plays Nelson, who is trapped in the wreckage with Anna in the first part of Casualty's ‘End of the Line’?",
+        "answers": [
+            "Daniel Ainsleigh",
+            "Tony Osoba",
+            "Emmanuel Ighodaro",
+            "Victor McGuire"
+        ],
+        "correctAnswer": "Emmanuel Ighodaro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Guest cast",
+            "Episode: S18E01 End of the Line Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68639",
+        "question": "Who plays Rachel Rees, whose baby is delivered by Lara in the first part of Casualty's ‘End of the Line’?",
+        "answers": [
+            "Georgina Bouzova",
+            "Rebekah Joy Gilgan",
+            "Maxine Evans",
+            "Rhea Bailey"
+        ],
+        "correctAnswer": "Rebekah Joy Gilgan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Guest cast",
+            "Episode: S18E01 End of the Line Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68640",
+        "question": "What treatment does Anna refuse as her condition deteriorates in Casualty's ‘Breathe Deeply’?",
+        "answers": [
+            "Dialysis",
+            "Ventilation",
+            "Chest physiotherapy",
+            "A blood transfusion"
+        ],
+        "correctAnswer": "Ventilation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Patient outcomes",
+            "Episode: S18E03 Breathe Deeply",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
+    },
+    {
+        "id": "tv_68641",
+        "question": "Who plays Steven Williams, the homeless patient Roxy brings to the ED in Casualty's ‘Breathe Deeply’?",
+        "answers": [
+            "Emmanuel Ighodaro",
+            "Peter Ash",
+            "Daniel Ainsleigh",
+            "David Armand"
+        ],
+        "correctAnswer": "David Armand",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Guest cast",
+            "Episode: S18E03 Breathe Deeply",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_18"
+        ]
     }
 ];

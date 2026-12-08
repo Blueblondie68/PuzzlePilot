@@ -1952,5 +1952,28 @@ module.exports = [
             "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
             "Source: https://www.holby.tv/series-5/"
         ]
+    },
+    {
+        "id": "tv_68626",
+        "question": "Who plays Eric Hogarth in Casualty's ‘Street Life’?",
+        "answers": [
+            "Derek Benfield",
+            "Joseph Brady",
+            "Tim Healy",
+            "Eamon Boland"
+        ],
+        "correctAnswer": "Derek Benfield",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest cast",
+            "Episode: Street Life",
+            "Source: https://www.tvmaze.com/characters/151969/casualty-eric-hogarth"
+        ]
     }
 ];

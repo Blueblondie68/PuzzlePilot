@@ -2688,5 +2688,28 @@ module.exports = [
             "Awards",
             "Source: https://www.digitalspy.com/soaps/eastenders/a786128/eastenders-adam-woodyatt-and-casualty-win-prizes-at-the-tric-awards-2016/"
         ]
+    },
+    {
+        "id": "tv_68649",
+        "question": "What does Jess decide about her relationship with Nikki after the fire in Casualty's ‘Lie to Me’?",
+        "answers": [
+            "She asks Nikki to move back in",
+            "She asks Dixie to bring Nikki home",
+            "She agrees to move away with Nikki",
+            "She ends the relationship"
+        ],
+        "correctAnswer": "She ends the relationship",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Patient outcomes",
+            "Episode: Lie to Me",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
     }
 ];

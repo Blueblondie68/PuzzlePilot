@@ -3367,5 +3367,74 @@ module.exports = [
             "Web special",
             "Source: https://www.holby.tv/new-cast-introduction/"
         ]
+    },
+    {
+        "id": "tv_68645",
+        "question": "Who plays Finlay ‘Snapper’ Morgan in Casualty's ‘I'll See You in My Dreams’?",
+        "answers": [
+            "Peter Ash",
+            "David Armand",
+            "Tom Georgeson",
+            "Tony Osoba"
+        ],
+        "correctAnswer": "Tom Georgeson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Episode: I'll See You in My Dreams",
+            "Source: https://www.tvmaze.com/characters/156544/casualty-finlay-snapper-morgan"
+        ]
+    },
+    {
+        "id": "tv_68646",
+        "question": "Who is credited as the director of Casualty's 2012 webisode ‘Nurse Factor’?",
+        "answers": [
+            "Sunetra Sarker",
+            "Anne Edyvean",
+            "Simon Norman",
+            "Gareth Bryn"
+        ],
+        "correctAnswer": "Simon Norman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Production",
+            "Episode: Nurse Factor",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_specials"
+        ]
+    },
+    {
+        "id": "tv_68647",
+        "question": "Who is credited as the writer of Casualty's 2012 webisode ‘Nurse Factor’?",
+        "answers": [
+            "Catrin Clarke",
+            "Matt Redd",
+            "Janine H. Jones",
+            "David P. Davis"
+        ],
+        "correctAnswer": "Janine H. Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Production",
+            "Episode: Nurse Factor",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_specials"
+        ]
     }
 ];

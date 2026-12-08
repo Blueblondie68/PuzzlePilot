@@ -3729,5 +3729,28 @@ module.exports = [
             "Awards",
             "Source: https://www.digitalspy.com/soaps/a92054/digital-spy-soap-awards-2008-the-winners/"
         ]
+    },
+    {
+        "id": "tv_68642",
+        "question": "What mistake does Toby make while operating on Holly in Casualty's ‘Salt and Sugar’?",
+        "answers": [
+            "He misses a severed tendon",
+            "He treats the wrong ankle",
+            "He uses the wrong type of cast",
+            "He misaligns the pins"
+        ],
+        "correctAnswer": "He misaligns the pins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Patient outcomes",
+            "Episode: Salt and Sugar",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
     }
 ];

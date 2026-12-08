@@ -2042,5 +2042,99 @@ module.exports = [
             "Source: https://www.tvmaze.com/episodes/64258/casualty/7x15-silent-night",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
         ]
+    },
+    {
+        "id": "tv_68627",
+        "question": "Which airport was used for the exterior aircraft crash set in Casualty's ‘Cascade’?",
+        "answers": [
+            "Bristol Airport",
+            "Birmingham Airport",
+            "Cardiff Airport",
+            "Gatwick Airport"
+        ],
+        "correctAnswer": "Bristol Airport",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1992",
+            "Casualty (1992)",
+            "Filming",
+            "Episode: Cascade",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_6",
+            "Source: https://www.imdb.com/title/tt0537198/"
+        ]
+    },
+    {
+        "id": "tv_68628",
+        "question": "Who plays Jean Collins in Casualty's plane-crash episode ‘Cascade’?",
+        "answers": [
+            "Sharon Morgan",
+            "Anna Chancellor",
+            "Saskia Howard-Clarke",
+            "Hilary Mason"
+        ],
+        "correctAnswer": "Sharon Morgan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1992",
+            "Casualty (1992)",
+            "Guest cast",
+            "Episode: Cascade",
+            "Source: https://www.tvmaze.com/characters/152334/casualty-jean-collins"
+        ]
+    },
+    {
+        "id": "tv_68629",
+        "question": "Who plays Richard, the man brought in with a crossbow injury in Casualty's ‘Body Politic’?",
+        "answers": [
+            "David Gwillim",
+            "David Lloyd",
+            "Michael Jenner",
+            "Simon Nichols"
+        ],
+        "correctAnswer": "Simon Nichols",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1992",
+            "Casualty (1992)",
+            "Guest cast",
+            "Episode: Body Politic",
+            "Source: https://www.tvmaze.com/characters/152357/casualty-richard",
+            "Source: https://www.holby.tv/s7-e3/"
+        ]
+    },
+    {
+        "id": "tv_68630",
+        "question": "What brings the person who shot Richard into the ED in Casualty's ‘Body Politic’?",
+        "answers": [
+            "A collision with a lorry",
+            "A fall down stairs",
+            "A fall from a motorbike",
+            "A cut while repairing a van"
+        ],
+        "correctAnswer": "A fall from a motorbike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1992",
+            "Casualty (1992)",
+            "Patient outcomes",
+            "Episode: Body Politic",
+            "Source: https://www.holby.tv/s7-e3/"
+        ]
     }
 ];

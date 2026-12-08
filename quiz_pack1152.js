@@ -2526,5 +2526,75 @@ module.exports = [
             "Source: https://www.holby.tv/s8-e15/",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
         ]
+    },
+    {
+        "id": "tv_68631",
+        "question": "What damage is found after Emily's overdose in Casualty's ‘Life in the Fast Lane’?",
+        "answers": [
+            "Terminal liver damage",
+            "Permanent hearing loss",
+            "Damage to a heart valve",
+            "A collapsed lung"
+        ],
+        "correctAnswer": "Terminal liver damage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Patient outcomes",
+            "Episode: Life in the Fast Lane",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_7"
+        ]
+    },
+    {
+        "id": "tv_68632",
+        "question": "Who plays Emma Hayes, the young cult member in Casualty's ‘Give Us This Day’?",
+        "answers": [
+            "Anna Chancellor",
+            "Gabrielle Lloyd",
+            "Helen Baxendale",
+            "Sharon Morgan"
+        ],
+        "correctAnswer": "Helen Baxendale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Guest cast",
+            "Episode: Give Us This Day",
+            "Source: https://www.tvmaze.com/characters/152675/casualty-emma-hayes",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_68633",
+        "question": "Who does Emma leave with after Tom persuades her to accept treatment in Casualty's ‘Give Us This Day’?",
+        "answers": [
+            "Her father",
+            "Mike Howlett",
+            "Jennifer",
+            "Abraham"
+        ],
+        "correctAnswer": "Abraham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1993",
+            "Casualty (1993)",
+            "Patient outcomes",
+            "Episode: Give Us This Day",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
     }
 ];

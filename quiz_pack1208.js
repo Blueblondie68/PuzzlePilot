@@ -2529,5 +2529,73 @@ module.exports = [
             "Episode: Series 35, Episode 28",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_35"
         ]
+    },
+    {
+        "id": "tv_68659",
+        "question": "What does Ollie's MRI reveal in the Casualty episode of 31 July 2021?",
+        "answers": [
+            "A pituitary tumour",
+            "A cerebral aneurysm",
+            "A Chiari 1 malformation",
+            "A subdural haematoma"
+        ],
+        "correctAnswer": "A Chiari 1 malformation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2021",
+            "Casualty (2021)",
+            "Patient outcomes",
+            "Episode: Series 35, Episode 29",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_35"
+        ]
+    },
+    {
+        "id": "tv_68660",
+        "question": "Who plays Lauren ‘Ren’ Kearn in Casualty's ‘Broken’?",
+        "answers": [
+            "Rebecca Calienda",
+            "Shalisha James-Davis",
+            "Donna Sherifi",
+            "Jaimi Barbakoff"
+        ],
+        "correctAnswer": "Rebecca Calienda",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2021",
+            "Casualty (2021)",
+            "Guest cast",
+            "Episode: Broken",
+            "Source: https://www.tvmaze.com/characters/916815/casualty-lauren-ren-kearn"
+        ]
+    },
+    {
+        "id": "tv_68661",
+        "question": "Which Casualty actor was shortlisted for Newcomer at the 2021 National Television Awards?",
+        "answers": [
+            "Jacey Sallés",
+            "Adele James",
+            "Gabriella Leon",
+            "Olivia D'Lima"
+        ],
+        "correctAnswer": "Olivia D'Lima",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2021",
+            "Casualty (2021)",
+            "Awards",
+            "Source: https://www.radiotimes.com/tv/entertainment/ntas-2021-winners-full-list-national-television-awards-newsupdate/"
+        ]
     }
 ];

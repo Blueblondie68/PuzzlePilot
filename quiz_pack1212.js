@@ -1831,5 +1831,50 @@ module.exports = [
             "Awards",
             "Source: https://rts.org.uk/article/winners-announced-rts-programme-awards-2023"
         ]
+    },
+    {
+        "id": "tv_68667",
+        "question": "What condition does the young woman need surgery for after the head-on crash in Casualty's ‘IOU’?",
+        "answers": [
+            "Spinal shock",
+            "A fractured pelvis",
+            "A punctured lung",
+            "A torn spleen"
+        ],
+        "correctAnswer": "Spinal shock",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Patient outcomes",
+            "Episode: IOU",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
+    },
+    {
+        "id": "tv_68668",
+        "question": "Which series won the 2023 BAFTA Cymru Television Drama award, for which Casualty was nominated?",
+        "answers": [
+            "In My Skin",
+            "Persona",
+            "The Lazarus Project",
+            "Steeltown Murders"
+        ],
+        "correctAnswer": "The Lazarus Project",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Awards",
+            "Source: https://www.bafta.org/awards/cymru/television-drama-cymru/"
+        ]
     }
 ];

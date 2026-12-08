@@ -1814,5 +1814,49 @@ module.exports = [
             "Awards",
             "Source: https://rts.org.uk/award/rts-programme-awards-2024"
         ]
+    },
+    {
+        "id": "tv_68669",
+        "question": "Which series won the 2024 BAFTA Cymru Television Drama award, ahead of Casualty and Pren Ar Y Bryn?",
+        "answers": [
+            "Steeltown Murders",
+            "The Lazarus Project",
+            "In My Skin",
+            "Lost Boys and Fairies"
+        ],
+        "correctAnswer": "Steeltown Murders",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Awards",
+            "Source: https://www.bafta.org/awards/cymru/television-drama-cymru/"
+        ]
+    },
+    {
+        "id": "tv_68670",
+        "question": "At which 2024 industry awards did Casualty win Best Soap/Continuing Drama, with the judges highlighting its improvised paramedic episode?",
+        "answers": [
+            "RTS Programme Awards",
+            "National Television Awards",
+            "Broadcast Awards",
+            "TV Choice Awards"
+        ],
+        "correctAnswer": "Broadcast Awards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Awards",
+            "Source: https://www.broadcastnow.co.uk/winners/best-soap/continuing-drama-casualty/5190259.article"
+        ]
     }
 ];

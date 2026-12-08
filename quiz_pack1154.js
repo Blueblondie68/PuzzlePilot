@@ -2171,5 +2171,51 @@ module.exports = [
             "Source: https://www.holby.tv/s9-e13/",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
         ]
+    },
+    {
+        "id": "tv_68634",
+        "question": "Who plays Marian Ford in Casualty's ‘Keeping It in the Family’?",
+        "answers": [
+            "Anna Chancellor",
+            "Sharon Morgan",
+            "Helen Baxendale",
+            "Gabrielle Lloyd"
+        ],
+        "correctAnswer": "Gabrielle Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest cast",
+            "Episode: Keeping It in the Family",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_68635",
+        "question": "What is the relationship between Marian and Ruth in Casualty's ‘Keeping It in the Family’?",
+        "answers": [
+            "They are mother and daughter",
+            "They are cousins",
+            "They are sisters",
+            "They are stepsisters"
+        ],
+        "correctAnswer": "They are sisters",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Patient outcomes",
+            "Episode: Keeping It in the Family",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
     }
 ];

@@ -1969,5 +1969,28 @@ module.exports = [
             "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
             "Source: https://www.holby.tv/series-4/"
         ]
+    },
+    {
+        "id": "tv_68625",
+        "question": "Who plays Ken Gardiner in Casualty's ‘Victim of Circumstances’?",
+        "answers": [
+            "Derek Benfield",
+            "Tim Healy",
+            "Trevor Peacock",
+            "Joseph Brady"
+        ],
+        "correctAnswer": "Tim Healy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cast",
+            "Episode: Victim of Circumstances",
+            "Source: https://www.tvmaze.com/characters/151829/casualty-ken-gardiner"
+        ]
     }
 ];

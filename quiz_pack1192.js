@@ -3067,5 +3067,28 @@ module.exports = [
             "Awards",
             "Source: https://www.digitalspy.com/soaps/coronation-street/a525238/inside-soap-awards-2013-winners-list-in-full/"
         ]
+    },
+    {
+        "id": "tv_68648",
+        "question": "Who plays Lucy Packard in Casualty's ‘Waiting for a Star to Fall’?",
+        "answers": [
+            "Katy Carmichael",
+            "Lucy Russell",
+            "Grace Cassidy",
+            "Selin Hizli"
+        ],
+        "correctAnswer": "Selin Hizli",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2013",
+            "Casualty (2013)",
+            "Guest cast",
+            "Episode: Waiting for a Star to Fall",
+            "Source: https://www.tvmaze.com/characters/137247/casualty-lucy-packard"
+        ]
     }
 ];

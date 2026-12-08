@@ -2457,5 +2457,73 @@ module.exports = [
             "Episode: Series 32, Episode 17",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
         ]
+    },
+    {
+        "id": "tv_68650",
+        "question": "Who plays the social worker Belle Cooke in Casualty's ‘Little Sister’?",
+        "answers": [
+            "Rachel Lumberg",
+            "Roberta Taylor",
+            "Rebecca Ryan",
+            "Laura Howard"
+        ],
+        "correctAnswer": "Rachel Lumberg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Guest cast",
+            "Episode: Little Sister",
+            "Source: https://www.tvmaze.com/characters/368531/casualty-belle-cooke"
+        ]
+    },
+    {
+        "id": "tv_68651",
+        "question": "Which category did Casualty win at the 2017 National Television Awards?",
+        "answers": [
+            "Period Drama",
+            "Serial Drama",
+            "Drama",
+            "Factual Entertainment"
+        ],
+        "correctAnswer": "Drama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Awards",
+            "Source: https://www.radiotimes.com/tv/drama/the-national-television-awards-2017-winners-in-full/"
+        ]
+    },
+    {
+        "id": "tv_68652",
+        "question": "Who was shortlisted for Newcomer at the 2017 National Television Awards for playing Jez Andrews in Casualty?",
+        "answers": [
+            "Lloyd Everitt",
+            "Michael Stevenson",
+            "George Rainsford",
+            "Charles Venn"
+        ],
+        "correctAnswer": "Lloyd Everitt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Awards",
+            "Source: https://www.itv.com/news/update/2017-01-25/faye-brookes-takes-home-best-newcomer-award/",
+            "Source: https://www.digitalspy.com/soaps/a818051/national-television-awards-2017-ntas-soaps-best-newcomer-nominations/"
+        ]
     }
 ];

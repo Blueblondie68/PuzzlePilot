@@ -2779,5 +2779,120 @@ module.exports = [
             "Episode: Series 33, Episode 17",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
         ]
+    },
+    {
+        "id": "tv_68653",
+        "question": "Which symptom worsens before Glen decides against surgery in the Casualty episode broadcast on 31 March 2018?",
+        "answers": [
+            "He loses his hearing",
+            "His vision deteriorates",
+            "He cannot swallow",
+            "His sense of smell fades"
+        ],
+        "correctAnswer": "His vision deteriorates",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Patient outcomes",
+            "Episode: Series 32, Episode 30",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68654",
+        "question": "What complication does baby Kiegan develop after having chickenpox in the Casualty episode broadcast on 14 April 2018?",
+        "answers": [
+            "Pneumonitis",
+            "An ear infection",
+            "Appendicitis",
+            "Meningitis"
+        ],
+        "correctAnswer": "Pneumonitis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Patient outcomes",
+            "Episode: Series 32, Episode 32",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68655",
+        "question": "Which Bristol-area mortuary was used for additional filming for the Casualty tanker-crash episode broadcast on 11 August 2018?",
+        "answers": [
+            "Cardiff Central Mortuary",
+            "Flax Bourton Mortuary",
+            "Southmead Hospital Mortuary",
+            "Swindon Public Mortuary"
+        ],
+        "correctAnswer": "Flax Bourton Mortuary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Filming",
+            "Episode: Series 33, Episode 1",
+            "Source: https://filmbristol.co.uk/explosive-casualty-episode-filmed-in-bristol-and-yate-to-air-this-weekend/"
+        ]
+    },
+    {
+        "id": "tv_68656",
+        "question": "What happens to Omo when her auditory hallucinations worsen in the Casualty episode broadcast on 6 October 2018?",
+        "answers": [
+            "She is taken straight to surgery",
+            "She is moved into police custody",
+            "She is discharged",
+            "She is sedated"
+        ],
+        "correctAnswer": "She is sedated",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Patient outcomes",
+            "Episode: Series 33, Episode 8",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
+        ]
+    },
+    {
+        "id": "tv_68657",
+        "question": "Who plays Jacob's mother Omo Masters in Casualty?",
+        "answers": [
+            "Laura Howard",
+            "Roberta Taylor",
+            "Rachel Lumberg",
+            "Ellen Thomas"
+        ],
+        "correctAnswer": "Ellen Thomas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Guest cast",
+            "Episode: Series 33, Episode 8",
+            "Source: https://www.tvmaze.com/characters/573831/casualty-omo-masters"
+        ]
     }
 ];

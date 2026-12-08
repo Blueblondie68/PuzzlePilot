@@ -2852,5 +2852,27 @@ module.exports = [
             "Awards",
             "Source: https://rts.org.uk/article/winners-rts-programme-awards-2019-announced"
         ]
+    },
+    {
+        "id": "tv_68658",
+        "question": "Which Casualty writer was shortlisted for Best Long Running TV Series at the 2019 Writers' Guild Awards?",
+        "answers": [
+            "Rebecca Wojciechowski",
+            "Barbara Machin",
+            "Michelle Lipton",
+            "Dana Fainaru"
+        ],
+        "correctAnswer": "Barbara Machin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2019",
+            "Casualty (2019)",
+            "Awards",
+            "Source: https://writersguild.org.uk/writers-guild-awards-shortlist-2019/"
+        ]
     }
 ];

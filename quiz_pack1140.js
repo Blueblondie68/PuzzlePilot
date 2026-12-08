@@ -2346,5 +2346,51 @@ module.exports = [
             "Source: https://www.holby.tv/s2-e15/",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
         ]
+    },
+    {
+        "id": "tv_68622",
+        "question": "Who plays Joyce in the 1987 series opener ‘A Little Lobbying’?",
+        "answers": [
+            "Ruth Posner",
+            "Hilary Mason",
+            "Peggy Ann Wood",
+            "Janine Duvitski"
+        ],
+        "correctAnswer": "Janine Duvitski",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cast",
+            "Episode: A Little Lobbying",
+            "Source: https://www.tvmaze.com/characters/151399/casualty-joyce"
+        ]
+    },
+    {
+        "id": "tv_68623",
+        "question": "Who plays Hilda Goldman in Casualty's ‘Cry for Help’?",
+        "answers": [
+            "Peggy Ann Wood",
+            "Hilary Mason",
+            "Janine Duvitski",
+            "Ruth Posner"
+        ],
+        "correctAnswer": "Ruth Posner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cast",
+            "Episode: Cry for Help",
+            "Source: https://www.tvmaze.com/characters/151427/casualty-hilda-goldman"
+        ]
     }
 ];

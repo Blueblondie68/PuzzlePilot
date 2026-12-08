@@ -1881,5 +1881,121 @@ module.exports = [
             "Episode: Thin Green Line",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
         ]
+    },
+    {
+        "id": "tv_68662",
+        "question": "Who plays Heath Tompkin in Casualty's ‘Handcuffs’?",
+        "answers": [
+            "Jason Durr",
+            "Michael Brandon",
+            "Darryl Dale",
+            "Jamie Glover"
+        ],
+        "correctAnswer": "Darryl Dale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Guest cast",
+            "Episode: Handcuffs",
+            "Source: https://www.tvmaze.com/characters/946227/casualty-heath-tompkin"
+        ]
+    },
+    {
+        "id": "tv_68663",
+        "question": "Which paramedic stays with Bill Phillipsen as he dies in Casualty's ‘On the Edge’?",
+        "answers": [
+            "Jan",
+            "Iain",
+            "Teddy",
+            "Sah"
+        ],
+        "correctAnswer": "Sah",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Patient outcomes",
+            "Episode: On the Edge",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_36"
+        ]
+    },
+    {
+        "id": "tv_68664",
+        "question": "Who plays Bill Phillipsen in Casualty's ‘On the Edge’?",
+        "answers": [
+            "Charles Dale",
+            "Jason Durr",
+            "Michael Brandon",
+            "Jamie Glover"
+        ],
+        "correctAnswer": "Michael Brandon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Guest cast",
+            "Episode: On the Edge",
+            "Source: https://www.tvmaze.com/characters/962213/casualty-bill-phillipsen"
+        ]
+    },
+    {
+        "id": "tv_68665",
+        "question": "Which two Casualty actors took part in the farewell feature ‘Our Holby City’ on the day Holby City ended?",
+        "answers": [
+            "George Rainsford and Michael Stevenson",
+            "William Beck and Neet Mohan",
+            "Derek Thompson and Charles Venn",
+            "Jason Durr and Alex Walkinshaw"
+        ],
+        "correctAnswer": "George Rainsford and Michael Stevenson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Special episodes",
+            "Episode: Our Holby City",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_specials#Our_Holby_City",
+            "Source: https://www.bbc.co.uk/programmes/p0by5v6l"
+        ]
+    },
+    {
+        "id": "tv_68666",
+        "question": "Which ITV soap shared the 2022 RTS Soap and Continuing Drama shortlist with Casualty and the winner, Hollyoaks?",
+        "answers": [
+            "Coronation Street",
+            "Crossroads",
+            "Emmerdale",
+            "Doctors"
+        ],
+        "correctAnswer": "Coronation Street",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Awards",
+            "Source: https://rts.org.uk/article/nominations-announced-rts-programme-awards-2022",
+            "Source: https://rts.org.uk/sites/default/files/imce/royal_television_society_programme_awards_2022_winners_release.pdf#page=6"
+        ]
     }
 ];

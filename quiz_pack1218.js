@@ -3301,5 +3301,239 @@ module.exports = [
             "Source: https://en.wikipedia.org/wiki/Casualty_series_40",
             "Source: https://bbcinsight.pages.dev/programmes/m0031b9w"
         ]
+    },
+    {
+        "id": "tv_68671",
+        "question": "Who is credited as Debbie Colt in the opening episode of Casualty's ‘Learning Curve’?",
+        "answers": [
+            "Aimee Amaka",
+            "Madelyn Smedley",
+            "Linda Mathis",
+            "Amy Blake"
+        ],
+        "correctAnswer": "Amy Blake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cast",
+            "Episode: Learning Curve, Episode 1",
+            "Source: https://bbcinsight.pages.dev/programmes/m002pwlf"
+        ]
+    },
+    {
+        "id": "tv_68672",
+        "question": "What happens to the young woman brought in after an overdose in the ninth episode of Casualty's ‘Learning Curve’?",
+        "answers": [
+            "She dies before her mother arrives",
+            "She is transferred to St James's",
+            "She leaves before the paramedics arrive",
+            "She goes home with her mother"
+        ],
+        "correctAnswer": "She dies before her mother arrives",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Patient outcomes",
+            "Episode: Learning Curve, Episode 9",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40",
+            "Source: https://www.informingbritain.com/serials/casualty-learning-curve-episode-09-of-12-saturday-14-march-2026-casualty-at-informing-britain"
+        ]
+    },
+    {
+        "id": "tv_68673",
+        "question": "Who is credited as Dawn Turner in the ninth episode of Casualty's ‘Learning Curve’?",
+        "answers": [
+            "Sutara Gayle",
+            "Jenna Augen",
+            "Sarah Ball",
+            "Hannah Traylen"
+        ],
+        "correctAnswer": "Sarah Ball",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cast",
+            "Episode: Learning Curve, Episode 9",
+            "Source: https://bbcinsight.pages.dev/programmes/m002sv53"
+        ]
+    },
+    {
+        "id": "tv_68674",
+        "question": "Where is Jack Bard when Stevie asks Flynn to start chest compressions in the Casualty ‘Lethal Legacy’ finale?",
+        "answers": [
+            "In a lift",
+            "In the waiting room",
+            "In the ambulance bay",
+            "In a hospital stairwell"
+        ],
+        "correctAnswer": "In a lift",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Patient outcomes",
+            "Episode: Lethal Legacy, Episode 12",
+            "Source: https://www.digitalspy.com/soaps/casualty/a73258489/casualty-spoilers-major-death-finale-bard-flynn-iplayer/"
+        ]
+    },
+    {
+        "id": "tv_68675",
+        "question": "What does Stevie learn later that evening about Jack Bard in the Casualty ‘Lethal Legacy’ finale?",
+        "answers": [
+            "He died during surgery",
+            "He was transferred to St James's",
+            "He was discharged into police custody",
+            "He returned to the barracks"
+        ],
+        "correctAnswer": "He died during surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Patient outcomes",
+            "Episode: Lethal Legacy, Episode 12",
+            "Source: https://www.digitalspy.com/soaps/casualty/a73258489/casualty-spoilers-major-death-finale-bard-flynn-iplayer/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68676",
+        "question": "Who plays Sergeant Granger in the final episode of Casualty's ‘Lethal Legacy’?",
+        "answers": [
+            "Benjamin Bryant",
+            "Danny Rahim",
+            "Alexander Perkins",
+            "Mark Womack"
+        ],
+        "correctAnswer": "Danny Rahim",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cast",
+            "Episode: Lethal Legacy, Episode 12",
+            "Source: https://bbcinsight.pages.dev/programmes/m002zll7"
+        ]
+    },
+    {
+        "id": "tv_68677",
+        "question": "At which studios were the underwater ambulance scenes filmed for Casualty's 40th anniversary special?",
+        "answers": [
+            "Pinewood Studios",
+            "Elstree Studios",
+            "Roath Lock Studios",
+            "The Bottle Yard Studios"
+        ],
+        "correctAnswer": "Pinewood Studios",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Filming",
+            "Episode: 40th Anniversary, Part 2",
+            "Source: https://www.radiotimes.com/tv/soaps/casualty-40th-anniversary-stunt-first-look-behind-the-scenes-exclusive-newsupdate/"
+        ]
+    },
+    {
+        "id": "tv_68678",
+        "question": "Who plays PC Jim Harkner in Casualty's 40th anniversary double bill?",
+        "answers": [
+            "Darren Swift",
+            "Grant Burgin",
+            "Kent Riley",
+            "Tommy Oldroyd"
+        ],
+        "correctAnswer": "Kent Riley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cast",
+            "Episode: 40th Anniversary, Part 2",
+            "Source: https://bbcinsight.pages.dev/programmes/m0031b9s",
+            "Source: https://bbcinsight.pages.dev/programmes/m0031b9w"
+        ]
+    },
+    {
+        "id": "tv_68679",
+        "question": "What operation does Doug Keen need at Holby after already losing a leg at the St James's incident in Casualty's 40th anniversary special?",
+        "answers": [
+            "Removal of his spleen",
+            "A hip replacement",
+            "Amputation of his other leg",
+            "A liver transplant"
+        ],
+        "correctAnswer": "Amputation of his other leg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Patient outcomes",
+            "Episode: 40th Anniversary, Part 2",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40",
+            "Source: https://bbcinsight.pages.dev/programmes/m0031b9w"
+        ]
+    },
+    {
+        "id": "tv_68680",
+        "question": "Which show won the 2026 National Television Award for Serial Drama, for which Casualty was shortlisted?",
+        "answers": [
+            "Coronation Street",
+            "EastEnders",
+            "Hollyoaks",
+            "Emmerdale"
+        ],
+        "correctAnswer": "Emmerdale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Awards",
+            "Source: https://www.digitalspy.com/tv/a73451235/national-television-awards-2026-short-list/",
+            "Source: https://www.hellorayo.co.uk/heat/entertainment/award-shows/national-television-awards-2026-winners"
+        ]
     }
 ];

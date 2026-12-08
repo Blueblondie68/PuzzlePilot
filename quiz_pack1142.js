@@ -1732,5 +1732,28 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/tvcraft/sound-supervisor/"
         ]
+    },
+    {
+        "id": "tv_68624",
+        "question": "Who plays George Dunwoody in ‘Welcome to Casualty’, the Series 3 opener?",
+        "answers": [
+            "Bradley Cole",
+            "Joseph Brady",
+            "Tim Healy",
+            "Derek Benfield"
+        ],
+        "correctAnswer": "Joseph Brady",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest cast",
+            "Episode: Welcome to Casualty",
+            "Source: https://www.tvmaze.com/characters/151599/casualty-george-dunwoody"
+        ]
     }
 ];

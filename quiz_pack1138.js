@@ -2580,5 +2580,121 @@ module.exports = [
             "Source: https://www.holby.tv/s1-e15/",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
         ]
+    },
+    {
+        "id": "tv_68617",
+        "question": "Who plays Sophie Jones in Casualty's first episode, ‘Gas’?",
+        "answers": [
+            "Madeleine Nash",
+            "Karen Seers",
+            "Sarah Webb",
+            "Sara Moore"
+        ],
+        "correctAnswer": "Madeleine Nash",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cast",
+            "Episode: Gas",
+            "Source: https://www.tvmaze.com/characters/134166/casualty-sophie-jones"
+        ]
+    },
+    {
+        "id": "tv_68618",
+        "question": "Who plays Ruth White in Casualty's ‘Hide and Seek’?",
+        "answers": [
+            "Patsy Smart",
+            "Zelah Clarke",
+            "Karen Seers",
+            "Yvonne French"
+        ],
+        "correctAnswer": "Zelah Clarke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cast",
+            "Episode: Hide and Seek",
+            "Source: https://www.tvmaze.com/characters/134179/casualty-ruth-white"
+        ]
+    },
+    {
+        "id": "tv_68619",
+        "question": "Who plays Tuesday, the patient Steve brings to the ED in Casualty's ‘Night Runners’?",
+        "answers": [
+            "Patsy Smart",
+            "Yvonne French",
+            "Yvonne Gidden",
+            "Janet Amsbury"
+        ],
+        "correctAnswer": "Janet Amsbury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cast",
+            "Episode: Night Runners",
+            "Source: https://www.tvmaze.com/episodes/64166/casualty-1x03-night-runners"
+        ]
+    },
+    {
+        "id": "tv_68620",
+        "question": "Who plays the detective Fox in Casualty's ‘Blood Brothers’?",
+        "answers": [
+            "Michael Culver",
+            "Brian Bovell",
+            "John Flanagan",
+            "Andrew McCulloch"
+        ],
+        "correctAnswer": "John Flanagan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cast",
+            "Episode: Blood Brothers",
+            "Source: https://www.tvmaze.com/episodes/64168/casualty-1x05-blood-brothers"
+        ]
+    },
+    {
+        "id": "tv_68621",
+        "question": "Who plays Annabel, who finds Salim in the pool in Casualty's ‘Drunk’?",
+        "answers": [
+            "Sarah Webb",
+            "Madeleine Nash",
+            "Sara Moore",
+            "Karen Seers"
+        ],
+        "correctAnswer": "Sarah Webb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cast",
+            "Episode: Drunk",
+            "Source: https://www.tvmaze.com/characters/134280/casualty-annabel",
+            "Source: https://www.holby.tv/s1-e11/"
+        ]
     }
 ];
