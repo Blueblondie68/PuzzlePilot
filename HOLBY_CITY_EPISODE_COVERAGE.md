@@ -14,7 +14,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
-| 2005 | 3006 | 214 questions · through 22 November |
+| 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
@@ -350,6 +350,13 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 08 Nov | [S08E04 More Equal than Others](https://www.tvmaze.com/episodes/232236/holby-city-8x04-more-equal-than-others) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69889, tv_69890, tv_69891, tv_69892 | arrivals, guest cast, production | Verify the patient outcomes and Elliot’s original job billing. |
 | 15 Nov | [S08E05 Butterfly Effect](https://www.tvmaze.com/episodes/232237/holby-city-8x05-butterfly-effect) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69893, tv_69894, tv_69895, tv_69896 | guest cast, production, staff storylines | Verify Donna’s error and the Nixon and Loader family cases. |
 | 22 Nov | [S08E06 Bird on a Wire](https://www.tvmaze.com/episodes/232238/holby-city-8x06-bird-on-a-wire) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69897, tv_69898, tv_69899, tv_69900, tv_69901 | arrivals, guest cast, production | Verify the outcome of Ric’s operation and the motorcycle arrival filming site. |
+| 29 Nov | [S08E07 Learning Curve](https://www.tvmaze.com/episodes/232239/holby-city-8x07-learning-curve) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69902, tv_69903, tv_69904, tv_69905, tv_69906 | career, guest cast, production | Verify the outcome of Dean’s practical and the Dolan and Thomas cases. |
+| 06 Dec | [S08E08 Comfort of Strangers](https://www.tvmaze.com/episodes/232240/holby-city-8x08-comfort-of-strangers) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69907, tv_69908, tv_69909, tv_69910, tv_69911, tv_69912 | family, guest cast, patient cases, relationships, safeguarding | Verify Amy’s final clinical outcome. The two guides differ on the co-writer’s given name. |
+| 13 Dec | [S08E09 Prometheus Unbound](https://www.tvmaze.com/episodes/232241/holby-city-8x09-prometheous-unbound) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69913, tv_69914, tv_69915, tv_69916, tv_69917 | family, guest cast, patient cases, production | Verify the organ transplanted and the patient’s recovery. The series guide confirms Prometheus Unbound despite TVmaze’s spelling. |
+| 20 Dec | [S08E10 The Long Goodbye](https://www.tvmaze.com/episodes/232242/holby-city-8x10-the-long-goodbye) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69918, tv_69919, tv_69920, tv_69921, tv_69922 | family, guest cast, production, safeguarding | Verify Amy’s legal and clinical outcomes and Owen’s departure details. |
+| 27 Dec | [S08E11 Deny Thy Father: Part Two](https://www.tvmaze.com/episodes/232243/holby-city-8x11-deny-thy-father-2) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69923, tv_69924, tv_69925, tv_69926, tv_69927 | career, family, guest cast, patient outcomes, production | Part One and the Caernarfon tunnel location are covered in Casualty Pack 1176. Verify the precise filming site and the father and baby’s original credits. |
+
+[2005 BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2005) · tv_69928.
 
 ## Research depth
 
@@ -357,4 +364,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2005, Pack 3006. Continue with Series 8 Episode 7, Learning Curve, first broadcast 29 November 2005. Next candidate ID is tv_69902.
+2006, Pack 3007. Continue with Series 8 Episode 12, Mother Love, first broadcast 3 January 2006. Next candidate ID is tv_69929.

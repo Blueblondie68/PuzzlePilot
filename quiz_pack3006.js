@@ -5159,5 +5159,677 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232238/holby-city-8x06-bird-on-a-wire"
         ]
+    },
+    {
+        "id": "tv_69902",
+        "question": "In Holby City’s ‘Learning Curve’, which exam does Diane pass while considering whether she is ready for promotion?",
+        "answers": [
+            "Her medical school entrance exam",
+            "Her anaesthetics practical exam",
+            "Her consultant’s exam",
+            "Her nursing registration exam"
+        ],
+        "correctAnswer": "Her consultant’s exam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Learning Curve",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232239/holby-city-8x07-learning-curve",
+            "Source: https://www.metacritic.com/tv/holby-city/season-8/episode-42-team-holby/"
+        ]
+    },
+    {
+        "id": "tv_69903",
+        "question": "In Holby City’s ‘Learning Curve’, where does an encounter threaten Dean’s chances in his practical exam?",
+        "answers": [
+            "In the hospital chapel",
+            "In the canteen",
+            "In the car park",
+            "In a lift"
+        ],
+        "correctAnswer": "In a lift",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Learning Curve",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232239/holby-city-8x07-learning-curve",
+            "Source: https://www.metacritic.com/tv/holby-city/season-8/episode-42-team-holby/"
+        ]
+    },
+    {
+        "id": "tv_69904",
+        "question": "In Holby City’s ‘Learning Curve’, who plays Troy Dolan?",
+        "answers": [
+            "Ceallach Spellman",
+            "Patrick Thomas",
+            "Simon Molloy",
+            "Conrad Nelson"
+        ],
+        "correctAnswer": "Ceallach Spellman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Learning Curve",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232239/holby-city-8x07-learning-curve",
+            "Source: https://www.metacritic.com/tv/holby-city/season-8/episode-42-team-holby/"
+        ]
+    },
+    {
+        "id": "tv_69905",
+        "question": "In Holby City’s ‘Learning Curve’, who plays Veronica Brody?",
+        "answers": [
+            "Michelle Abrahams",
+            "Sue Jenkins",
+            "Lisa Livingstone",
+            "Vicky Hall"
+        ],
+        "correctAnswer": "Sue Jenkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Learning Curve",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232239/holby-city-8x07-learning-curve",
+            "Source: https://www.metacritic.com/tv/holby-city/season-8/episode-42-team-holby/"
+        ]
+    },
+    {
+        "id": "tv_69906",
+        "question": "In Holby City’s ‘Learning Curve’, who wrote the episode in which Diane passes her consultant’s exam?",
+        "answers": [
+            "Debbie O’Malley",
+            "Andrew Holden",
+            "Andrew Cornish",
+            "Jonathan Myerson"
+        ],
+        "correctAnswer": "Andrew Cornish",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Learning Curve",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232239/holby-city-8x07-learning-curve",
+            "Source: https://www.metacritic.com/tv/holby-city/season-8/episode-42-team-holby/"
+        ]
+    },
+    {
+        "id": "tv_69907",
+        "question": "In Holby City’s ‘Comfort of Strangers’, what has Amy been doing in an attempt to miscarry?",
+        "answers": [
+            "Drinking heavily",
+            "Taking extra iron tablets",
+            "Skipping antenatal appointments",
+            "Refusing to eat"
+        ],
+        "correctAnswer": "Drinking heavily",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: Comfort of Strangers",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232240/holby-city-8x08-comfort-of-strangers",
+            "Source: https://watch.plex.tv/en-GB/show/holby-city/season/8/episode/8"
+        ]
+    },
+    {
+        "id": "tv_69908",
+        "question": "In Holby City’s ‘Comfort of Strangers’, which member of staff decides to contact social services about Amy?",
+        "answers": [
+            "Tricia Williams",
+            "Chrissie Williams",
+            "Donna Jackson",
+            "Connie Beauchamp"
+        ],
+        "correctAnswer": "Donna Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Safeguarding",
+            "Episode: Comfort of Strangers",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232240/holby-city-8x08-comfort-of-strangers",
+            "Source: https://watch.plex.tv/en-GB/show/holby-city/season/8/episode/8"
+        ]
+    },
+    {
+        "id": "tv_69909",
+        "question": "In Holby City’s ‘Comfort of Strangers’, who secretly arranges for Amy to go to another hospital?",
+        "answers": [
+            "Her stepfather",
+            "Her mother",
+            "Her brother",
+            "Her grandfather"
+        ],
+        "correctAnswer": "Her stepfather",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: Comfort of Strangers",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232240/holby-city-8x08-comfort-of-strangers",
+            "Source: https://watch.plex.tv/en-GB/show/holby-city/season/8/episode/8"
+        ]
+    },
+    {
+        "id": "tv_69910",
+        "question": "In Holby City’s ‘Comfort of Strangers’, who tells Owen she is leaving Holby, forcing him to make a decision?",
+        "answers": [
+            "Lola Griffin",
+            "Diane Lloyd",
+            "Donna Jackson",
+            "Chrissie Williams"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: Comfort of Strangers",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232240/holby-city-8x08-comfort-of-strangers",
+            "Source: https://watch.plex.tv/en-GB/show/holby-city/season/8/episode/8"
+        ]
+    },
+    {
+        "id": "tv_69911",
+        "question": "In Holby City’s ‘Comfort of Strangers’, who plays Molly Cooper?",
+        "answers": [
+            "Rachel Hyde-Harvey",
+            "Lorren Bent",
+            "Tara Ellis",
+            "Sally Armstrong"
+        ],
+        "correctAnswer": "Tara Ellis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Comfort of Strangers",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232240/holby-city-8x08-comfort-of-strangers",
+            "Source: https://watch.plex.tv/en-GB/show/holby-city/season/8/episode/8"
+        ]
+    },
+    {
+        "id": "tv_69912",
+        "question": "In Holby City’s ‘Comfort of Strangers’, who plays Glenn Cooper?",
+        "answers": [
+            "Ace Bhatti",
+            "Paul Broughton",
+            "Jonty Stephens",
+            "Brett Fancy"
+        ],
+        "correctAnswer": "Brett Fancy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Comfort of Strangers",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232240/holby-city-8x08-comfort-of-strangers",
+            "Source: https://watch.plex.tv/en-GB/show/holby-city/season/8/episode/8"
+        ]
+    },
+    {
+        "id": "tv_69913",
+        "question": "In Holby City’s ‘Prometheus Unbound’, what operation does Abra want Ric to perform?",
+        "answers": [
+            "A hip replacement",
+            "A transplant",
+            "A hysterectomy",
+            "A coronary bypass"
+        ],
+        "correctAnswer": "A transplant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: Prometheus Unbound",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232241/holby-city-8x09-prometheous-unbound",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69914",
+        "question": "In Holby City’s ‘Prometheus Unbound’, which injury initially prevents Ric from operating?",
+        "answers": [
+            "An injury to his hand",
+            "An injury to his shoulder",
+            "An injury to his knee",
+            "An injury to his back"
+        ],
+        "correctAnswer": "An injury to his hand",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: Prometheus Unbound",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232241/holby-city-8x09-prometheous-unbound",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69915",
+        "question": "In Holby City’s ‘Prometheus Unbound’, how is the patient Abra brings to Holby related to him?",
+        "answers": [
+            "He is Abra’s nephew",
+            "He is Abra’s grandfather",
+            "He is Abra’s father",
+            "He is Abra’s uncle"
+        ],
+        "correctAnswer": "He is Abra’s nephew",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: Prometheus Unbound",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232241/holby-city-8x09-prometheous-unbound",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69916",
+        "question": "In Holby City’s ‘Prometheus Unbound’, who plays Kyle Wallis?",
+        "answers": [
+            "Jonty Stephens",
+            "Pax Baldwin",
+            "Roger Sloman",
+            "Adrian Edmondson"
+        ],
+        "correctAnswer": "Pax Baldwin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Prometheus Unbound",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232241/holby-city-8x09-prometheous-unbound",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69917",
+        "question": "In Holby City’s ‘Prometheus Unbound’, who directed the episode in which Abra returns to ask Ric to perform a transplant?",
+        "answers": [
+            "Julie-Anne Robinson",
+            "Steve Finn",
+            "Richard Platt",
+            "Paul Harrison"
+        ],
+        "correctAnswer": "Julie-Anne Robinson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Prometheus Unbound",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232241/holby-city-8x09-prometheous-unbound",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69918",
+        "question": "In Holby City’s ‘The Long Goodbye’, whom does Owen bring to work while reconsidering his priorities?",
+        "answers": [
+            "His daughter Katie",
+            "His son Jack",
+            "His wife Diane",
+            "His ex-wife Laura"
+        ],
+        "correctAnswer": "His daughter Katie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: The Long Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232242/holby-city-8x10-the-long-goodbye",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69919",
+        "question": "In Holby City’s ‘The Long Goodbye’, who takes legal action while Amy’s mother confronts the truth?",
+        "answers": [
+            "Amy’s schoolteacher",
+            "Amy’s stepfather",
+            "Amy’s brother",
+            "Amy’s grandmother"
+        ],
+        "correctAnswer": "Amy’s stepfather",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Safeguarding",
+            "Episode: The Long Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232242/holby-city-8x10-the-long-goodbye",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69920",
+        "question": "In Holby City’s ‘The Long Goodbye’, who plays Ted Morgan?",
+        "answers": [
+            "Alex McSweeney",
+            "Jonty Stephens",
+            "Ron Moody",
+            "Roger Sloman"
+        ],
+        "correctAnswer": "Ron Moody",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: The Long Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232242/holby-city-8x10-the-long-goodbye",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69921",
+        "question": "In Holby City’s ‘The Long Goodbye’, who plays Jackie Riley?",
+        "answers": [
+            "Saskia Wickham",
+            "Stacey Roca",
+            "Victoria Williams",
+            "Rachel Hyde-Harvey"
+        ],
+        "correctAnswer": "Stacey Roca",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: The Long Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232242/holby-city-8x10-the-long-goodbye",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69922",
+        "question": "In Holby City’s ‘The Long Goodbye’, who wrote ‘The Long Goodbye’?",
+        "answers": [
+            "Debbie O’Malley",
+            "Andrew Cornish",
+            "Andrew Holden",
+            "Jonathan Myerson"
+        ],
+        "correctAnswer": "Debbie O’Malley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: The Long Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232242/holby-city-8x10-the-long-goodbye",
+            "Source: https://www.tvguide.com/tvshows/holby-city/episodes-season-8/1000392997/"
+        ]
+    },
+    {
+        "id": "tv_69923",
+        "question": "In Holby City’s ‘Deny Thy Father: Part Two’, whom does Donna contact to fulfil the trapped father’s dying wish?",
+        "answers": [
+            "His brother",
+            "His parents",
+            "His employer",
+            "His former schoolteacher"
+        ],
+        "correctAnswer": "His parents",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: Deny Thy Father: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232243/holby-city-8x11-deny-thy-father-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69924",
+        "question": "In Holby City’s ‘Deny Thy Father: Part Two’, which patient insists that Nick find an alternative to amputating her leg?",
+        "answers": [
+            "Tara Doyle",
+            "Helen Davies",
+            "Caroline Joyner",
+            "Pamela Campbell"
+        ],
+        "correctAnswer": "Tara Doyle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient outcomes",
+            "Episode: Deny Thy Father: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232243/holby-city-8x11-deny-thy-father-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69925",
+        "question": "In Holby City’s ‘Deny Thy Father: Part Two’, what position does Ric offer Nick after seeing his work during the emergency?",
+        "answers": [
+            "A clinical matron post",
+            "A consultancy",
+            "A hospital board seat",
+            "A registrar post"
+        ],
+        "correctAnswer": "A registrar post",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Deny Thy Father: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232243/holby-city-8x11-deny-thy-father-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69926",
+        "question": "In Holby City’s ‘Deny Thy Father: Part Two’, who plays Tara Doyle?",
+        "answers": [
+            "Judith Sweeney",
+            "Sarah Winman",
+            "Julia Hills",
+            "Fiona Glascott"
+        ],
+        "correctAnswer": "Fiona Glascott",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Deny Thy Father: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232243/holby-city-8x11-deny-thy-father-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69927",
+        "question": "In Holby City’s ‘Deny Thy Father: Part Two’, who produced the two-part 2005 Christmas crossover?",
+        "answers": [
+            "Belinda Campbell",
+            "Diana Kyle",
+            "Oliver Kent",
+            "Roberto Troni"
+        ],
+        "correctAnswer": "Diana Kyle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Deny Thy Father: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232243/holby-city-8x11-deny-thy-father-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69928",
+        "question": "Which BAFTA television category included Holby City among the 2005 nominees?",
+        "answers": [
+            "Single Drama",
+            "Continuing Drama",
+            "Drama Serial",
+            "Drama Series"
+        ],
+        "correctAnswer": "Continuing Drama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Awards",
+            "Source: https://www.bafta.org/awards/television/?award-year=2005"
+        ]
     }
 ];
