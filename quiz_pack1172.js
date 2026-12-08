@@ -2862,5 +2862,1109 @@ module.exports = [
             "Source: https://en.wikipedia.org/wiki/Casualty_series_18",
             "Source: https://www.holby.tv/20-facts-about-casualty/"
         ]
+    },
+    {
+        "id": "tv_67984",
+        "question": "Who wrote the Casualty episode broadcast on 4 January 2003?",
+        "answers": [
+            "Jo O'Keefe",
+            "Leslie Stewart",
+            "Rod Lewis",
+            "Peter Mills"
+        ],
+        "correctAnswer": "Rod Lewis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Friend or Foe",
+            "Source: https://www.holby.tv/s17-e17/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67985",
+        "question": "Who directed ‘Collision Course’, first shown in January 2003?",
+        "answers": [
+            "Ian White",
+            "Lawrence Gordon Clark",
+            "Nic Phillips",
+            "Jim O'Hanlon"
+        ],
+        "correctAnswer": "Ian White",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Collision Course",
+            "Source: https://www.holby.tv/s17-e18/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67986",
+        "question": "Who wrote the January 2003 episode ‘Sins of the Father’?",
+        "answers": [
+            "Edel Brosnan",
+            "Peter Mills",
+            "Jo O'Keefe",
+            "Len Collin"
+        ],
+        "correctAnswer": "Jo O'Keefe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Sins of the Father",
+            "Source: https://www.holby.tv/s17-e19/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67987",
+        "question": "Whose resignation is waiting for Charlie when he returns from holiday in ‘Spiteful God’?",
+        "answers": [
+            "Duffy's",
+            "Nikki's",
+            "Comfort's",
+            "Anna's"
+        ],
+        "correctAnswer": "Duffy's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Staff storylines",
+            "Episode: Spiteful God",
+            "Source: https://www.holby.tv/s17-e20/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67988",
+        "question": "Who directed ‘Spiteful God’, broadcast in January 2003?",
+        "answers": [
+            "Nic Phillips",
+            "Jim O'Hanlon",
+            "Lawrence Gordon Clark",
+            "Ian White"
+        ],
+        "correctAnswer": "Lawrence Gordon Clark",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Spiteful God",
+            "Source: https://www.holby.tv/s17-e20/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67989",
+        "question": "Who directed the February 2003 Casualty episode ‘Flight’?",
+        "answers": [
+            "Jim O'Hanlon",
+            "Tania Diez",
+            "Declan O'Dwyer",
+            "Gwennan Sage"
+        ],
+        "correctAnswer": "Jim O'Hanlon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Flight",
+            "Source: https://www.holby.tv/s17-e21/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67990",
+        "question": "Who wrote the February 2003 Casualty episode ‘Love Hurts’?",
+        "answers": [
+            "Ann Marie Di Mambro",
+            "Ginnie Hole",
+            "Len Collin",
+            "Edel Brosnan"
+        ],
+        "correctAnswer": "Edel Brosnan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Love Hurts",
+            "Source: https://www.holby.tv/s17-e22/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67991",
+        "question": "Who directed the first part of ‘Hitting Home’, broadcast in February 2003?",
+        "answers": [
+            "Tania Diez",
+            "Gwennan Sage",
+            "Dominic Santana",
+            "Declan O'Dwyer"
+        ],
+        "correctAnswer": "Gwennan Sage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Hitting Home Part One",
+            "Source: https://www.holby.tv/s17-e23/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67992",
+        "question": "Who directed the second part of ‘Hitting Home’, broadcast in February 2003?",
+        "answers": [
+            "Jeremy Webb",
+            "Gwennan Sage",
+            "Tania Diez",
+            "Nic Phillips"
+        ],
+        "correctAnswer": "Tania Diez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Hitting Home Part Two",
+            "Source: https://www.holby.tv/s17-e24/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67993",
+        "question": "Who wrote ‘Dire Straits’, first shown in March 2003?",
+        "answers": [
+            "Gregory Evans",
+            "Ginnie Hole",
+            "Stephen McAteer",
+            "Danny McCahon"
+        ],
+        "correctAnswer": "Gregory Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Dire Straits",
+            "Source: https://www.holby.tv/s17-e25/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67994",
+        "question": "Who wrote the March 2003 episode ‘Fool for Love’?",
+        "answers": [
+            "Robert Scott-Fraser",
+            "Danny McCahon",
+            "Gregory Evans",
+            "Ginnie Hole"
+        ],
+        "correctAnswer": "Ginnie Hole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Fool for Love",
+            "Source: https://www.holby.tv/s17-e26/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67995",
+        "question": "Who wrote ‘Keep It in the Family’, broadcast in March 2003?",
+        "answers": [
+            "Robert Scott-Fraser",
+            "Ginnie Hole",
+            "Jason Sutton",
+            "Danny McCahon"
+        ],
+        "correctAnswer": "Danny McCahon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Keep It in the Family",
+            "Source: https://www.holby.tv/s17-e27/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67996",
+        "question": "Who directed the March 2003 episode ‘A Hard Day's Night’?",
+        "answers": [
+            "Nic Phillips",
+            "Gwennan Sage",
+            "Richard Holthouse",
+            "Jeremy Webb"
+        ],
+        "correctAnswer": "Richard Holthouse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: A Hard Day's Night",
+            "Source: https://www.holby.tv/s17-e28/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67997",
+        "question": "Who wrote ‘Side Effects’, first shown in March 2003?",
+        "answers": [
+            "Stephen McAteer",
+            "Jason Sutton",
+            "Robert Scott-Fraser",
+            "Danny McCahon"
+        ],
+        "correctAnswer": "Stephen McAteer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Side Effects",
+            "Source: https://www.holby.tv/s17-e29/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67998",
+        "question": "Who wrote ‘An Act of God’, the April 2003 episode directed by Euros Lyn?",
+        "answers": [
+            "David Joss Buckley",
+            "Jason Sutton",
+            "Robert Scott-Fraser",
+            "Stephen McAteer"
+        ],
+        "correctAnswer": "Jason Sutton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: An Act of God",
+            "Source: https://www.holby.tv/s17-e30/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67999",
+        "question": "Who wrote ‘The Point of No Return’, broadcast in April 2003?",
+        "answers": [
+            "David Joss Buckley",
+            "Catherine Tregenna",
+            "Steve Griffiths",
+            "Jason Sutton"
+        ],
+        "correctAnswer": "David Joss Buckley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: The Point of No Return",
+            "Source: https://www.holby.tv/s17-e31/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68000",
+        "question": "Who directed ‘Stuck in the Middle with You’, first shown in April 2003?",
+        "answers": [
+            "Richard Holthouse",
+            "Tim Holloway",
+            "Deborah Paige",
+            "Andy Goddard"
+        ],
+        "correctAnswer": "Tim Holloway",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Stuck in the Middle with You",
+            "Source: https://www.holby.tv/s17-e32/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68001",
+        "question": "Who wrote the April 2003 episode ‘Getting Through’?",
+        "answers": [
+            "Paul Cornell",
+            "Steve Griffiths",
+            "Catherine Tregenna",
+            "Julie White"
+        ],
+        "correctAnswer": "Catherine Tregenna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Getting Through",
+            "Source: https://www.holby.tv/s17-e33/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68002",
+        "question": "Who directed the May 2003 episode ‘Hurt the One You Love’?",
+        "answers": [
+            "Richard Holthouse",
+            "Andy Goddard",
+            "Deborah Paige",
+            "Gwennan Sage"
+        ],
+        "correctAnswer": "Andy Goddard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Hurt the One You Love",
+            "Source: https://www.holby.tv/s17-e34/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68003",
+        "question": "Who directed ‘An Accident Waiting to Happen’, first shown in May 2003?",
+        "answers": [
+            "Andy Goddard",
+            "Gwennan Sage",
+            "Tania Diez",
+            "Richard Holthouse"
+        ],
+        "correctAnswer": "Gwennan Sage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: An Accident Waiting to Happen",
+            "Source: https://www.holby.tv/s17-e35/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68004",
+        "question": "Who wrote ‘Out on a Limb’, broadcast in May 2003?",
+        "answers": [
+            "Danny McCahon",
+            "Paul Cornell",
+            "Julie White",
+            "Rod Lewis"
+        ],
+        "correctAnswer": "Danny McCahon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Out on a Limb",
+            "Source: https://www.holby.tv/s17-e36/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68005",
+        "question": "Who directed ‘Baby Blues’, broadcast in May 2003?",
+        "answers": [
+            "Tania Diez",
+            "Richard Holthouse",
+            "Ian White",
+            "Tim Holloway"
+        ],
+        "correctAnswer": "Tania Diez",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Baby Blues",
+            "Source: https://www.holby.tv/s17-e37/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68006",
+        "question": "Who is found collapsed on a pavement and brought in by Josh and Fin in ‘Last Man Standing’?",
+        "answers": [
+            "Darrell Keaner",
+            "Leo Bestwicke",
+            "Vinnay",
+            "Dean"
+        ],
+        "correctAnswer": "Leo Bestwicke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Guest characters",
+            "Episode: Last Man Standing",
+            "Source: https://www.holby.tv/s17-e38/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68007",
+        "question": "Who wrote the June 2003 episode ‘Last Man Standing’?",
+        "answers": [
+            "Julie White",
+            "Gregory Evans",
+            "Rod Lewis",
+            "Joe Turner"
+        ],
+        "correctAnswer": "Rod Lewis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Last Man Standing",
+            "Source: https://www.holby.tv/s17-e38/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68008",
+        "question": "What dislocation does Simon treat at the start of his shift in ‘Three in a Bed’?",
+        "answers": [
+            "A dislocated thumb",
+            "A dislocated jaw",
+            "A dislocated shoulder",
+            "A dislocated kneecap"
+        ],
+        "correctAnswer": "A dislocated thumb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Patient cases",
+            "Episode: Three in a Bed",
+            "Source: https://www.holby.tv/s17-e39/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68009",
+        "question": "Who wrote ‘Three in a Bed’, first shown in June 2003?",
+        "answers": [
+            "Joe Turner",
+            "Gregory Evans",
+            "Danny McCahon",
+            "Rod Lewis"
+        ],
+        "correctAnswer": "Joe Turner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Three in a Bed",
+            "Source: https://www.holby.tv/s17-e39/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68010",
+        "question": "Who wrote ‘A Special Day’, the 400th episode of Casualty?",
+        "answers": [
+            "Rod Lewis",
+            "Danny McCahon",
+            "Gregory Evans",
+            "Joe Turner"
+        ],
+        "correctAnswer": "Gregory Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: A Special Day",
+            "Source: https://www.holby.tv/s17-e40/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68011",
+        "question": "Who directed the first part of ‘End of the Line’, broadcast in September 2003?",
+        "answers": [
+            "Ian White",
+            "Euros Lyn",
+            "Peter Cregeen",
+            "Gwennan Sage"
+        ],
+        "correctAnswer": "Euros Lyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: End of the Line Part One",
+            "Source: https://www.holby.tv/s18-e1/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68012",
+        "question": "Who wrote the second part of ‘End of the Line’, broadcast in September 2003?",
+        "answers": [
+            "Chris Ould",
+            "Danny McCahon",
+            "Ann Marie Di Mambro",
+            "Emma Frost"
+        ],
+        "correctAnswer": "Danny McCahon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: End of the Line Part Two",
+            "Source: https://www.holby.tv/s18-e2/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68013",
+        "question": "Who directed ‘Breathe Deeply’, first shown in September 2003?",
+        "answers": [
+            "Peter Cregeen",
+            "Gwennan Sage",
+            "Ian White",
+            "Roberto Bangura"
+        ],
+        "correctAnswer": "Peter Cregeen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Breathe Deeply",
+            "Source: https://www.holby.tv/s18-e3/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68014",
+        "question": "Who wrote the September 2003 episode ‘Perks of the Job’?",
+        "answers": [
+            "Jason Sutton",
+            "Emma Frost",
+            "Edel Brosnan",
+            "Chris Ould"
+        ],
+        "correctAnswer": "Emma Frost",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Perks of the Job",
+            "Source: https://www.holby.tv/s18-e4/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68015",
+        "question": "Who directed the October 2003 episode ‘Flash in the Pan’?",
+        "answers": [
+            "Shani Grewal",
+            "Roberto Bangura",
+            "Dominic Santana",
+            "Karen Stowe"
+        ],
+        "correctAnswer": "Roberto Bangura",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Flash in the Pan",
+            "Source: https://www.holby.tv/s18-e5/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68016",
+        "question": "Who wrote ‘Against Protocol’, broadcast in October 2003?",
+        "answers": [
+            "Marc Starbuck",
+            "Edel Brosnan",
+            "Jason Sutton",
+            "Danny McCahon"
+        ],
+        "correctAnswer": "Edel Brosnan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Against Protocol",
+            "Source: https://www.holby.tv/s18-e6/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68017",
+        "question": "Who directed ‘Can't Let Go’, the October 2003 episode featuring Kirsty?",
+        "answers": [
+            "Shani Grewal",
+            "Karen Stowe",
+            "Dominic Santana",
+            "Declan O'Dwyer"
+        ],
+        "correctAnswer": "Shani Grewal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Can't Let Go",
+            "Source: https://www.holby.tv/s18-e7/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68018",
+        "question": "Who wrote the October 2003 Casualty episode titled ‘Truth or Dare’?",
+        "answers": [
+            "Marc Starbuck",
+            "Catherine Tregenna",
+            "Edel Brosnan",
+            "Danny McCahon"
+        ],
+        "correctAnswer": "Marc Starbuck",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Truth or Dare",
+            "Source: https://www.holby.tv/s18-e8/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68019",
+        "question": "Who wrote the November 2003 episode ‘In the Frame’?",
+        "answers": [
+            "Robert Scott-Fraser",
+            "Marc Starbuck",
+            "Joe Turner",
+            "Catherine Tregenna"
+        ],
+        "correctAnswer": "Catherine Tregenna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: In the Frame",
+            "Source: https://www.holby.tv/s18-e9/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68020",
+        "question": "Who wrote ‘Black Dog Day’, the November 2003 episode in which a cyclist hits Harry's car?",
+        "answers": [
+            "Joe Turner",
+            "Jo O'Keefe",
+            "Catherine Tregenna",
+            "Robert Scott-Fraser"
+        ],
+        "correctAnswer": "Robert Scott-Fraser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Black Dog Day",
+            "Source: https://www.holby.tv/s18-e10/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68021",
+        "question": "Who wrote the November 2003 episode ‘Falling for a Friend’?",
+        "answers": [
+            "Jo O'Keefe",
+            "Emma Frost",
+            "Joe Turner",
+            "Robert Scott-Fraser"
+        ],
+        "correctAnswer": "Joe Turner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Falling for a Friend",
+            "Source: https://www.holby.tv/s18-e11/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68022",
+        "question": "Who directed ‘Second Best’, first shown in November 2003?",
+        "answers": [
+            "Chris Lovett",
+            "Marc Jobst",
+            "Jeremy Webb",
+            "Ian White"
+        ],
+        "correctAnswer": "Marc Jobst",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Second Best",
+            "Source: https://www.holby.tv/s18-e12/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68023",
+        "question": "Who wrote the November 2003 Casualty episode titled ‘First Impressions’?",
+        "answers": [
+            "Jason Sutton",
+            "Emma Frost",
+            "Jo O'Keefe",
+            "Robert Scott-Fraser"
+        ],
+        "correctAnswer": "Jo O'Keefe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: First Impressions",
+            "Source: https://www.holby.tv/s18-e13/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68024",
+        "question": "What activity are Charlie, Baz and Louis doing together before Louis becomes unwell in ‘Christmas Spirit’?",
+        "answers": [
+            "Playing mini golf",
+            "Bowling",
+            "Swimming",
+            "Ice skating"
+        ],
+        "correctAnswer": "Bowling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Staff storylines",
+            "Episode: Christmas Spirit",
+            "Source: https://www.holby.tv/s18-e14/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68025",
+        "question": "Who wrote ‘Christmas Spirit’, broadcast in December 2003?",
+        "answers": [
+            "Jason Sutton",
+            "Jo O'Keefe",
+            "Robert Scott-Fraser",
+            "Emma Frost"
+        ],
+        "correctAnswer": "Emma Frost",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Christmas Spirit",
+            "Source: https://www.holby.tv/s18-e14/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68026",
+        "question": "Who directed ‘Never Judge a Book’, first shown in December 2003?",
+        "answers": [
+            "Ian White",
+            "Euros Lyn",
+            "S. J. Clarkson",
+            "Nic Phillips"
+        ],
+        "correctAnswer": "Euros Lyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Never Judge a Book",
+            "Source: https://www.holby.tv/s18-e15/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68027",
+        "question": "What is pulling Santa's sleigh when Baz persuades Charlie to come outside in ‘Eat Drink and Be Merry’?",
+        "answers": [
+            "A dog",
+            "A tractor",
+            "A pony",
+            "A reindeer"
+        ],
+        "correctAnswer": "A reindeer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Staff storylines",
+            "Episode: Eat Drink and Be Merry",
+            "Source: https://www.holby.tv/s18-e16/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68028",
+        "question": "Who wrote ‘Eat Drink and Be Merry’, the December 2003 episode set partly in Lapland?",
+        "answers": [
+            "Robert Scott-Fraser",
+            "Jo O'Keefe",
+            "Jason Sutton",
+            "Emma Frost"
+        ],
+        "correctAnswer": "Jason Sutton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: Eat Drink and Be Merry",
+            "Source: https://www.holby.tv/s18-e16/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_68029",
+        "question": "Who directed the Casualty episode broadcast on 27 December 2003?",
+        "answers": [
+            "S. J. Clarkson",
+            "Ian White",
+            "Euros Lyn",
+            "Nic Phillips"
+        ],
+        "correctAnswer": "Nic Phillips",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2003",
+            "Casualty (2003)",
+            "Production",
+            "Episode: I Got It Bad and Ain't That Good",
+            "Source: https://www.holby.tv/s18-e17/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
     }
 ];
