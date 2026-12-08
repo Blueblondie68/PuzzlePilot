@@ -9893,7 +9893,8 @@ const questions = [
       "Production",
       "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
       "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits",
-      "Source: https://musicbase.net/soulicious"
+      "Source: https://musicbase.net/soulicious",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361"
     ],
     "dailyEligible": true
   },
@@ -9917,7 +9918,8 @@ const questions = [
       "Pop/Rock",
       "Production",
       "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
-      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361"
     ],
     "dailyEligible": true
   },
@@ -9941,7 +9943,9 @@ const questions = [
       "Pop/Rock",
       "Production",
       "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
-      "Source: https://musicbase.net/soulicious"
+      "Source: https://musicbase.net/soulicious",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -9965,7 +9969,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
-      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361"
     ],
     "dailyEligible": true
   },
@@ -9973,7 +9978,7 @@ const questions = [
     "id": "music_24420",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which former Temptations lead singer performed Go On and Tell Him with Cliff Richard?",
+    "question": "Which former Temptations lead singer joined Cliff Richard with the Temptations Review on Go On and Tell Him?",
     "answers": [
       "David Ruffin",
       "Eddie Kendricks",
@@ -9988,7 +9993,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10011,7 +10018,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10034,7 +10043,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10057,7 +10068,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10065,7 +10078,7 @@ const questions = [
     "id": "music_24424",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which singer performed Are You Feeling Me with Cliff Richard?",
+    "question": "Which singer performed Are U Feeling Me with Cliff Richard on Soulicious?",
     "answers": [
       "Candi Staton",
       "Freda Payne",
@@ -10080,7 +10093,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10103,7 +10118,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10126,7 +10143,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10149,7 +10168,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10172,7 +10193,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10195,7 +10218,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=361",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
     ],
     "dailyEligible": true
   },
@@ -10506,7 +10531,7 @@ const questions = [
     "id": "music_24443",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which artist was due to share a New York concert with Cliff Richard in 2014 before it was cancelled?",
+    "question": "Which singer was due to headline a New York concert featuring Cliff Richard as a guest in 2014, before it was cancelled?",
     "answers": [
       "Paul McCartney",
       "Tom Jones",
@@ -10529,7 +10554,7 @@ const questions = [
     "id": "music_24444",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which new song appeared on the 2015 compilation 75 at 75?",
+    "question": "Which song received its first studio recording for the 2015 compilation 75 at 75, having been performed live in 2008?",
     "answers": [
       "One More Sunny Day",
       "Rise Up",
@@ -10544,7 +10569,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Singles",
-      "Source: https://en.wikipedia.org/wiki/75_at_75"
+      "Source: https://en.wikipedia.org/wiki/75_at_75",
+      "Source: https://superdeluxeedition.com/news/cliff-richard-75-at-75-compilation/"
     ],
     "dailyEligible": true
   },
@@ -10567,7 +10593,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/75_at_75"
+      "Source: https://en.wikipedia.org/wiki/75_at_75",
+      "Source: https://superdeluxeedition.com/news/cliff-richard-75-at-75-compilation/"
     ],
     "dailyEligible": true
   },
@@ -10599,7 +10626,7 @@ const questions = [
     "id": "music_24447",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song did Olivia Newton-John perform with Cliff Richard at his 75th birthday concert?",
+    "question": "Which song did Olivia Newton-John perform with Cliff Richard at the Royal Albert Hall on 17 October 2015 during his 75th birthday tour?",
     "answers": [
       "Xanadu",
       "Magic",
@@ -10637,7 +10664,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Concerts",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://tv.apple.com/gb/movie/cliff-richard-75th-birthday-concert/umc.cmc.74y258qb3dwdpomjsif5bjd1m"
     ],
     "dailyEligible": true
   },
