@@ -1424,6 +1424,285 @@ const questions = [
       "Source: https://musicbrainz.org/artist/5221de81-b3cb-48d6-8e60-7c04b5daf02a"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25186",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes song was nominated for Best Track at the 2009 Q Awards?",
+    "answers": [
+      "Never Forget You",
+      "Don't Upset the Rhythm",
+      "Wild Young Hearts",
+      "24 Hours"
+    ],
+    "correctAnswer": "Never Forget You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Awards",
+      "Source: https://www.universal-music.co.jp/noisettes/news/2012-01-20090925news/",
+      "Source: https://www.digitalspy.com/music/a177827/in-full-q-awards-2009-nominations/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25187",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song by Lily Allen beat Never Forget You and the other nominees to Best Track at the 2009 Q Awards?",
+    "answers": [
+      "LDN",
+      "Smile",
+      "Not Fair",
+      "The Fear"
+    ],
+    "correctAnswer": "The Fear",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Awards",
+      "Source: https://www.digitalspy.com/music/a183747/in-full-q-awards-2009-winners/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25188",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song accompanied IWE on the original Transgressive seven-inch single?",
+    "answers": [
+      "Burn",
+      "Signs",
+      "Malice in Wonderland",
+      "Speedhorn"
+    ],
+    "correctAnswer": "Malice in Wonderland",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "B-sides",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes",
+      "Source: https://grunnenrocks.nl/bands/n/noisettes.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25189",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Alongside Malice in Wonderland, which extra track appeared on the three-inch CD single of IWE?",
+    "answers": [
+      "Horses",
+      "Angry Angels",
+      "What Kind of Model",
+      "Nothing to Dread"
+    ],
+    "correctAnswer": "Angry Angels",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "B-sides",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25190",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which B-side was included on a translucent red seven-inch vinyl edition of Don't Give Up?",
+    "answers": [
+      "What Kind of Model",
+      "Speedhorn",
+      "Horses",
+      "Angry Angels"
+    ],
+    "correctAnswer": "What Kind of Model",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "B-sides",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes",
+      "Source: https://grunnenrocks.nl/bands/n/noisettes.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25191",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which track appeared on a separate limited seven-inch edition of Don't Give Up, alongside the title song?",
+    "answers": [
+      "Signs",
+      "Wind Blows Hot",
+      "Malice in Wonderland",
+      "Speedhorn"
+    ],
+    "correctAnswer": "Speedhorn",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "B-sides",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25192",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which track was included in its Charlie Francis version on the UK CD single of Sister Rosetta (Capture the Spirit)?",
+    "answers": [
+      "Speedhorn",
+      "Burn",
+      "Horses",
+      "Angry Angels"
+    ],
+    "correctAnswer": "Horses",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "B-sides",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=387450"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25193",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which BBC Radio 1 presenter's session supplied live tracks for a 2007 three-track CD edition of Scratch Your Name?",
+    "answers": [
+      "Jo Whiley",
+      "Steve Lamacq",
+      "Zane Lowe",
+      "Annie Mac"
+    ],
+    "correctAnswer": "Steve Lamacq",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Radio sessions",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25194",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who supplied the mixes on a 2009 US Mercury promotional CD of Don't Upset the Rhythm?",
+    "answers": [
+      "Dave Audé",
+      "Calvin Harris",
+      "Fatboy Slim",
+      "David Guetta"
+    ],
+    "correctAnswer": "Dave Audé",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Remixes",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25195",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes song received a Captain Scarlet remix released in 2006?",
+    "answers": [
+      "Never Forget You",
+      "IWE",
+      "Scratch Your Name",
+      "Don't Give Up"
+    ],
+    "correctAnswer": "Don't Give Up",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Remixes",
+      "Source: https://musicbrainz.org/artist/5221de81-b3cb-48d6-8e60-7c04b5daf02a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25196",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes single peaked at number 51 on the Official Physical Singles Chart in 2006?",
+    "answers": [
+      "Wild Young Hearts",
+      "IWE",
+      "Scratch Your Name",
+      "Never Forget You"
+    ],
+    "correctAnswer": "Scratch Your Name",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25197",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the UK Singles Chart peak of That Girl by Noisettes?",
+    "answers": [
+      "7",
+      "87",
+      "20",
+      "30"
+    ],
+    "correctAnswer": "87",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
