@@ -5040,7 +5040,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero",
+      "Source: https://www.allmusic.com/album/r47954"
     ],
     "dailyEligible": true
   },
@@ -5063,7 +5064,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero",
+      "Source: https://www.allmusic.com/album/r47954"
     ],
     "dailyEligible": true
   },
@@ -5155,7 +5157,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-dreamin/"
     ],
     "dailyEligible": true
   },
@@ -5178,7 +5181,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=43"
     ],
     "dailyEligible": true
   },
@@ -5201,7 +5205,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
-      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero"
+      "Source: https://en.wikipedia.org/wiki/I'm_No_Hero",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=43"
     ],
     "dailyEligible": true
   },
@@ -5247,7 +5252,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Music videos",
-      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)"
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)",
+      "Source: https://www.centremk.com/about-us/latest-news/celebrating-40-years-40-years-of-wow/"
     ],
     "dailyEligible": true
   },
@@ -5270,7 +5276,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
-      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)"
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)",
+      "Source: https://www.45cat.com/record/emi5221"
     ],
     "dailyEligible": true
   },
@@ -5278,7 +5285,7 @@ const questions = [
     "id": "music_24222",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which Britpop band covered Wired for Sound for a version later issued with their 1999 Going for Gold compilation?",
+    "question": "Which Britpop band included a cover of Wired for Sound on the bonus disc of its 1999 compilation Going for Gold?",
     "answers": [
       "Sleeper",
       "Ocean Colour Scene",
@@ -5293,7 +5300,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)"
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=314728"
     ],
     "dailyEligible": true
   },
@@ -5301,7 +5309,7 @@ const questions = [
     "id": "music_24223",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What UK chart position did the single Wired for Sound reach?",
+    "question": "What was the UK singles chart peak of Wired for Sound in 1981?",
     "answers": [
       "Number 1",
       "Number 8",
@@ -5316,7 +5324,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)"
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound_(song)",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-wired-for-sound/"
     ],
     "dailyEligible": true
   },
@@ -5454,7 +5463,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Recording",
-      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)"
+      "Source: https://en.wikipedia.org/wiki/Now_You_See_Me,_Now_You_Don't_(album)",
+      "Source: https://akerrecords.com/listing/cliff-richard-now-you-see-me-now-you-dont-vg-plus-146737"
     ],
     "dailyEligible": true
   },
@@ -5577,7 +5587,7 @@ const questions = [
     "id": "music_24235",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song was paired with True Love Ways on Cliff Richard's 1983 single?",
+    "question": "Which song was paired with True Love Ways on Cliff Richard's original April 1983 UK single?",
     "answers": [
       "Hold On",
       "Lucille",
@@ -5592,7 +5602,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
-      "Source: https://en.wikipedia.org/wiki/True_Love_Ways"
+      "Source: https://en.wikipedia.org/wiki/True_Love_Ways",
+      "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
   },
@@ -5638,7 +5649,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/us-en/album/silver-cliff-richard/0724353837259"
     ],
     "dailyEligible": true
   },
@@ -5646,7 +5658,7 @@ const questions = [
     "id": "music_24238",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which Eurovision-winning group released its own version of The Golden Days Are Over in 1984?",
+    "question": "Which Eurovision-winning group released its version of The Golden Days Are Over under the shorter title Golden Days in 1984?",
     "answers": [
       "ABBA",
       "Herreys",
@@ -5661,7 +5673,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)",
+      "Source: https://www.officialcharts.com/songs/bucks-fizz-golden-days/"
     ],
     "dailyEligible": true
   },
@@ -5684,7 +5697,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
-      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
   },
@@ -5707,7 +5721,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Silver_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/us-en/album/silver-cliff-richard/0724353837259"
     ],
     "dailyEligible": true
   },
@@ -5784,7 +5799,7 @@ const questions = [
     "id": "music_24244",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What UK chart position did She Means Nothing to Me reach?",
+    "question": "What was the UK singles chart peak of Phil Everly and Cliff Richard's She Means Nothing to Me in 1983?",
     "answers": [
       "Number 9",
       "Number 1",
@@ -5799,7 +5814,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/The_Rock_Connection"
+      "Source: https://en.wikipedia.org/wiki/The_Rock_Connection",
+      "Source: https://www.officialcharts.com/songs/phil-everly-and-cliff-richard-she-means-nothing-to-me/"
     ],
     "dailyEligible": true
   },
@@ -5830,7 +5846,7 @@ const questions = [
     "id": "music_24246",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which member of 10cc played drums on several tracks of The Rock Connection?",
+    "question": "Which drummer associated with 10cc is credited on Heart User and Shooting from the Heart on The Rock Connection?",
     "answers": [
       "Paul Burgess",
       "Graham Gouldman",
