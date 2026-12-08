@@ -14,7 +14,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
-| 2005 | 3006 | 64 questions · through 5 April |
+| 2005 | 3006 | 113 questions · through 28 June |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
@@ -315,6 +315,18 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 22 Mar | [S07E23 Love and Marriage](https://www.tvmaze.com/episodes/232182/holby-city-7x23-love-and-marriage) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69740, tv_69741, tv_69742, tv_69743 | guest cast, patient cases, relationships, weddings | Verify the wedding venue and the original registrar credit. |
 | 29 Mar | [S07E24 Be Careful What You Wish For](https://www.tvmaze.com/episodes/232183/holby-city-7x24-be-careful-what-you-wish-for) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69744, tv_69745, tv_69746, tv_69747 | characters, incidents, patient cases, production | Verify Jodie’s injury in Sierra Leone and the outcomes for the guest patients. |
 | 05 Apr | [S07E25 Shock to the Heart](https://www.tvmaze.com/episodes/232184/holby-city-7x25-shock-to-the-heart) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69748, tv_69749, tv_69750, tv_69751 | crossovers, deaths, investigation, patient cases | Verify the scaffolding scene filming location and Dermot’s recovery. |
+| 12 Apr | [S07E26 The Honeymoon Is Over](https://www.tvmaze.com/episodes/232185/holby-city-7x26-the-honeymoon-is-over) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69752, tv_69753, tv_69754, tv_69755 | career, deaths, guest cast, relationships | Verify the memorial filming location and the Wilson and Kent patient outcomes. |
+| 19 Apr | [S07E27 It's Kinda Rock 'n' Roll](https://www.tvmaze.com/episodes/232186/holby-city-7x27-its-kinda-rock-n-roll) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69756, tv_69757, tv_69758, tv_69759 | career, family, guest cast | Verify the Fell and Townsend cases and boardroom filming location. |
+| 26 Apr | [S07E28 Not Just a River in Egypt](https://www.tvmaze.com/episodes/232187/holby-city-7x28-not-just-a-river-in-egypt) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69760, tv_69761, tv_69762, tv_69763 | career, guest cast, patient cases, relationships | Verify the other patient outcomes and the timing of Dominic’s deterioration. |
+| 03 May | [S07E29 Damage Limitations](https://www.tvmaze.com/episodes/232188/holby-city-7x29-damage-limitations) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69764, tv_69765, tv_69766, tv_69767 | arrivals, guest cast, investigation, patient outcomes | Verify the Sefton and Markham cases and original student billing. |
+| 10 May | [S07E30 No Pain, No Gain](https://www.tvmaze.com/episodes/232189/holby-city-7x30-no-pain-no-gain) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69768, tv_69769, tv_69770, tv_69771 | career, guest cast, relationships | Verify the charity ball venue and guest patient outcomes. |
+| 17 May | [S07E31 Losing Control](https://www.tvmaze.com/episodes/232190/holby-city-7x31-losing-control) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69772, tv_69773, tv_69774, tv_69775 | career, family, guest cast, patient cases | Verify the splenic injury outcome and the complication spotted during the birth. |
+| 24 May | [S07E32 Something Is in the Air](https://www.tvmaze.com/episodes/232191/holby-city-7x32-something-is-in-the-air) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69776, tv_69777, tv_69778, tv_69779 | career, guest cast, investigation | Verify the hearing filming location and the guest patient outcomes. |
+| 31 May | [S07E33 Love, Life and Loss](https://www.tvmaze.com/episodes/232192/holby-city-7x33-love-life-and-loss) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69780, tv_69781, tv_69782, tv_69783 | career, guest cast, patient outcomes, relationships | Verify the guest cases and Diane’s exact clinical diagnosis. |
+| 07 Jun | [S07E34 Patience](https://www.tvmaze.com/episodes/232193/holby-city-7x34-patience) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69784, tv_69785, tv_69786, tv_69787, tv_69788 | arrivals, departures, guest cast, investigation, patient cases | Verify the burns patient’s identity and postoperative outcome. |
+| 14 Jun | [S07E35 Pleasant Surprises](https://www.tvmaze.com/episodes/232194/holby-city-7x35-pleasant-surprises) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69789, tv_69790, tv_69791, tv_69792 | career, guest cast, patient cases, patient outcomes | Verify the treatments and outcomes for the guest patients. |
+| 21 Jun | [S07E36 If It Ain't Broke](https://www.tvmaze.com/episodes/232195/holby-city-7x36-if-it-aint-broke) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69793, tv_69794, tv_69795, tv_69796 | guest cast, patient outcomes, relationships, setting | Verify the full reconstructive surgery outcome and the Johnson patient cases. |
+| 28 Jun | [S07E37 Rat Race](https://www.tvmaze.com/episodes/232196/holby-city-7x37-rat-race) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69797, tv_69798, tv_69799, tv_69800 | career, guest cast, relationships | Verify the cases involving Don Lawson and the Robinson family. |
 
 ## Research depth
 
@@ -322,4 +334,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2005, Pack 3006. Continue with Series 7 Episode 26, The Honeymoon Is Over, first broadcast 12 April 2005. Next candidate ID is tv_69752.
+2005, Pack 3006. Continue with Series 7 Episode 38, Tuesday’s Child, first broadcast 5 July 2005. Next candidate ID is tv_69801.

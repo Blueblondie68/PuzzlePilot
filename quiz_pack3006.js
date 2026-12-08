@@ -1535,5 +1535,1181 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232184/holby-city-7x25-shock-to-the-heart"
         ]
+    },
+    {
+        "id": "tv_69752",
+        "question": "In Holby City’s ‘The Honeymoon Is Over’, who interrupts Connie’s eulogy at Will Curtis’s memorial and accuses her of bullying him?",
+        "answers": [
+            "Mickie Hendrie",
+            "Chrissie Williams",
+            "Diane Lloyd",
+            "Susan Curtis"
+        ],
+        "correctAnswer": "Susan Curtis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Deaths",
+            "Episode: The Honeymoon Is Over",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232185/holby-city-7x26-the-honeymoon-is-over"
+        ]
+    },
+    {
+        "id": "tv_69753",
+        "question": "In Holby City’s ‘The Honeymoon Is Over’, who offers Connie a settlement if she resigns quietly?",
+        "answers": [
+            "Peter Hurley",
+            "Zubin Khan",
+            "Sean Thompson",
+            "Ric Griffin"
+        ],
+        "correctAnswer": "Peter Hurley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: The Honeymoon Is Over",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232185/holby-city-7x26-the-honeymoon-is-over"
+        ]
+    },
+    {
+        "id": "tv_69754",
+        "question": "In Holby City’s ‘The Honeymoon Is Over’, whose blessing does Sean seek before proposing to Jess?",
+        "answers": [
+            "Mark Williams’s",
+            "Zubin Khan’s",
+            "Ric Griffin’s",
+            "Owen Davis’s"
+        ],
+        "correctAnswer": "Ric Griffin’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: The Honeymoon Is Over",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232185/holby-city-7x26-the-honeymoon-is-over"
+        ]
+    },
+    {
+        "id": "tv_69755",
+        "question": "In Holby City’s ‘The Honeymoon Is Over’, who plays Lionel Sharp?",
+        "answers": [
+            "Dennis Titus",
+            "Roy Barraclough",
+            "Shaun Dooley",
+            "Alastair Galbraith"
+        ],
+        "correctAnswer": "Roy Barraclough",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: The Honeymoon Is Over",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232185/holby-city-7x26-the-honeymoon-is-over"
+        ]
+    },
+    {
+        "id": "tv_69756",
+        "question": "In Holby City’s ‘It's Kinda Rock 'n' Roll’, who is forced to resign after losing a board vote intended to remove Connie?",
+        "answers": [
+            "Ric Griffin",
+            "Michael Beauchamp",
+            "Peter Hurley",
+            "Zubin Khan"
+        ],
+        "correctAnswer": "Peter Hurley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: It's Kinda Rock 'n' Roll",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232186/holby-city-7x27-its-kinda-rock-n-roll"
+        ]
+    },
+    {
+        "id": "tv_69757",
+        "question": "In Holby City’s ‘It's Kinda Rock 'n' Roll’, who is revealed as Connie’s husband after chairing the emergency board meeting?",
+        "answers": [
+            "Ron Fell",
+            "Peter Hurley",
+            "Sean Thompson",
+            "Michael Beauchamp"
+        ],
+        "correctAnswer": "Michael Beauchamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: It's Kinda Rock 'n' Roll",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232186/holby-city-7x27-its-kinda-rock-n-roll"
+        ]
+    },
+    {
+        "id": "tv_69758",
+        "question": "In Holby City’s ‘It's Kinda Rock 'n' Roll’, how does Ric react when Zubin tells him the truth about Jess’s baby?",
+        "answers": [
+            "He congratulates him",
+            "He offers to pay his legal fees",
+            "He leaves without speaking",
+            "He hits Zubin"
+        ],
+        "correctAnswer": "He hits Zubin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: It's Kinda Rock 'n' Roll",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232186/holby-city-7x27-its-kinda-rock-n-roll"
+        ]
+    },
+    {
+        "id": "tv_69759",
+        "question": "In Holby City’s ‘It's Kinda Rock 'n' Roll’, who plays Ron Fell?",
+        "answers": [
+            "Alastair Galbraith",
+            "Rae Hendrie",
+            "Siobhan McCarthy",
+            "Jeff Rawle"
+        ],
+        "correctAnswer": "Jeff Rawle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: It's Kinda Rock 'n' Roll",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232186/holby-city-7x27-its-kinda-rock-n-roll"
+        ]
+    },
+    {
+        "id": "tv_69760",
+        "question": "In Holby City’s ‘Not Just a River in Egypt’, which couple breaks up after Sean overhears what really happened in Paris?",
+        "answers": [
+            "Ric and Diane",
+            "Connie and Michael",
+            "Sean and Jess",
+            "Owen and Diane"
+        ],
+        "correctAnswer": "Sean and Jess",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: Not Just a River in Egypt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232187/holby-city-7x28-not-just-a-river-in-egypt"
+        ]
+    },
+    {
+        "id": "tv_69761",
+        "question": "In Holby City’s ‘Not Just a River in Egypt’, which post brings Dominic Fryer to Holby?",
+        "answers": [
+            "Director of Anaesthetics",
+            "Teaching consultant",
+            "Clinical Matron",
+            "Hospital chaplain"
+        ],
+        "correctAnswer": "Teaching consultant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Not Just a River in Egypt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232187/holby-city-7x28-not-just-a-river-in-egypt"
+        ]
+    },
+    {
+        "id": "tv_69762",
+        "question": "In Holby City’s ‘Not Just a River in Egypt’, what brings Dominic Fryer to theatre after he collapses?",
+        "answers": [
+            "A fractured pelvis",
+            "A hernia",
+            "A ruptured appendix",
+            "A kidney stone"
+        ],
+        "correctAnswer": "A hernia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: Not Just a River in Egypt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232187/holby-city-7x28-not-just-a-river-in-egypt"
+        ]
+    },
+    {
+        "id": "tv_69763",
+        "question": "In Holby City’s ‘Not Just a River in Egypt’, who plays Emma Ridgeon, the student who accuses Dominic of attacking her?",
+        "answers": [
+            "Laura Richmond",
+            "Lu Corfield",
+            "Keely Forsyth",
+            "Amy Searles"
+        ],
+        "correctAnswer": "Amy Searles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Not Just a River in Egypt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232187/holby-city-7x28-not-just-a-river-in-egypt"
+        ]
+    },
+    {
+        "id": "tv_69764",
+        "question": "In Holby City’s ‘Damage Limitations’, which two student doctors begin training under Owen?",
+        "answers": [
+            "Matt Parker and Daniel Fryer",
+            "Sean Thompson and Daniel Fryer",
+            "Dean West and Sean Thompson",
+            "Matt Parker and Dean West"
+        ],
+        "correctAnswer": "Matt Parker and Dean West",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Arrivals",
+            "Episode: Damage Limitations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232188/holby-city-7x29-damage-limitations"
+        ]
+    },
+    {
+        "id": "tv_69765",
+        "question": "In Holby City’s ‘Damage Limitations’, what does Dominic Fryer’s post-mortem identify as the cause of death?",
+        "answers": [
+            "A heart attack",
+            "A ruptured aneurysm",
+            "A pulmonary embolism",
+            "An anaesthetic overdose"
+        ],
+        "correctAnswer": "An anaesthetic overdose",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient outcomes",
+            "Episode: Damage Limitations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232188/holby-city-7x29-damage-limitations"
+        ]
+    },
+    {
+        "id": "tv_69766",
+        "question": "In Holby City’s ‘Damage Limitations’, which doctor does Connie suspend pending an investigation into Dominic’s death?",
+        "answers": [
+            "Ric Griffin",
+            "Zubin Khan",
+            "Owen Davis",
+            "Sean Thompson"
+        ],
+        "correctAnswer": "Zubin Khan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Investigation",
+            "Episode: Damage Limitations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232188/holby-city-7x29-damage-limitations"
+        ]
+    },
+    {
+        "id": "tv_69767",
+        "question": "In Holby City’s ‘Damage Limitations’, who plays Suzie Ford?",
+        "answers": [
+            "Clara Salaman",
+            "Amy Searles",
+            "Eleanor Matsuura",
+            "Vicki Hopps"
+        ],
+        "correctAnswer": "Eleanor Matsuura",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Damage Limitations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232188/holby-city-7x29-damage-limitations"
+        ]
+    },
+    {
+        "id": "tv_69768",
+        "question": "In Holby City’s ‘No Pain, No Gain’, who takes temporary charge of Anaesthetics after Zubin is suspended?",
+        "answers": [
+            "Sean Thompson",
+            "Carlos Fashola",
+            "Keith Greene",
+            "Owen Davis"
+        ],
+        "correctAnswer": "Keith Greene",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: No Pain, No Gain",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232189/holby-city-7x30-no-pain-no-gain"
+        ]
+    },
+    {
+        "id": "tv_69769",
+        "question": "In Holby City’s ‘No Pain, No Gain’, who plays Keith Greene?",
+        "answers": [
+            "John Woodvine",
+            "Steve Jackson",
+            "Simon Brodkin",
+            "Alex MacQueen"
+        ],
+        "correctAnswer": "Alex MacQueen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: No Pain, No Gain",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232189/holby-city-7x30-no-pain-no-gain"
+        ]
+    },
+    {
+        "id": "tv_69770",
+        "question": "In Holby City’s ‘No Pain, No Gain’, who plays Dominic’s son Daniel Fryer?",
+        "answers": [
+            "Steve Jackson",
+            "Alex MacQueen",
+            "Simon Dutton",
+            "Luke Roberts"
+        ],
+        "correctAnswer": "Luke Roberts",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: No Pain, No Gain",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232189/holby-city-7x30-no-pain-no-gain"
+        ]
+    },
+    {
+        "id": "tv_69771",
+        "question": "In Holby City’s ‘No Pain, No Gain’, who dances with Diane at Michael’s charity ball while Owen takes Chrissie outside?",
+        "answers": [
+            "Zubin Khan",
+            "Sean Thompson",
+            "Ric Griffin",
+            "Keith Greene"
+        ],
+        "correctAnswer": "Ric Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: No Pain, No Gain",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232189/holby-city-7x30-no-pain-no-gain"
+        ]
+    },
+    {
+        "id": "tv_69772",
+        "question": "In Holby City’s ‘Losing Control’, which organ does Diane accidentally cut during an operation?",
+        "answers": [
+            "The pancreas",
+            "The spleen",
+            "The stomach",
+            "The liver"
+        ],
+        "correctAnswer": "The spleen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: Losing Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232190/holby-city-7x31-losing-control"
+        ]
+    },
+    {
+        "id": "tv_69773",
+        "question": "In Holby City’s ‘Losing Control’, what does Diane discover after Ric urges her to take a test because of her nausea?",
+        "answers": [
+            "She is anaemic",
+            "She is pregnant",
+            "She has a kidney infection",
+            "She has diabetes"
+        ],
+        "correctAnswer": "She is pregnant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: Losing Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232190/holby-city-7x31-losing-control"
+        ]
+    },
+    {
+        "id": "tv_69774",
+        "question": "In Holby City’s ‘Losing Control’, who takes the credit after Matt and Dean spot a problem during a birth?",
+        "answers": [
+            "Sean Thompson",
+            "Owen Davis",
+            "Mubbs Hussein",
+            "Ric Griffin"
+        ],
+        "correctAnswer": "Mubbs Hussein",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Losing Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232190/holby-city-7x31-losing-control"
+        ]
+    },
+    {
+        "id": "tv_69775",
+        "question": "In Holby City’s ‘Losing Control’, who plays Angie Hobday?",
+        "answers": [
+            "Clara Salaman",
+            "Shereen Martineau",
+            "Jessica Radcliffe",
+            "Laura Rees"
+        ],
+        "correctAnswer": "Clara Salaman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Losing Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232190/holby-city-7x31-losing-control"
+        ]
+    },
+    {
+        "id": "tv_69776",
+        "question": "In Holby City’s ‘Something Is in the Air’, what verdict does the coroner record in Dominic Fryer’s death?",
+        "answers": [
+            "Natural causes",
+            "Misadventure",
+            "Suicide",
+            "Unlawful killing"
+        ],
+        "correctAnswer": "Misadventure",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Investigation",
+            "Episode: Something Is in the Air",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232191/holby-city-7x32-something-is-in-the-air"
+        ]
+    },
+    {
+        "id": "tv_69777",
+        "question": "In Holby City’s ‘Something Is in the Air’, what does Zubin say is incomplete when questioned at the hearing?",
+        "answers": [
+            "Dominic’s consent form",
+            "The pathology report",
+            "The anaesthetic record",
+            "The surgical waiting list"
+        ],
+        "correctAnswer": "The anaesthetic record",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Investigation",
+            "Episode: Something Is in the Air",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232191/holby-city-7x32-something-is-in-the-air"
+        ]
+    },
+    {
+        "id": "tv_69778",
+        "question": "In Holby City’s ‘Something Is in the Air’, what sort of post does Connie secure funding for and urge Diane to apply for?",
+        "answers": [
+            "A research position",
+            "A teaching consultancy",
+            "A maternity outreach post",
+            "A ward management secondment"
+        ],
+        "correctAnswer": "A research position",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Something Is in the Air",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232191/holby-city-7x32-something-is-in-the-air"
+        ]
+    },
+    {
+        "id": "tv_69779",
+        "question": "In Holby City’s ‘Something Is in the Air’, who plays Jemma Fairbank?",
+        "answers": [
+            "Tracy Brabin",
+            "Arbel Jones",
+            "Cherylee Houston",
+            "Anna Mottram"
+        ],
+        "correctAnswer": "Cherylee Houston",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Something Is in the Air",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232191/holby-city-7x32-something-is-in-the-air"
+        ]
+    },
+    {
+        "id": "tv_69780",
+        "question": "In Holby City’s ‘Love, Life and Loss’, who finds Diane unconscious before she is taken to theatre and loses her baby?",
+        "answers": [
+            "Owen Davis",
+            "Chrissie Williams",
+            "Connie Beauchamp",
+            "Jess Griffin"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient outcomes",
+            "Episode: Love, Life and Loss",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232192/holby-city-7x33-love-life-and-loss"
+        ]
+    },
+    {
+        "id": "tv_69781",
+        "question": "In Holby City’s ‘Love, Life and Loss’, which couple tells Ric that they intend to give their relationship another try?",
+        "answers": [
+            "Jess and Zubin",
+            "Owen and Chrissie",
+            "Diane and Ric",
+            "Connie and Michael"
+        ],
+        "correctAnswer": "Jess and Zubin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: Love, Life and Loss",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232192/holby-city-7x33-love-life-and-loss"
+        ]
+    },
+    {
+        "id": "tv_69782",
+        "question": "In Holby City’s ‘Love, Life and Loss’, whose resignation does Connie recommend the board seek over Dominic Fryer’s death?",
+        "answers": [
+            "Keith Greene’s",
+            "Ric Griffin’s",
+            "Zubin Khan’s",
+            "Owen Davis’s"
+        ],
+        "correctAnswer": "Zubin Khan’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Love, Life and Loss",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232192/holby-city-7x33-love-life-and-loss"
+        ]
+    },
+    {
+        "id": "tv_69783",
+        "question": "In Holby City’s ‘Love, Life and Loss’, who plays Tim Webster?",
+        "answers": [
+            "Edward Browning",
+            "Nick Holder",
+            "Richard Graham",
+            "Gary Beadle"
+        ],
+        "correctAnswer": "Gary Beadle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Love, Life and Loss",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232192/holby-city-7x33-love-life-and-loss"
+        ]
+    },
+    {
+        "id": "tv_69784",
+        "question": "In Holby City’s ‘Patience’, which new registrar starts work to the annoyance of her ex-husband Ric?",
+        "answers": [
+            "Lola Griffin",
+            "Diane Lloyd",
+            "Connie Beauchamp",
+            "Kathryn Mackenzie"
+        ],
+        "correctAnswer": "Lola Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Arrivals",
+            "Episode: Patience",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232193/holby-city-7x34-patience"
+        ]
+    },
+    {
+        "id": "tv_69785",
+        "question": "In Holby City’s ‘Patience’, what type of injury brings Carlos Fashola back to treat a patient?",
+        "answers": [
+            "Extensive burns",
+            "A fractured jaw",
+            "A crushed hand",
+            "Multiple stab wounds"
+        ],
+        "correctAnswer": "Extensive burns",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: Patience",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232193/holby-city-7x34-patience"
+        ]
+    },
+    {
+        "id": "tv_69786",
+        "question": "In Holby City’s ‘Patience’, who gives a favourable account of Zubin’s character before the investigating board?",
+        "answers": [
+            "Ric Griffin",
+            "Keith Greene",
+            "Michael Beauchamp",
+            "Connie Beauchamp"
+        ],
+        "correctAnswer": "Ric Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Investigation",
+            "Episode: Patience",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232193/holby-city-7x34-patience"
+        ]
+    },
+    {
+        "id": "tv_69787",
+        "question": "In Holby City’s ‘Patience’, which country does Ric tell Jess he is leaving for to work with his brother?",
+        "answers": [
+            "South Africa",
+            "Ghana",
+            "Nigeria",
+            "Kenya"
+        ],
+        "correctAnswer": "Ghana",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Departures",
+            "Episode: Patience",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232193/holby-city-7x34-patience"
+        ]
+    },
+    {
+        "id": "tv_69788",
+        "question": "In Holby City’s ‘Patience’, who plays Caro Evans?",
+        "answers": [
+            "Natalie Anderson",
+            "Shauna Shim",
+            "Ann Ogbomo",
+            "Gbemisola Ikumelo"
+        ],
+        "correctAnswer": "Gbemisola Ikumelo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Patience",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232193/holby-city-7x34-patience"
+        ]
+    },
+    {
+        "id": "tv_69789",
+        "question": "In Holby City’s ‘Pleasant Surprises’, which ward does Connie announce she is expanding?",
+        "answers": [
+            "AAU",
+            "Maternity",
+            "Darwin",
+            "Keller"
+        ],
+        "correctAnswer": "Darwin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Pleasant Surprises",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232194/holby-city-7x35-pleasant-surprises"
+        ]
+    },
+    {
+        "id": "tv_69790",
+        "question": "In Holby City’s ‘Pleasant Surprises’, what does Sean discover has caused Mubbs to collapse?",
+        "answers": [
+            "A seizure",
+            "A heart attack",
+            "A stroke",
+            "A pulmonary embolism"
+        ],
+        "correctAnswer": "A heart attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient outcomes",
+            "Episode: Pleasant Surprises",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232194/holby-city-7x35-pleasant-surprises"
+        ]
+    },
+    {
+        "id": "tv_69791",
+        "question": "In Holby City’s ‘Pleasant Surprises’, what kind of surgery does Carlos offer Tricia after his return?",
+        "answers": [
+            "A kidney transplant",
+            "Bariatric surgery",
+            "Cardiac surgery",
+            "Reconstructive surgery"
+        ],
+        "correctAnswer": "Reconstructive surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: Pleasant Surprises",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232194/holby-city-7x35-pleasant-surprises"
+        ]
+    },
+    {
+        "id": "tv_69792",
+        "question": "In Holby City’s ‘Pleasant Surprises’, who plays Maddy Clarke?",
+        "answers": [
+            "Jean Heywood",
+            "Sarah Kirkman",
+            "Stephanie Street",
+            "Sudha Bhuchar"
+        ],
+        "correctAnswer": "Jean Heywood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Pleasant Surprises",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232194/holby-city-7x35-pleasant-surprises"
+        ]
+    },
+    {
+        "id": "tv_69793",
+        "question": "In Holby City’s ‘If It Ain't Broke’, where does Carlos offer to operate on Tricia free of charge?",
+        "answers": [
+            "At the Hadlington",
+            "On Keller Ward",
+            "In Bristol",
+            "At a hospital in Paris"
+        ],
+        "correctAnswer": "At the Hadlington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Setting",
+            "Episode: If It Ain't Broke",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232195/holby-city-7x36-if-it-aint-broke"
+        ]
+    },
+    {
+        "id": "tv_69794",
+        "question": "In Holby City’s ‘If It Ain't Broke’, who finds Mubbs collapsed on the hospital stairs after he decides to go out?",
+        "answers": [
+            "Tricia Williams",
+            "Lola Griffin",
+            "Mark Williams",
+            "Carlos Fashola"
+        ],
+        "correctAnswer": "Lola Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient outcomes",
+            "Episode: If It Ain't Broke",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232195/holby-city-7x36-if-it-aint-broke"
+        ]
+    },
+    {
+        "id": "tv_69795",
+        "question": "In Holby City’s ‘If It Ain't Broke’, who tells Mark he should fight for Tricia after Carlos persuades him to go home?",
+        "answers": [
+            "Chrissie Williams",
+            "Connie Beauchamp",
+            "Diane Lloyd",
+            "Jess Griffin"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: If It Ain't Broke",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232195/holby-city-7x36-if-it-aint-broke"
+        ]
+    },
+    {
+        "id": "tv_69796",
+        "question": "In Holby City’s ‘If It Ain't Broke’, who plays Rob Johnson?",
+        "answers": [
+            "Robert Wilfort",
+            "Sam Callis",
+            "Andrew Langtree",
+            "Bob Cryer"
+        ],
+        "correctAnswer": "Robert Wilfort",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: If It Ain't Broke",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232195/holby-city-7x36-if-it-aint-broke"
+        ]
+    },
+    {
+        "id": "tv_69797",
+        "question": "In Holby City’s ‘Rat Race’, who gets the job that both Mark and Donna apply for?",
+        "answers": [
+            "Donna Jackson",
+            "Mark Williams",
+            "Lisa Fox",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Mark Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Rat Race",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232196/holby-city-7x37-rat-race"
+        ]
+    },
+    {
+        "id": "tv_69798",
+        "question": "In Holby City’s ‘Rat Race’, what does Zubin give Jess when he asks her to move in?",
+        "answers": [
+            "Flight tickets",
+            "Keys to his house",
+            "A photograph of his family",
+            "An engagement ring"
+        ],
+        "correctAnswer": "Keys to his house",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: Rat Race",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232196/holby-city-7x37-rat-race"
+        ]
+    },
+    {
+        "id": "tv_69799",
+        "question": "In Holby City’s ‘Rat Race’, whose former office does Connie offer Diane with a registrar research position?",
+        "answers": [
+            "Ric Griffin’s",
+            "Zubin Khan’s",
+            "Carlos Fashola’s",
+            "Owen Davis’s"
+        ],
+        "correctAnswer": "Ric Griffin’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Rat Race",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232196/holby-city-7x37-rat-race"
+        ]
+    },
+    {
+        "id": "tv_69800",
+        "question": "In Holby City’s ‘Rat Race’, who plays Reg Lund?",
+        "answers": [
+            "Robert Wilfort",
+            "Martin Hancock",
+            "Kenneth Colley",
+            "Bob Cryer"
+        ],
+        "correctAnswer": "Martin Hancock",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Rat Race",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232196/holby-city-7x37-rat-race"
+        ]
     }
 ];
