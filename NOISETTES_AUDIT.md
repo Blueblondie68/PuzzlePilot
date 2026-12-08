@@ -2,7 +2,7 @@
 
 8 December 2026. Staged only; no master registration or deployment.
 
-- 91 new written candidates, music_25125–music_25215. Next candidate: music_25216, recheck allocations before use.
+- 103 new written candidates, music_25125–music_25227. Next candidate: music_25228, recheck allocations before use.
 - Preserve all ten legacy questions in Pack 103 (music_8406–music_8415). These are artist identification questions; do not add equivalent wording.
 - Allocation check: master and all 19 pre-existing staging branch trees were checked for Pack 2010; no file clash. Packs 2000–2009 checked for IDs and Noisettes references; maximum music_25124. Dot's available register is older than these allocations; current reservation must be reconciled with Dot.
 - Legacy artist-index search: 14,100 indexed rows across Packs 1–160; found ten matching Noisettes records in Pack 103. This is NOT a full master or staging-bank duplicate scan. Noisettes questions have distinct normalised question text, unique sequential IDs, four distinct options, correctAnswer present, and source links.
@@ -12,3 +12,7 @@
 ## Second pass — 8 December
 
 Added 18 candidates covering Irish and Swiss chart history, the UK physical singles chart, Ellen DeGeneres, Lake of Stars, London 2012, Napster session, acoustic and FP remix editions, etched vinyl, Express Yourself and Shingai's solo work. UK chart peaks in earlier questions corroborated by the Official Charts artist page; Q Awards result confirmed by contemporary Digital Spy and label reporting. Contact track listing and guest credit corroborated by Digital Spy. Direct BPI search did not yield individual award records: do not add certification questions until confirmed. Full independent factual review of earlier detailed credits, rarities, band history and sources remains outstanding, along with wider staging reconciliation and picture. No live changes. Next candidate music_25216.
+
+## Third pass — 8 December
+
+Added 12 source-supported candidates for the Mini-Wolf EP, IWE label, recording credits, Nine soundtrack, Radio 1 Live Lounge, Strummerville charity single, Dr. Martens campaign, 7th Heaven remix, Paul Gore video and Shingai solo/collaboration coverage. Reviewed the label biography, Official Charts artist archive and interview, Qobuz track-by-track credits, MusicBrainz release catalogue, 2012 album announcement and contemporary music press. Six additional source tags were added. Direct BPI award records not found; no certifications added. Review is still partial: individually check rarer variants, international peaks, credits and remaining sources; reconcile the wider master/staging bank and check licensed picture availability. No master or deployment changes. Next candidate music_25228.
