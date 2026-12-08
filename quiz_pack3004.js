@@ -5650,5 +5650,1877 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232107/holby-city-5x52-accidents-will-happen"
         ]
+    },
+    {
+        "id": "tv_69307",
+        "question": "In Holby City’s ‘Façade’, which ward's suspicious deaths bring DI Jane Archer to Holby?",
+        "answers": [
+            "Maternity",
+            "Darwin",
+            "Keller",
+            "AAU"
+        ],
+        "correctAnswer": "Keller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: Façade",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232108/holby-city-6x01-facade"
+        ]
+    },
+    {
+        "id": "tv_69308",
+        "question": "In Holby City’s ‘Façade’, who plays Professor Jay Miller, the consultant brought in to investigate the deaths?",
+        "answers": [
+            "Oliver Lansley",
+            "Richard Platt",
+            "Donald Sumpter",
+            "Dominic Jephcott"
+        ],
+        "correctAnswer": "Donald Sumpter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Façade",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232108/holby-city-6x01-facade"
+        ]
+    },
+    {
+        "id": "tv_69309",
+        "question": "In Holby City’s ‘Façade’, what additional condition is discovered during Madeline Sherwood's gallbladder operation?",
+        "answers": [
+            "Appendicitis",
+            "Ulcerative colitis",
+            "Diverticular disease",
+            "Endometriosis"
+        ],
+        "correctAnswer": "Endometriosis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Façade",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232108/holby-city-6x01-facade"
+        ]
+    },
+    {
+        "id": "tv_69310",
+        "question": "In Holby City’s ‘Façade’, what operation are Alistair and Ed performing when they find signs of cancer in Jackie Marlowe?",
+        "answers": [
+            "A coronary bypass",
+            "A kidney transplant",
+            "A lung resection",
+            "A valve replacement"
+        ],
+        "correctAnswer": "A coronary bypass",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Façade",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232108/holby-city-6x01-facade"
+        ]
+    },
+    {
+        "id": "tv_69311",
+        "question": "In Holby City’s ‘Façade’, what is the name of Jackie Marlowe's estranged son?",
+        "answers": [
+            "Jay",
+            "Dan",
+            "Tim",
+            "Alistair"
+        ],
+        "correctAnswer": "Tim",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Façade",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232108/holby-city-6x01-facade"
+        ]
+    },
+    {
+        "id": "tv_69312",
+        "question": "In Holby City’s ‘Façade’, who co-wrote the episode with Johanne McAndrew?",
+        "answers": [
+            "Paul Coates",
+            "Martin Jameson",
+            "Len Collin",
+            "Elliot Hope"
+        ],
+        "correctAnswer": "Elliot Hope",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Production",
+            "Episode: Façade",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232108/holby-city-6x01-facade"
+        ]
+    },
+    {
+        "id": "tv_69313",
+        "question": "In Holby City’s ‘Read My Lips’, who plays former hospital employee Stan Ashleigh?",
+        "answers": [
+            "Lloyd McGuire",
+            "Paul Bown",
+            "Rob Jarvis",
+            "Paul Shane"
+        ],
+        "correctAnswer": "Paul Shane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Read My Lips",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232109/holby-city-6x02-read-my-lips"
+        ]
+    },
+    {
+        "id": "tv_69314",
+        "question": "In Holby City’s ‘Read My Lips’, what instruction does Stan Ashleigh ask staff to record about his care?",
+        "answers": [
+            "Do not resuscitate",
+            "No visitors",
+            "No blood transfusion",
+            "No general anaesthetic"
+        ],
+        "correctAnswer": "Do not resuscitate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Read My Lips",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232109/holby-city-6x02-read-my-lips"
+        ]
+    },
+    {
+        "id": "tv_69315",
+        "question": "In Holby City’s ‘Read My Lips’, how are Heather and Geoff Nixon related as well as being married?",
+        "answers": [
+            "They are first cousins",
+            "They are stepsiblings",
+            "They are former in-laws",
+            "They are adoptive siblings"
+        ],
+        "correctAnswer": "They are stepsiblings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Read My Lips",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232109/holby-city-6x02-read-my-lips"
+        ]
+    },
+    {
+        "id": "tv_69316",
+        "question": "In Holby City’s ‘Read My Lips’, what complicates Sian Goodhew's urgent heart operation?",
+        "answers": [
+            "She has a fractured pelvis",
+            "She has already eaten after surgery",
+            "She is in early pregnancy",
+            "She has lost her hearing that morning"
+        ],
+        "correctAnswer": "She is in early pregnancy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Read My Lips",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232109/holby-city-6x02-read-my-lips"
+        ]
+    },
+    {
+        "id": "tv_69317",
+        "question": "In Holby City’s ‘Read My Lips’, what is Ade Crowe's relationship to Sian Goodhew?",
+        "answers": [
+            "He is her son",
+            "He is her brother",
+            "He is her boyfriend",
+            "He is her husband"
+        ],
+        "correctAnswer": "He is her boyfriend",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Read My Lips",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232109/holby-city-6x02-read-my-lips"
+        ]
+    },
+    {
+        "id": "tv_69318",
+        "question": "In Holby City’s ‘Read My Lips’, who plays Heather Nixon?",
+        "answers": [
+            "Kay Purcell",
+            "Dorothy Atkinson",
+            "Sally George",
+            "Sarah Beauvoisin"
+        ],
+        "correctAnswer": "Kay Purcell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Read My Lips",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232109/holby-city-6x02-read-my-lips"
+        ]
+    },
+    {
+        "id": "tv_69319",
+        "question": "In Holby City’s ‘End of the Line’, who resigns after a confrontation with Chrissie over Owen Davis?",
+        "answers": [
+            "Tricia Williams",
+            "Rosie Sattar",
+            "Lisa Fox",
+            "Kelly Yorke"
+        ],
+        "correctAnswer": "Tricia Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Departures",
+            "Episode: End of the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232110/holby-city-6x03-end-of-the-line"
+        ]
+    },
+    {
+        "id": "tv_69320",
+        "question": "In Holby City’s ‘End of the Line’, what is Dylan Cooper's profession?",
+        "answers": [
+            "Police pathologist",
+            "Clinical pharmacologist",
+            "Forensic psychologist",
+            "Hospital chaplain"
+        ],
+        "correctAnswer": "Forensic psychologist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: End of the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232110/holby-city-6x03-end-of-the-line"
+        ]
+    },
+    {
+        "id": "tv_69321",
+        "question": "In Holby City’s ‘End of the Line’, what occasion does Sami forget, prompting Rosie to question their marriage?",
+        "answers": [
+            "The anniversary of their first date",
+            "Their daughter's first day of school",
+            "Rosie's birthday",
+            "Their wedding anniversary"
+        ],
+        "correctAnswer": "Their wedding anniversary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: End of the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232110/holby-city-6x03-end-of-the-line"
+        ]
+    },
+    {
+        "id": "tv_69322",
+        "question": "In Holby City’s ‘End of the Line’, who is arrested after being found at Sheila Spinney's bedside with a syringe?",
+        "answers": [
+            "Ric Griffin",
+            "Mubbs Hussein",
+            "Nic Yorke",
+            "Dylan Cooper"
+        ],
+        "correctAnswer": "Nic Yorke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: End of the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232110/holby-city-6x03-end-of-the-line"
+        ]
+    },
+    {
+        "id": "tv_69323",
+        "question": "In Holby City’s ‘End of the Line’, what decision does David Holland face while his wife is in a permanent coma?",
+        "answers": [
+            "Which hospital should treat her broken leg",
+            "When to deliver their baby",
+            "Whether to bring her home",
+            "Whether to agree to a kidney transplant"
+        ],
+        "correctAnswer": "When to deliver their baby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: End of the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232110/holby-city-6x03-end-of-the-line"
+        ]
+    },
+    {
+        "id": "tv_69324",
+        "question": "In Holby City’s ‘End of the Line’, who plays Sheila Spinney, the terminal cancer patient who dies on Keller?",
+        "answers": [
+            "Dorothy Atkinson",
+            "Aislinn Mangan",
+            "Medina Sheikh",
+            "Simone Frazier"
+        ],
+        "correctAnswer": "Aislinn Mangan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: End of the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232110/holby-city-6x03-end-of-the-line"
+        ]
+    },
+    {
+        "id": "tv_69325",
+        "question": "In Holby City’s ‘Trick or Treat’, how many counts of murder is Nic Yorke charged with at the police station?",
+        "answers": [
+            "One",
+            "Three",
+            "Four",
+            "Two"
+        ],
+        "correctAnswer": "Two",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: Trick or Treat",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232111/holby-city-6x04-trick-or-treat"
+        ]
+    },
+    {
+        "id": "tv_69326",
+        "question": "In Holby City’s ‘Trick or Treat’, where does Ric lose the money Zubin paid him for his car?",
+        "answers": [
+            "At an auction",
+            "At a racecourse",
+            "At a charity ball",
+            "At a casino"
+        ],
+        "correctAnswer": "At a casino",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Trick or Treat",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232111/holby-city-6x04-trick-or-treat"
+        ]
+    },
+    {
+        "id": "tv_69327",
+        "question": "In Holby City’s ‘Trick or Treat’, what brings Jo Walker to Maternity with her business partner?",
+        "answers": [
+            "A haemorrhage after childbirth",
+            "A suspected ectopic pregnancy",
+            "A cyst on her remaining ovary",
+            "Severe morning sickness"
+        ],
+        "correctAnswer": "A cyst on her remaining ovary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Trick or Treat",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232111/holby-city-6x04-trick-or-treat"
+        ]
+    },
+    {
+        "id": "tv_69328",
+        "question": "In Holby City’s ‘Trick or Treat’, who plays Jo Walker's business partner Mark Roberts?",
+        "answers": [
+            "Seamus Whitty",
+            "Elliot Rosen",
+            "Andrew Lewis",
+            "Richard Blackwood"
+        ],
+        "correctAnswer": "Richard Blackwood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Trick or Treat",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232111/holby-city-6x04-trick-or-treat"
+        ]
+    },
+    {
+        "id": "tv_69329",
+        "question": "In Holby City’s ‘Trick or Treat’, what condition has Sean Jameson put off treating so he can look after his brother?",
+        "answers": [
+            "Diverticular disease",
+            "Coeliac disease",
+            "Gallstones",
+            "Kidney stones"
+        ],
+        "correctAnswer": "Diverticular disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Trick or Treat",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232111/holby-city-6x04-trick-or-treat"
+        ]
+    },
+    {
+        "id": "tv_69330",
+        "question": "In Holby City’s ‘Trick or Treat’, who wrote the episode in which police charge Nic with murder?",
+        "answers": [
+            "Julia Wall",
+            "Andrea Earl",
+            "Debbie O’Malley",
+            "Leslie Stewart"
+        ],
+        "correctAnswer": "Debbie O’Malley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Production",
+            "Episode: Trick or Treat",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232111/holby-city-6x04-trick-or-treat"
+        ]
+    },
+    {
+        "id": "tv_69331",
+        "question": "In Holby City’s ‘Know When to Fold’, who accompanies Kelly when she visits Nic in prison?",
+        "answers": [
+            "Diane Lloyd",
+            "Kath Fox",
+            "Jess Griffin",
+            "Lisa Fox"
+        ],
+        "correctAnswer": "Jess Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Know When to Fold",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232112/holby-city-6x05-know-when-to-fold"
+        ]
+    },
+    {
+        "id": "tv_69332",
+        "question": "In Holby City’s ‘Know When to Fold’, why is David Cullen brought to Holby while his sister is visiting Martin Lamb?",
+        "answers": [
+            "He has a broken leg",
+            "He has carbon monoxide poisoning",
+            "He has a stab wound",
+            "He has severe burns"
+        ],
+        "correctAnswer": "He has severe burns",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Know When to Fold",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232112/holby-city-6x05-know-when-to-fold"
+        ]
+    },
+    {
+        "id": "tv_69333",
+        "question": "In Holby City’s ‘Know When to Fold’, which blood disorder does Alicia Fletcher have?",
+        "answers": [
+            "Sickle cell anaemia",
+            "Polycythaemia vera",
+            "Haemophilia A",
+            "Iron deficiency anaemia"
+        ],
+        "correctAnswer": "Sickle cell anaemia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Know When to Fold",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232112/holby-city-6x05-know-when-to-fold"
+        ]
+    },
+    {
+        "id": "tv_69334",
+        "question": "In Holby City’s ‘Know When to Fold’, how many miscarriages have the Dewhursts experienced before this pregnancy?",
+        "answers": [
+            "Seven",
+            "Five",
+            "Three",
+            "Nine"
+        ],
+        "correctAnswer": "Seven",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Know When to Fold",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232112/holby-city-6x05-know-when-to-fold"
+        ]
+    },
+    {
+        "id": "tv_69335",
+        "question": "In Holby City’s ‘Know When to Fold’, who plays Toni Dewhurst?",
+        "answers": [
+            "Vicki Elliott",
+            "Lauren Phillips",
+            "Rosalind March",
+            "Deborah McAndrew"
+        ],
+        "correctAnswer": "Deborah McAndrew",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Know When to Fold",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232112/holby-city-6x05-know-when-to-fold"
+        ]
+    },
+    {
+        "id": "tv_69336",
+        "question": "In Holby City’s ‘Know When to Fold’, who plays Alicia Fletcher's birth father Derek?",
+        "answers": [
+            "Mark Flanagan",
+            "Huw Llyr Roberts",
+            "Rob Jarvis",
+            "Jude Akuwudike"
+        ],
+        "correctAnswer": "Jude Akuwudike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Know When to Fold",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232112/holby-city-6x05-know-when-to-fold"
+        ]
+    },
+    {
+        "id": "tv_69337",
+        "question": "In Holby City’s ‘Keep It in the Family’, where does Ric sleep after losing his flat?",
+        "answers": [
+            "In Zubin's spare room",
+            "At the hospital hotel",
+            "In his office",
+            "In his car"
+        ],
+        "correctAnswer": "In his office",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Keep It in the Family",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232113/holby-city-6x06-keep-it-in-the-family"
+        ]
+    },
+    {
+        "id": "tv_69338",
+        "question": "In Holby City’s ‘Keep It in the Family’, which organ does Colin Long come to Keller to donate to his daughter?",
+        "answers": [
+            "A lung",
+            "A kidney",
+            "Part of his liver",
+            "Part of his pancreas"
+        ],
+        "correctAnswer": "A kidney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Keep It in the Family",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232113/holby-city-6x06-keep-it-in-the-family"
+        ]
+    },
+    {
+        "id": "tv_69339",
+        "question": "In Holby City’s ‘Keep It in the Family’, whose death does Carly Long blame her father for?",
+        "answers": [
+            "Her brother's",
+            "Her uncle's",
+            "Her grandfather's",
+            "Her mother's"
+        ],
+        "correctAnswer": "Her mother's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Keep It in the Family",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232113/holby-city-6x06-keep-it-in-the-family"
+        ]
+    },
+    {
+        "id": "tv_69340",
+        "question": "In Holby City’s ‘Keep It in the Family’, which condition is Heidi Drury having surgery for after experiencing heavy bleeding?",
+        "answers": [
+            "Fibroids",
+            "Cervical cancer",
+            "Ovarian cysts",
+            "Endometriosis"
+        ],
+        "correctAnswer": "Fibroids",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Keep It in the Family",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232113/holby-city-6x06-keep-it-in-the-family"
+        ]
+    },
+    {
+        "id": "tv_69341",
+        "question": "In Holby City’s ‘Keep It in the Family’, who plays Heidi Drury?",
+        "answers": [
+            "Vanessa Kerfoot",
+            "Amy Rinas",
+            "Alice Arnold",
+            "Michelle Fairley"
+        ],
+        "correctAnswer": "Michelle Fairley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Keep It in the Family",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232113/holby-city-6x06-keep-it-in-the-family"
+        ]
+    },
+    {
+        "id": "tv_69342",
+        "question": "In Holby City’s ‘Keep It in the Family’, who plays kidney donor Colin Long?",
+        "answers": [
+            "Andrew Lewis",
+            "Daniel Ryan",
+            "Daniel Betts",
+            "Rob Jarvis"
+        ],
+        "correctAnswer": "Daniel Ryan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Keep It in the Family",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232113/holby-city-6x06-keep-it-in-the-family"
+        ]
+    },
+    {
+        "id": "tv_69343",
+        "question": "In Holby City’s ‘The Devil You Know’, what has Nadia Sattar taken in overdose when she is admitted to AAU?",
+        "answers": [
+            "Antihistamines",
+            "Antibiotics",
+            "Vitamin D tablets",
+            "Iron tablets"
+        ],
+        "correctAnswer": "Iron tablets",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: The Devil You Know",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232114/holby-city-6x07-the-devil-you-know"
+        ]
+    },
+    {
+        "id": "tv_69344",
+        "question": "In Holby City’s ‘The Devil You Know’, whose suspicious death leads to the charges against Nic being dropped?",
+        "answers": [
+            "Beth Oliver's",
+            "Sara Palmer's",
+            "Colin Long's",
+            "Sheila Spinney's"
+        ],
+        "correctAnswer": "Colin Long's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: The Devil You Know",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232114/holby-city-6x07-the-devil-you-know"
+        ]
+    },
+    {
+        "id": "tv_69345",
+        "question": "In Holby City’s ‘The Devil You Know’, which drug is Ray King given twice, causing a near-fatal overdose?",
+        "answers": [
+            "Heparin",
+            "Insulin",
+            "Diazepam",
+            "Morphine"
+        ],
+        "correctAnswer": "Morphine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: The Devil You Know",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232114/holby-city-6x07-the-devil-you-know"
+        ]
+    },
+    {
+        "id": "tv_69346",
+        "question": "In Holby City’s ‘The Devil You Know’, what does Ray King learn about his ulcer?",
+        "answers": [
+            "It can be treated with an antacid alone",
+            "It has healed",
+            "It was caused by gallstones",
+            "It is cancerous"
+        ],
+        "correctAnswer": "It is cancerous",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: The Devil You Know",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232114/holby-city-6x07-the-devil-you-know"
+        ]
+    },
+    {
+        "id": "tv_69347",
+        "question": "In Holby City’s ‘The Devil You Know’, what condition prompts Ellie Lennox's transfer from AAU to Maternity?",
+        "answers": [
+            "Pelvic inflammatory disease",
+            "Toxic shock syndrome",
+            "Pre-eclampsia",
+            "Placenta praevia"
+        ],
+        "correctAnswer": "Toxic shock syndrome",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: The Devil You Know",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232114/holby-city-6x07-the-devil-you-know"
+        ]
+    },
+    {
+        "id": "tv_69348",
+        "question": "In Holby City’s ‘The Devil You Know’, who plays Ray King?",
+        "answers": [
+            "Geoff Leesley",
+            "Daniel Ryan",
+            "Clarence Smith",
+            "David Crow"
+        ],
+        "correctAnswer": "David Crow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: The Devil You Know",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232114/holby-city-6x07-the-devil-you-know"
+        ]
+    },
+    {
+        "id": "tv_69349",
+        "question": "In Holby City’s ‘Understanding’, who publicly backs Kath when the hospital board wants to suspend her?",
+        "answers": [
+            "Mubbs Hussein",
+            "Ric Griffin",
+            "Tom Campbell-Gore",
+            "Zubin Khan"
+        ],
+        "correctAnswer": "Ric Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: Understanding",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232115/holby-city-6x08-understanding"
+        ]
+    },
+    {
+        "id": "tv_69350",
+        "question": "In Holby City’s ‘Understanding’, who offers Ric a room after learning that he has been sleeping at work?",
+        "answers": [
+            "Helen Grant",
+            "Kelly Yorke",
+            "Diane Lloyd",
+            "Jess Griffin"
+        ],
+        "correctAnswer": "Jess Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Understanding",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232115/holby-city-6x08-understanding"
+        ]
+    },
+    {
+        "id": "tv_69351",
+        "question": "In Holby City’s ‘Understanding’, which member of the Gilmore family arrives with a crushed hand?",
+        "answers": [
+            "Drew",
+            "Ross",
+            "Gail",
+            "Kevin"
+        ],
+        "correctAnswer": "Gail",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Understanding",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232115/holby-city-6x08-understanding"
+        ]
+    },
+    {
+        "id": "tv_69352",
+        "question": "In Holby City’s ‘Understanding’, which inherited condition worries expectant mother Pippa Barratt?",
+        "answers": [
+            "Marfan syndrome",
+            "Cystic fibrosis",
+            "Tay-Sachs disease",
+            "Huntington's disease"
+        ],
+        "correctAnswer": "Huntington's disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Understanding",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232115/holby-city-6x08-understanding"
+        ]
+    },
+    {
+        "id": "tv_69353",
+        "question": "In Holby City’s ‘Understanding’, who plays expectant mother Pippa Barratt?",
+        "answers": [
+            "Fiona Dolman",
+            "Susannah York",
+            "Francine Morgan",
+            "Victoria Pritchard"
+        ],
+        "correctAnswer": "Fiona Dolman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Understanding",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232115/holby-city-6x08-understanding"
+        ]
+    },
+    {
+        "id": "tv_69354",
+        "question": "In Holby City’s ‘Understanding’, why is Kath released soon after her arrest?",
+        "answers": [
+            "A witness identifies a different nurse in a line-up",
+            "The police lose her statement",
+            "A judge rules that she has diplomatic immunity",
+            "There is insufficient evidence"
+        ],
+        "correctAnswer": "There is insufficient evidence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: Understanding",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232115/holby-city-6x08-understanding"
+        ]
+    },
+    {
+        "id": "tv_69355",
+        "question": "In Holby City’s ‘Sixty Minutes’, which surgeon returns to Holby and takes charge of major surgery on crash victims?",
+        "answers": [
+            "Alistair Taylor",
+            "Anton Meyer",
+            "Alex Adams",
+            "Tom Campbell-Gore"
+        ],
+        "correctAnswer": "Tom Campbell-Gore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Returns",
+            "Episode: Sixty Minutes",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232116/holby-city-6x09-sixty-minutes"
+        ]
+    },
+    {
+        "id": "tv_69356",
+        "question": "In Holby City’s ‘Sixty Minutes’, who is Nic due to meet after returning to the hospital with Kelly?",
+        "answers": [
+            "Diane Lloyd",
+            "Lisa Fox",
+            "Jess Griffin",
+            "Chrissie Williams"
+        ],
+        "correctAnswer": "Jess Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Sixty Minutes",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232116/holby-city-6x09-sixty-minutes"
+        ]
+    },
+    {
+        "id": "tv_69357",
+        "question": "In Holby City’s ‘Sixty Minutes’, whom has Tom split up with in New York before returning to Holby?",
+        "answers": [
+            "Anita Forbes",
+            "Janice Taylor",
+            "Tricia Williams",
+            "Helen Grant"
+        ],
+        "correctAnswer": "Anita Forbes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Sixty Minutes",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232116/holby-city-6x09-sixty-minutes"
+        ]
+    },
+    {
+        "id": "tv_69358",
+        "question": "In Holby City’s ‘Sixty Minutes’, which estranged relative does Kelly go to see after dropping Nic at Holby?",
+        "answers": [
+            "Her grandfather",
+            "Her mother",
+            "Her aunt",
+            "Her cousin"
+        ],
+        "correctAnswer": "Her mother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Sixty Minutes",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232116/holby-city-6x09-sixty-minutes"
+        ]
+    },
+    {
+        "id": "tv_69359",
+        "question": "In Holby City’s ‘Sixty Minutes’, who plays Nina Yorke?",
+        "answers": [
+            "Susannah York",
+            "Marcia Ashton",
+            "Ellie Haddington",
+            "Barbara Ewing"
+        ],
+        "correctAnswer": "Ellie Haddington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Sixty Minutes",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232116/holby-city-6x09-sixty-minutes"
+        ]
+    },
+    {
+        "id": "tv_69360",
+        "question": "In Holby City’s ‘Sixty Minutes’, who directed the episode broadcast on 2 December 2003?",
+        "answers": [
+            "James Strong",
+            "Keith Boak",
+            "Michael Offer",
+            "Indra Bhose"
+        ],
+        "correctAnswer": "Michael Offer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Production",
+            "Episode: Sixty Minutes",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232116/holby-city-6x09-sixty-minutes"
+        ]
+    },
+    {
+        "id": "tv_69361",
+        "question": "In Holby City’s ‘Oedipus Wrecks’, what is Vicky Johnston having removed from her leg?",
+        "answers": [
+            "A benign bone tumour",
+            "A blood clot",
+            "A metal plate",
+            "A skin graft"
+        ],
+        "correctAnswer": "A blood clot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Oedipus Wrecks",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232117/holby-city-6x10-oedipus-wrecks"
+        ]
+    },
+    {
+        "id": "tv_69362",
+        "question": "In Holby City’s ‘Oedipus Wrecks’, what did maternity patient Eve Hatton do before becoming a mother?",
+        "answers": [
+            "She was a barrister",
+            "She was an accountant",
+            "She was a surgeon",
+            "She was a model"
+        ],
+        "correctAnswer": "She was a model",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Oedipus Wrecks",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232117/holby-city-6x10-oedipus-wrecks"
+        ]
+    },
+    {
+        "id": "tv_69363",
+        "question": "In Holby City’s ‘Oedipus Wrecks’, how much money does Jess lend Ric before he gambles with it?",
+        "answers": [
+            "£50",
+            "£5",
+            "£20",
+            "£100"
+        ],
+        "correctAnswer": "£20",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Oedipus Wrecks",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232117/holby-city-6x10-oedipus-wrecks"
+        ]
+    },
+    {
+        "id": "tv_69364",
+        "question": "In Holby City’s ‘Oedipus Wrecks’, who recognises the unidentified stabbing victim as Nina Yorke?",
+        "answers": [
+            "Diane Lloyd",
+            "Nic Yorke",
+            "Tom Campbell-Gore",
+            "Mubbs Hussein"
+        ],
+        "correctAnswer": "Nic Yorke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Oedipus Wrecks",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232117/holby-city-6x10-oedipus-wrecks"
+        ]
+    },
+    {
+        "id": "tv_69365",
+        "question": "In Holby City’s ‘Oedipus Wrecks’, which nurse interrupts Kelly when she interferes with Nina's treatment?",
+        "answers": [
+            "Lisa Fox",
+            "Chrissie Williams",
+            "Tricia Williams",
+            "Kath Fox"
+        ],
+        "correctAnswer": "Kath Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Oedipus Wrecks",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232117/holby-city-6x10-oedipus-wrecks"
+        ]
+    },
+    {
+        "id": "tv_69366",
+        "question": "In Holby City’s ‘Oedipus Wrecks’, who plays Vicky Johnston's son Scott?",
+        "answers": [
+            "Doug Rao",
+            "Adam Paul Harvey",
+            "Mark Adams",
+            "Paul Bown"
+        ],
+        "correctAnswer": "Adam Paul Harvey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Oedipus Wrecks",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232117/holby-city-6x10-oedipus-wrecks"
+        ]
+    },
+    {
+        "id": "tv_69367",
+        "question": "In Holby City’s ‘Full Circle’, who finds Kath badly injured in an empty room at the hospital?",
+        "answers": [
+            "Mubbs Hussein",
+            "Ric Griffin",
+            "Ed Keating",
+            "Zubin Khan"
+        ],
+        "correctAnswer": "Zubin Khan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Full Circle",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232118/holby-city-6x11-full-circle"
+        ]
+    },
+    {
+        "id": "tv_69368",
+        "question": "In Holby City’s ‘Full Circle’, what brings Tricia Williams back to work alongside Chrissie?",
+        "answers": [
+            "A midwifery conversion course",
+            "A nursing refresher course",
+            "A hospital finance placement",
+            "A management interview"
+        ],
+        "correctAnswer": "A nursing refresher course",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: Full Circle",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232118/holby-city-6x11-full-circle"
+        ]
+    },
+    {
+        "id": "tv_69369",
+        "question": "In Holby City’s ‘Full Circle’, what does Nic do immediately before the gas in Kelly's flat ignites?",
+        "answers": [
+            "He opens the oven",
+            "He turns on the light",
+            "He rings the doorbell",
+            "He turns on the radio"
+        ],
+        "correctAnswer": "He turns on the light",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Incidents",
+            "Episode: Full Circle",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232118/holby-city-6x11-full-circle"
+        ]
+    },
+    {
+        "id": "tv_69370",
+        "question": "In Holby City’s ‘Full Circle’, who plays Adrian Summers?",
+        "answers": [
+            "Craig Charles",
+            "Tony Jayawardena",
+            "Richard Blackwood",
+            "Rowland Rivron"
+        ],
+        "correctAnswer": "Craig Charles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Full Circle",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232118/holby-city-6x11-full-circle"
+        ]
+    },
+    {
+        "id": "tv_69371",
+        "question": "In Holby City’s ‘Full Circle’, what happens to Nina Yorke while Nic is at her bedside?",
+        "answers": [
+            "She is transferred to another hospital",
+            "She suffers a fatal cardiac arrest",
+            "She regains consciousness",
+            "She is discharged"
+        ],
+        "correctAnswer": "She regains consciousness",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: Full Circle",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232118/holby-city-6x11-full-circle"
+        ]
+    },
+    {
+        "id": "tv_69372",
+        "question": "In Holby City’s ‘Full Circle’, who wrote the episode in which gas ignites in Kelly's flat?",
+        "answers": [
+            "Nick Saltrese",
+            "Leslie Stewart",
+            "Julia Wall",
+            "Andrea Earl"
+        ],
+        "correctAnswer": "Julia Wall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Production",
+            "Episode: Full Circle",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232118/holby-city-6x11-full-circle"
+        ]
+    },
+    {
+        "id": "tv_69373",
+        "question": "In Holby City’s ‘In the Bleak Midwinter’, where is Nic treated after the explosion at Kelly's flat?",
+        "answers": [
+            "Intensive Treatment Unit",
+            "A side room on Darwin",
+            "The maternity recovery ward",
+            "A private clinic"
+        ],
+        "correctAnswer": "Intensive Treatment Unit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: In the Bleak Midwinter",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232119/holby-city-6x12-in-the-bleak-midwinter"
+        ]
+    },
+    {
+        "id": "tv_69374",
+        "question": "In Holby City’s ‘In the Bleak Midwinter’, which patient is guarded by police in a side room on Darwin?",
+        "answers": [
+            "Nina Yorke",
+            "Kath Fox",
+            "Nic Yorke",
+            "Kelly Yorke"
+        ],
+        "correctAnswer": "Kelly Yorke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Investigation",
+            "Episode: In the Bleak Midwinter",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232119/holby-city-6x12-in-the-bleak-midwinter"
+        ]
+    },
+    {
+        "id": "tv_69375",
+        "question": "In Holby City’s ‘In the Bleak Midwinter’, how much does Ric owe when he meets his bankruptcy administrator?",
+        "answers": [
+            "£15,000",
+            "£250,000",
+            "£150,000",
+            "£50,000"
+        ],
+        "correctAnswer": "£150,000",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: In the Bleak Midwinter",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232119/holby-city-6x12-in-the-bleak-midwinter"
+        ]
+    },
+    {
+        "id": "tv_69376",
+        "question": "In Holby City’s ‘In the Bleak Midwinter’, who hosts the party at which Tricia Williams gets drunk?",
+        "answers": [
+            "Owen Davis",
+            "Ric Griffin",
+            "Ed Keating",
+            "Tom Campbell-Gore"
+        ],
+        "correctAnswer": "Tom Campbell-Gore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Events",
+            "Episode: In the Bleak Midwinter",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232119/holby-city-6x12-in-the-bleak-midwinter"
+        ]
+    },
+    {
+        "id": "tv_69377",
+        "question": "In Holby City’s ‘In the Bleak Midwinter’, who befriends homeless expectant mother Millie Strachan after losing his father to cancer?",
+        "answers": [
+            "Joe West",
+            "Nic Yorke",
+            "Sami Sattar",
+            "Matthew Shepherd"
+        ],
+        "correctAnswer": "Joe West",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: In the Bleak Midwinter",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232119/holby-city-6x12-in-the-bleak-midwinter"
+        ]
+    },
+    {
+        "id": "tv_69378",
+        "question": "In Holby City’s ‘In the Bleak Midwinter’, who plays Millie Strachan?",
+        "answers": [
+            "Neha Patel",
+            "Dorothy Duffy",
+            "Ellie Haddington",
+            "Sara Houghton"
+        ],
+        "correctAnswer": "Dorothy Duffy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: In the Bleak Midwinter",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232119/holby-city-6x12-in-the-bleak-midwinter"
+        ]
+    },
+    {
+        "id": "tv_69379",
+        "question": "In Holby City’s ‘Never Can Say Goodbye’, whom does Nic ask to see before his condition deteriorates and he dies in theatre?",
+        "answers": [
+            "His friend Jess",
+            "His mother Nina",
+            "His sister Kelly",
+            "His colleague Kath"
+        ],
+        "correctAnswer": "His sister Kelly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Deaths",
+            "Episode: Never Can Say Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232120/holby-city-6x13-never-can-say-goodbye"
+        ]
+    },
+    {
+        "id": "tv_69380",
+        "question": "In Holby City’s ‘Never Can Say Goodbye’, who sees in the New Year with Mubbs after Rosie decides to spend it with her children?",
+        "answers": [
+            "Tricia Williams",
+            "Diane Lloyd",
+            "Lisa Fox",
+            "Chrissie Williams"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Never Can Say Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232120/holby-city-6x13-never-can-say-goodbye"
+        ]
+    },
+    {
+        "id": "tv_69381",
+        "question": "In Holby City’s ‘Never Can Say Goodbye’, whose credit card does Ric use to gamble online?",
+        "answers": [
+            "Jess Griffin's",
+            "Zubin Khan's",
+            "Diane Lloyd's",
+            "Tom Campbell-Gore's"
+        ],
+        "correctAnswer": "Diane Lloyd's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Never Can Say Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232120/holby-city-6x13-never-can-say-goodbye"
+        ]
+    },
+    {
+        "id": "tv_69382",
+        "question": "In Holby City’s ‘Never Can Say Goodbye’, what terminal illness does Ric diagnose in Eddie Franks?",
+        "answers": [
+            "Kidney disease",
+            "Lung cancer",
+            "Heart failure",
+            "Liver disease"
+        ],
+        "correctAnswer": "Liver disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Never Can Say Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232120/holby-city-6x13-never-can-say-goodbye"
+        ]
+    },
+    {
+        "id": "tv_69383",
+        "question": "In Holby City’s ‘Never Can Say Goodbye’, who plays Eddie's fiancée Anne Fryer?",
+        "answers": [
+            "Jane Hazlegrove",
+            "Lauretta Nkwocha",
+            "Dorothy Duffy",
+            "Sara Houghton"
+        ],
+        "correctAnswer": "Jane Hazlegrove",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Never Can Say Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232120/holby-city-6x13-never-can-say-goodbye"
+        ]
+    },
+    {
+        "id": "tv_69384",
+        "question": "In Holby City’s ‘Never Can Say Goodbye’, who plays Clive Phillips, the father of Ruth Carmichael's baby?",
+        "answers": [
+            "Rupert Ward-Lewis",
+            "Roger Griffiths",
+            "Rowland Rivron",
+            "Lloyd McGuire"
+        ],
+        "correctAnswer": "Roger Griffiths",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Never Can Say Goodbye",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232120/holby-city-6x13-never-can-say-goodbye"
+        ]
     }
 ];
