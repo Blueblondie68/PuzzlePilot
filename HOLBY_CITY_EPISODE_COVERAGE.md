@@ -13,7 +13,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2001 | 3002 | 113 questions · all broadcasts indexed |
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
-| 2004 | 3005 | 129 questions · through 25 May |
+| 2004 | 3005 | 201 questions · through 31 August |
 | 2005 | 3006 | Reserved |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
@@ -263,6 +263,18 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 11 May | [S06E32 The Eleventh Commandment](https://www.tvmaze.com/episodes/232139/holby-city-6x32-the-eleventh-commandment) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69496, tv_69497, tv_69498, tv_69499, tv_69500, tv_69501 | guest cast, investigation, patient cases, patient outcomes, production | Verify Faruq’s treatment after the suspension and the outcome of Cherise’s premature labour. |
 | 18 May | [S06E33 If You Can't Do the Time](https://www.tvmaze.com/episodes/232140/holby-city-6x33-if-you-cant-do-the-time) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69502, tv_69503, tv_69504, tv_69505, tv_69506, tv_69507 | career, departures, guest cast, investigation, patient cases | Verify the twins’ individual outcomes and Ruth’s surgical management. |
 | 25 May | [S06E34 Striking a Chord](https://www.tvmaze.com/episodes/232141/holby-city-6x34-striking-a-chord) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69508, tv_69509, tv_69510, tv_69511, tv_69512, tv_69513 | career, family, guest cast, patient cases | Verify John’s treatment decision and the outcomes for Gayle and her pregnancy. |
+| 01 Jun | [S06E35 In at the Deep End](https://www.tvmaze.com/episodes/232142/holby-city-6x35-in-at-the-deep-end) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69514, tv_69515, tv_69516, tv_69517, tv_69518, tv_69519 | arrivals, career, guest cast, patient cases, patient outcomes | Verify Pat’s operation outcome and Eileen’s recovery. |
+| 08 Jun | [S06E36 We'll Meet Again](https://www.tvmaze.com/episodes/232143/holby-city-6x36-well-meet-again) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69520, tv_69521, tv_69522, tv_69523, tv_69524, tv_69525 | family, guest cast, relationships, staff storylines | Confirm the original spelling of Diane’s sister’s given name, Ron’s diagnosis and the taxi crash filming site. |
+| 22 Jun | [S06E37 Holding On](https://www.tvmaze.com/episodes/232144/holby-city-6x37-holding-on) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69526, tv_69527, tv_69528, tv_69529, tv_69530, tv_69531 | births, family, guest cast, investigation, patient cases | Verify the original taxi collision filming location and Amy’s treatment outcome. |
+| 29 Jun | [S06E38 Letting Go](https://www.tvmaze.com/episodes/232145/holby-city-6x38-letting-go) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69532, tv_69533, tv_69534, tv_69535, tv_69536, tv_69537 | characters, family, guest cast, patient outcomes, production | Verify Mila’s genetic condition and Liz’s treatment outcome. |
+| 06 Jul | [S06E39 Deception](https://www.tvmaze.com/episodes/232146/holby-city-6x39-deception) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69538, tv_69539, tv_69540, tv_69541, tv_69542, tv_69543 | career, guest cast, patient cases, patient outcomes | Verify the burglary victims’ outcomes and Alan’s recovery. |
+| 13 Jul | [S06E40 Conflict of Interest](https://www.tvmaze.com/episodes/232147/holby-city-6x40-conflict-of-interest) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69544, tv_69545, tv_69546, tv_69547, tv_69548, tv_69549 | births, family, guest cast, patient cases, relationships | Verify Jenny’s baby’s neonatal outcome and Wes’s postoperative recovery. |
+| 20 Jul | [S06E41 Inside Out](https://www.tvmaze.com/episodes/232148/holby-city-6x41-inside-out) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69550, tv_69551, tv_69552, tv_69553, tv_69554, tv_69555 | births, guest cast, patient cases, relationships | Verify the building-site filming location and Angie’s and the baby’s outcomes after the lift delivery. |
+| 27 Jul | [S06E42 While the Cat's Away...](https://www.tvmaze.com/episodes/232149/holby-city-6x42-while-the-cats-away) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69556, tv_69557, tv_69558, tv_69559, tv_69560, tv_69561 | arrivals, events, guest cast, patient cases, staff storylines | Verify the site used for the gang fight and the outcome of Hayley’s safeguarding case. |
+| 03 Aug | [S06E43 Under the Thumb](https://www.tvmaze.com/episodes/232150/holby-city-6x43-under-the-thumb) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69562, tv_69563, tv_69564, tv_69565, tv_69566, tv_69567 | family, guest cast, patient cases, relationships | The recap appears to conflate Yasmin and Karim in the marrow storyline. Verify the recipient, donor and outcome from the episode. |
+| 10 Aug | [S06E44 Hard Lesson to Learn](https://www.tvmaze.com/episodes/232151/holby-city-6x44-hard-lesson-to-learn) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69568, tv_69569, tv_69570, tv_69571, tv_69572, tv_69573 | career, family, guest cast, patient cases, patient outcomes, production | Verify the medical school filming location, Gabby’s recovery and the outcome of Angela’s pregnancy. |
+| 17 Aug | [S06E45 One More Chance](https://www.tvmaze.com/episodes/232152/holby-city-6x45-one-more-chance) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69574, tv_69575, tv_69576, tv_69577, tv_69578, tv_69579 | family, guest cast, investigation, patient cases, patient outcomes | Verify Barbara’s postoperative recovery and the climbing scene location, if shown. |
+| 31 Aug | [S06E46 Truth Will Out](https://www.tvmaze.com/episodes/232153/holby-city-6x46-truth-will-out) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69580, tv_69581, tv_69582, tv_69583, tv_69584, tv_69585 | births, career, events, guest cast, patient cases, production | Verify the charity race venue, its winner and Abby’s clinical outcome. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2004) · tv_69446.
 
@@ -272,4 +284,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2004, Pack 3005. Continue with Series 6 Episode 35, In at the Deep End, first broadcast 1 June 2004. Next candidate ID is tv_69514.
+2004, Pack 3005. Continue with Series 6 Episode 47, Smoke and Mirrors, first broadcast 7 September 2004. Next candidate ID is tv_69586.

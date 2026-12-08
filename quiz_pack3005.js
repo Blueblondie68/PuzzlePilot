@@ -3093,5 +3093,1733 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232141/holby-city-6x34-striking-a-chord"
         ]
+    },
+    {
+        "id": "tv_69514",
+        "question": "In Holby City’s ‘In at the Deep End’, which new surgeon surprises Will Curtis, who was expecting a man?",
+        "answers": [
+            "Tricia Williams",
+            "Connie Beauchamp",
+            "Diane Lloyd",
+            "Janice Taylor"
+        ],
+        "correctAnswer": "Connie Beauchamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Arrivals",
+            "Episode: In at the Deep End",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232142/holby-city-6x35-in-at-the-deep-end"
+        ]
+    },
+    {
+        "id": "tv_69515",
+        "question": "In Holby City’s ‘In at the Deep End’, which position does Connie tell Ric she has been appointed to?",
+        "answers": [
+            "Clinical Matron",
+            "Chief Executive",
+            "Clinical Director",
+            "Director of Nursing"
+        ],
+        "correctAnswer": "Clinical Director",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: In at the Deep End",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232142/holby-city-6x35-in-at-the-deep-end"
+        ]
+    },
+    {
+        "id": "tv_69516",
+        "question": "In Holby City’s ‘In at the Deep End’, which patient dies during the first operation Connie assists with at Holby?",
+        "answers": [
+            "Pat Cowdrey",
+            "Jennifer Southwell",
+            "Eileen MacKenzie",
+            "Gemma Walker"
+        ],
+        "correctAnswer": "Jennifer Southwell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: In at the Deep End",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232142/holby-city-6x35-in-at-the-deep-end"
+        ]
+    },
+    {
+        "id": "tv_69517",
+        "question": "In Holby City’s ‘In at the Deep End’, what operation brings Eileen MacKenzie to Maternity?",
+        "answers": [
+            "A tubal ligation",
+            "An ovarian transplant",
+            "A hysterectomy",
+            "A Caesarean section"
+        ],
+        "correctAnswer": "A hysterectomy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: In at the Deep End",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232142/holby-city-6x35-in-at-the-deep-end"
+        ]
+    },
+    {
+        "id": "tv_69518",
+        "question": "In Holby City’s ‘In at the Deep End’, who plays Jennifer Southwell?",
+        "answers": [
+            "Susan Salmon",
+            "Maggie Ollerenshaw",
+            "Sandra Maitland",
+            "Julie Riley"
+        ],
+        "correctAnswer": "Maggie Ollerenshaw",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: In at the Deep End",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232142/holby-city-6x35-in-at-the-deep-end"
+        ]
+    },
+    {
+        "id": "tv_69519",
+        "question": "In Holby City’s ‘In at the Deep End’, who plays Gemma Walker?",
+        "answers": [
+            "Sophia Di Martino",
+            "Diveen Henry",
+            "Zara Dawson",
+            "Tabitha Wady"
+        ],
+        "correctAnswer": "Sophia Di Martino",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: In at the Deep End",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232142/holby-city-6x35-in-at-the-deep-end"
+        ]
+    },
+    {
+        "id": "tv_69520",
+        "question": "In Holby City’s ‘We'll Meet Again’, what vehicle was Diane’s pregnant sister travelling in when she was injured?",
+        "answers": [
+            "A police car",
+            "An ambulance",
+            "A taxi",
+            "A bus"
+        ],
+        "correctAnswer": "A taxi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: We'll Meet Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232143/holby-city-6x36-well-meet-again"
+        ]
+    },
+    {
+        "id": "tv_69521",
+        "question": "In Holby City’s ‘We'll Meet Again’, who plays Second World War veteran Ron Archer?",
+        "answers": [
+            "Stuart Laing",
+            "Richard Todd",
+            "Simon Lenagan",
+            "Frank Thornton"
+        ],
+        "correctAnswer": "Richard Todd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: We'll Meet Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232143/holby-city-6x36-well-meet-again"
+        ]
+    },
+    {
+        "id": "tv_69522",
+        "question": "In Holby City’s ‘We'll Meet Again’, who plays Ron’s brother Douglas?",
+        "answers": [
+            "Ronny Jhutti",
+            "Frank Thornton",
+            "George Rossi",
+            "Richard Todd"
+        ],
+        "correctAnswer": "Frank Thornton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: We'll Meet Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232143/holby-city-6x36-well-meet-again"
+        ]
+    },
+    {
+        "id": "tv_69523",
+        "question": "In Holby City’s ‘We'll Meet Again’, whom does Ron Archer say he wishes he had married?",
+        "answers": [
+            "His sister-in-law Margaret",
+            "His neighbour Claire",
+            "His nurse Mickie",
+            "His friend Nanda"
+        ],
+        "correctAnswer": "His sister-in-law Margaret",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: We'll Meet Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232143/holby-city-6x36-well-meet-again"
+        ]
+    },
+    {
+        "id": "tv_69524",
+        "question": "In Holby City’s ‘We'll Meet Again’, who plays maternity patient Nanda Veer?",
+        "answers": [
+            "Sunetra Sarker",
+            "Hannah Bourne",
+            "Nia Roberts",
+            "Tabitha Wady"
+        ],
+        "correctAnswer": "Sunetra Sarker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: We'll Meet Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232143/holby-city-6x36-well-meet-again"
+        ]
+    },
+    {
+        "id": "tv_69525",
+        "question": "In Holby City’s ‘We'll Meet Again’, whom is Mickie covering for when she hides drugs at the hospital?",
+        "answers": [
+            "Donna Jackson",
+            "Diane Lloyd",
+            "Lisa Fox",
+            "Chrissie Williams"
+        ],
+        "correctAnswer": "Donna Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Staff storylines",
+            "Episode: We'll Meet Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232143/holby-city-6x36-well-meet-again"
+        ]
+    },
+    {
+        "id": "tv_69526",
+        "question": "In Holby City’s ‘Holding On’, who delivers Diane’s nephew after her sister’s condition deteriorates?",
+        "answers": [
+            "Owen Davis",
+            "Will Curtis",
+            "Ric Griffin",
+            "Mubbs Hussein"
+        ],
+        "correctAnswer": "Owen Davis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Births",
+            "Episode: Holding On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232144/holby-city-6x37-holding-on"
+        ]
+    },
+    {
+        "id": "tv_69527",
+        "question": "In Holby City’s ‘Holding On’, who declines to take responsibility for raising the baby after the death of Diane’s sister?",
+        "answers": [
+            "Jeff Francis",
+            "Michael Cole",
+            "Stuart Noble",
+            "Simon Parker"
+        ],
+        "correctAnswer": "Simon Parker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Holding On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232144/holby-city-6x37-holding-on"
+        ]
+    },
+    {
+        "id": "tv_69528",
+        "question": "In Holby City’s ‘Holding On’, whose urine does Donna have tested following the taxi crash?",
+        "answers": [
+            "Simon Parker's",
+            "Stuart Noble's",
+            "Michael Cole's",
+            "Jeff Francis's"
+        ],
+        "correctAnswer": "Stuart Noble's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Investigation",
+            "Episode: Holding On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232144/holby-city-6x37-holding-on"
+        ]
+    },
+    {
+        "id": "tv_69529",
+        "question": "In Holby City’s ‘Holding On’, which pregnancy complication is diagnosed in Amy Cole?",
+        "answers": [
+            "An ectopic pregnancy",
+            "Placenta praevia",
+            "A breech presentation",
+            "A molar pregnancy"
+        ],
+        "correctAnswer": "A molar pregnancy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Holding On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232144/holby-city-6x37-holding-on"
+        ]
+    },
+    {
+        "id": "tv_69530",
+        "question": "In Holby City’s ‘Holding On’, which organ is affected by Helen Porter’s hereditary disease?",
+        "answers": [
+            "The liver",
+            "The lungs",
+            "The heart",
+            "The pancreas"
+        ],
+        "correctAnswer": "The liver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Holding On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232144/holby-city-6x37-holding-on"
+        ]
+    },
+    {
+        "id": "tv_69531",
+        "question": "In Holby City’s ‘Holding On’, who plays baby Jack’s father, Simon Parker?",
+        "answers": [
+            "Simon Lenagan",
+            "Andrew Somerville",
+            "Stuart Laing",
+            "George Rossi"
+        ],
+        "correctAnswer": "Stuart Laing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Holding On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232144/holby-city-6x37-holding-on"
+        ]
+    },
+    {
+        "id": "tv_69532",
+        "question": "In Holby City’s ‘Letting Go’, what is the name of the baby nephew Diane has been caring for?",
+        "answers": [
+            "Dave",
+            "Jack",
+            "Ken",
+            "Michael"
+        ],
+        "correctAnswer": "Jack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Letting Go",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232145/holby-city-6x38-letting-go"
+        ]
+    },
+    {
+        "id": "tv_69533",
+        "question": "In Holby City’s ‘Letting Go’, what does Connie discover Will Curtis’s aristocratic title is?",
+        "answers": [
+            "Lord Curtis-Harding",
+            "Lord Curtis-Walker",
+            "Lord Curtis-Jones",
+            "Lord Curtis-Fenton"
+        ],
+        "correctAnswer": "Lord Curtis-Harding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Characters",
+            "Episode: Letting Go",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232145/holby-city-6x38-letting-go"
+        ]
+    },
+    {
+        "id": "tv_69534",
+        "question": "In Holby City’s ‘Letting Go’, why can Diane not operate immediately after Anna Jones gives her consent?",
+        "answers": [
+            "The anaesthetist leaves the hospital",
+            "Will has taken the available theatre",
+            "Anna's husband withdraws consent",
+            "Diane is called to an interview"
+        ],
+        "correctAnswer": "Will has taken the available theatre",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Letting Go",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232145/holby-city-6x38-letting-go"
+        ]
+    },
+    {
+        "id": "tv_69535",
+        "question": "In Holby City’s ‘Letting Go’, who plays Anna Jones, the patient who dies before Diane can operate?",
+        "answers": [
+            "Meg Wynn Owen",
+            "Deborah Poplett",
+            "Faith Edwards",
+            "Elizabeth Edmonds"
+        ],
+        "correctAnswer": "Meg Wynn Owen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Letting Go",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232145/holby-city-6x38-letting-go"
+        ]
+    },
+    {
+        "id": "tv_69536",
+        "question": "In Holby City’s ‘Letting Go’, who plays teenager Liz Hanlon?",
+        "answers": [
+            "Helen Griffin",
+            "Elizabeth Edmonds",
+            "Faith Edwards",
+            "Alexa Gibb"
+        ],
+        "correctAnswer": "Alexa Gibb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Letting Go",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232145/holby-city-6x38-letting-go"
+        ]
+    },
+    {
+        "id": "tv_69537",
+        "question": "In Holby City’s ‘Letting Go’, who wrote the episode in which Connie discovers Will’s aristocratic background?",
+        "answers": [
+            "Aileen Goss",
+            "Paul Coates",
+            "Andrew Holden",
+            "Barry Simner"
+        ],
+        "correctAnswer": "Aileen Goss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Letting Go",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232145/holby-city-6x38-letting-go"
+        ]
+    },
+    {
+        "id": "tv_69538",
+        "question": "In Holby City’s ‘Deception’, what incident injures Matt Collins and his pregnant partner Samantha Harris?",
+        "answers": [
+            "A burglary",
+            "A taxi crash",
+            "A gang fight",
+            "A fall at a building site"
+        ],
+        "correctAnswer": "A burglary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Deception",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232146/holby-city-6x39-deception"
+        ]
+    },
+    {
+        "id": "tv_69539",
+        "question": "In Holby City’s ‘Deception’, what serious condition does Ric operate on Alan Wright for?",
+        "answers": [
+            "Vascular disease",
+            "Coeliac disease",
+            "A heart infection",
+            "Crohn's disease"
+        ],
+        "correctAnswer": "Vascular disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Deception",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232146/holby-city-6x39-deception"
+        ]
+    },
+    {
+        "id": "tv_69540",
+        "question": "In Holby City’s ‘Deception’, what diagnosis does Mickie give Laura Innes?",
+        "answers": [
+            "She has hepatitis B",
+            "She has glandular fever",
+            "She is HIV-positive",
+            "She has tuberculosis"
+        ],
+        "correctAnswer": "She is HIV-positive",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Deception",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232146/holby-city-6x39-deception"
+        ]
+    },
+    {
+        "id": "tv_69541",
+        "question": "In Holby City’s ‘Deception’, who plays Jane Collins, who arrives claiming to be Matt’s wife?",
+        "answers": [
+            "Terri Dwyer",
+            "Rosalind O'Connor",
+            "Sarah Edwardson",
+            "Catherine Prendergast"
+        ],
+        "correctAnswer": "Terri Dwyer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Deception",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232146/holby-city-6x39-deception"
+        ]
+    },
+    {
+        "id": "tv_69542",
+        "question": "In Holby City’s ‘Deception’, who plays Alan Wright?",
+        "answers": [
+            "Michael Hodgson",
+            "William Mannering",
+            "Paul Bridges",
+            "Sean Blowers"
+        ],
+        "correctAnswer": "Michael Hodgson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Deception",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232146/holby-city-6x39-deception"
+        ]
+    },
+    {
+        "id": "tv_69543",
+        "question": "In Holby City’s ‘Deception’, what does Connie agree to fund further, gaining Zubin’s support?",
+        "answers": [
+            "A new staff canteen",
+            "A maternity outreach clinic",
+            "Intensive care facilities",
+            "A medical library"
+        ],
+        "correctAnswer": "Intensive care facilities",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Deception",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232146/holby-city-6x39-deception"
+        ]
+    },
+    {
+        "id": "tv_69544",
+        "question": "In Holby City’s ‘Conflict of Interest’, whom does Mickie kiss during a late-night drinking session?",
+        "answers": [
+            "Chrissie Williams",
+            "Rosie Sattar",
+            "Lisa Fox",
+            "Donna Jackson"
+        ],
+        "correctAnswer": "Donna Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Conflict of Interest",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232147/holby-city-6x40-conflict-of-interest"
+        ]
+    },
+    {
+        "id": "tv_69545",
+        "question": "In Holby City’s ‘Conflict of Interest’, what complication brings Wes McMillan to Holby after liposuction in Spain?",
+        "answers": [
+            "A collapsed lung",
+            "Appendicitis",
+            "A severe abscess",
+            "A fractured rib"
+        ],
+        "correctAnswer": "A severe abscess",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Conflict of Interest",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232147/holby-city-6x40-conflict-of-interest"
+        ]
+    },
+    {
+        "id": "tv_69546",
+        "question": "In Holby City’s ‘Conflict of Interest’, who are the intended parents of Jenny Brolin’s surrogate baby?",
+        "answers": [
+            "Wes and Debbie McMillan",
+            "Tony and Sam Rollins",
+            "Jeremy and Celia Hines",
+            "Matt and Jane Collins"
+        ],
+        "correctAnswer": "Tony and Sam Rollins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Conflict of Interest",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232147/holby-city-6x40-conflict-of-interest"
+        ]
+    },
+    {
+        "id": "tv_69547",
+        "question": "In Holby City’s ‘Conflict of Interest’, which complication forces Jenny Brolin to deliver by early Caesarean section?",
+        "answers": [
+            "A breech presentation",
+            "Eclampsia",
+            "Gestational diabetes",
+            "Placenta praevia"
+        ],
+        "correctAnswer": "Eclampsia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Births",
+            "Episode: Conflict of Interest",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232147/holby-city-6x40-conflict-of-interest"
+        ]
+    },
+    {
+        "id": "tv_69548",
+        "question": "In Holby City’s ‘Conflict of Interest’, who plays surrogate Jenny Brolin?",
+        "answers": [
+            "Catherine Kinsella",
+            "Mary Conlon",
+            "Clare Burt",
+            "Hilary Tones"
+        ],
+        "correctAnswer": "Clare Burt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Conflict of Interest",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232147/holby-city-6x40-conflict-of-interest"
+        ]
+    },
+    {
+        "id": "tv_69549",
+        "question": "In Holby City’s ‘Conflict of Interest’, who plays Wes McMillan?",
+        "answers": [
+            "Sean Blowers",
+            "Robbie Gee",
+            "David Quilter",
+            "Richard Waters"
+        ],
+        "correctAnswer": "Sean Blowers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Conflict of Interest",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232147/holby-city-6x40-conflict-of-interest"
+        ]
+    },
+    {
+        "id": "tv_69550",
+        "question": "In Holby City’s ‘Inside Out’, where are Brendan Fletcher and Eva Lane injured in a fall?",
+        "answers": [
+            "At a nightclub",
+            "At a building site",
+            "At a railway station",
+            "At a hotel"
+        ],
+        "correctAnswer": "At a building site",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Inside Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232148/holby-city-6x41-inside-out"
+        ]
+    },
+    {
+        "id": "tv_69551",
+        "question": "In Holby City’s ‘Inside Out’, which condition do Diane and Owen discover Eva Lane has?",
+        "answers": [
+            "Marfan syndrome",
+            "Turner syndrome",
+            "Huntington's disease",
+            "Androgen insensitivity syndrome"
+        ],
+        "correctAnswer": "Androgen insensitivity syndrome",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Inside Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232148/holby-city-6x41-inside-out"
+        ]
+    },
+    {
+        "id": "tv_69552",
+        "question": "In Holby City’s ‘Inside Out’, what does Eva decide to do about her engagement to Brendan?",
+        "answers": [
+            "Bring the wedding forward",
+            "Arrange a surprise wedding",
+            "End it",
+            "Ask for a longer engagement"
+        ],
+        "correctAnswer": "End it",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Inside Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232148/holby-city-6x41-inside-out"
+        ]
+    },
+    {
+        "id": "tv_69553",
+        "question": "In Holby City’s ‘Inside Out’, who delivers Angie Stewart’s baby when she goes into labour in a lift?",
+        "answers": [
+            "Owen Davis",
+            "Mubbs Hussein",
+            "Rosie Sattar",
+            "Doug Stewart"
+        ],
+        "correctAnswer": "Doug Stewart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Births",
+            "Episode: Inside Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232148/holby-city-6x41-inside-out"
+        ]
+    },
+    {
+        "id": "tv_69554",
+        "question": "In Holby City’s ‘Inside Out’, who plays Doug Stewart?",
+        "answers": [
+            "David Quilter",
+            "Eamon Boland",
+            "Robbie Gee",
+            "Anthony Lewis"
+        ],
+        "correctAnswer": "Robbie Gee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Inside Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232148/holby-city-6x41-inside-out"
+        ]
+    },
+    {
+        "id": "tv_69555",
+        "question": "In Holby City’s ‘Inside Out’, who plays Eva Lane?",
+        "answers": [
+            "Jacqueline Kington",
+            "Lesley Clare O'Neill",
+            "Kerri McLean",
+            "Abby Ford"
+        ],
+        "correctAnswer": "Abby Ford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Inside Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232148/holby-city-6x41-inside-out"
+        ]
+    },
+    {
+        "id": "tv_69556",
+        "question": "In Holby City’s ‘While the Cat's Away...’, what is new surgeon Carlos Fashola’s speciality?",
+        "answers": [
+            "Transplant surgery",
+            "Cardiac surgery",
+            "Neurosurgery",
+            "Plastic surgery"
+        ],
+        "correctAnswer": "Plastic surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Arrivals",
+            "Episode: While the Cat's Away...",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232149/holby-city-6x42-while-the-cats-away"
+        ]
+    },
+    {
+        "id": "tv_69557",
+        "question": "In Holby City’s ‘While the Cat's Away...’, where does Donna spend the night after Lisa tells her to move out?",
+        "answers": [
+            "A relatives’ room at the hospital",
+            "A hotel near the hospital",
+            "Ric’s office",
+            "Mickie’s flat"
+        ],
+        "correctAnswer": "A relatives’ room at the hospital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Staff storylines",
+            "Episode: While the Cat's Away...",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232149/holby-city-6x42-while-the-cats-away"
+        ]
+    },
+    {
+        "id": "tv_69558",
+        "question": "In Holby City’s ‘While the Cat's Away...’, which sport does Connie ask Ric to organise as a team-building exercise?",
+        "answers": [
+            "Hockey",
+            "Football",
+            "Rugby",
+            "Cricket"
+        ],
+        "correctAnswer": "Cricket",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Events",
+            "Episode: While the Cat's Away...",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232149/holby-city-6x42-while-the-cats-away"
+        ]
+    },
+    {
+        "id": "tv_69559",
+        "question": "In Holby City’s ‘While the Cat's Away...’, what do staff discover about twelve-year-old Hayley Blackburn after she arrives on AAU?",
+        "answers": [
+            "She has a blood clot",
+            "She has a broken ankle",
+            "She has recently given birth",
+            "She has swallowed a coin"
+        ],
+        "correctAnswer": "She has recently given birth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: While the Cat's Away...",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232149/holby-city-6x42-while-the-cats-away"
+        ]
+    },
+    {
+        "id": "tv_69560",
+        "question": "In Holby City’s ‘While the Cat's Away...’, who plays cosmetic surgery patient Lynn Joseph?",
+        "answers": [
+            "Pippa Nixon",
+            "Julia Deakin",
+            "Lorraine Cheshire",
+            "Naomi Bentley"
+        ],
+        "correctAnswer": "Julia Deakin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: While the Cat's Away...",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232149/holby-city-6x42-while-the-cats-away"
+        ]
+    },
+    {
+        "id": "tv_69561",
+        "question": "In Holby City’s ‘While the Cat's Away...’, who plays Lynn’s son Nathan Joseph?",
+        "answers": [
+            "Adam Jessop",
+            "Ben McKay",
+            "Robbie Gee",
+            "Toby Whithouse"
+        ],
+        "correctAnswer": "Toby Whithouse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: While the Cat's Away...",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232149/holby-city-6x42-while-the-cats-away"
+        ]
+    },
+    {
+        "id": "tv_69562",
+        "question": "In Holby City’s ‘Under the Thumb’, what does Diane receive from baby Jack’s father over custody?",
+        "answers": [
+            "A court summons",
+            "A letter withdrawing his claim",
+            "An adoption certificate",
+            "A hospital discharge form"
+        ],
+        "correctAnswer": "A court summons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Under the Thumb",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232150/holby-city-6x43-under-the-thumb"
+        ]
+    },
+    {
+        "id": "tv_69563",
+        "question": "In Holby City’s ‘Under the Thumb’, whom does Tricia set Chrissie up on a date with?",
+        "answers": [
+            "Ric Griffin",
+            "Owen Davis",
+            "Carlos Fashola",
+            "Will Curtis"
+        ],
+        "correctAnswer": "Carlos Fashola",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Under the Thumb",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232150/holby-city-6x43-under-the-thumb"
+        ]
+    },
+    {
+        "id": "tv_69564",
+        "question": "In Holby City’s ‘Under the Thumb’, what is the occupation of Alan Taylor’s brother, whom he asks for help?",
+        "answers": [
+            "Paramedic",
+            "Solicitor",
+            "Probation officer",
+            "Police officer"
+        ],
+        "correctAnswer": "Police officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Under the Thumb",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232150/holby-city-6x43-under-the-thumb"
+        ]
+    },
+    {
+        "id": "tv_69565",
+        "question": "In Holby City’s ‘Under the Thumb’, which condition is diagnosed in Linda Shaw’s unborn child?",
+        "answers": [
+            "Sickle cell disease",
+            "Down syndrome",
+            "Spina bifida",
+            "Cystic fibrosis"
+        ],
+        "correctAnswer": "Spina bifida",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Under the Thumb",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232150/holby-city-6x43-under-the-thumb"
+        ]
+    },
+    {
+        "id": "tv_69566",
+        "question": "In Holby City’s ‘Under the Thumb’, who plays Linda Shaw?",
+        "answers": [
+            "Jodie Kelly",
+            "Lucy Speed",
+            "Alison Lomas",
+            "Bridgitta Roy"
+        ],
+        "correctAnswer": "Alison Lomas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Under the Thumb",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232150/holby-city-6x43-under-the-thumb"
+        ]
+    },
+    {
+        "id": "tv_69567",
+        "question": "In Holby City’s ‘Under the Thumb’, who plays Alan Taylor?",
+        "answers": [
+            "David Beames",
+            "Nicholas Khan",
+            "Marc Anwar",
+            "Gary Dunnington"
+        ],
+        "correctAnswer": "Gary Dunnington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Under the Thumb",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232150/holby-city-6x43-under-the-thumb"
+        ]
+    },
+    {
+        "id": "tv_69568",
+        "question": "In Holby City’s ‘Hard Lesson to Learn’, who wrote the episode featuring Ric and Zubin’s lecture at the medical school?",
+        "answers": [
+            "Aileen Goss",
+            "Tony McHale",
+            "Andrea Earl",
+            "Colin Bytheway"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Hard Lesson to Learn",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232151/holby-city-6x44-hard-lesson-to-learn"
+        ]
+    },
+    {
+        "id": "tv_69569",
+        "question": "In Holby City’s ‘Hard Lesson to Learn’, what is the subject of Ric and Zubin’s medical school lecture?",
+        "answers": [
+            "Organ allocation",
+            "Antenatal screening",
+            "Pain management",
+            "Cardiac rehabilitation"
+        ],
+        "correctAnswer": "Pain management",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Hard Lesson to Learn",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232151/holby-city-6x44-hard-lesson-to-learn"
+        ]
+    },
+    {
+        "id": "tv_69570",
+        "question": "In Holby City’s ‘Hard Lesson to Learn’, which of Ric’s children is secretly invited to attend the lecture?",
+        "answers": [
+            "Jess",
+            "Jack",
+            "Robert",
+            "Leo"
+        ],
+        "correctAnswer": "Leo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Hard Lesson to Learn",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232151/holby-city-6x44-hard-lesson-to-learn"
+        ]
+    },
+    {
+        "id": "tv_69571",
+        "question": "In Holby City’s ‘Hard Lesson to Learn’, whose premature baby dies despite Jess and Zubin’s efforts?",
+        "answers": [
+            "Angela Pritchard’s",
+            "Claire Harding’s",
+            "Leila Collins’s",
+            "Gabby Watson’s"
+        ],
+        "correctAnswer": "Gabby Watson’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Hard Lesson to Learn",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232151/holby-city-6x44-hard-lesson-to-learn"
+        ]
+    },
+    {
+        "id": "tv_69572",
+        "question": "In Holby City’s ‘Hard Lesson to Learn’, how many babies is Angela Pritchard expecting when Will operates on her heart?",
+        "answers": [
+            "Five",
+            "Four",
+            "Three",
+            "Two"
+        ],
+        "correctAnswer": "Four",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Hard Lesson to Learn",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232151/holby-city-6x44-hard-lesson-to-learn"
+        ]
+    },
+    {
+        "id": "tv_69573",
+        "question": "In Holby City’s ‘Hard Lesson to Learn’, who plays Angela Pritchard?",
+        "answers": [
+            "Lucy Speed",
+            "Denise Black",
+            "Harri Earthy",
+            "Sarah Paul"
+        ],
+        "correctAnswer": "Lucy Speed",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Hard Lesson to Learn",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232151/holby-city-6x44-hard-lesson-to-learn"
+        ]
+    },
+    {
+        "id": "tv_69574",
+        "question": "In Holby City’s ‘One More Chance’, what happens to Barbara Rush while Will is in the process of discharging her?",
+        "answers": [
+            "She is transferred to a different hospital",
+            "She recovers after a change of medication",
+            "She deteriorates and needs emergency surgery",
+            "She leaves against medical advice"
+        ],
+        "correctAnswer": "She deteriorates and needs emergency surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: One More Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232152/holby-city-6x45-one-more-chance"
+        ]
+    },
+    {
+        "id": "tv_69575",
+        "question": "In Holby City’s ‘One More Chance’, what does Barbara Rush’s husband do after Connie persuades him against legal action?",
+        "answers": [
+            "Asks Ric to transfer Barbara abroad",
+            "Makes a formal complaint about Will",
+            "Writes a letter praising Will",
+            "Withdraws all his concerns"
+        ],
+        "correctAnswer": "Makes a formal complaint about Will",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Investigation",
+            "Episode: One More Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232152/holby-city-6x45-one-more-chance"
+        ]
+    },
+    {
+        "id": "tv_69576",
+        "question": "In Holby City’s ‘One More Chance’, which part of Lee Holden’s face does Carlos reconstruct after a climbing accident?",
+        "answers": [
+            "His cheekbone",
+            "His nose",
+            "His upper lip",
+            "His jaw"
+        ],
+        "correctAnswer": "His nose",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: One More Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232152/holby-city-6x45-one-more-chance"
+        ]
+    },
+    {
+        "id": "tv_69577",
+        "question": "In Holby City’s ‘One More Chance’, what information does Ric accidentally disclose to Stuart Miller about Leila Collins?",
+        "answers": [
+            "She is moving abroad",
+            "She is pregnant",
+            "She is awaiting a transplant",
+            "She has changed her name"
+        ],
+        "correctAnswer": "She is pregnant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: One More Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232152/holby-city-6x45-one-more-chance"
+        ]
+    },
+    {
+        "id": "tv_69578",
+        "question": "In Holby City’s ‘One More Chance’, who plays Barbara Rush?",
+        "answers": [
+            "Sarah Paul",
+            "Poppy Elliott",
+            "Rosemary Leach",
+            "Michelle Holmes"
+        ],
+        "correctAnswer": "Rosemary Leach",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: One More Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232152/holby-city-6x45-one-more-chance"
+        ]
+    },
+    {
+        "id": "tv_69579",
+        "question": "In Holby City’s ‘One More Chance’, who plays climbing accident patient Lee Holden?",
+        "answers": [
+            "Kayvan Novak",
+            "Julian Lewis-Jones",
+            "Colin Spaull",
+            "Kobna Holdbrook-Smith"
+        ],
+        "correctAnswer": "Kobna Holdbrook-Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: One More Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232152/holby-city-6x45-one-more-chance"
+        ]
+    },
+    {
+        "id": "tv_69580",
+        "question": "In Holby City’s ‘Truth Will Out’, what race crowns the hospital’s charity fun day?",
+        "answers": [
+            "A chariot race",
+            "A three-legged race",
+            "An egg-and-spoon race",
+            "A sack race"
+        ],
+        "correctAnswer": "A chariot race",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Events",
+            "Episode: Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232153/holby-city-6x46-truth-will-out"
+        ]
+    },
+    {
+        "id": "tv_69581",
+        "question": "In Holby City’s ‘Truth Will Out’, who argues Will’s case before the board at his disciplinary hearing?",
+        "answers": [
+            "Carlos Fashola",
+            "Ric Griffin",
+            "Zubin Khan",
+            "Connie Beauchamp"
+        ],
+        "correctAnswer": "Connie Beauchamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232153/holby-city-6x46-truth-will-out"
+        ]
+    },
+    {
+        "id": "tv_69582",
+        "question": "In Holby City’s ‘Truth Will Out’, why does Abby Hall deliberately provoke her heart symptoms?",
+        "answers": [
+            "She wants to see a different doctor",
+            "She wants to move to another ward",
+            "She wants to miss an exam",
+            "She wants her parents to get back together"
+        ],
+        "correctAnswer": "She wants her parents to get back together",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232153/holby-city-6x46-truth-will-out"
+        ]
+    },
+    {
+        "id": "tv_69583",
+        "question": "In Holby City’s ‘Truth Will Out’, what does Dean Larke tell Zoe after the birth of her baby?",
+        "answers": [
+            "He has been offered a job abroad",
+            "He has asked his sister to raise the baby",
+            "He has known for years that he is infertile",
+            "He had already registered the birth"
+        ],
+        "correctAnswer": "He has known for years that he is infertile",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Births",
+            "Episode: Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232153/holby-city-6x46-truth-will-out"
+        ]
+    },
+    {
+        "id": "tv_69584",
+        "question": "In Holby City’s ‘Truth Will Out’, who plays Jenny Hall?",
+        "answers": [
+            "Anna Francolini",
+            "Michelle Holmes",
+            "Kate Maravan",
+            "Tara Pendergast"
+        ],
+        "correctAnswer": "Michelle Holmes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232153/holby-city-6x46-truth-will-out"
+        ]
+    },
+    {
+        "id": "tv_69585",
+        "question": "In Holby City’s ‘Truth Will Out’, who wrote the charity fun day episode?",
+        "answers": [
+            "Andrea Earl",
+            "Colin Bytheway",
+            "Tony McHale",
+            "Aileen Goss"
+        ],
+        "correctAnswer": "Andrea Earl",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Truth Will Out",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232153/holby-city-6x46-truth-will-out"
+        ]
     }
 ];
