@@ -334,7 +334,7 @@ const questions = [
     "id": "music_24563",
     "category": "Music",
     "topic": "Alex Warren",
-    "question": "Which American singer's 1955 record for consecutive UK number-one weeks did Ordinary surpass?",
+    "question": "Which US artist's 1955 record for consecutive UK number-one weeks was surpassed by Ordinary?",
     "answers": [
       "Elvis Presley",
       "Pat Boone",
@@ -349,7 +349,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/"
+      "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
   },
@@ -357,7 +358,7 @@ const questions = [
     "id": "music_24564",
     "category": "Music",
     "topic": "Alex Warren",
-    "question": "Which song by Slim Whitman held the consecutive UK number-one record surpassed by Ordinary in 2025?",
+    "question": "Which Slim Whitman song set the previous consecutive UK number-one record for a US artist?",
     "answers": [
       "Indian Love Call",
       "Secret Love",
@@ -372,7 +373,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/"
+      "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
   },
@@ -637,7 +639,7 @@ const questions = [
     "id": "music_24576",
     "category": "Music",
     "topic": "Alex Warren",
-    "question": "What was the name of Alex Warren's tour in spring 2026?",
+    "question": "Under which title was Alex Warren's 2026 arena tour originally announced by Live Nation?",
     "answers": [
       "The Ordinary Tour",
       "Wildchild Live",
@@ -652,7 +654,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Tours",
-      "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491"
+      "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491",
+      "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-arena-tour-little-orphan-alex-live"
     ],
     "dailyEligible": true
   },
@@ -1857,6 +1860,284 @@ const questions = [
       "Pop/Rock",
       "Awards",
       "Source: https://www.reuters.com/business/media-telecom/olivia-dean-takes-home-best-new-artist-grammy-2026-02-02/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24629",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Who directed the official music videos for both Ordinary and Eternity?",
+    "answers": [
+      "Blythe Thomas",
+      "B Barone",
+      "Andrew Donoho",
+      "Hannah Lux Davis"
+    ],
+    "correctAnswer": "B Barone",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.youtube.com/watch?v=u2ah9tWTkmk",
+      "Source: https://www.youtube.com/watch?v=jXqf3uqLkkU"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24630",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Who directed the official music video for Passenger?",
+    "answers": [
+      "Blythe Thomas",
+      "B Barone",
+      "Andrew Donoho",
+      "Dave Meyers"
+    ],
+    "correctAnswer": "Blythe Thomas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.youtube.com/watch?v=RGq8HhCxYrM"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24631",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Who directed the official music video for Rescuer?",
+    "answers": [
+      "B Barone",
+      "Blythe Thomas",
+      "Joseph Kahn",
+      "Andrew Donoho"
+    ],
+    "correctAnswer": "Andrew Donoho",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.youtube.com/watch?v=tVXXD7KXAec"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24632",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which large land animal appears in the 2026 music video for Passenger?",
+    "answers": [
+      "Giraffe",
+      "Rhinoceros",
+      "Elephant",
+      "Hippopotamus"
+    ],
+    "correctAnswer": "Elephant",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://people.com/alex-warren-woo-girl-ignoring-him-passenger-music-video-watch-11991976"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24633",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What was the name of Alex Warren's 2025 headline tour?",
+    "answers": [
+      "Finding Family on the Road",
+      "Cheaper Than Therapy",
+      "The Wildchild Tour",
+      "The Ordinary Tour"
+    ],
+    "correctAnswer": "Cheaper Than Therapy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24634",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which London arena hosted two Alex Warren concerts on 20 and 21 April 2026?",
+    "answers": [
+      "The O2",
+      "OVO Arena Wembley",
+      "Alexandra Palace",
+      "Royal Albert Hall"
+    ],
+    "correctAnswer": "The O2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.theo2.co.uk/events/detail/alex-warren"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24635",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which country singer performed Ordinary with Alex Warren at Lollapalooza in Chicago in 2025?",
+    "answers": [
+      "Morgan Wallen",
+      "Chris Stapleton",
+      "Luke Bryan",
+      "Luke Combs"
+    ],
+    "correctAnswer": "Luke Combs",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24636",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "At which 2025 ceremony did Alex Warren make his award-show performance debut?",
+    "answers": [
+      "BRIT Awards",
+      "Grammy Awards",
+      "American Music Awards",
+      "MTV Video Music Awards"
+    ],
+    "correctAnswer": "American Music Awards",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/",
+      "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-arena-tour-little-orphan-alex-live"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24637",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "How many weeks did Ordinary spend at number one on the US Billboard Hot 100 in 2025?",
+    "answers": [
+      "8",
+      "10",
+      "12",
+      "13"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "US charts",
+      "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24638",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which music royalty organisation named Alex Warren its Breakout Artist of 2025?",
+    "answers": [
+      "SoundExchange",
+      "PRS for Music",
+      "ASCAP",
+      "PPL"
+    ],
+    "correctAnswer": "SoundExchange",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24639",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "At which awards ceremony in March 2026 did Alex Warren win Song of the Year for Ordinary and Favorite Debut Album?",
+    "answers": [
+      "Grammy Awards",
+      "American Music Awards",
+      "BRIT Awards",
+      "iHeartRadio Music Awards"
+    ],
+    "correctAnswer": "iHeartRadio Music Awards",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://content.iheartmedia.com/taxonomy/term/5666"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24640",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which special artist award did Alex Warren receive at the 2026 iHeartRadio Music Awards in addition to his competitive wins?",
+    "answers": [
+      "Icon Award",
+      "Innovator Award",
+      "Breakthrough Artist of the Year",
+      "Landmark Award"
+    ],
+    "correctAnswer": "Breakthrough Artist of the Year",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://content.iheartmedia.com/taxonomy/term/5666"
     ],
     "dailyEligible": true
   }
