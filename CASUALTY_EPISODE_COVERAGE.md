@@ -20,6 +20,26 @@
 | 20 Dec | [Survival](https://www.holby.tv/s1-e14/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63873, 63874 | 67250, 67251, 67252 | relationships, guest cases, production | Verify the visible exterior location of Roz’s meeting with Ewart |
 | 27 Dec | [Closure](https://www.holby.tv/s1-e15/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63875, 63876, 63877 | 67253, 67254, 67255 | staff storylines, hospital administration, production | Confirm the warehouse location and Mr Whitefinch’s test result |
 
+## 1987 · Pack 1140
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Added coverage | Further research |
+| --- | --- | --- | --- | --- | --- |
+| 12 Sep | [A Little Lobbying](https://www.holby.tv/s2-e1/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63897, 63898, 63899 | 67256, 67257, 67258 | guest cases, guest characters, production | Verify Joyce’s full cast credit and the crash location |
+| 19 Sep | [A Drop of the Hard Stuff](https://www.holby.tv/s2-e2/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63900, 63901 | 67259, 67260 | staff storylines, production | Check the injured woman’s outcomes and original guest credits |
+| 26 Sep | [Shades of Love](https://www.holby.tv/s2-e3/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63902, 63903 | 67261, 67262, 67263 | guest cases, guest characters | Verify Sonia’s outcome and the squash court location |
+| 3 Oct | [Cry for Help](https://www.holby.tv/s2-e4/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63904, 63905, 63906 | 67264, 67265, 67266 | guest cases, staff storylines, production | Confirm Frank and Hilda’s screen credits and the ambulance route filming |
+| 10 Oct | [Anaconda](https://www.holby.tv/s2-e5/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63907, 63908 | 67267, 67268, 67269 | guest characters, family, staff storylines | Verify Hilary and Celia’s screen credits and the club location |
+| 17 Oct | [Lifelines](https://www.holby.tv/s2-e6/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63909, 63910, 63911 | 67270, 67271, 67272 | guest cases, staff storylines | Identify the cave location and verify the rescue team credits |
+| 24 Oct | [The Raid](https://www.holby.tv/s2-e7/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63912, 63913 | 67273, 67274, 67275 | guest characters, accidents, production | Confirm the street filming location and Amy’s full credit |
+| 31 Oct | [Cross Fingers](https://www.holby.tv/s2-e8/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63914, 63915 | 67276, 67277, 67278 | guest characters, occupations, relationships | Verify the suspected meningitis diagnosis and Vic’s outcome |
+| 7 Nov | [Seeking Heat](https://www.holby.tv/s2-e9/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63916, 63917 | 67279, 67280, 67281 | major incidents, occupations, production | Identify the estate used for the explosion and reconcile the two casualties’ credits |
+| 14 Nov | [Rock-a-Bye-Baby](https://www.holby.tv/s2-e10/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63918, 63919 | 67282, 67283, 67284 | guest cases, staff storylines, relationships | Confirm Tina’s outcome and the baby’s guest credits |
+| 21 Nov | [Hooked](https://www.holby.tv/s2-e11/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63920, 63921, 63922 | 67285, 67286, 67287 | family, staff storylines, production | Check the guest credits for the two salesmen and the wedding location |
+| 28 Nov | [Fun Night](https://www.holby.tv/s2-e12/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63923, 63924 | 67288, 67289, 67290 | guest cases, guest characters | Confirm spelling of the writer’s screen credit and the concert venue |
+| 5 Dec | [Peace, Brother](https://www.holby.tv/s2-e13/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63925, 63926 | 67291, 67292, 67293 | guest cast, guest cases | Check the broadcast title punctuation and Brendan’s full character name |
+| 12 Dec | [Burning Cases](https://www.holby.tv/s2-e14/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63927, 63928 | 67294, 67295, 67296 | guest cases, production | Confirm the elderly patient’s complete medical sequence |
+| 19 Dec | [These Things Happen](https://www.holby.tv/s2-e15/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_2) | 63933 | 67297, 67298, 67299, 67300 | staff storylines, guest cases, production | Check Lucinda and Mrs King’s original screen credits and verify the inquest wording |
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.

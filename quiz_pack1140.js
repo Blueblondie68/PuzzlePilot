@@ -1266,5 +1266,1085 @@ module.exports = [
             "Departures",
             "Source: https://www.holby.tv/susie-mercier/"
         ]
+    },
+    {
+        "id": "tv_67256",
+        "question": "Which hospital does Joyce have to take her son to after he swallows sleeping tablets in ‘A Little Lobbying’?",
+        "answers": [
+            "Queens Hospital",
+            "St Thomas' Hospital",
+            "St James' Hospital",
+            "St Anne's Hospital"
+        ],
+        "correctAnswer": "Queens Hospital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: A Little Lobbying",
+            "Source: https://www.holby.tv/s2-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67257",
+        "question": "What was Steve Baker riding when he was fatally injured in ‘A Little Lobbying’?",
+        "answers": [
+            "A skateboard",
+            "A bicycle",
+            "A horse",
+            "A motorcycle"
+        ],
+        "correctAnswer": "A motorcycle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest characters",
+            "Episode: A Little Lobbying",
+            "Source: https://www.holby.tv/s2-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67258",
+        "question": "Who directed the opening episode of Casualty's second series, ‘A Little Lobbying’?",
+        "answers": [
+            "Antonia Bird",
+            "Alan Wareing",
+            "Michael Brayshaw",
+            "Sharon Miller"
+        ],
+        "correctAnswer": "Antonia Bird",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Production",
+            "Episode: A Little Lobbying",
+            "Source: https://www.holby.tv/s2-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67259",
+        "question": "Who throws the party where Ewart and Elizabeth start to get along in ‘A Drop of the Hard Stuff’?",
+        "answers": [
+            "Cyril James",
+            "Duffy",
+            "Susie Mercier",
+            "Megan Roach"
+        ],
+        "correctAnswer": "Susie Mercier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Staff storylines",
+            "Episode: A Drop of the Hard Stuff",
+            "Source: https://www.holby.tv/s2-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67260",
+        "question": "Who wrote ‘A Drop of the Hard Stuff’, the 1987 episode that introduces Cyril and Karen?",
+        "answers": [
+            "Ray Brennan",
+            "Wally K. Daly",
+            "David Ashton",
+            "Roy Mitchell"
+        ],
+        "correctAnswer": "Roy Mitchell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Production",
+            "Episode: A Drop of the Hard Stuff",
+            "Source: https://www.holby.tv/s2-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67261",
+        "question": "Which sport are Rob and Marcia playing when he has a fatal heart attack in ‘Shades of Love’?",
+        "answers": [
+            "Badminton",
+            "Table tennis",
+            "Tennis",
+            "Squash"
+        ],
+        "correctAnswer": "Squash",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Shades of Love",
+            "Source: https://www.holby.tv/s2-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67262",
+        "question": "What condition explains why Mrs Devere forgets having eaten in ‘Shades of Love’?",
+        "answers": [
+            "Epilepsy",
+            "Alzheimer's disease",
+            "Parkinson's disease",
+            "Meningitis"
+        ],
+        "correctAnswer": "Alzheimer's disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Shades of Love",
+            "Source: https://www.holby.tv/s2-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67263",
+        "question": "Who is responsible for the hit-and-run that injures Marcia in ‘Shades of Love’?",
+        "answers": [
+            "Rob's wife Sonia",
+            "Marcia's squash coach",
+            "Marcia's brother",
+            "Rob's neighbour Mr Jarvis"
+        ],
+        "correctAnswer": "Rob's wife Sonia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest characters",
+            "Episode: Shades of Love",
+            "Source: https://www.holby.tv/s2-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67264",
+        "question": "What is Frank using when he suffers an electric shock in ‘Cry for Help’?",
+        "answers": [
+            "A radio",
+            "A record player",
+            "A vacuum cleaner",
+            "A toaster"
+        ],
+        "correctAnswer": "A radio",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Cry for Help",
+            "Source: https://www.holby.tv/s2-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67265",
+        "question": "Who is trying to give up smoking in ‘Cry for Help’?",
+        "answers": [
+            "Ewart Plimmer",
+            "Cyril James",
+            "Andrew Ponting",
+            "Charlie Fairhead"
+        ],
+        "correctAnswer": "Charlie Fairhead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Staff storylines",
+            "Episode: Cry for Help",
+            "Source: https://www.holby.tv/s2-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67266",
+        "question": "Who directed ‘Cry for Help’, the episode in which Sandra Mute dies?",
+        "answers": [
+            "Sharon Miller",
+            "Renny Rye",
+            "Alan Wareing",
+            "Michael Brayshaw"
+        ],
+        "correctAnswer": "Alan Wareing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Production",
+            "Episode: Cry for Help",
+            "Source: https://www.holby.tv/s2-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67267",
+        "question": "What is the real first name of the performer billed as ‘Wanda’ in ‘Anaconda’?",
+        "answers": [
+            "Lisa",
+            "Hilary",
+            "Celia",
+            "Judy"
+        ],
+        "correctAnswer": "Hilary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest characters",
+            "Episode: Anaconda",
+            "Source: https://www.holby.tv/s2-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67268",
+        "question": "Who is the man killed in the racist attack witnessed by Leon in ‘Anaconda’?",
+        "answers": [
+            "Lisa's husband Steve",
+            "Celia's brother-in-law Mark",
+            "Lisa's father Tony",
+            "Celia's husband Gabriel"
+        ],
+        "correctAnswer": "Celia's husband Gabriel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Family",
+            "Episode: Anaconda",
+            "Source: https://www.holby.tv/s2-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67269",
+        "question": "Which member of staff already knows the woman who performs with snakes in ‘Anaconda’?",
+        "answers": [
+            "Megan Roach",
+            "Duffy",
+            "Karen O'Malley",
+            "Mary Tomlinson"
+        ],
+        "correctAnswer": "Mary Tomlinson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Staff storylines",
+            "Episode: Anaconda",
+            "Source: https://www.holby.tv/s2-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67270",
+        "question": "What injury does cave leader Jonno suffer when a rock falls on him in ‘Lifelines’?",
+        "answers": [
+            "A broken femur",
+            "A fractured wrist",
+            "A dislocated shoulder",
+            "A broken jaw"
+        ],
+        "correctAnswer": "A broken femur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Lifelines",
+            "Source: https://www.holby.tv/s2-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67271",
+        "question": "What happens to Maggie while she is climbing a rope underground in ‘Lifelines’?",
+        "answers": [
+            "She dislocates her shoulder",
+            "She has an epileptic seizure",
+            "She goes into anaphylactic shock",
+            "She breaks her ankle"
+        ],
+        "correctAnswer": "She has an epileptic seizure",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Lifelines",
+            "Source: https://www.holby.tv/s2-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67272",
+        "question": "What does Richard Huggins accuse Kuba of taking in ‘Lifelines’?",
+        "answers": [
+            "His glasses",
+            "His watch",
+            "His wallet",
+            "His car keys"
+        ],
+        "correctAnswer": "His wallet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Staff storylines",
+            "Episode: Lifelines",
+            "Source: https://www.holby.tv/s2-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67273",
+        "question": "What is Shirley Franklin's missing son called in ‘The Raid’?",
+        "answers": [
+            "Vance",
+            "Neil",
+            "Marcus",
+            "Jason"
+        ],
+        "correctAnswer": "Marcus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest characters",
+            "Episode: The Raid",
+            "Source: https://www.holby.tv/s2-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67274",
+        "question": "What vehicle hits Amy and Vance during the unrest in ‘The Raid’?",
+        "answers": [
+            "A taxi",
+            "An ambulance",
+            "A police van",
+            "A fire engine"
+        ],
+        "correctAnswer": "A police van",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Accidents",
+            "Episode: The Raid",
+            "Source: https://www.holby.tv/s2-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67275",
+        "question": "Who directed both ‘Lifelines’ and ‘The Raid’ in Casualty's second series?",
+        "answers": [
+            "Sharon Miller",
+            "Michael Brayshaw",
+            "Alan Wareing",
+            "Christopher Menaul"
+        ],
+        "correctAnswer": "Sharon Miller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Production",
+            "Episode: The Raid",
+            "Source: https://www.holby.tv/s2-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67276",
+        "question": "What is the name of Vic Dancer's girlfriend, whom he considers his good luck charm in ‘Cross Fingers’?",
+        "answers": [
+            "Marcia",
+            "Celia",
+            "Judy",
+            "Tina"
+        ],
+        "correctAnswer": "Judy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest characters",
+            "Episode: Cross Fingers",
+            "Source: https://www.holby.tv/s2-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67277",
+        "question": "Where does Megan secretly take extra agency shifts in ‘Cross Fingers’?",
+        "answers": [
+            "A private nursing home",
+            "A GP surgery",
+            "A prison infirmary",
+            "A chemist's shop"
+        ],
+        "correctAnswer": "A private nursing home",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Occupations",
+            "Episode: Cross Fingers",
+            "Source: https://www.holby.tv/s2-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67278",
+        "question": "Why does Ewart tell Elizabeth he has been avoiding her in ‘Cross Fingers’?",
+        "answers": [
+            "He has lost her phone number",
+            "He has promised to look after his daughter",
+            "Roz has hired a private detective",
+            "He is applying for a job abroad"
+        ],
+        "correctAnswer": "Roz has hired a private detective",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Relationships",
+            "Episode: Cross Fingers",
+            "Source: https://www.holby.tv/s2-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67279",
+        "question": "Where does the explosion in ‘Seeking Heat’ take place?",
+        "answers": [
+            "A bus station",
+            "A block of flats",
+            "A shopping centre",
+            "A school"
+        ],
+        "correctAnswer": "A block of flats",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Major incidents",
+            "Episode: Seeking Heat",
+            "Source: https://www.holby.tv/s2-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67280",
+        "question": "What job is Charlie interviewing for in London in ‘Seeking Heat’?",
+        "answers": [
+            "Ambulance station manager",
+            "Hospital chaplain",
+            "Clinical manager",
+            "Nursing lecturer"
+        ],
+        "correctAnswer": "Clinical manager",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Occupations",
+            "Episode: Seeking Heat",
+            "Source: https://www.holby.tv/s2-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67281",
+        "question": "Who directed ‘Seeking Heat’, the second-series episode about an explosion in a block of flats?",
+        "answers": [
+            "Michael Brayshaw",
+            "Alan Wareing",
+            "Christopher Menaul",
+            "Sharon Miller"
+        ],
+        "correctAnswer": "Christopher Menaul",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Production",
+            "Episode: Seeking Heat",
+            "Source: https://www.holby.tv/s2-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67282",
+        "question": "What operation is Lillian awaiting when she falls from her commode in ‘Rock-a-Bye-Baby’?",
+        "answers": [
+            "A knee replacement",
+            "A heart bypass",
+            "A hip replacement",
+            "A cataract removal"
+        ],
+        "correctAnswer": "A hip replacement",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Rock-a-Bye-Baby",
+            "Source: https://www.holby.tv/s2-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67283",
+        "question": "What make of car does Charlie test-drive in ‘Rock-a-Bye-Baby’?",
+        "answers": [
+            "Volvo",
+            "Mercedes-Benz",
+            "Cadillac",
+            "Jaguar"
+        ],
+        "correctAnswer": "Cadillac",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Staff storylines",
+            "Episode: Rock-a-Bye-Baby",
+            "Source: https://www.holby.tv/s2-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67284",
+        "question": "What destination does Duffy turn down when her boyfriend offers her an all-expenses-paid trip in ‘Rock-a-Bye-Baby’?",
+        "answers": [
+            "Florida",
+            "Italy",
+            "Greece",
+            "California"
+        ],
+        "correctAnswer": "California",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Relationships",
+            "Episode: Rock-a-Bye-Baby",
+            "Source: https://www.holby.tv/s2-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67285",
+        "question": "Where does Ted want to move to go into the minicab business with his cousin in ‘Hooked’?",
+        "answers": [
+            "Swindon",
+            "Bath",
+            "Cheltenham",
+            "Oxford"
+        ],
+        "correctAnswer": "Cheltenham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Family",
+            "Episode: Hooked",
+            "Source: https://www.holby.tv/s2-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67286",
+        "question": "Who persuades Duffy to have a blood test after she gets difficult news from Peter in ‘Hooked’?",
+        "answers": [
+            "Susie Mercier",
+            "Megan Roach",
+            "Elizabeth Straker",
+            "Mary Tomlinson"
+        ],
+        "correctAnswer": "Mary Tomlinson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Staff storylines",
+            "Episode: Hooked",
+            "Source: https://www.holby.tv/s2-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67287",
+        "question": "Who wrote ‘Hooked’, the 1987 episode in which Peter gives Duffy news about his health?",
+        "answers": [
+            "Ginnie Hole",
+            "Billy Hamon",
+            "Susan Wilkins",
+            "David Ashton"
+        ],
+        "correctAnswer": "Billy Hamon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Production",
+            "Episode: Hooked",
+            "Source: https://www.holby.tv/s2-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67288",
+        "question": "What kind of concert is Susie attending when she comes to the aid of someone with a cut hand in ‘Fun Night’?",
+        "answers": [
+            "A punk concert",
+            "A classical concert",
+            "A jazz concert",
+            "A country music concert"
+        ],
+        "correctAnswer": "A punk concert",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Fun Night",
+            "Source: https://www.holby.tv/s2-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67289",
+        "question": "Which of the two brothers dies after the attack in ‘Fun Night’?",
+        "answers": [
+            "Jimmy",
+            "Neither brother",
+            "Both brothers",
+            "Terry"
+        ],
+        "correctAnswer": "Jimmy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest characters",
+            "Episode: Fun Night",
+            "Source: https://www.holby.tv/s2-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67290",
+        "question": "What is Anne-Marie using to pretend she is pregnant in ‘Fun Night’?",
+        "answers": [
+            "A pillow",
+            "A hot-water bottle",
+            "A soft toy",
+            "A rolled-up coat"
+        ],
+        "correctAnswer": "A pillow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Fun Night",
+            "Source: https://www.holby.tv/s2-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67291",
+        "question": "Who plays George Tomlinson, Mary's father, in ‘Peace, Brother’?",
+        "answers": [
+            "Brian Pringle",
+            "Robert Pugh",
+            "Derek Thompson",
+            "Bernard Gallagher"
+        ],
+        "correctAnswer": "Brian Pringle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cast",
+            "Episode: Peace, Brother",
+            "Source: https://www.holby.tv/s2-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67292",
+        "question": "Who plays Brendan, Mary's boyfriend, in ‘Peace, Brother’?",
+        "answers": [
+            "Jonathan Oliver",
+            "Christopher Rozycki",
+            "George Harris",
+            "Brian Pringle"
+        ],
+        "correctAnswer": "Jonathan Oliver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cast",
+            "Episode: Peace, Brother",
+            "Source: https://www.holby.tv/s2-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67293",
+        "question": "What does a patient drop on his foot in ‘Peace, Brother’?",
+        "answers": [
+            "A car battery",
+            "A bowling ball",
+            "A paving slab",
+            "A toolbox"
+        ],
+        "correctAnswer": "A bowling ball",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Peace, Brother",
+            "Source: https://www.holby.tv/s2-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67294",
+        "question": "What does Tom set on fire after locking himself in the bedroom in ‘Burning Cases’?",
+        "answers": [
+            "The curtains",
+            "The mattress",
+            "The wardrobe",
+            "The carpet"
+        ],
+        "correctAnswer": "The curtains",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Burning Cases",
+            "Source: https://www.holby.tv/s2-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67295",
+        "question": "What is Joyce trying to retrieve when she falls off her trolley in ‘Burning Cases’?",
+        "answers": [
+            "Her purse",
+            "Her glasses",
+            "Her slipper",
+            "Her call bell"
+        ],
+        "correctAnswer": "Her call bell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: Burning Cases",
+            "Source: https://www.holby.tv/s2-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67296",
+        "question": "Which two writers are credited for ‘Burning Cases’, the penultimate episode of Casualty's second series?",
+        "answers": [
+            "Susan Wilkins and Ginnie Hole",
+            "David Ashton and Roy Mitchell",
+            "Jeremy Brock and Paul Unwin",
+            "Ray Brennan and Jeremy Brock"
+        ],
+        "correctAnswer": "Jeremy Brock and Paul Unwin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Production",
+            "Episode: Burning Cases",
+            "Source: https://www.holby.tv/s2-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67297",
+        "question": "Which nurse is cleared following the investigation into Joyce's fall in ‘These Things Happen’?",
+        "answers": [
+            "Megan Roach",
+            "Duffy",
+            "Karen O'Malley",
+            "Mary Tomlinson"
+        ],
+        "correctAnswer": "Megan Roach",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Staff storylines",
+            "Episode: These Things Happen",
+            "Source: https://www.holby.tv/s2-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67298",
+        "question": "What does Lucinda invite Mrs King to do after Mrs King's overdose in ‘These Things Happen’?",
+        "answers": [
+            "Move into a nursing home with her",
+            "Spend Christmas with her in London",
+            "Go to a Christmas concert with her",
+            "Join her for a New Year party in Holby"
+        ],
+        "correctAnswer": "Spend Christmas with her in London",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Guest cases",
+            "Episode: These Things Happen",
+            "Source: https://www.holby.tv/s2-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67299",
+        "question": "Who puts up the Christmas decorations in Casualty's 1987 finale, ‘These Things Happen’?",
+        "answers": [
+            "Keith Cotterill",
+            "Kuba Trzcinski",
+            "Charlie Fairhead",
+            "Cyril James"
+        ],
+        "correctAnswer": "Kuba Trzcinski",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Staff storylines",
+            "Episode: These Things Happen",
+            "Source: https://www.holby.tv/s2-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
+    },
+    {
+        "id": "tv_67300",
+        "question": "Who wrote ‘These Things Happen’, the finale of Casualty's second series?",
+        "answers": [
+            "Ray Brennan",
+            "Billy Hamon",
+            "Jeremy Brock",
+            "David Ashton"
+        ],
+        "correctAnswer": "David Ashton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1987",
+            "Casualty (1987)",
+            "Production",
+            "Episode: These Things Happen",
+            "Source: https://www.holby.tv/s2-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_2"
+        ]
     }
 ];
