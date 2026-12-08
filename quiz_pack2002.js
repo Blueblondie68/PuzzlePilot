@@ -7685,7 +7685,8 @@ const questions = [
       "Pop/Rock",
       "Stage",
       "Source: https://www.muzines.co.uk/articles/moor-music/13596?theme=2",
-      "Source: https://www.allmusic.com/album/mw0000969686"
+      "Source: https://www.allmusic.com/album/mw0000969686",
+      "Source: https://playbill.com/article/heathcliff-musical-extends-at-hammersmith-com-68894"
     ],
     "dailyEligible": true
   },
@@ -7858,14 +7859,14 @@ const questions = [
     "id": "music_24331",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which single from Songs from Heathcliff reached number 19 in the UK in 1995?",
+    "question": "Which single from Songs from Heathcliff reached number 19 in the UK in October 1995?",
     "answers": [
       "The Wedding",
       "Be with Me Always",
-      "A Misunderstood Man",
+      "Misunderstood Man",
       "Had to Be"
     ],
-    "correctAnswer": "A Misunderstood Man",
+    "correctAnswer": "Misunderstood Man",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -7873,7 +7874,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-misunderstood-man/"
     ],
     "dailyEligible": true
   },
@@ -7904,7 +7906,7 @@ const questions = [
     "id": "music_24333",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which track from Songs from Heathcliff was retitled The Wedding for the 1996 single?",
+    "question": "Which song on Songs from Heathcliff was re-recorded with Helen Hobson and released as The Wedding in March 1996?",
     "answers": [
       "I Do Not Love You Isabella",
       "Choosing When It's Too Late",
@@ -7919,7 +7921,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Singles",
-      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff",
+      "Source: https://playbill.com/article/heathcliff-musical-extends-at-hammersmith-com-68894"
     ],
     "dailyEligible": true
   },
@@ -7927,7 +7930,7 @@ const questions = [
     "id": "music_24334",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which UK chart peak did Songs from Heathcliff achieve?",
+    "question": "What was the UK albums chart peak of Songs from Heathcliff?",
     "answers": [
       "Number 22",
       "Number 15",
@@ -7942,7 +7945,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff",
+      "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
     ],
     "dailyEligible": true
   },
@@ -8224,7 +8228,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be"
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be",
+      "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
     ],
     "dailyEligible": true
   },
@@ -8232,7 +8237,7 @@ const questions = [
     "id": "music_24347",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which musical originally featured the arrangement later released as The Millennium Prayer?",
+    "question": "Which musical's soundtrack included an earlier recording of The Millennium Prayer in January 1999?",
     "answers": [
       "Time",
       "The Little Match Girl",
