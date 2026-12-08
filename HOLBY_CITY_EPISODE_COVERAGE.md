@@ -13,7 +13,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2001 | 3002 | 113 questions · all broadcasts indexed |
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
-| 2004 | 3005 | Reserved |
+| 2004 | 3005 | 62 questions · through 9 March |
 | 2005 | 3006 | Reserved |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
@@ -238,10 +238,27 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 23 Dec | [S06E12 In the Bleak Midwinter](https://www.tvmaze.com/episodes/232119/holby-city-6x12-in-the-bleak-midwinter) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69373, tv_69374, tv_69375, tv_69376, tv_69377, tv_69378 | events, guest cast, investigation, patient outcomes, relationships, staff storylines | Verify the Christmas party filming site and Millie’s maternity outcome. |
 | 30 Dec | [S06E13 Never Can Say Goodbye](https://www.tvmaze.com/episodes/232120/holby-city-6x13-never-can-say-goodbye) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69379, tv_69380, tv_69381, tv_69382, tv_69383, tv_69384 | deaths, guest cast, patient cases, relationships, staff storylines | Verify Ruth’s and her baby’s discharge outcomes. |
 
+## 2004 · Pack 3005
+
+| Original UK broadcast | Episode and evidence | Question IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 06 Jan | [S06E14 All the King's Men](https://www.tvmaze.com/episodes/232121/holby-city-6x14-all-the-kings-men) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69385, tv_69386, tv_69387, tv_69388, tv_69389 | family, guest cast, patient cases, production, relationships | Verify the donor allocation outcome and identify the father who faints in theatre. |
+| 13 Jan | [S06E15 A Twist of Fate](https://www.tvmaze.com/episodes/232122/holby-city-6x15-a-twist-of-fate) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69390, tv_69391, tv_69392, tv_69393, tv_69394, tv_69395 | guest cast, patient cases, patient outcomes, production | Verify the outcomes of Ellis’s and Jimmy’s operations. |
+| 20 Jan | [S06E16 The Buck Stops Here](https://www.tvmaze.com/episodes/232123/holby-city-6x16-the-buck-stops-here) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69396, tv_69397, tv_69398, tv_69399, tv_69400, tv_69401 | family, guest cast, patient cases, staff storylines | Verify whether Billy receives the heart and trace the donor family’s final decision. |
+| 27 Jan | [S06E17 Forgive and Forget](https://www.tvmaze.com/episodes/232124/holby-city-6x17-forgive-and-forget) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69402, tv_69403, tv_69404, tv_69405, tv_69406, tv_69407, tv_69408 | deaths, family, guest cast, patient cases, relationships | Verify the funeral filming location, Greg’s postoperative course and Jane’s delivery. |
+| 03 Feb | [S06E18 You Can Choose Your Friends](https://www.tvmaze.com/episodes/232125/holby-city-6x18-you-can-choose-your-friends) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69409, tv_69410, tv_69411, tv_69412, tv_69413, tv_69414, tv_69415 | births, family, guest cast, patient cases | Verify the outcomes for Bridget, the baby and Gemma’s adoption decision. |
+| 10 Feb | [S06E19 What He Would Have Wanted](https://www.tvmaze.com/episodes/232126/holby-city-6x19-what-he-would-have-wanted) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69416, tv_69417, tv_69418, tv_69419, tv_69420, tv_69421 | characters, family, guest cast, patient cases, patient outcomes, relationships | Verify consent for the Armstrong donation and Jen’s delivery outcome. |
+| 17 Feb | [S06E20 Protection](https://www.tvmaze.com/episodes/232127/holby-city-6x20-protection) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69422, tv_69423, tv_69424, tv_69425, tv_69426, tv_69427 | career, guest cast, patient cases, staff storylines | Verify the outcomes of May’s treatment and Denise’s IVF. |
+| 24 Feb | [S06E21 Honour Thy Father](https://www.tvmaze.com/episodes/232128/holby-city-6x21-honour-thy-father) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69428, tv_69429, tv_69430, tv_69431, tv_69432 | guest cast, patient cases, patient outcomes, production | Verify the nightclub filming site, the identity of John Smith and Claudia’s diagnosis. |
+| 02 Mar | [S06E22 The Kindness of Strangers](https://www.tvmaze.com/episodes/232129/holby-city-6x22-kindness-of-strangers) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69433, tv_69434, tv_69435, tv_69436, tv_69437, tv_69438, tv_69439 | guest cast, patient cases, patient outcomes, relationships | Verify Bradley’s diagnosis and the outcome of Diane’s safeguarding concern. |
+| 09 Mar | [S06E23 The Heart of the Matter](https://www.tvmaze.com/episodes/232130/holby-city-6x23-the-heart-of-the-matter) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69440, tv_69441, tv_69442, tv_69443, tv_69444, tv_69445 | guest cast, investigation, patient cases, patient outcomes | Verify Ron’s transplant outcome and the circumstances of Robert’s crash. |
+
+[BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2004) · tv_69446.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2004, Pack 3005. Continue with Series 6 Episode 14, All the King's Men, first broadcast 6 January 2004. Check the 2004 BAFTA Continuing Drama nomination during that pack. Next candidate ID is tv_69385.
+2004, Pack 3005. Continue with Series 6 Episode 24, Baptism of Fire, first broadcast 16 March 2004. Next candidate ID is tv_69447.
