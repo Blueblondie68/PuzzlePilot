@@ -2,7 +2,7 @@
 
 Status: staged, incomplete, pale pink. No live connection or Render deployment.
 
-- 454 written questions: music_23995–music_24448 inclusive (59 + 38 + 41 + 32 + 46 + 38 + 38 + 33 + 34 + 32 + 30 + 33).
+- 485 written questions: music_23995–music_24479 inclusive (59 + 38 + 41 + 32 + 46 + 38 + 38 + 33 + 34 + 32 + 30 + 33 + 31).
 - Pack 2002 not found in the supplied master ZIP or the compared branch file lists. Prior music audit ranges: David Bowie through music_23501, Tom Jones through music_23914, Dasha through music_23994.
 - Master ZIP (6): 1,063 quiz packs. Reviewed Cliff Richard references and selected song/title/fact terms against its pack files. Existing general-bank questions are preserved. Final full-bank semantic duplicate pass and staging-branch ID reconciliation still outstanding.
 - Initial coverage: 1958–1973, including early singles, B-sides, album titles, backing group, television, stage, films, awards, Eurovision, plus the December 2026 chart milestone. Missing title words included.
@@ -10,7 +10,7 @@ Status: staged, incomplete, pale pink. No live connection or Render deployment.
 - Schema checks: contiguous IDs, unique normalised question strings, four distinct answers, correct answer present, and source tag on every entry.
 
 ## Resume
-Next candidate music_24449. Deepen 1958–1973 before proceeding chronologically from 1974. Check individual album track lists, songwriters, producers, session credits, film roles, TV series, both Eurovision entries, chart positions and tours, then later albums and singles through December 2026. Include further missing-word questions, collaborations, awards, gospel and stage work. Picture research is separate and must not block written audit. Do not connect to live bank. Retain the existing questions/IDs except necessary verified corrections.
+Next candidate music_24480. Deepen 1958–1973 before proceeding chronologically from 1974. Check individual album track lists, songwriters, producers, session credits, film roles, TV series, both Eurovision entries, chart positions and tours, then later albums and singles through December 2026. Include further missing-word questions, collaborations, awards, gospel and stage work. Picture research is separate and must not block written audit. Do not connect to live bank. Retain the existing questions/IDs except necessary verified corrections.
 
 ## Second research pass — 8 December 2026
 Added 38 questions on the debut album and Cliff Sings (session personnel, production, covers, songwriting, track lists), early films, gospel, television and chart facts. Reviewed relevant question/title matches across the supplied master ZIP; full semantic duplicate reconciliation remains outstanding. Two additional missing-title-word questions. Sources include BFI, TCM, BBFC, Vintage Classics, Powerhouse Films, original-album credit transcriptions and official career chronology. Next: deepen 1960–1973 albums, singles, EPs, collaborations and touring, before 1974 onwards. No live connection.
@@ -44,3 +44,6 @@ Added 30 questions covering 2006–2010 duets, Love... The Album, autobiography,
 
 ## Twelfth research pass — 8 December 2026
 Added 33 questions covering 2011–2015: Soulicious, Motown collaborators and recording credits, Olympic torch relay, charity appearances, Still Reelin' and A-Rockin', The Fabulous Rock 'n' Roll Songbook and 75 at 75. Sources inspected include official career chronology, Rhino's press release, Royal Albert Hall performance archive and album credit listings. Two missing-title-word questions. Reopened supplied ZIP and scanned question properties across 1,063 packs for Cliff Richard and selected release titles. No equivalent found in the targeted results; full semantic reconciliation remains outstanding. Structural validation passed. Next: 2016–2020, including Just... Fabulous Rock 'n' Roll, Rise Up, 60th anniversary, Music... The Air That I Breathe and related tours. Nothing connected or deployed.
+
+## Thirteenth research pass — 8 December 2026
+Added 31 questions on 2016–2020: Just... Fabulous Rock 'n' Roll, the 2017 summer tour, 60th anniversary, Rise Up and Music... The Air That I Breathe. Checked Sony Music release announcement, official discography and career chronology, Official Charts and album credits. Two missing-title-word questions. Reopened master ZIP (6), counted 1,063 quiz packs and scanned relevant question lines for artist and release terms; full semantic duplicate review remains outstanding. Structural validation passed. Next: 2021–8 December 2026, Christmas with Cliff, Blue Sapphire anniversary, Cliff with Strings, recent releases and appearances; then final coverage and factual/duplicate reconciliation. Nothing connected or deployed.
