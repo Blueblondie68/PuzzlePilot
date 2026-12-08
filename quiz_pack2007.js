@@ -555,7 +555,8 @@ const questions = [
       "Pop",
       "Songwriting",
       "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
-      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html",
+      "Source: https://www.supraphonline.cz/album/45653-introduction?trackId=577626"
     ],
     "dailyEligible": true
   },
@@ -655,7 +656,8 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
       "Source: https://www.allmusic.com/artist/alex-parks-p623116",
       "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924",
-      "Source: https://www.youtube.com/watch?v=DrCWgvulBvE"
+      "Source: https://www.youtube.com/watch?v=DrCWgvulBvE",
+      "Source: https://thenichereference.com/2024/05/02/pop-essays-44-alex-parks-get-out/"
     ],
     "dailyEligible": true
   },
@@ -679,7 +681,8 @@ const questions = [
       "Pop",
       "Songwriting",
       "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
-      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924"
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924",
+      "Source: https://www.allmusic.com/artist/alex-parks-p623116"
     ],
     "dailyEligible": true
   },
@@ -1157,7 +1160,8 @@ const questions = [
       "Songwriting",
       "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
       "Source: https://www.allmusic.com/artist/alex-parks-p623116",
-      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924"
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924",
+      "Source: https://thenichereference.com/2024/05/02/pop-essays-44-alex-parks-get-out/"
     ],
     "dailyEligible": true
   },
@@ -1469,7 +1473,9 @@ const questions = [
       "Pop",
       "Compilations",
       "Source: https://musicbase.net/now-thats-what-i-call-music-57",
-      "Source: https://www.nowmusicwiki.org/w/Now_That%27s_What_I_Call_Music%21_57_%28UK_series%29"
+      "Source: https://www.nowmusicwiki.org/w/Now_That%27s_What_I_Call_Music%21_57_%28UK_series%29",
+      "Source: https://musicbrainz.org/release/55efbabf-6311-4f9f-b003-382c9ccb51f6/disc/2",
+      "Source: https://www.youtube.com/watch?v=cc210XckOO8"
     ],
     "dailyEligible": true
   },
@@ -1516,7 +1522,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/Cry_(Alex_Parks_song)"
+      "Source: https://en.wikipedia.org/wiki/Cry_(Alex_Parks_song)",
+      "Source: https://www.supraphonline.cz/album/45653-introduction?trackId=577626"
     ],
     "dailyEligible": true
   },
