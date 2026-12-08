@@ -12,7 +12,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2000 | 3001 | 62 questions · all broadcasts indexed |
 | 2001 | 3002 | 113 questions · all broadcasts indexed |
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
-| 2003 | 3004 | 9 questions · first three January broadcasts staged |
+| 2003 | 3004 | 60 questions · through 11 March |
 | 2004 | 3005 | Reserved |
 | 2005 | 3006 | Reserved |
 | 2006 | 3007 | Reserved |
@@ -185,10 +185,21 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 | Original UK broadcast | Episode and evidence | Question IDs | Coverage | Further research |
 | --- | --- | --- | --- | --- |
-| 07 Jan | [S05E14 Hair of the Dog](https://www.tvmaze.com/episodes/232069/holby-city-5x14-hair-of-the-dog) [Series guide](https://epguides.com/holbycity/guide.shtml) | tv_69072, tv_69073, tv_69074 | guest cast, patient cases, staff storylines | Confirm the robotic system and patient outcome against the original broadcast. |
-| 14 Jan | [S05E15 Me and My Gal](https://www.tvmaze.com/episodes/232070/holby-city-5x15-me-and-my-gal) [Series guide](https://epguides.com/holbycity/guide.shtml) | tv_69075, tv_69076, tv_69077 | family, patient cases, weddings | Confirm the outcome of Tom’s bleeding and the teenage maternity case. |
-| 21 Jan | [S05E16 A Right to Know](https://www.tvmaze.com/episodes/232071/holby-city-5x16-a-right-to-know) [Series guide](https://epguides.com/holbycity/guide.shtml) | tv_69078, tv_69079, tv_69080 | guest cast, patient cases, staff storylines | Confirm Andy Kilner’s outcome, and the original stag and hen night locations. |
+| 07 Jan | [S05E14 Hair of the Dog](https://www.tvmaze.com/episodes/232069/holby-city-5x14-hair-of-the-dog) [Series guide](https://epguides.com/holbycity/guide.shtml) | tv_69072, tv_69073, tv_69074, tv_69081, tv_69082, tv_69083 | family, guest cast, patient cases, production, staff storylines | Confirm the robotic system and patient outcome against the original broadcast. |
+| 14 Jan | [S05E15 Me and My Gal](https://www.tvmaze.com/episodes/232070/holby-city-5x15-me-and-my-gal) [Series guide](https://epguides.com/holbycity/guide.shtml) | tv_69075, tv_69076, tv_69077, tv_69084, tv_69085, tv_69086 | births, family, guest cast, patient cases, weddings | Confirm the outcome of Tom’s bleeding and the teenage maternity case. |
+| 21 Jan | [S05E16 A Right to Know](https://www.tvmaze.com/episodes/232071/holby-city-5x16-a-right-to-know) [Series guide](https://epguides.com/holbycity/guide.shtml) | tv_69078, tv_69079, tv_69080, tv_69087, tv_69088, tv_69089 | family, guest cast, patient cases, staff storylines | Confirm Andy Kilner’s outcome, and the original stag and hen night locations. |
+| 28 Jan | [S05E17 'Til Death Us Do Part](https://www.tvmaze.com/episodes/232072/holby-city-5x17-til-death-us-do-part) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69090, tv_69091, tv_69092, tv_69093, tv_69094, tv_69095, tv_69096 | accidents, family, guest cast, patient cases, production, staff storylines, weddings | The guide and series table differ on title wording. Verify original billing, wedding filming site and the road accident patients’ outcomes. |
+| 04 Feb | [S05E18 Beneath the Skin](https://www.tvmaze.com/episodes/232073/holby-city-5x18-beneath-the-skin) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69097, tv_69098, tv_69099, tv_69100, tv_69101, tv_69102 | guest cast, production, relationships, staff storylines | Confirm the family’s longer-term maternity outcome and the original police credits against the broadcast. |
+| 11 Feb | [S05E19 A Kind of Loving](https://www.tvmaze.com/episodes/232074/holby-city-5x19-a-kind-of-loving) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69103, tv_69104, tv_69105, tv_69106, tv_69107, tv_69108, tv_69109 | births, career, guest cast, patient cases, patient outcomes, staff storylines | Confirm the eventual resuscitation decision, further outcomes for both maternity cases and the ambulance filming location. |
+| 18 Feb | [S05E20 Dominoes Falling](https://www.tvmaze.com/episodes/232075/holby-city-5x20-dominoes-falling) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69110, tv_69111, tv_69112, tv_69113, tv_69114, tv_69115 | career, guest cast, patient cases, staff storylines | Confirm who receives the organs after the plan changes, and the outcome of the baby’s safeguarding case. |
+| 25 Feb | [S05E21 Wonderland](https://www.tvmaze.com/episodes/232076/holby-city-5x21-wonderland) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69116, tv_69117, tv_69118, tv_69119, tv_69120 | guest cast, patient cases, production, relationships, staff storylines | Confirm the eventual result of Chrissie’s screening and the two heart patients’ outcomes. |
+| 04 Mar | [S05E22 When That Shark Bites](https://www.tvmaze.com/episodes/232077/holby-city-5x22-when-that-shark-bites) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69121, tv_69122, tv_69123, tv_69124, tv_69125 | guest cast, patient cases, patient outcomes, relationships | Confirm Cherry’s postoperative outcome and the circumstances in which Lisa sees the security tape. |
+| 11 Mar | [S05E23 One of Our Own](https://www.tvmaze.com/episodes/232078/holby-city-5x23-one-of-our-own) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69126, tv_69127, tv_69128, tv_69129, tv_69130, tv_69131 | births, guest cast, patient outcomes, relationships, staff storylines | Confirm Tony’s longer-term treatment and the outcome for Coral and her baby. |
+
+## Research depth
+
+Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2003, Pack 3004. Continue with Series 5 Episode 17, ’Til Death Us Do Part, first broadcast 28 January 2003. Next candidate ID is tv_69081.
+2003, Pack 3004. Continue with Series 5 Episode 24, For Better For Worse, first broadcast 18 March 2003. Next candidate ID is tv_69132.
