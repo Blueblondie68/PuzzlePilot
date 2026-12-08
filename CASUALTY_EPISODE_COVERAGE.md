@@ -363,6 +363,44 @@ The TV Quick award is recorded in the [retrospective awards listing](https://www
 
 The specialist recap and [transmission listing](https://thetvdb.com/series/casualty/episodes/58453) date Trapped to 9 January, correcting the previous resume date of 2 January.
 
+## 2000 · Pack 1166
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 1 Jan | [The Morning After](https://www.holby.tv/s14-e18/) | 64537 | 67808 | Frank’s patients and guest credits |
+| 9 Jan | [Untouchable](https://www.holby.tv/s14-e19/) | 64538 | 67809 | Impostor’s eventual outcome and other guest credits |
+| 15 Jan | [Fall Out](https://www.holby.tv/s14-e20/) | 64539 | 67810 | Remaining patient stories and guest credits |
+| 22 Jan | [Full On](https://www.holby.tv/s14-e21/) | 64540 | 67811 | Audition setting and minor guests |
+| 29 Jan | [Mirror Image](https://www.holby.tv/s14-e22/) | 64541, 64542 | 67812, 67813 | Confirm assault aftermath and Frank’s lecture venue |
+| 5 Feb | [Burned Out Hearts](https://www.holby.tv/s14-e23/) | 64543 | 67814, 67815 | Guest roles and other patient outcomes |
+| 12 Feb | [Tough Love](https://www.holby.tv/s14-e24/) | 64544, 64545 | 67816, 67817 | Bridge surroundings and Davy’s outcome |
+| 19 Feb | [Not Waving but Drowning](https://www.holby.tv/s14-e25/) | 64546, 64547 | 67818 | Water rescue filming and trainee’s outcome |
+| 26 Feb | [Seize the Night](https://www.holby.tv/s14-e26/) | 64548 | 67819, 67820 | Confirm dog’s outcome and minor cases |
+| 4 Mar | [Life Support](https://www.holby.tv/s14-e27/) | 64549, 64550 | 67821 | Verify Jake’s outcome and incident filming |
+| 11 Mar | [Blood Brothers](https://www.holby.tv/s14-e28/) | 64551, 64552 | 67822 | Verify site and worker’s later care |
+| 18 Mar | [Being There – Part One](https://www.holby.tv/s14-e29/) | 64553, 64554 | 67823, 67824, 67825 | Confirm exact outback filming sites and guest credits |
+| 25 Mar | [Being There – Part Two](https://www.holby.tv/s14-e30/) | 64555, 64556 | 67826, 67827 | Confirm the UK crash site and final patient outcomes |
+| 16 Sep | [Phoenix](https://www.holby.tv/s15-e1/) | 64557, 64558 | 67828, 67829 | Identify the other patients and verify credits |
+| 23 Sep | [Accidents Happen](https://www.holby.tv/s15-e2/) | 64559 | 67830, 67831 | Confirm Brian Collins’s outcome and interview location |
+| 30 Sep | [Getting to Know You](https://www.holby.tv/s15-e3/) | 64560 | 67832 | Check Baz’s travel arrangement and guest cases |
+| 7 Oct | [Too Tight to Mention](https://www.holby.tv/s15-e4/) | 64561 | 67833, 67834 | Verify fire filming and Rosie’s final outcome |
+| 14 Oct | [Choked – Part One](https://www.holby.tv/s15-e5/) | 64562 | 67835 | Verify newspaper billing and minor guest credits |
+| 15 Oct | [Choked – Part Two](https://www.holby.tv/s15-e6/) | 64563, 64564 | 67836, 67837 | Identify landslide filming and Mikey’s later care |
+| 21 Oct | [Travelling Light](https://www.holby.tv/s15-e7/) | 64565 | 67838, 67839 | Reconcile conflicting writer credit and confirm Alison’s outcome |
+| 22 Oct | [Sympathy for the Devil](https://www.holby.tv/s15-e8/) | 64566, 64567 | 67840 | Corroborate the guest cast and filming locations |
+| 28 Oct | [No More Mr Nice Guy](https://www.holby.tv/s15-e9/) | 64568 | 67841 | Verify Louise’s outcome and ambulance route filming |
+| 4 Nov | [States of Shock](https://www.holby.tv/s15-e10/) | 64569 | 67842, 67843 | Verify the theft’s resolution and remaining patient outcomes |
+| 11 Nov | [Marking Time](https://www.holby.tv/s15-e11/) | 64570, 64571 | 67844 | Verify the memorial location and minor guest credits |
+| 18 Nov | [Starting Over](https://www.holby.tv/s15-e12/) | 64572 | 67845, 67846 | Confirm the crash site and Jamie’s follow-up |
+| 25 Nov | [If You Go Down to the Wards Today](https://www.holby.tv/s15-e13/) | 64573, 64574 | 67847, 67848 | Verify school and guest credits and other cases |
+| 2 Dec | [Coming Clean](https://www.holby.tv/s15-e14/) | 64575 | 67849, 67850 | Identify the derelict building and verify Stuart’s outcome |
+| 9 Dec | [Chinese Whispers](https://www.holby.tv/s15-e15/) | 64576 | 67851, 67852 | Check David’s later storyline and the original guest credits |
+| 16 Dec | [A Turn of the Scrooge](https://www.holby.tv/s15-e16/) | 64577, 64578 | 67853, 67854 | Verify exterior filming and minor Christmas guest credits |
+| 23 Dec | [Merry Christmas Dr Spiller](https://www.holby.tv/s15-e17/) | 64579, 64580 | 67855, 67856 | Identify snow filming and confirm the party guests |
+| 30 Dec | [Epiphany](https://www.holby.tv/s15-e18/) | 64581 | 67857 | Verify the original guest credits and patient outcomes |
+
+The Travelling Light recap and episode tables disagree on the writer credit. No question was added on that credit. The programme’s UK number-one theme sample remains covered in the original pack.
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.

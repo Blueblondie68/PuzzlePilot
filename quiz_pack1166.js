@@ -1152,5 +1152,1205 @@ module.exports = [
             "Music",
             "Source: https://www.officialcharts.com/songs/oxide-and-neutrino-bound-4-da-reload-casualty/"
         ]
+    },
+    {
+        "id": "tv_67808",
+        "question": "Who wrote ‘The Morning After’, broadcast on New Year's Day 2000?",
+        "answers": [
+            "Katharine Way",
+            "Christopher Reason",
+            "Ben Cooper",
+            "Jeff Povey"
+        ],
+        "correctAnswer": "Christopher Reason",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: The Morning After",
+            "Source: https://www.holby.tv/s14-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67809",
+        "question": "Who directed the January 2000 Casualty episode ‘Untouchable’?",
+        "answers": [
+            "Ged Maguire",
+            "Ashley Pearce",
+            "Alan Wareing",
+            "Tim Leandro"
+        ],
+        "correctAnswer": "Alan Wareing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Untouchable",
+            "Source: https://www.holby.tv/s14-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67810",
+        "question": "Who wrote ‘Fall Out’, broadcast in January 2000?",
+        "answers": [
+            "Jeff Povey",
+            "Sam Wheats",
+            "Ben Cooper",
+            "Susan Boyd"
+        ],
+        "correctAnswer": "Ben Cooper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Fall Out",
+            "Source: https://www.holby.tv/s14-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67811",
+        "question": "Who directed ‘Full On’, the January 2000 episode featuring Amy's audition plans?",
+        "answers": [
+            "Robert Del Maestro",
+            "Ged Maguire",
+            "Ashley Pearce",
+            "Tim Leandro"
+        ],
+        "correctAnswer": "Ashley Pearce",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Full On",
+            "Source: https://www.holby.tv/s14-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67812",
+        "question": "What keepsake does Max give Frank when they have lunch in ‘Mirror Image’?",
+        "answers": [
+            "Max’s father’s watch",
+            "A family photograph",
+            "His old medical bag",
+            "A pair of cufflinks"
+        ],
+        "correctAnswer": "Max’s father’s watch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Family",
+            "Episode: Mirror Image",
+            "Source: https://www.holby.tv/s14-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67813",
+        "question": "Who wrote the January 2000 episode ‘Mirror Image’?",
+        "answers": [
+            "Simon Moss",
+            "Susan Boyd",
+            "Jeff Povey",
+            "Sam Wheats"
+        ],
+        "correctAnswer": "Sam Wheats",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Mirror Image",
+            "Source: https://www.holby.tv/s14-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67814",
+        "question": "Who persuades Max to leave while the team treat Frank in ‘Burned Out Hearts’?",
+        "answers": [
+            "Charlie",
+            "Sean",
+            "Duffy",
+            "Tina"
+        ],
+        "correctAnswer": "Charlie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Staff storylines",
+            "Episode: Burned Out Hearts",
+            "Source: https://www.holby.tv/s14-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67815",
+        "question": "Who wrote ‘Burned Out Hearts’, the February 2000 episode featuring Frank Gallagher's death?",
+        "answers": [
+            "Susan Boyd",
+            "Simon Moss",
+            "Ben Cooper",
+            "Katharine Way"
+        ],
+        "correctAnswer": "Susan Boyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Burned Out Hearts",
+            "Source: https://www.holby.tv/s14-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67816",
+        "question": "What has Linda Hastings put in her bath before developing a rash in ‘Tough Love’?",
+        "answers": [
+            "A new shampoo",
+            "Essential oils",
+            "Epsom salts",
+            "Bubble bath"
+        ],
+        "correctAnswer": "Essential oils",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest cases",
+            "Episode: Tough Love",
+            "Source: https://www.holby.tv/s14-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67817",
+        "question": "Who wrote the February 2000 Casualty episode ‘Tough Love’?",
+        "answers": [
+            "Simon Mirren",
+            "Simon Moss",
+            "Andrew Rattenbury",
+            "Susan Boyd"
+        ],
+        "correctAnswer": "Simon Moss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Tough Love",
+            "Source: https://www.holby.tv/s14-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67818",
+        "question": "Who wrote the February 2000 Casualty episode titled ‘Not Waving but Drowning’?",
+        "answers": [
+            "Simon Mirren",
+            "Ashley Pharoah",
+            "Andrew Rattenbury",
+            "Simon Moss"
+        ],
+        "correctAnswer": "Andrew Rattenbury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Not Waving but Drowning",
+            "Source: https://www.holby.tv/s14-e25/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67819",
+        "question": "What has bitten Amber Hope's dog in ‘Seize the Night’?",
+        "answers": [
+            "A snake",
+            "A rat",
+            "Another dog",
+            "A fox"
+        ],
+        "correctAnswer": "A snake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest cases",
+            "Episode: Seize the Night",
+            "Source: https://www.holby.tv/s14-e26/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67820",
+        "question": "Who wrote ‘Seize the Night’, first shown in February 2000?",
+        "answers": [
+            "Barnaby Marshall",
+            "Simon Mirren",
+            "Graham Mitchell",
+            "Simon Moss"
+        ],
+        "correctAnswer": "Simon Mirren",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Seize the Night",
+            "Source: https://www.holby.tv/s14-e26/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67821",
+        "question": "Who wrote the March 2000 episode ‘Life Support’?",
+        "answers": [
+            "Katharine Way",
+            "Graham Mitchell",
+            "Susan Boyd",
+            "Barnaby Marshall"
+        ],
+        "correctAnswer": "Barnaby Marshall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Life Support",
+            "Source: https://www.holby.tv/s14-e27/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67822",
+        "question": "Who wrote ‘Blood Brothers’, the March 2000 episode in which Tina hands in her resignation?",
+        "answers": [
+            "Katharine Way",
+            "Barnaby Marshall",
+            "Andrew Rattenbury",
+            "Graham Mitchell"
+        ],
+        "correctAnswer": "Graham Mitchell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Blood Brothers",
+            "Source: https://www.holby.tv/s14-e28/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67823",
+        "question": "In which Australian city does Tina begin her search for Sean in ‘Being There – Part One’?",
+        "answers": [
+            "Perth",
+            "Melbourne",
+            "Brisbane",
+            "Sydney"
+        ],
+        "correctAnswer": "Sydney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Locations",
+            "Episode: Being There – Part One",
+            "Source: https://www.holby.tv/s14-e29/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67824",
+        "question": "Who recognises Sean from the photograph Tina shows him near the giant chess games in ‘Being There – Part One’?",
+        "answers": [
+            "Frank",
+            "Byron",
+            "Mikey",
+            "Jake"
+        ],
+        "correctAnswer": "Byron",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest characters",
+            "Episode: Being There – Part One",
+            "Source: https://www.holby.tv/s14-e29/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67825",
+        "question": "Who directed the Australian scenes of the ‘Being There’ two-parter?",
+        "answers": [
+            "Tim Leandro",
+            "Dominic Lees",
+            "Robert Del Maestro",
+            "Ashley Pearce"
+        ],
+        "correctAnswer": "Ashley Pearce",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Being There – Part One",
+            "Source: https://www.holby.tv/s14-e29/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67826",
+        "question": "What is the name of Gemma's brother in ‘Being There – Part Two’?",
+        "answers": [
+            "Mikey",
+            "Jake",
+            "Byron",
+            "Louis"
+        ],
+        "correctAnswer": "Jake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest characters",
+            "Episode: Being There – Part Two",
+            "Source: https://www.holby.tv/s14-e30/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67827",
+        "question": "Who wrote both parts of Casualty's Series 14 finale, ‘Being There’?",
+        "answers": [
+            "Graham Mitchell",
+            "Katharine Way",
+            "Barnaby Marshall",
+            "Simon Mirren"
+        ],
+        "correctAnswer": "Katharine Way",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Being There – Part Two",
+            "Source: https://www.holby.tv/s14-e30/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67828",
+        "question": "Who is the new A&E manager when Duffy raises concerns about beds in ‘Phoenix’?",
+        "answers": [
+            "Elliot Matthews",
+            "Dan Robinson",
+            "Simon Eastman",
+            "Gary Milton"
+        ],
+        "correctAnswer": "Dan Robinson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Hospital administration",
+            "Episode: Phoenix",
+            "Source: https://www.holby.tv/s15-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67829",
+        "question": "Who wrote ‘Phoenix’, the opening episode of Casualty's fifteenth series?",
+        "answers": [
+            "Simon Moss",
+            "Ben Cooper",
+            "Jeff Povey",
+            "Suzie Smith"
+        ],
+        "correctAnswer": "Ben Cooper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Phoenix",
+            "Source: https://www.holby.tv/s15-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67830",
+        "question": "What does Colette mistake Charlie for when he first comes into resus in ‘Accidents Happen’?",
+        "answers": [
+            "An ambulance driver",
+            "A hospital inspector",
+            "A patient",
+            "A porter"
+        ],
+        "correctAnswer": "A patient",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Staff storylines",
+            "Episode: Accidents Happen",
+            "Source: https://www.holby.tv/s15-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67831",
+        "question": "Who wrote the September 2000 Casualty episode ‘Accidents Happen’?",
+        "answers": [
+            "Ben Cooper",
+            "Jeff Povey",
+            "Simon Moss",
+            "Suzie Smith"
+        ],
+        "correctAnswer": "Jeff Povey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Accidents Happen",
+            "Source: https://www.holby.tv/s15-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67832",
+        "question": "Who wrote the September 2000 episode ‘Getting to Know You’?",
+        "answers": [
+            "Katharine Way",
+            "Ben Cooper",
+            "Simon Moss",
+            "Suzie Smith"
+        ],
+        "correctAnswer": "Simon Moss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Getting to Know You",
+            "Source: https://www.holby.tv/s15-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67833",
+        "question": "What does the company run by Vivienne and John sell in ‘Too Tight to Mention’?",
+        "answers": [
+            "Refrigerators",
+            "Vacuum cleaners",
+            "Televisions",
+            "Heaters"
+        ],
+        "correctAnswer": "Heaters",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest characters",
+            "Episode: Too Tight to Mention",
+            "Source: https://www.holby.tv/s15-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67834",
+        "question": "Who wrote ‘Too Tight to Mention’, first broadcast in October 2000?",
+        "answers": [
+            "Simon Moss",
+            "Len Collin",
+            "Katharine Way",
+            "Suzie Smith"
+        ],
+        "correctAnswer": "Suzie Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Too Tight to Mention",
+            "Source: https://www.holby.tv/s15-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67835",
+        "question": "Who directed the October 2000 ‘Choked’ two-parter?",
+        "answers": [
+            "Ashley Pearce",
+            "Adrian Bean",
+            "Michael Owen Morris",
+            "Robert Del Maestro"
+        ],
+        "correctAnswer": "Robert Del Maestro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Choked – Part One",
+            "Source: https://www.holby.tv/s15-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67836",
+        "question": "What shoulder injury does Mikey sustain in the landslide in ‘Choked – Part Two’?",
+        "answers": [
+            "A burn",
+            "A collarbone fracture",
+            "A dislocation",
+            "A torn rotator cuff"
+        ],
+        "correctAnswer": "A dislocation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Patient cases",
+            "Episode: Choked – Part Two",
+            "Source: https://www.holby.tv/s15-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67837",
+        "question": "Who wrote both parts of ‘Choked’, first shown in October 2000?",
+        "answers": [
+            "Katharine Way",
+            "Suzie Smith",
+            "Chris Jury",
+            "Len Collin"
+        ],
+        "correctAnswer": "Katharine Way",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Choked – Part Two",
+            "Source: https://www.holby.tv/s15-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67838",
+        "question": "What does Dan make with Louis in his office in ‘Travelling Light’?",
+        "answers": [
+            "Paper boats",
+            "Paper aeroplanes",
+            "Cardboard masks",
+            "Finger puppets"
+        ],
+        "correctAnswer": "Paper aeroplanes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Staff storylines",
+            "Episode: Travelling Light",
+            "Source: https://www.holby.tv/s15-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67839",
+        "question": "Who dies in the road crash that injures his fiancée Alison in ‘Travelling Light’?",
+        "answers": [
+            "Andy",
+            "Martin",
+            "John",
+            "Brian"
+        ],
+        "correctAnswer": "Andy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest characters",
+            "Episode: Travelling Light",
+            "Source: https://www.holby.tv/s15-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67840",
+        "question": "Who wrote ‘Sympathy for the Devil’, Casualty's October 2000 paramedic special?",
+        "answers": [
+            "Len Collin",
+            "Chris Jury",
+            "Susan Boyd",
+            "Katharine Way"
+        ],
+        "correctAnswer": "Len Collin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Sympathy for the Devil",
+            "Source: https://www.holby.tv/s15-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67841",
+        "question": "Who wrote the October 2000 episode ‘No More Mr Nice Guy’?",
+        "answers": [
+            "Len Collin",
+            "Chris Jury",
+            "Jeff Povey",
+            "Susan Boyd"
+        ],
+        "correctAnswer": "Chris Jury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: No More Mr Nice Guy",
+            "Source: https://www.holby.tv/s15-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67842",
+        "question": "Why is Andrew coming to work at Holby in ‘States of Shock’?",
+        "answers": [
+            "Broadway General is closed for refurbishment",
+            "A staff strike has closed Queen's",
+            "Holby is opening a new maternity unit",
+            "St James' is treating casualties from a fire"
+        ],
+        "correctAnswer": "Broadway General is closed for refurbishment",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Hospital administration",
+            "Episode: States of Shock",
+            "Source: https://www.holby.tv/s15-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67843",
+        "question": "Who wrote ‘States of Shock’, the November 2000 episode in which Duffy discusses Andrew's return?",
+        "answers": [
+            "Jeff Povey",
+            "Len Collin",
+            "Suzie Smith",
+            "Susan Boyd"
+        ],
+        "correctAnswer": "Susan Boyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: States of Shock",
+            "Source: https://www.holby.tv/s15-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67844",
+        "question": "Who wrote ‘Marking Time’, Casualty's 2000 Remembrance Day episode?",
+        "answers": [
+            "Len Collin",
+            "Susan Boyd",
+            "Chris Jury",
+            "Simon Moss"
+        ],
+        "correctAnswer": "Len Collin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Marking Time",
+            "Source: https://www.holby.tv/s15-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67845",
+        "question": "What is the name of Jamie's mother, who goes straight to Holby in ‘Starting Over’?",
+        "answers": [
+            "Rosie",
+            "Alison",
+            "Vicky",
+            "Linda"
+        ],
+        "correctAnswer": "Vicky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest characters",
+            "Episode: Starting Over",
+            "Source: https://www.holby.tv/s15-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67846",
+        "question": "Who directed ‘Starting Over’, the November 2000 episode in which Andrew returns?",
+        "answers": [
+            "Patrick Tucker",
+            "Kate Cheeseman",
+            "Graham Moore",
+            "Albert Barber"
+        ],
+        "correctAnswer": "Graham Moore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Starting Over",
+            "Source: https://www.holby.tv/s15-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67847",
+        "question": "Who brings the schoolchildren to Holly's clinic in ‘If You Go Down to the Wards Today’?",
+        "answers": [
+            "Alison",
+            "Linda Wells",
+            "Michelle",
+            "Laura Abrams"
+        ],
+        "correctAnswer": "Laura Abrams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest characters",
+            "Episode: If You Go Down to the Wards Today",
+            "Source: https://www.holby.tv/s15-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67848",
+        "question": "Who wrote the November 2000 episode ‘If You Go Down to the Wards Today’?",
+        "answers": [
+            "Jeff Povey",
+            "Len Collin",
+            "Susan Boyd",
+            "Patrick Melanaphy"
+        ],
+        "correctAnswer": "Jeff Povey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: If You Go Down to the Wards Today",
+            "Source: https://www.holby.tv/s15-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67849",
+        "question": "Where does Martin drive Robyn and her friends in ‘Coming Clean’?",
+        "answers": [
+            "To a quarry",
+            "To a railway station",
+            "To a farm",
+            "To a derelict building"
+        ],
+        "correctAnswer": "To a derelict building",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest cases",
+            "Episode: Coming Clean",
+            "Source: https://www.holby.tv/s15-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67850",
+        "question": "Who wrote the December 2000 episode ‘Coming Clean’?",
+        "answers": [
+            "Clive Dawson",
+            "Simon Moss",
+            "Patrick Melanaphy",
+            "Jeff Povey"
+        ],
+        "correctAnswer": "Patrick Melanaphy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Coming Clean",
+            "Source: https://www.holby.tv/s15-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67851",
+        "question": "What is the name of Linda and Michael Wells's son in ‘Chinese Whispers’?",
+        "answers": [
+            "Louis",
+            "Jamie",
+            "David",
+            "Jake"
+        ],
+        "correctAnswer": "David",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Guest characters",
+            "Episode: Chinese Whispers",
+            "Source: https://www.holby.tv/s15-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67852",
+        "question": "Who wrote ‘Chinese Whispers’, broadcast in December 2000?",
+        "answers": [
+            "Simon Moss",
+            "Patrick Melanaphy",
+            "Clive Dawson",
+            "Suzie Smith"
+        ],
+        "correctAnswer": "Clive Dawson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Chinese Whispers",
+            "Source: https://www.holby.tv/s15-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67853",
+        "question": "Where is Patrick hoping to go for Christmas before Max says he is needed at work in ‘A Turn of the Scrooge’?",
+        "answers": [
+            "Yorkshire",
+            "Norfolk",
+            "Cornwall",
+            "Cumbria"
+        ],
+        "correctAnswer": "Yorkshire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Staff storylines",
+            "Episode: A Turn of the Scrooge",
+            "Source: https://www.holby.tv/s15-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67854",
+        "question": "Who wrote the December 2000 episode ‘A Turn of the Scrooge’?",
+        "answers": [
+            "Jeff Povey",
+            "Simon Moss",
+            "Clive Dawson",
+            "Suzie Smith"
+        ],
+        "correctAnswer": "Simon Moss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: A Turn of the Scrooge",
+            "Source: https://www.holby.tv/s15-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67855",
+        "question": "Who puts on Christmas music in reception in ‘Merry Christmas Dr Spiller’?",
+        "answers": [
+            "Dan",
+            "Max",
+            "Charlie",
+            "Spencer"
+        ],
+        "correctAnswer": "Dan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Staff storylines",
+            "Episode: Merry Christmas Dr Spiller",
+            "Source: https://www.holby.tv/s15-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67856",
+        "question": "Who wrote ‘Merry Christmas Dr Spiller’, broadcast on 23 December 2000?",
+        "answers": [
+            "Simon Moss",
+            "Clive Dawson",
+            "Jeff Povey",
+            "Suzie Smith"
+        ],
+        "correctAnswer": "Jeff Povey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Merry Christmas Dr Spiller",
+            "Source: https://www.holby.tv/s15-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67857",
+        "question": "Who wrote ‘Epiphany’, the last Casualty episode broadcast in 2000?",
+        "answers": [
+            "Jeff Povey",
+            "Patrick Melanaphy",
+            "Suzie Smith",
+            "Simon Moss"
+        ],
+        "correctAnswer": "Suzie Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2000",
+            "Casualty (2000)",
+            "Production",
+            "Episode: Epiphany",
+            "Source: https://www.holby.tv/s15-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
     }
 ];
