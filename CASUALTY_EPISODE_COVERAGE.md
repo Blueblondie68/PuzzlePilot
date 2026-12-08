@@ -327,6 +327,42 @@ The Newcomer nomination is recorded in the [retrospective awards list](https://e
 
 The Royal Television Society lists the sound award for The Golden Hour under 1998 (tv_67755). The programme itself aired in 1997. [RTS archive](https://rts.org.uk/sites/default/files/file/PDF%27s/Awards/Awards_Archive_February_2011.pdf#page=83)
 
+## 1999 · Pack 1164
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 9 Jan | [Trapped](https://www.holby.tv/s13-e19/) | 64491, 64492 | 67756, 67757 | Verify estate location and the full crossover billing |
+| 16 Jan | [White Lies, White Wedding](https://www.holby.tv/s13-e20/) | 64493, 64494 | 67758, 67759 | Confirm minor patient outcomes and wedding details |
+| 23 Jan | [Team Work](https://www.holby.tv/s13-e21/) | 64495 | 67760, 67761 | Confirm sports venue and player credits |
+| 30 Jan | [Human Traffic](https://www.holby.tv/s13-e22/) | 64496 | 67762, 67763 | Check other patient outcomes and guest names |
+| 6 Feb | [Mother’s Day](https://www.holby.tv/s13-e23/) | 64497, 64498 | 67764, 67765 | Verify Angela’s later outcome and guest billing |
+| 13 Feb | [Face Value](https://www.holby.tv/s13-e24/) | 64499, 64500 | 67766, 67767 | Identify collapse location and casualty outcomes |
+| 20 Feb | [Crazy Love](https://www.holby.tv/s13-e25/) | 64501 | 67768, 67769 | Check George’s interview timeline and original guest credits |
+| 27 Feb | [The Hardest Word](https://www.holby.tv/s13-e26/) | 64502 | 67770, 67771 | Confirm the hearing scenes and minor guest cast |
+| 6 Mar | [Love Over Gold – Part One](https://www.holby.tv/s13-e27/) | 64503 | 67772, 67773 | Verify the bank filming location and complete hostage credits |
+| 13 Mar | [Love Over Gold – Part Two](https://www.holby.tv/s13-e28/) | 64504, 64505 | 67774, 67775 | Confirm the environment of Sam’s fall and robbery outcome |
+| 18 Sep | [Calm Before the Storm – Part One](https://www.holby.tv/s14-e1/) | 64506 | 67776 | Check boating footage location and original guest credits |
+| 19 Sep | [Calm Before the Storm – Part Two](https://www.holby.tv/s14-e2/) | 64507 | 67777, 67778 | Find the rescue filming site and resolve minor patient outcomes |
+| 25 Sep | [Truth or Dare](https://www.holby.tv/s14-e3/) | 64508 | 67779, 67780 | Reconcile sidelist date discrepancy and verify hospital credits |
+| 2 Oct | [Words and Deeds](https://www.holby.tv/s14-e4/) | 64509 | 67781, 67782 | Verify the minor patient outcomes and original guest cast |
+| 9 Oct | [Crossroads](https://www.holby.tv/s14-e5/) | 64510, 64511 | 67783, 67784 | Identify the Cornwall location and patient credits |
+| 16 Oct | [Lost Souls](https://www.holby.tv/s14-e6/) | 64512 | 67785, 67786 | Confirm Gerry’s outcome and location details |
+| 23 Oct | [Everybody Hurts](https://www.holby.tv/s14-e7/) | 64513 | 67787, 67788 | Verify tribunal credit and outcomes for other patients |
+| 30 Oct | [Seeing the Light](https://www.holby.tv/s14-e8/) | 64514, 64515 | 67789, 67790 | Confirm Phil’s eventual outcome and the party filming location |
+| 6 Nov | [Off the Wall](https://www.holby.tv/s14-e9/) | 64516 | 67791, 67792 | Verify mock documentary crew credits |
+| 13 Nov | [Benny and the Vets – Part One](https://www.holby.tv/s14-e10/) | 64517, 64518 | 67793, 67794 | Verify Troy’s follow-up and parade location |
+| 14 Nov | [Benny and the Vets – Part Two](https://www.holby.tv/s14-e11/) | 64519 | 67795 | Check the veterans’ full cast and patient outcomes |
+| 20 Nov | [Sins of the Mother](https://www.holby.tv/s14-e12/) | 64520 | 67796, 67797 | Confirm Mr Wainwright’s subsequent treatment and original guest cast |
+| 27 Nov | [Looking After Number One](https://www.holby.tv/s14-e13/) | 64521, 64522 | 67798, 67799 | Verify Sheila’s later situation and other patient credits |
+| 4 Dec | [To Have and to Hold](https://www.holby.tv/s14-e14/) | 64523, 64524 | 67800 | Verify Lizzie’s outcome and ambulance locations |
+| 11 Dec | [Free Fall](https://www.holby.tv/s14-e15/) | 64525, 64526 | 67801, 67802 | Identify jump location and verify Terence’s further care |
+| 18 Dec | [Just a Kiss](https://www.holby.tv/s14-e16/) | 64527, 64528 | 67803, 67804 | Confirm wedding location and minor guest billing |
+| 26 Dec | [Peace on Earth](https://www.holby.tv/s14-e17/) | 64529 | 67805, 67806 | Verify remaining seasonal guest cases and lift filming |
+
+The TV Quick award is recorded in the [retrospective awards listing](https://www.imdb.com/title/tt0096555/awards/) (tv_67807). The original ceremony record remains a research lead.
+
+The specialist recap and [transmission listing](https://thetvdb.com/series/casualty/episodes/58453) date Trapped to 9 January, correcting the previous resume date of 2 January.
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.

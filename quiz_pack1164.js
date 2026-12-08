@@ -1077,5 +1077,1252 @@ module.exports = [
             "Recurring cast",
             "Source: https://www.holby.tv/series-14/"
         ]
+    },
+    {
+        "id": "tv_67756",
+        "question": "What is the name of the teenage shooting victim Josh and Penny are called to help in the 1999 episode ‘Trapped’?",
+        "answers": [
+            "Keiran Goddard",
+            "Phil Savage",
+            "Frank Gallagher",
+            "Troy Wainwright"
+        ],
+        "correctAnswer": "Keiran Goddard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest characters",
+            "Episode: Trapped",
+            "Source: https://www.holby.tv/s13-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67757",
+        "question": "Who tells Josh and Penny that the residents do not want the police involved in ‘Trapped’?",
+        "answers": [
+            "Gary Milton",
+            "Simon Powell",
+            "Mr Meyer",
+            "Pat Garratt"
+        ],
+        "correctAnswer": "Simon Powell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest characters",
+            "Episode: Trapped",
+            "Source: https://www.holby.tv/s13-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67758",
+        "question": "Whom does Amy ask to be Milo's godfather in ‘White Lies, White Wedding’?",
+        "answers": [
+            "Sean",
+            "Adam",
+            "Josh",
+            "Sunny"
+        ],
+        "correctAnswer": "Sunny",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: White Lies, White Wedding",
+            "Source: https://www.holby.tv/s13-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67759",
+        "question": "Which anaesthetist returns to work after the car crash at the start of Series 13 in ‘White Lies, White Wedding’?",
+        "answers": [
+            "Penny Hutchens",
+            "Holly Miles",
+            "Julie Day",
+            "George Woodman"
+        ],
+        "correctAnswer": "Julie Day",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Arrivals",
+            "Episode: White Lies, White Wedding",
+            "Source: https://www.holby.tv/s13-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67760",
+        "question": "Which hospital is favoured to keep its emergency department if Holby loses its own in ‘Team Work’?",
+        "answers": [
+            "Broadway General",
+            "Queen's",
+            "St Thomas'",
+            "St James'"
+        ],
+        "correctAnswer": "St Thomas'",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Hospital administration",
+            "Episode: Team Work",
+            "Source: https://www.holby.tv/s13-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67761",
+        "question": "Who wrote the January 1999 episode ‘Team Work’?",
+        "answers": [
+            "Tony McHale",
+            "Graham Mitchell",
+            "Patrick Wilde",
+            "Jeff Povey"
+        ],
+        "correctAnswer": "Patrick Wilde",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Team Work",
+            "Source: https://www.holby.tv/s13-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67762",
+        "question": "Who worries Tina will find out about her involvement with Sean in ‘Human Traffic’?",
+        "answers": [
+            "Eve",
+            "Amy",
+            "George",
+            "Chloe"
+        ],
+        "correctAnswer": "Chloe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: Human Traffic",
+            "Source: https://www.holby.tv/s13-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67763",
+        "question": "Who wrote the January 1999 Casualty episode ‘Human Traffic’?",
+        "answers": [
+            "Graham Mitchell",
+            "Tony McHale",
+            "Patrick Wilde",
+            "Jeff Povey"
+        ],
+        "correctAnswer": "Jeff Povey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Human Traffic",
+            "Source: https://www.holby.tv/s13-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67764",
+        "question": "What happens to Angela Reynolds while George talks to her about the screening project in ‘Mother’s Day’?",
+        "answers": [
+            "She suffers an asthma attack",
+            "She breaks her wrist",
+            "She goes into cardiac arrest",
+            "She has a seizure"
+        ],
+        "correctAnswer": "She goes into cardiac arrest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest cases",
+            "Episode: Mother’s Day",
+            "Source: https://www.holby.tv/s13-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67765",
+        "question": "Whom does Ruth Reynolds leave her baby with while she goes to meet her birth mother in ‘Mother’s Day’?",
+        "answers": [
+            "Her neighbour Penny",
+            "Her friend Chloe",
+            "Her sister Tina",
+            "Her adoptive mother Angela"
+        ],
+        "correctAnswer": "Her adoptive mother Angela",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Family",
+            "Episode: Mother’s Day",
+            "Source: https://www.holby.tv/s13-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67766",
+        "question": "Which police officer asks Tina and Sean to join him and Chloe for a drink in ‘Face Value’?",
+        "answers": [
+            "Pat Garratt",
+            "Adam Osman",
+            "Gary Milton",
+            "Simon Powell"
+        ],
+        "correctAnswer": "Pat Garratt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest characters",
+            "Episode: Face Value",
+            "Source: https://www.holby.tv/s13-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67767",
+        "question": "Who wrote ‘Face Value’, the February 1999 episode featuring a building collapse?",
+        "answers": [
+            "Susan Boyd",
+            "Graham Mitchell",
+            "Christopher Reason",
+            "Jeff Povey"
+        ],
+        "correctAnswer": "Graham Mitchell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Face Value",
+            "Source: https://www.holby.tv/s13-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67768",
+        "question": "With whom does George hope to spend more time if she gets a job with better hours in ‘Crazy Love’?",
+        "answers": [
+            "Tom",
+            "Max",
+            "Elliot",
+            "Mark"
+        ],
+        "correctAnswer": "Tom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: Crazy Love",
+            "Source: https://www.holby.tv/s13-e25/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67769",
+        "question": "Who wrote the February 1999 Casualty episode ‘Crazy Love’?",
+        "answers": [
+            "Chris Murray",
+            "Graham Mitchell",
+            "Christopher Reason",
+            "Susan Boyd"
+        ],
+        "correctAnswer": "Susan Boyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Crazy Love",
+            "Source: https://www.holby.tv/s13-e25/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67770",
+        "question": "What test has gone missing when Eve looks for it in ‘The Hardest Word’?",
+        "answers": [
+            "A pregnancy test",
+            "An eye test",
+            "A blood glucose test",
+            "A hearing test"
+        ],
+        "correctAnswer": "A pregnancy test",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: The Hardest Word",
+            "Source: https://www.holby.tv/s13-e26/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67771",
+        "question": "Who wrote ‘The Hardest Word’, the episode featuring Sean's hearing?",
+        "answers": [
+            "Chris Murray",
+            "Graham Mitchell",
+            "Christopher Reason",
+            "Susan Boyd"
+        ],
+        "correctAnswer": "Christopher Reason",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: The Hardest Word",
+            "Source: https://www.holby.tv/s13-e26/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67772",
+        "question": "For which newspaper does journalist Helen Bright work in ‘Love Over Gold – Part One’?",
+        "answers": [
+            "The Bristol Post",
+            "The Holby Gazette",
+            "The Holby Chronicle",
+            "The Western Mail"
+        ],
+        "correctAnswer": "The Holby Gazette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest characters",
+            "Episode: Love Over Gold – Part One",
+            "Source: https://www.holby.tv/s13-e27/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67773",
+        "question": "What does Sean ask Tina to do in ‘Love Over Gold – Part One’?",
+        "answers": [
+            "Move in with him",
+            "Come to his hearing",
+            "Go on holiday with him",
+            "Apply for a transfer"
+        ],
+        "correctAnswer": "Move in with him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Relationships",
+            "Episode: Love Over Gold – Part One",
+            "Source: https://www.holby.tv/s13-e27/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67774",
+        "question": "Whom does Conor prevent Gil from shooting in ‘Love Over Gold – Part Two’?",
+        "answers": [
+            "Evan Taylor",
+            "Paul Heaton",
+            "Tilly",
+            "Dominic Taylor"
+        ],
+        "correctAnswer": "Paul Heaton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest cases",
+            "Episode: Love Over Gold – Part Two",
+            "Source: https://www.holby.tv/s13-e28/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67775",
+        "question": "Who wrote the second part of ‘Love Over Gold’, broadcast in March 1999?",
+        "answers": [
+            "Christopher Reason",
+            "Chris Murray",
+            "Susan Boyd",
+            "Andrew Rattenbury"
+        ],
+        "correctAnswer": "Andrew Rattenbury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Love Over Gold – Part Two",
+            "Source: https://www.holby.tv/s13-e28/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_13"
+        ]
+    },
+    {
+        "id": "tv_67776",
+        "question": "Who wrote the two-part ‘Calm Before the Storm’, which opens Casualty's fourteenth series?",
+        "answers": [
+            "Ben Cooper",
+            "Simon Mirren",
+            "Andrew Rattenbury",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Simon Mirren",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Calm Before the Storm – Part One",
+            "Source: https://www.holby.tv/s14-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67777",
+        "question": "Who pulls Penny out of the water in the second part of ‘Calm Before the Storm’?",
+        "answers": [
+            "Jack",
+            "Josh",
+            "A river police officer",
+            "Alan"
+        ],
+        "correctAnswer": "A river police officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Rescues",
+            "Episode: Calm Before the Storm – Part Two",
+            "Source: https://www.holby.tv/s14-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67778",
+        "question": "Who stops to give Jack equipment at the car crash in ‘Calm Before the Storm – Part Two’?",
+        "answers": [
+            "Danny",
+            "Alan",
+            "Penny",
+            "Josh"
+        ],
+        "correctAnswer": "Josh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Rescues",
+            "Episode: Calm Before the Storm – Part Two",
+            "Source: https://www.holby.tv/s14-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67779",
+        "question": "Where does Sam say he plans to go to see a friend after leaving hospital in ‘Truth or Dare’?",
+        "answers": [
+            "Scotland",
+            "London",
+            "France",
+            "The coast"
+        ],
+        "correctAnswer": "The coast",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: Truth or Dare",
+            "Source: https://www.holby.tv/s14-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67780",
+        "question": "Who wrote ‘Truth or Dare’, the September 1999 episode in which Adam asks Sam for advice?",
+        "answers": [
+            "Ben Cooper",
+            "Katharine Way",
+            "Simon Mirren",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Truth or Dare",
+            "Source: https://www.holby.tv/s14-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67781",
+        "question": "Where is Duffy camping in ‘Words and Deeds’?",
+        "answers": [
+            "Dartmoor",
+            "The New Forest",
+            "The Peak District",
+            "The Lake District"
+        ],
+        "correctAnswer": "The Lake District",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: Words and Deeds",
+            "Source: https://www.holby.tv/s14-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67782",
+        "question": "Who wrote the October 1999 episode ‘Words and Deeds’?",
+        "answers": [
+            "Ben Cooper",
+            "Tony McHale",
+            "Simon Mirren",
+            "Katharine Way"
+        ],
+        "correctAnswer": "Ben Cooper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Words and Deeds",
+            "Source: https://www.holby.tv/s14-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67783",
+        "question": "How does Sam know Simon Lancester in ‘Crossroads’?",
+        "answers": [
+            "Simon is his cousin",
+            "Simon is his GP",
+            "Simon is his former landlord",
+            "Simon used to teach him"
+        ],
+        "correctAnswer": "Simon used to teach him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest characters",
+            "Episode: Crossroads",
+            "Source: https://www.holby.tv/s14-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67784",
+        "question": "Who wrote ‘Crossroads’, the October 1999 episode in which Tina and Sunny look for Sam?",
+        "answers": [
+            "Ben Cooper",
+            "Len Collin",
+            "Katharine Way",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Crossroads",
+            "Source: https://www.holby.tv/s14-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67785",
+        "question": "How does Max actually get Duffy's car repaired in ‘Lost Souls’?",
+        "answers": [
+            "He asks Sunny to tow it away",
+            "He fixes it himself",
+            "He gets Josh to repair it",
+            "He calls a mechanic"
+        ],
+        "correctAnswer": "He calls a mechanic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: Lost Souls",
+            "Source: https://www.holby.tv/s14-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67786",
+        "question": "Who wrote the October 1999 episode ‘Lost Souls’?",
+        "answers": [
+            "Katharine Way",
+            "Ben Cooper",
+            "Andrew Rattenbury",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Andrew Rattenbury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Lost Souls",
+            "Source: https://www.holby.tv/s14-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67787",
+        "question": "What does Eve catch Chloe taking from the drugs cupboard in ‘Everybody Hurts’?",
+        "answers": [
+            "Aspirin",
+            "Antihistamines",
+            "Ibuprofen",
+            "Paracetamol"
+        ],
+        "correctAnswer": "Paracetamol",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: Everybody Hurts",
+            "Source: https://www.holby.tv/s14-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67788",
+        "question": "Who wrote ‘Everybody Hurts’, the episode that concludes Sunny's disciplinary storyline?",
+        "answers": [
+            "Len Collin",
+            "Katharine Way",
+            "Andrew Rattenbury",
+            "Chris Murray"
+        ],
+        "correctAnswer": "Katharine Way",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Everybody Hurts",
+            "Source: https://www.holby.tv/s14-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67789",
+        "question": "What injury does Phil Savage bring to Holby in ‘Seeing the Light’?",
+        "answers": [
+            "A head wound",
+            "An eye injury",
+            "A broken wrist",
+            "A sprained ankle"
+        ],
+        "correctAnswer": "An eye injury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest cases",
+            "Episode: Seeing the Light",
+            "Source: https://www.holby.tv/s14-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67790",
+        "question": "Who wrote ‘Seeing the Light’, the October 1999 episode featuring Adam's first day as staff nurse?",
+        "answers": [
+            "Andrew Rattenbury",
+            "Len Collin",
+            "Jeff Povey",
+            "Katharine Way"
+        ],
+        "correctAnswer": "Katharine Way",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Seeing the Light",
+            "Source: https://www.holby.tv/s14-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67791",
+        "question": "Which new paramedic works with Mel in ‘Off the Wall’?",
+        "answers": [
+            "Jack Hathaway",
+            "Barney Wolfe",
+            "Finlay Newton",
+            "Patrick Spiller"
+        ],
+        "correctAnswer": "Finlay Newton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Arrivals",
+            "Episode: Off the Wall",
+            "Source: https://www.holby.tv/s14-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67792",
+        "question": "Which paramedic is enthusiastic about being filmed at work in ‘Off the Wall’?",
+        "answers": [
+            "Penny",
+            "Finlay",
+            "Mel",
+            "Josh"
+        ],
+        "correctAnswer": "Josh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: Off the Wall",
+            "Source: https://www.holby.tv/s14-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67793",
+        "question": "What does Troy fall off before he comes to Holby in ‘Benny and the Vets – Part One’?",
+        "answers": [
+            "A bicycle",
+            "A climbing frame",
+            "A skateboard",
+            "A garden wall"
+        ],
+        "correctAnswer": "A skateboard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Accidents",
+            "Episode: Benny and the Vets – Part One",
+            "Source: https://www.holby.tv/s14-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67794",
+        "question": "Who wrote both parts of ‘Benny and the Vets’, broadcast in November 1999?",
+        "answers": [
+            "Nick Saltrese",
+            "Len Collin",
+            "Jeff Povey",
+            "Chris Murray"
+        ],
+        "correctAnswer": "Chris Murray",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Benny and the Vets – Part One",
+            "Source: https://www.holby.tv/s14-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67795",
+        "question": "Which doctor is Duffy kissing in his office at the start of ‘Benny and the Vets – Part Two’?",
+        "answers": [
+            "Adam",
+            "Max",
+            "Jack",
+            "Sean"
+        ],
+        "correctAnswer": "Max",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Relationships",
+            "Episode: Benny and the Vets – Part Two",
+            "Source: https://www.holby.tv/s14-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67796",
+        "question": "Which nurse begins working with the team in ‘Sins of the Mother’?",
+        "answers": [
+            "Barney Wolfe",
+            "Patrick Spiller",
+            "Finlay Newton",
+            "Sean Maddox"
+        ],
+        "correctAnswer": "Barney Wolfe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Arrivals",
+            "Episode: Sins of the Mother",
+            "Source: https://www.holby.tv/s14-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67797",
+        "question": "What insect is responsible for Mr Wainwright's abscess in ‘Sins of the Mother’?",
+        "answers": [
+            "A botfly",
+            "A wasp",
+            "A horsefly",
+            "A mosquito"
+        ],
+        "correctAnswer": "A botfly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Patient cases",
+            "Episode: Sins of the Mother",
+            "Source: https://www.holby.tv/s14-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67798",
+        "question": "What injury does Holly diagnose in Sheila James in ‘Looking After Number One’?",
+        "answers": [
+            "A dislocated shoulder",
+            "A broken wrist",
+            "A fractured jaw",
+            "A broken ankle"
+        ],
+        "correctAnswer": "A broken wrist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Patient cases",
+            "Episode: Looking After Number One",
+            "Source: https://www.holby.tv/s14-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67799",
+        "question": "Who wrote the November 1999 episode ‘Looking After Number One’?",
+        "answers": [
+            "Jeff Povey",
+            "Andrew Rattenbury",
+            "Chris Murray",
+            "Nick Saltrese"
+        ],
+        "correctAnswer": "Nick Saltrese",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Looking After Number One",
+            "Source: https://www.holby.tv/s14-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67800",
+        "question": "Why is Walter and Lizzie Burnley's home so cold in ‘To Have and to Hold’?",
+        "answers": [
+            "Their front door will not close",
+            "The heating has stopped working",
+            "Their roof has been damaged",
+            "The windows have been broken"
+        ],
+        "correctAnswer": "The heating has stopped working",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest cases",
+            "Episode: To Have and to Hold",
+            "Source: https://www.holby.tv/s14-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67801",
+        "question": "Who rushes to help Terence Warburn after he falls off his bicycle in ‘Free Fall’?",
+        "answers": [
+            "Charlie",
+            "Sean",
+            "Patrick",
+            "Max"
+        ],
+        "correctAnswer": "Sean",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Rescues",
+            "Episode: Free Fall",
+            "Source: https://www.holby.tv/s14-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67802",
+        "question": "Who wrote ‘Free Fall’, the December 1999 episode featuring Patrick Spiller's first shift?",
+        "answers": [
+            "Tony McHale",
+            "Graham Mitchell",
+            "Andrew Rattenbury",
+            "Nick Saltrese"
+        ],
+        "correctAnswer": "Andrew Rattenbury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Free Fall",
+            "Source: https://www.holby.tv/s14-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67803",
+        "question": "What does Spencer knock over when he falls in the department in ‘Just a Kiss’?",
+        "answers": [
+            "The Christmas tree",
+            "A reception desk",
+            "A television",
+            "A drinks trolley"
+        ],
+        "correctAnswer": "The Christmas tree",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Guest cases",
+            "Episode: Just a Kiss",
+            "Source: https://www.holby.tv/s14-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67804",
+        "question": "Who wrote the December 1999 episode ‘Just a Kiss’?",
+        "answers": [
+            "Graham Mitchell",
+            "Nick Saltrese",
+            "Andrew Rattenbury",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Graham Mitchell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Just a Kiss",
+            "Source: https://www.holby.tv/s14-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67805",
+        "question": "Which doctor spends her Christmas Day birthday working a shift in ‘Peace on Earth’?",
+        "answers": [
+            "Duffy",
+            "Eve",
+            "Chloe",
+            "Holly"
+        ],
+        "correctAnswer": "Holly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Staff storylines",
+            "Episode: Peace on Earth",
+            "Source: https://www.holby.tv/s14-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67806",
+        "question": "Who wrote ‘Peace on Earth’, Casualty's Boxing Day 1999 episode?",
+        "answers": [
+            "Simon Mirren",
+            "Tony McHale",
+            "Andrew Rattenbury",
+            "Graham Mitchell"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Production",
+            "Episode: Peace on Earth",
+            "Source: https://www.holby.tv/s14-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_14"
+        ]
+    },
+    {
+        "id": "tv_67807",
+        "question": "Which award ceremony named Casualty Best Loved Drama in 1999?",
+        "answers": [
+            "The TV Quick Awards",
+            "The British Soap Awards",
+            "The National Television Awards",
+            "The BAFTA Television Awards"
+        ],
+        "correctAnswer": "The TV Quick Awards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1999",
+            "Casualty (1999)",
+            "Awards",
+            "Source: https://www.imdb.com/title/tt0096555/awards/",
+            "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Casualty"
+        ]
     }
 ];
