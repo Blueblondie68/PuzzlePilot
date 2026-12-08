@@ -13,7 +13,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2001 | 3002 | 113 questions · all broadcasts indexed |
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
-| 2004 | 3005 | 201 questions · through 31 August |
+| 2004 | 3005 | 267 questions · through 16 November |
 | 2005 | 3006 | Reserved |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
@@ -275,6 +275,17 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 10 Aug | [S06E44 Hard Lesson to Learn](https://www.tvmaze.com/episodes/232151/holby-city-6x44-hard-lesson-to-learn) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69568, tv_69569, tv_69570, tv_69571, tv_69572, tv_69573 | career, family, guest cast, patient cases, patient outcomes, production | Verify the medical school filming location, Gabby’s recovery and the outcome of Angela’s pregnancy. |
 | 17 Aug | [S06E45 One More Chance](https://www.tvmaze.com/episodes/232152/holby-city-6x45-one-more-chance) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69574, tv_69575, tv_69576, tv_69577, tv_69578, tv_69579 | family, guest cast, investigation, patient cases, patient outcomes | Verify Barbara’s postoperative recovery and the climbing scene location, if shown. |
 | 31 Aug | [S06E46 Truth Will Out](https://www.tvmaze.com/episodes/232153/holby-city-6x46-truth-will-out) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69580, tv_69581, tv_69582, tv_69583, tv_69584, tv_69585 | births, career, events, guest cast, patient cases, production | Verify the charity race venue, its winner and Abby’s clinical outcome. |
+| 07 Sep | [S06E47 Smoke and Mirrors](https://www.tvmaze.com/episodes/232154/holby-city-6x47-smoke-and-mirrors) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69586, tv_69587, tv_69588, tv_69589, tv_69590, tv_69591 | career, guest cast, patient cases, patient outcomes, relationships | Verify the infant’s return and the bypassed care concerns against the broadcast. |
+| 14 Sep | [S06E48 Thicker than Water](https://www.tvmaze.com/episodes/232155/holby-city-6x48-thicker-than-water) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69592, tv_69593, tv_69594, tv_69595, tv_69596, tv_69597 | events, family, guest cast, patient cases, production, setting | Verify the heart patient’s final outcome and whether the child receives a transplant. |
+| 21 Sep | [S06E49 Time Waits for No Man](https://www.tvmaze.com/episodes/232156/holby-city-6x49-time-waits-for-no-man) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69598, tv_69599, tv_69600, tv_69601, tv_69602, tv_69603 | family, guest cast, incidents, patient cases, production, relationships | Verify the crash filming site and the injured parents’ and baby’s outcomes. |
+| 28 Sep | [S06E50 A Knight's Tale](https://www.tvmaze.com/episodes/232157/holby-city-6x50-a-knights-tale) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69604, tv_69605, tv_69606, tv_69607, tv_69608, tv_69609 | career, guest cast, incidents, patient outcomes, relationships | Verify the jousting filming location and Lena’s maternity outcome. |
+| 05 Oct | [S06E51 Wants and Needs](https://www.tvmaze.com/episodes/232158/holby-city-6x51-wants-and-needs) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69610, tv_69611, tv_69612, tv_69613, tv_69614, tv_69615 | family, guest cast, patient cases | Verify the christening filming venue and the outcomes for Sasha and Rory. |
+| 12 Oct | [S06E52 Great Expectations](https://www.tvmaze.com/episodes/232159/holby-city-6x52-great-expectations) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69616, tv_69617, tv_69618, tv_69619, tv_69620, tv_69621 | career, family, guest cast, patient cases | Verify Lucy’s postoperative outcome and Grace’s treatment. |
+| 19 Oct | [S07E01 Happy Families](https://www.tvmaze.com/episodes/232160/holby-city-7x01-happy-families) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69622, tv_69623, tv_69624, tv_69625, tv_69626, tv_69627 | family, guest cast, patient cases, patient outcomes, production | Verify the family court filming location and the cause of Annie’s death. The episode guide and series index differ on the director, so that credit is held. |
+| 26 Oct | [S07E02 Best Intentions](https://www.tvmaze.com/episodes/232161/holby-city-7x02-best-intentions) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69628, tv_69629, tv_69630, tv_69631, tv_69632, tv_69633 | births, career, guest cast, patient cases, patient outcomes | Verify the road crash filming site and the outcome for Amina’s premature baby. |
+| 02 Nov | [S07E03 Win Some, Lose Some](https://www.tvmaze.com/episodes/232162/holby-city-7x03-win-some-lose-some) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69634, tv_69635, tv_69636, tv_69637, tv_69638, tv_69639 | career, guest cast, patient cases, patient outcomes, production, setting | Paris and the Eiffel Tower are identified in the scene description. Confirm exterior production locations from a contemporary production source. |
+| 09 Nov | [S07E04 Braver Soul than I](https://www.tvmaze.com/episodes/232163/holby-city-7x04-braver-soul-than-i) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69640, tv_69641, tv_69642, tv_69643, tv_69644, tv_69645 | guest cast, patient cases, patient outcomes, production, relationships | Verify the Paris hospital filming site and Varsha’s delivery outcome. |
+| 16 Nov | [S07E05 One is the Loneliest Number](https://www.tvmaze.com/episodes/232164/holby-city-7x05-one-is-the-loneliest-number) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69646, tv_69647, tv_69648, tv_69649, tv_69650, tv_69651 | family, guest cast, incidents, patient cases, patient outcomes | Verify the diagnosis behind Jack’s fever and which picket-line patient dies during surgery. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2004) · tv_69446.
 
@@ -284,4 +295,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2004, Pack 3005. Continue with Series 6 Episode 47, Smoke and Mirrors, first broadcast 7 September 2004. Next candidate ID is tv_69586.
+2004, Pack 3005. Continue with Series 7 Episode 6, A Sense of Guilt, first broadcast 23 November 2004. Next candidate ID is tv_69652.

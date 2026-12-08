@@ -4821,5 +4821,1589 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232153/holby-city-6x46-truth-will-out"
         ]
+    },
+    {
+        "id": "tv_69586",
+        "question": "In Holby City’s ‘Smoke and Mirrors’, who gets Jess to admit that she has a crush on Zubin?",
+        "answers": [
+            "Mickie Hendrie",
+            "Diane Lloyd",
+            "Donna Jackson",
+            "Lisa Fox"
+        ],
+        "correctAnswer": "Donna Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Smoke and Mirrors",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232154/holby-city-6x47-smoke-and-mirrors"
+        ]
+    },
+    {
+        "id": "tv_69587",
+        "question": "In Holby City’s ‘Smoke and Mirrors’, what previously undisclosed implants complicate the treatment of magician’s assistant Kym Piper?",
+        "answers": [
+            "Cochlear implants",
+            "Hip implants",
+            "Breast implants",
+            "Dental implants"
+        ],
+        "correctAnswer": "Breast implants",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Smoke and Mirrors",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232154/holby-city-6x47-smoke-and-mirrors"
+        ]
+    },
+    {
+        "id": "tv_69588",
+        "question": "In Holby City’s ‘Smoke and Mirrors’, which patient dies after being admitted with severe burns while pregnant?",
+        "answers": [
+            "Chelsea Harris",
+            "Rachel Warren",
+            "Emma Winchester",
+            "Kym Piper"
+        ],
+        "correctAnswer": "Rachel Warren",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Smoke and Mirrors",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232154/holby-city-6x47-smoke-and-mirrors"
+        ]
+    },
+    {
+        "id": "tv_69589",
+        "question": "In Holby City’s ‘Smoke and Mirrors’, which nurse reconsiders applying for medical training after a baby is taken from Maternity?",
+        "answers": [
+            "Lisa Fox",
+            "Mickie Hendrie",
+            "Donna Jackson",
+            "Rosie Sattar"
+        ],
+        "correctAnswer": "Mickie Hendrie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Smoke and Mirrors",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232154/holby-city-6x47-smoke-and-mirrors"
+        ]
+    },
+    {
+        "id": "tv_69590",
+        "question": "In Holby City’s ‘Smoke and Mirrors’, what does Owen ask Diane and baby Jack to do?",
+        "answers": [
+            "Go on holiday without him",
+            "Move in with him",
+            "Move closer to Jack’s father",
+            "Visit his family overseas"
+        ],
+        "correctAnswer": "Move in with him",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Smoke and Mirrors",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232154/holby-city-6x47-smoke-and-mirrors"
+        ]
+    },
+    {
+        "id": "tv_69591",
+        "question": "In Holby City’s ‘Smoke and Mirrors’, who plays Tyler Lindford?",
+        "answers": [
+            "Ian Dunn",
+            "Kayvan Novak",
+            "Heshima Thompson",
+            "Moray Hunter"
+        ],
+        "correctAnswer": "Heshima Thompson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Smoke and Mirrors",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232154/holby-city-6x47-smoke-and-mirrors"
+        ]
+    },
+    {
+        "id": "tv_69592",
+        "question": "In Holby City’s ‘Thicker than Water’, which birthday does Donna organise a surprise party for Ric to celebrate?",
+        "answers": [
+            "His 40th",
+            "His 50th",
+            "His 45th",
+            "His 55th"
+        ],
+        "correctAnswer": "His 50th",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Events",
+            "Episode: Thicker than Water",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232155/holby-city-6x48-thicker-than-water"
+        ]
+    },
+    {
+        "id": "tv_69593",
+        "question": "In Holby City’s ‘Thicker than Water’, where does Donna hold Ric’s surprise birthday party without asking the host?",
+        "answers": [
+            "The maternity staff room",
+            "The hospital canteen",
+            "Lisa’s flat",
+            "Zubin’s office"
+        ],
+        "correctAnswer": "Lisa’s flat",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Setting",
+            "Episode: Thicker than Water",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232155/holby-city-6x48-thicker-than-water"
+        ]
+    },
+    {
+        "id": "tv_69594",
+        "question": "In Holby City’s ‘Thicker than Water’, which immune disorder affects the child of Collette Chambers’s sister and brother-in-law?",
+        "answers": [
+            "Chronic granulomatous disease",
+            "Selective IgA deficiency",
+            "Severe combined immunodeficiency",
+            "Common variable immunodeficiency"
+        ],
+        "correctAnswer": "Severe combined immunodeficiency",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Thicker than Water",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232155/holby-city-6x48-thicker-than-water"
+        ]
+    },
+    {
+        "id": "tv_69595",
+        "question": "In Holby City’s ‘Thicker than Water’, how is the father of Collette’s unborn baby related to her by marriage?",
+        "answers": [
+            "He is her father-in-law",
+            "He is her stepbrother",
+            "He is her son-in-law",
+            "He is her brother-in-law"
+        ],
+        "correctAnswer": "He is her brother-in-law",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Thicker than Water",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232155/holby-city-6x48-thicker-than-water"
+        ]
+    },
+    {
+        "id": "tv_69596",
+        "question": "In Holby City’s ‘Thicker than Water’, who plays Collette Chambers?",
+        "answers": [
+            "Sarah Buckland",
+            "Stephanie O’Rourke",
+            "Nicola Grier",
+            "Tania Grier"
+        ],
+        "correctAnswer": "Tania Grier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Thicker than Water",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232155/holby-city-6x48-thicker-than-water"
+        ]
+    },
+    {
+        "id": "tv_69597",
+        "question": "In Holby City’s ‘Thicker than Water’, who wrote the episode with Ric’s surprise 50th birthday party?",
+        "answers": [
+            "Colin Bytheway",
+            "Carol-Ann Docherty",
+            "Aileen Goss",
+            "Suzie Smith"
+        ],
+        "correctAnswer": "Suzie Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Thicker than Water",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232155/holby-city-6x48-thicker-than-water"
+        ]
+    },
+    {
+        "id": "tv_69598",
+        "question": "In Holby City’s ‘Time Waits for No Man’, what causes the influx of seriously injured patients?",
+        "answers": [
+            "A chemical spill",
+            "A train derailment",
+            "A road crash",
+            "A balcony collapse"
+        ],
+        "correctAnswer": "A road crash",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Incidents",
+            "Episode: Time Waits for No Man",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232156/holby-city-6x49-time-waits-for-no-man"
+        ]
+    },
+    {
+        "id": "tv_69599",
+        "question": "In Holby City’s ‘Time Waits for No Man’, what happens during an operation for which Reza is administering the anaesthetic?",
+        "answers": [
+            "The operating lights fail",
+            "The infusion pump stops working",
+            "The patient develops a nosebleed",
+            "The patient starts to regain consciousness"
+        ],
+        "correctAnswer": "The patient starts to regain consciousness",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Time Waits for No Man",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232156/holby-city-6x49-time-waits-for-no-man"
+        ]
+    },
+    {
+        "id": "tv_69600",
+        "question": "In Holby City’s ‘Time Waits for No Man’, whom does Tricia tell she loves in a hospital corridor?",
+        "answers": [
+            "Carlos Fashola",
+            "Owen Davis",
+            "Ric Griffin",
+            "Zubin Khan"
+        ],
+        "correctAnswer": "Carlos Fashola",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Time Waits for No Man",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232156/holby-city-6x49-time-waits-for-no-man"
+        ]
+    },
+    {
+        "id": "tv_69601",
+        "question": "In Holby City’s ‘Time Waits for No Man’, why does one injured crash victim delay his own treatment?",
+        "answers": [
+            "He wants to be with his wife when she gives birth",
+            "He wants to give evidence to the police first",
+            "He wants to collect his belongings from home",
+            "He wants to find the other driver"
+        ],
+        "correctAnswer": "He wants to be with his wife when she gives birth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Time Waits for No Man",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232156/holby-city-6x49-time-waits-for-no-man"
+        ]
+    },
+    {
+        "id": "tv_69602",
+        "question": "In Holby City’s ‘Time Waits for No Man’, who plays Adam Hilditch?",
+        "answers": [
+            "Milo Twomey",
+            "Philip Bird",
+            "Gerry O’Brien",
+            "Joe Rice"
+        ],
+        "correctAnswer": "Milo Twomey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Time Waits for No Man",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232156/holby-city-6x49-time-waits-for-no-man"
+        ]
+    },
+    {
+        "id": "tv_69603",
+        "question": "In Holby City’s ‘Time Waits for No Man’, who both produced and directed the episode?",
+        "answers": [
+            "Rob Evans",
+            "Simon Massey",
+            "Fraser MacDonald",
+            "Michael Offer"
+        ],
+        "correctAnswer": "Michael Offer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Time Waits for No Man",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232156/holby-city-6x49-time-waits-for-no-man"
+        ]
+    },
+    {
+        "id": "tv_69604",
+        "question": "In Holby City’s ‘A Knight's Tale’, whom does Jess break up with before kissing Zubin?",
+        "answers": [
+            "Robert Pullman",
+            "Reza Abbassi",
+            "Carlos Fashola",
+            "Sean Thompson"
+        ],
+        "correctAnswer": "Reza Abbassi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: A Knight's Tale",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232157/holby-city-6x50-a-knights-tale"
+        ]
+    },
+    {
+        "id": "tv_69605",
+        "question": "In Holby City’s ‘A Knight's Tale’, what jewellery does Carlos give Tricia on a motor yacht?",
+        "answers": [
+            "A gold bracelet",
+            "A sapphire ring",
+            "A pearl necklace",
+            "Diamond earrings"
+        ],
+        "correctAnswer": "Diamond earrings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: A Knight's Tale",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232157/holby-city-6x50-a-knights-tale"
+        ]
+    },
+    {
+        "id": "tv_69606",
+        "question": "In Holby City’s ‘A Knight's Tale’, what activity injures Colin Walsh and Roger Russell at an office team-building event?",
+        "answers": [
+            "Go-kart racing",
+            "Archery",
+            "Rock climbing",
+            "Medieval jousting"
+        ],
+        "correctAnswer": "Medieval jousting",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Incidents",
+            "Episode: A Knight's Tale",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232157/holby-city-6x50-a-knights-tale"
+        ]
+    },
+    {
+        "id": "tv_69607",
+        "question": "In Holby City’s ‘A Knight's Tale’, what training does Connie assign Will after a patient complains about him?",
+        "answers": [
+            "A radiology rotation",
+            "A midwifery placement",
+            "Cadaver practice",
+            "A trauma first-aid course"
+        ],
+        "correctAnswer": "Cadaver practice",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: A Knight's Tale",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232157/holby-city-6x50-a-knights-tale"
+        ]
+    },
+    {
+        "id": "tv_69608",
+        "question": "In Holby City’s ‘A Knight's Tale’, what condition is Ric unable to save Sara Jones from despite operating?",
+        "answers": [
+            "A perforated ulcer",
+            "A blood clot in her leg",
+            "A ruptured aneurysm",
+            "A severe abscess"
+        ],
+        "correctAnswer": "A severe abscess",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: A Knight's Tale",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232157/holby-city-6x50-a-knights-tale"
+        ]
+    },
+    {
+        "id": "tv_69609",
+        "question": "In Holby City’s ‘A Knight's Tale’, who plays Sara Jones?",
+        "answers": [
+            "Hannah Yelland",
+            "Lisa Shingler",
+            "Daisy Beaumont",
+            "Louisa Clein"
+        ],
+        "correctAnswer": "Louisa Clein",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: A Knight's Tale",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232157/holby-city-6x50-a-knights-tale"
+        ]
+    },
+    {
+        "id": "tv_69610",
+        "question": "In Holby City’s ‘Wants and Needs’, at whose christening does Chrissie tell Owen he was Amanda’s father?",
+        "answers": [
+            "Ben Curtis’s",
+            "Baby Jack’s",
+            "Abby Hall’s",
+            "Karl Wilkie’s"
+        ],
+        "correctAnswer": "Baby Jack’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Wants and Needs",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232158/holby-city-6x51-wants-and-needs"
+        ]
+    },
+    {
+        "id": "tv_69611",
+        "question": "In Holby City’s ‘Wants and Needs’, whose birthday celebration is Will called away from?",
+        "answers": [
+            "His son Ben’s",
+            "His wife Susan’s",
+            "His colleague Connie’s",
+            "His patient Rory’s"
+        ],
+        "correctAnswer": "His son Ben’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Wants and Needs",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232158/holby-city-6x51-wants-and-needs"
+        ]
+    },
+    {
+        "id": "tv_69612",
+        "question": "In Holby City’s ‘Wants and Needs’, what is HIV-positive patient Rory Jackson’s occupation?",
+        "answers": [
+            "Catholic priest",
+            "Schoolteacher",
+            "Solicitor",
+            "Police detective"
+        ],
+        "correctAnswer": "Catholic priest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Wants and Needs",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232158/holby-city-6x51-wants-and-needs"
+        ]
+    },
+    {
+        "id": "tv_69613",
+        "question": "In Holby City’s ‘Wants and Needs’, what does Sasha Grace learn about her unborn baby?",
+        "answers": [
+            "The baby has a blocked bowel",
+            "The baby has a fatal heart condition",
+            "The baby is breech",
+            "The baby is smaller than expected but healthy"
+        ],
+        "correctAnswer": "The baby has a fatal heart condition",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Wants and Needs",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232158/holby-city-6x51-wants-and-needs"
+        ]
+    },
+    {
+        "id": "tv_69614",
+        "question": "In Holby City’s ‘Wants and Needs’, who plays Rory Jackson?",
+        "answers": [
+            "Jamie Glover",
+            "Barry McGee",
+            "Chris Tummings",
+            "Tim Frances"
+        ],
+        "correctAnswer": "Jamie Glover",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Wants and Needs",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232158/holby-city-6x51-wants-and-needs"
+        ]
+    },
+    {
+        "id": "tv_69615",
+        "question": "In Holby City’s ‘Wants and Needs’, who plays expectant mother Sasha Grace?",
+        "answers": [
+            "Carol Moses",
+            "Alisa Bosschaert",
+            "Hazel Ellerby",
+            "Nia Roberts"
+        ],
+        "correctAnswer": "Alisa Bosschaert",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Wants and Needs",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232158/holby-city-6x51-wants-and-needs"
+        ]
+    },
+    {
+        "id": "tv_69616",
+        "question": "In Holby City’s ‘Great Expectations’, which specialty does Will decide to stay in after treating Lucy Langham?",
+        "answers": [
+            "Cardiothoracic surgery",
+            "Neurosurgery",
+            "Plastic surgery",
+            "Paediatric surgery"
+        ],
+        "correctAnswer": "Cardiothoracic surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232159/holby-city-6x52-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69617",
+        "question": "In Holby City’s ‘Great Expectations’, what distinguishes Lucy Langham’s latest tumour from the ones previously removed?",
+        "answers": [
+            "It disappears without surgery",
+            "It is malignant",
+            "It was caused by a fall",
+            "It does not need investigation"
+        ],
+        "correctAnswer": "It is malignant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232159/holby-city-6x52-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69618",
+        "question": "In Holby City’s ‘Great Expectations’, which relative does Mickie work alongside while caring for Grace Heron?",
+        "answers": [
+            "Her aunt",
+            "Her father",
+            "Her mother",
+            "Her sister"
+        ],
+        "correctAnswer": "Her mother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232159/holby-city-6x52-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69619",
+        "question": "In Holby City’s ‘Great Expectations’, who plays Mickie’s mother Siobhan Hendrie?",
+        "answers": [
+            "Polly Kemp",
+            "Sandy Walsh",
+            "Hazel Ellerby",
+            "Catherine Walsh"
+        ],
+        "correctAnswer": "Hazel Ellerby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232159/holby-city-6x52-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69620",
+        "question": "In Holby City’s ‘Great Expectations’, who plays Lucy Langham?",
+        "answers": [
+            "Alisa Bosschaert",
+            "Katherine Holme",
+            "Catherine Walsh",
+            "Chandra Ruegg"
+        ],
+        "correctAnswer": "Chandra Ruegg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232159/holby-city-6x52-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69621",
+        "question": "In Holby City’s ‘Great Expectations’, what does Carlos discover after dinner with Tricia?",
+        "answers": [
+            "A new heart murmur",
+            "A suspicious mole on her arm",
+            "A lump in her breast",
+            "A lump on her neck"
+        ],
+        "correctAnswer": "A lump in her breast",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232159/holby-city-6x52-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69622",
+        "question": "In Holby City’s ‘Happy Families’, who wins custody of baby Jack after Diane goes to court?",
+        "answers": [
+            "Simon Parker",
+            "Rosie Sattar",
+            "Owen Davis",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Simon Parker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Happy Families",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232160/holby-city-7x01-happy-families"
+        ]
+    },
+    {
+        "id": "tv_69623",
+        "question": "In Holby City’s ‘Happy Families’, which of Mickie’s patients dies suddenly after giving birth?",
+        "answers": [
+            "Annie Harris",
+            "Tricia Williams",
+            "Lorraine Butcher",
+            "Dawn Brady"
+        ],
+        "correctAnswer": "Annie Harris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Happy Families",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232160/holby-city-7x01-happy-families"
+        ]
+    },
+    {
+        "id": "tv_69624",
+        "question": "In Holby City’s ‘Happy Families’, what does Will identify as the cause of Dawn Brady’s collapse?",
+        "answers": [
+            "A brain tumour",
+            "Kidney disease",
+            "Lung disease",
+            "A ruptured appendix"
+        ],
+        "correctAnswer": "Lung disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Happy Families",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232160/holby-city-7x01-happy-families"
+        ]
+    },
+    {
+        "id": "tv_69625",
+        "question": "In Holby City’s ‘Happy Families’, who plays Dawn Brady?",
+        "answers": [
+            "Irene Marot",
+            "Lisa George",
+            "Katherine Holme",
+            "Helen Schlesinger"
+        ],
+        "correctAnswer": "Lisa George",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Happy Families",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232160/holby-city-7x01-happy-families"
+        ]
+    },
+    {
+        "id": "tv_69626",
+        "question": "In Holby City’s ‘Happy Families’, who plays Annie Harris?",
+        "answers": [
+            "Lisa George",
+            "Maggie Wells",
+            "Ony Uhiara",
+            "Katherine Holme"
+        ],
+        "correctAnswer": "Katherine Holme",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Happy Families",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232160/holby-city-7x01-happy-families"
+        ]
+    },
+    {
+        "id": "tv_69627",
+        "question": "In Holby City’s ‘Happy Families’, who wrote the Series 7 opener in which the court decides baby Jack’s custody?",
+        "answers": [
+            "Joe Ainsworth",
+            "Peter Lloyd",
+            "Andrew Holden",
+            "Adrian Pagan"
+        ],
+        "correctAnswer": "Joe Ainsworth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Happy Families",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232160/holby-city-7x01-happy-families"
+        ]
+    },
+    {
+        "id": "tv_69628",
+        "question": "In Holby City’s ‘Best Intentions’, what does Diane tell Tricia after she asks about her cancer test?",
+        "answers": [
+            "The test came back clear",
+            "Her sample has been lost",
+            "No further tests are needed",
+            "The lump is malignant"
+        ],
+        "correctAnswer": "The lump is malignant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Best Intentions",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232161/holby-city-7x02-best-intentions"
+        ]
+    },
+    {
+        "id": "tv_69629",
+        "question": "In Holby City’s ‘Best Intentions’, which operation does Carlos persuade Tricia to have?",
+        "answers": [
+            "A coronary bypass",
+            "A hysterectomy",
+            "A lumpectomy",
+            "A kidney transplant"
+        ],
+        "correctAnswer": "A lumpectomy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Best Intentions",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232161/holby-city-7x02-best-intentions"
+        ]
+    },
+    {
+        "id": "tv_69630",
+        "question": "In Holby City’s ‘Best Intentions’, in which city is Zubin going for a job interview?",
+        "answers": [
+            "Brussels",
+            "Paris",
+            "Berlin",
+            "Rome"
+        ],
+        "correctAnswer": "Paris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Best Intentions",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232161/holby-city-7x02-best-intentions"
+        ]
+    },
+    {
+        "id": "tv_69631",
+        "question": "In Holby City’s ‘Best Intentions’, which crash victim’s baby must be delivered early to save her life?",
+        "answers": [
+            "Roz McBride’s",
+            "Annie Harris’s",
+            "Amina Dukuze’s",
+            "Dawn Brady’s"
+        ],
+        "correctAnswer": "Amina Dukuze’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Births",
+            "Episode: Best Intentions",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232161/holby-city-7x02-best-intentions"
+        ]
+    },
+    {
+        "id": "tv_69632",
+        "question": "In Holby City’s ‘Best Intentions’, what has Andy McBride suffered in addition to a hand injury?",
+        "answers": [
+            "A stroke",
+            "A mild heart attack",
+            "A perforated bowel",
+            "A fractured hip"
+        ],
+        "correctAnswer": "A mild heart attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Best Intentions",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232161/holby-city-7x02-best-intentions"
+        ]
+    },
+    {
+        "id": "tv_69633",
+        "question": "In Holby City’s ‘Best Intentions’, who plays Amina Dukuze?",
+        "answers": [
+            "Katherine Holme",
+            "Ony Uhiara",
+            "Lisa George",
+            "Maggie Wells"
+        ],
+        "correctAnswer": "Ony Uhiara",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Best Intentions",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232161/holby-city-7x02-best-intentions"
+        ]
+    },
+    {
+        "id": "tv_69634",
+        "question": "In Holby City’s ‘Win Some, Lose Some’, beside which Paris landmark do Jess and Zubin embrace?",
+        "answers": [
+            "Notre-Dame Cathedral",
+            "The Louvre Pyramid",
+            "The Eiffel Tower",
+            "The Arc de Triomphe"
+        ],
+        "correctAnswer": "The Eiffel Tower",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Setting",
+            "Episode: Win Some, Lose Some",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232162/holby-city-7x03-win-some-lose-some"
+        ]
+    },
+    {
+        "id": "tv_69635",
+        "question": "In Holby City’s ‘Win Some, Lose Some’, which patient chooses to have a high-risk cancer operation in Paris after Ric advises against it?",
+        "answers": [
+            "Stuart Hannan",
+            "Ian Franklin",
+            "Tony Jeffries",
+            "Harry Jovanovic"
+        ],
+        "correctAnswer": "Ian Franklin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Win Some, Lose Some",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232162/holby-city-7x03-win-some-lose-some"
+        ]
+    },
+    {
+        "id": "tv_69636",
+        "question": "In Holby City’s ‘Win Some, Lose Some’, which nurse accompanies Ric to Paris for Ian Franklin’s operation?",
+        "answers": [
+            "Donna Jackson",
+            "Mickie Hendrie",
+            "Jess Griffin",
+            "Lisa Fox"
+        ],
+        "correctAnswer": "Donna Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Win Some, Lose Some",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232162/holby-city-7x03-win-some-lose-some"
+        ]
+    },
+    {
+        "id": "tv_69637",
+        "question": "In Holby City’s ‘Win Some, Lose Some’, how many of Will’s three surgical patients die while he is trying to get home on time for Ben?",
+        "answers": [
+            "One",
+            "Two",
+            "Three",
+            "None"
+        ],
+        "correctAnswer": "Two",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Win Some, Lose Some",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232162/holby-city-7x03-win-some-lose-some"
+        ]
+    },
+    {
+        "id": "tv_69638",
+        "question": "In Holby City’s ‘Win Some, Lose Some’, who plays cancer patient Ian Franklin?",
+        "answers": [
+            "Billy Boyle",
+            "Angus Barnett",
+            "Christopher Mills",
+            "Rad Lazar"
+        ],
+        "correctAnswer": "Angus Barnett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Win Some, Lose Some",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232162/holby-city-7x03-win-some-lose-some"
+        ]
+    },
+    {
+        "id": "tv_69639",
+        "question": "In Holby City’s ‘Win Some, Lose Some’, who directed the episode in which Jess follows Zubin to Paris?",
+        "answers": [
+            "Michael Offer",
+            "Simon Massey",
+            "Rob Evans",
+            "Fraser MacDonald"
+        ],
+        "correctAnswer": "Simon Massey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Win Some, Lose Some",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232162/holby-city-7x03-win-some-lose-some"
+        ]
+    },
+    {
+        "id": "tv_69640",
+        "question": "In Holby City’s ‘Braver Soul than I’, what happens to Ian Franklin during the operation in Paris?",
+        "answers": [
+            "He is discharged that evening",
+            "He is transferred before the operation begins",
+            "He wakes during surgery",
+            "He dies in theatre"
+        ],
+        "correctAnswer": "He dies in theatre",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Braver Soul than I",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232163/holby-city-7x04-braver-soul-than-i"
+        ]
+    },
+    {
+        "id": "tv_69641",
+        "question": "In Holby City’s ‘Braver Soul than I’, who breaks off his relationship with Jess after dining with Ric in Paris?",
+        "answers": [
+            "Sean Thompson",
+            "Carlos Fashola",
+            "Reza Abbassi",
+            "Zubin Khan"
+        ],
+        "correctAnswer": "Zubin Khan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Braver Soul than I",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232163/holby-city-7x04-braver-soul-than-i"
+        ]
+    },
+    {
+        "id": "tv_69642",
+        "question": "In Holby City’s ‘Braver Soul than I’, what do staff find while carrying out Tricia’s lumpectomy?",
+        "answers": [
+            "A collapsed lung",
+            "A blocked artery",
+            "A second lump",
+            "A broken rib"
+        ],
+        "correctAnswer": "A second lump",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Braver Soul than I",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232163/holby-city-7x04-braver-soul-than-i"
+        ]
+    },
+    {
+        "id": "tv_69643",
+        "question": "In Holby City’s ‘Braver Soul than I’, in which country did Varsha Persaud have IVF?",
+        "answers": [
+            "South Africa",
+            "Canada",
+            "Australia",
+            "France"
+        ],
+        "correctAnswer": "South Africa",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Braver Soul than I",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232163/holby-city-7x04-braver-soul-than-i"
+        ]
+    },
+    {
+        "id": "tv_69644",
+        "question": "In Holby City’s ‘Braver Soul than I’, who plays IVF patient Varsha Persaud?",
+        "answers": [
+            "Samantha Beckinsale",
+            "Cécile Paoli",
+            "Shaheen Khan",
+            "Hazel Ellerby"
+        ],
+        "correctAnswer": "Shaheen Khan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Braver Soul than I",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232163/holby-city-7x04-braver-soul-than-i"
+        ]
+    },
+    {
+        "id": "tv_69645",
+        "question": "In Holby City’s ‘Braver Soul than I’, who wrote the episode in which Ian Franklin’s Paris operation takes place?",
+        "answers": [
+            "Joe Ainsworth",
+            "Andrew Holden",
+            "Jeff Dodds",
+            "Adrian Pagan"
+        ],
+        "correctAnswer": "Adrian Pagan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Braver Soul than I",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232163/holby-city-7x04-braver-soul-than-i"
+        ]
+    },
+    {
+        "id": "tv_69646",
+        "question": "In Holby City’s ‘One is the Loneliest Number’, who operates on Tricia at the Hadlington and finds her cancer is more extensive than expected?",
+        "answers": [
+            "Ric Griffin",
+            "Zubin Khan",
+            "Will Curtis",
+            "Carlos Fashola"
+        ],
+        "correctAnswer": "Ric Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: One is the Loneliest Number",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232164/holby-city-7x05-one-is-the-loneliest-number"
+        ]
+    },
+    {
+        "id": "tv_69647",
+        "question": "In Holby City’s ‘One is the Loneliest Number’, what complication does Tricia suffer during her mastectomy?",
+        "answers": [
+            "A broken rib",
+            "A stroke",
+            "A seizure",
+            "An asthma attack"
+        ],
+        "correctAnswer": "An asthma attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: One is the Loneliest Number",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232164/holby-city-7x05-one-is-the-loneliest-number"
+        ]
+    },
+    {
+        "id": "tv_69648",
+        "question": "In Holby City’s ‘One is the Loneliest Number’, why does Simon bring baby Jack to Holby?",
+        "answers": [
+            "Jack has injured his hand",
+            "Jack is due a vaccination",
+            "Jack has swallowed a coin",
+            "Jack has a fever"
+        ],
+        "correctAnswer": "Jack has a fever",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: One is the Loneliest Number",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232164/holby-city-7x05-one-is-the-loneliest-number"
+        ]
+    },
+    {
+        "id": "tv_69649",
+        "question": "In Holby City’s ‘One is the Loneliest Number’, where are Brett Walker and Mike Harvey injured in an altercation?",
+        "answers": [
+            "At a football match",
+            "On a picket line",
+            "In a nightclub queue",
+            "At an airport"
+        ],
+        "correctAnswer": "On a picket line",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Incidents",
+            "Episode: One is the Loneliest Number",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232164/holby-city-7x05-one-is-the-loneliest-number"
+        ]
+    },
+    {
+        "id": "tv_69650",
+        "question": "In Holby City’s ‘One is the Loneliest Number’, what happens to Debbie Allen’s baby during delivery?",
+        "answers": [
+            "The baby dies",
+            "The baby is born before the mother arrives",
+            "The baby is delivered safely",
+            "The baby is transferred for surgery and survives"
+        ],
+        "correctAnswer": "The baby dies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: One is the Loneliest Number",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232164/holby-city-7x05-one-is-the-loneliest-number"
+        ]
+    },
+    {
+        "id": "tv_69651",
+        "question": "In Holby City’s ‘One is the Loneliest Number’, who plays Debbie Allen?",
+        "answers": [
+            "Samantha Beckinsale",
+            "Debra Michaels",
+            "Donnaleigh Bailey",
+            "Ayesha Antoine"
+        ],
+        "correctAnswer": "Donnaleigh Bailey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: One is the Loneliest Number",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232164/holby-city-7x05-one-is-the-loneliest-number"
+        ]
     }
 ];
