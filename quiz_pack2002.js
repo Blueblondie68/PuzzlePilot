@@ -9062,6 +9062,711 @@ const questions = [
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24386",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Queen guitarist played on the 2006 re-recording of Move It?",
+    "answers": [
+      "Roger Taylor",
+      "John Deacon",
+      "Freddie Mercury",
+      "Brian May"
+    ],
+    "correctAnswer": "Brian May",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24387",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song shared a double A-side single with the 2006 version of Move It?",
+    "answers": [
+      "21st Century Christmas",
+      "Yesterday Once More",
+      "When I Need You",
+      "Santa's List"
+    ],
+    "correctAnswer": "21st Century Christmas",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-21st-century-christmas/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24388",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which classical crossover group recorded Miss You Nights with Cliff Richard for Two's Company?",
+    "answers": [
+      "The Ten Tenors",
+      "G4",
+      "Il Divo",
+      "Blake"
+    ],
+    "correctAnswer": "G4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24389",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Irish singer joined Cliff Richard on Yesterday Once More in 2006?",
+    "answers": [
+      "Chris de Burgh",
+      "Johnny Logan",
+      "Daniel O'Donnell",
+      "Ronan Keating"
+    ],
+    "correctAnswer": "Daniel O'Donnell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24390",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer's archived vocals were used for the duet Let There Be Love on Two's Company?",
+    "answers": [
+      "Frank Sinatra",
+      "Perry Como",
+      "Nat King Cole",
+      "Matt Monro"
+    ],
+    "correctAnswer": "Matt Monro",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24391",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Canadian singer joined Cliff on Up Where We Belong for Two's Company?",
+    "answers": [
+      "Anne Murray",
+      "Celine Dion",
+      "Shania Twain",
+      "Joni Mitchell"
+    ],
+    "correctAnswer": "Anne Murray",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24392",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Sting composition did Cliff record as a duet with Barry Gibb for Two's Company?",
+    "answers": [
+      "Shape of My Heart",
+      "Fields of Gold",
+      "Fragile",
+      "Englishman in New York"
+    ],
+    "correctAnswer": "Fields of Gold",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24393",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer duetted with Cliff Richard on Anyone Who Had a Heart for Two's Company?",
+    "answers": [
+      "Dusty Springfield",
+      "Petula Clark",
+      "Dionne Warwick",
+      "Cilla Black"
+    ],
+    "correctAnswer": "Dionne Warwick",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24394",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which UK albums chart position did Two's Company achieve?",
+    "answers": [
+      "Number 3",
+      "Number 5",
+      "Number 13",
+      "Number 8"
+    ],
+    "correctAnswer": "Number 8",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
+      "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24395",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who produced the five new recordings on Love... The Album in 2007?",
+    "answers": [
+      "Michael Omartian",
+      "Alan Tarney",
+      "Bruce Welch",
+      "Peter Wolf"
+    ],
+    "correctAnswer": "Michael Omartian",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Love..._The_Album"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24396",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Foreigner song opens Cliff Richard's Love... The Album?",
+    "answers": [
+      "Urgent",
+      "Waiting for a Girl Like You",
+      "I Want to Know What Love Is",
+      "Cold as Ice"
+    ],
+    "correctAnswer": "Waiting for a Girl Like You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Love..._The_Album"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24397",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Daniel Bedingfield song was newly recorded for Love... The Album?",
+    "answers": [
+      "Never Gonna Leave Your Side",
+      "Nothing Hurts Like Love",
+      "If You're Not the One",
+      "Gotta Get Thru This"
+    ],
+    "correctAnswer": "If You're Not the One",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Love..._The_Album"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24398",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track replaced For Life on the digital download edition of Love... The Album?",
+    "answers": [
+      "Dreamin'",
+      "Carrie",
+      "Wired for Sound",
+      "My Pretty One"
+    ],
+    "correctAnswer": "My Pretty One",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Digital releases",
+      "Source: https://en.wikipedia.org/wiki/Love..._The_Album"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24399",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song from Love... The Album was released as a single in October 2007?",
+    "answers": [
+      "When I Need You",
+      "All Out of Love",
+      "Ocean Deep",
+      "For Life"
+    ],
+    "correctAnswer": "When I Need You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/Love..._The_Album"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24400",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What UK albums chart peak did Love... The Album achieve?",
+    "answers": [
+      "Number 21",
+      "Number 13",
+      "Number 3",
+      "Number 8"
+    ],
+    "correctAnswer": "Number 13",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19899/cliff-richard/",
+      "Source: https://en.wikipedia.org/wiki/Love..._The_Album"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24401",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote Cliff Richard's 2008 autobiography My Life, My Way?",
+    "answers": [
+      "Hunter Davies",
+      "Philip Norman",
+      "Penny Junor",
+      "Steve Turner"
+    ],
+    "correctAnswer": "Penny Junor",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Books",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24402",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many CDs were contained in the 2008 anniversary box set And They Said It Wouldn't Last?",
+    "answers": [
+      "Four",
+      "Six",
+      "Ten",
+      "Eight"
+    ],
+    "correctAnswer": "Eight",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Box sets",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24403",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the name of Cliff Richard's 2008 anniversary tour: Time _____.",
+    "answers": [
+      "Machine",
+      "Traveller",
+      "Capsule",
+      "Tunnel"
+    ],
+    "correctAnswer": "Machine",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24404",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which film studios unveiled a plaque celebrating Cliff's film work in September 2008?",
+    "answers": [
+      "Ealing Studios",
+      "Elstree Film Studios",
+      "Pinewood Studios",
+      "Shepperton Studios"
+    ],
+    "correctAnswer": "Elstree Film Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24405",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which annual television variety show featured Cliff and The Shadows together in December 2008?",
+    "answers": [
+      "Comic Relief",
+      "The National Lottery",
+      "Royal Variety Performance",
+      "Children in Need"
+    ],
+    "correctAnswer": "Royal Variety Performance",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24406",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which father-and-son team produced the 2009 album Reunited?",
+    "answers": [
+      "Hank and Ben Marvin",
+      "Bruce and Peter Welch",
+      "Jet and Leo Harris",
+      "Brian and Warren Bennett"
+    ],
+    "correctAnswer": "Brian and Warren Bennett",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Reunited_%E2%80%93_Cliff_Richard_and_The_Shadows"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24407",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was the only single from the 2009 album Reunited?",
+    "answers": [
+      "Singing the Blues",
+      "Sea Cruise",
+      "C'mon Everybody",
+      "Living Doll"
+    ],
+    "correctAnswer": "Singing the Blues",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://en.wikipedia.org/wiki/Reunited_%E2%80%93_Cliff_Richard_and_The_Shadows",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=479781"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24408",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Frankie Ford hit was one of the newly recorded covers on Reunited?",
+    "answers": [
+      "Time After Time",
+      "Sea Cruise",
+      "Roberta",
+      "You Talk Too Much"
+    ],
+    "correctAnswer": "Sea Cruise",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=479781"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24409",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which city was the recording location for Cliff Richard's swing album Bold as Brass?",
+    "answers": [
+      "New York",
+      "Memphis",
+      "Nashville",
+      "London"
+    ],
+    "correctAnswer": "Nashville",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://en.wikipedia.org/wiki/Bold_as_Brass_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24410",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which birthday did Cliff celebrate with the release of Bold as Brass and its associated concerts?",
+    "answers": [
+      "60th",
+      "65th",
+      "75th",
+      "70th"
+    ],
+    "correctAnswer": "70th",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Anniversaries",
+      "Source: https://en.wikipedia.org/wiki/Bold_as_Brass_(album)",
+      "Source: https://www.allmusic.com/album/bold-as-brass-mw0002042056"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24411",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many concerts formed the October 2010 Bold as Brass run at the Royal Albert Hall?",
+    "answers": [
+      "Six",
+      "Three",
+      "Eight",
+      "Ten"
+    ],
+    "correctAnswer": "Six",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://en.wikipedia.org/wiki/Bold_as_Brass_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24412",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Rodgers and Hart song closes the standard 12-track edition of Bold as Brass?",
+    "answers": [
+      "Ev'ry Time We Say Goodbye",
+      "Bewitched, Bothered and Bewildered",
+      "Night and Day",
+      "I've Got You Under My Skin"
+    ],
+    "correctAnswer": "Bewitched, Bothered and Bewildered",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Bold_as_Brass_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24413",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Willie Dixon composition did Cliff cover on Bold as Brass?",
+    "answers": [
+      "Spoonful",
+      "Little Red Rooster",
+      "I Just Want to Make Love to You",
+      "My Babe"
+    ],
+    "correctAnswer": "I Just Want to Make Love to You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Bold_as_Brass_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24414",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff's 2010 album: Bold as _____.",
+    "answers": [
+      "Gold",
+      "Steel",
+      "Silver",
+      "Brass"
+    ],
+    "correctAnswer": "Brass",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Bold_as_Brass_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24415",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which position did Bold as Brass reach on the UK albums chart?",
+    "answers": [
+      "Number 3",
+      "Number 1",
+      "Number 5",
+      "Number 8"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19899/cliff-richard/",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-bold-as-brass/"
+    ],
+    "dailyEligible": true
   }
 ];
 
