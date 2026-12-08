@@ -2517,7 +2517,8 @@ const questions = [
       "Pop",
       "US charts",
       "Source: https://musicchartsarchive.com/artists/chappell-roan",
-      "Source: https://www.chartlinehits.com/artist/chappell-roan"
+      "Source: https://www.chartlinehits.com/artist/chappell-roan",
+      "Source: https://ca.billboard.com/charts/hot-100/2026-11-28"
     ],
     "dailyEligible": true
   },
