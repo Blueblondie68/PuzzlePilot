@@ -1163,5 +1163,1013 @@ module.exports = [
             "Source: https://www.holby.tv/s9-e13/",
             "Source: https://thetvdb.com/series/casualty/allseasons/official"
         ]
+    },
+    {
+        "id": "tv_67526",
+        "question": "What rank does Ash gain in ‘Family Ties’?",
+        "answers": [
+            "Charge nurse",
+            "Consultant",
+            "Clinical nurse specialist",
+            "Nurse tutor"
+        ],
+        "correctAnswer": "Charge nurse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Career",
+            "Episode: Family Ties",
+            "Source: https://www.holby.tv/s8-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67527",
+        "question": "What healing fracture does Mike find when examining the young boy in ‘Family Ties’?",
+        "answers": [
+            "A broken nose",
+            "A broken wrist",
+            "A broken collarbone",
+            "A broken ankle"
+        ],
+        "correctAnswer": "A broken collarbone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Patient cases",
+            "Episode: Family Ties",
+            "Source: https://www.holby.tv/s8-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67528",
+        "question": "What kind of competition is the hit-and-run driver travelling to in ‘United We Fall’?",
+        "answers": [
+            "Showjumping",
+            "Ballroom dancing",
+            "Figure skating",
+            "Gymnastics"
+        ],
+        "correctAnswer": "Ballroom dancing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest characters",
+            "Episode: United We Fall",
+            "Source: https://www.holby.tv/s8-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67529",
+        "question": "Who wrote ‘United We Fall’, broadcast in January 1994?",
+        "answers": [
+            "Nick McCarty",
+            "Neil McKay",
+            "Allan Swift",
+            "Andrew Holden"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: United We Fall",
+            "Source: https://www.holby.tv/s8-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67530",
+        "question": "Who takes over full-time from Karen in ‘Tippers’?",
+        "answers": [
+            "Dave Masters",
+            "Andrew Bower",
+            "Rob Khalefa",
+            "Tom Harley"
+        ],
+        "correctAnswer": "Dave Masters",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Career",
+            "Episode: Tippers",
+            "Source: https://www.holby.tv/s8-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67531",
+        "question": "Which witness to the lorry crash dies after being taken to Holby in ‘Tippers’?",
+        "answers": [
+            "The shopkeeper who directed traffic",
+            "The pedestrian the driver swerved to avoid",
+            "The paperboy who called for help",
+            "The first ambulance driver"
+        ],
+        "correctAnswer": "The paperboy who called for help",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest cases",
+            "Episode: Tippers",
+            "Source: https://www.holby.tv/s8-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67532",
+        "question": "What does Mike diagnose in the man who collapses in a boat in ‘Value for Money’?",
+        "answers": [
+            "A ruptured spleen",
+            "A pulmonary embolism",
+            "A stroke",
+            "A heart murmur"
+        ],
+        "correctAnswer": "A heart murmur",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Patient cases",
+            "Episode: Value for Money",
+            "Source: https://www.holby.tv/s8-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67533",
+        "question": "Who wrote the 1994 Casualty episode ‘Value for Money’?",
+        "answers": [
+            "Andrew Holden",
+            "Allan Swift",
+            "Neil McKay",
+            "Sam Snape"
+        ],
+        "correctAnswer": "Allan Swift",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: Value for Money",
+            "Source: https://www.holby.tv/s8-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67534",
+        "question": "What does Maria run into while fleeing a builder in ‘Care in the Community’?",
+        "answers": [
+            "A bus shelter",
+            "A postbox",
+            "A telephone box",
+            "A parking meter"
+        ],
+        "correctAnswer": "A parking meter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Accidents",
+            "Episode: Care in the Community",
+            "Source: https://www.holby.tv/s8-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67535",
+        "question": "Who wrote ‘Care in the Community’, broadcast in January 1994?",
+        "answers": [
+            "Peter Bowker",
+            "Andrew Holden",
+            "Nick McCarty",
+            "Neil McKay"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: Care in the Community",
+            "Source: https://www.holby.tv/s8-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67536",
+        "question": "What hits a young woman after she steps backwards outside a pub in ‘Signed, Sealed, Delivered’?",
+        "answers": [
+            "A bus",
+            "A motorcycle",
+            "A van",
+            "A taxi"
+        ],
+        "correctAnswer": "A van",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest cases",
+            "Episode: Signed, Sealed, Delivered",
+            "Source: https://www.holby.tv/s8-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67537",
+        "question": "Why do Josh and Lucy have to carry an older patient up to his flat in ‘Signed, Sealed, Delivered’?",
+        "answers": [
+            "The entrance ramp has collapsed",
+            "The fire brigade has shut the main entrance",
+            "The lift is out of order",
+            "The patient's wheelchair has broken"
+        ],
+        "correctAnswer": "The lift is out of order",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Rescues",
+            "Episode: Signed, Sealed, Delivered",
+            "Source: https://www.holby.tv/s8-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67538",
+        "question": "Which type of ward did Terri once work on as a nurse in ‘Relations’?",
+        "answers": [
+            "A burns ward",
+            "A cardiac ward",
+            "An orthopaedic ward",
+            "A maternity ward"
+        ],
+        "correctAnswer": "A burns ward",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest characters",
+            "Episode: Relations",
+            "Source: https://www.holby.tv/s8-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67539",
+        "question": "Who covers reception while Mie is late in ‘Relations’?",
+        "answers": [
+            "Rachel",
+            "Charlie",
+            "Adele",
+            "Jane"
+        ],
+        "correctAnswer": "Jane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Staff storylines",
+            "Episode: Relations",
+            "Source: https://www.holby.tv/s8-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67540",
+        "question": "Which nurse goes out with Eric and Chris on the ambulances in ‘Grand Rational’?",
+        "answers": [
+            "Jude",
+            "Rachel",
+            "Mary",
+            "Adele"
+        ],
+        "correctAnswer": "Mary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Staff storylines",
+            "Episode: Grand Rational",
+            "Source: https://www.holby.tv/s8-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67541",
+        "question": "Whom does Cheryl say she wants to live with after her skiing accident in ‘Grand Rational’?",
+        "answers": [
+            "Jo and Georgie",
+            "Her grandparents",
+            "Her skiing instructor",
+            "Her father on his own"
+        ],
+        "correctAnswer": "Jo and Georgie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest characters",
+            "Episode: Grand Rational",
+            "Source: https://www.holby.tv/s8-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67542",
+        "question": "What does Eileen regain unexpectedly after a fall in ‘Hidden Agendas’?",
+        "answers": [
+            "Her hearing",
+            "Her voice",
+            "Her sight",
+            "Her sense of smell"
+        ],
+        "correctAnswer": "Her sight",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Patient cases",
+            "Episode: Hidden Agendas",
+            "Source: https://www.holby.tv/s8-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67543",
+        "question": "Where does Eileen fall during the celebrations following her wedding rehearsal in ‘Hidden Agendas’?",
+        "answers": [
+            "In a churchyard",
+            "On a fire escape",
+            "In a hotel lobby",
+            "On a station platform"
+        ],
+        "correctAnswer": "On a fire escape",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Accidents",
+            "Episode: Hidden Agendas",
+            "Source: https://www.holby.tv/s8-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_8"
+        ]
+    },
+    {
+        "id": "tv_67544",
+        "question": "Who wrote ‘Blood’s Thicker’, the opening episode of Casualty's ninth series?",
+        "answers": [
+            "Sam Snape",
+            "Lisa Evans",
+            "Rob Gittins",
+            "Keith Temple"
+        ],
+        "correctAnswer": "Sam Snape",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: Blood’s Thicker",
+            "Source: https://www.holby.tv/series-9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67545",
+        "question": "What does Matt put on the waiting-time board in ‘First Impressions’?",
+        "answers": [
+            "Weather warnings",
+            "Football scores",
+            "The next day's rota",
+            "Staff birthdays"
+        ],
+        "correctAnswer": "Football scores",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Staff storylines",
+            "Episode: First Impressions",
+            "Source: https://www.holby.tv/s9-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67546",
+        "question": "What is the name of the new PC who arrests biker Sam McGann in ‘First Impressions’?",
+        "answers": [
+            "Kevin Bradshaw",
+            "Glen Quinn",
+            "Mark Hitchens",
+            "Frank Thorpe"
+        ],
+        "correctAnswer": "Kevin Bradshaw",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest characters",
+            "Episode: First Impressions",
+            "Source: https://www.holby.tv/s9-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67547",
+        "question": "What does Rachel notice in Marian Ford's bag in ‘Keeping It in the Family’?",
+        "answers": [
+            "A photograph of Ruth Clark",
+            "A hospital key",
+            "A set of car keys",
+            "A letter from her GP"
+        ],
+        "correctAnswer": "A photograph of Ruth Clark",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest cases",
+            "Episode: Keeping It in the Family",
+            "Source: https://www.holby.tv/s9-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67548",
+        "question": "Who wrote ‘Keeping It in the Family’, the Casualty episode broadcast in October 1994?",
+        "answers": [
+            "Andrew Holden",
+            "Lisa Evans",
+            "Keith Temple",
+            "Rob Gittins"
+        ],
+        "correctAnswer": "Keith Temple",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: Keeping It in the Family",
+            "Source: https://www.holby.tv/s9-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67549",
+        "question": "What is Glen Quinn's specialty in ‘Chasing the Dragon’?",
+        "answers": [
+            "Cardiology",
+            "Paediatrics",
+            "Orthopaedics",
+            "Psychiatry"
+        ],
+        "correctAnswer": "Orthopaedics",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest characters",
+            "Episode: Chasing the Dragon",
+            "Source: https://www.holby.tv/s9-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67550",
+        "question": "Who wrote the October 1994 Casualty episode ‘Chasing the Dragon’?",
+        "answers": [
+            "Sam Snape",
+            "Billy Hamon",
+            "Lisa Evans",
+            "Rob Gittins"
+        ],
+        "correctAnswer": "Rob Gittins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: Chasing the Dragon",
+            "Source: https://www.holby.tv/s9-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67551",
+        "question": "Which group are sisters Amy and Lucy hoping to meet before Lucy is crushed in a crowd in ‘Love and Affection’?",
+        "answers": [
+            "Take That",
+            "East 17",
+            "Boyzone",
+            "Eternal"
+        ],
+        "correctAnswer": "Take That",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest cases",
+            "Episode: Love and Affection",
+            "Source: https://www.holby.tv/s9-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67552",
+        "question": "What pre-existing condition is Amy initially reluctant to disclose when Lucy is treated in ‘Love and Affection’?",
+        "answers": [
+            "Sickle cell disease",
+            "Diabetes",
+            "Epilepsy",
+            "Cystic fibrosis"
+        ],
+        "correctAnswer": "Cystic fibrosis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Patient cases",
+            "Episode: Love and Affection",
+            "Source: https://www.holby.tv/s9-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67553",
+        "question": "What causes hospital cleaner Jean MacKenzie's severe headache in ‘Negative Equity’?",
+        "answers": [
+            "A sinus infection",
+            "A fractured skull",
+            "A migraine",
+            "A ruptured brain aneurysm"
+        ],
+        "correctAnswer": "A ruptured brain aneurysm",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Patient cases",
+            "Episode: Negative Equity",
+            "Source: https://www.holby.tv/s9-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67554",
+        "question": "What is Matt selling to colleagues in ‘Negative Equity’?",
+        "answers": [
+            "Homemade cakes",
+            "Concert tickets",
+            "3D pictures",
+            "Second-hand books"
+        ],
+        "correctAnswer": "3D pictures",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Staff storylines",
+            "Episode: Negative Equity",
+            "Source: https://www.holby.tv/s9-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67555",
+        "question": "Who dies after being crushed during the demonstration in ‘A Breed Apart’?",
+        "answers": [
+            "Patrick Senior's girlfriend Nikki",
+            "Graham Evans",
+            "Lloyd Wincott",
+            "Patrick Senior himself"
+        ],
+        "correctAnswer": "Patrick Senior's girlfriend Nikki",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Deaths",
+            "Episode: A Breed Apart",
+            "Source: https://www.holby.tv/s9-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67556",
+        "question": "Who wrote ‘A Breed Apart’, the October 1994 episode featuring an anti-racist march?",
+        "answers": [
+            "Andrew Holden",
+            "Peter Bowker",
+            "David Joss Buckley",
+            "Ashley Pharoah"
+        ],
+        "correctAnswer": "David Joss Buckley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: A Breed Apart",
+            "Source: https://www.holby.tv/s9-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67557",
+        "question": "Who wrote ‘In the Black’, the November 1994 episode in which Josh is trapped underground?",
+        "answers": [
+            "Sam Snape",
+            "Rob Gittins",
+            "Peter Bowker",
+            "Ashley Pharoah"
+        ],
+        "correctAnswer": "Peter Bowker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: In the Black",
+            "Source: https://www.holby.tv/series-9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67558",
+        "question": "Why does Rachel ask for time off in ‘Crossing the Line’?",
+        "answers": [
+            "To attend a court hearing",
+            "To take an exam",
+            "To look after her niece",
+            "To attend counselling"
+        ],
+        "correctAnswer": "To attend counselling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Career",
+            "Episode: Crossing the Line",
+            "Source: https://www.holby.tv/s9-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67559",
+        "question": "Who wrote ‘Crossing the Line’, the November 1994 episode featuring the aftermath of Ash's confrontation?",
+        "answers": [
+            "Peter Bowker",
+            "Ashley Pharoah",
+            "Lilie Ferrari",
+            "Lisa Evans"
+        ],
+        "correctAnswer": "Ashley Pharoah",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: Crossing the Line",
+            "Source: https://www.holby.tv/s9-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67560",
+        "question": "Which paramedic partners Josh when he returns to ambulance duty in ‘Only the Lonely’?",
+        "answers": [
+            "Sandra Mute",
+            "Jane Scott",
+            "Shirley Franklin",
+            "Liz Harker"
+        ],
+        "correctAnswer": "Liz Harker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Arrivals",
+            "Episode: Only the Lonely",
+            "Source: https://www.holby.tv/s9-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67561",
+        "question": "To which city is rugby captain Frank Thorpe's son Rob planning to move in ‘Only the Lonely’?",
+        "answers": [
+            "Cardiff",
+            "Bristol",
+            "Manchester",
+            "London"
+        ],
+        "correctAnswer": "London",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest characters",
+            "Episode: Only the Lonely",
+            "Source: https://www.holby.tv/s9-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67562",
+        "question": "Who asks Ash to leave after hostile press coverage in ‘The Facts of Life’?",
+        "answers": [
+            "Kate Miller from management",
+            "Charlie Fairhead",
+            "Mike Barratt",
+            "Ginnie Davies from Personnel"
+        ],
+        "correctAnswer": "Ginnie Davies from Personnel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Hospital administration",
+            "Episode: The Facts of Life",
+            "Source: https://www.holby.tv/s9-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67563",
+        "question": "Who wrote ‘The Facts of Life’, the December 1994 episode in which Ash is asked to leave?",
+        "answers": [
+            "Keith Temple",
+            "Andrew Holden",
+            "Lilie Ferrari",
+            "Lisa Evans"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: The Facts of Life",
+            "Source: https://www.holby.tv/s9-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67564",
+        "question": "What does the scan reveal in the patient calling herself Vivien Guyett in ‘Under the Weather’?",
+        "answers": [
+            "A gallstone",
+            "An abdominal aneurysm",
+            "An enlarged spleen",
+            "Advanced pancreatic cancer"
+        ],
+        "correctAnswer": "Advanced pancreatic cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Patient cases",
+            "Episode: Under the Weather",
+            "Source: https://www.holby.tv/s9-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67565",
+        "question": "What is the real name of the woman using Vivien Guyett's name in ‘Under the Weather’?",
+        "answers": [
+            "Connie Saunders",
+            "Eddie Gordon",
+            "Janice Draper",
+            "Jean MacKenzie"
+        ],
+        "correctAnswer": "Connie Saunders",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest characters",
+            "Episode: Under the Weather",
+            "Source: https://www.holby.tv/s9-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67566",
+        "question": "What activity is Janice Draper doing when she collapses in ‘Talking Turkey’?",
+        "answers": [
+            "Horse riding",
+            "Ice skating",
+            "Aerobics",
+            "Cycling"
+        ],
+        "correctAnswer": "Aerobics",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Guest cases",
+            "Episode: Talking Turkey",
+            "Source: https://www.holby.tv/s9-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67567",
+        "question": "Who wrote ‘Talking Turkey’, Casualty's 1994 Christmas Eve episode?",
+        "answers": [
+            "Andrew Holden",
+            "Ashley Pharoah",
+            "Lisa Evans",
+            "Lilie Ferrari"
+        ],
+        "correctAnswer": "Lilie Ferrari",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1994",
+            "Casualty (1994)",
+            "Production",
+            "Episode: Talking Turkey",
+            "Source: https://www.holby.tv/s9-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
     }
 ];

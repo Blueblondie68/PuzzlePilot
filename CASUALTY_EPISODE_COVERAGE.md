@@ -166,6 +166,35 @@ The 1992 programme and craft awards were checked against the [BAFTA Television a
 
 The original award questions are retained. [BAFTA Drama Series](https://www.bafta.org/awards/television/?award-year=1993) confirms the programme nomination and the [craft register](https://www.bafta.org/awards/tv-craft/?award-year=1993) records the other nominations.
 
+## 1994 · Pack 1154
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 1 Jan | [Family Ties](https://www.holby.tv/s8-e16/) | 64235, 64236 | 67526, 67527 | Resolve the 1 versus 8 January listings and verify the child’s guest credit |
+| 8 Jan | [United We Fall](https://www.holby.tv/s8-e17/) | 64237, 64238 | 67528, 67529 | Identify the dance venue and confirm the driver’s outcome |
+| 15 Jan | [Tippers](https://www.holby.tv/s8-e18/) | 64239, 64240 | 67530, 67531 | Identify the crash location and check patient credits |
+| 22 Jan | [Value for Money](https://www.holby.tv/s8-e19/) | 64241 | 67532, 67533 | Verify the boat location and second diagnosis |
+| 29 Jan | [Care in the Community](https://www.holby.tv/s8-e20/) | 64242 | 67534, 67535 | Confirm Maria’s outcome and the roof filming site |
+| 5 Feb | [Signed, Sealed, Delivered](https://www.holby.tv/s8-e21/) | 64243, 64244 | 67536, 67537 | Check the guest credits and tower block location |
+| 12 Feb | [Relations](https://www.holby.tv/s8-e22/) | 64245 | 67538, 67539 | Check the guest cast and Terri’s outcome |
+| 19 Feb | [Grand Rational](https://www.holby.tv/s8-e23/) | 64246, 64247 | 67540, 67541 | Locate the dry ski slope and verify Cheryl’s credit |
+| 26 Feb | [Hidden Agendas](https://www.holby.tv/s8-e24/) | 64248, 64249 | 67542, 67543 | Confirm the wedding rehearsal location and guest cast |
+| 17 Sep | [Blood’s Thicker](https://www.holby.tv/series-9/) | 64250, 64251 | 67544 | Corroborate the patient’s full storyline and guest credits |
+| 24 Sep | [First Impressions](https://www.holby.tv/s9-e2/) | 64252 | 67545, 67546 | Verify the pub location and medical outcome |
+| 1 Oct | [Keeping It in the Family](https://www.holby.tv/s9-e3/) | 64253, 64254 | 67547, 67548 | Verify Marian’s outcome and minor guest credits |
+| 8 Oct | [Chasing the Dragon](https://www.holby.tv/s9-e4/) | 64255 | 67549, 67550 | Check the motorway location and the two teenagers’ outcomes |
+| 15 Oct | [Love and Affection](https://www.holby.tv/s9-e5/) | 64256 | 67551, 67552 | Verify the crowd filming location and the sisters’ credits |
+| 22 Oct | [Negative Equity](https://www.holby.tv/s9-e6/) | 64257 | 67553, 67554 | Check Jean’s outcome and guest credit |
+| 29 Oct | [A Breed Apart](https://www.holby.tv/s9-e7/) | 64258, 64259 | 67555, 67556 | Confirm the march filming location and minor casualty credits |
+| 5 Nov | [In the Black](https://www.holby.tv/series-9/) | 64260, 64261 | 67557 | Verify the mine location and the worker’s guest credit |
+| 12 Nov | [Crossing the Line](https://www.holby.tv/s9-e9/) | 64262, 64263 | 67558, 67559 | Verify the minibus crash location and passengers’ outcomes |
+| 19 Nov | [Only the Lonely](https://www.holby.tv/s9-e10/) | 64264, 64265 | 67560, 67561 | Identify the rugby ground and confirm the player’s outcome |
+| 10 Dec | [The Facts of Life](https://www.holby.tv/s9-e11/) | 64266 | 67562, 67563 | Verify breakdown and crash locations and later family outcomes |
+| 17 Dec | [Under the Weather](https://www.holby.tv/s9-e12/) | 64267, 64268 | 67564, 67565 | Confirm the other two patients’ outcomes and guest cast |
+| 24 Dec | [Talking Turkey](https://www.holby.tv/s9-e13/) | 64269, 64270, 64271 | 67566, 67567 | Identify the farm location and verify minor guest credits |
+
+The three existing BAFTA questions remain in the pack. The [Television results](https://www.bafta.org/awards/television/?award-year=1994) and [TV Craft results](https://www.bafta.org/awards/tv-craft/?award-year=1994) record the nominations.
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.
