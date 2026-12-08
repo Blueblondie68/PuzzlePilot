@@ -20,7 +20,8 @@ const questions = [
       "Pop",
       "Career",
       "Source: https://www.theguardian.com/music/2003/nov/08/shopping.fashion",
-      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426"
+      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426",
+      "Source: https://www.irishexaminer.com/lifestyle/arid-30116252.html"
     ],
     "dailyEligible": true
   },
@@ -44,7 +45,8 @@ const questions = [
       "Pop",
       "Career",
       "Source: https://www.the-independent.com/arts-entertainment/music/features/alex-parks-super-slacker-67557.html",
-      "Source: https://www.theguardian.com/music/2003/nov/08/shopping.fashion"
+      "Source: https://www.theguardian.com/music/2003/nov/08/shopping.fashion",
+      "Source: https://www.irishexaminer.com/lifestyle/arid-30116252.html"
     ],
     "dailyEligible": true
   },
@@ -115,7 +117,9 @@ const questions = [
       "Pop",
       "Career",
       "Source: https://www.the-independent.com/arts-entertainment/music/features/alex-parks-super-slacker-67557.html",
-      "Source: https://musicaldiscoveries.com/digest/digest.php?is=1&v=5"
+      "Source: https://musicaldiscoveries.com/digest/digest.php?is=1&v=5",
+      "Source: https://www.irishexaminer.com/lifestyle/arid-30116252.html",
+      "Source: https://www.independent.co.uk/arts-entertainment/music/features/alex-parks-super-slacker-67557.html"
     ],
     "dailyEligible": true
   },
@@ -302,7 +306,8 @@ const questions = [
       "Pop",
       "Albums",
       "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
-      "Source: https://recordsale.de/en/artists/alex-parks/albums/introduction"
+      "Source: https://recordsale.de/en/artists/alex-parks/albums/introduction",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -326,7 +331,8 @@ const questions = [
       "Pop",
       "Albums",
       "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
-      "Source: https://recordsale.de/en/artists/alex-parks/albums/introduction"
+      "Source: https://recordsale.de/en/artists/alex-parks/albums/introduction",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -350,7 +356,8 @@ const questions = [
       "Pop",
       "Albums",
       "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
-      "Source: https://recordsale.de/en/artists/alex-parks/albums/introduction"
+      "Source: https://recordsale.de/en/artists/alex-parks/albums/introduction",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -374,7 +381,8 @@ const questions = [
       "Pop",
       "Cover versions",
       "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
-      "Source: https://musicaldiscoveries.com/digest/digest.php?is=1&v=5"
+      "Source: https://musicaldiscoveries.com/digest/digest.php?is=1&v=5",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -397,7 +405,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -420,7 +429,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -443,7 +453,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -466,7 +477,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -489,7 +501,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Cover versions",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -512,7 +525,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -535,7 +549,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -558,7 +573,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -566,7 +582,7 @@ const questions = [
     "id": "music_24979",
     "category": "Music",
     "topic": "Alex Parks",
-    "question": "Which song was released as a download-only single ahead of Alex Parks' second album?",
+    "question": "Which song was initially promoted as a download single ahead of Alex Parks' second album?",
     "answers": [
       "Looking for Water",
       "Honesty",
@@ -582,7 +598,9 @@ const questions = [
       "Pop",
       "Singles",
       "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426",
-      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937"
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937",
+      "Source: https://www.allmusic.com/artist/alex-parks-p623116",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=338167"
     ],
     "dailyEligible": true
   },
@@ -613,7 +631,7 @@ const questions = [
     "id": "music_24981",
     "category": "Music",
     "topic": "Alex Parks",
-    "question": "Which singer from Shakespears Sister co-wrote Lost Without a Name with Alex Parks?",
+    "question": "Which former member of Shakespears Sister co-wrote Lost Without a Name with Alex Parks?",
     "answers": [
       "Annie Lennox",
       "Kim Wilde",
@@ -628,7 +646,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
+      "Source: https://www.allmusic.com/artist/alex-parks-p623116"
     ],
     "dailyEligible": true
   },
@@ -720,7 +739,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Missing words",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -743,7 +763,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Missing words",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -767,6 +788,357 @@ const questions = [
       "Pop",
       "Missing words",
       "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24988",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which record label originally released Alex Parks' two studio albums?",
+    "answers": [
+      "Polydor",
+      "Island",
+      "Virgin",
+      "Parlophone"
+    ],
+    "correctAnswer": "Polydor",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Record labels",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html",
+      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24989",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Who produced Alex Parks' debut single Maybe That's What It Takes?",
+    "answers": [
+      "Greg Wells",
+      "Stephen Lipson",
+      "Alan Branch",
+      "Glenn Skinner"
+    ],
+    "correctAnswer": "Glenn Skinner",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24990",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which instrument did co-writer Helen Boulding play on Maybe That's What It Takes?",
+    "answers": [
+      "Bass guitar",
+      "Violin",
+      "Piano",
+      "Drums"
+    ],
+    "correctAnswer": "Piano",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Musicians",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24991",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which orchestra is credited on Alex Parks' recordings of Maybe That's What It Takes, Cry and Beautiful?",
+    "answers": [
+      "London Symphony Orchestra",
+      "London Session Orchestra",
+      "Royal Philharmonic Orchestra",
+      "BBC Concert Orchestra"
+    ],
+    "correctAnswer": "London Session Orchestra",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Musicians",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24992",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which non-title track appeared alongside Beautiful on the original UK CD single of Maybe That's What It Takes?",
+    "answers": [
+      "Over Conscious",
+      "Chasing the Blue",
+      "Just Love",
+      "Black & White"
+    ],
+    "correctAnswer": "Over Conscious",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes",
+      "Source: https://recordsale.de/en/artists/alex-parks/albums/maybe-that-s-what-it-takes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24993",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which previously unreleased song appears on the two-track UK CD single of Cry?",
+    "answers": [
+      "Near Death Experience",
+      "Black & White",
+      "Just Love",
+      "Chasing the Blue"
+    ],
+    "correctAnswer": "Chasing the Blue",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/Cry_(Alex_Parks_song)",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=273289"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24994",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which album track appears in an acoustic version alongside an acoustic Maybe That's What It Takes on the enhanced Cry CD single?",
+    "answers": [
+      "Stones & Feathers",
+      "Over Conscious",
+      "Wandering Soul",
+      "Dirty Pretty Words"
+    ],
+    "correctAnswer": "Wandering Soul",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Acoustic recordings",
+      "Source: https://en.wikipedia.org/wiki/Cry_(Alex_Parks_song)",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=273289"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24995",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which additional song was listed on the 2005 two-track CD of Looking for Water?",
+    "answers": [
+      "Over Conscious",
+      "Near Death Experience",
+      "Chasing the Blue",
+      "Just Love"
+    ],
+    "correctAnswer": "Near Death Experience",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "B-sides",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=338167"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24996",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which pair of non-album songs appears on the 2006 CD single release of Honesty?",
+    "answers": [
+      "Black & White and Just Love",
+      "Chasing the Blue and Wandering Soul",
+      "Near Death Experience and Over Conscious",
+      "Adore and Moment"
+    ],
+    "correctAnswer": "Black & White and Just Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "B-sides",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=347732"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24997",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which song from Honesty was included in an acoustic version on one of the UK Honesty CD singles?",
+    "answers": [
+      "Lie",
+      "Adore",
+      "Moment",
+      "Get Out"
+    ],
+    "correctAnswer": "Get Out",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Acoustic recordings",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=347732"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24998",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which Bee Gees song did Alex Parks record for the 2003 Fame Academy Bee Gees Special album?",
+    "answers": [
+      "To Love Somebody",
+      "How Deep Is Your Love",
+      "Words",
+      "Massachusetts"
+    ],
+    "correctAnswer": "Words",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Compilations",
+      "Source: https://officialbeegeesfanclub.com/news-2003/",
+      "Source: https://www.napathon.net/AlbumID1447.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24999",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which college did Alex Parks attend before her music career?",
+    "answers": [
+      "Bridgwater College",
+      "Cornwall College",
+      "Exeter College",
+      "City College Plymouth"
+    ],
+    "correctAnswer": "Cornwall College",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Biography",
+      "Source: https://www.theguardian.com/education/2007/apr/10/furthereducation.uk"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25000",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "What was the peak of Maybe That's What It Takes on the Irish Singles Chart?",
+    "answers": [
+      "26",
+      "3",
+      "13",
+      "56"
+    ],
+    "correctAnswer": "26",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25001",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "What was the peak of Cry on the Irish Singles Chart?",
+    "answers": [
+      "13",
+      "3",
+      "56",
+      "32"
+    ],
+    "correctAnswer": "32",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/Cry_(Alex_Parks_song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25002",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which songwriter co-wrote Adore and Sweeter & Sweeter with Alex Parks?",
+    "answers": [
+      "Graham Kearns",
+      "Stephen Lipson",
+      "Greg Wells",
+      "Alan Branch"
+    ],
+    "correctAnswer": "Greg Wells",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
+      "Source: https://www.allmusic.com/artist/alex-parks-p623116"
     ],
     "dailyEligible": true
   }
