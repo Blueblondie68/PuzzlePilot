@@ -3974,7 +3974,8 @@ const questions = [
       "Pop/Rock",
       "Missing Word",
       "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782",
-      "Source: https://www.cliffrichard.org/discography/"
+      "Source: https://www.cliffrichard.org/discography/",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=35"
     ],
     "dailyEligible": true
   },
@@ -4158,7 +4159,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous",
+      "Source: https://www.allmusic.com/song/devil-woman-mt0026847223"
     ],
     "dailyEligible": true
   },
@@ -4181,7 +4183,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "US charts",
-      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous",
+      "Source: https://www.chartvault.fm/song/33564/devil-woman-cliff-richard"
     ],
     "dailyEligible": true
   },
@@ -4235,7 +4238,7 @@ const questions = [
     "id": "music_24177",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which track backed I Can't Ask for Anymore Than You on the 1976 single?",
+    "question": "Which track backed I Can't Ask for Anymore Than You on the original July 1976 UK single?",
     "answers": [
       "Lovers",
       "If You Walked Away",
@@ -4250,7 +4253,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
-      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous",
+      "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
   },
@@ -4511,7 +4515,7 @@ const questions = [
     "id": "music_24189",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which singer had already recorded Every Face Tells a Story before it became the title of Cliff's 1977 album?",
+    "question": "Which singer released Every Face Tells a Story in 1976, before Cliff Richard's 1977 album of the same name?",
     "answers": [
       "Cilla Black",
       "Lulu",
@@ -4526,7 +4530,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://jazzrocksoul.com/albums/cliff-richard-every-face-tells-a-story-1977/"
+      "Source: https://jazzrocksoul.com/albums/cliff-richard-every-face-tells-a-story-1977/",
+      "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story_(song)"
     ],
     "dailyEligible": true
   },
@@ -4756,7 +4761,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://en.wikipedia.org/wiki/Green_Light_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Green_Light_(Cliff_Richard_album)",
+      "Source: https://yvonneelliman.bandcamp.com/track/greenlight"
     ],
     "dailyEligible": true
   },
@@ -4833,7 +4839,7 @@ const questions = [
     "id": "music_24203",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Whose song End of the Show closes the original Thank You Very Much live album?",
+    "question": "Which Beach Boys member co-wrote End of the Show, the closing track of Thank You Very Much?",
     "answers": [
       "Mike Love",
       "Dennis Wilson",
@@ -4856,7 +4862,7 @@ const questions = [
     "id": "music_24204",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Who co-produced Rock 'n' Roll Juvenile with Cliff Richard?",
+    "question": "Who was the main producer of Rock 'n' Roll Juvenile, working with Cliff Richard as co-producer?",
     "answers": [
       "Norrie Paramor",
       "John Farrar",
@@ -4964,7 +4970,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/We_Don't_Talk_Anymore_(Cliff_Richard_song)"
+      "Source: https://en.wikipedia.org/wiki/We_Don't_Talk_Anymore_(Cliff_Richard_song)",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-we-dont-talk-anymore/"
     ],
     "dailyEligible": true
   },
@@ -4995,7 +5002,7 @@ const questions = [
     "id": "music_24210",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Complete the title of the opening track on Rock 'n' Roll Juvenile: Monday Thru' _____.",
+    "question": "Complete the title of the opening track on the original UK edition of Rock 'n' Roll Juvenile: Monday Thru' _____.",
     "answers": [
       "Friday",
       "Sunday",
