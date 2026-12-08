@@ -1353,5 +1353,1252 @@ module.exports = [
             "Episode: Castles in the Air",
             "Source: https://www.tvguide.com/tvshows/casualty/episodes-season-10/1000085493/"
         ]
+    },
+    {
+        "id": "tv_67568",
+        "question": "Which singer is Alice Moody a fan of in ‘End of the Road’?",
+        "answers": [
+            "Roy Orbison",
+            "Elvis Presley",
+            "Tom Jones",
+            "Cliff Richard"
+        ],
+        "correctAnswer": "Elvis Presley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest characters",
+            "Episode: End of the Road",
+            "Source: https://www.holby.tv/s9-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67569",
+        "question": "What does Alice Moody come to Holby to have treated in ‘End of the Road’?",
+        "answers": [
+            "A swollen foot",
+            "A cut to her forehead",
+            "A dislocated shoulder",
+            "A broken wrist"
+        ],
+        "correctAnswer": "A swollen foot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest cases",
+            "Episode: End of the Road",
+            "Source: https://www.holby.tv/s9-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67570",
+        "question": "Where does Liz find Esther Clayton's newborn in ‘Learning Curve’?",
+        "answers": [
+            "In a garden shed",
+            "In the back of a car",
+            "In a school cloakroom",
+            "In a hospital bathroom"
+        ],
+        "correctAnswer": "In a garden shed",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Rescues",
+            "Episode: Learning Curve",
+            "Source: https://www.holby.tv/s9-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67571",
+        "question": "Who wrote ‘Learning Curve’, the January 1995 episode in which Liz finds a newborn?",
+        "answers": [
+            "Tony McHale",
+            "Keith Temple",
+            "Gillian Richmond",
+            "Rob Gittins"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Learning Curve",
+            "Source: https://www.holby.tv/s9-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67572",
+        "question": "Where does Adam go on holiday in ‘Stitching the Surface’?",
+        "answers": [
+            "Madeira",
+            "Tenerife",
+            "Majorca",
+            "Lanzarote"
+        ],
+        "correctAnswer": "Lanzarote",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Staff storylines",
+            "Episode: Stitching the Surface",
+            "Source: https://www.holby.tv/s9-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67573",
+        "question": "Who wrote the January 1995 episode ‘Stitching the Surface’?",
+        "answers": [
+            "Lisa Evans",
+            "Gillian Richmond",
+            "Tony McHale",
+            "Lilie Ferrari"
+        ],
+        "correctAnswer": "Gillian Richmond",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Stitching the Surface",
+            "Source: https://www.holby.tv/s9-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67574",
+        "question": "What are the first names of Matt's parents in ‘Heartbreak Hotel’?",
+        "answers": [
+            "Elizabeth and John",
+            "Iris and Dennis",
+            "Joan and Brian",
+            "Rachel and Mike"
+        ],
+        "correctAnswer": "Joan and Brian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Family",
+            "Episode: Heartbreak Hotel",
+            "Source: https://www.holby.tv/s9-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67575",
+        "question": "How does Matt's father burn his arm in ‘Heartbreak Hotel’?",
+        "answers": [
+            "Joan pours hot water on it",
+            "He touches a hot exhaust",
+            "He catches it in a boiler fire",
+            "He drops a hot frying pan"
+        ],
+        "correctAnswer": "Joan pours hot water on it",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Patient cases",
+            "Episode: Heartbreak Hotel",
+            "Source: https://www.holby.tv/s9-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67576",
+        "question": "What traps Jen's legs during a demonstration in the 11 February 1995 episode?",
+        "answers": [
+            "A fallen tree",
+            "A tractor",
+            "A police van",
+            "A section of railing"
+        ],
+        "correctAnswer": "A tractor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Accidents",
+            "Episode: Trials and Tribulations",
+            "Source: https://www.holby.tv/s9-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67577",
+        "question": "What did Jen's estranged husband Tom do before he became a protester in the 11 February 1995 episode?",
+        "answers": [
+            "Ran a pub",
+            "Taught at a school",
+            "Worked as a medic",
+            "Drove a bus"
+        ],
+        "correctAnswer": "Worked as a medic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest characters",
+            "Episode: Trials and Tribulations",
+            "Source: https://www.holby.tv/s9-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67578",
+        "question": "Who wrote ‘Out of Time’, the 1995 episode in which Ash returns after his trial?",
+        "answers": [
+            "Billy Hamon",
+            "David Joss Buckley",
+            "Tony McHale",
+            "Andrew Holden"
+        ],
+        "correctAnswer": "David Joss Buckley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Out of Time",
+            "Source: https://www.holby.tv/s9-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67579",
+        "question": "Whose 29th birthday is celebrated in ‘Branded’?",
+        "answers": [
+            "Jude Korcanik's",
+            "Kate Miller's",
+            "Rachel Longworth's",
+            "Liz Harker's"
+        ],
+        "correctAnswer": "Liz Harker's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Staff storylines",
+            "Episode: Branded",
+            "Source: https://www.holby.tv/s9-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67580",
+        "question": "Who wrote ‘Branded’, broadcast in February 1995?",
+        "answers": [
+            "Rob Gittins",
+            "Lisa Evans",
+            "Ashley Pharoah",
+            "Billy Hamon"
+        ],
+        "correctAnswer": "Billy Hamon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Branded",
+            "Source: https://www.holby.tv/s9-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67581",
+        "question": "What grade does Baz take up when she starts work at Holby in ‘Exiles’?",
+        "answers": [
+            "Consultant",
+            "Locum senior house officer",
+            "Clinical director",
+            "Locum senior registrar"
+        ],
+        "correctAnswer": "Locum senior registrar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Career",
+            "Episode: Exiles",
+            "Source: https://www.holby.tv/s9-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67582",
+        "question": "What nationality is ice hockey player Russ Koprowski in ‘Exiles’?",
+        "answers": [
+            "Finnish",
+            "Swedish",
+            "Canadian",
+            "American"
+        ],
+        "correctAnswer": "Canadian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest characters",
+            "Episode: Exiles",
+            "Source: https://www.holby.tv/s9-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67583",
+        "question": "What is Alan O'Keefe's occupation in ‘Nobody’s Perfect’?",
+        "answers": [
+            "Hotel manager",
+            "Firefighter",
+            "Ambulance technician",
+            "Pilot"
+        ],
+        "correctAnswer": "Pilot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest characters",
+            "Episode: Nobody’s Perfect",
+            "Source: https://www.holby.tv/s9-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67584",
+        "question": "Who wrote the March 1995 episode ‘Nobody’s Perfect’?",
+        "answers": [
+            "Ashley Pharoah",
+            "Andrew Holden",
+            "Tony McHale",
+            "Lisa Evans"
+        ],
+        "correctAnswer": "Lisa Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Nobody’s Perfect",
+            "Source: https://www.holby.tv/s9-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67585",
+        "question": "Which of hotel owner Rowan Tolchard's children suffers chemical burns in ‘Not Waving but Drowning’?",
+        "answers": [
+            "His son Daniel",
+            "His son Matt",
+            "His daughter Beth",
+            "His daughter Cassie"
+        ],
+        "correctAnswer": "His daughter Cassie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest characters",
+            "Episode: Not Waving but Drowning",
+            "Source: https://www.holby.tv/s9-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67586",
+        "question": "What symptom does Beth Ewart have after touching dumped chemicals in ‘Not Waving but Drowning’?",
+        "answers": [
+            "A swollen knee",
+            "A numb hand",
+            "An inflamed eye",
+            "Loss of hearing"
+        ],
+        "correctAnswer": "An inflamed eye",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Patient cases",
+            "Episode: Not Waving but Drowning",
+            "Source: https://www.holby.tv/s9-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67587",
+        "question": "Who wrote ‘Not Waving but Drowning’, the episode featuring a dispute over contaminated beaches?",
+        "answers": [
+            "Lisa Evans",
+            "Ashley Pharoah",
+            "Keith Temple",
+            "Billy Hamon"
+        ],
+        "correctAnswer": "Ashley Pharoah",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Not Waving but Drowning",
+            "Source: https://www.holby.tv/s9-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67588",
+        "question": "Who directed ‘Duty of Care’, the finale of Casualty's ninth series?",
+        "answers": [
+            "David Innes Edwards",
+            "Renny Rye",
+            "Michael Brayshaw",
+            "Alan Wareing"
+        ],
+        "correctAnswer": "David Innes Edwards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Duty of Care",
+            "Source: https://www.holby.tv/s9-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_9"
+        ]
+    },
+    {
+        "id": "tv_67589",
+        "question": "What grade is Daniel Perryman when he arrives for his first shift in ‘Family Values’?",
+        "answers": [
+            "Senior registrar",
+            "Medical student",
+            "Senior house officer",
+            "Consultant"
+        ],
+        "correctAnswer": "Senior house officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Career",
+            "Episode: Family Values",
+            "Source: https://www.holby.tv/s10-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67590",
+        "question": "Who wrote ‘Family Values’, which opens Casualty's tenth series?",
+        "answers": [
+            "Lisa Evans",
+            "Ashley Pharoah",
+            "Rob Gittins",
+            "Keith Temple"
+        ],
+        "correctAnswer": "Lisa Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Family Values",
+            "Source: https://www.holby.tv/s10-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67591",
+        "question": "Which doctor is accused of stealing a diamond ring in ‘Money for Nothing’?",
+        "answers": [
+            "Adam Cooke",
+            "Mike Barratt",
+            "Daniel Perryman",
+            "Baz Wilder"
+        ],
+        "correctAnswer": "Daniel Perryman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Staff storylines",
+            "Episode: Money for Nothing",
+            "Source: https://www.holby.tv/s10-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67592",
+        "question": "Who wrote ‘Money for Nothing’, the second episode of Casualty's tenth series?",
+        "answers": [
+            "Joanne Maguire",
+            "Rob Gittins",
+            "Lisa Evans",
+            "Keith Temple"
+        ],
+        "correctAnswer": "Rob Gittins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Money for Nothing",
+            "Source: https://www.holby.tv/s10-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67593",
+        "question": "Which colleague's husband does Charlie meet for the first time in ‘Sacrifice’?",
+        "answers": [
+            "Baz's",
+            "Kate's",
+            "Rachel's",
+            "Jude's"
+        ],
+        "correctAnswer": "Baz's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Relationships",
+            "Episode: Sacrifice",
+            "Source: https://www.holby.tv/s10-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67594",
+        "question": "Who wrote the September 1995 episode ‘Sacrifice’?",
+        "answers": [
+            "Rob Gittins",
+            "Billy Hamon",
+            "Keith Temple",
+            "Ashley Pharoah"
+        ],
+        "correctAnswer": "Keith Temple",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Sacrifice",
+            "Source: https://www.holby.tv/s10-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67595",
+        "question": "What diagnosis replaces the initial suspicion of malaria in the 7 October 1995 episode?",
+        "answers": [
+            "Weil's disease",
+            "Dengue fever",
+            "Typhoid fever",
+            "Hepatitis A"
+        ],
+        "correctAnswer": "Weil's disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Patient cases",
+            "Episode: Outside Bulawayo",
+            "Source: https://www.holby.tv/s10-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67596",
+        "question": "What does Kate remove after a patient has glued it to his head in the 7 October 1995 episode?",
+        "answers": [
+            "A fancy-dress hat",
+            "A pair of glasses",
+            "A hearing aid",
+            "A wig"
+        ],
+        "correctAnswer": "A wig",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest cases",
+            "Episode: Outside Bulawayo",
+            "Source: https://www.holby.tv/s10-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67597",
+        "question": "What does Kate remove from a man's throat in ‘Halfway House’?",
+        "answers": [
+            "A fishbone",
+            "A toothpick",
+            "A piece of wire",
+            "A chicken bone"
+        ],
+        "correctAnswer": "A fishbone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Patient cases",
+            "Episode: Halfway House",
+            "Source: https://www.holby.tv/s10-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67598",
+        "question": "What occasion have Charlie and Baz forgotten when they arrange to see each other in ‘Halfway House’?",
+        "answers": [
+            "Baz's birthday",
+            "Peter's retirement party",
+            "Baz's wedding anniversary",
+            "Charlie's birthday"
+        ],
+        "correctAnswer": "Baz's wedding anniversary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Relationships",
+            "Episode: Halfway House",
+            "Source: https://www.holby.tv/s10-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67599",
+        "question": "Where is the woman struck by the pregnant barrister's car in ‘Compensation’?",
+        "answers": [
+            "On a motorway slip road",
+            "On a zebra crossing",
+            "At a petrol station",
+            "In a car park"
+        ],
+        "correctAnswer": "On a zebra crossing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest cases",
+            "Episode: Compensation",
+            "Source: https://www.holby.tv/s10-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67600",
+        "question": "Who wrote the October 1995 episode ‘Compensation’?",
+        "answers": [
+            "Joanne Maguire",
+            "Lisa Evans",
+            "Ann Marie di Mambro",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Joanne Maguire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Compensation",
+            "Source: https://www.holby.tv/s10-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67601",
+        "question": "Which union role is Jude nominated for in ‘Turning Point’?",
+        "answers": [
+            "Regional organiser",
+            "Shop steward",
+            "Branch treasurer",
+            "Branch secretary"
+        ],
+        "correctAnswer": "Shop steward",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Career",
+            "Episode: Turning Point",
+            "Source: https://www.holby.tv/s10-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67602",
+        "question": "Who wrote ‘Turning Point’, broadcast in October 1995?",
+        "answers": [
+            "Keith Temple",
+            "Ashley Pharoah",
+            "David Joss Buckley",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Turning Point",
+            "Source: https://www.holby.tv/s10-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67603",
+        "question": "Why is the younger of two brothers beaten up in ‘Battling On’?",
+        "answers": [
+            "His mother's creditors are sending her a warning",
+            "He is mistaken for a shoplifter",
+            "He has reported a burglary",
+            "He has refused to fix a sporting contest"
+        ],
+        "correctAnswer": "His mother's creditors are sending her a warning",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest cases",
+            "Episode: Battling On",
+            "Source: https://www.holby.tv/s10-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67604",
+        "question": "Who wrote ‘Battling On’, broadcast in November 1995?",
+        "answers": [
+            "Ann Marie di Mambro",
+            "Joanne Maguire",
+            "Lisa Evans",
+            "Lilie Ferrari"
+        ],
+        "correctAnswer": "Ann Marie di Mambro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Battling On",
+            "Source: https://www.holby.tv/s10-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67605",
+        "question": "Who wrote ‘Hit and Run’, the November 1995 Casualty episode featuring Hannah?",
+        "answers": [
+            "David Richard-Fox",
+            "Tony Needham",
+            "Rob Gittins",
+            "Billy Hamon"
+        ],
+        "correctAnswer": "Billy Hamon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Hit and Run",
+            "Source: https://www.holby.tv/s10-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67606",
+        "question": "Who wrote the November 1995 episode ‘When All Else Fails’?",
+        "answers": [
+            "David Richard-Fox",
+            "Andrew Holden",
+            "Tony Needham",
+            "Billy Hamon"
+        ],
+        "correctAnswer": "Tony Needham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: When All Else Fails",
+            "Source: https://www.holby.tv/s10-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67607",
+        "question": "At what event is the vicar due to officiate in ‘Release’?",
+        "answers": [
+            "A wedding",
+            "A christening",
+            "A funeral",
+            "A harvest festival"
+        ],
+        "correctAnswer": "A wedding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest cases",
+            "Episode: Release",
+            "Source: https://www.holby.tv/s10-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67608",
+        "question": "Who wrote ‘Release’, the Casualty episode broadcast on 25 November 1995?",
+        "answers": [
+            "Keith Temple",
+            "David Richard-Fox",
+            "Andrew Holden",
+            "Rob Gittins"
+        ],
+        "correctAnswer": "David Richard-Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Release",
+            "Source: https://www.holby.tv/s10-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67609",
+        "question": "What medical emergency proves fatal to one of the men trying to rescue an overboard passenger in ‘Bringing It All Back Home’?",
+        "answers": [
+            "A heart attack",
+            "An electric shock",
+            "A stroke",
+            "An asthma attack"
+        ],
+        "correctAnswer": "A heart attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest cases",
+            "Episode: Bringing It All Back Home",
+            "Source: https://www.holby.tv/s10-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67610",
+        "question": "Who wrote ‘Bringing It All Back Home’, the 1995 episode featuring a pleasure cruiser accident?",
+        "answers": [
+            "Keith Temple",
+            "David Richard-Fox",
+            "Tony Needham",
+            "Rob Gittins"
+        ],
+        "correctAnswer": "Rob Gittins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Bringing It All Back Home",
+            "Source: https://www.holby.tv/s10-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67611",
+        "question": "What was the injured Army officer's wife during the Gulf War in the 1995 episode ‘All’s Fair’?",
+        "answers": [
+            "An army cook",
+            "A war correspondent",
+            "An ambulance driver",
+            "An army nurse"
+        ],
+        "correctAnswer": "An army nurse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest characters",
+            "Episode: All’s Fair",
+            "Source: https://www.holby.tv/s10-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67612",
+        "question": "What had a student unknowingly eaten before falling from a window in the 1995 episode ‘All’s Fair’?",
+        "answers": [
+            "A curry containing peanuts",
+            "A pudding containing cough medicine",
+            "A sandwich containing sleeping tablets",
+            "A cake containing cannabis"
+        ],
+        "correctAnswer": "A cake containing cannabis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Guest cases",
+            "Episode: All’s Fair",
+            "Source: https://www.holby.tv/s10-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67613",
+        "question": "What complication does Mike identify after a salesman collapses following an operation in ‘Shame the Devil’?",
+        "answers": [
+            "A collapsed lung",
+            "A wound infection",
+            "A ruptured appendix",
+            "A blood clot"
+        ],
+        "correctAnswer": "A blood clot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Patient cases",
+            "Episode: Shame the Devil",
+            "Source: https://www.holby.tv/s10-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67614",
+        "question": "Who agrees to go to a fundraising ball with Laura in ‘Shame the Devil’?",
+        "answers": [
+            "Matt",
+            "Charlie",
+            "Ash",
+            "Mike"
+        ],
+        "correctAnswer": "Ash",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Staff storylines",
+            "Episode: Shame the Devil",
+            "Source: https://www.holby.tv/s10-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67615",
+        "question": "Who organises the staff Christmas party in ‘Lost Boys’?",
+        "answers": [
+            "Jude Korcanik",
+            "Rachel Longworth",
+            "Laura Milburn",
+            "Kate Miller"
+        ],
+        "correctAnswer": "Laura Milburn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Staff storylines",
+            "Episode: Lost Boys",
+            "Source: https://www.holby.tv/s10-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67616",
+        "question": "What condition does choirboy Sam develop after being swept away by the river in ‘Lost Boys’?",
+        "answers": [
+            "Hypothermia",
+            "Heatstroke",
+            "Pneumonia",
+            "Anaphylaxis"
+        ],
+        "correctAnswer": "Hypothermia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Patient cases",
+            "Episode: Lost Boys",
+            "Source: https://www.holby.tv/s10-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67617",
+        "question": "Whose bag is stolen from a locker in ‘Castles in the Air’?",
+        "answers": [
+            "Jude's",
+            "Laura's",
+            "Baz's",
+            "Rachel's"
+        ],
+        "correctAnswer": "Jude's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Staff storylines",
+            "Episode: Castles in the Air",
+            "Source: https://www.holby.tv/s10-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67618",
+        "question": "Who wrote ‘Castles in the Air’, the final Casualty broadcast of 1995?",
+        "answers": [
+            "Rob Gittins",
+            "David Joss Buckley",
+            "Ashley Pharoah",
+            "Andrew Holden"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Production",
+            "Episode: Castles in the Air",
+            "Source: https://www.holby.tv/s10-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_10"
+        ]
+    },
+    {
+        "id": "tv_67619",
+        "question": "Which programme won the 1995 National Television Award for Drama, for which Casualty was shortlisted?",
+        "answers": [
+            "Cracker",
+            "Soldier Soldier",
+            "Heartbeat",
+            "Band of Gold"
+        ],
+        "correctAnswer": "Soldier Soldier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1995",
+            "Casualty (1995)",
+            "Awards",
+            "Source: https://www.nationaltvawards.com/winners",
+            "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Casualty"
+        ]
     }
 ];

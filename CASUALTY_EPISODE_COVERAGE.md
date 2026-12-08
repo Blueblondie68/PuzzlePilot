@@ -195,6 +195,41 @@ The original award questions are retained. [BAFTA Drama Series](https://www.baft
 
 The three existing BAFTA questions remain in the pack. The [Television results](https://www.bafta.org/awards/television/?award-year=1994) and [TV Craft results](https://www.bafta.org/awards/tv-craft/?award-year=1994) record the nominations.
 
+## 1995 · Pack 1156
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 14 Jan | [End of the Road](https://www.holby.tv/s9-e14/) | 64282, 64283 | 67568, 67569 | Verify the Elvis event setting and guest cast |
+| 21 Jan | [Learning Curve](https://www.holby.tv/s9-e15/) | 64284, 64285 | 67570, 67571 | Confirm the newborn’s later care and the shed location |
+| 28 Jan | [Stitching the Surface](https://www.holby.tv/s9-e16/) | 64286 | 67572, 67573 | Verify Beth’s final outcome and the station filming |
+| 4 Feb | [Heartbreak Hotel](https://www.holby.tv/s9-e17/) | 64287, 64288 | 67574, 67575 | Confirm the prison filming site and guest roles |
+| 11 Feb | [Trials and Tribulations](https://www.holby.tv/s9-e18/) | 64289, 64290, 64291 | 67576, 67577 | Reconcile title variants and check Jen’s outcome |
+| 18 Feb | [Out of Time](https://www.holby.tv/s9-e19/) | 64292, 64293 | 67578 | Verify guest credits and the patient outcome |
+| 25 Feb | [Branded](https://www.holby.tv/s9-e20/) | 64294 | 67579, 67580 | Check Liz’s family credits and minor patient outcomes |
+| 4 Mar | [Exiles](https://www.holby.tv/s9-e21/) | 64295, 64296 | 67581, 67582 | Confirm the robbery setting and the ice rink location |
+| 11 Mar | [Nobody’s Perfect](https://www.holby.tv/s9-e22/) | 64297, 64298 | 67583, 67584 | Identify the aviation filming and verify guest credits |
+| 18 Mar | [Not Waving but Drowning](https://www.holby.tv/s9-e23/) | 64299, 64300 | 67585, 67586, 67587 | Verify the beach filming and the two patients’ outcomes |
+| 25 Mar | [Duty of Care](https://www.holby.tv/s9-e24/) | 64301, 64302 | 67588 | Confirm farm location and supporting credits |
+| 16 Sep | [Family Values](https://www.holby.tv/s10-e1/) | 64303 | 67589, 67590 | Locate the athletics venue and confirm the injured spectators’ credits |
+| 23 Sep | [Money for Nothing](https://www.holby.tv/s10-e2/) | 64304, 64305 | 67591, 67592 | Verify the original guest billing and the insurance storyline |
+| 30 Sep | [Sacrifice](https://www.holby.tv/s10-e3/) | 64306, 64307 | 67593, 67594 | Confirm the arcade filming and the child’s outcome |
+| 7 Oct | [Outside Bulawayo](https://www.holby.tv/s10-e4/) | 64308, 64309 | 67595, 67596 | Reconcile title spelling and verify the canal filming |
+| 14 Oct | [Halfway House](https://www.holby.tv/s10-e5/) | 64310, 64311 | 67597, 67598 | Identify the residential home and confirm minor guest credits |
+| 21 Oct | [Compensation](https://www.holby.tv/s10-e6/) | 64312, 64313 | 67599, 67600 | Confirm the accident site and patient outcomes |
+| 28 Oct | [Turning Point](https://www.holby.tv/s10-e7/) | 64314, 64315 | 67601, 67602 | Verify the church location and baby’s final outcome |
+| 4 Nov | [Battling On](https://www.holby.tv/s10-e8/) | 64316, 64317 | 67603, 67604 | Confirm patient names and guest billing |
+| 11 Nov | [Hit and Run](https://www.holby.tv/s10-e9/) | 64318 | 67605 | Verify the primary recap and Matt’s family credits |
+| 18 Nov | [When All Else Fails](https://www.holby.tv/s10-e10/) | 64319, 64320 | 67606 | Verify the jockey’s outcome and original guest credits |
+| 25 Nov | [Release](https://www.holby.tv/s10-e11/) | 64321, 64322 | 67607, 67608 | Confirm the wedding location and supporting actors |
+| 2 Dec | [Bringing It All Back Home](https://www.holby.tv/s10-e12/) | 64323, 64324 | 67609, 67610 | Identify the river setting and the boat passengers’ credits |
+| 9 Dec | [All’s Fair](https://www.holby.tv/s10-e13/) | 64325 | 67611, 67612 | Verify boxing venue and conflicting descriptions of the fight |
+| 16 Dec | [Shame the Devil](https://www.holby.tv/s10-e14/) | 64326 | 67613, 67614 | Check the salesman’s eventual outcome and guest cast |
+| 23 Dec | [Lost Boys](https://www.holby.tv/s10-e15/) | 64327, 64328 | 67615, 67616 | Verify choirboy and party credits and river location |
+| 30 Dec | [Castles in the Air](https://www.holby.tv/s10-e16/) | 64329, 64330 | 67617, 67618 | Confirm Mr Kahn’s outcome and New Year guest credits |
+| 1995 | [National Television Awards](https://www.nationaltvawards.com/winners) |  | 67619 | The official NTA archive lists the winner. The shortlist is corroborated by retrospective listings. |
+
+The NTA winner was verified in the official archive and the Casualty shortlist in the [nomination history](https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Casualty).
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.
