@@ -293,6 +293,40 @@ The Writers’ Guild nomination question (tv_67660) uses the year in the [retros
 
 The Newcomer nomination is recorded in the [retrospective awards list](https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Casualty) (tv_67709). The [official NTA archive](https://www.nationaltvawards.com/winners) lists Matthew Marsden as the winner.
 
+## 1998 · Pack 1162
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 3 Jan | [An Eye for an Eye](https://www.holby.tv/s12-e18/) | 64440, 64441 | 67710 | Confirm blackout production details and minor patients |
+| 10 Jan | [Loco Parentis](https://www.holby.tv/s12-e19/) | 64442 | 67711, 67712 | Verify bathroom scene and final clinical outcome |
+| 17 Jan | [Degrees of Separation](https://www.holby.tv/s12-e20/) | 64443, 64444 | 67713, 67714 | Identify race location and confirm the guest credits |
+| 24 Jan | [Secrets](https://www.holby.tv/s12-e21/) | 64445 | 67715, 67716 | Confirm Liam’s later outcome and fundraiser location |
+| 31 Jan | [Love Me Tender](https://www.holby.tv/s12-e22/) | 64446, 64447 | 67717, 67718 | Check exact staff sequence against the broadcast |
+| 7 Feb | [Taking Sides](https://www.holby.tv/s12-e23/) | 64448 | 67719, 67720 | Verify the boxing venue and guest billing |
+| 14 Feb | [We Can Be Heroes](https://www.holby.tv/s12-e24/) | 64449, 64450 | 67721, 67722 | Identify the self-defence filming site and guest credits |
+| 21 Feb | [Everlasting Love – Part One](https://www.holby.tv/s12-e25/) | 64451, 64452 | 67723, 67724 | Identify exterior locations and verify Lamisha’s billing |
+| 28 Feb | [Everlasting Love – Part Two](https://www.holby.tv/s12-e26/) | 64453 | 67725, 67726 | Verify the wedding boat and marina location |
+| 5 Sep | [Internal Inferno – Part One](https://www.holby.tv/s13-e1/) | 64454, 64455 | 67727 | Confirm fire location and other casualties |
+| 6 Sep | [Internal Inferno – Part Two](https://www.holby.tv/s13-e2/) | 64456 | 67728, 67729 | Verify minor fire credits and vehicle rescue filming |
+| 12 Sep | [Honey Bunny](https://www.holby.tv/s13-e3/) | 64457, 64458 | 67730, 67731 | Confirm Robert’s eventual outcome and guest billing |
+| 19 Sep | [The Ties That Bind](https://www.holby.tv/s13-e4/) | 64459, 64460 | 67732 | Verify the broader patient cases and party location |
+| 26 Sep | [Toys and Boys](https://www.holby.tv/s13-e5/) | 64461 | 67733 | Confirm bridge location and full guest cast |
+| 3 Oct | [Eye Spy](https://www.holby.tv/s13-e6/) | 64462 | 67734, 67735 | Locate the church scenes and check the boy’s outcome |
+| 10 Oct | [A Place of Safety](https://www.holby.tv/s13-e7/) | 64463 | 67736 | Confirm the intoxicated patient’s later care and guest credit |
+| 17 Oct | [She Loved the Rain](https://www.holby.tv/s13-e8/) | 64464, 64465 | 67737, 67738 | Verify the minor guest credits and patient outcomes |
+| 24 Oct | [Public Service](https://www.holby.tv/s13-e9/) | 64466 | 67739, 67740 | Verify Kath’s eventual outcome and the house location |
+| 31 Oct | [It’s Good to Talk](https://www.holby.tv/s13-e10/) | 64467 | 67741 | Confirm Danny’s case sequence and guest credits |
+| 7 Nov | [Next of Kin](https://www.holby.tv/s13-e11/) | 64468, 64469 | 67742 | Locate the protest scene and check the remaining patient outcomes |
+| 14 Nov | [Home Truths](https://www.holby.tv/s13-e12/) | 64470, 64471 | 67743, 67744 | Identify the parking location and verify Alice’s credit |
+| 21 Nov | [One from the Heart](https://www.holby.tv/s13-e13/) | 64472, 64473 | 67745 | Verify the minor guest roles and the hallucination storyline |
+| 28 Nov | [Trust](https://www.holby.tv/s13-e14/) | 64474, 64475 | 67746, 67747 | Confirm Rianna’s actual injury cause and guest credits |
+| 5 Dec | [No Place Like Home](https://www.holby.tv/s13-e15/) | 64476 | 67748 | Confirm the residential setting and remaining guest credits |
+| 12 Dec | [Making a Difference](https://www.holby.tv/s13-e16/) | 64477 | 67749, 67750 | Verify the traffic scene location and Mr Taylor’s outcome |
+| 19 Dec | [Miracle on Casualty](https://www.holby.tv/s13-e17/) | 64478, 64479, 64480 | 67751, 67752 | Verify the emergency response and minor Christmas guest credits |
+| 26 Dec | [New Year and All That](https://www.holby.tv/s13-e18/) | 64481, 64482 | 67753, 67754 | Confirm running time and the full crash guest cast |
+
+The Royal Television Society lists the sound award for The Golden Hour under 1998 (tv_67755). The programme itself aired in 1997. [RTS archive](https://rts.org.uk/sites/default/files/file/PDF%27s/Awards/Awards_Archive_February_2011.pdf#page=83)
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.
