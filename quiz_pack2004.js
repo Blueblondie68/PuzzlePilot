@@ -68,7 +68,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Singles",
-      "Source: https://www.hellorayo.co.uk/hits-radio-chilled/entertainment/music/lola-young"
+      "Source: https://www.hellorayo.co.uk/hits-radio-chilled/entertainment/music/lola-young",
+      "Source: https://www.nme.com/the-cover/lola-young-24-06-2024-3767956"
     ],
     "dailyEligible": true
   },
@@ -162,7 +163,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Advertising",
-      "Source: https://www.nme.com/news/music/together-in-electric-dreams-cover-by-lola-young-soundtracks-new-john-lewis-christmas-advert-3087237"
+      "Source: https://www.nme.com/news/music/together-in-electric-dreams-cover-by-lola-young-soundtracks-new-john-lewis-christmas-advert-3087237",
+      "Source: https://www.officialcharts.com/chart-news/lola-young-performs-together-in-electric-dreams-on-the-2021-john-lewis-christmas-advert__34377/"
     ],
     "dailyEligible": true
   },
@@ -185,7 +187,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Film music",
-      "Source: https://www.nme.com/news/music/together-in-electric-dreams-cover-by-lola-young-soundtracks-new-john-lewis-christmas-advert-3087237"
+      "Source: https://www.nme.com/news/music/together-in-electric-dreams-cover-by-lola-young-soundtracks-new-john-lewis-christmas-advert-3087237",
+      "Source: https://www.independent.co.uk/arts-entertainment/music/news/john-lewis-song-electric-dreams-b1951378.html"
     ],
     "dailyEligible": true
   },
@@ -976,7 +979,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://www.allmusic.com/artist/lola-young-mn0003886373"
+      "Source: https://www.allmusic.com/artist/lola-young-mn0003886373",
+      "Source: https://www.qobuz.com/gb-en/album/chromakopia-tyler-the-creator/omhl6vj7u0rmb"
     ],
     "dailyEligible": true
   },
@@ -999,7 +1003,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Albums",
-      "Source: https://www.allmusic.com/artist/lola-young-mn0003886373"
+      "Source: https://www.allmusic.com/artist/lola-young-mn0003886373",
+      "Source: https://www.qobuz.com/gb-en/album/chromakopia-tyler-the-creator/omhl6vj7u0rmb"
     ],
     "dailyEligible": true
   },
@@ -1022,7 +1027,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Collaborations",
-      "Source: https://www.allmusic.com/artist/lola-young-mn0003886373"
+      "Source: https://www.allmusic.com/artist/lola-young-mn0003886373",
+      "Source: https://music.apple.com/us/album/charlie-feat-lil-yachty-single/1775428410"
     ],
     "dailyEligible": true
   },
@@ -1161,7 +1167,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Tours",
-      "Source: https://news.pollstar.com/2025/06/02/lola-young-announces-north-american-headline-tour/"
+      "Source: https://news.pollstar.com/2025/06/02/lola-young-announces-north-american-headline-tour/",
+      "Source: https://www.musicweek.com/labels/read/inside-the-international-lola-young-campaign-as-british-breakthrough-star-makes-us-push/092730"
     ],
     "dailyEligible": true
   },
@@ -1184,7 +1191,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Live performances",
-      "Source: https://v13.net/2025/06/lola-young-confirms-2025-headlining-north-american-tour/"
+      "Source: https://v13.net/2025/06/lola-young-confirms-2025-headlining-north-american-tour/",
+      "Source: https://www.setlist.fm/news/06-25/lola-young-announces-north-american-fall-tour-3d6a1c7"
     ],
     "dailyEligible": true
   },
@@ -1369,7 +1377,8 @@ const questions = [
       "Pop/Rock",
       "EPs",
       "Source: https://readdork.com/album/lola-young-intro",
-      "Source: https://vulpecamusic.com/bands/lola-young/albums/intro/"
+      "Source: https://vulpecamusic.com/bands/lola-young/albums/intro/",
+      "Source: https://music.amazon.co.uk/albums/B081CKJ9LB"
     ],
     "dailyEligible": true
   },
@@ -1392,7 +1401,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Album tracks",
-      "Source: https://readdork.com/album/lola-young-intro"
+      "Source: https://readdork.com/album/lola-young-intro",
+      "Source: https://music.amazon.co.uk/albums/B081CKJ9LB"
     ],
     "dailyEligible": true
   },
@@ -1415,7 +1425,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://readdork.com/album/lola-young-intro"
+      "Source: https://readdork.com/album/lola-young-intro",
+      "Source: https://music.apple.com/us/album/intro/1486320056"
     ],
     "dailyEligible": true
   },
@@ -1463,7 +1474,8 @@ const questions = [
       "EPs",
       "Source: https://lolayoung.lnk.to/AfterMidnight_EP",
       "Source: https://singers.beyouth.me/artist/lola-young",
-      "Source: https://music.apple.com/us/album/blue-2am/1577868029?i=1577868030"
+      "Source: https://music.apple.com/us/album/blue-2am/1577868029?i=1577868030",
+      "Source: https://www.universal-music.co.jp/lola-young/products/00602438498222/"
     ],
     "dailyEligible": true
   },
@@ -1488,7 +1500,8 @@ const questions = [
       "Missing Word",
       "Source: https://lolayoung.lnk.to/AfterMidnight_EP",
       "Source: https://singers.beyouth.me/artist/lola-young",
-      "Source: https://music.apple.com/us/album/blue-2am/1577868029?i=1577868030"
+      "Source: https://music.apple.com/us/album/blue-2am/1577868029?i=1577868030",
+      "Source: https://www.universal-music.co.jp/lola-young/products/00602438498222/"
     ],
     "dailyEligible": true
   },
@@ -1719,7 +1732,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Music videos",
-      "Source: https://www.promonews.tv/videos/2025/05/28/lola-young-one-thing-dave-meyers/91185"
+      "Source: https://www.promonews.tv/videos/2025/05/28/lola-young-one-thing-dave-meyers/91185",
+      "Source: https://digital.abcaudio.com/news/lola-young-delivers-one-thing-fans-along-messy-video"
     ],
     "dailyEligible": true
   },
@@ -1743,7 +1757,8 @@ const questions = [
       "Pop/Rock",
       "Music videos",
       "Source: https://www.desiblitz.com/content/meet-sarah-dattani-tucker-the-brit-asian-director-of-lola-youngs-messy",
-      "Source: https://www.lauraguilera.com/film/messy"
+      "Source: https://www.lauraguilera.com/film/messy",
+      "Source: https://www.promonews.tv/videos/2025/01/10/lola-young-messy-sarah-dattani-tucker/89586"
     ],
     "dailyEligible": true
   },
@@ -1814,7 +1829,8 @@ const questions = [
       "Pop/Rock",
       "Live performances",
       "Source: https://www.youtube.com/watch?v=IYaVAxqbCL0",
-      "Source: https://www.nme.com/news/music/lola-young-opens-up-about-her-healing-journey-and-entering-a-bright-new-chapter-with-new-single-from-down-here-3946860"
+      "Source: https://www.nme.com/news/music/lola-young-opens-up-about-her-healing-journey-and-entering-a-bright-new-chapter-with-new-single-from-down-here-3946860",
+      "Source: https://www.officialcharts.com/chart-news/radio-1-big-weekend-2026-tickets-how-lineup-sunderland/"
     ],
     "dailyEligible": true
   },
@@ -1838,7 +1854,8 @@ const questions = [
       "Pop/Rock",
       "Live performances",
       "Source: https://www.lola-young.com/home/",
-      "Source: https://www.excelsior.com.mx/espectaculos/the-xx-y-lola-young-british-power-y-setlists-inolvidables-corona-capital"
+      "Source: https://www.excelsior.com.mx/espectaculos/the-xx-y-lola-young-british-power-y-setlists-inolvidables-corona-capital",
+      "Source: https://www.setlist.fm/setlist/lola-young/2026/autodromo-hermanos-rodriguez-corona-stage-mexico-city-mexico-7b7412ec.html"
     ],
     "dailyEligible": true
   },
@@ -2028,7 +2045,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/61410/lola-young/"
+      "Source: https://www.officialcharts.com/artist/61410/lola-young/",
+      "Source: https://www.officialcharts.com/charts/singles-sales-chart/20211112/7509/"
     ],
     "dailyEligible": true
   },
@@ -2051,7 +2069,8 @@ const questions = [
       "Artist: Lola Young",
       "Pop/Rock",
       "Singles",
-      "Source: https://music.apple.com/us/album/from-down-here-single/6768357139"
+      "Source: https://music.apple.com/us/album/from-down-here-single/6768357139",
+      "Source: https://www.nme.com/news/music/watch-lola-young-give-james-blake-collab-from-down-here-live-debut-at-radio-1s-big-weekend-3947267"
     ],
     "dailyEligible": true
   },
