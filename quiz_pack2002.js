@@ -1366,6 +1366,886 @@ const questions = [
       "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24054",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which studio at EMI's Abbey Road premises was used to record Cliff's debut album?",
+    "answers": [
+      "Studio 3",
+      "Studio 4",
+      "Studio 2",
+      "Studio 1"
+    ],
+    "correctAnswer": "Studio 2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)",
+      "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/",
+      "Source: https://www.ohboy.org.uk/tv-series/diary/february"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24055",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who produced Cliff Richard's 1959 debut album?",
+    "answers": [
+      "George Martin",
+      "Joe Meek",
+      "Mickie Most",
+      "Norrie Paramor"
+    ],
+    "correctAnswer": "Norrie Paramor",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)",
+      "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24056",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who engineered the recordings for Cliff Richard's debut album?",
+    "answers": [
+      "Malcolm Addey",
+      "Geoff Emerick",
+      "Ken Scott",
+      "Norman Smith"
+    ],
+    "correctAnswer": "Malcolm Addey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)",
+      "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24057",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which UK albums chart position did the debut album Cliff reach?",
+    "answers": [
+      "Number 8",
+      "Number 4",
+      "Number 1",
+      "Number 2"
+    ],
+    "correctAnswer": "Number 4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24058",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the opening track on the original LP Cliff?",
+    "answers": [
+      "Ready Teddy",
+      "Down the Line",
+      "Apron Strings",
+      "My Babe"
+    ],
+    "correctAnswer": "Apron Strings",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24059",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote the instrumental Jet Black on Cliff's debut album?",
+    "answers": [
+      "Hank Marvin",
+      "Bruce Welch",
+      "Tony Meehan",
+      "Jet Harris"
+    ],
+    "correctAnswer": "Jet Harris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24060",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Shadows guitarist composed Driftin', included on Cliff's debut album?",
+    "answers": [
+      "Hank Marvin",
+      "Bruce Welch",
+      "Jet Harris",
+      "Ian Samwell"
+    ],
+    "correctAnswer": "Hank Marvin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24061",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Ritchie Valens song was covered on Cliff Richard's first album?",
+    "answers": [
+      "We Belong Together",
+      "Donna",
+      "La Bamba",
+      "Come On, Let's Go"
+    ],
+    "correctAnswer": "Donna",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24062",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Willie Dixon composition did Cliff cover on his 1959 debut album?",
+    "answers": [
+      "Spoonful",
+      "Little Red Rooster",
+      "My Babe",
+      "Hoochie Coochie Man"
+    ],
+    "correctAnswer": "My Babe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24063",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Gene Vincent number was performed by the Drifters on Cliff's first album?",
+    "answers": [
+      "Race with the Devil",
+      "Bluejean Bop",
+      "Lotta Lovin'",
+      "Be-Bop-A-Lula"
+    ],
+    "correctAnswer": "Be-Bop-A-Lula",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24064",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which vocal group provided backing vocals on Donna and Danny on Cliff's debut album?",
+    "answers": [
+      "Mike Sammes Singers",
+      "The Jordanaires",
+      "The Breakaways",
+      "The Ladybirds"
+    ],
+    "correctAnswer": "Mike Sammes Singers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Backing vocals",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24065",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title given to the French release of Cliff's debut LP: _____ with Cliff Richard.",
+    "answers": [
+      "Swing",
+      "Dance",
+      "Sing",
+      "Rock"
+    ],
+    "correctAnswer": "Dance",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24066",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Elvis Presley song recorded during the debut album sessions was later released on The Rock 'N' Roll Years 1958–1963?",
+    "answers": [
+      "Jailhouse Rock",
+      "Don't Be Cruel",
+      "One Night",
+      "Hound Dog"
+    ],
+    "correctAnswer": "One Night",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Rarities",
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24067",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was Cliff Richard's first conventional studio album, following his live-in-the-studio debut?",
+    "answers": [
+      "Me and My Shadows",
+      "Listen to Cliff",
+      "21 Today",
+      "Cliff Sings"
+    ],
+    "correctAnswer": "Cliff Sings",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24068",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the UK albums chart peak of Cliff Sings?",
+    "answers": [
+      "Number 2",
+      "Number 1",
+      "Number 4",
+      "Number 6"
+    ],
+    "correctAnswer": "Number 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24069",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which drummer played on the orchestral tracks of Cliff Sings as well as being a member of The Shadows?",
+    "answers": [
+      "Clem Cattini",
+      "Tony Meehan",
+      "Brian Bennett",
+      "Bobby Graham"
+    ],
+    "correctAnswer": "Tony Meehan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24070",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Carl Perkins song opens Cliff Sings?",
+    "answers": [
+      "Honey Don't",
+      "Everybody's Trying to Be My Baby",
+      "Blue Suede Shoes",
+      "Matchbox"
+    ],
+    "correctAnswer": "Blue Suede Shoes",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24071",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Doc Pomus and Mort Shuman composition appears on Cliff Sings?",
+    "answers": [
+      "Save the Last Dance for Me",
+      "Teenager in Love",
+      "Little Sister",
+      "The Snake and the Bookworm"
+    ],
+    "correctAnswer": "The Snake and the Bookworm",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24072",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Gershwin brothers song did Cliff record with Norrie Paramor's orchestra for Cliff Sings?",
+    "answers": [
+      "Embraceable You",
+      "I Got Rhythm",
+      "Someone to Watch Over Me",
+      "They Can't Take That Away from Me"
+    ],
+    "correctAnswer": "Embraceable You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24073",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a track on Cliff Sings: The Touch of Your _____.",
+    "answers": [
+      "Heart",
+      "Lips",
+      "Hand",
+      "Love"
+    ],
+    "correctAnswer": "Lips",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24074",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song co-written by Fats Domino and Dave Bartholomew appears on Cliff Sings?",
+    "answers": [
+      "Ain't That a Shame",
+      "I'm in Love Again",
+      "I'm Walkin'",
+      "Blueberry Hill"
+    ],
+    "correctAnswer": "I'm Walkin'",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24075",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What stage name does Bert Rudge adopt in Expresso Bongo?",
+    "answers": [
+      "Johnny Jackson",
+      "Nicky Black",
+      "Danny Williams",
+      "Bongo Herbert"
+    ],
+    "correctAnswer": "Bongo Herbert",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://player.bfi.org.uk/rentals/film/watch-expresso-bongo-1960-online"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24076",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who directed Expresso Bongo, featuring Cliff as a young musician?",
+    "answers": [
+      "Val Guest",
+      "Peter Yates",
+      "Sidney J. Furie",
+      "Sidney Hayers"
+    ],
+    "correctAnswer": "Val Guest",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film production",
+      "Source: https://player.bfi.org.uk/rentals/film/watch-expresso-bongo-1960-online"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24077",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What is the name of Cliff's character in the 1961 film The Young Ones?",
+    "answers": [
+      "Jamie Hopkins",
+      "Nicky Black",
+      "Don",
+      "Bert Rudge"
+    ],
+    "correctAnswer": "Nicky Black",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://vintageclassicsfilm.co.uk/movies/the-young-ones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24078",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who directed the 1961 musical The Young Ones?",
+    "answers": [
+      "Val Guest",
+      "Richard Lester",
+      "Sidney J. Furie",
+      "Peter Yates"
+    ],
+    "correctAnswer": "Sidney J. Furie",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film production",
+      "Source: https://vintageclassicsfilm.co.uk/movies/the-young-ones/",
+      "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24079",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the alternative US title of The Young Ones?",
+    "answers": [
+      "Swingers' Paradise",
+      "British Beat",
+      "It's Great to Be Young",
+      "Wonderful to Be Young"
+    ],
+    "correctAnswer": "Wonderful to Be Young",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24080",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many weeks did the title song of The Young Ones spend at UK number one?",
+    "answers": [
+      "Six",
+      "Two",
+      "Four",
+      "Eight"
+    ],
+    "correctAnswer": "Six",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://vintageclassicsfilm.co.uk/movies/the-young-ones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24081",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who directed Cliff Richard in Summer Holiday?",
+    "answers": [
+      "Richard Lester",
+      "Peter Yates",
+      "Val Guest",
+      "Sidney Hayers"
+    ],
+    "correctAnswer": "Peter Yates",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film production",
+      "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us",
+      "Source: https://www.tcm.com/articles/443066/summer-holiday-1963"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24082",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which character did Cliff Richard play in Summer Holiday?",
+    "answers": [
+      "Steve",
+      "Edwin",
+      "Don",
+      "Cyril"
+    ],
+    "correctAnswer": "Don",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.tcm.com/articles/443066/summer-holiday-1963"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24083",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which actress played Barbara Winters opposite Cliff in Summer Holiday?",
+    "answers": [
+      "Una Stubbs",
+      "Susan Hampshire",
+      "Carole Gray",
+      "Lauri Peters"
+    ],
+    "correctAnswer": "Lauri Peters",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.tcm.com/articles/443066/summer-holiday-1963"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24084",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Under what alternative title was Wonderful Life released in the United States?",
+    "answers": [
+      "Swingers' Paradise",
+      "Wonderful to Be Young",
+      "Holiday in the Sun",
+      "The Beach Boys"
+    ],
+    "correctAnswer": "Swingers' Paradise",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24085",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which actress was Cliff's leading lady in Wonderful Life?",
+    "answers": [
+      "Carole Gray",
+      "Susan Hampshire",
+      "Lauri Peters",
+      "Viviane Ventura"
+    ],
+    "correctAnswer": "Susan Hampshire",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24086",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which director made the 1966 Cliff Richard film Finders Keepers?",
+    "answers": [
+      "Val Guest",
+      "Richard Lester",
+      "Sidney Hayers",
+      "Peter Yates"
+    ],
+    "correctAnswer": "Sidney Hayers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film production",
+      "Source: https://www.bbfc.co.uk/release/finders-keepers-q29sbgvjdglvbjpwwc0yntc2mda"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24087",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song did Cliff perform with The Shadows for the 1966 film Thunderbirds Are Go?",
+    "answers": [
+      "The Minute You're Gone",
+      "On the Beach",
+      "I Could Easily Fall (in Love with You)",
+      "Shooting Star"
+    ],
+    "correctAnswer": "Shooting Star",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film music",
+      "Source: https://thestrangebrew.co.uk/cliff-richard-post-beatles/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24088",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which American singer appeared with Cliff in a 1964 ATV television special?",
+    "answers": [
+      "Liza Minnelli",
+      "Doris Day",
+      "Connie Francis",
+      "Peggy Lee"
+    ],
+    "correctAnswer": "Liza Minnelli",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24089",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which ITV regional broadcaster made a six-part gospel series with Cliff in 1969?",
+    "answers": [
+      "Southern",
+      "Tyne Tees",
+      "Granada",
+      "Anglia"
+    ],
+    "correctAnswer": "Tyne Tees",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24090",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which compilation album appeared in 1969 to mark Cliff's enduring success?",
+    "answers": [
+      "Private Collection",
+      "The Whole Story",
+      "The Best of Cliff",
+      "40 Golden Greats"
+    ],
+    "correctAnswer": "The Best of Cliff",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24091",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which cathedral did Cliff Richard sing in during 1973?",
+    "answers": [
+      "Durham Cathedral",
+      "York Minster",
+      "Canterbury Cathedral",
+      "St Paul's Cathedral"
+    ],
+    "correctAnswer": "St Paul's Cathedral",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Gospel",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
   }
 ];
 
