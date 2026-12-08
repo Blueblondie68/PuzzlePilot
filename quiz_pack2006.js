@@ -1754,7 +1754,8 @@ const questions = [
       "Pop",
       "US charts",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
-      "Source: https://musicchartsarchive.com/artists/chappell-roan"
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1778,7 +1779,8 @@ const questions = [
       "Pop",
       "US charts",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
-      "Source: https://musicchartsarchive.com/artists/chappell-roan"
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1802,7 +1804,8 @@ const questions = [
       "Pop",
       "US charts",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
-      "Source: https://musicchartsarchive.com/artists/chappell-roan"
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1826,7 +1829,8 @@ const questions = [
       "Pop",
       "US charts",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
-      "Source: https://musicchartsarchive.com/artists/chappell-roan"
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1850,7 +1854,8 @@ const questions = [
       "Pop",
       "US charts",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
-      "Source: https://musicchartsarchive.com/artists/chappell-roan"
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1898,7 +1903,8 @@ const questions = [
       "UK charts",
       "Source: https://www.officialcharts.com/artist/chappell-roan/",
       "Source: https://www.officialcharts.com/charts/end-of-year-singles-chart/20240101/37501/",
-      "Source: https://www.officialcharts.com/chart-news/the-official-biggest-songs-of-2024/"
+      "Source: https://www.officialcharts.com/chart-news/the-official-biggest-songs-of-2024/",
+      "Source: https://www.officialcharts.com/songs/chappell-roan-good-luck-babe/"
     ],
     "dailyEligible": true
   },
@@ -2355,12 +2361,12 @@ const questions = [
     "topic": "Chappell Roan",
     "question": "Who shares a songwriting credit with Chappell Roan on Sugar High?",
     "answers": [
-      "Phili Stelios",
+      "Stelios Phili",
       "Andrew Wells",
       "Eric Leva",
       "Jonah Shy"
     ],
-    "correctAnswer": "Phili Stelios",
+    "correctAnswer": "Stelios Phili",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -2368,7 +2374,9 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
-      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283",
+      "Source: https://skyvalleyrecords.com/products/chappell-roan-school-nights-lp-import",
+      "Source: https://tone.tr/en/song/sugar-high"
     ],
     "dailyEligible": true
   },
@@ -2484,7 +2492,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/chappell-roan"
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -2507,7 +2516,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/chappell-roan"
+      "Source: https://musicchartsarchive.com/artists/chappell-roan",
+      "Source: https://www.chartlinehits.com/artist/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -2578,6 +2588,191 @@ const questions = [
       "Pop",
       "Production",
       "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24947",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who co-wrote Good Luck, Babe! with Chappell Roan and Dan Nigro?",
+    "answers": [
+      "Justin Tranter",
+      "Amy Allen",
+      "Julia Michaels",
+      "Casey Smith"
+    ],
+    "correctAnswer": "Justin Tranter",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.iamchappellroan.com/glbcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24948",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which demo appeared alongside Good Luck, Babe! on its single release?",
+    "answers": [
+      "School Nights",
+      "Sugar High",
+      "Meantime",
+      "Read & Make Out"
+    ],
+    "correctAnswer": "Read & Make Out",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "B-sides",
+      "Source: https://www.iamchappellroan.com/glbcredits/",
+      "Source: https://musicbrainz.org/release/5e8b5578-9094-4086-8aef-76aededf968c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24949",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who produced the demo Read & Make Out?",
+    "answers": [
+      "Andrew Wells",
+      "Ryan Linvill",
+      "Chappell Roan",
+      "Dan Nigro"
+    ],
+    "correctAnswer": "Chappell Roan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Production",
+      "Source: https://www.iamchappellroan.com/glbcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24950",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who shares a songwriting credit with Chappell Roan and Dan Nigro on The Giver?",
+    "answers": [
+      "Morgan St. Jean",
+      "Paul Cartwright",
+      "Justin Tranter",
+      "Skyler Stonestreet"
+    ],
+    "correctAnswer": "Paul Cartwright",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/the-giver-chappell-roan/b4rwzw3d99mvc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24951",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What position did The Giver debut at on Billboard's Hot Country Songs chart?",
+    "answers": [
+      "1",
+      "2",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://www.rttnews.com/story.aspx?Id=3524870"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24952",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who directed the music video for the 2026 remix of Expectations featuring Chappell Roan?",
+    "answers": [
+      "Amber Grace Johnson",
+      "Jackie! Zhou",
+      "Hadley Hillel",
+      "Bardia Zeinali"
+    ],
+    "correctAnswer": "Bardia Zeinali",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Music videos",
+      "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24953",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which music festival organised by Olivia Rodrigo featured Chappell Roan in August 2026?",
+    "answers": [
+      "Governors Ball",
+      "Outside Lands",
+      "Daisy Chain Fields",
+      "All Things Go"
+    ],
+    "correctAnswer": "Daisy Chain Fields",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Festivals",
+      "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24954",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which Billboard airplay chart did Good Luck, Babe! become Chappell Roan's first number one on in September 2024?",
+    "answers": [
+      "Adult R&B Airplay",
+      "Pop Airplay",
+      "Country Airplay",
+      "Rock Airplay"
+    ],
+    "correctAnswer": "Pop Airplay",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://www.yahoo.com/entertainment/chappell-roan-crowns-pop-airplay-145955826.html"
     ],
     "dailyEligible": true
   }
