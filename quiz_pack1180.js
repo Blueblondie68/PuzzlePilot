@@ -2758,5 +2758,1133 @@ module.exports = [
             "Awards",
             "Source: https://www.digitalspy.com/soaps/a64083/inside-soap-awards-2007-the-nominations/?page=4"
         ]
+    },
+    {
+        "id": "tv_68177",
+        "question": "What has the delivery driver been drinking before Nathan’s mother locks him in her spare room in Casualty’s ‘Fish Out of Water’?",
+        "answers": [
+            "Vinegar",
+            "Cooking oil",
+            "Antifreeze",
+            "Energy drinks"
+        ],
+        "correctAnswer": "Antifreeze",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Patient cases",
+            "Source: https://www.imdb.com/title/tt0096555/episodes/?year=2007",
+            "Episode: Fish Out of Water",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68178",
+        "question": "Whom does Harry comfort on Maggie’s advice to be more approachable during his election campaign in Casualty’s ‘Stormy Weather’?",
+        "answers": [
+            "Nadia Talianos",
+            "Kelsey Phillips",
+            "Alice Chantrey",
+            "Ruth Winters"
+        ],
+        "correctAnswer": "Alice Chantrey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Stormy Weather",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68179",
+        "question": "Who suspends Harry after persuading Alice to make a formal complaint in Casualty’s ‘The Personal Touch’?",
+        "answers": [
+            "Selena Donovan",
+            "Maggie Coldwell",
+            "Nathan Spencer",
+            "Charlie Fairhead"
+        ],
+        "correctAnswer": "Nathan Spencer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: The Personal Touch",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68180",
+        "question": "Where does Sam find Alice crying after she complains about Harry in Casualty’s ‘Countdown’?",
+        "answers": [
+            "In the staffroom",
+            "In reception",
+            "In the ambulance bay",
+            "In the hospital library"
+        ],
+        "correctAnswer": "In the staffroom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Countdown",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68181",
+        "question": "Who directed the February 2007 Casualty episode ‘The Silence of Friends’?",
+        "answers": [
+            "Rupert Such",
+            "Craig Lines",
+            "Nic Phillips",
+            "Brett Fallis"
+        ],
+        "correctAnswer": "Rupert Such",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: The Silence of Friends",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68182",
+        "question": "Who wrote ‘No Return’, the Casualty episode in which Harry is elected to Parliament?",
+        "answers": [
+            "Mark Catley",
+            "Andrew Clifford",
+            "Jason Sutton",
+            "Peter Mills"
+        ],
+        "correctAnswer": "Andrew Clifford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: No Return",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68183",
+        "question": "Which two colleagues does Nathan see embracing when he goes to apologise in Casualty’s ‘The Miracle on Harry’s Last Shift’?",
+        "answers": [
+            "Harry and Selena",
+            "Guppy and Nadia",
+            "Maggie and Charlie",
+            "Jeff and Dixie"
+        ],
+        "correctAnswer": "Harry and Selena",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: The Miracle on Harry's Last Shift",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68184",
+        "question": "Which nurse takes an immediate dislike to Nadia on her first shift in Casualty’s ‘The Killing Floor’?",
+        "answers": [
+            "Alice Chantrey",
+            "Maggie Coldwell",
+            "Selena Donovan",
+            "Kelsey Phillips"
+        ],
+        "correctAnswer": "Kelsey Phillips",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: The Killing Floor",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68185",
+        "question": "Who directed the February 2007 Casualty episode ‘The Killing Floor’?",
+        "answers": [
+            "Rupert Such",
+            "Brett Fallis",
+            "Rob MacGillivray",
+            "Craig Lines"
+        ],
+        "correctAnswer": "Craig Lines",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://www.imdb.com/title/tt0971441/fullcredits/",
+            "Episode: The Killing Floor",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68186",
+        "question": "Which doctor does Nadia persuade to give a patient a suppository in the first part of Casualty’s ‘Combat Indicators’?",
+        "answers": [
+            "Adam Trueman",
+            "Guppy Sandhu",
+            "Harry Harper",
+            "Theo Lambert"
+        ],
+        "correctAnswer": "Guppy Sandhu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Combat Indicators – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68187",
+        "question": "Where was the reporter taking photographs when the explosion happened in the second part of Casualty’s ‘Combat Indicators’?",
+        "answers": [
+            "In a school playground",
+            "In a churchyard",
+            "In a shopping precinct",
+            "In a railway cutting"
+        ],
+        "correctAnswer": "In a churchyard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Combat Indicators – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68188",
+        "question": "What fundraising event does Sam persuade Angus Deayton to help with in Casualty’s ‘Sweet Charity’?",
+        "answers": [
+            "A talent contest",
+            "A raffle",
+            "A sponsored walk",
+            "An auction"
+        ],
+        "correctAnswer": "An auction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Special episodes",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Sweet Charity",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68189",
+        "question": "Who wrote the March 2007 Casualty episode ‘A World Elsewhere’?",
+        "answers": [
+            "Sasha Hails",
+            "Ray Brooking",
+            "Gaby Chiappe",
+            "Linda Thompson"
+        ],
+        "correctAnswer": "Sasha Hails",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: A World Elsewhere",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68190",
+        "question": "Which card game is Stevie dealing when Stitch spots a scam in Casualty’s ‘Stitch’?",
+        "answers": [
+            "Baccarat",
+            "Bridge",
+            "Blackjack",
+            "Poker"
+        ],
+        "correctAnswer": "Blackjack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Stitch",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68191",
+        "question": "Who wrote the March 2007 Casualty episode ‘Life’s Too Short’?",
+        "answers": [
+            "Gaby Chiappe",
+            "Robin Mukherjee",
+            "Gregory Evans",
+            "Linda Thompson"
+        ],
+        "correctAnswer": "Linda Thompson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Life's too Short",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68192",
+        "question": "Which branch of medical training does Stitch encourage Guppy to pursue in Casualty’s ‘Day One’?",
+        "answers": [
+            "Surgery",
+            "General practice",
+            "Psychiatry",
+            "Radiology"
+        ],
+        "correctAnswer": "Surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Career",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Day One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68193",
+        "question": "Which of the two war veterans dies after his life-support equipment is tampered with in Casualty’s ‘Lost in the Rough’?",
+        "answers": [
+            "Mark",
+            "Reg",
+            "Tom",
+            "Dave"
+        ],
+        "correctAnswer": "Reg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Lost in the Rough",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68194",
+        "question": "Who worries that Stitch is a bad influence on Guppy in Casualty’s ‘Lush’?",
+        "answers": [
+            "Tess Bateman",
+            "Charlie Fairhead",
+            "Dixie Dixon",
+            "Jeff Collier"
+        ],
+        "correctAnswer": "Charlie Fairhead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Lush",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68195",
+        "question": "Where does Josh have to return to helping a patient in Casualty’s ‘Aliens’?",
+        "answers": [
+            "On a plane",
+            "On a ferry",
+            "On a coach",
+            "On a train"
+        ],
+        "correctAnswer": "On a plane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Medical emergency",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Aliens",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68196",
+        "question": "Which injury proves fatal to Lucy’s boyfriend Matt in Casualty’s ‘Close Encounters’?",
+        "answers": [
+            "A punctured lung",
+            "A brain injury",
+            "A ruptured spleen",
+            "A spinal injury"
+        ],
+        "correctAnswer": "A brain injury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Close Encounters",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68197",
+        "question": "What are the names of Coleen’s two sons, whom Nathan looks after in Casualty’s ‘Close Encounters’?",
+        "answers": [
+            "Mike and Dave",
+            "Tom and Reg",
+            "Jason and Ellis",
+            "Stan and Archie"
+        ],
+        "correctAnswer": "Stan and Archie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Close Encounters",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68198",
+        "question": "Whose instructions does Greg ignore when he goes into a pit to rescue a trapped boy in Casualty’s ‘A Long Way from Home’?",
+        "answers": [
+            "Jeff Collier’s",
+            "Dixie Dixon’s",
+            "Josh Griffiths’s",
+            "Cyd Pyke’s"
+        ],
+        "correctAnswer": "Dixie Dixon’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Rescue",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: A Long Way from Home",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68199",
+        "question": "Who experiences flashbacks to a knife attack in Casualty’s ‘Communion’?",
+        "answers": [
+            "Josh Griffiths",
+            "Greg Fallon",
+            "Charlie Fairhead",
+            "Guppy Sandhu"
+        ],
+        "correctAnswer": "Josh Griffiths",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Communion",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68200",
+        "question": "What discovery reminds Selena of her terminated pregnancy in Casualty’s ‘Entropy’?",
+        "answers": [
+            "An ultrasound photograph",
+            "A maternity ward letter",
+            "A newborn’s hospital bracelet",
+            "An abandoned baby"
+        ],
+        "correctAnswer": "An abandoned baby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Entropy",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68201",
+        "question": "Who co-wrote Casualty’s ‘It Never Rains...’ with Jason Sutton?",
+        "answers": [
+            "Jack Kelsey",
+            "Stephen McAteer",
+            "Gary Parker",
+            "Chris Boiling"
+        ],
+        "correctAnswer": "Chris Boiling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: It Never Rains...",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68202",
+        "question": "What animal bites Cyd in Casualty’s ‘Lie to Me’?",
+        "answers": [
+            "A rat",
+            "A fox",
+            "A snake",
+            "A dog"
+        ],
+        "correctAnswer": "A snake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Lie to Me",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68203",
+        "question": "Who directed the July 2007 Casualty episode ‘The Fires Within’?",
+        "answers": [
+            "Robert Knights",
+            "Paul Norton Walker",
+            "Jim Loach",
+            "Nigel Douglas"
+        ],
+        "correctAnswer": "Paul Norton Walker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: The Fires Within",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68204",
+        "question": "Who tries to keep Dixie and Greg apart in Casualty’s ‘Walking the Line’?",
+        "answers": [
+            "Josh Griffiths",
+            "Jeff Collier",
+            "Charlie Fairhead",
+            "Cyd Pyke"
+        ],
+        "correctAnswer": "Josh Griffiths",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Walking the Line",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68205",
+        "question": "Who directed the July 2007 Casualty episode ‘Seize the Day’?",
+        "answers": [
+            "David Innes Edwards",
+            "Jim Loach",
+            "Paul Norton Walker",
+            "Robert Knights"
+        ],
+        "correctAnswer": "Jim Loach",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Seize the Day",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68206",
+        "question": "What causes the collapse that Toby responds to on his first shift in Casualty’s ‘My First Day’?",
+        "answers": [
+            "A bomb explosion",
+            "A burst water main",
+            "A flash flood",
+            "A lorry crash"
+        ],
+        "correctAnswer": "A bomb explosion",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Major incident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: My First Day",
+            "Source: https://www.holby.tv/s22-e1/"
+        ]
+    },
+    {
+        "id": "tv_68207",
+        "question": "Who wrote the September 2007 Casualty episode ‘No End of Blame’?",
+        "answers": [
+            "Mark Catley",
+            "Sasha Hails",
+            "Patrick Wilde",
+            "Rachel Flowerday"
+        ],
+        "correctAnswer": "Patrick Wilde",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: No End of Blame",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68208",
+        "question": "Which two staff members face the board over the bombing in Casualty’s ‘Sliding Doors’?",
+        "answers": [
+            "Toby and Ruth",
+            "Adam and Guppy",
+            "Harry and Tess",
+            "Nathan and Charlie"
+        ],
+        "correctAnswer": "Nathan and Charlie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Sliding Doors",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68209",
+        "question": "Who played guest character Marcus Hunt in Casualty’s ‘Sliding Doors’?",
+        "answers": [
+            "Steven Meo",
+            "Matthew Dunster",
+            "Sion Tudor Owen",
+            "Michael Simkins"
+        ],
+        "correctAnswer": "Matthew Dunster",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/158158/casualty-marcus-hunt",
+            "Episode: Sliding Doors",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68210",
+        "question": "Who played Bailey Hunt in Casualty’s ‘Sliding Doors’?",
+        "answers": [
+            "Jolyon Coy",
+            "Mykola Allen",
+            "Eros Vlahos",
+            "Gregory Foreman"
+        ],
+        "correctAnswer": "Mykola Allen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/158161/casualty-bailey-hunt",
+            "Episode: Sliding Doors",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68211",
+        "question": "Who wrote the October 2007 Casualty episode ‘Core Values’?",
+        "answers": [
+            "Michael Jenner",
+            "Ian Kershaw",
+            "Al Smith",
+            "Jason Sutton"
+        ],
+        "correctAnswer": "Al Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Core Values",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68212",
+        "question": "Whom does Josh grow closer to in Casualty’s ‘Inappropriate Behaviour’?",
+        "answers": [
+            "Dixie",
+            "Sajani",
+            "Cyd",
+            "Nadia"
+        ],
+        "correctAnswer": "Sajani",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Inappropriate Behaviour",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68213",
+        "question": "Who played Sajani in Casualty’s 2007 episode ‘My Aim Is True’?",
+        "answers": [
+            "Annette Ekblom",
+            "Angela Bruce",
+            "Sudha Bhuchar",
+            "Rebekka Choudhury"
+        ],
+        "correctAnswer": "Rebekka Choudhury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64760/casualty-22x08-my-aim-is-true",
+            "Episode: My Aim Is True",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68214",
+        "question": "Who played Barry Cottle in Casualty’s ‘My Aim Is True’?",
+        "answers": [
+            "Michael Simkins",
+            "Sion Tudor Owen",
+            "Steven Meo",
+            "Louis Mahoney"
+        ],
+        "correctAnswer": "Sion Tudor Owen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64760/casualty-22x08-my-aim-is-true",
+            "Episode: My Aim Is True",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68215",
+        "question": "Who co-wrote Casualty’s ‘Finding the Words’ with Mark Catley?",
+        "answers": [
+            "Sasha Hails",
+            "Daisy Coulam",
+            "Katharine Way",
+            "Rachel Flowerday"
+        ],
+        "correctAnswer": "Katharine Way",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Finding the Words",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68216",
+        "question": "Who directed the November 2007 Casualty episode ‘Strangers When We Met’?",
+        "answers": [
+            "Christopher King",
+            "David Bartlett",
+            "Ian Barnes",
+            "Alan Macmillan"
+        ],
+        "correctAnswer": "David Bartlett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Strangers When We Met",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68217",
+        "question": "Who risks his life after a fire breaks out at Louis’s school in Casualty’s ‘How Soon Is Now?’",
+        "answers": [
+            "Greg Fallon",
+            "Josh Griffiths",
+            "Adam Trueman",
+            "Guppy Sandhu"
+        ],
+        "correctAnswer": "Greg Fallon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Rescue",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: How Soon Is Now?",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68218",
+        "question": "Who wrote the December 2007 Casualty episode ‘Inheritance’?",
+        "answers": [
+            "Rachel Flowerday",
+            "Rachel Dawson",
+            "Sasha Hails",
+            "Suzie Smith"
+        ],
+        "correctAnswer": "Rachel Flowerday",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Inheritance",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68219",
+        "question": "Who played Rhona Morrell in Casualty’s ‘Snowball’ in 2007?",
+        "answers": [
+            "Kelly Hunter",
+            "Angela Bruce",
+            "Caroline Langrishe",
+            "Janine Mellor"
+        ],
+        "correctAnswer": "Angela Bruce",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64768/casualty-22x16-snowball",
+            "Episode: Snowball",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68220",
+        "question": "Who played Liam Hendricks in Casualty’s ‘Snowball’ in 2007?",
+        "answers": [
+            "Jolyon Coy",
+            "Gregory Foreman",
+            "Mykola Allen",
+            "Eros Vlahos"
+        ],
+        "correctAnswer": "Eros Vlahos",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64768/casualty-22x16-snowball",
+            "Episode: Snowball",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68221",
+        "question": "Who does Charlie fear was involved in an attack on a shopping centre Father Christmas in Casualty’s 2007 Christmas episode?",
+        "answers": [
+            "His godson Sam",
+            "His son Louis",
+            "His nephew Toby",
+            "His brother Dan"
+        ],
+        "correctAnswer": "His son Louis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: (What's So Funny 'Bout) Peace, Love and Understanding",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68222",
+        "question": "Who wrote the December 2007 Casualty episode in which Zoe Hanna makes her debut?",
+        "answers": [
+            "Sasha Hails",
+            "Suzie Smith",
+            "Rachel Flowerday",
+            "Gert Thomas"
+        ],
+        "correctAnswer": "Sasha Hails",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Production",
+            "Source: https://www.imdb.com/title/tt1159011/fullcredits/",
+            "Episode: Take a Cup of Kindness",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68223",
+        "question": "Which two nurses escape the nightclub uninjured in the 2007 Casualty episode ‘For Auld Lang Syne’?",
+        "answers": [
+            "Alice and Zoe",
+            "Tess and Charlie",
+            "Nadia and Ruth",
+            "Kelsey and Abs"
+        ],
+        "correctAnswer": "Kelsey and Abs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2007",
+            "Casualty (2007)",
+            "Rescue",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: For Auld Lang Syne",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
     }
 ];

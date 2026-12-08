@@ -714,55 +714,55 @@ The Continuing Drama nomination at the 2006 BAFTAs and Greg Fallon’s 21 Novemb
 
 | UK broadcast | Episode | Questions and IDs | Coverage | Further research |
 | --- | --- | --- | --- | --- |
-| 6 Jan | [Fish Out of Water](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65178, 65179, 65180 | rescues, accidents, relationship | Coastal location and fishing cast |
-| 13 Jan | [Stormy Weather](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65181, 65182, 65183 | patient cases, rescues | Storm filming locations and family credits |
-| 20 Jan | [The Personal Touch](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65184, 65185, 65186 | patient cases, career, production | Professor, student and schoolchild guest credits |
-| 27 Jan | [Countdown](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65187, 65188, 65189 | career, guest characters, patient cases | School, burglary and patient guest credits |
-| 3 Feb | [The Silence of Friends](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65190, 65191, 65192 | patient cases, storyline, relationship | Foster-family credits and medical outcome |
-| 10 Feb | [No Return](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65193, 65194 | career, accidents | Election coverage and station voiceover credit |
-| 17 Feb | [The Miracle on Harry's Last Shift](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65195, 65196, 65197 | arrival, patient cases, cast | Corroborate featured guest roles and BBC script credit |
-| 24 Feb | [The Killing Floor](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65198, 65199 | guest characters, patient outcomes | Abattoir location and supporting credits |
-| 3 Mar | [Combat Indicators – Part One](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65200, 65201 | arrival, patient cases | Verify military doctor casting and warehouse site |
-| 7 Mar | [Combat Indicators – Part Two](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65202, 65203 | major incidents, patient outcomes | Verify field location and rescue guest credits |
-| 10 Mar | [Sweet Charity](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65204, 65205, 65206, 65207 | special episodes, guest cast, production, return | Check additional returning and guest cast |
-| 17 Mar | [A World Elsewhere](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65208, 65209 | accidents, storyline | Shopping-centre site and missing child credits |
-| 18 Mar | [Stitch](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65210, 65211, 65212 | arrival, patient cases, cast | Corroborate casino location and diagnosis wording |
-| 24 Mar | [Life's too Short](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65213, 65214 | guest characters, patient cases | Fire chief and road crash guest credits |
-| 31 Mar | [Day One](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65215, 65216 | storyline, patient cases | Arcade guest credits and patient outcomes |
-| 7 Apr | [Lost in the Rough](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65217, 65218 | accidents, personal history | Golf location and wartime veterans’ credits |
-| 21 Apr | [Lush](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65219, 65220 | storyline, patient cases | Confirm house-fire guest credits and follow-up |
-| 28 Apr | [Aliens](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65221, 65222 | travel, patient cases | Aircraft and airport filming details |
-| 5 May | [Close Encounters](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65223, 65224 | accidents | Confirm guest cast in the two family cases |
-| 19 May | [A Long Way from Home](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65225, 65226 | major incidents, guest characters | Bridge location and shelter guest credits |
+| 6 Jan | [Fish Out of Water](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65178, 65179, 65180, 68177 | rescues, accidents, relationship, patient cases | Coastal location and fishing cast |
+| 13 Jan | [Stormy Weather](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65181, 65182, 65183, 68178 | patient cases, rescues, staff storyline | Storm filming locations and family credits |
+| 20 Jan | [The Personal Touch](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65184, 65185, 65186, 68179 | patient cases, career, production, staff storyline | Professor, student and schoolchild guest credits |
+| 27 Jan | [Countdown](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65187, 65188, 65189, 68180 | career, guest characters, patient cases, staff storyline | School, burglary and patient guest credits |
+| 3 Feb | [The Silence of Friends](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65190, 65191, 65192, 68181 | patient cases, storyline, relationship, production | Foster-family credits and medical outcome |
+| 10 Feb | [No Return](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65193, 65194, 68182 | career, accidents, production | Election coverage and station voiceover credit |
+| 17 Feb | [The Miracle on Harry's Last Shift](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65195, 65196, 65197, 68183 | arrival, patient cases, cast, staff relationships | Corroborate featured guest roles and BBC script credit |
+| 24 Feb | [The Killing Floor](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65198, 65199, 68184, 68185 | guest characters, patient outcomes, staff storyline, production | Abattoir location and supporting credits |
+| 3 Mar | [Combat Indicators – Part One](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65200, 65201, 68186 | arrival, patient cases, staff storyline | Verify military doctor casting and warehouse site |
+| 7 Mar | [Combat Indicators – Part Two](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65202, 65203, 68187 | major incidents, patient outcomes, guest characters | Verify field location and rescue guest credits |
+| 10 Mar | [Sweet Charity](https://en.wikipedia.org/wiki/Casualty_series_21) | 5 · 65204, 65205, 65206, 65207, 68188 | special episodes, guest cast, production, return | Check additional returning and guest cast |
+| 17 Mar | [A World Elsewhere](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65208, 65209, 68189 | accidents, storyline, production | Shopping-centre site and missing child credits |
+| 18 Mar | [Stitch](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65210, 65211, 65212, 68190 | arrival, patient cases, cast, storyline | Corroborate casino location and diagnosis wording |
+| 24 Mar | [Life's too Short](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65213, 65214, 68191 | guest characters, patient cases, production | Fire chief and road crash guest credits |
+| 31 Mar | [Day One](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65215, 65216, 68192 | storyline, patient cases, career | Arcade guest credits and patient outcomes |
+| 7 Apr | [Lost in the Rough](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65217, 65218, 68193 | accidents, personal history, patient outcome | Golf location and wartime veterans’ credits |
+| 21 Apr | [Lush](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65219, 65220, 68194 | storyline, patient cases, staff storyline | Confirm house-fire guest credits and follow-up |
+| 28 Apr | [Aliens](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65221, 65222, 68195 | travel, patient cases, medical emergency | Aircraft and airport filming details |
+| 5 May | [Close Encounters](https://en.wikipedia.org/wiki/Casualty_series_21) | 4 · 65223, 65224, 68196, 68197 | accidents, patient outcome, guest characters | Confirm guest cast in the two family cases |
+| 19 May | [A Long Way from Home](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65225, 65226, 68198 | major incidents, guest characters, rescue | Bridge location and shelter guest credits |
 | 26 May | [The Apostate](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65227, 65228 | patient cases, career | Guest credits for the two poisoning cases |
-| 2 Jun | [Communion](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65229, 65230 | rescues, personal history | Scaffolding location and individual patient names |
+| 2 Jun | [Communion](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65229, 65230, 68199 | rescues, personal history, staff storyline | Scaffolding location and individual patient names |
 | 9 Jun | [Brass in Pocket](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65231, 65232 | career, patient cases | Confirm diagnosis phrasing and party credits |
-| 16 Jun | [Entropy](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65233, 65234 | rescues, relationship | Refuse truck rescue site and guest credits |
-| 23 Jun | [It Never Rains...](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65235, 65236 | accidents, rescues | Verify storm drain and matchmaker patient credits |
-| 30 Jun | [Lie to Me](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65237, 65238 | family, storyline | Corroborate bridge location and family cast |
-| 14 Jul | [The Fires Within](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65239, 65240 | accidents, patient cases | Parachute stunt site and supporting cast |
-| 21 Jul | [Walking the Line](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65241, 65242 | accidents, family | Fairground location and family credits |
-| 28 Jul | [Seize the Day](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65243, 65244 | birth, relationship | Confirm health minister and additional guest credits |
+| 16 Jun | [Entropy](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65233, 65234, 68200 | rescues, relationship, staff storyline | Refuse truck rescue site and guest credits |
+| 23 Jun | [It Never Rains...](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65235, 65236, 68201 | accidents, rescues, production | Verify storm drain and matchmaker patient credits |
+| 30 Jun | [Lie to Me](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65237, 65238, 68202 | family, storyline, patient cases | Corroborate bridge location and family cast |
+| 14 Jul | [The Fires Within](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65239, 65240, 68203 | accidents, patient cases, production | Parachute stunt site and supporting cast |
+| 21 Jul | [Walking the Line](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65241, 65242, 68204 | accidents, family, staff storyline | Fairground location and family credits |
+| 28 Jul | [Seize the Day](https://en.wikipedia.org/wiki/Casualty_series_21) | 3 · 65243, 65244, 68205 | birth, relationship, production | Confirm health minister and additional guest credits |
 | 4 Aug | [To Love You So](https://en.wikipedia.org/wiki/Casualty_series_21) | 2 · 65245, 65246 | storyline, family | Verify supporting cases and series exit credits |
-| 8 Sep | [My First Day](https://www.holby.tv/s22-e1/) | 5 · 65247, 65248, 65249, 65250, 65251 | arrival, cast, rescues | Explosion location and patient-cast credits |
+| 8 Sep | [My First Day](https://www.holby.tv/s22-e1/) | 6 · 65247, 65248, 65249, 65250, 65251, 68206 | arrival, cast, rescues, major incident | Explosion location and patient-cast credits |
 | 9 Sep | [Charlie's Anniversary](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65252, 65253, 65254 | crossover, anniversary, production | Further Holby City continuity and evacuation credits |
 | 15 Sep | [Meltdown](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65255, 65256, 65257 | arrival, cast, family | Confirm Adam’s opening scene location and baby’s guest credits |
-| 22 Sep | [No End of Blame](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65258, 65259, 65260 | arrival, career, cast | Verify studio crash guest names and press timings |
-| 29 Sep | [Sliding Doors](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65261, 65262, 65263 | filming locations, patient cases, departure | Corroborate station props and child guest credit |
-| 6 Oct | [Core Values](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65264, 65265 | departure, guest characters | Military training guest credits and location |
-| 13 Oct | [Inappropriate Behaviour](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65266, 65267 | family, career | Verify road accident and family cast |
-| 20 Oct | [My Aim Is True](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65268, 65269 | patient cases, career | Wedding guest cast and Resus aftermath |
+| 22 Sep | [No End of Blame](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65258, 65259, 65260, 68207 | arrival, career, cast, production | Verify studio crash guest names and press timings |
+| 29 Sep | [Sliding Doors](https://en.wikipedia.org/wiki/Casualty_series_22) | 6 · 65261, 65262, 65263, 68208, 68209, 68210 | filming locations, patient cases, departure, staff storyline, guest cast | Corroborate station props and child guest credit |
+| 6 Oct | [Core Values](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65264, 65265, 68211 | departure, guest characters, production | Military training guest credits and location |
+| 13 Oct | [Inappropriate Behaviour](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65266, 65267, 68212 | family, career, staff relationships | Verify road accident and family cast |
+| 20 Oct | [My Aim Is True](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65268, 65269, 68213, 68214 | patient cases, career, guest cast | Wedding guest cast and Resus aftermath |
 | 27 Oct | [As One Door Closes...](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65270, 65271 | storyline | Corroborate patient and estate filming credits |
-| 3 Nov | [Finding the Words](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65272, 65273 | relationship, accidents | Field accident location and family credits |
+| 3 Nov | [Finding the Words](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65272, 65273, 68215 | relationship, accidents, production | Field accident location and family credits |
 | 10 Nov | [A House Divided](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65274, 65275 | career, production | Guest cast and production credit corroboration |
-| 17 Nov | [Strangers When We Met](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65276, 65277 | career, patient cases | Verify scaffolding incident and guest credits |
-| 24 Nov | [How Soon Is Now?](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65278, 65279, 65280 | storyline, major incidents, cast | Corroborate blog subplot and school location |
-| 1 Dec | [Inheritance](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65281, 65282 | family, career | Verify lecture scene and family case guest credits |
+| 17 Nov | [Strangers When We Met](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65276, 65277, 68216 | career, patient cases, production | Verify scaffolding incident and guest credits |
+| 24 Nov | [How Soon Is Now?](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65278, 65279, 65280, 68217 | storyline, major incidents, cast, rescue | Corroborate blog subplot and school location |
+| 1 Dec | [Inheritance](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65281, 65282, 68218 | family, career, production | Verify lecture scene and family case guest credits |
 | 8 Dec | [Behind Closed Doors](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65283, 65284 | storyline, patient cases | Farm scene location and guest credits |
-| 15 Dec | [Snowball](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65285, 65286 | career, patient cases | Road protest location and student cast |
-| 22 Dec | [(What's So Funny 'Bout) Peace, Love and Understanding](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65287, 65288 | departure, special episodes | Confirm episode title punctuation and guest cases |
-| 29 Dec | [Take a Cup of Kindness](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65289, 65290, 65291 | arrival, cast, storyline | Title also listed as Take a Cup of Kindness Yet; verify BBC listing and club location |
-| 30 Dec | [For Auld Lang Syne](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65292, 65293 | birth, departure | Corroborate shooting guest credits and lift birth details |
+| 15 Dec | [Snowball](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65285, 65286, 68219, 68220 | career, patient cases, guest cast | Road protest location and student cast |
+| 22 Dec | [(What's So Funny 'Bout) Peace, Love and Understanding](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65287, 65288, 68221 | departure, special episodes, family storyline | Confirm episode title punctuation and guest cases |
+| 29 Dec | [Take a Cup of Kindness](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65289, 65290, 65291, 68222 | arrival, cast, storyline, production | Title also listed as Take a Cup of Kindness Yet; verify BBC listing and club location |
+| 30 Dec | [For Auld Lang Syne](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65292, 65293, 68223 | birth, departure, rescue | Corroborate shooting guest credits and lift birth details |
 
 The BAFTA win and Inside Soap Awards nomination are covered by IDs 65294–65295.
 
