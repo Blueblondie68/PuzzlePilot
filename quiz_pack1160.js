@@ -1107,5 +1107,1036 @@ module.exports = [
             "Guest cast",
             "Source: https://www.holby.tv/series-12/"
         ]
+    },
+    {
+        "id": "tv_67667",
+        "question": "Who wrote ‘Hidden Depths’, the first Casualty episode broadcast in 1997?",
+        "answers": [
+            "David Joss Buckley",
+            "Lisa Evans",
+            "Simon Stirling",
+            "Lilie Ferrari"
+        ],
+        "correctAnswer": "Simon Stirling",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Hidden Depths",
+            "Source: https://www.holby.tv/s11-e17/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67668",
+        "question": "Who wrote the January 1997 episode ‘Tall Tales’?",
+        "answers": [
+            "Simon Stirling",
+            "Lilie Ferrari",
+            "David Joss Buckley",
+            "Kate Lock"
+        ],
+        "correctAnswer": "David Joss Buckley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Tall Tales",
+            "Source: https://www.holby.tv/s11-e18/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67669",
+        "question": "Who wrote ‘Déjà Vu’, broadcast in January 1997?",
+        "answers": [
+            "Kate Lock",
+            "Lilie Ferrari",
+            "Barbara Machin",
+            "Lisa Evans"
+        ],
+        "correctAnswer": "Lilie Ferrari",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Déjà Vu",
+            "Source: https://www.holby.tv/s11-e19/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67670",
+        "question": "What collapses while Andy McKenzie is clearing out a neighbour's property in ‘Treasure’?",
+        "answers": [
+            "A greenhouse",
+            "A chimney",
+            "A garden wall",
+            "A well"
+        ],
+        "correctAnswer": "A well",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Guest cases",
+            "Episode: Treasure",
+            "Source: https://www.holby.tv/s11-e20/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67671",
+        "question": "Who wrote ‘Treasure’, the episode featuring the fire at Josh's home?",
+        "answers": [
+            "Lilie Ferrari",
+            "Kate Lock",
+            "Barbara Machin",
+            "Lisa Evans"
+        ],
+        "correctAnswer": "Lisa Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Treasure",
+            "Source: https://www.holby.tv/s11-e20/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67672",
+        "question": "Which writer also directed the February 1997 episode ‘United... by Blood’?",
+        "answers": [
+            "Simon Stirling",
+            "Kate Lock",
+            "Graeme Harper",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: United... by Blood",
+            "Source: https://www.holby.tv/s11-e21/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67673",
+        "question": "What pre-existing condition does the victim of a knife attack have in ‘Make Believe’?",
+        "answers": [
+            "Epilepsy",
+            "Haemophilia",
+            "Asthma",
+            "Diabetes"
+        ],
+        "correctAnswer": "Haemophilia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Guest characters",
+            "Episode: Make Believe",
+            "Source: https://www.holby.tv/s11-e22/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67674",
+        "question": "What illness kills a child while medical student Dominique is observing the department in ‘Make Believe’?",
+        "answers": [
+            "Measles",
+            "Pneumonia",
+            "Glandular fever",
+            "Meningitis"
+        ],
+        "correctAnswer": "Meningitis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Patient cases",
+            "Episode: Make Believe",
+            "Source: https://www.holby.tv/s11-e22/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67675",
+        "question": "Who paints the mural that is unveiled in ‘Monday, Bloody Monday’?",
+        "answers": [
+            "Gloria",
+            "Baz",
+            "Jayne",
+            "Jude"
+        ],
+        "correctAnswer": "Jayne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Staff storylines",
+            "Episode: Monday, Bloody Monday",
+            "Source: https://www.holby.tv/s11-e23/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67676",
+        "question": "Who wrote ‘Monday, Bloody Monday’ and the following episode ‘Perfect Blue’?",
+        "answers": [
+            "Barbara Machin",
+            "Lilie Ferrari",
+            "Kate Lock",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Barbara Machin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Monday, Bloody Monday",
+            "Source: https://www.holby.tv/s11-e23/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67677",
+        "question": "Which consultant opens Jude's chest in resus when she deteriorates in ‘Perfect Blue’?",
+        "answers": [
+            "Jack Hathaway",
+            "Mike Barratt",
+            "Mark Grace",
+            "Richard McCaig"
+        ],
+        "correctAnswer": "Jack Hathaway",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Patient cases",
+            "Episode: Perfect Blue",
+            "Source: https://www.holby.tv/s11-e24/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67678",
+        "question": "Who wrote ‘Give My Love to Esme’, the opening episode of Casualty's twelfth series?",
+        "answers": [
+            "Robin Mukherjee",
+            "Andrew Holden",
+            "Ginnie Hole",
+            "Stephen Wyatt"
+        ],
+        "correctAnswer": "Ginnie Hole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Give My Love to Esme",
+            "Source: https://www.holby.tv/s12-e1/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67679",
+        "question": "What have a pensioner and her younger neighbour been arguing over in the 13 September 1997 episode?",
+        "answers": [
+            "A boundary fence",
+            "A garden shed",
+            "A tree blocking the light",
+            "A parking space"
+        ],
+        "correctAnswer": "A boundary fence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Guest cases",
+            "Episode: Private Lives",
+            "Source: https://www.holby.tv/s12-e2/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67680",
+        "question": "Who wrote the Casualty episode broadcast on 13 September 1997?",
+        "answers": [
+            "Robin Mukherjee",
+            "Ginnie Hole",
+            "Stephen Wyatt",
+            "Peter Bowker"
+        ],
+        "correctAnswer": "Robin Mukherjee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Private Lives",
+            "Source: https://www.holby.tv/s12-e2/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67681",
+        "question": "How does the person who shoots a man inside Holby arrive in ‘Nearest and Dearest’?",
+        "answers": [
+            "On a bicycle",
+            "In an ambulance",
+            "On a motorbike",
+            "In a taxi"
+        ],
+        "correctAnswer": "On a motorbike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Guest cases",
+            "Episode: Nearest and Dearest",
+            "Source: https://www.holby.tv/s12-e3/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67682",
+        "question": "Who wrote ‘Nearest and Dearest’, the September 1997 episode featuring a shooting at the hospital?",
+        "answers": [
+            "Peter Bowker",
+            "Stephen Wyatt",
+            "Andrew Holden",
+            "Joe Broughton"
+        ],
+        "correctAnswer": "Stephen Wyatt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Nearest and Dearest",
+            "Source: https://www.holby.tv/s12-e3/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67683",
+        "question": "What is Zeph's real first name, revealed when his grandmother arrives in ‘What Friends Are For’?",
+        "answers": [
+            "Godfrey",
+            "Graham",
+            "Gordon",
+            "Geoffrey"
+        ],
+        "correctAnswer": "Godfrey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Guest characters",
+            "Episode: What Friends Are For",
+            "Source: https://www.holby.tv/s12-e4/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67684",
+        "question": "Who wrote ‘What Friends Are For’, the episode featuring teenager Zeph?",
+        "answers": [
+            "Tony McHale",
+            "Andrew Holden",
+            "Peter Bowker",
+            "Stephen Wyatt"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: What Friends Are For",
+            "Source: https://www.holby.tv/s12-e4/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67685",
+        "question": "What is the available money earmarked for instead of security equipment in ‘The Things We Do For Love’?",
+        "answers": [
+            "An observation ward",
+            "New ambulances",
+            "Refurbishment",
+            "Agency nursing"
+        ],
+        "correctAnswer": "Refurbishment",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Hospital administration",
+            "Episode: The Things We Do For Love",
+            "Source: https://www.holby.tv/s12-e5/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67686",
+        "question": "Who wrote the October 1997 episode ‘The Things We Do For Love’?",
+        "answers": [
+            "Joe Broughton",
+            "Shelagh Stephenson",
+            "Andrew Holden",
+            "Peter Bowker"
+        ],
+        "correctAnswer": "Peter Bowker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: The Things We Do For Love",
+            "Source: https://www.holby.tv/s12-e5/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67687",
+        "question": "What sport do the two injured teammates play in ‘Counting the Cost’?",
+        "answers": [
+            "Five-a-side football",
+            "Basketball",
+            "Ice hockey",
+            "Roller hockey"
+        ],
+        "correctAnswer": "Roller hockey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Guest cases",
+            "Episode: Counting the Cost",
+            "Source: https://www.holby.tv/s12-e6/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67688",
+        "question": "Who wrote ‘Counting the Cost’, the episode featuring a row between two roller hockey players?",
+        "answers": [
+            "Joe Broughton",
+            "Peter Bowker",
+            "Andrew Holden",
+            "Tony McHale"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Counting the Cost",
+            "Source: https://www.holby.tv/s12-e6/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67689",
+        "question": "What makes Mark and Kate start resuscitation after Jack declares an older woman dead in ‘Always on My Mind’?",
+        "answers": [
+            "They find a faint pulse",
+            "She moves her hand",
+            "She opens her eyes",
+            "They hear her speak"
+        ],
+        "correctAnswer": "They find a faint pulse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Patient cases",
+            "Episode: Always on My Mind",
+            "Source: https://www.holby.tv/s12-e7/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67690",
+        "question": "Who wrote ‘Always on My Mind’, broadcast in October 1997?",
+        "answers": [
+            "Joe Broughton",
+            "Tony McHale",
+            "Shelagh Stephenson",
+            "Robin Mukherjee"
+        ],
+        "correctAnswer": "Shelagh Stephenson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Always on My Mind",
+            "Source: https://www.holby.tv/s12-e7/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67691",
+        "question": "Who plays Kumar Kaul in the 1997 episode ‘Finders Keepers’?",
+        "answers": [
+            "Ian Aspinall",
+            "Nitin Ganatra",
+            "Art Malik",
+            "Sanjeev Bhaskar"
+        ],
+        "correctAnswer": "Ian Aspinall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Guest cast",
+            "Episode: Finders Keepers",
+            "Source: https://www.holby.tv/s12-e8/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67692",
+        "question": "Who wrote ‘Finders Keepers’, the October 1997 episode that follows the complaint about Jack?",
+        "answers": [
+            "Andrew Holden",
+            "Tony Lindsay",
+            "Joe Broughton",
+            "Shelagh Stephenson"
+        ],
+        "correctAnswer": "Joe Broughton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Finders Keepers",
+            "Source: https://www.holby.tv/s12-e8/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67693",
+        "question": "Which paramedic does Liz wait for while she stays with three road-crash casualties in ‘Whatever It Takes’?",
+        "answers": [
+            "Penny",
+            "Jane",
+            "Josh",
+            "Shirley"
+        ],
+        "correctAnswer": "Penny",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Rescues",
+            "Episode: Whatever It Takes",
+            "Source: https://www.holby.tv/s12-e9/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67694",
+        "question": "Who wrote ‘Whatever It Takes’, broadcast in November 1997?",
+        "answers": [
+            "Tony Lindsay",
+            "Robin Mukherjee",
+            "Jonathan Rich",
+            "Joe Broughton"
+        ],
+        "correctAnswer": "Tony Lindsay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Whatever It Takes",
+            "Source: https://www.holby.tv/s12-e9/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67695",
+        "question": "Who suggests that Kate should seek counselling in ‘A Taste of Freedom’?",
+        "answers": [
+            "Elliot",
+            "Mark",
+            "Jack",
+            "Richard"
+        ],
+        "correctAnswer": "Elliot",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Staff storylines",
+            "Episode: A Taste of Freedom",
+            "Source: https://www.holby.tv/s12-e10/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67696",
+        "question": "Who wrote ‘A Taste of Freedom’, the episode in which Kate admits to shoplifting?",
+        "answers": [
+            "Robin Mukherjee",
+            "Shelagh Stephenson",
+            "Tony Lindsay",
+            "Jonathan Rich"
+        ],
+        "correctAnswer": "Shelagh Stephenson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: A Taste of Freedom",
+            "Source: https://www.holby.tv/s12-e10/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67697",
+        "question": "What does Jack discover is wrong with Terry Fuller after Terry vomits blood in ‘Bad Company’?",
+        "answers": [
+            "A gastric ulcer",
+            "A ruptured spleen",
+            "A punctured lung",
+            "A burst appendix"
+        ],
+        "correctAnswer": "A gastric ulcer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Patient cases",
+            "Episode: Bad Company",
+            "Source: https://www.holby.tv/s12-e11/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67698",
+        "question": "Who wrote ‘Bad Company’, the November 1997 episode featuring clown Terry Fuller?",
+        "answers": [
+            "Tony Lindsay",
+            "Robin Mukherjee",
+            "Jonathan Rich",
+            "Gil Brailey"
+        ],
+        "correctAnswer": "Robin Mukherjee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Bad Company",
+            "Source: https://www.holby.tv/s12-e11/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67699",
+        "question": "What is the name of Anna Cropley's son, who calls an ambulance in ‘Moving On’?",
+        "answers": [
+            "Terry",
+            "Danny",
+            "Darren",
+            "Stewart"
+        ],
+        "correctAnswer": "Danny",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Guest characters",
+            "Episode: Moving On",
+            "Source: https://www.holby.tv/s12-e12/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67700",
+        "question": "Who wrote the November 1997 episode ‘Moving On’?",
+        "answers": [
+            "Jonathan Rich",
+            "Robin Mukherjee",
+            "Tony Lindsay",
+            "Barbara Machin"
+        ],
+        "correctAnswer": "Jonathan Rich",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Moving On",
+            "Source: https://www.holby.tv/s12-e12/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67701",
+        "question": "What does runner Stewart Teasdale take in an attempt to improve his performance in ‘Power of Persuasion’?",
+        "answers": [
+            "Cough medicine",
+            "Antihistamines",
+            "Insulin",
+            "Iron tablets"
+        ],
+        "correctAnswer": "Insulin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Patient cases",
+            "Episode: Power of Persuasion",
+            "Source: https://www.holby.tv/s12-e13/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67702",
+        "question": "Who wrote ‘Power of Persuasion’, the November 1997 episode about runner Stewart Teasdale?",
+        "answers": [
+            "Carolyn Sally Jones",
+            "Jonathan Rich",
+            "Gil Brailey",
+            "Tony Lindsay"
+        ],
+        "correctAnswer": "Tony Lindsay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Power of Persuasion",
+            "Source: https://www.holby.tv/s12-e13/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67703",
+        "question": "Who directed ‘Out of Control’, the December 1997 episode featuring locum Archie Whitlock?",
+        "answers": [
+            "Gary Love",
+            "Alan Wareing",
+            "Joanna Hogg",
+            "Nigel Douglas"
+        ],
+        "correctAnswer": "Gary Love",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Out of Control",
+            "Source: https://www.holby.tv/s12-e14/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67704",
+        "question": "What emergency operation does Baz perform on a pregnant prisoner in ‘Love’s Labour’?",
+        "answers": [
+            "A caesarean",
+            "An appendicectomy",
+            "A splenectomy",
+            "A hysterectomy"
+        ],
+        "correctAnswer": "A caesarean",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Patient cases",
+            "Episode: Love’s Labour",
+            "Source: https://www.holby.tv/s12-e15/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67705",
+        "question": "Who directed the December 1997 episode ‘Love’s Labour’?",
+        "answers": [
+            "Nigel Douglas",
+            "Hettie MacDonald",
+            "Gary Love",
+            "Joanna Hogg"
+        ],
+        "correctAnswer": "Joanna Hogg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: Love’s Labour",
+            "Source: https://www.holby.tv/s12-e15/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67706",
+        "question": "What illness leaves Elliot sneezing during the interviews in ‘Facing Up’?",
+        "answers": [
+            "Tonsillitis",
+            "Pneumonia",
+            "Flu",
+            "Chickenpox"
+        ],
+        "correctAnswer": "Flu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Staff storylines",
+            "Episode: Facing Up",
+            "Source: https://www.holby.tv/s12-e16/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67707",
+        "question": "Who wrote ‘The Golden Hour’, the December 1997 episode featuring a motorway pile-up?",
+        "answers": [
+            "Tony Lindsay",
+            "Jonathan Rich",
+            "Gil Brailey",
+            "Barbara Machin"
+        ],
+        "correctAnswer": "Barbara Machin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Production",
+            "Episode: The Golden Hour",
+            "Source: https://www.holby.tv/s12-e17/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67708",
+        "question": "What injuries prove fatal to the lorry driver in ‘The Golden Hour’?",
+        "answers": [
+            "A fractured skull",
+            "Severe burns",
+            "A ruptured spleen",
+            "A punctured lung"
+        ],
+        "correctAnswer": "Severe burns",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Patient cases",
+            "Episode: The Golden Hour",
+            "Source: https://www.holby.tv/s12-e17/",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)"
+        ]
+    },
+    {
+        "id": "tv_67709",
+        "question": "Which Casualty actor was nominated for Newcomer at the 1997 National Television Awards?",
+        "answers": [
+            "Derek Thompson",
+            "Gray O'Brien",
+            "Jonathan Kerrigan",
+            "Jason Merrells"
+        ],
+        "correctAnswer": "Jonathan Kerrigan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1997",
+            "Casualty (1997)",
+            "Awards",
+            "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Casualty",
+            "Source: https://www.nationaltvawards.com/winners"
+        ]
     }
 ];

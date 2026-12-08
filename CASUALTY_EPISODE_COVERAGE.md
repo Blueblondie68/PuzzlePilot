@@ -261,6 +261,38 @@ The NTA winner was verified in the official archive and the Casualty shortlist i
 
 The Writers’ Guild nomination question (tv_67660) uses the year in the [retrospective award listing](https://www.imdb.com/title/tt0096555/awards/). The Guild’s [1996 archive heading](https://writersguild.org.uk/writers-guild-awards-1996/) gives an October 1997 ceremony date and lists winners. Confirm the original shortlist and ceremony date before using them in a question.
 
+## 1997 · Pack 1160
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 4 Jan | [Hidden Depths](https://www.holby.tv/s11-e17/) | 64392, 64393 | 67667 | Boy’s outcome and water rescue location |
+| 11 Jan | [Tall Tales](https://www.holby.tv/s11-e18/) | 64394, 64395 | 67668 | Guest patient names and mural credits |
+| 18 Jan | [Déjà Vu](https://www.holby.tv/s11-e19/) | 64396 | 67669 | Patient outcomes and source of security incident |
+| 25 Jan | [Treasure](https://www.holby.tv/s11-e20/) | 64397, 64398 | 67670, 67671 | Well and house fire filming and patient credits |
+| 1 Feb | [United... by Blood](https://www.holby.tv/s11-e21/) | 64399 | 67672 | Supporting cast and patient outcomes |
+| 8 Feb | [Make Believe](https://www.holby.tv/s11-e22/) | 64400 | 67673, 67674 | Dominique’s full credit and Josh’s callouts |
+| 15 Feb | [Monday, Bloody Monday](https://www.holby.tv/s11-e23/) | 64401, 64402 | 67675, 67676 | Mural location and remaining patient outcomes |
+| 22 Feb | [Perfect Blue](https://www.holby.tv/s11-e24/) | 64403, 64404, 64405 | 67677 | Final later course of Jude’s recovery and minor guest credits |
+| 11 Sep | [Give My Love to Esme](https://www.holby.tv/s12-e1/) | 64406, 64407 | 67678 | 6 versus 11 September listing and incident location |
+| 13 Sep | [Private Lives](https://www.holby.tv/s12-e2/) | 64408, 64409 | 67679, 67680 | Private Lives versus Private Lies and minor guest cast |
+| 20 Sep | [Nearest and Dearest](https://www.holby.tv/s12-e3/) | 64410 | 67681, 67682 | Hospital shooting filming and guest credits |
+| 27 Sep | [What Friends Are For](https://www.holby.tv/s12-e4/) | 64411 | 67683, 67684 | Zeph’s actor and the child’s later outcome |
+| 4 Oct | [The Things We Do For Love](https://www.holby.tv/s12-e5/) | 64412 | 67685, 67686 | Car chase location and family credits |
+| 11 Oct | [Counting the Cost](https://www.holby.tv/s12-e6/) | 64413 | 67687, 67688 | Sweatshop filming location and resolve boy’s age |
+| 18 Oct | [Always on My Mind](https://www.holby.tv/s12-e7/) | 64414 | 67689, 67690 | Rave venue and the older woman’s eventual outcome |
+| 25 Oct | [Finders Keepers](https://www.holby.tv/s12-e8/) | 64415 | 67691, 67692 | Guest roles and the fire location |
+| 1 Nov | [Whatever It Takes](https://www.holby.tv/s12-e9/) | 64416 | 67693, 67694 | Collision site and patient outcomes |
+| 8 Nov | [A Taste of Freedom](https://www.holby.tv/s12-e10/) | 64417 | 67695, 67696 | Check Kate’s exit follow-up and the non-staff credits |
+| 15 Nov | [Bad Company](https://www.holby.tv/s12-e11/) | 64418 | 67697, 67698 | Clown venue and Christine’s outcome |
+| 22 Nov | [Moving On](https://www.holby.tv/s12-e12/) | 64419 | 67699, 67700 | Tower block location and family guest credits |
+| 29 Nov | [Power of Persuasion](https://www.holby.tv/s12-e13/) | 64420, 64421 | 67701, 67702 | Training site and Stewart’s later outcome |
+| 6 Dec | [Out of Control](https://www.holby.tv/s12-e14/) | 64422, 64423 | 67703 | Verify principal guest outcomes and credits |
+| 13 Dec | [Love’s Labour](https://www.holby.tv/s12-e15/) | 64424 | 67704, 67705 | Verify prisoner’s guest billing and infant’s outcome |
+| 20 Dec | [Facing Up](https://www.holby.tv/s12-e16/) | 64425 | 67706 | Confirm interview result and other guest credits |
+| 27 Dec | [The Golden Hour](https://www.holby.tv/s12-e17/) | 64426, 64427 | 67707, 67708 | Identify motorway filming sites and verify casualty credits |
+
+The Newcomer nomination is recorded in the [retrospective awards list](https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Casualty) (tv_67709). The [official NTA archive](https://www.nationaltvawards.com/winners) lists Matthew Marsden as the winner.
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.
