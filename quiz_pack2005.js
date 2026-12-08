@@ -1518,6 +1518,351 @@ const questions = [
       "Source: https://www.iheart.com/content/2026-06-25-benson-boone-having-the-time-of-my-life-in-dramatic-video-with-alix-earle/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24810",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which singer did Benson Boone support at Wembley Stadium on 23 June 2024?",
+    "answers": [
+      "Billie Eilish",
+      "Dua Lipa",
+      "Taylor Swift",
+      "Olivia Rodrigo"
+    ],
+    "correctAnswer": "Taylor Swift",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.nme.com/news/music/taylor-swift-announces-extra-support-acts-for-london-eras-tour-dates-3759835"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24811",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which band was the main support act on the Wembley Eras Tour date featuring Benson Boone?",
+    "answers": [
+      "HAIM",
+      "Paramore",
+      "MUNA",
+      "The 1975"
+    ],
+    "correctAnswer": "Paramore",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://wembleypark.com/things-to-do/ultimate-guide-to-taylor-swift-at-wembley-stadium/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24812",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which 2024 disaster film's soundtrack features Benson Boone's Death Wish Love?",
+    "answers": [
+      "Twisters",
+      "The Fall Guy",
+      "Civil War",
+      "The Day After Tomorrow"
+    ],
+    "correctAnswer": "Twisters",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Film music",
+      "Source: https://www.youtube.com/watch?v=sChzF9X8zNY"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24813",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which Queen guitarist joined Benson Boone at Coachella on 11 April 2025?",
+    "answers": [
+      "Roger Taylor",
+      "John Deacon",
+      "Jimmy Page",
+      "Brian May"
+    ],
+    "correctAnswer": "Brian May",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://abcnews.com/news/story/benson-boone-brings-queens-brian-surprise-performance-coachella-120749641"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24814",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which Queen song did Benson Boone perform with Brian May at Coachella in 2025?",
+    "answers": [
+      "Don't Stop Me Now",
+      "Somebody to Love",
+      "Bohemian Rhapsody",
+      "Radio Ga Ga"
+    ],
+    "correctAnswer": "Bohemian Rhapsody",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://abcnews.com/news/story/benson-boone-brings-queens-brian-surprise-performance-coachella-120749641"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24815",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Who hosted Saturday Night Live when Benson Boone was the musical guest on 3 May 2025?",
+    "answers": [
+      "Scarlett Johansson",
+      "Quinta Brunson",
+      "Tina Fey",
+      "Maya Rudolph"
+    ],
+    "correctAnswer": "Quinta Brunson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.peacocktv.com/blog/snl-season-50-hosts-and-musical-guests"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24816",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which director made the music video for Beautiful Things?",
+    "answers": [
+      "Matt Eastin",
+      "Dave Meyers",
+      "Joseph Kahn",
+      "Colin Tilley"
+    ],
+    "correctAnswer": "Matt Eastin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://matteastin.squarespace.com/beautiful-things/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24817",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which MTV Video Music Award did Beautiful Things win in 2024?",
+    "answers": [
+      "Best Pop",
+      "Best Rock",
+      "Best Direction",
+      "Best Alternative"
+    ],
+    "correctAnswer": "Best Alternative",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.axs.com/artists/1113221/benson-boone-tickets?staticDetails=staticDetails"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24818",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which American film festival included the Mr Electric Blue music video in its 2026 programme?",
+    "answers": [
+      "Sundance Film Festival",
+      "Telluride Film Festival",
+      "Tribeca Festival",
+      "SXSW Film Festival"
+    ],
+    "correctAnswer": "Tribeca Festival",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://tribecafilm.com/festival/archive/mr-electric-blue-benson-boone-2026"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24819",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which of Benson Boone's songs was nominated for International Song of the Year at the 2025 BRIT Awards?",
+    "answers": [
+      "Slow It Down",
+      "Beautiful Things",
+      "Ghost Town",
+      "In the Stars"
+    ],
+    "correctAnswer": "Beautiful Things",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.bmi.com/news/bmi-congratulates-its-2025-brit-award-nominees"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24820",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which tour earned Benson Boone Pop Tour of the Year at the 2026 Pollstar Awards?",
+    "answers": [
+      "American Heart World Tour",
+      "Wanted Man Tour",
+      "Fireworks & Rollerblades World Tour",
+      "PULSE Tour"
+    ],
+    "correctAnswer": "American Heart World Tour",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://news.pollstar.com/2026/04/15/oasis-caa-metallica-olivia-dean-eagles-bad-bunny-among-2026-pollstar-award-winners/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24821",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "What position did Beautiful Things occupy on IFPI's global singles chart for 2025, the year after it topped the chart?",
+    "answers": [
+      "Number 2",
+      "Number 3",
+      "Number 8",
+      "Number 5"
+    ],
+    "correctAnswer": "Number 5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "International charts",
+      "Source: https://www.ifpi.org/rose-and-bruno-mars-apt-crowned-ifpis-biggest-selling-global-single-of-the-year-2025/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24822",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which song did Benson Boone perform at the American Music Awards on 26 May 2025?",
+    "answers": [
+      "Momma Song",
+      "Mr Electric Blue",
+      "Mystical Magical",
+      "Wanted Man"
+    ],
+    "correctAnswer": "Mystical Magical",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://preludepress.com/news/2025/06/20/benson-boone-american-heart/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24823",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which job does Benson Boone perform in the Mr Electric Blue music video, alongside walking dogs?",
+    "answers": [
+      "Delivering pizzas",
+      "Mowing lawns",
+      "Washing windows",
+      "Painting houses"
+    ],
+    "correctAnswer": "Mowing lawns",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://keyt.com/news/2025/06/20/benson-boone-still-rocking-that-skintight-jumpsuit-drops-new-mr-electric-blue-music-video/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24824",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which category did Beautiful Things win at the iHeartRadio Music Awards in 2025?",
+    "answers": [
+      "Song of the Year",
+      "Best Music Video",
+      "Best Collaboration",
+      "Alternative Song of the Year"
+    ],
+    "correctAnswer": "Song of the Year",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.bmi.com/news/benson-boone-to-receive-the-bmi-champion-award-at-the-2025-bmi-pop-awards"
+    ],
+    "dailyEligible": true
   }
 ];
 
