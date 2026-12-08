@@ -14,7 +14,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
-| 2005 | 3006 | 162 questions · through 30 August |
+| 2005 | 3006 | 214 questions · through 22 November |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
@@ -337,6 +337,19 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 23 Aug | [S07E45 The Innocents (2)](https://www.tvmaze.com/episodes/232225/holby-city-7x45-the-innocents-2) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69838, tv_69839, tv_69840, tv_69841, tv_69842 | guest cast, investigation, patient cases, patient outcomes, production | Verify the details of Jen’s maternity case and Frank’s death certification. |
 | 27 Aug | [Something We Can Do](https://peabodyawards.com/award-profile/bbc-donation-season/) | tv_69848, tv_69849 | crossovers, production | Casualty Pack 1176 covers the vote, presenter, recipient, director and Peabody Award. |
 | 30 Aug | [S07E46 Thinking Outside the Box](https://www.tvmaze.com/episodes/232226/holby-city-7x46-thinking-outside-the-box) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69843, tv_69844, tv_69845, tv_69846, tv_69847 | career, guest cast, relationships | Verify Frank’s funeral filming venue and the Harris patient outcomes. |
+| 06 Sep | [S07E47 View from the Side Line](https://www.tvmaze.com/episodes/232227/holby-city-7x47-view-from-the-side-line) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69850, tv_69851, tv_69852, tv_69853 | career, events, relationships | Verify the guest patient cases and paternity test timing. |
+| 13 Sep | [S07E48 Great Expectations](https://www.tvmaze.com/episodes/232228/holby-city-7x48-great-expectations) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69854, tv_69855, tv_69856, tv_69857, tv_69858 | career, family, guest cast, relationships | Verify the Ghanaian patient’s operation and postoperative outcome. |
+| 20 Sep | [S07E49 Family Planning](https://www.tvmaze.com/episodes/232229/holby-city-7x49-family-planning) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69859, tv_69860, tv_69861, tv_69862 | career, guest cast, production | Verify the Robbins family’s cases and Dean’s clinical work. |
+| 27 Sep | [S07E50 All the Perfumes of Arabia](https://www.tvmaze.com/episodes/232230/holby-city-7x50-all-the-perfume-in-arabia) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69863, tv_69864, tv_69865, tv_69866, tv_69867 | guest cast, investigation, patient cases, patient outcomes | The series guide details Paris’s death and the VRSA case. TVmaze differs on the episode title. |
+| 04 Oct | [S07E51 Days of Repentance](https://www.tvmaze.com/episodes/232231/holby-city-7x51-days-of-repentance) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69868, tv_69869, tv_69870, tv_69871 | guest cast, production, staff storylines | Verify the outbreak’s clinical outcomes and individual patient credits. |
+| 11 Oct | [S07E52 Do the Right Thing](https://www.tvmaze.com/episodes/232232/holby-city-7x52-do-the-right-thing) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69872, tv_69873, tv_69874 | guest cast, production | Verify Mubbs’s decision and patient outcomes. Listings differ on the title wording. |
+| 18 Oct | [S08E01 The Outsiders](https://www.tvmaze.com/episodes/232233/holby-city-8x01-the-outsiders) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69875, tv_69876, tv_69877, tv_69878 | family, guest cast, production | Verify the patient cases underlying Ric’s and Matt’s storylines. |
+| 26 Oct | [S08E02 Test Your Metal](https://www.tvmaze.com/episodes/232234/holby-city-8x02-test-your-metala-great-leap-forward) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69879, tv_69880, tv_69881 | crossovers, guest cast, patient cases | TVmaze combines both October Holby instalments. Checked against Casualty Pack 1176. |
+| 27 Oct | [S08E02 A Great Leap Forward](https://www.tvmaze.com/episodes/232234/holby-city-8x02-test-your-metala-great-leap-forward) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69882, tv_69883, tv_69884 | career, crossovers, patient outcomes | TVmaze combines both October Holby instalments. Checked against Casualty Pack 1176. |
+| 01 Nov | [S08E03 Crimes and Misdemeanours](https://www.tvmaze.com/episodes/232235/holby-city-8x03-crimes-and-misdemeanours) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69885, tv_69886, tv_69887, tv_69888 | guest cast, production, staff storylines | Verify Dean’s clinical error and the patient outcomes. |
+| 08 Nov | [S08E04 More Equal than Others](https://www.tvmaze.com/episodes/232236/holby-city-8x04-more-equal-than-others) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69889, tv_69890, tv_69891, tv_69892 | arrivals, guest cast, production | Verify the patient outcomes and Elliot’s original job billing. |
+| 15 Nov | [S08E05 Butterfly Effect](https://www.tvmaze.com/episodes/232237/holby-city-8x05-butterfly-effect) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69893, tv_69894, tv_69895, tv_69896 | guest cast, production, staff storylines | Verify Donna’s error and the Nixon and Loader family cases. |
+| 22 Nov | [S08E06 Bird on a Wire](https://www.tvmaze.com/episodes/232238/holby-city-8x06-bird-on-a-wire) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69897, tv_69898, tv_69899, tv_69900, tv_69901 | arrivals, guest cast, production | Verify the outcome of Ric’s operation and the motorcycle arrival filming site. |
 
 ## Research depth
 
@@ -344,4 +357,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2005, Pack 3006. Continue with Series 7 Episode 47, View from the Side Line, first broadcast 6 September 2005. Next candidate ID is tv_69850.
+2005, Pack 3006. Continue with Series 8 Episode 7, Learning Curve, first broadcast 29 November 2005. Next candidate ID is tv_69902.

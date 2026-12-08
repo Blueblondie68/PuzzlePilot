@@ -3900,5 +3900,1264 @@ module.exports = [
             "Episode: Something We Can Do",
             "Source: https://peabodyawards.com/award-profile/bbc-donation-season/"
         ]
+    },
+    {
+        "id": "tv_69850",
+        "question": "In Holby City’s ‘View from the Side Line’, whom does Michael ask to resign as Clinical Matron over the MRSA incident?",
+        "answers": [
+            "Connie Beauchamp",
+            "Diane Lloyd",
+            "Chrissie Williams",
+            "Lisa Fox"
+        ],
+        "correctAnswer": "Lisa Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: View from the Side Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232227/holby-city-7x47-view-from-the-side-line"
+        ]
+    },
+    {
+        "id": "tv_69851",
+        "question": "In Holby City’s ‘View from the Side Line’, who accepts Michael’s offer to become Clinical Matron?",
+        "answers": [
+            "Donna Jackson",
+            "Chrissie Williams",
+            "Tricia Williams",
+            "Lisa Fox"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: View from the Side Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232227/holby-city-7x47-view-from-the-side-line"
+        ]
+    },
+    {
+        "id": "tv_69852",
+        "question": "In Holby City’s ‘View from the Side Line’, what sporting event does Mubbs arrange to attend with Andy Fishman?",
+        "answers": [
+            "A rugby match",
+            "A boxing match",
+            "A cricket match",
+            "A tennis match"
+        ],
+        "correctAnswer": "A rugby match",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Events",
+            "Episode: View from the Side Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232227/holby-city-7x47-view-from-the-side-line"
+        ]
+    },
+    {
+        "id": "tv_69853",
+        "question": "In Holby City’s ‘View from the Side Line’, what does Mark return to Tricia after blaming her for his relationship with Frank?",
+        "answers": [
+            "Her keys",
+            "Her car",
+            "Her wedding ring",
+            "Her hospital badge"
+        ],
+        "correctAnswer": "Her keys",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: View from the Side Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232227/holby-city-7x47-view-from-the-side-line"
+        ]
+    },
+    {
+        "id": "tv_69854",
+        "question": "In Holby City’s ‘Great Expectations’, who initially agrees to move in with Mubbs before announcing she will leave for Ghana?",
+        "answers": [
+            "Diane Lloyd",
+            "Lisa Fox",
+            "Tricia Williams",
+            "Chrissie Williams"
+        ],
+        "correctAnswer": "Lisa Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232228/holby-city-7x48-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69855",
+        "question": "In Holby City’s ‘Great Expectations’, who helps Abra operate despite Michael telling him not to proceed?",
+        "answers": [
+            "Lisa Fox",
+            "Tricia Williams",
+            "Chrissie Williams",
+            "Mubbs Hussein"
+        ],
+        "correctAnswer": "Lisa Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232228/holby-city-7x48-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69856",
+        "question": "In Holby City’s ‘Great Expectations’, whom does Tricia confide in before being urged to tell Mark and Chrissie the truth?",
+        "answers": [
+            "Donna Jackson",
+            "Connie Beauchamp",
+            "Lisa Fox",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Diane Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232228/holby-city-7x48-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69857",
+        "question": "In Holby City’s ‘Great Expectations’, who plays Felix Kente?",
+        "answers": [
+            "Dallas Campbell",
+            "Adrian Edmondson",
+            "Colin McFarlane",
+            "Tim Stern"
+        ],
+        "correctAnswer": "Colin McFarlane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232228/holby-city-7x48-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69858",
+        "question": "In Holby City’s ‘Great Expectations’, who plays Efua Mansah?",
+        "answers": [
+            "Lizzie Rogan",
+            "Madeline Appiah",
+            "Elizabeth Marmur",
+            "Lynn Roden"
+        ],
+        "correctAnswer": "Madeline Appiah",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Great Expectations",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232228/holby-city-7x48-great-expectations"
+        ]
+    },
+    {
+        "id": "tv_69859",
+        "question": "In Holby City’s ‘Family Planning’, which medical student worries that his disability has ruined his chances of becoming a surgeon?",
+        "answers": [
+            "Keith Greene",
+            "Sean Thompson",
+            "Dean West",
+            "Matt Parker"
+        ],
+        "correctAnswer": "Dean West",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Family Planning",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232229/holby-city-7x49-family-planning"
+        ]
+    },
+    {
+        "id": "tv_69860",
+        "question": "In Holby City’s ‘Family Planning’, who plays Fay Michaels?",
+        "answers": [
+            "Tilly Vosburgh",
+            "Mina Anwar",
+            "Charlotte Lucas",
+            "Poppy Jhakra"
+        ],
+        "correctAnswer": "Mina Anwar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Family Planning",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232229/holby-city-7x49-family-planning"
+        ]
+    },
+    {
+        "id": "tv_69861",
+        "question": "In Holby City’s ‘Family Planning’, who plays Jenny Robbins?",
+        "answers": [
+            "Mina Anwar",
+            "Charlotte Lucas",
+            "Tilly Vosburgh",
+            "Jenni Keenan Green"
+        ],
+        "correctAnswer": "Tilly Vosburgh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Family Planning",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232229/holby-city-7x49-family-planning"
+        ]
+    },
+    {
+        "id": "tv_69862",
+        "question": "In Holby City’s ‘Family Planning’, who wrote the episode in which Dean worries his disability has ended his surgical ambitions?",
+        "answers": [
+            "Martin Jameson",
+            "Pete Hambly",
+            "Chris Jury",
+            "Nic Ransome"
+        ],
+        "correctAnswer": "Nic Ransome",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Family Planning",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232229/holby-city-7x49-family-planning"
+        ]
+    },
+    {
+        "id": "tv_69863",
+        "question": "In Holby City’s ‘All the Perfumes of Arabia’, what do tests reveal about baby Paris’s blood after bruises are found?",
+        "answers": [
+            "He has a very high red cell count",
+            "It is not clotting properly",
+            "His calcium is abnormally high",
+            "His blood sugar is abnormally high"
+        ],
+        "correctAnswer": "It is not clotting properly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: All the Perfumes of Arabia",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232230/holby-city-7x50-all-the-perfume-in-arabia",
+            "Source: https://www.holby.tv/s7-e50/"
+        ]
+    },
+    {
+        "id": "tv_69864",
+        "question": "In Holby City’s ‘All the Perfumes of Arabia’, where does Paris deteriorate and die after surviving surgery?",
+        "answers": [
+            "Maternity",
+            "ITU",
+            "Keller",
+            "AAU"
+        ],
+        "correctAnswer": "ITU",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient outcomes",
+            "Episode: All the Perfumes of Arabia",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232230/holby-city-7x50-all-the-perfume-in-arabia",
+            "Source: https://www.holby.tv/s7-e50/"
+        ]
+    },
+    {
+        "id": "tv_69865",
+        "question": "In Holby City’s ‘All the Perfumes of Arabia’, who operates on Paris?",
+        "answers": [
+            "Ric Griffin",
+            "Abra Durant",
+            "Connie Beauchamp",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Connie Beauchamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: All the Perfumes of Arabia",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232230/holby-city-7x50-all-the-perfume-in-arabia",
+            "Source: https://www.holby.tv/s7-e50/"
+        ]
+    },
+    {
+        "id": "tv_69866",
+        "question": "In Holby City’s ‘All the Perfumes of Arabia’, which resistant infection does Sabine tell Michael that Joy Marshall has?",
+        "answers": [
+            "VRE",
+            "VRSA",
+            "Clostridioides difficile",
+            "MRSA"
+        ],
+        "correctAnswer": "VRSA",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Investigation",
+            "Episode: All the Perfumes of Arabia",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232230/holby-city-7x50-all-the-perfume-in-arabia",
+            "Source: https://www.holby.tv/s7-e50/"
+        ]
+    },
+    {
+        "id": "tv_69867",
+        "question": "In Holby City’s ‘All the Perfumes of Arabia’, who plays Joy Marshall?",
+        "answers": [
+            "Caroline Lee Johnson",
+            "Nicola Redmond",
+            "Pia De Keyser",
+            "Jennifer Piercey"
+        ],
+        "correctAnswer": "Jennifer Piercey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: All the Perfumes of Arabia",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232230/holby-city-7x50-all-the-perfume-in-arabia",
+            "Source: https://www.holby.tv/s7-e50/"
+        ]
+    },
+    {
+        "id": "tv_69868",
+        "question": "In Holby City’s ‘Days of Repentance’, whom does Michael use as a scapegoat during the outbreak?",
+        "answers": [
+            "Tricia Williams",
+            "Donna Jackson",
+            "Chrissie Williams",
+            "Lola Griffin"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Staff storylines",
+            "Episode: Days of Repentance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232231/holby-city-7x51-days-of-repentance"
+        ]
+    },
+    {
+        "id": "tv_69869",
+        "question": "In Holby City’s ‘Days of Repentance’, who plays Rabbi Ben Silver?",
+        "answers": [
+            "Peter Jukes",
+            "Martin Hancock",
+            "Alex MacQueen",
+            "Stephen Grief"
+        ],
+        "correctAnswer": "Stephen Grief",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Days of Repentance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232231/holby-city-7x51-days-of-repentance"
+        ]
+    },
+    {
+        "id": "tv_69870",
+        "question": "In Holby City’s ‘Days of Repentance’, who plays Hannah Silver?",
+        "answers": [
+            "Sheila Ruskin",
+            "Jane Wood",
+            "Nicola Redmond",
+            "Jemma Churchill"
+        ],
+        "correctAnswer": "Sheila Ruskin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Days of Repentance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232231/holby-city-7x51-days-of-repentance"
+        ]
+    },
+    {
+        "id": "tv_69871",
+        "question": "In Holby City’s ‘Days of Repentance’, who wrote the episode in which Michael uses Chrissie as a scapegoat?",
+        "answers": [
+            "Pete Hambly",
+            "Martin Jameson",
+            "Nic Ransome",
+            "Chris Jury"
+        ],
+        "correctAnswer": "Chris Jury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Days of Repentance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232231/holby-city-7x51-days-of-repentance"
+        ]
+    },
+    {
+        "id": "tv_69872",
+        "question": "In Holby City’s ‘Do the Right Thing’, who plays Katrina Hobsbawn?",
+        "answers": [
+            "Hilary MacLean",
+            "Janet Whiteside",
+            "Caroline Lee Johnson",
+            "Rachel Shenton"
+        ],
+        "correctAnswer": "Rachel Shenton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Do the Right Thing",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232232/holby-city-7x52-do-the-right-thing"
+        ]
+    },
+    {
+        "id": "tv_69873",
+        "question": "In Holby City’s ‘Do the Right Thing’, who plays Jeremy Upminster?",
+        "answers": [
+            "Mark Wells",
+            "Stuart Organ",
+            "John Catteral",
+            "Alexis Conran"
+        ],
+        "correctAnswer": "Alexis Conran",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Do the Right Thing",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232232/holby-city-7x52-do-the-right-thing"
+        ]
+    },
+    {
+        "id": "tv_69874",
+        "question": "In Holby City’s ‘Do the Right Thing’, who wrote the Series 7 finale?",
+        "answers": [
+            "Michael Jenner",
+            "Peter Jukes",
+            "Chris Jury",
+            "Anita Pandolfo"
+        ],
+        "correctAnswer": "Peter Jukes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Do the Right Thing",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232232/holby-city-7x52-do-the-right-thing"
+        ]
+    },
+    {
+        "id": "tv_69875",
+        "question": "In Holby City’s ‘The Outsiders’, which surgeon is struggling with the loss of his grandson Paris in the Series 8 opener?",
+        "answers": [
+            "Owen Davis",
+            "Abra Durant",
+            "Ric Griffin",
+            "Elliot Hope"
+        ],
+        "correctAnswer": "Ric Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: The Outsiders",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232233/holby-city-8x01-the-outsiders"
+        ]
+    },
+    {
+        "id": "tv_69876",
+        "question": "In Holby City’s ‘The Outsiders’, who plays Duncan Matthews?",
+        "answers": [
+            "Gregor Truter",
+            "Alex MacQueen",
+            "Jay Simpson",
+            "Samuel James Hudson"
+        ],
+        "correctAnswer": "Jay Simpson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: The Outsiders",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232233/holby-city-8x01-the-outsiders"
+        ]
+    },
+    {
+        "id": "tv_69877",
+        "question": "In Holby City’s ‘The Outsiders’, who plays Madeline Eyres?",
+        "answers": [
+            "Linda Spurrier",
+            "Grace Kingslene",
+            "Sophie Dix",
+            "Corrina Preece"
+        ],
+        "correctAnswer": "Linda Spurrier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: The Outsiders",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232233/holby-city-8x01-the-outsiders"
+        ]
+    },
+    {
+        "id": "tv_69878",
+        "question": "In Holby City’s ‘The Outsiders’, who wrote the Series 8 opener?",
+        "answers": [
+            "Andrew Holden",
+            "Michael Jenner",
+            "Peter Jukes",
+            "Anita Pandolfo"
+        ],
+        "correctAnswer": "Anita Pandolfo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: The Outsiders",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232233/holby-city-8x01-the-outsiders"
+        ]
+    },
+    {
+        "id": "tv_69879",
+        "question": "In Holby City’s ‘Test Your Metal’, which student doctor assists Diane and Ric in theatre as they stabilise Comfort?",
+        "answers": [
+            "Elliot Hope",
+            "Dean West",
+            "Matt Parker",
+            "Jac Naylor"
+        ],
+        "correctAnswer": "Matt Parker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Crossovers",
+            "Episode: Test Your Metal",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232234/holby-city-8x02-test-your-metala-great-leap-forward",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69880",
+        "question": "In Holby City’s ‘Test Your Metal’, which patient with a heart condition does Connie consider for a risky procedure?",
+        "answers": [
+            "Carl O’Leary",
+            "Adrian Lucas",
+            "Nick Bond",
+            "Edgar Muzenda"
+        ],
+        "correctAnswer": "Edgar Muzenda",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: Test Your Metal",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232234/holby-city-8x02-test-your-metala-great-leap-forward",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69881",
+        "question": "In Holby City’s ‘Test Your Metal’, who plays Daniel Kimpson, a member of the gang involved in the ambulance hijacking?",
+        "answers": [
+            "James Anthony Pearson",
+            "Anthony Shuster",
+            "Jason Maza",
+            "Regé-Jean Page"
+        ],
+        "correctAnswer": "Regé-Jean Page",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Test Your Metal",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232234/holby-city-8x02-test-your-metala-great-leap-forward",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69882",
+        "question": "In Holby City’s ‘A Great Leap Forward’, what does Moji tell Edgar after his operation?",
+        "answers": [
+            "She is leaving him for a former colleague",
+            "She has taken a job at Holby",
+            "She is pregnant",
+            "She has applied to medical school"
+        ],
+        "correctAnswer": "She is pregnant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Crossovers",
+            "Episode: A Great Leap Forward",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232234/holby-city-8x02-test-your-metala-great-leap-forward",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69883",
+        "question": "In Holby City’s ‘A Great Leap Forward’, which headmaster dies in theatre despite Diane and Matt attempting to save him?",
+        "answers": [
+            "Kris Burrows",
+            "Nick Bond",
+            "Carl O’Leary",
+            "Neil Lacey"
+        ],
+        "correctAnswer": "Carl O’Leary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient outcomes",
+            "Episode: A Great Leap Forward",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232234/holby-city-8x02-test-your-metala-great-leap-forward",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69884",
+        "question": "In Holby City’s ‘A Great Leap Forward’, what does Diane agree to become for Matt after he apologises for his uncertainty?",
+        "answers": [
+            "His mentor",
+            "His examiner",
+            "His union representative",
+            "His locum replacement"
+        ],
+        "correctAnswer": "His mentor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: A Great Leap Forward",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232234/holby-city-8x02-test-your-metala-great-leap-forward",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69885",
+        "question": "In Holby City’s ‘Crimes and Misdemeanours’, which medical student learns the consequences of putting his pride before his patients?",
+        "answers": [
+            "Matt Parker",
+            "Keith Greene",
+            "Sean Thompson",
+            "Dean West"
+        ],
+        "correctAnswer": "Dean West",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Staff storylines",
+            "Episode: Crimes and Misdemeanours",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232235/holby-city-8x03-crimes-and-misdemeanours"
+        ]
+    },
+    {
+        "id": "tv_69886",
+        "question": "In Holby City’s ‘Crimes and Misdemeanours’, who plays Gavin Liddle?",
+        "answers": [
+            "Jack Ashton",
+            "Paul Holowaty",
+            "Adam Christopher",
+            "Breffni McKenna"
+        ],
+        "correctAnswer": "Paul Holowaty",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Crimes and Misdemeanours",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232235/holby-city-8x03-crimes-and-misdemeanours"
+        ]
+    },
+    {
+        "id": "tv_69887",
+        "question": "In Holby City’s ‘Crimes and Misdemeanours’, who plays Imogen Hobbs?",
+        "answers": [
+            "Natasha Broomfield",
+            "Grace Kingslene",
+            "Kay Bridgeman",
+            "Sophie Dix"
+        ],
+        "correctAnswer": "Kay Bridgeman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Crimes and Misdemeanours",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232235/holby-city-8x03-crimes-and-misdemeanours"
+        ]
+    },
+    {
+        "id": "tv_69888",
+        "question": "In Holby City’s ‘Crimes and Misdemeanours’, who wrote the episode in which Dean learns the cost of putting his pride first?",
+        "answers": [
+            "Andrew Holden",
+            "Anita Pandolfo",
+            "Elsa Cranworth",
+            "Michael Jenner"
+        ],
+        "correctAnswer": "Michael Jenner",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Crimes and Misdemeanours",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232235/holby-city-8x03-crimes-and-misdemeanours"
+        ]
+    },
+    {
+        "id": "tv_69889",
+        "question": "In Holby City’s ‘More Equal than Others’, which new consultant’s arrival disrupts Connie in the episode broadcast on 8 November?",
+        "answers": [
+            "Jac Naylor",
+            "Elliot Hope",
+            "Abra Durant",
+            "Lola Griffin"
+        ],
+        "correctAnswer": "Elliot Hope",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Arrivals",
+            "Episode: More Equal than Others",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232236/holby-city-8x04-more-equal-than-others"
+        ]
+    },
+    {
+        "id": "tv_69890",
+        "question": "In Holby City’s ‘More Equal than Others’, who plays Chris Philips?",
+        "answers": [
+            "David Curtiz",
+            "Ken Christiansen",
+            "David Doyle",
+            "Jack Ashton"
+        ],
+        "correctAnswer": "Jack Ashton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: More Equal than Others",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232236/holby-city-8x04-more-equal-than-others"
+        ]
+    },
+    {
+        "id": "tv_69891",
+        "question": "In Holby City’s ‘More Equal than Others’, who plays Denise Bailey?",
+        "answers": [
+            "Anoukha Brook",
+            "Sophie Dix",
+            "Pat Rossiter",
+            "Grace Kingslene"
+        ],
+        "correctAnswer": "Sophie Dix",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: More Equal than Others",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232236/holby-city-8x04-more-equal-than-others"
+        ]
+    },
+    {
+        "id": "tv_69892",
+        "question": "In Holby City’s ‘More Equal than Others’, who directed Elliot Hope’s debut episode?",
+        "answers": [
+            "Fraser MacDonald",
+            "Simon Massey",
+            "Rob Evans",
+            "Richard Platt"
+        ],
+        "correctAnswer": "Rob Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: More Equal than Others",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232236/holby-city-8x04-more-equal-than-others"
+        ]
+    },
+    {
+        "id": "tv_69893",
+        "question": "In Holby City’s ‘Butterfly Effect’, which consultant clashes with Connie again shortly after joining the hospital?",
+        "answers": [
+            "Abra Durant",
+            "Ric Griffin",
+            "Owen Davis",
+            "Elliot Hope"
+        ],
+        "correctAnswer": "Elliot Hope",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Staff storylines",
+            "Episode: Butterfly Effect",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232237/holby-city-8x05-butterfly-effect"
+        ]
+    },
+    {
+        "id": "tv_69894",
+        "question": "In Holby City’s ‘Butterfly Effect’, who plays Todd Nixon?",
+        "answers": [
+            "David Lyon",
+            "Troy Glasgow",
+            "Philip Olivier",
+            "Jonathan Readwin"
+        ],
+        "correctAnswer": "Troy Glasgow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Butterfly Effect",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232237/holby-city-8x05-butterfly-effect"
+        ]
+    },
+    {
+        "id": "tv_69895",
+        "question": "In Holby City’s ‘Butterfly Effect’, who plays Rory Loader?",
+        "answers": [
+            "Jonathan Readwin",
+            "David Lyon",
+            "Troy Glasgow",
+            "Sean Power"
+        ],
+        "correctAnswer": "Jonathan Readwin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Butterfly Effect",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232237/holby-city-8x05-butterfly-effect"
+        ]
+    },
+    {
+        "id": "tv_69896",
+        "question": "In Holby City’s ‘Butterfly Effect’, who wrote the episode in which Elliot and Connie clash again after his arrival?",
+        "answers": [
+            "Michael Jenner",
+            "Andrew Holden",
+            "Andrea Earl",
+            "Elsa Cranworth"
+        ],
+        "correctAnswer": "Elsa Cranworth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Butterfly Effect",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232237/holby-city-8x05-butterfly-effect"
+        ]
+    },
+    {
+        "id": "tv_69897",
+        "question": "In Holby City’s ‘Bird on a Wire’, how does new registrar Jac Naylor arrive at the hospital?",
+        "answers": [
+            "On a motorcycle",
+            "In a taxi",
+            "By helicopter",
+            "By bicycle"
+        ],
+        "correctAnswer": "On a motorcycle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Arrivals",
+            "Episode: Bird on a Wire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232238/holby-city-8x06-bird-on-a-wire"
+        ]
+    },
+    {
+        "id": "tv_69898",
+        "question": "In Holby City’s ‘Bird on a Wire’, what position does Jac Naylor hold when she arrives?",
+        "answers": [
+            "Registrar",
+            "Student doctor",
+            "Clinical Matron",
+            "Consultant anaesthetist"
+        ],
+        "correctAnswer": "Registrar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Arrivals",
+            "Episode: Bird on a Wire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232238/holby-city-8x06-bird-on-a-wire"
+        ]
+    },
+    {
+        "id": "tv_69899",
+        "question": "In Holby City’s ‘Bird on a Wire’, who plays Steve Morrison?",
+        "answers": [
+            "John Marquez",
+            "Philip Olivier",
+            "Sean Power",
+            "Simon Molloy"
+        ],
+        "correctAnswer": "Philip Olivier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Bird on a Wire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232238/holby-city-8x06-bird-on-a-wire"
+        ]
+    },
+    {
+        "id": "tv_69900",
+        "question": "In Holby City’s ‘Bird on a Wire’, who plays Daryl O’Connor?",
+        "answers": [
+            "Heather Craney",
+            "Nora-Jane Noone",
+            "Natalie Best",
+            "Claire Redcliffe"
+        ],
+        "correctAnswer": "Nora-Jane Noone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Bird on a Wire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232238/holby-city-8x06-bird-on-a-wire"
+        ]
+    },
+    {
+        "id": "tv_69901",
+        "question": "In Holby City’s ‘Bird on a Wire’, who wrote Jac Naylor’s first episode?",
+        "answers": [
+            "Andrea Earl",
+            "Elsa Cranworth",
+            "Andrew Holden",
+            "Michael Jenner"
+        ],
+        "correctAnswer": "Andrea Earl",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Bird on a Wire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232238/holby-city-8x06-bird-on-a-wire"
+        ]
     }
 ];
