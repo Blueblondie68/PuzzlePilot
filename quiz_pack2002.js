@@ -3213,7 +3213,7 @@ const questions = [
     "id": "music_24133",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song appeared on the reverse of Cliff Richard's 1968 Eurovision single Congratulations?",
+    "question": "Which song appeared on the reverse of the original UK single of Congratulations in 1968?",
     "answers": [
       "Mr Nice",
       "Reflections",
@@ -3559,7 +3559,7 @@ const questions = [
     "id": "music_24148",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which female singer duetted with Cliff Richard on Don't Move Away, issued on the 1971 Sunny Honey Girl single?",
+    "question": "Which singer duetted with Cliff Richard on Don't Move Away, one of the two tracks accompanying Sunny Honey Girl on the January 1971 UK single?",
     "answers": [
       "Dusty Springfield",
       "Lulu",
@@ -3605,7 +3605,7 @@ const questions = [
     "id": "music_24150",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which two tracks accompanied Silvery Rain on its original UK single?",
+    "question": "Which two additional tracks appeared on the March 1971 UK single of Silvery Rain?",
     "answers": [
       "Annabella Umbrella and Time Flies",
       "Pigeon and Empty Chairs",
@@ -3621,7 +3621,8 @@ const questions = [
       "Pop/Rock",
       "B-sides",
       "Source: https://www.cliffrichard.org/discography/",
-      "Source: https://en.wikipedia.org/wiki/Silvery_Rain"
+      "Source: https://en.wikipedia.org/wiki/Silvery_Rain",
+      "Source: https://www.charts.nz/showitem.asp?cat=s&interpret=Cliff+Richard&titel=Silvery+Rain"
     ],
     "dailyEligible": true
   },
@@ -3721,7 +3722,7 @@ const questions = [
     "id": "music_24155",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which track appeared alongside Living in Harmony on Cliff Richard's 1972 single?",
+    "question": "Which track accompanied Living in Harmony on its original 1972 UK single?",
     "answers": [
       "Mr Cloud",
       "Empty Chairs",
@@ -3736,7 +3737,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.cliffrichard.org/discography/"
+      "Source: https://www.cliffrichard.org/discography/",
+      "Source: https://en.wikipedia.org/wiki/Living_in_Harmony_(song)"
     ],
     "dailyEligible": true
   },
@@ -3813,7 +3815,7 @@ const questions = [
     "id": "music_24159",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What is the name of Cliff Richard's character in Take Me High?",
+    "question": "What is the full name of Cliff Richard's character in the 1973 film Take Me High?",
     "answers": [
       "Bert Rudge",
       "Tim Matthews",
@@ -3898,7 +3900,8 @@ const questions = [
       "Pop/Rock",
       "Covers",
       "Source: https://www.cliffrichard.org/discography/detail/?collection_id=20",
-      "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm"
+      "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm",
+      "Source: https://music.apple.com/us/album/cliff-richard-1965-dont-stop-me-now-1967/697201908"
     ],
     "dailyEligible": true
   },
@@ -3922,7 +3925,8 @@ const questions = [
       "Pop/Rock",
       "Covers",
       "Source: https://www.cliffrichard.org/discography/detail/?collection_id=20",
-      "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm"
+      "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm",
+      "Source: https://music.apple.com/us/album/cliff-richard-1965-dont-stop-me-now-1967/697201908"
     ],
     "dailyEligible": true
   },
@@ -3945,7 +3949,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Gospel",
-      "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm"
+      "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm",
+      "Source: https://www.allmusic.com/album/good-news-mw0000850939"
     ],
     "dailyEligible": true
   },
