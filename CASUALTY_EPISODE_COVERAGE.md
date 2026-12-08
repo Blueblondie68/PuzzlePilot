@@ -884,59 +884,61 @@ Second-pass factual programme coverage adds tv_68306.
 
 | UK broadcast | Episode | Questions and IDs | Coverage | Further research |
 | --- | --- | --- | --- | --- |
-| 2 Jan | [A Day in a Life](https://www.holby.tv/s24-e19/) | 3 · 65521, 65522, 65523 | wedding, storyline, major incidents | Confirm the wedding and frozen lake filming sites; some listings split this feature-length broadcast |
-| 9 Jan | [Dark Places](https://www.holby.tv/s24-e20/) | 2 · 65524, 65525 | personal history, career | Children’s home filming site and supporting cast |
-| 16 Jan | [Leave Me Alone](https://www.holby.tv/s24-e21/) | 2 · 65526, 65527 | special episodes, personal history | Corroborate flashback cast and periods |
-| 23 Jan | [Last Roll of the Dice](https://www.holby.tv/s24-e22/) | 2 · 65528, 65529 | storyline, relationship | Follow up May’s patient outcomes and guest credits |
-| 30 Jan | [The Cradle Will Fall](https://www.holby.tv/s24-e23/) | 2 · 65530, 65531 | career, patient cases | Verify Seb’s diagnosis and casting |
+| 2 Jan | [A Day in a Life](https://www.holby.tv/s24-e19/) | 4 · 65521, 65522, 65523, 68307 | wedding, storyline, major incidents | Confirm the wedding and frozen lake filming sites; some listings split this feature-length broadcast |
+| 9 Jan | [Dark Places](https://www.holby.tv/s24-e20/) | 4 · 65524, 65525, 68308, 68309 | personal history, career, staff storyline, guest cast | Children’s home filming site and supporting cast |
+| 16 Jan | [Leave Me Alone](https://www.holby.tv/s24-e21/) | 3 · 65526, 65527, 68310 | special episodes, personal history | Corroborate flashback cast and periods |
+| 23 Jan | [Last Roll of the Dice](https://www.holby.tv/s24-e22/) | 3 · 65528, 65529, 68311 | storyline, relationship, staff storyline | Follow up May’s patient outcomes and guest credits |
+| 30 Jan | [The Cradle Will Fall](https://www.holby.tv/s24-e23/) | 3 · 65530, 65531, 68312 | career, patient cases | Verify Seb’s diagnosis and casting |
 | 6 Feb | [An Ugly Truth](https://www.holby.tv/s24-e24/) | 2 · 65532, 65533 | guest characters, family | Confirm the guest and reunion credits |
 | 13 Feb | [Love Is a Battlefield](https://www.holby.tv/s24-e25/) | 2 · 65534, 65535 | guest characters, relationship | Confirm photographer and couple guest cast |
 | 20 Feb | [Past Lives](https://www.holby.tv/s24-e26/) | 3 · 65536, 65537, 65538 | arrival, cast | Verify clinical and guest cases beyond the doctors’ arrivals |
-| 27 Feb | [Life Sentence](https://www.holby.tv/s24-e27/) | 2 · 65539, 65540 | major incidents, patient cases | River rescue location and passenger guest credits |
+| 27 Feb | [Life Sentence](https://www.holby.tv/s24-e27/) | 3 · 65539, 65540, 68313 | major incidents, patient cases, guest cast | River rescue location and passenger guest credits |
 | 6 Mar | [Angel](https://www.holby.tv/s24-e28/) | 2 · 65541, 65542 | career, storyline | Corroborate the full Kieron storyline and location |
-| 13 Mar | [English Beauty](https://www.holby.tv/s24-e29/) | 2 · 65543, 65544 | wedding, relationship | Confirm spa filming and additional patient credits |
-| 27 Mar | [Just Like a Woman](https://www.holby.tv/s24-e30/) | 2 · 65545, 65546 | wedding, career | Wedding venue and individual patient credits |
-| 3 Apr | [Love of a Good Man](https://www.holby.tv/s24-e31/) | 2 · 65547, 65548 | guest cast, accidents | Verify Jerry’s actor and treatment outcome |
+| 13 Mar | [English Beauty](https://www.holby.tv/s24-e29/) | 3 · 65543, 65544, 68314 | wedding, relationship, staff relationships | Confirm spa filming and additional patient credits |
+| 27 Mar | [Just Like a Woman](https://www.holby.tv/s24-e30/) | 3 · 65545, 65546, 68315 | wedding, career, staff storyline | Wedding venue and individual patient credits |
+| 3 Apr | [Love of a Good Man](https://www.holby.tv/s24-e31/) | 3 · 65547, 65548, 68316 | guest cast, accidents, staff storyline | Verify Jerry’s actor and treatment outcome |
 | 10 Apr | [Loves Me, Loves Me Not](https://www.holby.tv/s24-e32/) | 2 · 65549, 65550 | relationship, storyline | Corroborate family house location and patient names |
-| 17 Apr | [Clean Slate](https://www.holby.tv/s24-e33/) | 2 · 65551, 65552 | family, storyline | Verify motorcycle accident site and trial guests |
-| 24 Apr | [Alone on a Wide, Wide Sea](https://www.holby.tv/s24-e34/) | 2 · 65553, 65554 | return, relationship | Confirm hostage build-up and guest credits |
-| 1 May | [New Beginnings](https://www.holby.tv/s24-e35/) | 2 · 65555, 65556 | setting, relationship | Farmhouse location and additional guest credits |
-| 8 May | [A Better Past](https://holby.fandom.com/wiki/A_Better_Past) | 3 · 65557, 65558, 65559 | production, major incidents, career | Corroborate quarantine details and returning cast |
-| 15 May | [Russian Endings](https://www.holby.tv/s24-e37/) | 3 · 65560, 65561, 65562 | arrival, cast, storyline | Confirm Stewart’s guest credit and basement story |
-| 22 May | [Mum's the Word](https://www.holby.tv/s24-e38/) | 2 · 65563, 65564 | production, storyline | Identify individual cases and guest credits |
-| 5 Jun | [In Your Debt](https://www.holby.tv/s24-e39/) | 2 · 65565, 65566 | patient cases, family | Confirm the diagnosis terms and patient credits |
-| 12 Jun | [Inconvenient Truths](https://www.holby.tv/s24-e40/) | 2 · 65567, 65568 | guest cast, storyline | Verify farm location and name of the goth patient |
-| 19 Jun | [The Lesser Good](https://bbc.originals.watch/media/18097/casualty/season/24) | 2 · 65569, 65570 | production, family | Find detailed clinical trial patient recap and credits |
-| 26 Jun | [Die and Let Live](https://www.holby.tv/s24-e42/) | 2 · 65571, 65572 | patient cases, storyline | Confirm Eileen’s guest credit and trial outcome |
+| 17 Apr | [Clean Slate](https://www.holby.tv/s24-e33/) | 3 · 65551, 65552, 68317 | family, storyline, staff relationships | Verify motorcycle accident site and trial guests |
+| 24 Apr | [Alone on a Wide, Wide Sea](https://www.holby.tv/s24-e34/) | 3 · 65553, 65554, 68318 | return, relationship, guest cast | Confirm hostage build-up and guest credits |
+| 1 May | [New Beginnings](https://www.holby.tv/s24-e35/) | 3 · 65555, 65556, 68319 | setting, relationship, staff relationships | Farmhouse location and additional guest credits |
+| 8 May | [A Better Past](https://holby.fandom.com/wiki/A_Better_Past) | 5 · 65557, 65558, 65559, 68320, 68321 | production, major incidents, career, guest cast | Corroborate quarantine details and returning cast |
+| 15 May | [Russian Endings](https://www.holby.tv/s24-e37/) | 4 · 65560, 65561, 65562, 68322 | arrival, cast, storyline, guest cast | Confirm Stewart’s guest credit and basement story |
+| 22 May | [Mum's the Word](https://www.holby.tv/s24-e38/) | 3 · 65563, 65564, 68323 | production, storyline, staff relationships | Identify individual cases and guest credits |
+| 5 Jun | [In Your Debt](https://www.holby.tv/s24-e39/) | 3 · 65565, 65566, 68324 | patient cases, family, guest cast | Confirm the diagnosis terms and patient credits |
+| 12 Jun | [Inconvenient Truths](https://www.holby.tv/s24-e40/) | 3 · 65567, 65568, 68325 | guest cast, storyline | Verify farm location and name of the goth patient |
+| 19 Jun | [The Lesser Good](https://bbc.originals.watch/media/18097/casualty/season/24) | 4 · 65569, 65570, 68326, 68327 | production, family, guest cast | Find detailed clinical trial patient recap and credits |
+| 26 Jun | [Die and Let Live](https://www.holby.tv/s24-e42/) | 3 · 65571, 65572, 68328 | patient cases, storyline, patient outcome | Confirm Eileen’s guest credit and trial outcome |
 | 10 Jul | [Going Solo](https://www.holby.tv/s24-e43/) | 2 · 65573, 65574 | guest cast, patient cases | Johnny’s guest credit and office filming site |
 | 17 Jul | [I Am Mine](https://www.holby.tv/s24-e44/) | 2 · 65575, 65576 | return, storyline | Verify further specifics of Megan’s return |
-| 24 Jul | [Making Other Plans](https://www.holby.tv/s24-e45/) | 2 · 65577, 65578 | storyline, return | Confirm prisoner guest credit and filming details |
+| 24 Jul | [Making Other Plans](https://www.holby.tv/s24-e45/) | 3 · 65577, 65578, 68329 | storyline, return, guest cast | Confirm prisoner guest credit and filming details |
 | 31 Jul | [The Enemy Within (Series 24)](https://www.holby.tv/s24-e46/) | 2 · 65579, 65580 | guest cast, career | Confirm guest role name and fellowship credits |
-| 7 Aug | [Nice and Easy Does It](https://www.holby.tv/s24-e47/) | 2 · 65581, 65582 | guest cast, storyline | Corroborate settings and Megan’s final scenes |
-| 14 Aug | [What Tonight Means to Me – Part One](https://www.holby.tv/s24-e48/) | 2 · 65583, 65584 | major incidents, personal history | Confirm blackout geography and patient credits |
+| 7 Aug | [Nice and Easy Does It](https://www.holby.tv/s24-e47/) | 3 · 65581, 65582, 68330 | guest cast, storyline, family storyline | Corroborate settings and Megan’s final scenes |
+| 14 Aug | [What Tonight Means to Me – Part One](https://www.holby.tv/s24-e48/) | 3 · 65583, 65584, 68331 | major incidents, personal history, staff relationships | Confirm blackout geography and patient credits |
 | 21 Aug | [What Tonight Means to Me – Part Two](https://www.holby.tv/s24-e49/) | 2 · 65585, 65586 | family, special episodes | Corroborate neonatal scene and guest cast |
-| 4 Sep | [Entry Wounds](https://www.holby.tv/s25-e1/) | 4 · 65587, 65588, 65589, 65590 | crossover, arrival, guest cast, cast | Confirm college filming location and further guest credits |
-| 11 Sep | [The Blame Game](https://www.holby.tv/s25-e2/) | 2 · 65591, 65592 | storyline, guest characters | Corroborate evacuation and named patient outcomes |
-| 18 Sep | [Chaos Theory](https://www.holby.tv/s25-e3/) | 2 · 65593, 65594 | career, guest cast | Verify school location and pupil guest credits |
-| 25 Sep | [Only the Lonely](https://www.holby.tv/s25-e4/) | 2 · 65595, 65596 | career, storyline | Confirm debut unit scenes and additional patient cases |
-| 2 Oct | [Into the Fog](https://www.holby.tv/s25-e5/) | 2 · 65597, 65598 | career, patient cases | Corroborate cleanliness inspection guest credit |
-| 9 Oct | [Eliminate the Negative](https://www.holby.tv/s25-e6/) | 2 · 65599, 65600 | storyline, guest characters | Corroborate reporting and patient storylines |
-| 16 Oct | [Reasons Unknown](https://www.holby.tv/s25-e7/) | 2 · 65601, 65602 | storyline | Verify memorial location and guest roles |
-| 23 Oct | [Employee of the Week](https://www.holby.tv/s25-e8/) | 2 · 65603, 65604 | career, family | Confirm patient subplots and award outcome |
-| 30 Oct | [No Place Like Home](https://www.holby.tv/s25-e9/) | 2 · 65605, 65606 | storyline, guest characters | Verify mystery shopper and Kirsty’s treatment |
-| 6 Nov | [Hands On](https://www.holby.tv/s25-e10/) | 2 · 65607, 65608 | career, family | Confirm inspection and grandmother guest credits |
+| 4 Sep | [Entry Wounds](https://www.holby.tv/s25-e1/) | 5 · 65587, 65588, 65589, 65590, 68332 | crossover, arrival, guest cast, cast, major incident | Confirm college filming location and further guest credits |
+| 11 Sep | [The Blame Game](https://www.holby.tv/s25-e2/) | 3 · 65591, 65592, 68333 | storyline, guest characters, medical emergency | Corroborate evacuation and named patient outcomes |
+| 18 Sep | [Chaos Theory](https://www.holby.tv/s25-e3/) | 3 · 65593, 65594, 68334 | career, guest cast, medical emergency | Verify school location and pupil guest credits |
+| 25 Sep | [Only the Lonely](https://www.holby.tv/s25-e4/) | 3 · 65595, 65596, 68335 | career, storyline, staff relationships | Confirm debut unit scenes and additional patient cases |
+| 2 Oct | [Into the Fog](https://www.holby.tv/s25-e5/) | 3 · 65597, 65598, 68336 | career, patient cases, staff storyline | Corroborate cleanliness inspection guest credit |
+| 9 Oct | [Eliminate the Negative](https://www.holby.tv/s25-e6/) | 3 · 65599, 65600, 68337 | storyline, guest characters, patient cases | Corroborate reporting and patient storylines |
+| 16 Oct | [Reasons Unknown](https://www.holby.tv/s25-e7/) | 3 · 65601, 65602, 68338 | storyline, staff storyline | Verify memorial location and guest roles |
+| 23 Oct | [Employee of the Week](https://www.holby.tv/s25-e8/) | 3 · 65603, 65604, 68339 | career, family, staff relationships | Confirm patient subplots and award outcome |
+| 30 Oct | [No Place Like Home](https://www.holby.tv/s25-e9/) | 3 · 65605, 65606, 68340 | storyline, guest characters, staff storyline | Verify mystery shopper and Kirsty’s treatment |
+| 6 Nov | [Hands On](https://www.holby.tv/s25-e10/) | 3 · 65607, 65608, 68341 | career, family, guest characters | Confirm inspection and grandmother guest credits |
 | 13 Nov | [The Enemy Within (Series 25)](https://www.holby.tv/s25-e11/) | 2 · 65609, 65610 | relationship, storyline | Confirm party patient and additional guest credits |
-| 20 Nov | [Guilty Secrets](https://www.holby.tv/s25-e12/) | 2 · 65611, 65612 | production, career | Verify the additional patient subplot credits |
-| 27 Nov | [Truth Will Out](https://www.holby.tv/s25-e13/) | 2 · 65613, 65614 | guest cast, family | Road crash location and supporting guest credits |
-| 4 Dec | [Grandiosity](https://www.holby.tv/s25-e14/) | 2 · 65615, 65616 | storyline, guest characters | Confirm the clinical cases underlying the study |
+| 20 Nov | [Guilty Secrets](https://www.holby.tv/s25-e12/) | 3 · 65611, 65612, 68342 | production, career, guest characters | Verify the additional patient subplot credits |
+| 27 Nov | [Truth Will Out](https://www.holby.tv/s25-e13/) | 3 · 65613, 65614, 68343 | guest cast, family, major incident | Road crash location and supporting guest credits |
+| 4 Dec | [Grandiosity](https://www.holby.tv/s25-e14/) | 3 · 65615, 65616, 68344 | storyline, guest characters, staff storyline | Confirm the clinical cases underlying the study |
 | 11 Dec | [What Lies Beneath](https://www.holby.tv/s25-e15/) | 2 · 65617, 65618 | family, storyline | Confirm wider patient effects and guest cast |
-| 18 Dec | [Season of Goodwill](https://www.holby.tv/s25-e16/) | 2 · 65619, 65620 | return, family | Verify the donor match and family credits |
-| 27 Dec | [Winter Wonderland](https://www.holby.tv/s25-e17/) | 2 · 65621, 65622 | special episodes, storyline | Corroborate party venue and Christmas guest roles |
+| 18 Dec | [Season of Goodwill](https://www.holby.tv/s25-e16/) | 3 · 65619, 65620, 68345 | return, family, staff storyline | Verify the donor match and family credits |
+| 27 Dec | [Winter Wonderland](https://www.holby.tv/s25-e17/) | 3 · 65621, 65622, 68346 | special episodes, storyline, guest cast | Corroborate party venue and Christmas guest roles |
 | 19 Feb | [EastEnders Live: The Aftermath](https://en.wikipedia.org/wiki/Casualty_series_24#Specials) | 1 · 65623 | anniversary crossover | Verify scene credits against the programme archive |
 | 20 Feb | [Let’s Dance for Sport Relief](https://www.youtube.com/watch?v=KwN3vrz9amQ) | 1 · 65625 | cast performance | Verify the full performer roster |
 | 10 Mar | [Blue Peter](https://en.wikipedia.org/wiki/Casualty_series_24#Specials) | 1 · 65624 | specially filmed scene | Verify segment credits and production details |
 
 The BAFTA nomination is covered by ID 65626.
+
+Second-pass factual programme coverage adds tv_68347, tv_68348.
 
 ## 2011 · Pack 1188
 

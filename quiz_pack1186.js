@@ -2550,5 +2550,1009 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2010"
         ]
+    },
+    {
+        "id": "tv_68307",
+        "question": "Which colleague is Jessica speaking to on the phone when Adam swerves in Casualty’s ‘A Day in a Life’?",
+        "answers": [
+            "Ruth Winters",
+            "Zoe Hanna",
+            "Tess Bateman",
+            "Polly Emmerson"
+        ],
+        "correctAnswer": "Zoe Hanna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: A Day in a Life",
+            "Source: https://www.holby.tv/s24-e19/"
+        ]
+    },
+    {
+        "id": "tv_68308",
+        "question": "Whose conduct concerning Alistair’s death is the subject of a hearing in Casualty’s ‘Dark Places’?",
+        "answers": [
+            "Polly Emmerson’s",
+            "Adam Trueman’s",
+            "Dixie Dixon’s",
+            "Jeff Collier’s"
+        ],
+        "correctAnswer": "Polly Emmerson’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Dark Places",
+            "Source: https://www.holby.tv/s24-e20/"
+        ]
+    },
+    {
+        "id": "tv_68309",
+        "question": "Who played Sian in Casualty’s January 2010 episode ‘Dark Places’?",
+        "answers": [
+            "Chloe Buswell",
+            "Evelyn Hoskins",
+            "Zahra Browne",
+            "Juliet Ellis"
+        ],
+        "correctAnswer": "Chloe Buswell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/156092/casualty-sian",
+            "Episode: Dark Places",
+            "Source: https://www.holby.tv/s24-e20/"
+        ]
+    },
+    {
+        "id": "tv_68310",
+        "question": "What kind of lessons does Sean want Jessica to take in Casualty’s ‘Leave Me Alone’?",
+        "answers": [
+            "Swimming",
+            "Elocution",
+            "Driving",
+            "Dancing"
+        ],
+        "correctAnswer": "Elocution",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Personal history",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Leave Me Alone",
+            "Source: https://www.holby.tv/s24-e21/"
+        ]
+    },
+    {
+        "id": "tv_68311",
+        "question": "What sport are staff practising after their shift in Casualty’s ‘Last Roll of the Dice’?",
+        "answers": [
+            "Five-a-side football",
+            "Badminton",
+            "Netball",
+            "Basketball"
+        ],
+        "correctAnswer": "Five-a-side football",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Last Roll of the Dice",
+            "Source: https://www.holby.tv/s24-e22/"
+        ]
+    },
+    {
+        "id": "tv_68312",
+        "question": "Which surgeon is brought to the ED after collapsing in theatre in Casualty’s ‘The Cradle Will Fall’?",
+        "answers": [
+            "Maggie Coldwell",
+            "Sarah Evans",
+            "Zoe Hanna",
+            "Ruth Winters"
+        ],
+        "correctAnswer": "Sarah Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: The Cradle Will Fall",
+            "Source: https://www.holby.tv/s24-e23/"
+        ]
+    },
+    {
+        "id": "tv_68313",
+        "question": "Who played PC Daljit Singh in Casualty’s ‘Life Sentence’?",
+        "answers": [
+            "Ameet Chana",
+            "Raji James",
+            "Steve Speirs",
+            "Alec Newman"
+        ],
+        "correctAnswer": "Raji James",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/156140/casualty-pc-daljit-singh",
+            "Episode: Life Sentence",
+            "Source: https://www.holby.tv/s24-e27/"
+        ]
+    },
+    {
+        "id": "tv_68314",
+        "question": "Who realises Adam is bottling up his grief over Harry in Casualty’s ‘English Beauty’?",
+        "answers": [
+            "Zoe Hanna",
+            "Kirsty Clements",
+            "Ruth Winters",
+            "Alice Chantrey"
+        ],
+        "correctAnswer": "Alice Chantrey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: English Beauty",
+            "Source: https://www.holby.tv/s24-e29/"
+        ]
+    },
+    {
+        "id": "tv_68315",
+        "question": "Who initially thinks he made the mistake that May actually made in Casualty’s ‘Just Like a Woman’?",
+        "answers": [
+            "Lenny Lyons",
+            "Kieron Fletcher",
+            "Jay Faldren",
+            "Yuki Reid"
+        ],
+        "correctAnswer": "Yuki Reid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Just Like a Woman",
+            "Source: https://www.holby.tv/s24-e30/"
+        ]
+    },
+    {
+        "id": "tv_68316",
+        "question": "Who tells Ruth that the clinical trial notes implicate Jay in Casualty’s ‘Love of a Good Man’?",
+        "answers": [
+            "Kieron",
+            "Jordan",
+            "Fairfax",
+            "Henry"
+        ],
+        "correctAnswer": "Fairfax",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Love of a Good Man",
+            "Source: https://www.holby.tv/s24-e31/"
+        ]
+    },
+    {
+        "id": "tv_68317",
+        "question": "Who asks Adam to leave after suspecting he is only interested in her children in Casualty’s ‘Clean Slate’?",
+        "answers": [
+            "Lyn",
+            "Alice",
+            "Jessica",
+            "Zoe"
+        ],
+        "correctAnswer": "Lyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Clean Slate",
+            "Source: https://www.holby.tv/s24-e33/"
+        ]
+    },
+    {
+        "id": "tv_68318",
+        "question": "Who played Clarissa in Casualty’s ‘Alone on a Wide, Wide Sea’?",
+        "answers": [
+            "Kezia Burrows",
+            "Chloe Howman",
+            "Juliet Ellis",
+            "Zahra Browne"
+        ],
+        "correctAnswer": "Zahra Browne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/156198/casualty-clarissa",
+            "Episode: Alone on a Wide, Wide Sea",
+            "Source: https://www.holby.tv/s24-e34/"
+        ]
+    },
+    {
+        "id": "tv_68319",
+        "question": "Which two men does Zoe find herself choosing between in Casualty’s ‘New Beginnings’?",
+        "answers": [
+            "Kieron and Lenny",
+            "Adam and Jay",
+            "Sean and Henry",
+            "Jordan and Matt"
+        ],
+        "correctAnswer": "Jordan and Matt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: New Beginnings",
+            "Source: https://www.holby.tv/s24-e35/"
+        ]
+    },
+    {
+        "id": "tv_68320",
+        "question": "Who played Tina Flannery in Casualty’s ‘A Better Past’?",
+        "answers": [
+            "Tessa Peake-Jones",
+            "Heather Bleasdale",
+            "Chloe Howman",
+            "Linda Robson"
+        ],
+        "correctAnswer": "Tessa Peake-Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64883/casualty-24x35-a-better-past",
+            "Episode: A Better Past",
+            "Source: https://holby.fandom.com/wiki/A_Better_Past"
+        ]
+    },
+    {
+        "id": "tv_68321",
+        "question": "Who played Anna Portman in Casualty’s ‘A Better Past’?",
+        "answers": [
+            "Kezia Burrows",
+            "Evelyn Hoskins",
+            "Chloe Howman",
+            "Tessa Peake-Jones"
+        ],
+        "correctAnswer": "Chloe Howman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64883/casualty-24x35-a-better-past",
+            "Episode: A Better Past",
+            "Source: https://holby.fandom.com/wiki/A_Better_Past"
+        ]
+    },
+    {
+        "id": "tv_68322",
+        "question": "Who played guest character Stewart Kerr in Casualty’s ‘Russian Endings’?",
+        "answers": [
+            "Karl Collins",
+            "Steve Speirs",
+            "Michael Begley",
+            "Jonny Dixon"
+        ],
+        "correctAnswer": "Steve Speirs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64884/casualty-24x36-russian-endings",
+            "Episode: Russian Endings",
+            "Source: https://www.holby.tv/s24-e37/"
+        ]
+    },
+    {
+        "id": "tv_68323",
+        "question": "Whom does Zoe try to keep from finding out she cannot have children in Casualty’s ‘Mum’s the Word’?",
+        "answers": [
+            "Sean Anderson",
+            "Adam Trueman",
+            "Matt Strong",
+            "Nick Jordan"
+        ],
+        "correctAnswer": "Nick Jordan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Mum's the Word",
+            "Source: https://www.holby.tv/s24-e38/"
+        ]
+    },
+    {
+        "id": "tv_68324",
+        "question": "Who played Cal McCoy in Casualty’s ‘In Your Debt’?",
+        "answers": [
+            "Ciaran Kellgren",
+            "Jonny Dixon",
+            "Alec Newman",
+            "Robert Boulter"
+        ],
+        "correctAnswer": "Ciaran Kellgren",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/156226/casualty-cal-mccoy",
+            "Episode: In Your Debt",
+            "Source: https://www.holby.tv/s24-e39/"
+        ]
+    },
+    {
+        "id": "tv_68325",
+        "question": "Who played Cheryl Moran in Casualty’s ‘Inconvenient Truths’?",
+        "answers": [
+            "Heather Bleasdale",
+            "Kezia Burrows",
+            "Louisa Lytton",
+            "Amrita Acharia"
+        ],
+        "correctAnswer": "Kezia Burrows",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64887/casualty-24x39-inconvenient-truths",
+            "Episode: Inconvenient Truths",
+            "Source: https://www.holby.tv/s24-e40/"
+        ]
+    },
+    {
+        "id": "tv_68326",
+        "question": "Who played Neela Sarin in Casualty’s ‘The Lesser Good’?",
+        "answers": [
+            "Juliet Ellis",
+            "Zahra Browne",
+            "Amrita Acharia",
+            "Kezia Burrows"
+        ],
+        "correctAnswer": "Amrita Acharia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64888/casualty-24x40-the-lesser-good",
+            "Episode: The Lesser Good",
+            "Source: https://bbc.originals.watch/media/18097/casualty/season/24"
+        ]
+    },
+    {
+        "id": "tv_68327",
+        "question": "Who played Bob Royson in Casualty’s ‘The Lesser Good’?",
+        "answers": [
+            "Alec Newman",
+            "Ameet Chana",
+            "Maurice Roëves",
+            "Philip Jackson"
+        ],
+        "correctAnswer": "Philip Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64888/casualty-24x40-the-lesser-good",
+            "Episode: The Lesser Good",
+            "Source: https://bbc.originals.watch/media/18097/casualty/season/24"
+        ]
+    },
+    {
+        "id": "tv_68328",
+        "question": "What result does Jay get from the urgent blood tests requested after the drug trial in Casualty’s ‘Die and Let Live’?",
+        "answers": [
+            "Inconclusive",
+            "Negative",
+            "Positive",
+            "The sample was unsuitable"
+        ],
+        "correctAnswer": "Negative",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Die and Let Live",
+            "Source: https://www.holby.tv/s24-e42/"
+        ]
+    },
+    {
+        "id": "tv_68329",
+        "question": "Who played Terri Murray in Casualty’s ‘Making Other Plans’?",
+        "answers": [
+            "Juliet Ellis",
+            "Heather Bleasdale",
+            "Chloe Howman",
+            "Zahra Browne"
+        ],
+        "correctAnswer": "Juliet Ellis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/156267/casualty-terri-murray",
+            "Episode: Making Other Plans",
+            "Source: https://www.holby.tv/s24-e45/"
+        ]
+    },
+    {
+        "id": "tv_68330",
+        "question": "What does Lily confide to Megan about her pregnancy in Casualty’s ‘Nice and Easy Does It’?",
+        "answers": [
+            "She has not told anyone at work she is a surrogate",
+            "She is expecting twins",
+            "She does not know who the father is",
+            "She has arranged an adoption"
+        ],
+        "correctAnswer": "She does not know who the father is",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Nice and Easy Does It",
+            "Source: https://www.holby.tv/s24-e47/"
+        ]
+    },
+    {
+        "id": "tv_68331",
+        "question": "Whose pregnancy claim is Jordan getting closer to uncovering in the first part of Casualty’s ‘What Tonight Means to Me’?",
+        "answers": [
+            "Zoe’s",
+            "Polly’s",
+            "Kirsty’s",
+            "Ruth’s"
+        ],
+        "correctAnswer": "Zoe’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: What Tonight Means to Me – Part One",
+            "Source: https://www.holby.tv/s24-e48/"
+        ]
+    },
+    {
+        "id": "tv_68332",
+        "question": "What links two patients separately admitted before the college shooting in Casualty’s ‘Entry Wounds’?",
+        "answers": [
+            "Both had been exposed to smoke",
+            "Both had been injured by broken glass",
+            "Both were shot with air rifle pellets",
+            "Both had fallen from a roof"
+        ],
+        "correctAnswer": "Both were shot with air rifle pellets",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Major incident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Entry Wounds",
+            "Source: https://www.holby.tv/s25-e1/"
+        ]
+    },
+    {
+        "id": "tv_68333",
+        "question": "What causes the injuries to a war veteran and a boy admitted in Casualty’s ‘The Blame Game’?",
+        "answers": [
+            "An explosion",
+            "A building collapse",
+            "A road crash",
+            "A house fire"
+        ],
+        "correctAnswer": "An explosion",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Medical emergency",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: The Blame Game",
+            "Source: https://www.holby.tv/s25-e2/"
+        ]
+    },
+    {
+        "id": "tv_68334",
+        "question": "Where does pupil Taz fall from before being brought to the ED in Casualty’s ‘Chaos Theory’?",
+        "answers": [
+            "A climbing wall",
+            "A railway bridge",
+            "A garage roof",
+            "A school building"
+        ],
+        "correctAnswer": "A school building",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Medical emergency",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Chaos Theory",
+            "Source: https://www.holby.tv/s25-e3/"
+        ]
+    },
+    {
+        "id": "tv_68335",
+        "question": "Who tries to apologise to Ruth by taking her to dinner in Casualty’s ‘Only the Lonely’?",
+        "answers": [
+            "Charlie",
+            "Edward",
+            "Henry",
+            "Jay"
+        ],
+        "correctAnswer": "Edward",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Only the Lonely",
+            "Source: https://www.holby.tv/s25-e4/"
+        ]
+    },
+    {
+        "id": "tv_68336",
+        "question": "Which junior doctor realises Adam has made an incorrect diagnosis in Casualty’s ‘Into the Fog’?",
+        "answers": [
+            "May Phelps",
+            "Lenny Lyons",
+            "Kieron Fletcher",
+            "Yuki Reid"
+        ],
+        "correctAnswer": "Yuki Reid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Into the Fog",
+            "Source: https://www.holby.tv/s25-e5/"
+        ]
+    },
+    {
+        "id": "tv_68337",
+        "question": "Where does Simone collapse before returning to hospital in Casualty’s ‘Eliminate the Negative’?",
+        "answers": [
+            "At a swimming pool",
+            "At college",
+            "In a park",
+            "In a supermarket"
+        ],
+        "correctAnswer": "In a park",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Eliminate the Negative",
+            "Source: https://www.holby.tv/s25-e6/"
+        ]
+    },
+    {
+        "id": "tv_68338",
+        "question": "What event are senior staff attending when Ruth is left to manage the department in Casualty’s ‘Reasons Unknown’?",
+        "answers": [
+            "A memorial service",
+            "A retirement party",
+            "A fundraising dinner",
+            "A training conference"
+        ],
+        "correctAnswer": "A memorial service",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Reasons Unknown",
+            "Source: https://www.holby.tv/s25-e7/"
+        ]
+    },
+    {
+        "id": "tv_68339",
+        "question": "Who is frustrated that Jay is reluctant to go public about their relationship in Casualty’s ‘Employee of the Week’?",
+        "answers": [
+            "Kirsty Clements",
+            "Mads Durrani",
+            "Polly Emmerson",
+            "Ruth Winters"
+        ],
+        "correctAnswer": "Polly Emmerson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Employee of the Week",
+            "Source: https://www.holby.tv/s25-e8/"
+        ]
+    },
+    {
+        "id": "tv_68340",
+        "question": "Which nurse collapses after taking medication to help her sleep and then being called into work in Casualty’s ‘No Place Like Home’?",
+        "answers": [
+            "Mads Durrani",
+            "Kirsty Clements",
+            "Tess Bateman",
+            "Ruth Winters"
+        ],
+        "correctAnswer": "Kirsty Clements",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: No Place Like Home",
+            "Source: https://www.holby.tv/s25-e9/"
+        ]
+    },
+    {
+        "id": "tv_68341",
+        "question": "What is the first name of the inspector Jordan recognises in Casualty’s ‘Hands On’?",
+        "answers": [
+            "Charlotte",
+            "Simone",
+            "Camille",
+            "Nita"
+        ],
+        "correctAnswer": "Charlotte",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Hands On",
+            "Source: https://www.holby.tv/s25-e10/"
+        ]
+    },
+    {
+        "id": "tv_68342",
+        "question": "What is the occupation of Lou’s secret lover Richard in Casualty’s ‘Guilty Secrets’?",
+        "answers": [
+            "Ambulance technician",
+            "Police officer",
+            "Solicitor",
+            "Firefighter"
+        ],
+        "correctAnswer": "Police officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Guilty Secrets",
+            "Source: https://www.holby.tv/s25-e12/"
+        ]
+    },
+    {
+        "id": "tv_68343",
+        "question": "What brings Kirsty’s husband and daughter to the ED in Casualty’s ‘Truth Will Out’?",
+        "answers": [
+            "A car crash",
+            "An outbreak of food poisoning",
+            "A house fire",
+            "A cycling accident"
+        ],
+        "correctAnswer": "A car crash",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Major incident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Truth Will Out",
+            "Source: https://www.holby.tv/s25-e13/"
+        ]
+    },
+    {
+        "id": "tv_68344",
+        "question": "What outing does Ruth organise to boost morale in Casualty’s ‘Grandiosity’?",
+        "answers": [
+            "A football match",
+            "A bowling night",
+            "A theatre trip",
+            "A trip to the races"
+        ],
+        "correctAnswer": "A trip to the races",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Grandiosity",
+            "Source: https://www.holby.tv/s25-e14/"
+        ]
+    },
+    {
+        "id": "tv_68345",
+        "question": "Who takes responsibility when Ruth discovers the attempt to find a donor for Lenny’s sister in Casualty’s ‘Season of Goodwill’?",
+        "answers": [
+            "Charlie Fairhead",
+            "Nick Jordan",
+            "Yuki Reid",
+            "Adam Trueman"
+        ],
+        "correctAnswer": "Yuki Reid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-25",
+            "Episode: Season of Goodwill",
+            "Source: https://www.holby.tv/s25-e16/"
+        ]
+    },
+    {
+        "id": "tv_68346",
+        "question": "Who played Rosie Sandy in Casualty’s 2010 festive episode ‘Winter Wonderland’?",
+        "answers": [
+            "Molly Jones",
+            "Emily Haigh",
+            "Chloe Buswell",
+            "Lilly McAnn"
+        ],
+        "correctAnswer": "Molly Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/156378/casualty-rosie-sandy",
+            "Episode: Winter Wonderland",
+            "Source: https://www.holby.tv/s25-e17/"
+        ]
+    },
+    {
+        "id": "tv_68347",
+        "question": "In which category did Casualty and The Bill both receive 2010 Royal Television Society Programme Award nominations?",
+        "answers": [
+            "Drama Series",
+            "Drama Serial",
+            "Soap and Continuing Drama",
+            "Single Drama"
+        ],
+        "correctAnswer": "Soap and Continuing Drama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Awards",
+            "Source: https://www.theguardian.com/media/2010/mar/17/rts-awards-winners-nominees"
+        ]
+    },
+    {
+        "id": "tv_68348",
+        "question": "In which category was Casualty nominated at the 2010 Inside Soap Awards?",
+        "answers": [
+            "Best Daytime Soap",
+            "Best Drama",
+            "Best Single Episode",
+            "Best Soap"
+        ],
+        "correctAnswer": "Best Drama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2010",
+            "Casualty (2010)",
+            "Awards",
+            "Source: https://www.digitalspy.com/soaps/a242852/in-full-inside-soap-awards-2010-nominees/"
+        ]
     }
 ];
