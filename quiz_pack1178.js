@@ -2652,5 +2652,1061 @@ module.exports = [
             "Crossover",
             "Source: https://www.holby.tv/kip-gamblin/"
         ]
+    },
+    {
+        "id": "tv_68133",
+        "question": "Where do Harry and Ellen go together in Casualty’s ‘Poisoned Love’, after he tries to cool off their relationship?",
+        "answers": [
+            "The cinema",
+            "The opera",
+            "A football match",
+            "A gallery"
+        ],
+        "correctAnswer": "The opera",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Poisoned Love",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68134",
+        "question": "Which consultant does Guppy ask to help his father in Casualty’s ‘Crossing the Line’?",
+        "answers": [
+            "Selena Donovan",
+            "Jim Brodie",
+            "Harry Harper",
+            "Maggie Coldwell"
+        ],
+        "correctAnswer": "Harry Harper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Crossing the Line",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68135",
+        "question": "Which colleague catches Bruno giving a woman Botox in Casualty’s ‘It’s a Man Thing’?",
+        "answers": [
+            "Kelsey Phillips",
+            "Tess Bateman",
+            "Selena Donovan",
+            "Maggie Coldwell"
+        ],
+        "correctAnswer": "Kelsey Phillips",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: It's a Man Thing",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68136",
+        "question": "Which infection has the drug user Maggie tries to save contracted in Casualty’s ‘Trust in Me’?",
+        "answers": [
+            "Hepatitis E",
+            "Hepatitis B",
+            "Tuberculosis",
+            "Hepatitis A"
+        ],
+        "correctAnswer": "Hepatitis B",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Trust in Me",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68137",
+        "question": "What treatment had Bruno given the patient who returns with an infection in Casualty’s ‘Out of the Past’?",
+        "answers": [
+            "Physiotherapy",
+            "A vaccination",
+            "A piercing",
+            "Acupuncture"
+        ],
+        "correctAnswer": "A piercing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Out of the Past",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68138",
+        "question": "Which two paramedics is Sam shadowing when they attend the railway incident in Casualty’s ‘The Lost Boys’?",
+        "answers": [
+            "Greg and Dixie",
+            "Josh and Comfort",
+            "Comfort and Cyd",
+            "Luke and Nina"
+        ],
+        "correctAnswer": "Luke and Nina",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: The Lost Boys",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68139",
+        "question": "Which newly opened clinic is Maggie working in during Casualty’s ‘Worlds Apart’?",
+        "answers": [
+            "The fracture clinic",
+            "The hepatitis B clinic",
+            "The eye clinic",
+            "The sleep clinic"
+        ],
+        "correctAnswer": "The hepatitis B clinic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Worlds Apart",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68140",
+        "question": "What is Charlie distributing in the red-light district to promote the hepatitis B clinic in Casualty’s ‘Nobody’s Perfect’?",
+        "answers": [
+            "Posters",
+            "Leaflets",
+            "Questionnaires",
+            "Free newspapers"
+        ],
+        "correctAnswer": "Leaflets",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Nobody's Perfect",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68141",
+        "question": "Which colleague learns about Kelsey’s shared past with a patient in Casualty’s ‘Heroes and Villains’?",
+        "answers": [
+            "Josh Griffiths",
+            "Harry Harper",
+            "Luke Warren",
+            "Guppy Sandhu"
+        ],
+        "correctAnswer": "Luke Warren",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Heroes and Villains",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68142",
+        "question": "Whom is Selena thinking of breaking up with in Casualty’s ‘Family Matters’?",
+        "answers": [
+            "Nathan Spencer",
+            "Harry Harper",
+            "Will Manning",
+            "Luke Warren"
+        ],
+        "correctAnswer": "Nathan Spencer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Family Matters",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68143",
+        "question": "Whose military training helps her rescue a runner trapped in a bog in Casualty’s ‘Walk Before You Run’?",
+        "answers": [
+            "Nina Farr’s",
+            "Comfort Jones’s",
+            "Tess Bateman’s",
+            "Ellen Zitek’s"
+        ],
+        "correctAnswer": "Nina Farr’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Rescue",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Walk Before You Run",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68144",
+        "question": "Who wrote the April 2006 Casualty episode ‘Going Under’, which introduces receptionist Alice Chantrey?",
+        "answers": [
+            "Joy Wilkinson",
+            "Rachel Flowerday",
+            "Ann Marie Di Mambro",
+            "Ming Ho"
+        ],
+        "correctAnswer": "Ming Ho",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_1%E2%80%9320)",
+            "Episode: Going Under",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68145",
+        "question": "Who comforts Ellen when she breaks down after lying about her test results in Casualty’s ‘Blind Spots’?",
+        "answers": [
+            "Maggie Coldwell",
+            "Kelsey Phillips",
+            "Tess Bateman",
+            "Nina Farr"
+        ],
+        "correctAnswer": "Nina Farr",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Blind Spots",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68146",
+        "question": "What is Luke doing at the charity football match when two boys fall through a hall roof in Casualty’s ‘First Impressions’?",
+        "answers": [
+            "Keeping goal",
+            "Refereeing",
+            "Commentating",
+            "Collecting ticket money"
+        ],
+        "correctAnswer": "Refereeing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: First Impressions",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68147",
+        "question": "What does Ellen tell Nina she now needs because her current treatment is failing in Casualty’s ‘Lost and Found’?",
+        "answers": [
+            "A skin graft",
+            "A blood transfusion",
+            "Stronger chemotherapy",
+            "A dialysis session"
+        ],
+        "correctAnswer": "Stronger chemotherapy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Lost and Found",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68148",
+        "question": "Which country are Maggie’s children offered the chance to live in with their father in Casualty’s ‘No Way Back’?",
+        "answers": [
+            "New Zealand",
+            "Australia",
+            "Singapore",
+            "Malaysia"
+        ],
+        "correctAnswer": "Malaysia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: No Way Back",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68149",
+        "question": "Who does Ellen ask to keep her illness a secret in Casualty’s ‘A Problem Halved’?",
+        "answers": [
+            "Abs Denham",
+            "Sam Bateman",
+            "Guppy Sandhu",
+            "Josh Griffiths"
+        ],
+        "correctAnswer": "Abs Denham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: A Problem Halved",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68150",
+        "question": "Which club does Luke arrange a football trial with for Sol in Casualty’s ‘Secrets and Lies’?",
+        "answers": [
+            "Bristol City",
+            "Holby United",
+            "Bristol Rovers",
+            "Holby City"
+        ],
+        "correctAnswer": "Holby United",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Secrets and Lies",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68151",
+        "question": "Who calls Luke and Comfort for help, leading them into a drugs deal in Casualty’s ‘Target Man’?",
+        "answers": [
+            "Guppy",
+            "Sol",
+            "Louis",
+            "Sam"
+        ],
+        "correctAnswer": "Sol",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Target Man",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68152",
+        "question": "Why is Maggie late for her consultancy interview in Casualty’s ‘All at Sea’?",
+        "answers": [
+            "Her car breaks down",
+            "She has the wrong room number",
+            "She is stuck in a lift",
+            "She is treating a patient"
+        ],
+        "correctAnswer": "She is treating a patient",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: All at Sea",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68153",
+        "question": "What runaway animal does Greg stop in Casualty’s ‘Abide With Me’?",
+        "answers": [
+            "A dog",
+            "A horse",
+            "A donkey",
+            "A cow"
+        ],
+        "correctAnswer": "A horse",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Rescue",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Abide With Me",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68154",
+        "question": "What job does Kelsey claim to do when she meets her date in Casualty’s ‘Silent Ties’?",
+        "answers": [
+            "Solicitor",
+            "Primary school teacher",
+            "Cabin crew",
+            "Police officer"
+        ],
+        "correctAnswer": "Cabin crew",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Silent Ties",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68155",
+        "question": "Which doctor is promoted to associate specialist in Casualty’s ‘Needle’?",
+        "answers": [
+            "Harry Harper",
+            "Maggie Coldwell",
+            "Guppy Sandhu",
+            "Selena Donovan"
+        ],
+        "correctAnswer": "Selena Donovan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Career",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Needle",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68156",
+        "question": "What have Nina and Kelsey noticed Greg wearing before they make a bet about him in Casualty’s ‘Perfect Day’?",
+        "answers": [
+            "Coloured contact lenses",
+            "A nose ring",
+            "Mascara",
+            "Bright nail varnish"
+        ],
+        "correctAnswer": "Mascara",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Perfect Day",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68157",
+        "question": "Who intervenes after Sam agrees to resign over Nathan’s accusation in Casualty’s ‘Happy Hour’?",
+        "answers": [
+            "Abs Denham",
+            "Harry Harper",
+            "Charlie Fairhead",
+            "Josh Griffiths"
+        ],
+        "correctAnswer": "Charlie Fairhead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Happy Hour",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68158",
+        "question": "What social event does Nina organise without telling Abs in Casualty’s ‘The Truth Game’?",
+        "answers": [
+            "A pub quiz",
+            "A dinner dance",
+            "A house party",
+            "A street party"
+        ],
+        "correctAnswer": "A house party",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: The Truth Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68159",
+        "question": "Which hormone is measured in the test whose results Ellen receives in Casualty’s ‘Last Orders’?",
+        "answers": [
+            "Human chorionic gonadotrophin",
+            "Cortisol",
+            "Thyroxine",
+            "Insulin"
+        ],
+        "correctAnswer": "Human chorionic gonadotrophin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Last Orders",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68160",
+        "question": "Who gives Alice a makeover for Ellen’s party in Casualty’s ‘Get What You Deserve’?",
+        "answers": [
+            "Tess Bateman",
+            "Comfort Jones",
+            "Cyd Pyke",
+            "Kelsey Phillips"
+        ],
+        "correctAnswer": "Kelsey Phillips",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Get What You Deserve",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68161",
+        "question": "Who wrote the two-part Casualty twentieth-anniversary story ‘Different Worlds’?",
+        "answers": [
+            "Ming Ho",
+            "Barbara Machin",
+            "Rachel Flowerday",
+            "Ann Marie Di Mambro"
+        ],
+        "correctAnswer": "Ann Marie Di Mambro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Different Worlds – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68162",
+        "question": "Whom does Charlie tell about his feelings for Maggie in the second part of Casualty’s anniversary story ‘Different Worlds’?",
+        "answers": [
+            "Harry",
+            "Abs",
+            "Duffy",
+            "Comfort"
+        ],
+        "correctAnswer": "Duffy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Different Worlds – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68163",
+        "question": "What does Selena persuade Nathan to have after he cuts himself in Casualty’s ‘Waste of Space’?",
+        "answers": [
+            "A blood test",
+            "A chest X-ray",
+            "An eye test",
+            "An ECG"
+        ],
+        "correctAnswer": "A blood test",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Waste of Space",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68164",
+        "question": "Which hospital policy puts Kelsey in a bad mood in Casualty’s ‘Heads Together’?",
+        "answers": [
+            "A ban on staff smoking on hospital premises",
+            "A ban on staff bringing in food",
+            "A ban on personal lockers",
+            "A freeze on holiday requests"
+        ],
+        "correctAnswer": "A ban on staff smoking on hospital premises",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Heads Together",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68165",
+        "question": "Who walks in on Nathan and Selena kissing in Casualty’s ‘Angels and Demons’?",
+        "answers": [
+            "Tess Bateman",
+            "Maggie Coldwell",
+            "Kelsey Phillips",
+            "Alice Chantrey"
+        ],
+        "correctAnswer": "Maggie Coldwell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Angels and Demons",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68166",
+        "question": "Who wrote the October 2006 Casualty episode ‘What You See Is What You Get’?",
+        "answers": [
+            "Rachel Flowerday",
+            "Barbara Machin",
+            "Joy Wilkinson",
+            "Ann Marie Di Mambro"
+        ],
+        "correctAnswer": "Rachel Flowerday",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: What You See Is What You Get",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68167",
+        "question": "What does Guppy pretend to be celebrating when he asks Cyd to go to the pub in Casualty’s ‘Born to Be Wild’?",
+        "answers": [
+            "His birthday",
+            "An exam result",
+            "Passing his driving test",
+            "A promotion"
+        ],
+        "correctAnswer": "His birthday",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: Born to be Wild",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68168",
+        "question": "What kind of exercise does Selena organise to make the case for keeping Holby’s ED open in Casualty’s ‘To Be a Parent’?",
+        "answers": [
+            "An equipment audit",
+            "A major accident exercise",
+            "A patient evacuation drill",
+            "A mass vaccination exercise"
+        ],
+        "correctAnswer": "A major accident exercise",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: To Be a Parent",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68169",
+        "question": "What does Sean find inside a lorry in Casualty’s ‘It’s Now or Never’, prompting him to call an ambulance?",
+        "answers": [
+            "A group of migrants",
+            "A pile of stolen hospital equipment",
+            "Several hazardous gas cylinders",
+            "A family trapped in a car"
+        ],
+        "correctAnswer": "A group of migrants",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Major incident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: It's Now or Never",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68170",
+        "question": "Which Radio 1 DJ plays the reporter who interviews staff protesting in a fountain in Casualty’s ‘All Through the Night’?",
+        "answers": [
+            "Chris Moyles",
+            "Vernon Kay",
+            "Edith Bowman",
+            "Scott Mills"
+        ],
+        "correctAnswer": "Scott Mills",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Guest cast",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: All Through the Night",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68171",
+        "question": "What condition is Jackie warned may cost her a foot in Casualty’s ‘No Place Like...’?",
+        "answers": [
+            "A ruptured tendon",
+            "Gout",
+            "A stress fracture",
+            "Gangrene"
+        ],
+        "correctAnswer": "Gangrene",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: No Place Like...",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68172",
+        "question": "Who plays Martin, the patient with radiation burns in Casualty’s ‘The Edge of Fear’?",
+        "answers": [
+            "Paul McGann",
+            "Stephen McGann",
+            "Joe McGann",
+            "Mark McGann"
+        ],
+        "correctAnswer": "Joe McGann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Guest cast",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: The Edge of Fear",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68173",
+        "question": "What happens to Holby MP Steven after his fall in Casualty’s ‘In Good Faith’?",
+        "answers": [
+            "He is transferred for spinal surgery",
+            "He dies in hospital",
+            "He leaves against medical advice",
+            "He is discharged after observation"
+        ],
+        "correctAnswer": "He dies in hospital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: In Good Faith",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68174",
+        "question": "Who directed the 23 December 2006 Casualty episode ‘Killing Me Softly’?",
+        "answers": [
+            "Diarmuid Lawrence",
+            "Rhys Powys",
+            "Shani Grewal",
+            "Patrick Lau"
+        ],
+        "correctAnswer": "Diarmuid Lawrence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Killing Me Softly",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68175",
+        "question": "What are residents protesting against in the first part of Casualty’s ‘The Sunny Side of the Street’?",
+        "answers": [
+            "The relocation of the ambulance station",
+            "A new supermarket",
+            "A brothel",
+            "The closure of a school"
+        ],
+        "correctAnswer": "A brothel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: The Sunny Side of the Street – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
+    },
+    {
+        "id": "tv_68176",
+        "question": "Whose instructions does Guppy follow over the phone while treating an injured man in the burning brothel in the second part of Casualty’s ‘The Sunny Side of the Street’?",
+        "answers": [
+            "Maggie Coldwell’s",
+            "Josh Griffiths’s",
+            "Selena Donovan’s",
+            "Harry Harper’s"
+        ],
+        "correctAnswer": "Maggie Coldwell’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2006",
+            "Casualty (2006)",
+            "Rescue",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-21",
+            "Episode: The Sunny Side of the Street – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_21"
+        ]
     }
 ];
