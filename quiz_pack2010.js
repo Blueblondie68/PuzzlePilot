@@ -1703,6 +1703,420 @@ const questions = [
       "Source: https://www.officialcharts.com/artist/2032/noisettes/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25198",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes album title track reached number 91 on the UK Singles Chart in 2009?",
+    "answers": [
+      "Wild Young Hearts",
+      "Contact",
+      "What's the Time Mr Wolf?",
+      "Three Moods of the Noisettes"
+    ],
+    "correctAnswer": "Wild Young Hearts",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25199",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which single reached number 71 on the Official Physical Singles Chart in September 2007?",
+    "answers": [
+      "Sister Rosetta (Capture the Spirit)",
+      "IWE",
+      "Don't Give Up",
+      "The Count of Monte Christo"
+    ],
+    "correctAnswer": "The Count of Monte Christo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25200",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the peak position of Sister Rosetta (Capture the Spirit) on the UK Official Physical Singles Chart?",
+    "answers": [
+      "37",
+      "63",
+      "23",
+      "51"
+    ],
+    "correctAnswer": "23",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25201",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which US daytime talk show did Noisettes perform on, as recalled by Official Charts in a 2012 interview?",
+    "answers": [
+      "The View",
+      "The Ellen DeGeneres Show",
+      "The Oprah Winfrey Show",
+      "The Tyra Banks Show"
+    ],
+    "correctAnswer": "The Ellen DeGeneres Show",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Television",
+      "Source: https://www.officialcharts.com/chart-news/noisettes-give-officialchartscom-the-low-down-on-new-album-contact__4451/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25202",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "In which African country did Noisettes perform at the Lake of Stars festival?",
+    "answers": [
+      "Malawi",
+      "Kenya",
+      "Ghana",
+      "Senegal"
+    ],
+    "correctAnswer": "Malawi",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Festivals",
+      "Source: https://www.officialcharts.com/chart-news/noisettes-give-officialchartscom-the-low-down-on-new-album-contact__4451/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25203",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "At which London park did Noisettes perform during the 2012 Olympic celebrations?",
+    "answers": [
+      "Victoria Park",
+      "Regent's Park",
+      "Battersea Park",
+      "Hyde Park"
+    ],
+    "correctAnswer": "Hyde Park",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Live performances",
+      "Source: https://www.officialcharts.com/chart-news/noisettes-give-officialchartscom-the-low-down-on-new-album-contact__4451/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25204",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the Irish singles chart peak of Don't Upset the Rhythm (Go Baby Go) in 2009?",
+    "answers": [
+      "24",
+      "2",
+      "8",
+      "54"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "International charts",
+      "Source: https://acharts.co/ireland_singles_top_100/2009/21"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25205",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What position did Never Forget You reach on Ireland's singles chart?",
+    "answers": [
+      "8",
+      "24",
+      "20",
+      "73"
+    ],
+    "correctAnswer": "24",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "International charts",
+      "Source: https://acharts.co/song/44215"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25206",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the peak of Never Forget You on the Swiss singles chart?",
+    "answers": [
+      "73",
+      "25",
+      "24",
+      "8"
+    ],
+    "correctAnswer": "73",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "International charts",
+      "Source: https://acharts.co/song/44215"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25207",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the peak position of Wild Young Hearts on the Irish albums chart?",
+    "answers": [
+      "86",
+      "7",
+      "71",
+      "31"
+    ],
+    "correctAnswer": "31",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "International charts",
+      "Source: https://acharts.co/album/43223"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25208",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which 2007 Noisettes live EP was named after the digital music service that hosted the session?",
+    "answers": [
+      "Noisettes Deezer Session",
+      "Noisettes Spotify Session",
+      "Noisettes Napster Session",
+      "Noisettes Tidal Session"
+    ],
+    "correctAnswer": "Noisettes Napster Session",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Live releases",
+      "Source: https://musicbrainz.org/artist/5221de81-b3cb-48d6-8e60-7c04b5daf02a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25209",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which 2007 single was also issued in an acoustic version?",
+    "answers": [
+      "IWE",
+      "The Count of Monte Christo",
+      "Don't Give Up",
+      "Scratch Your Name"
+    ],
+    "correctAnswer": "The Count of Monte Christo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Alternative recordings",
+      "Source: https://musicbrainz.org/artist/5221de81-b3cb-48d6-8e60-7c04b5daf02a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25210",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes single was issued as an FP remix in 2009?",
+    "answers": [
+      "Never Forget You",
+      "Wild Young Hearts",
+      "Every Now and Then",
+      "24 Hours"
+    ],
+    "correctAnswer": "Never Forget You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Remixes",
+      "Source: https://musicbrainz.org/artist/5221de81-b3cb-48d6-8e60-7c04b5daf02a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25211",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song did Noisettes release as a standalone single in April 2016?",
+    "answers": [
+      "Winner",
+      "Free",
+      "Star",
+      "Express Yourself"
+    ],
+    "correctAnswer": "Express Yourself",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Singles",
+      "Source: https://music.apple.com/us/album/express-yourself-single/1102904034"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25212",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which group originally recorded the 1970 song Express Yourself that Noisettes covered in 2016?",
+    "answers": [
+      "The Meters",
+      "Sly and the Family Stone",
+      "Charles Wright & the Watts 103rd Street Rhythm Band",
+      "Kool & the Gang"
+    ],
+    "correctAnswer": "Charles Wright & the Watts 103rd Street Rhythm Band",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Cover versions",
+      "Source: https://www.coverville.com/artist/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25213",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which material was etched with the song title across two editions of the 2007 Scratch Your Name single?",
+    "answers": [
+      "Cassette cases",
+      "Vinyl",
+      "CD booklets",
+      "Metal badges"
+    ],
+    "correctAnswer": "Vinyl",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Record formats",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25214",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the title of Shingai Shoniwa's 2020 debut solo album?",
+    "answers": [
+      "Too Bold",
+      "Ancient Futures",
+      "Contact",
+      "Wild Young Hearts"
+    ],
+    "correctAnswer": "Too Bold",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Solo careers",
+      "Source: https://whynow.co.uk/read/shingai-interview"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25215",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which independent record label did Shingai establish in 2019?",
+    "answers": [
+      "Mono-ra-rama",
+      "Side Salad Records",
+      "Transgressive Records",
+      "Zimtron Records"
+    ],
+    "correctAnswer": "Zimtron Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Solo careers",
+      "Source: https://whynow.co.uk/read/shingai-interview"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
