@@ -1464,7 +1464,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
+      "Source: https://en.wikipedia.org/wiki/Cliff_(album)",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-and-the-drifters-cliff/"
     ],
     "dailyEligible": true
   },
@@ -1587,7 +1588,7 @@ const questions = [
     "id": "music_24063",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which Gene Vincent number was performed by the Drifters on Cliff's first album?",
+    "question": "Which Gene Vincent song was performed by Cliff Richard's British backing group the Drifters on his 1959 debut album?",
     "answers": [
       "Race with the Devil",
       "Bluejean Bop",
@@ -1717,7 +1718,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
+      "Source: https://en.wikipedia.org/wiki/Cliff_Sings",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-cliff-sings/"
     ],
     "dailyEligible": true
   },
@@ -1994,7 +1996,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://vintageclassicsfilm.co.uk/movies/the-young-ones/"
+      "Source: https://vintageclassicsfilm.co.uk/movies/the-young-ones/",
+      "Source: https://www.bfi.org.uk/lists/history-1960s-british-cinema-10-songs"
     ],
     "dailyEligible": true
   },
@@ -2141,7 +2144,7 @@ const questions = [
     "id": "music_24087",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song did Cliff perform with The Shadows for the 1966 film Thunderbirds Are Go?",
+    "question": "Which song did Cliff Richard and The Shadows record for their puppet counterparts in the 1966 film Thunderbirds Are Go?",
     "answers": [
       "The Minute You're Gone",
       "On the Beach",
@@ -2156,7 +2159,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Film music",
-      "Source: https://thestrangebrew.co.uk/cliff-richard-post-beatles/"
+      "Source: https://thestrangebrew.co.uk/cliff-richard-post-beatles/",
+      "Source: https://gerryanderson.com/en-au/blogs/blog/thunderbirds-go-cliff-richard-and-the-shadows-test-footage"
     ],
     "dailyEligible": true
   },
