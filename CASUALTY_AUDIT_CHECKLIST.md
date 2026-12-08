@@ -2,7 +2,7 @@
 
 Scope is original UK transmissions from 1986 onward, grouped by calendar year. Award questions follow the ceremony year. Shared storylines will be checked against the Holby City and related programme material before staging.
 
-The latest transmission located on 7 December 2026 was [40th Anniversary, Part 2](https://www.bbc.co.uk/programmes/m0031b9w), shown on BBC One on 5 September 2026. The [BBC schedule mirror](https://bbcinsight.pages.dev/programmes/m0031b9w) and [episode guide](https://www.tvmaze.com/shows/729/casualty) agree. Recheck the cutoff when auditing 2026.
+On 8 December 2026 the latest confirmed original UK transmission was [40th Anniversary, Part 2](https://www.bbc.co.uk/programmes/m0031b9w), shown on BBC One at 20:50 on 5 September 2026. The [BBC schedule mirror](https://bbcinsight.pages.dev/programmes/m0031b9w) and [episode guide](https://www.tvmaze.com/shows/729/casualty) agree. The [BBC One continuity announcement](https://www.digitalspy.com/soaps/casualty/a73624108/casualty-40th-anniversary-return/) and [December reporting](https://www.digitalspy.com/soaps/casualty/a74563055/bbc-boss-casualty-change-move-hospital-wales/) place the next boxset in 2027. The first pass contains all 26 identified 2026 transmissions. Recheck late schedule changes after 31 December if any are reported.
 
 ## Bank and allocation
 
@@ -55,8 +55,9 @@ The latest transmission located on 7 December 2026 was [40th Anniversary, Part 2
 | 2023 | 1212 | 67 | `tv_66884`–`tv_66950` | Covered 38 broadcasts, the NHS’s 75th anniversary episode and the BAFTA win. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2023--pack-1212). |
 | 2024 | 1214 | 67 | `tv_66951`–`tv_67017` | Covered 37 broadcasts including Charlie’s departure, the Christmas special and the BAFTA win. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2024--pack-1214). |
 | 2025 | 1216 | 70 | `tv_67018`–`tv_67087` | Covered 34 broadcasts across Public Property, Internal Affairs and Supply and Demand, plus the BAFTA nomination. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2025--pack-1216). |
+| 2026 | 1218 | 119 | `tv_67088`–`tv_67206` | Covered all 26 broadcasts through the 40th anniversary double bill on 5 September. Includes BAFTA, RTS, TV Choice and Inside Soap nominations, plus the announced setting change. The BBC announced a 2027 return. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2026--pack-1218). |
 
-Resume with Learning Curve, Episode 1, on 10 January 2026 in Pack 1218. The next candidate ID is `tv_67088`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
+Resume with Gas (6 September 1986) in Pack 1138 for the second pass. The next candidate ID is `tv_67207`. Review all 41 annual packs chronologically in the second episode-level audit, beginning with the 1986–2002 expansion. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
 
 ## Second-pass coverage review
 
@@ -78,3 +79,4 @@ All staged years are queued, including years that previously received an expansi
 | 2023 | 1212 | Pending for documented patient, cast, production and awards gaps |
 | 2024 | 1214 | Pending for documented patient, cast, production and awards gaps |
 | 2025 | 1216 | Pending for documented patient, cast, production and awards gaps |
+| 2026 | 1218 | Pending for documented patient, cast, production and awards gaps |
