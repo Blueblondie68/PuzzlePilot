@@ -9176,7 +9176,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
-      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=339"
     ],
     "dailyEligible": true
   },
@@ -9224,7 +9225,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
-      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339",
+      "Source: https://www.allmusic.com/album/twos-company-the-duets-mw0000448982"
     ],
     "dailyEligible": true
   },
@@ -9248,7 +9250,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
-      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=339"
     ],
     "dailyEligible": true
   },
@@ -9272,7 +9275,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
-      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339",
+      "Source: https://johnbarry.org.uk/mattmonro/cliff-richard-matt-monro-let-love/"
     ],
     "dailyEligible": true
   },
@@ -9296,7 +9300,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
-      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=339"
     ],
     "dailyEligible": true
   },
@@ -9320,7 +9325,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
-      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=339"
     ],
     "dailyEligible": true
   },
@@ -9344,7 +9350,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
-      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339"
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=339",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=339"
     ],
     "dailyEligible": true
   },
@@ -9352,7 +9359,7 @@ const questions = [
     "id": "music_24394",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which UK albums chart position did Two's Company achieve?",
+    "question": "What was the UK Official Albums Chart peak of Two's Company: The Duets?",
     "answers": [
       "Number 3",
       "Number 5",
@@ -9368,7 +9375,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://en.wikipedia.org/wiki/Two%27s_Company_(Cliff_Richard_album)",
-      "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
+      "Source: https://www.officialcharts.com/artist/19899/cliff-richard/",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-twos-company-the-duets/"
     ],
     "dailyEligible": true
   },
@@ -9445,7 +9453,7 @@ const questions = [
     "id": "music_24398",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which track replaced For Life on the digital download edition of Love... The Album?",
+    "question": "Which track replaced For Life on the original digital download edition of Love... The Album?",
     "answers": [
       "Dreamin'",
       "Carrie",
@@ -9483,7 +9491,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Singles",
-      "Source: https://en.wikipedia.org/wiki/Love..._The_Album"
+      "Source: https://en.wikipedia.org/wiki/Love..._The_Album",
+      "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
   },
@@ -9491,7 +9500,7 @@ const questions = [
     "id": "music_24400",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What UK albums chart peak did Love... The Album achieve?",
+    "question": "What was the UK Official Albums Chart peak of Love... The Album?",
     "answers": [
       "Number 21",
       "Number 13",
@@ -9507,7 +9516,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://www.officialcharts.com/artist/19899/cliff-richard/",
-      "Source: https://en.wikipedia.org/wiki/Love..._The_Album"
+      "Source: https://en.wikipedia.org/wiki/Love..._The_Album",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-love-the-album/"
     ],
     "dailyEligible": true
   },
@@ -9693,7 +9703,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=479781"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=479781",
+      "Source: https://www.allmusic.com/album/reunited-50th-anniversary-album-mw0001353512"
     ],
     "dailyEligible": true
   },
@@ -9841,7 +9852,7 @@ const questions = [
     "id": "music_24415",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which position did Bold as Brass reach on the UK albums chart?",
+    "question": "What was the UK Official Albums Chart peak of Bold as Brass?",
     "answers": [
       "Number 3",
       "Number 1",
