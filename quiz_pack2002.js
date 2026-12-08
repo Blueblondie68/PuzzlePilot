@@ -10673,7 +10673,7 @@ const questions = [
     "id": "music_24449",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song opens Cliff Richard's 2016 album as a posthumous duet with Elvis Presley?",
+    "question": "Which song opens Just... Fabulous Rock 'n' Roll as a posthumous duet with Elvis Presley?",
     "answers": [
       "His Latest Flame",
       "Move It",
@@ -10734,7 +10734,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Personnel",
-      "Source: https://en.wikipedia.org/wiki/Just..._Fabulous_Rock_%27n%27_Roll"
+      "Source: https://en.wikipedia.org/wiki/Just..._Fabulous_Rock_%27n%27_Roll",
+      "Source: https://www.youtube.com/watch?v=4w2NdGKNpdI"
     ],
     "dailyEligible": true
   },
@@ -10803,7 +10804,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Tours",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.cliff-guaranteed.co.uk/cliffrichard/biography.html"
     ],
     "dailyEligible": true
   },
@@ -10849,7 +10851,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Tours",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.rte.ie/entertainment/2017/1014/912347-cliff-richard-to-play-in-dublin/"
     ],
     "dailyEligible": true
   },
@@ -10872,7 +10875,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Concerts",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.cliffrichard.org/splash_2018-6.html"
     ],
     "dailyEligible": true
   },
@@ -10880,7 +10884,7 @@ const questions = [
     "id": "music_24458",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which Miami recording studio did Cliff use for Rise Up?",
+    "question": "Which Miami studio was used for Rise Up alongside Abbey Road Studios in London?",
     "answers": [
       "Criteria Studios",
       "Hit Factory New York",
@@ -10919,7 +10923,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/nl-nl/album/rise-up-cliff-richard/rqxi5eiftlmuc"
     ],
     "dailyEligible": true
   },
@@ -10965,7 +10970,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/nl-nl/album/rise-up-cliff-richard/rqxi5eiftlmuc"
     ],
     "dailyEligible": true
   },
@@ -11044,7 +11050,7 @@ const questions = [
     "id": "music_24465",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which producer worked on the new songs on Rise Up?",
+    "question": "Who was the principal producer of the twelve new recordings on Rise Up?",
     "answers": [
       "Larry Klein",
       "Alan Tarney",
@@ -11059,7 +11065,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)",
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-announces-rise-up-album-his-first-new-material-in-14-years__23751/",
+      "Source: https://www.qobuz.com/nl-nl/album/rise-up-cliff-richard/rqxi5eiftlmuc"
     ],
     "dailyEligible": true
   },
@@ -11116,7 +11124,7 @@ const questions = [
     "question": "Which classical soprano duetted with Cliff at a Lost Chord charity dinner in 2019?",
     "answers": [
       "Sarah Brightman",
-      "Aled Jones",
+      "Charlotte Church",
       "Lesley Garrett",
       "Katherine Jenkins"
     ],
@@ -11152,7 +11160,8 @@ const questions = [
       "Pop/Rock",
       "Album tracks",
       "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe",
-      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=379"
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=379",
+      "Source: https://www.allmusic.com/album/music-the-air-that-i-breathe-mw0003436797"
     ],
     "dailyEligible": true
   },
@@ -11384,7 +11393,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/cliff-richard-breaks-all-time-official-albums-chart-record-with-new-album-music-the-air-that-i-breathe__31557/"
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-breaks-all-time-official-albums-chart-record-with-new-album-music-the-air-that-i-breathe__31557/",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-music-the-air-that-i-breathe/"
     ],
     "dailyEligible": true
   },
