@@ -826,57 +826,59 @@ Second-pass factual programme coverage adds tv_68269.
 
 | UK broadcast | Episode | Questions and IDs | Coverage | Further research |
 | --- | --- | --- | --- | --- |
-| 3 Jan | [My Last Day – Part Two](https://www.holby.tv/s23-e19/) | 3 · 65408, 65409, 65410 | rescues, major incidents, patient cases | Verify level-crossing filming site and guest cast |
-| 10 Jan | [Crush](https://www.holby.tv/s23-e20/) | 3 · 65411, 65412, 65413 | storyline, family | Corroborate scrapyard site and named guest credits |
-| 17 Jan | [No Going Back](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65414, 65415 | storyline, family | Confirm Alex’s scene and additional patient credits |
+| 3 Jan | [My Last Day – Part Two](https://www.holby.tv/s23-e19/) | 4 · 65408, 65409, 65410, 68270 | rescues, major incidents, patient cases, guest cast | Verify level-crossing filming site and guest cast |
+| 10 Jan | [Crush](https://www.holby.tv/s23-e20/) | 6 · 65411, 65412, 65413, 68271, 68272, 68273 | storyline, family, guest cast, production | Corroborate scrapyard site and named guest credits |
+| 17 Jan | [No Going Back](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65414, 65415, 68274 | storyline, family, production | Confirm Alex’s scene and additional patient credits |
 | 24 Jan | [The Price of Life](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65416, 65417 | relationship, production | Stabbing case, witness and guest credits |
 | 31 Jan | [Midday Sun](https://www.holby.tv/s23-e23/) | 2 · 65418, 65419 | rescues, storyline | Ravine filming and father-and-son guest cast |
-| 7 Feb | [Watershed](https://www.holby.tv/s23-e24/) | 2 · 65420, 65421 | storyline, setting | Further patient outcomes and video credits |
+| 7 Feb | [Watershed](https://www.holby.tv/s23-e24/) | 3 · 65420, 65421, 68275 | storyline, setting, family storyline | Further patient outcomes and video credits |
 | 14 Feb | [Stand by Me](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65422, 65423 | storyline, special episodes | Confirm Valentine’s storyline guest credits |
 | 21 Feb | [Blood](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65424, 65425 | relationship, storyline | Corroborate robbery details and guest credits |
-| 28 Feb | [Could We Be Heroes](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65426, 65427 | career, production | Verify the windfall and other cases in detail |
+| 28 Feb | [Could We Be Heroes](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65426, 65427, 68276 | career, production, guest characters | Verify the windfall and other cases in detail |
 | 7 Mar | [Before a Fall](https://en.wikipedia.org/wiki/Casualty_series_23) | 1 · 65428 | patient cases | Add detailed patient history and outcome |
-| 14 Mar | [Shields](https://www.holby.tv/s23-e29/) | 3 · 65429, 65430, 65431 | arrival, storyline, cast | Police raid location and guest credits |
-| 21 Mar | [Lie Low](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65432, 65433 | storyline, production | Verify arrest aftermath and named patient stories |
+| 14 Mar | [Shields](https://www.holby.tv/s23-e29/) | 4 · 65429, 65430, 65431, 68277 | arrival, storyline, cast, special episodes | Police raid location and guest credits |
+| 21 Mar | [Lie Low](https://en.wikipedia.org/wiki/Casualty_series_23) | 4 · 65432, 65433, 68278, 68279 | storyline, production, guest cast | Verify arrest aftermath and named patient stories |
 | 28 Mar | [All You Need Is Love](https://www.holby.tv/s23-e31/) | 3 · 65434, 65435, 65436 | return, patient cases, departure | Add party and family guest credits |
 | 4 Apr | [True Lies](https://en.wikipedia.org/wiki/Casualty_series_23) | 1 · 65437 | storyline | Find detailed patient recap and additional guest stories |
-| 11 Apr | [Someone to Watch Over Me](https://www.holby.tv/s23-e33/) | 2 · 65438, 65439 | patient cases, relationship | Verify childminder guest credit and case outcome |
-| 18 Apr | [The Trap](https://www.holby.tv/s23-e34/) | 2 · 65440, 65441 | birth, storyline | Restaurant filming and family guest credits |
+| 11 Apr | [Someone to Watch Over Me](https://www.holby.tv/s23-e33/) | 3 · 65438, 65439, 68280 | patient cases, relationship, family storyline | Verify childminder guest credit and case outcome |
+| 18 Apr | [The Trap](https://www.holby.tv/s23-e34/) | 3 · 65440, 65441, 68281 | birth, storyline, patient cases | Restaurant filming and family guest credits |
 | 25 Apr | [Better Drowned](https://www.holby.tv/s23-e35/) | 2 · 65442, 65443 | relationship, family | Confirm supporting patient and guest details |
 | 2 May | [The Price We Pay](https://www.holby.tv/s23-e36/) | 2 · 65444, 65445 | guest cast, family | Confirm Amber and Edward’s guest credits |
-| 9 May | [Hostile Takeover](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65446, 65447, 65448 | career, production, family | Identify Alice’s patient and verify the clinical fallout |
-| 23 May | [With This Ring](https://en.wikipedia.org/wiki/Casualty_series_23) | 1 · 65449 | storyline | Verify Alice’s injuries and further guest cast |
+| 9 May | [Hostile Takeover](https://en.wikipedia.org/wiki/Casualty_series_23) | 4 · 65446, 65447, 65448, 68282 | career, production, family, staff storyline | Identify Alice’s patient and verify the clinical fallout |
+| 23 May | [With This Ring](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65449, 68283 | storyline, family storyline | Verify Alice’s injuries and further guest cast |
 | 30 May | [Who Do You Think You Are?](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65450, 65451 | relationship, production | Verify Alice’s return and other patient cases |
 | 6 Jun | [Palimpsest](https://en.wikipedia.org/wiki/Casualty_series_23) | 1 · 65452 | family | Find a detailed recap of Polly’s case |
-| 13 Jun | [Fight or Flight](https://www.holby.tv/s23-e41/) | 2 · 65453, 65454 | career, storyline | Confirm surgical dinner venue and guest credits |
+| 13 Jun | [Fight or Flight](https://www.holby.tv/s23-e41/) | 3 · 65453, 65454, 68284 | career, storyline, family storyline | Confirm surgical dinner venue and guest credits |
 | 20 Jun | [Parent Trap](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65455, 65456 | family, wedding | Confirm wedding and competing patient storylines |
 | 27 Jun | [Not Over Til the Fat Lady Sings](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65457, 65458 | production, storyline | Corroborate other patient cases and title punctuation |
 | 4 Jul | [Ask Me No Questions](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65459, 65460 | production, storyline | Find detailed patient cases and verify Jordan’s storyline |
 | 11 Jul | [Ashes](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65461, 65462 | production, travel | Verify Saudi return and Curtis’s best man |
 | 18 Jul | [Great Expectations](https://www.holby.tv/s23-e46/) | 2 · 65463, 65464 | career, patient cases | Confirm field rescue location and case credits |
-| 25 Jul | [No Fjords in Finland – Part One](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65465, 65466, 65467 | wedding, departure, storyline | Wedding venue and supporting cast |
+| 25 Jul | [No Fjords in Finland – Part One](https://en.wikipedia.org/wiki/Casualty_series_23) | 4 · 65465, 65466, 65467, 68285 | wedding, departure, storyline, guest cast | Wedding venue and supporting cast |
 | 1 Aug | [No Fjords in Finland – Part Two](https://www.holby.tv/s23-e48/) | 4 · 65468, 65469, 65470, 65471 | major incidents, production, departure, storyline | Coach crash location and named victim credits |
-| 12 Sep | [Dawn of the ED – Part One](https://www.holby.tv/s24-e1/) | 6 · 65472, 65473, 65474, 65475, 65476, 65477 | career, arrival, cast, rescues | Shopping centre filming site and guest credits |
-| 13 Sep | [Dawn of the ED – Part Two](https://www.holby.tv/s24-e2/) | 3 · 65478, 65479, 65480 | major incidents, production, rescues | Corroborate rescue and structural damage sequence |
-| 19 Sep | [And Then There Were Three](https://www.holby.tv/s24-e3/) | 2 · 65481, 65482 | career | Verify the juniors’ first separate cases and guest credits |
-| 26 Sep | [Sunset Syndrome](https://www.holby.tv/s24-e4/) | 2 · 65483, 65484 | return, production | Confirm Jordan’s treatment and other patient stories |
+| 12 Sep | [Dawn of the ED – Part One](https://www.holby.tv/s24-e1/) | 8 · 65472, 65473, 65474, 65475, 65476, 65477, 68286, 68287 | career, arrival, cast, rescues, guest cast, production | Shopping centre filming site and guest credits |
+| 13 Sep | [Dawn of the ED – Part Two](https://www.holby.tv/s24-e2/) | 4 · 65478, 65479, 65480, 68288 | major incidents, production, rescues, patient outcome | Corroborate rescue and structural damage sequence |
+| 19 Sep | [And Then There Were Three](https://www.holby.tv/s24-e3/) | 3 · 65481, 65482, 68289 | career, staff storyline | Verify the juniors’ first separate cases and guest credits |
+| 26 Sep | [Sunset Syndrome](https://www.holby.tv/s24-e4/) | 4 · 65483, 65484, 68290, 68291 | return, production, guest cast | Confirm Jordan’s treatment and other patient stories |
 | 3 Oct | [Not Forgotten](https://www.holby.tv/s24-e5/) | 2 · 65485, 65486 | patient cases, relationship | Expand Amir’s case and guest credits |
-| 10 Oct | [Comfort Zone](https://www.holby.tv/s24-e6/) | 3 · 65487, 65488, 65489 | storyline, career, patient cases | Confirm Hazel and her child’s guest credits |
-| 18 Oct | [Love is a Sacrifice](https://www.holby.tv/s24-e7/) | 2 · 65490, 65491 | relationship, storyline | Surgical dinner location and named patient stories |
+| 10 Oct | [Comfort Zone](https://www.holby.tv/s24-e6/) | 4 · 65487, 65488, 65489, 68292 | storyline, career, patient cases, staff storyline | Confirm Hazel and her child’s guest credits |
+| 18 Oct | [Love is a Sacrifice](https://www.holby.tv/s24-e7/) | 3 · 65490, 65491, 68293 | relationship, storyline, patient cases | Surgical dinner location and named patient stories |
 | 24 Oct | [Not Wisely But Too Well](https://www.holby.tv/s24-e8/) | 2 · 65492, 65493 | storyline, guest cast | Confirm guest characters and patient outcomes |
-| 31 Oct | [Regrets](https://www.holby.tv/s24-e9/) | 2 · 65494, 65495 | storyline, guest characters | Add Halloween guest cases and cast |
-| 7 Nov | [Every Breath You Take](https://www.holby.tv/s24-e10/) | 2 · 65496, 65497 | career, major incidents | Pub filming location and Bonfire Night guest credits |
-| 14 Nov | [Leave Me Standing](https://www.holby.tv/s24-e11/) | 4 · 65498, 65499, 65500, 65501 | guest characters, accidents, guest cast, patient cases | Confirm pet-shop location and case outcomes |
-| 21 Nov | [Second Chance](https://www.holby.tv/s24-e12/) | 2 · 65502, 65503 | storyline, production | Verify fire location and patient names |
-| 28 Nov | [The Devil You Know](https://www.holby.tv/s24-e13/) | 2 · 65504, 65505 | career, major incidents | Bank robbery location and guest credits |
-| 5 Dec | [As Others See Us](https://www.holby.tv/s24-e14/) | 2 · 65506, 65507 | family, relationship | Corroborate Jonathan’s arrival and other patient details |
-| 12 Dec | [No More Heroes](https://www.holby.tv/s24-e15/) | 2 · 65508, 65509 | career, major incidents | Coach crash location and patient cast |
-| 19 Dec | [All I Want for Christmas](https://www.holby.tv/s24-e16/) | 2 · 65510, 65511 | storyline, family | Corroborate Barry’s patient case and Christmas guest credits |
-| 27 Dec | [Tidings of Comfort and Joy](https://www.holby.tv/s24-e17/) | 3 · 65512, 65513, 65514 | family, special episodes | Confirm exact festive timeline and supporting cast |
+| 31 Oct | [Regrets](https://www.holby.tv/s24-e9/) | 3 · 65494, 65495, 68294 | storyline, guest characters, staff relationships | Add Halloween guest cases and cast |
+| 7 Nov | [Every Breath You Take](https://www.holby.tv/s24-e10/) | 4 · 65496, 65497, 68295, 68296 | career, major incidents, guest cast, patient cases | Pub filming location and Bonfire Night guest credits |
+| 14 Nov | [Leave Me Standing](https://www.holby.tv/s24-e11/) | 5 · 65498, 65499, 65500, 65501, 68297 | guest characters, accidents, guest cast, patient cases | Confirm pet-shop location and case outcomes |
+| 21 Nov | [Second Chance](https://www.holby.tv/s24-e12/) | 4 · 65502, 65503, 68298, 68299 | storyline, production, patient cases, medical emergency | Verify fire location and patient names |
+| 28 Nov | [The Devil You Know](https://www.holby.tv/s24-e13/) | 3 · 65504, 65505, 68300 | career, major incidents, guest characters | Bank robbery location and guest credits |
+| 5 Dec | [As Others See Us](https://www.holby.tv/s24-e14/) | 3 · 65506, 65507, 68301 | family, relationship, guest characters | Corroborate Jonathan’s arrival and other patient details |
+| 12 Dec | [No More Heroes](https://www.holby.tv/s24-e15/) | 4 · 65508, 65509, 68302, 68303 | career, major incidents, patient outcome, guest cast | Coach crash location and patient cast |
+| 19 Dec | [All I Want for Christmas](https://www.holby.tv/s24-e16/) | 3 · 65510, 65511, 68304 | storyline, family, staff storyline | Corroborate Barry’s patient case and Christmas guest credits |
+| 27 Dec | [Tidings of Comfort and Joy](https://www.holby.tv/s24-e17/) | 4 · 65512, 65513, 65514, 68305 | family, special episodes, production | Confirm exact festive timeline and supporting cast |
 | 31 Oct | [The Parting of the Ways](https://www.digitalspy.com/soaps/casualty/a180901/casualty-announces-one-off-webisode/) | 3 · 65516, 65517, 65518 | online and Red Button, cast, script credit | Verify full end credits and additional story detail |
 | 20 Nov | [Children in Need sketch](https://en.wikipedia.org/wiki/Casualty_series_24#Specials) | 1 · 65519 | appeal | Verify segment title, guest identity and credits against the broadcast |
 
 The BAFTA nomination and Ofcom bulletin are covered by IDs 65515 and 65520.
+
+Second-pass factual programme coverage adds tv_68306.
 
 ## 2010 · Pack 1186
 

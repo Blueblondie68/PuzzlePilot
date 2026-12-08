@@ -2694,5 +2694,891 @@ module.exports = [
             "Broadcast history",
             "Source: https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/bulletins/broadcast-bulletins/archive/obb125/issue125.pdf"
         ]
+    },
+    {
+        "id": "tv_68270",
+        "question": "Who played Professor De Silva in the second part of Casualty’s ‘My Last Day’?",
+        "answers": [
+            "Simon Williams",
+            "Mark Letheren",
+            "Justin Salinger",
+            "Tom Chadbon"
+        ],
+        "correctAnswer": "Simon Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64819/casualty-23x19-my-last-day-part-two/cast",
+            "Episode: My Last Day – Part Two",
+            "Source: https://www.holby.tv/s23-e19/"
+        ]
+    },
+    {
+        "id": "tv_68271",
+        "question": "Who played guest character Maureen in Casualty’s January 2009 episode ‘Crush’?",
+        "answers": [
+            "Naomi Allisstone",
+            "Jane Lapotaire",
+            "Josette Simon",
+            "Frances Cuka"
+        ],
+        "correctAnswer": "Jane Lapotaire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64820/casualty-23x20-crush",
+            "Episode: Crush",
+            "Source: https://www.holby.tv/s23-e20/"
+        ]
+    },
+    {
+        "id": "tv_68272",
+        "question": "Who played Amelia Anderson in Casualty’s January 2009 episode ‘Crush’?",
+        "answers": [
+            "Elizabeth Croft",
+            "Miffy Englefield",
+            "Adrianna Bertola",
+            "Emily Haigh"
+        ],
+        "correctAnswer": "Miffy Englefield",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64820/casualty-23x20-crush",
+            "Episode: Crush",
+            "Source: https://www.holby.tv/s23-e20/"
+        ]
+    },
+    {
+        "id": "tv_68273",
+        "question": "Who directed Casualty’s January 2009 episode ‘Crush’?",
+        "answers": [
+            "Paul Murphy",
+            "Jon Sen",
+            "David O’Neill",
+            "Roberto Bangura"
+        ],
+        "correctAnswer": "David O’Neill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Production",
+            "Source: https://www.tvmaze.com/episodes/64820/casualty-23x20-crush",
+            "Episode: Crush",
+            "Source: https://www.holby.tv/s23-e20/"
+        ]
+    },
+    {
+        "id": "tv_68274",
+        "question": "Who wrote Casualty’s January 2009 episode ‘No Going Back’?",
+        "answers": [
+            "Dana Fainaru",
+            "Abby Ajayi",
+            "Jeff Povey",
+            "Daisy Coulam"
+        ],
+        "correctAnswer": "Abby Ajayi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: No Going Back",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68275",
+        "question": "Whom is Zoe preparing to welcome home in Casualty’s ‘Watershed’?",
+        "answers": [
+            "Sharice Brooks",
+            "Polly Emmerson",
+            "Abby Evans",
+            "Amelia Anderson"
+        ],
+        "correctAnswer": "Sharice Brooks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Watershed",
+            "Source: https://www.holby.tv/s23-e24/"
+        ]
+    },
+    {
+        "id": "tv_68276",
+        "question": "Which paramedic’s daughter visits in Casualty’s ‘Could We Be Heroes?’?",
+        "answers": [
+            "Snezana Lalovic’s",
+            "Dixie Dixon’s",
+            "Cyd Pyke’s",
+            "Polly Emmerson’s"
+        ],
+        "correctAnswer": "Snezana Lalovic’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Could We Be Heroes",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68277",
+        "question": "What appeal does Jay organise a collection for in Casualty’s ‘Shields’?",
+        "answers": [
+            "Comic Relief",
+            "Children in Need",
+            "Sport Relief",
+            "The Poppy Appeal"
+        ],
+        "correctAnswer": "Comic Relief",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Special episodes",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Shields",
+            "Source: https://www.holby.tv/s23-e29/"
+        ]
+    },
+    {
+        "id": "tv_68278",
+        "question": "Who played DI Moreland in Casualty’s ‘Lie Low’, the episode focusing on Big Mac’s arrest?",
+        "answers": [
+            "Colin Wells",
+            "Jason Maza",
+            "James O’Driscoll",
+            "Mark Letheren"
+        ],
+        "correctAnswer": "Colin Wells",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64830/casualty-23x30-lie-low/cast",
+            "Episode: Lie Low",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68279",
+        "question": "Who played Jessica’s friend H in Casualty’s ‘Lie Low’?",
+        "answers": [
+            "Jason Maza",
+            "Justin Salinger",
+            "Colin Wells",
+            "Danny Szam"
+        ],
+        "correctAnswer": "Jason Maza",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64830/casualty-23x30-lie-low/cast",
+            "Episode: Lie Low",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68280",
+        "question": "Which member of staff is trying to balance her job with becoming a mother to Sharice in Casualty’s ‘Someone to Watch Over Me’?",
+        "answers": [
+            "Tess Bateman",
+            "Jessica Harrison",
+            "Dixie Dixon",
+            "Zoe Hanna"
+        ],
+        "correctAnswer": "Zoe Hanna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Someone to Watch Over Me",
+            "Source: https://www.holby.tv/s23-e33/"
+        ]
+    },
+    {
+        "id": "tv_68281",
+        "question": "What happens to Jessica before she can reach hospital in Casualty’s ‘The Trap’?",
+        "answers": [
+            "She goes into labour",
+            "She loses consciousness after a fall",
+            "She suffers a seizure",
+            "She breaks her ankle"
+        ],
+        "correctAnswer": "She goes into labour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: The Trap",
+            "Source: https://www.holby.tv/s23-e34/"
+        ]
+    },
+    {
+        "id": "tv_68282",
+        "question": "Who puts her own life at risk by helping a patient in Casualty’s ‘Hostile Takeover’?",
+        "answers": [
+            "Polly Emmerson",
+            "Jessica Harrison",
+            "Alice Chantrey",
+            "Ruth Winters"
+        ],
+        "correctAnswer": "Alice Chantrey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Hostile Takeover",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68283",
+        "question": "Whom is Zoe missing when she tries to keep herself busy at work in Casualty’s ‘With This Ring’?",
+        "answers": [
+            "Sharice Brooks",
+            "Amelia Anderson",
+            "Polly Emmerson",
+            "Abby Evans"
+        ],
+        "correctAnswer": "Sharice Brooks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: With This Ring",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68284",
+        "question": "Which member of staff is trying to get her children back in Casualty’s ‘Fight or Flight’?",
+        "answers": [
+            "Dixie Dixon",
+            "Tess Bateman",
+            "Zoe Hanna",
+            "Jessica Harrison"
+        ],
+        "correctAnswer": "Jessica Harrison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Fight or Flight",
+            "Source: https://www.holby.tv/s23-e41/"
+        ]
+    },
+    {
+        "id": "tv_68285",
+        "question": "Who played the guest character Lenny in the two-part Casualty story ‘No Fjords in Finland’?",
+        "answers": [
+            "Michael Socha",
+            "Daniel Anthony",
+            "Steven Miller",
+            "Neil Maskell"
+        ],
+        "correctAnswer": "Neil Maskell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/159120/casualty-lenny",
+            "Episode: No Fjords in Finland – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68286",
+        "question": "Who played Mrs Bassey in the first part of Casualty’s ‘Dawn of the ED’?",
+        "answers": [
+            "Frances Cuka",
+            "Josette Simon",
+            "Jane Lapotaire",
+            "Naomi Allisstone"
+        ],
+        "correctAnswer": "Frances Cuka",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64849/casualty-24x01-dawn-of-the-ed-part-one",
+            "Episode: Dawn of the ED – Part One",
+            "Source: https://www.holby.tv/s24-e1/"
+        ]
+    },
+    {
+        "id": "tv_68287",
+        "question": "Who directed the first part of Casualty’s 2009 series opener ‘Dawn of the ED’?",
+        "answers": [
+            "Jon Sen",
+            "Alan Grint",
+            "Paul Murphy",
+            "Ian Barnes"
+        ],
+        "correctAnswer": "Paul Murphy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Production",
+            "Source: https://www.tvmaze.com/episodes/64849/casualty-24x01-dawn-of-the-ed-part-one",
+            "Episode: Dawn of the ED – Part One",
+            "Source: https://www.holby.tv/s24-e1/"
+        ]
+    },
+    {
+        "id": "tv_68288",
+        "question": "Which junior doctor dies after becoming trapped in a lift during the rescue in the second part of Casualty’s ‘Dawn of the ED’?",
+        "answers": [
+            "Heather",
+            "Ruth",
+            "May",
+            "Lenny"
+        ],
+        "correctAnswer": "Heather",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Dawn of the ED – Part Two",
+            "Source: https://www.holby.tv/s24-e2/"
+        ]
+    },
+    {
+        "id": "tv_68289",
+        "question": "Which story does Ben draw on to describe the three new junior doctors in Casualty’s ‘And Then There Were Three’?",
+        "answers": [
+            "The Wizard of Oz",
+            "Chitty Chitty Bang Bang",
+            "Mary Poppins",
+            "The Sound of Music"
+        ],
+        "correctAnswer": "The Wizard of Oz",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: And Then There Were Three",
+            "Source: https://www.holby.tv/s24-e3/"
+        ]
+    },
+    {
+        "id": "tv_68290",
+        "question": "Who played neurologist Frances Lively in Casualty’s ‘Sunset Syndrome’?",
+        "answers": [
+            "Josette Simon",
+            "Frances Cuka",
+            "Naomi Allisstone",
+            "Jane Lapotaire"
+        ],
+        "correctAnswer": "Josette Simon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64852/casualty-24x04-sunset-syndrome",
+            "Episode: Sunset Syndrome",
+            "Source: https://www.holby.tv/s24-e4/"
+        ]
+    },
+    {
+        "id": "tv_68291",
+        "question": "Who played Professor Walter McFay in Casualty’s ‘Sunset Syndrome’?",
+        "answers": [
+            "David Schaal",
+            "Simon Williams",
+            "Terence Maynard",
+            "Tom Chadbon"
+        ],
+        "correctAnswer": "Terence Maynard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64852/casualty-24x04-sunset-syndrome",
+            "Episode: Sunset Syndrome",
+            "Source: https://www.holby.tv/s24-e4/"
+        ]
+    },
+    {
+        "id": "tv_68292",
+        "question": "Who calls out the paramedics again in the hope of seeing Polly in Casualty’s ‘Comfort Zone’?",
+        "answers": [
+            "Lenny",
+            "Henry",
+            "Amir",
+            "Alistair"
+        ],
+        "correctAnswer": "Alistair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Comfort Zone",
+            "Source: https://www.holby.tv/s24-e6/"
+        ]
+    },
+    {
+        "id": "tv_68293",
+        "question": "What medical emergency causes Ruth to collapse at the surgeons’ dinner in Casualty’s ‘Love Is a Sacrifice’?",
+        "answers": [
+            "An asthma attack",
+            "Haemorrhage",
+            "A cardiac arrest",
+            "A pulmonary embolism"
+        ],
+        "correctAnswer": "Haemorrhage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Love is a Sacrifice",
+            "Source: https://www.holby.tv/s24-e7/"
+        ]
+    },
+    {
+        "id": "tv_68294",
+        "question": "What children’s event does Adam choose work over helping with in Casualty’s ‘Regrets’?",
+        "answers": [
+            "A sports day",
+            "A Christmas play",
+            "An Easter egg hunt",
+            "A Halloween party"
+        ],
+        "correctAnswer": "A Halloween party",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Regrets",
+            "Source: https://www.holby.tv/s24-e9/"
+        ]
+    },
+    {
+        "id": "tv_68295",
+        "question": "Who played Zara Finchley in Casualty’s Bonfire Night episode ‘Every Breath You Take’?",
+        "answers": [
+            "Josette Simon",
+            "Laurie Brett",
+            "Cush Jumbo",
+            "Christine Bottomley"
+        ],
+        "correctAnswer": "Cush Jumbo",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/156025/casualty-zara-finchley",
+            "Episode: Every Breath You Take",
+            "Source: https://www.holby.tv/s24-e10/"
+        ]
+    },
+    {
+        "id": "tv_68296",
+        "question": "What treatment does Fran refuse because she fears she will gain weight in Casualty’s ‘Every Breath You Take’?",
+        "answers": [
+            "A saline drip",
+            "An antibiotic injection",
+            "A blood transfusion",
+            "An oxygen mask"
+        ],
+        "correctAnswer": "A saline drip",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Every Breath You Take",
+            "Source: https://www.holby.tv/s24-e10/"
+        ]
+    },
+    {
+        "id": "tv_68297",
+        "question": "What does Malcolm’s landlord want to build on the pet shop site in Casualty’s ‘Leave Me Standing’?",
+        "answers": [
+            "A library",
+            "A car park",
+            "A supermarket",
+            "A sports centre"
+        ],
+        "correctAnswer": "A car park",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Leave Me Standing",
+            "Source: https://www.holby.tv/s24-e11/"
+        ]
+    },
+    {
+        "id": "tv_68298",
+        "question": "Which existing condition affects the car crash patient Ruth tries to treat alone in Casualty’s ‘Second Chance’?",
+        "answers": [
+            "Cystic fibrosis",
+            "Multiple sclerosis",
+            "Muscular dystrophy",
+            "Cerebral palsy"
+        ],
+        "correctAnswer": "Cerebral palsy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Second Chance",
+            "Source: https://www.holby.tv/s24-e12/"
+        ]
+    },
+    {
+        "id": "tv_68299",
+        "question": "What injuries are Bree and Joy treated for after the fire in their flat in Casualty’s ‘Second Chance’?",
+        "answers": [
+            "Burns",
+            "Spinal injuries",
+            "Broken wrists",
+            "Concussion"
+        ],
+        "correctAnswer": "Burns",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Medical emergency",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: Second Chance",
+            "Source: https://www.holby.tv/s24-e12/"
+        ]
+    },
+    {
+        "id": "tv_68300",
+        "question": "What is Gal’s job before he is injured in Casualty’s ‘The Devil You Know’?",
+        "answers": [
+            "Security guard",
+            "Ambulance dispatcher",
+            "Bank manager",
+            "Insurance investigator"
+        ],
+        "correctAnswer": "Bank manager",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: The Devil You Know",
+            "Source: https://www.holby.tv/s24-e13/"
+        ]
+    },
+    {
+        "id": "tv_68301",
+        "question": "What do the homeless men take from the wards in Casualty’s ‘As Others See Us’?",
+        "answers": [
+            "Bottled water",
+            "Surgical gloves",
+            "Blankets",
+            "Alcohol-based hand sanitiser"
+        ],
+        "correctAnswer": "Alcohol-based hand sanitiser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: As Others See Us",
+            "Source: https://www.holby.tv/s24-e14/"
+        ]
+    },
+    {
+        "id": "tv_68302",
+        "question": "Which girl dies in the sabotaged coach crash in Casualty’s ‘No More Heroes’?",
+        "answers": [
+            "Eve",
+            "May",
+            "Dawn",
+            "Becky"
+        ],
+        "correctAnswer": "Becky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: No More Heroes",
+            "Source: https://www.holby.tv/s24-e15/"
+        ]
+    },
+    {
+        "id": "tv_68303",
+        "question": "Who played Doug in Casualty’s ‘No More Heroes’ in December 2009?",
+        "answers": [
+            "Simon Williams",
+            "David Schaal",
+            "David Mallinson",
+            "Paul Chahidi"
+        ],
+        "correctAnswer": "Paul Chahidi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/156060/casualty-doug",
+            "Episode: No More Heroes",
+            "Source: https://www.holby.tv/s24-e15/"
+        ]
+    },
+    {
+        "id": "tv_68304",
+        "question": "Whose misinformation leads Lenny to tell two sisters their father has died in Casualty’s ‘All I Want for Christmas’?",
+        "answers": [
+            "Adam Trueman’s",
+            "May Phelps’s",
+            "Yuki Reid’s",
+            "Polly Emmerson’s"
+        ],
+        "correctAnswer": "May Phelps’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-24",
+            "Episode: All I Want for Christmas",
+            "Source: https://www.holby.tv/s24-e16/"
+        ]
+    },
+    {
+        "id": "tv_68305",
+        "question": "Who directed Casualty’s December 2009 episode ‘Tidings of Comfort and Joy’?",
+        "answers": [
+            "Paul Murphy",
+            "Ian Barnes",
+            "Jon Sen",
+            "Alan Grint"
+        ],
+        "correctAnswer": "Alan Grint",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Production",
+            "Source: https://www.imdb.com/title/tt1541183/fullcredits/",
+            "Episode: Tidings of Comfort and Joy",
+            "Source: https://www.holby.tv/s24-e17/"
+        ]
+    },
+    {
+        "id": "tv_68306",
+        "question": "In which category did Casualty receive a 2009 Inside Soap Awards nomination alongside Doctors, Holby City and The Bill?",
+        "answers": [
+            "Best Drama",
+            "Best New Drama",
+            "Best Single Episode",
+            "Best Soap"
+        ],
+        "correctAnswer": "Best Drama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2009",
+            "Casualty (2009)",
+            "Awards",
+            "Source: https://www.rte.ie/entertainment/2009/0922/419019-insidesoapawards/"
+        ]
     }
 ];
