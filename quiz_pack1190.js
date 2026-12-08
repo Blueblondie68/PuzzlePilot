@@ -2629,5 +2629,743 @@ module.exports = [
             "Special episodes",
             "Source: https://www.digitalspy.com/soaps/casualty/a444693/casualty-sunetra-sarker-directs-new-red-button-special/"
         ]
+    },
+    {
+        "id": "tv_68387",
+        "question": "Which doctor starts investigating after the family caught up in the Silverton explosion return with unexplained injuries in Casualty’s ‘Death and Doughnuts’?",
+        "answers": [
+            "Dylan Keogh",
+            "Tom Kent",
+            "Nick Jordan",
+            "Sam Nicholls"
+        ],
+        "correctAnswer": "Tom Kent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-26",
+            "Episode: Death and Doughnuts",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68388",
+        "question": "Which nurse puts a patient in more danger while trying to help her in Casualty’s ‘Trust’?",
+        "answers": [
+            "Linda Andrews",
+            "Tess Bateman",
+            "Scarlett Conway",
+            "Lloyd Asike"
+        ],
+        "correctAnswer": "Lloyd Asike",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-26",
+            "Episode: Trust",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68389",
+        "question": "Which Lord of the Rings actor played Duncan Jessup in Casualty’s ‘Hero Syndrome’?",
+        "answers": [
+            "Sean Astin",
+            "Elijah Wood",
+            "Dominic Monaghan",
+            "Billy Boyd"
+        ],
+        "correctAnswer": "Billy Boyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64963/casualty-26x20-hero-syndrome",
+            "Episode: Hero Syndrome",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68390",
+        "question": "Which former patient’s case is Sam trying to take her mind off as she treats a suspected assault victim in Casualty’s ‘Confidences’?",
+        "answers": [
+            "Keith Parr’s",
+            "Wesley Royce’s",
+            "Clive’s",
+            "Matthew Chilcot’s"
+        ],
+        "correctAnswer": "Keith Parr’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-26",
+            "Episode: Confidences",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68391",
+        "question": "Where does Gemma fall from while in a dazed state in Casualty’s 2012 episode ‘Love Is’?",
+        "answers": [
+            "A railway platform",
+            "A balcony",
+            "A fire escape",
+            "A road bridge"
+        ],
+        "correctAnswer": "A road bridge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Accident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-26",
+            "Episode: Love Is",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68392",
+        "question": "What do a group of teenagers falsely claim in a text to Linda in Casualty’s ‘Grand Canyon’?",
+        "answers": [
+            "That Denise has left the country",
+            "That they have kidnapped Britney",
+            "That Joe has been arrested",
+            "That they have taken Linda’s car"
+        ],
+        "correctAnswer": "That they have kidnapped Britney",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-26",
+            "Episode: Grand Canyon",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68393",
+        "question": "Who played Josie Betts in Casualty’s ‘Grand Canyon’?",
+        "answers": [
+            "Chloë Annett",
+            "Dolly Wells",
+            "Lisa Hogg",
+            "Emily Bruni"
+        ],
+        "correctAnswer": "Dolly Wells",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/158467/casualty-josie-betts",
+            "Episode: Grand Canyon",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68394",
+        "question": "Which two colleagues are questioned by the GMC official while Dylan tries to avoid being interviewed in Casualty’s ‘Lest Ye Be Judged’?",
+        "answers": [
+            "Tess and Linda",
+            "Jeff and Dixie",
+            "Tom and Lloyd",
+            "Zoe and Scarlett"
+        ],
+        "correctAnswer": "Zoe and Scarlett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Career",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-26",
+            "Episode: Lest Ye Be Judged",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68395",
+        "question": "What are David and Amanda doing when the ground gives way beneath them in Casualty’s ‘When the Gloves Come Off’?",
+        "answers": [
+            "Picking mushrooms",
+            "Walking their dogs",
+            "Looking for a lost phone",
+            "Going for a run"
+        ],
+        "correctAnswer": "Walking their dogs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Patient relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-26",
+            "Episode: When the Gloves Come Off",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68396",
+        "question": "Which colleague suspects Alicia’s problems are psychological in Casualty’s ‘Fools for Love’?",
+        "answers": [
+            "Sam Nicholls",
+            "Tess Bateman",
+            "Zoe Hanna",
+            "Linda Andrews"
+        ],
+        "correctAnswer": "Linda Andrews",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-26",
+            "Episode: Fools for Love",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68397",
+        "question": "Who played Lauren Flynn in Casualty’s ‘Desperate Remedies’?",
+        "answers": [
+            "Jessica Harris",
+            "Melissa Suffield",
+            "Lisa Hogg",
+            "Dolly Wells"
+        ],
+        "correctAnswer": "Lisa Hogg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/158518/casualty-lauren-flynn",
+            "Episode: Desperate Remedies",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68398",
+        "question": "Who played Martin Danton in Casualty’s ‘Home Truths’ in 2012?",
+        "answers": [
+            "Mark Lewis Jones",
+            "Danny Webb",
+            "Bill Ward",
+            "Daniel Casey"
+        ],
+        "correctAnswer": "Danny Webb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64978/casualty-26x35-home-truths",
+            "Episode: Home Truths",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68399",
+        "question": "Who played Meera Hussein in Casualty’s ‘Teenage Dreams’?",
+        "answers": [
+            "Melissa Suffield",
+            "Anjli Mohindra",
+            "Karen Hassan",
+            "Grace Cassidy"
+        ],
+        "correctAnswer": "Anjli Mohindra",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64979/casualty-26x36-teenage-dreams",
+            "Episode: Teenage Dreams",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68400",
+        "question": "Who played Amy Harris in Fletch’s Casualty debut episode ‘Zero Sum Game’?",
+        "answers": [
+            "Melissa Suffield",
+            "Karen Hassan",
+            "Nikki Sanderson",
+            "Lynda Rooke"
+        ],
+        "correctAnswer": "Nikki Sanderson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64982/casualty-26x39-zero-sum-game",
+            "Episode: Zero Sum Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68401",
+        "question": "Who directed the July 2012 Casualty episode ‘Zero Sum Game’?",
+        "answers": [
+            "Ashley Way",
+            "Graeme Harper",
+            "Declan O’Dwyer",
+            "Steve Hughes"
+        ],
+        "correctAnswer": "Graeme Harper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Production",
+            "Source: https://www.tvmaze.com/episodes/64982/casualty-26x39-zero-sum-game",
+            "Episode: Zero Sum Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_26"
+        ]
+    },
+    {
+        "id": "tv_68402",
+        "question": "Who resuscitates baby Lucy when her condition suddenly worsens in Casualty’s ‘Cuckoo’s Nest’?",
+        "answers": [
+            "Dylan Keogh",
+            "Tom Kent",
+            "Jeff Collier",
+            "Tamzin Bayle"
+        ],
+        "correctAnswer": "Tom Kent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Cuckoo's Nest",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68403",
+        "question": "What procedure is the pregnant woman’s husband pressuring her to have in Casualty’s ‘An Amateur Sport’?",
+        "answers": [
+            "A membrane sweep",
+            "A caesarean section",
+            "An induction",
+            "An amniocentesis"
+        ],
+        "correctAnswer": "A caesarean section",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: An Amateur Sport",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68404",
+        "question": "Which doctor tries to teach medical student Annie about the dangers of alcohol misuse in Casualty’s ‘Evolve or Be Extinct’?",
+        "answers": [
+            "Zoe Hanna",
+            "Dylan Keogh",
+            "Tom Kent",
+            "Sam Nicholls"
+        ],
+        "correctAnswer": "Dylan Keogh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Evolve or Be Extinct",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68405",
+        "question": "What appears to have been swallowed by a patient with Alzheimer’s on Big Mac’s first day back in Casualty’s ‘The Kindness of Strangers’?",
+        "answers": [
+            "Shampoo",
+            "Cleaning fluid",
+            "Cooking oil",
+            "Mouthwash"
+        ],
+        "correctAnswer": "Cleaning fluid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: The Kindness of Strangers",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68406",
+        "question": "Who played Rob Arkwright in Casualty’s two-part E. coli storyline beginning with ‘Harvest Festival’?",
+        "answers": [
+            "Daniel Casey",
+            "Danny Webb",
+            "Mark Lewis Jones",
+            "Bill Ward"
+        ],
+        "correctAnswer": "Daniel Casey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/150974/casualty-rob-arkwright",
+            "Episode: Harvest Festival",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68407",
+        "question": "At which seasonal staff party do Tom and Sam grow closer in Casualty’s ‘Seeing in the Dark’?",
+        "answers": [
+            "New Year’s Eve",
+            "Bonfire Night",
+            "Halloween",
+            "Christmas"
+        ],
+        "correctAnswer": "Halloween",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Seeing in the Dark",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68408",
+        "question": "Which teenager tries to get cash to pay off her bullies in Casualty’s ‘When Love Breaks Down’?",
+        "answers": [
+            "Becky",
+            "Angel",
+            "Jodie",
+            "Meg"
+        ],
+        "correctAnswer": "Angel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: When Love Breaks Down",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68409",
+        "question": "Which paramedic refuses to treat a drunk and abusive patient in Casualty’s ‘Out of the Blue’?",
+        "answers": [
+            "Omar Nasri",
+            "Tamzin Bayle",
+            "Jeff Collier",
+            "Dixie Dixon"
+        ],
+        "correctAnswer": "Tamzin Bayle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Out of the Blue",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68410",
+        "question": "From which relative does a woman unexpectedly inherit a fortune in Casualty’s ‘Sixteen Candles’?",
+        "answers": [
+            "Her grandmother",
+            "Her mother",
+            "Her aunt",
+            "Her sister"
+        ],
+        "correctAnswer": "Her aunt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest characters",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: Sixteen Candles",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68411",
+        "question": "Which condition does the mother treated by Zoe and Fletch have in Casualty’s ‘My Aim Is True’ in 2012?",
+        "answers": [
+            "Cystic fibrosis",
+            "Down’s syndrome",
+            "Turner syndrome",
+            "Cerebral palsy"
+        ],
+        "correctAnswer": "Down’s syndrome",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: My Aim Is True",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68412",
+        "question": "Who played Jodie Ross in Casualty’s December 2012 episode ‘The Blame Game’?",
+        "answers": [
+            "Karen Hassan",
+            "Elizabeth Bower",
+            "Lorraine Stanley",
+            "Grace Cassidy"
+        ],
+        "correctAnswer": "Grace Cassidy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/65000/casualty-27x15-the-blame-game",
+            "Episode: The Blame Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68413",
+        "question": "Who played locum Dominic Carter in Casualty’s December 2012 episode ‘The Blame Game’?",
+        "answers": [
+            "Calvin Demba",
+            "David Hinton",
+            "Daniel Casey",
+            "Gary Cady"
+        ],
+        "correctAnswer": "Gary Cady",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/65000/casualty-27x15-the-blame-game",
+            "Episode: The Blame Game",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68414",
+        "question": "What condition does the baby have when Tom and Dominic clash over treatment in Casualty’s ‘I Saw Mommy Killing Santa Claus’?",
+        "answers": [
+            "Bronchiolitis",
+            "Severe dehydration",
+            "Severe hypothermia",
+            "Meningitis"
+        ],
+        "correctAnswer": "Severe hypothermia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-27",
+            "Episode: I Saw Mommy Killing Santa Claus",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_27"
+        ]
+    },
+    {
+        "id": "tv_68415",
+        "question": "Which 2012 Casualty episode was nominated for the Radio Times Soap Award at the Creative Diversity Network Awards?",
+        "answers": [
+            "Kansas",
+            "Zero Sum Game",
+            "Duty of Care",
+            "#HolbyRiot – Part One"
+        ],
+        "correctAnswer": "#HolbyRiot – Part One",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Awards",
+            "Source: https://www.holby.tv/radio-times-soap-award/"
+        ]
+    },
+    {
+        "id": "tv_68416",
+        "question": "Which Casualty webisode introduces student nurses on the night before their first shift?",
+        "answers": [
+            "Nurse Factor",
+            "The Kids Aren’t Alright",
+            "Under Fire",
+            "Mistletoe and Rum"
+        ],
+        "correctAnswer": "Nurse Factor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Web special",
+            "Source: https://www.digitalspy.com/soaps/casualty/a448107/casualty-introduces-new-characters-in-webisode-twitter-accounts/"
+        ]
+    },
+    {
+        "id": "tv_68417",
+        "question": "What do the new student nurses use to interview one another about their placements in Casualty’s ‘Nurse Factor’?",
+        "answers": [
+            "A radio microphone",
+            "Camera phones",
+            "The hospital’s CCTV system",
+            "A handheld tape recorder"
+        ],
+        "correctAnswer": "Camera phones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2012",
+            "Casualty (2012)",
+            "Web special",
+            "Source: https://www.holby.tv/new-cast-introduction/"
+        ]
     }
 ];
