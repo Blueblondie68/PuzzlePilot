@@ -53,8 +53,9 @@ The latest transmission located on 7 December 2026 was [40th Anniversary, Part 2
 | 2021 | 1208 | 98 | `tv_66715`–`tv_66812` | Covered 45 regular transmissions, including the pandemic return and 35th anniversary, plus the BAFTA and RTS wins. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2021--pack-1208) records outstanding treatment, guest, production and awards checks. |
 | 2022 | 1210 | 71 | `tv_66813`–`tv_66883` | Reviewed 41 regular broadcasts, the improvised Thin Green Line and the BAFTA nomination. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2022--pack-1210). |
 | 2023 | 1212 | 67 | `tv_66884`–`tv_66950` | Covered 38 broadcasts, the NHS’s 75th anniversary episode and the BAFTA win. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2023--pack-1212). |
+| 2024 | 1214 | 67 | `tv_66951`–`tv_67017` | Covered 37 broadcasts including Charlie’s departure, the Christmas special and the BAFTA win. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2024--pack-1214). |
 
-Resume with Aftershock on 6 January 2024 in Pack 1214. The next candidate ID is `tv_66951`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
+Resume with On Trial on 4 January 2025 in Pack 1216. The next candidate ID is `tv_67018`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
 
 ## Second-pass coverage review
 
@@ -74,3 +75,4 @@ All staged years are queued, including years that previously received an expansi
 | 2021 | 1208 | Pending for remaining patient outcomes, cast, production and awards checks |
 | 2022 | 1210 | Pending for documented patient, cast, production and awards gaps |
 | 2023 | 1212 | Pending for documented patient, cast, production and awards gaps |
+| 2024 | 1214 | Pending for documented patient, cast, production and awards gaps |
