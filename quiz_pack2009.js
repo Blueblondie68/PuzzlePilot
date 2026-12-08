@@ -670,6 +670,284 @@ const questions = [
       "Source: https://kommunikasjon.ntb.no/pressemelding/18719711/alessandra-slipper-ep-en-peperoncina-en-feiring-av-dualitet-styrke-og-selvinnsikt?lang=no&publisherId=6987388"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25098",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "What was the highest position of Queen of Kings on Norway's official Topplista singles chart?",
+    "answers": [
+      "1",
+      "3",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "International charts",
+      "Source: https://topplista.no/charts/singles/2023-w06/",
+      "Source: https://acharts.co/song/183797"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25099",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "What was the Finnish singles chart peak of Queen of Kings?",
+    "answers": [
+      "7",
+      "10",
+      "18",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "International charts",
+      "Source: https://acharts.co/song/183797"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25100",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "What was the Swedish singles chart peak of Queen of Kings?",
+    "answers": [
+      "10",
+      "18",
+      "7",
+      "3"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "International charts",
+      "Source: https://acharts.co/song/183797"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25101",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Besides Song of the Year, for which category was Alessandra nominated at the Spellemann awards for 2023?",
+    "answers": [
+      "Rock Artist of the Year",
+      "Breakthrough of the Year",
+      "Album of the Year",
+      "Producer of the Year"
+    ],
+    "correctAnswer": "Breakthrough of the Year",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Awards",
+      "Source: https://kommunikasjon.ntb.no/pressemelding/18053436/stjerneskuddet-alessandra-med-to-gjeve-nominasjoner-til-spellemann-2023?lang=no&publisherId=6987388"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25102",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which Alessandra single received a Song of the Year nomination at the Spellemann awards for 2023?",
+    "answers": [
+      "Queen of Kings",
+      "Pretty Devil",
+      "Narcissist",
+      "Heavy"
+    ],
+    "correctAnswer": "Queen of Kings",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Awards",
+      "Source: https://kommunikasjon.ntb.no/pressemelding/18053436/stjerneskuddet-alessandra-med-to-gjeve-nominasjoner-til-spellemann-2023?lang=no&publisherId=6987388"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25103",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Who produced Alessandra's 2025 single Toscana?",
+    "answers": [
+      "James Birt",
+      "Cj Philip",
+      "Henning Olerud",
+      "William Larsen"
+    ],
+    "correctAnswer": "William Larsen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/toscana-alessandra/pj4hwzl6epd4a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25104",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Who mixed Alessandra's recording of Toscana?",
+    "answers": [
+      "William Larsen",
+      "Johan Lindbrandt",
+      "Simon Bergseth",
+      "Jan Hovland"
+    ],
+    "correctAnswer": "Simon Bergseth",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/toscana-alessandra/pj4hwzl6epd4a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25105",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which DJ collaborated with Alessandra on the June 2026 single Sydenflyet?",
+    "answers": [
+      "Matoma",
+      "DJ MøMø",
+      "Alan Walker",
+      "Kygo"
+    ],
+    "correctAnswer": "DJ MøMø",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Collaborations",
+      "Source: https://music.apple.com/us/album/sydenflyet-single/6772302437",
+      "Source: https://www.youtube.com/watch?v=ly8TKbTpJrc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25106",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which two contestants joined Alessandra in qualifying for the final of Skal vi danse in December 2026?",
+    "answers": [
+      "Victoria Nadine and Øyunn Krogh",
+      "Leah Behn and Maria Stavang",
+      "Tim Kristian Moen and Sondre Sundby",
+      "Sandra Lyng and Katelyn Garbin"
+    ],
+    "correctAnswer": "Victoria Nadine and Øyunn Krogh",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Television",
+      "Source: https://www.vg.no/rampelys/i/j3BM5q/skal-vi-danse-i-kveld-ryker-to-par"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25107",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "What was the name of Alessandra's first headline European tour?",
+    "answers": [
+      "The Queen Is Back Tour",
+      "The Peperoncina Tour",
+      "The Language of Love Tour",
+      "The Queen of Kings Tour"
+    ],
+    "correctAnswer": "The Queen of Kings Tour",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Touring",
+      "Source: https://kommunikasjon.ntb.no/pressemelding/17967980/alessandra-slar-rekord-pa-global-spotify-liste?publisherId=6987388"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25108",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "How many songs competed in the 2023 Melodi Grand Prix final won by Alessandra?",
+    "answers": [
+      "12",
+      "15",
+      "9",
+      "6"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Eurovision",
+      "Source: https://www.eurovision.com/stories/norway-alessandra-wins-melodi-grand-prix-with-queen-of-kings/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25109",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "In which Italian town did Alessandra Mele grow up?",
+    "answers": [
+      "Florence",
+      "Cisano sul Neva",
+      "Pisa",
+      "Bologna"
+    ],
+    "correctAnswer": "Cisano sul Neva",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Biography",
+      "Source: https://www.qobuz.com/gb-en/interpreter/alessandra/717535"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
