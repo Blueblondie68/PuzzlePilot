@@ -2711,5 +2711,1194 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232196/holby-city-7x37-rat-race"
         ]
+    },
+    {
+        "id": "tv_69801",
+        "question": "In Holby City’s ‘Tuesday's Child’, which Ghanaian town hosted the crew and contributed local fishermen to the production?",
+        "answers": [
+            "Tamale",
+            "Elmina",
+            "Koforidua",
+            "Kumasi"
+        ],
+        "correctAnswer": "Elmina",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Filming locations",
+            "Episode: Tuesday's Child",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232197/holby-city-7x38-tuesdays-child",
+            "Source: https://en.wikipedia.org/wiki/Tuesday%27s_Child_(Holby_City)",
+            "Source: https://www.modernghana.com/news/82060/e.html"
+        ]
+    },
+    {
+        "id": "tv_69802",
+        "question": "In Holby City’s ‘Tuesday's Child’, which BBC season included the Ghana episode?",
+        "answers": [
+            "Africa Lives",
+            "Windrush Season",
+            "DoNation",
+            "India Season"
+        ],
+        "correctAnswer": "Africa Lives",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Tuesday's Child",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232197/holby-city-7x38-tuesdays-child",
+            "Source: https://en.wikipedia.org/wiki/Tuesday%27s_Child_(Holby_City)"
+        ]
+    },
+    {
+        "id": "tv_69803",
+        "question": "In Holby City’s ‘Tuesday's Child’, who plays surgeon Abra Durant in his first appearance?",
+        "answers": [
+            "Adrian Edmondson",
+            "David Dontoh",
+            "Fred Amugi",
+            "Danny Sapani"
+        ],
+        "correctAnswer": "Adrian Edmondson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Tuesday's Child",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232197/holby-city-7x38-tuesdays-child",
+            "Source: https://en.wikipedia.org/wiki/Tuesday%27s_Child_(Holby_City)"
+        ]
+    },
+    {
+        "id": "tv_69804",
+        "question": "In Holby City’s ‘Tuesday's Child’, who plays Ric’s brother Kumi Griffin?",
+        "answers": [
+            "Danny Sapani",
+            "Fred Amugi",
+            "Kwame O. Ansah",
+            "Adrian Edmondson"
+        ],
+        "correctAnswer": "Danny Sapani",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Tuesday's Child",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232197/holby-city-7x38-tuesdays-child",
+            "Source: https://en.wikipedia.org/wiki/Tuesday%27s_Child_(Holby_City)"
+        ]
+    },
+    {
+        "id": "tv_69805",
+        "question": "In Holby City’s ‘Tuesday's Child’, whose grave does Ric visit with Diane?",
+        "answers": [
+            "His first wife’s",
+            "His grandfather’s",
+            "His father’s",
+            "His brother’s"
+        ],
+        "correctAnswer": "His father’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: Tuesday's Child",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232197/holby-city-7x38-tuesdays-child",
+            "Source: https://en.wikipedia.org/wiki/Tuesday%27s_Child_(Holby_City)"
+        ]
+    },
+    {
+        "id": "tv_69806",
+        "question": "In Holby City’s ‘Tuesday's Child’, what condition does the local businessman attach to funding the hospital?",
+        "answers": [
+            "Diane must join the surgical team",
+            "The hospital must stop taking new patients",
+            "Ric must stay in Ghana",
+            "Kumi must move to England"
+        ],
+        "correctAnswer": "Ric must stay in Ghana",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Tuesday's Child",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232197/holby-city-7x38-tuesdays-child",
+            "Source: https://en.wikipedia.org/wiki/Tuesday%27s_Child_(Holby_City)"
+        ]
+    },
+    {
+        "id": "tv_69807",
+        "question": "In Holby City’s ‘Tuesday's Child’, who directed the episode filmed in Ghana?",
+        "answers": [
+            "Karen Stowe",
+            "Nigel Douglas",
+            "Simon Massey",
+            "Alice Troughton"
+        ],
+        "correctAnswer": "Simon Massey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Tuesday's Child",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232197/holby-city-7x38-tuesdays-child",
+            "Source: https://en.wikipedia.org/wiki/Tuesday%27s_Child_(Holby_City)"
+        ]
+    },
+    {
+        "id": "tv_69808",
+        "question": "In Holby City’s ‘Ostrich Mode’, what does Diane ask Connie to give back to her after returning from Ghana?",
+        "answers": [
+            "Her place on the hospital board",
+            "Her research position",
+            "Her place on the maternity rota",
+            "Her old office keys"
+        ],
+        "correctAnswer": "Her research position",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Ostrich Mode",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232198/holby-city-7x39-ostrich-mode"
+        ]
+    },
+    {
+        "id": "tv_69809",
+        "question": "In Holby City’s ‘Ostrich Mode’, which city does Carlos invite Tricia to visit with him while she recuperates?",
+        "answers": [
+            "Madrid",
+            "Toronto",
+            "Paris",
+            "Miami"
+        ],
+        "correctAnswer": "Miami",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: Ostrich Mode",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232198/holby-city-7x39-ostrich-mode"
+        ]
+    },
+    {
+        "id": "tv_69810",
+        "question": "In Holby City’s ‘Ostrich Mode’, who delivers Jess’s baby by Caesarean section when the baby is in distress?",
+        "answers": [
+            "Carlos Fashola",
+            "Owen Davis",
+            "Mubbs Hussein",
+            "Zubin Khan"
+        ],
+        "correctAnswer": "Owen Davis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Births",
+            "Episode: Ostrich Mode",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232198/holby-city-7x39-ostrich-mode"
+        ]
+    },
+    {
+        "id": "tv_69811",
+        "question": "In Holby City’s ‘Ostrich Mode’, who plays Amy Carter?",
+        "answers": [
+            "Alison Egan",
+            "Adrienne O’Sullivan",
+            "Rebecca Ryan",
+            "Kelly Wenham"
+        ],
+        "correctAnswer": "Rebecca Ryan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Ostrich Mode",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232198/holby-city-7x39-ostrich-mode"
+        ]
+    },
+    {
+        "id": "tv_69812",
+        "question": "In Holby City’s ‘Ostrich Mode’, who wrote the episode in which Jess gives birth?",
+        "answers": [
+            "Stephanie Lloyd Jones",
+            "Andrew Holden",
+            "Eric Deacon",
+            "Jonathan Myerson"
+        ],
+        "correctAnswer": "Eric Deacon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Ostrich Mode",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232198/holby-city-7x39-ostrich-mode"
+        ]
+    },
+    {
+        "id": "tv_69813",
+        "question": "In Holby City’s ‘Home Is Where the Hurt Is’, what do Jess and Zubin name their baby boy?",
+        "answers": [
+            "Leo",
+            "Jack",
+            "Paris",
+            "Ben"
+        ],
+        "correctAnswer": "Paris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Births",
+            "Episode: Home Is Where the Hurt Is",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232199/holby-city-7x40-home-is-where-the-hurt-is"
+        ]
+    },
+    {
+        "id": "tv_69814",
+        "question": "In Holby City’s ‘Home Is Where the Hurt Is’, what does Ric tell Jess about his plans when he pays her a surprise visit?",
+        "answers": [
+            "He is staying in the UK",
+            "He is leaving for Miami that evening",
+            "He is taking a job in Paris",
+            "He is moving to Switzerland"
+        ],
+        "correctAnswer": "He is staying in the UK",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Returns",
+            "Episode: Home Is Where the Hurt Is",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232199/holby-city-7x40-home-is-where-the-hurt-is"
+        ]
+    },
+    {
+        "id": "tv_69815",
+        "question": "In Holby City’s ‘Home Is Where the Hurt Is’, how has Mubbs started travelling to work as part of his new routine?",
+        "answers": [
+            "By bus",
+            "By bicycle",
+            "By train",
+            "On foot"
+        ],
+        "correctAnswer": "By bicycle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Staff storylines",
+            "Episode: Home Is Where the Hurt Is",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232199/holby-city-7x40-home-is-where-the-hurt-is"
+        ]
+    },
+    {
+        "id": "tv_69816",
+        "question": "In Holby City’s ‘Home Is Where the Hurt Is’, what kind of position does Connie offer Ric on his return?",
+        "answers": [
+            "A locum post",
+            "A teaching fellowship",
+            "A clinical matron post",
+            "A permanent board seat"
+        ],
+        "correctAnswer": "A locum post",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Home Is Where the Hurt Is",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232199/holby-city-7x40-home-is-where-the-hurt-is"
+        ]
+    },
+    {
+        "id": "tv_69817",
+        "question": "In Holby City’s ‘Home Is Where the Hurt Is’, who plays Ella Gooch?",
+        "answers": [
+            "Janine Wood",
+            "Kelly Wenham",
+            "Rebecca Ryan",
+            "Morwenna Banks"
+        ],
+        "correctAnswer": "Morwenna Banks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Home Is Where the Hurt Is",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232199/holby-city-7x40-home-is-where-the-hurt-is"
+        ]
+    },
+    {
+        "id": "tv_69818",
+        "question": "In Holby City’s ‘Best Laid Plans’, what kind of centre of excellence is Connie trialling?",
+        "answers": [
+            "Cardiology",
+            "Neurology",
+            "Paediatrics",
+            "Orthopaedics"
+        ],
+        "correctAnswer": "Cardiology",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Best Laid Plans",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232221/holby-city-7x41-best-laid-plans"
+        ]
+    },
+    {
+        "id": "tv_69819",
+        "question": "In Holby City’s ‘Best Laid Plans’, which of Owen’s children comes to stay and tells Diane the marriage will not last?",
+        "answers": [
+            "Katie",
+            "Jack",
+            "Paris",
+            "Ben"
+        ],
+        "correctAnswer": "Katie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: Best Laid Plans",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232221/holby-city-7x41-best-laid-plans"
+        ]
+    },
+    {
+        "id": "tv_69820",
+        "question": "In Holby City’s ‘Best Laid Plans’, who interrupts the board meeting to say Connie’s new system is unworkable?",
+        "answers": [
+            "Michael Beauchamp",
+            "Ric Griffin",
+            "Zubin Khan",
+            "Owen Davis"
+        ],
+        "correctAnswer": "Ric Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Best Laid Plans",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232221/holby-city-7x41-best-laid-plans"
+        ]
+    },
+    {
+        "id": "tv_69821",
+        "question": "In Holby City’s ‘Best Laid Plans’, who plays Katie Davis?",
+        "answers": [
+            "Louisa Milwood-Haigh",
+            "Georgina Terry",
+            "Remi Wilson",
+            "Scarlett Hill"
+        ],
+        "correctAnswer": "Georgina Terry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Best Laid Plans",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232221/holby-city-7x41-best-laid-plans"
+        ]
+    },
+    {
+        "id": "tv_69822",
+        "question": "In Holby City’s ‘Best Laid Plans’, who plays Maureen Rose?",
+        "answers": [
+            "Carolyn Jones",
+            "Patricia Brake",
+            "Sue McCormick",
+            "Georgina Terry"
+        ],
+        "correctAnswer": "Patricia Brake",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Best Laid Plans",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232221/holby-city-7x41-best-laid-plans"
+        ]
+    },
+    {
+        "id": "tv_69823",
+        "question": "In Holby City’s ‘Soft Centred’, what does Laura seek to prevent Owen from seeing Katie?",
+        "answers": [
+            "A change to Katie’s school records",
+            "A restraining order against Diane",
+            "An injunction",
+            "A new passport for Katie"
+        ],
+        "correctAnswer": "An injunction",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: Soft Centred",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232222/holby-city-7x42-soft-centred"
+        ]
+    },
+    {
+        "id": "tv_69824",
+        "question": "In Holby City’s ‘Soft Centred’, where does Mark suggest living after Tricia offers to help him with a deposit?",
+        "answers": [
+            "At Chrissie’s flat",
+            "In the doctors’ on-call room",
+            "In Tricia’s spare room",
+            "At Ric’s house"
+        ],
+        "correctAnswer": "In Tricia’s spare room",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: Soft Centred",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232222/holby-city-7x42-soft-centred"
+        ]
+    },
+    {
+        "id": "tv_69825",
+        "question": "In Holby City’s ‘Soft Centred’, which job does Michael offer Ric after his interview?",
+        "answers": [
+            "Head of Anaesthetics",
+            "Medical Director",
+            "Clinical Matron",
+            "Head of General Surgery"
+        ],
+        "correctAnswer": "Head of General Surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Soft Centred",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232222/holby-city-7x42-soft-centred"
+        ]
+    },
+    {
+        "id": "tv_69826",
+        "question": "In Holby City’s ‘Soft Centred’, who plays Adam Spengler?",
+        "answers": [
+            "Adrian Christopher",
+            "Russell Tovey",
+            "Seb Castang",
+            "James Greene"
+        ],
+        "correctAnswer": "Russell Tovey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Soft Centred",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232222/holby-city-7x42-soft-centred"
+        ]
+    },
+    {
+        "id": "tv_69827",
+        "question": "In Holby City’s ‘Soft Centred’, who plays Kirsty Winton?",
+        "answers": [
+            "Anne Carroll",
+            "Carolyn Jones",
+            "Karen Staples",
+            "Natalie J. Robb"
+        ],
+        "correctAnswer": "Natalie J. Robb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Soft Centred",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232222/holby-city-7x42-soft-centred"
+        ]
+    },
+    {
+        "id": "tv_69828",
+        "question": "In Holby City’s ‘Dignity’, whose birthday prompts Chrissie to organise a surprise?",
+        "answers": [
+            "Owen Davis’s",
+            "Ric Griffin’s",
+            "Zubin Khan’s",
+            "Mark Williams’s"
+        ],
+        "correctAnswer": "Mark Williams’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Events",
+            "Episode: Dignity",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232223/holby-city-7x43-dignity",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_7"
+        ]
+    },
+    {
+        "id": "tv_69829",
+        "question": "In Holby City’s ‘Dignity’, whom does Owen attend a hearing about seeing?",
+        "answers": [
+            "Katie",
+            "Ben",
+            "Paris",
+            "Jack"
+        ],
+        "correctAnswer": "Katie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: Dignity",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232223/holby-city-7x43-dignity",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_7"
+        ]
+    },
+    {
+        "id": "tv_69830",
+        "question": "In Holby City’s ‘Dignity’, who plays Joseph Wolpert?",
+        "answers": [
+            "Frank Mills",
+            "William Gaunt",
+            "Connor Byrne",
+            "Andrew Sachs"
+        ],
+        "correctAnswer": "Andrew Sachs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Dignity",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232223/holby-city-7x43-dignity",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_7"
+        ]
+    },
+    {
+        "id": "tv_69831",
+        "question": "In Holby City’s ‘Dignity’, who plays Terry Nelson?",
+        "answers": [
+            "Connor Byrne",
+            "Michael McKell",
+            "Andrew Sachs",
+            "William Gaunt"
+        ],
+        "correctAnswer": "William Gaunt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Dignity",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232223/holby-city-7x43-dignity",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_7"
+        ]
+    },
+    {
+        "id": "tv_69832",
+        "question": "In Holby City’s ‘Dignity’, who shares the writing credit with Peter Lloyd?",
+        "answers": [
+            "Jonathan Myerson",
+            "Colin Steven",
+            "Tony Lindsay",
+            "Len Collin"
+        ],
+        "correctAnswer": "Colin Steven",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: Dignity",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232223/holby-city-7x43-dignity",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_7"
+        ]
+    },
+    {
+        "id": "tv_69833",
+        "question": "In Holby City’s ‘The Innocents (1)’, what serious condition brings Frank Williams to hospital after he collapses?",
+        "answers": [
+            "A collapsed lung",
+            "A kidney infection",
+            "An aneurysm",
+            "A fractured skull"
+        ],
+        "correctAnswer": "An aneurysm",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: The Innocents (1)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232224/holby-city-7x44-the-innocents-1"
+        ]
+    },
+    {
+        "id": "tv_69834",
+        "question": "In Holby City’s ‘The Innocents (1)’, why do staff abandon their first attempt to operate on Frank?",
+        "answers": [
+            "There is a power cut",
+            "He withdraws consent before the anaesthetic",
+            "His scans show the condition has resolved",
+            "His condition becomes unstable in theatre"
+        ],
+        "correctAnswer": "His condition becomes unstable in theatre",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient outcomes",
+            "Episode: The Innocents (1)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232224/holby-city-7x44-the-innocents-1"
+        ]
+    },
+    {
+        "id": "tv_69835",
+        "question": "In Holby City’s ‘The Innocents (1)’, what duty is Owen assigned while Kirsty’s allegation is investigated?",
+        "answers": [
+            "Desk duty",
+            "A post in Anaesthetics",
+            "Night shifts in AAU",
+            "A teaching placement"
+        ],
+        "correctAnswer": "Desk duty",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: The Innocents (1)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232224/holby-city-7x44-the-innocents-1"
+        ]
+    },
+    {
+        "id": "tv_69836",
+        "question": "In Holby City’s ‘The Innocents (1)’, whom does Frank tell that Chrissie is his daughter?",
+        "answers": [
+            "Mickie Hendrie",
+            "Lisa Fox",
+            "Owen Davis",
+            "Connie Beauchamp"
+        ],
+        "correctAnswer": "Lisa Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Family",
+            "Episode: The Innocents (1)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232224/holby-city-7x44-the-innocents-1"
+        ]
+    },
+    {
+        "id": "tv_69837",
+        "question": "In Holby City’s ‘The Innocents (1)’, who plays Frank Williams?",
+        "answers": [
+            "Andrew Sachs",
+            "Frank Mills",
+            "Paul Ireland",
+            "Joe Jacobs"
+        ],
+        "correctAnswer": "Frank Mills",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: The Innocents (1)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232224/holby-city-7x44-the-innocents-1"
+        ]
+    },
+    {
+        "id": "tv_69838",
+        "question": "In Holby City’s ‘The Innocents (2)’, what does Frank tell Tricia he wants staff to do if his heart stops?",
+        "answers": [
+            "Withhold resuscitation",
+            "Attempt resuscitation",
+            "Wait for Mark to decide",
+            "Transfer him to another hospital"
+        ],
+        "correctAnswer": "Attempt resuscitation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient cases",
+            "Episode: The Innocents (2)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232225/holby-city-7x45-the-innocents-2"
+        ]
+    },
+    {
+        "id": "tv_69839",
+        "question": "In Holby City’s ‘The Innocents (2)’, who tells the disciplinary panel that Kirsty has admitted lying about Owen?",
+        "answers": [
+            "Mickie Hendrie",
+            "Diane Lloyd",
+            "Lisa Fox",
+            "Chrissie Williams"
+        ],
+        "correctAnswer": "Diane Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Investigation",
+            "Episode: The Innocents (2)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232225/holby-city-7x45-the-innocents-2"
+        ]
+    },
+    {
+        "id": "tv_69840",
+        "question": "In Holby City’s ‘The Innocents (2)’, which infection does Connie tell Michael that Frank tested positive for?",
+        "answers": [
+            "Norovirus",
+            "Clostridioides difficile",
+            "Influenza",
+            "MRSA"
+        ],
+        "correctAnswer": "MRSA",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Patient outcomes",
+            "Episode: The Innocents (2)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232225/holby-city-7x45-the-innocents-2"
+        ]
+    },
+    {
+        "id": "tv_69841",
+        "question": "In Holby City’s ‘The Innocents (2)’, who plays Jen Morgan?",
+        "answers": [
+            "Gillian Waugh",
+            "Ashley-Ama Baptiste",
+            "Jane Lowe",
+            "Annmarie Hosell"
+        ],
+        "correctAnswer": "Ashley-Ama Baptiste",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: The Innocents (2)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232225/holby-city-7x45-the-innocents-2"
+        ]
+    },
+    {
+        "id": "tv_69842",
+        "question": "In Holby City’s ‘The Innocents (2)’, who wrote the second part of ‘The Innocents’?",
+        "answers": [
+            "Tony Lindsay",
+            "Elsa Cranworth",
+            "Colin Steven",
+            "Len Collin"
+        ],
+        "correctAnswer": "Tony Lindsay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Production",
+            "Episode: The Innocents (2)",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232225/holby-city-7x45-the-innocents-2"
+        ]
+    },
+    {
+        "id": "tv_69843",
+        "question": "In Holby City’s ‘Thinking Outside the Box’, which post does Michael say Connie must leave immediately?",
+        "answers": [
+            "Medical Director",
+            "Head of Anaesthetics",
+            "Head of General Surgery",
+            "Clinical Matron"
+        ],
+        "correctAnswer": "Medical Director",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Thinking Outside the Box",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232226/holby-city-7x46-thinking-outside-the-box"
+        ]
+    },
+    {
+        "id": "tv_69844",
+        "question": "In Holby City’s ‘Thinking Outside the Box’, which consultant does Mubbs see as a possible route to career progression?",
+        "answers": [
+            "Ric Griffin",
+            "Andy Fishman",
+            "Carlos Fashola",
+            "Keith Greene"
+        ],
+        "correctAnswer": "Andy Fishman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Career",
+            "Episode: Thinking Outside the Box",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232226/holby-city-7x46-thinking-outside-the-box"
+        ]
+    },
+    {
+        "id": "tv_69845",
+        "question": "In Holby City’s ‘Thinking Outside the Box’, whom does Michael kiss when Connie leaves him to explain the cover-up?",
+        "answers": [
+            "Diane Lloyd",
+            "Lisa Fox",
+            "Chrissie Williams",
+            "Tricia Williams"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Relationships",
+            "Episode: Thinking Outside the Box",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232226/holby-city-7x46-thinking-outside-the-box"
+        ]
+    },
+    {
+        "id": "tv_69846",
+        "question": "In Holby City’s ‘Thinking Outside the Box’, who plays Andy Fishman?",
+        "answers": [
+            "Trevor Cooper",
+            "Malcolm Terris",
+            "Ace Bhatti",
+            "Frank Mills"
+        ],
+        "correctAnswer": "Ace Bhatti",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Thinking Outside the Box",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232226/holby-city-7x46-thinking-outside-the-box"
+        ]
+    },
+    {
+        "id": "tv_69847",
+        "question": "In Holby City’s ‘Thinking Outside the Box’, who plays Eleanor Harris?",
+        "answers": [
+            "Jane Lowe",
+            "Victoria Scarborough",
+            "Natalie J. Robb",
+            "Judith Barker"
+        ],
+        "correctAnswer": "Judith Barker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Guest cast",
+            "Episode: Thinking Outside the Box",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232226/holby-city-7x46-thinking-outside-the-box"
+        ]
+    },
+    {
+        "id": "tv_69848",
+        "question": "Who was the executive producer of the interactive Casualty@Holby City episode in the BBC’s 2005 DoNation season?",
+        "answers": [
+            "Oliver Kent",
+            "Mervyn Watson",
+            "Mal Young",
+            "Roberto Troni"
+        ],
+        "correctAnswer": "Mervyn Watson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Crossovers",
+            "Production",
+            "Episode: Something We Can Do",
+            "Source: https://peabodyawards.com/award-profile/bbc-donation-season/"
+        ]
+    },
+    {
+        "id": "tv_69849",
+        "question": "Who produced the interactive Casualty@Holby City episode with Jane Dauncey and Jane Hudson?",
+        "answers": [
+            "Belinda Campbell",
+            "Rebecca Hedderly",
+            "Chris Ballantyne",
+            "Gaby Koppel"
+        ],
+        "correctAnswer": "Gaby Koppel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2005",
+            "Holby City (2005)",
+            "Crossovers",
+            "Production",
+            "Episode: Something We Can Do",
+            "Source: https://peabodyawards.com/award-profile/bbc-donation-season/"
+        ]
     }
 ];

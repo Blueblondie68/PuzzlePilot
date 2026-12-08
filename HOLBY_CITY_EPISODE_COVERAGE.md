@@ -14,7 +14,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
-| 2005 | 3006 | 113 questions · through 28 June |
+| 2005 | 3006 | 162 questions · through 30 August |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
@@ -327,6 +327,16 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Jun | [S07E35 Pleasant Surprises](https://www.tvmaze.com/episodes/232194/holby-city-7x35-pleasant-surprises) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69789, tv_69790, tv_69791, tv_69792 | career, guest cast, patient cases, patient outcomes | Verify the treatments and outcomes for the guest patients. |
 | 21 Jun | [S07E36 If It Ain't Broke](https://www.tvmaze.com/episodes/232195/holby-city-7x36-if-it-aint-broke) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69793, tv_69794, tv_69795, tv_69796 | guest cast, patient outcomes, relationships, setting | Verify the full reconstructive surgery outcome and the Johnson patient cases. |
 | 28 Jun | [S07E37 Rat Race](https://www.tvmaze.com/episodes/232196/holby-city-7x37-rat-race) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69797, tv_69798, tv_69799, tv_69800 | career, guest cast, relationships | Verify the cases involving Don Lawson and the Robinson family. |
+| 05 Jul | [S07E38 Tuesday's Child](https://www.tvmaze.com/episodes/232197/holby-city-7x38-tuesdays-child) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69801, tv_69802, tv_69803, tv_69804, tv_69805, tv_69806, tv_69807 | career, family, filming locations, guest cast, production | Confirm individual clinic and graveside filming sites. Elmina is corroborated by contemporary reporting. |
+| 12 Jul | [S07E39 Ostrich Mode](https://www.tvmaze.com/episodes/232198/holby-city-7x39-ostrich-mode) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69808, tv_69809, tv_69810, tv_69811, tv_69812 | births, career, guest cast, production, relationships | Verify the source and outcome of Tricia’s infection and the other guest patients’ cases. |
+| 19 Jul | [S07E40 Home Is Where the Hurt Is](https://www.tvmaze.com/episodes/232199/holby-city-7x40-home-is-where-the-hurt-is) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69813, tv_69814, tv_69815, tv_69816, tv_69817 | births, career, guest cast, returns, staff storylines | Verify Jess’s precise postoperative complication and the guest patient outcomes. |
+| 26 Jul | [S07E41 Best Laid Plans](https://www.tvmaze.com/episodes/232221/holby-city-7x41-best-laid-plans) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69818, tv_69819, tv_69820, tv_69821, tv_69822 | career, family, guest cast | Verify the Rose and Morris patient cases and filming locations. |
+| 02 Aug | [S07E42 Soft Centred](https://www.tvmaze.com/episodes/232222/holby-city-7x42-soft-centred) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69823, tv_69824, tv_69825, tv_69826, tv_69827 | career, family, guest cast, relationships | Verify Adam’s diagnosis and the original spelling of the O’Fagan names. |
+| 10 Aug | [S07E43 Dignity](https://www.tvmaze.com/episodes/232223/holby-city-7x43-dignity) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69828, tv_69829, tv_69830, tv_69831, tv_69832 | events, family, guest cast, production | TVmaze, IMDb and the series table give 10 August. The recap gives 9 August. Verify the BBC schedule and individual patient outcomes. |
+| 16 Aug | [S07E44 The Innocents (1)](https://www.tvmaze.com/episodes/232224/holby-city-7x44-the-innocents-1) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69833, tv_69834, tv_69835, tv_69836, tv_69837 | career, family, guest cast, patient cases, patient outcomes | Verify the outcome of Frank’s second operation and deaths or discharges in the Dodds cases. |
+| 23 Aug | [S07E45 The Innocents (2)](https://www.tvmaze.com/episodes/232225/holby-city-7x45-the-innocents-2) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69838, tv_69839, tv_69840, tv_69841, tv_69842 | guest cast, investigation, patient cases, patient outcomes, production | Verify the details of Jen’s maternity case and Frank’s death certification. |
+| 27 Aug | [Something We Can Do](https://peabodyawards.com/award-profile/bbc-donation-season/) | tv_69848, tv_69849 | crossovers, production | Casualty Pack 1176 covers the vote, presenter, recipient, director and Peabody Award. |
+| 30 Aug | [S07E46 Thinking Outside the Box](https://www.tvmaze.com/episodes/232226/holby-city-7x46-thinking-outside-the-box) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69843, tv_69844, tv_69845, tv_69846, tv_69847 | career, guest cast, relationships | Verify Frank’s funeral filming venue and the Harris patient outcomes. |
 
 ## Research depth
 
@@ -334,4 +344,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2005, Pack 3006. Continue with Series 7 Episode 38, Tuesday’s Child, first broadcast 5 July 2005. Next candidate ID is tv_69801.
+2005, Pack 3006. Continue with Series 7 Episode 47, View from the Side Line, first broadcast 6 September 2005. Next candidate ID is tv_69850.
