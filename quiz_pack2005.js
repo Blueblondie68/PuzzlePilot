@@ -327,7 +327,7 @@ const questions = [
     "id": "music_24758",
     "category": "Music",
     "topic": "Benson Boone",
-    "question": "Complete the title of a track on Fireworks & Rollerblades: Greatest _____.",
+    "question": "Complete the title of a track on Fireworks & Rollerblades: My Greatest _____.",
     "answers": [
       "Love",
       "Hope",
@@ -872,6 +872,650 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24782",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "How many tracks were included on the original Walk Me Home EP?",
+    "answers": [
+      "Four",
+      "Five",
+      "Eight",
+      "Six"
+    ],
+    "correctAnswer": "Eight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24783",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Complete the title of a track on Walk Me Home: Empty Heart Shaped _____.",
+    "answers": [
+      "Stone",
+      "Box",
+      "Letter",
+      "Room"
+    ],
+    "correctAnswer": "Box",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24784",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which song closes the original Walk Me Home EP?",
+    "answers": [
+      "Work of Art",
+      "Ghost Town",
+      "Better Alone",
+      "Let Me Go"
+    ],
+    "correctAnswer": "Work of Art",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24785",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Who produced Benson Boone's debut single Ghost Town?",
+    "answers": [
+      "Evan Blair",
+      "Jason Suwito",
+      "Malay",
+      "JT Daly"
+    ],
+    "correctAnswer": "JT Daly",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24786",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which songwriter contributed keyboards and additional production to In the Stars?",
+    "answers": [
+      "Jack LaFrantz",
+      "Nolan Sipe",
+      "Michael Pollack",
+      "Tushar Apte"
+    ],
+    "correctAnswer": "Michael Pollack",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24787",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Who produced Room for 2 on Walk Me Home?",
+    "answers": [
+      "JT Daly",
+      "Jorgen Odegard",
+      "Jason Evigan",
+      "Joe London"
+    ],
+    "correctAnswer": "Jorgen Odegard",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24788",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which musician contributed strings to Empty Heart Shaped Box?",
+    "answers": [
+      "Isaiah Gage",
+      "Rob Moose",
+      "PJ Cartwright",
+      "Dave Eggar"
+    ],
+    "correctAnswer": "Isaiah Gage",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24789",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which track opens the PULSE EP?",
+    "answers": [
+      "Sugar Sweet",
+      "Little Runaway",
+      "What Was",
+      "Coffee Cake"
+    ],
+    "correctAnswer": "Coffee Cake",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://www.qobuz.com/gb-en/album/pulse-benson-boone/xxyp6ouzhb52a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24790",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which producer worked with Jason Suwito on Lovely Darling?",
+    "answers": [
+      "Malay",
+      "Evan Blair",
+      "Devin Workman",
+      "JT Daly"
+    ],
+    "correctAnswer": "Devin Workman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/pulse-benson-boone/xxyp6ouzhb52a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24791",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which musician played Hammond B3 organ on Sugar Sweet?",
+    "answers": [
+      "Todd Lombardo",
+      "Kurt Thum",
+      "Chad Howat",
+      "Jason Suwito"
+    ],
+    "correctAnswer": "Kurt Thum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/pulse-benson-boone/xxyp6ouzhb52a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24792",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which guitarist is credited on Little Runaway?",
+    "answers": [
+      "Todd Lombardo",
+      "Ben Kohn",
+      "Michael Kammerman",
+      "Rob Moose"
+    ],
+    "correctAnswer": "Todd Lombardo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/pulse-benson-boone/xxyp6ouzhb52a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24793",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which song was added to the expanded 16-track digital edition of Fireworks & Rollerblades?",
+    "answers": [
+      "Cry",
+      "Hello Love",
+      "Friend",
+      "Pretty Slowly"
+    ],
+    "correctAnswer": "Pretty Slowly",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24794",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which producer collaborated with brothers Connor and Riley McDonough on Slow It Down?",
+    "answers": [
+      "Jason Suwito",
+      "Evan Blair",
+      "Jason Evigan",
+      "Jon Levine"
+    ],
+    "correctAnswer": "Jason Evigan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24795",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which drummer played on Cry from Fireworks & Rollerblades?",
+    "answers": [
+      "Tom Barnes",
+      "Aaron Steele",
+      "McKenzie Smith",
+      "Ryan Rabin"
+    ],
+    "correctAnswer": "Aaron Steele",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24796",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which production collective produced There She Goes?",
+    "answers": [
+      "Captain Cuts",
+      "TMS",
+      "The Stereotypes",
+      "The Monsters & Strangerz"
+    ],
+    "correctAnswer": "Captain Cuts",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24797",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which musician contributed cello, viola and string arrangements to Hello Love?",
+    "answers": [
+      "Rob Moose",
+      "PJ Cartwright",
+      "Isaiah Gage",
+      "Dave Eggar"
+    ],
+    "correctAnswer": "Dave Eggar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24798",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which former Evanescence member co-produced Love of Mine with Steven Solomon?",
+    "answers": [
+      "Ben Moody",
+      "Terry Balsamo",
+      "David Hodges",
+      "John LeCompt"
+    ],
+    "correctAnswer": "David Hodges",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24799",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Who mixed Friend on Fireworks & Rollerblades?",
+    "answers": [
+      "Alex Ghenea",
+      "Rob Kinelski",
+      "Michael Freeman",
+      "Mitch McCarthy"
+    ],
+    "correctAnswer": "Rob Kinelski",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24800",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which song opens American Heart?",
+    "answers": [
+      "Sorry I'm Here for Someone Else",
+      "Mr Electric Blue",
+      "Man in Me",
+      "Wanted Man"
+    ],
+    "correctAnswer": "Sorry I'm Here for Someone Else",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24801",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which song closes the standard edition of American Heart?",
+    "answers": [
+      "Take Me Home",
+      "Momma Song",
+      "Wanted Man",
+      "Young American Heart"
+    ],
+    "correctAnswer": "Young American Heart",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24802",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which instrument did Benson Boone play on Man in Me?",
+    "answers": [
+      "Drums",
+      "Cello",
+      "Rhodes piano",
+      "Trumpet"
+    ],
+    "correctAnswer": "Rhodes piano",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24803",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which musician contributed strings to Momma Song?",
+    "answers": [
+      "PJ Cartwright",
+      "Rob Moose",
+      "Dave Eggar",
+      "Isaiah Gage"
+    ],
+    "correctAnswer": "Rob Moose",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24804",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Who mixed Momma Song on American Heart?",
+    "answers": [
+      "Tom Elmhirst",
+      "Alex Ghenea",
+      "Mitch McCarthy",
+      "Serban Ghenea"
+    ],
+    "correctAnswer": "Tom Elmhirst",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24805",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which drummer played on I Wanna Be the One You Call?",
+    "answers": [
+      "Aaron Steele",
+      "Tom Barnes",
+      "Ryan Rabin",
+      "McKenzie Smith"
+    ],
+    "correctAnswer": "McKenzie Smith",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24806",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Who produced Wanted Man on American Heart?",
+    "answers": [
+      "Jason Evigan",
+      "Evan Blair",
+      "Jason Suwito",
+      "Malay"
+    ],
+    "correctAnswer": "Jason Suwito",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24807",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Who mastered all ten tracks on American Heart?",
+    "answers": [
+      "Randy Merrill",
+      "Dale Becker",
+      "Idania Valencia",
+      "Chris Gehringer"
+    ],
+    "correctAnswer": "Dale Becker",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24808",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which pair received songwriting credits on Mystical Magical because it interpolates Physical?",
+    "answers": [
+      "Steve Kipner and Terry Shaddick",
+      "Tom Kelly and Billy Steinberg",
+      "Barry Mann and Cynthia Weil",
+      "Holland and Dozier"
+    ],
+    "correctAnswer": "Steve Kipner and Terry Shaddick",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24809",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which social media personality starred in the music video for The Time of My Life?",
+    "answers": [
+      "Addison Rae",
+      "Charli D'Amelio",
+      "Emma Chamberlain",
+      "Alix Earle"
+    ],
+    "correctAnswer": "Alix Earle",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.iheart.com/content/2026-06-25-benson-boone-having-the-time-of-my-life-in-dramatic-video-with-alix-earle/"
     ],
     "dailyEligible": true
   }
