@@ -1691,6 +1691,540 @@ const questions = [
       "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24910",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the peak position of The Rise and Fall of a Midwest Princess on the US Billboard 200?",
+    "answers": [
+      "1",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24911",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What position did Good Luck, Babe! reach on the US Billboard Hot 100?",
+    "answers": [
+      "2",
+      "8",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24912",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What position did Pink Pony Club reach on the US Billboard Hot 100?",
+    "answers": [
+      "10",
+      "4",
+      "1",
+      "6"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24913",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the US Billboard Hot 100 peak of The Giver?",
+    "answers": [
+      "5",
+      "1",
+      "2",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24914",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the US Billboard Hot 100 peak of The Subway?",
+    "answers": [
+      "1",
+      "5",
+      "7",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24915",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the US Billboard Hot 100 peak of HOT TO GO!?",
+    "answers": [
+      "25",
+      "35",
+      "15",
+      "5"
+    ],
+    "correctAnswer": "15",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24916",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "In which year did The Rise and Fall of a Midwest Princess first reach number one in the UK?",
+    "answers": [
+      "2025",
+      "2024",
+      "2022",
+      "2023"
+    ],
+    "correctAnswer": "2024",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/chappell-roan/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24917",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which position did Good Luck, Babe! occupy on the UK's Official Singles Chart for the whole of 2024?",
+    "answers": [
+      "8",
+      "2",
+      "4",
+      "12"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/chappell-roan/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24918",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "At which New York festival did Chappell Roan first perform The Subway in June 2024?",
+    "answers": [
+      "Coachella",
+      "Bonnaroo",
+      "Lollapalooza",
+      "Governors Ball"
+    ],
+    "correctAnswer": "Governors Ball",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Festivals",
+      "Source: https://www.nme.com/news/music/chappell-roan-debuts-new-song-subway-at-governors-ball-reveals-she-turned-down-a-pride-performance-at-the-white-house-3764152",
+      "Source: https://www.universalmusic.ca/2025/08/01/chappell-roan-releases-long-awaited-studio-version-of-new-single-the-subway/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24919",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which New York landmark inspired Chappell Roan's green costume at Governors Ball in 2024?",
+    "answers": [
+      "Brooklyn Bridge",
+      "Chrysler Building",
+      "Statue of Liberty",
+      "Empire State Building"
+    ],
+    "correctAnswer": "Statue of Liberty",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Festivals",
+      "Source: https://www.nme.com/news/music/chappell-roan-debuts-new-song-subway-at-governors-ball-reveals-she-turned-down-a-pride-performance-at-the-white-house-3764152",
+      "Source: https://www.papermag.com/chappell-roan-forest-hills"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24920",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who directed the music video for The Subway?",
+    "answers": [
+      "Melina Matsoukas",
+      "Amber Grace Johnson",
+      "Sophie Muller",
+      "Hannah Lux Davis"
+    ],
+    "correctAnswer": "Amber Grace Johnson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Music videos",
+      "Source: https://www.universalmusic.ca/2025/08/01/chappell-roan-releases-long-awaited-studio-version-of-new-single-the-subway/",
+      "Source: https://www.youtube.com/watch?v=woLfAvD5iXI"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24921",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "On what film format was the video for The Subway shot?",
+    "answers": [
+      "35 mm film",
+      "Super 8 film",
+      "16 mm film",
+      "Digital video"
+    ],
+    "correctAnswer": "35 mm film",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Music videos",
+      "Source: https://www.universalmusic.ca/2025/08/01/chappell-roan-releases-long-awaited-studio-version-of-new-single-the-subway/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24922",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which museum housed the railway carriage used for the nightclub scene in The Subway video?",
+    "answers": [
+      "Museum of the City of New York",
+      "Brooklyn Museum",
+      "American Museum of Natural History",
+      "New York Transit Museum"
+    ],
+    "correctAnswer": "New York Transit Museum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Music videos",
+      "Source: https://www.vogue.com/article/chappell-roan-the-subway-interview"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24923",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who produced Chappell Roan's 2025 single The Subway?",
+    "answers": [
+      "Mark Ronson",
+      "Finneas",
+      "Daniel Nigro",
+      "Jack Antonoff"
+    ],
+    "correctAnswer": "Daniel Nigro",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Production",
+      "Source: https://pitchfork.com/news/chappell-roan-shares-new-song-the-subway-watch-the-video/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24924",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who directed the video for HOT TO GO!?",
+    "answers": [
+      "Sophie Muller",
+      "Jackie! Zhou",
+      "Amber Grace Johnson",
+      "Hadley Hillel"
+    ],
+    "correctAnswer": "Jackie! Zhou",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Music videos",
+      "Source: https://ethos.studio/project/chappell-roan-hot-to-go"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24925",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who directed the official video for Casual?",
+    "answers": [
+      "Hadley Hillel",
+      "Jackie! Zhou",
+      "Ryan Clemens",
+      "Dave Meyers"
+    ],
+    "correctAnswer": "Hadley Hillel",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Music videos",
+      "Source: https://www.youtube.com/watch?v=AfSjnsYiY_A",
+      "Source: https://muvvoo.com/crew/hadley-hillel/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24926",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which of Chappell Roan's videos has an official version subtitled Magician's Cut?",
+    "answers": [
+      "Pink Pony Club",
+      "The Giver",
+      "Casual",
+      "Red Wine Supernova"
+    ],
+    "correctAnswer": "Red Wine Supernova",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Music videos",
+      "Source: https://www.iamchappellroan.com/videos/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24927",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Complete the title of Chappell Roan's 2025 US pop-up concert series: Visions of Damsels & Other Dangerous ___.",
+    "answers": [
+      "Dreams",
+      "Games",
+      "Things",
+      "Girls"
+    ],
+    "correctAnswer": "Things",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Touring",
+      "Source: https://www.chappellroanshows.com/",
+      "Source: https://pitchfork.com/news/chappell-roan-announces-us-concert-series/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24928",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which band originally recorded Barracuda, which Chappell Roan covered during her 2025 Forest Hills concerts?",
+    "answers": [
+      "The Runaways",
+      "Heart",
+      "Fleetwood Mac",
+      "Blondie"
+    ],
+    "correctAnswer": "Heart",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Touring",
+      "Source: https://www.papermag.com/chappell-roan-forest-hills"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24929",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which Heart guitarist joined Chappell Roan on stage at Forest Hills in September 2025?",
+    "answers": [
+      "Nancy Wilson",
+      "Lita Ford",
+      "Joan Jett",
+      "Bonnie Raitt"
+    ],
+    "correctAnswer": "Nancy Wilson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Touring",
+      "Source: https://www.papermag.com/chappell-roan-forest-hills"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24930",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the visual theme of Chappell Roan's Reading Festival headline set in August 2025?",
+    "answers": [
+      "Outer space",
+      "Underwater adventure",
+      "Wild West",
+      "Fairytale"
+    ],
+    "correctAnswer": "Fairytale",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Festivals",
+      "Source: https://bbcinsight.pages.dev/news/articles/cr74p245zdlo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24931",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Complete the Chappell Roan song title: My Kink Is ___.",
+    "answers": [
+      "Magic",
+      "Trouble",
+      "Karma",
+      "Chaos"
+    ],
+    "correctAnswer": "Karma",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Missing words",
+      "Source: https://music.apple.com/us/artist/chappell-roan/1264818718"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24932",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Complete the Chappell Roan song title: Guilty ___.",
+    "answers": [
+      "Dream",
+      "Pleasure",
+      "Secret",
+      "Conscience"
+    ],
+    "correctAnswer": "Pleasure",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Missing words",
+      "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
   }
 ];
 
