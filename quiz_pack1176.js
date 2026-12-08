@@ -2865,5 +2865,1248 @@ module.exports = [
             "Episode: Out of Your Depth",
             "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
         ]
+    },
+    {
+        "id": "tv_68081",
+        "question": "Which receptionist is still dealing with Selena’s bullying in Casualty’s ‘Secrets That We Keep’?",
+        "answers": [
+            "Bex Reynolds",
+            "Maggie Coldwell",
+            "Tess Bateman",
+            "Nina Farr"
+        ],
+        "correctAnswer": "Bex Reynolds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Secrets That We Keep",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68082",
+        "question": "Which document does Comfort catch Sam tampering with in Casualty’s ‘Fathers, Mothers, Daughters, Brothers’?",
+        "answers": [
+            "Her marriage certificate",
+            "Her birth certificate",
+            "Her driving licence",
+            "Her passport"
+        ],
+        "correctAnswer": "Her marriage certificate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Fathers, Mothers, Daughters, Brothers",
+            "Source: https://www.holby.tv/s19-e19/"
+        ]
+    },
+    {
+        "id": "tv_68083",
+        "question": "What appointment does Ellen miss when she becomes worried about her father’s visit in Casualty’s ‘Fathers, Mothers, Daughters, Brothers’?",
+        "answers": [
+            "A disciplinary hearing",
+            "A driving test",
+            "An immigration meeting",
+            "A training assessment"
+        ],
+        "correctAnswer": "An immigration meeting",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Fathers, Mothers, Daughters, Brothers",
+            "Source: https://www.holby.tv/s19-e19/"
+        ]
+    },
+    {
+        "id": "tv_68084",
+        "question": "Who throws Charlie a birthday party in Casualty’s ‘First Do No Harm’?",
+        "answers": [
+            "Bex Reynolds",
+            "Josh Griffiths",
+            "Maggie Coldwell",
+            "Selena Donovan"
+        ],
+        "correctAnswer": "Bex Reynolds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: First Do No Harm",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68085",
+        "question": "What happens to Comfort’s unborn baby in Casualty’s ‘First Do No Harm’?",
+        "answers": [
+            "The baby survives until the following week",
+            "The baby dies",
+            "The baby is delivered safely",
+            "The baby needs surgery after delivery"
+        ],
+        "correctAnswer": "The baby dies",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Patient outcome",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: First Do No Harm",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68086",
+        "question": "Whom does Abs throw out in Casualty’s ‘Thrown Out’ after she repeatedly tries to make up with him?",
+        "answers": [
+            "Bex Reynolds",
+            "Nina Farr",
+            "Claire Guildford",
+            "Ellen Zitek"
+        ],
+        "correctAnswer": "Ellen Zitek",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Thrown Out",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68087",
+        "question": "What does Tess see Sam burning outside the hospital in Casualty’s ‘The Cost of Honesty’?",
+        "answers": [
+            "Medical textbooks",
+            "Staff uniforms",
+            "Personal photographs",
+            "Patient files"
+        ],
+        "correctAnswer": "Patient files",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: The Cost of Honesty",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68088",
+        "question": "Which authority does Abs threaten to tell about his marriage to Ellen in Casualty’s ‘Truth Will Out’?",
+        "answers": [
+            "The local council",
+            "Immigration officials",
+            "Social services",
+            "The General Medical Council"
+        ],
+        "correctAnswer": "Immigration officials",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Truth Will Out",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68089",
+        "question": "At what event does Bex see Pete with another woman in Casualty’s ‘Hoping, Wishing, Longing’?",
+        "answers": [
+            "A wedding reception",
+            "A retirement party",
+            "A charity auction",
+            "A Valentine’s ball"
+        ],
+        "correctAnswer": "A Valentine’s ball",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Hoping, Wishing, Longing",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68090",
+        "question": "Which doctor examines Bex after she reports Pete to the police in Casualty’s ‘Naming Names’?",
+        "answers": [
+            "Selena Donovan",
+            "Maggie Coldwell",
+            "Guppy Sandhu",
+            "Harry Harper"
+        ],
+        "correctAnswer": "Selena Donovan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Naming Names",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68091",
+        "question": "What happens to Mike after he storms off following an argument with Tess in Casualty’s ‘Boys Don’t Cry’?",
+        "answers": [
+            "He is injured at work",
+            "He has a heart attack",
+            "He falls from scaffolding",
+            "He is involved in a car accident"
+        ],
+        "correctAnswer": "He is involved in a car accident",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Boys Don't Cry",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68092",
+        "question": "What unexpected change does Tess see in Mike when she is advised to withdraw treatment in Casualty’s ‘Family Day’?",
+        "answers": [
+            "He develops a fever",
+            "He suffers a second cardiac arrest",
+            "He stops breathing on his own",
+            "He begins to regain consciousness"
+        ],
+        "correctAnswer": "He begins to regain consciousness",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Family Day",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68093",
+        "question": "Where do Charlie and Selena find Bex after she collapses in Casualty’s ‘Animals’?",
+        "answers": [
+            "In the car park",
+            "In the staff canteen",
+            "In a bathroom",
+            "At the reception desk"
+        ],
+        "correctAnswer": "In a bathroom",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Medical emergency",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Animals",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68094",
+        "question": "Who turns up demanding repayment of Ellen’s debt in Casualty’s ‘Forbidden Love’?",
+        "answers": [
+            "A former landlord",
+            "A solicitor",
+            "A loan shark",
+            "Her father"
+        ],
+        "correctAnswer": "A loan shark",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Forbidden Love",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68095",
+        "question": "What does Selena tell Will she wants in Casualty’s ‘And On That Farm’?",
+        "answers": [
+            "A joint bank account",
+            "A holiday together",
+            "A transfer",
+            "A divorce"
+        ],
+        "correctAnswer": "A divorce",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: And On That Farm",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68096",
+        "question": "Who persuades Abs to return money he has taken from a dead woman’s bag in Casualty’s ‘Running Out of Kisses’?",
+        "answers": [
+            "Nina Farr",
+            "Tess Bateman",
+            "Claire Guildford",
+            "Ellen Zitek"
+        ],
+        "correctAnswer": "Nina Farr",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Running Out of Kisses",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68097",
+        "question": "Where does a fire break out in Casualty’s ‘In the Dark’?",
+        "answers": [
+            "The staff canteen",
+            "The maternity ward",
+            "The ambulance station",
+            "The psychiatric unit"
+        ],
+        "correctAnswer": "The psychiatric unit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Major incident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: In the Dark",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68098",
+        "question": "Where does Bex go to prepare for her case against Pete in Casualty’s ‘Cops and Robbers’?",
+        "answers": [
+            "The ambulance station",
+            "A community centre",
+            "Court",
+            "A newspaper office"
+        ],
+        "correctAnswer": "Court",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Cops and Robbers",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68099",
+        "question": "Who gives evidence on the first day of Pete’s trial in Casualty’s ‘Sweet Revenge’?",
+        "answers": [
+            "Selena Donovan",
+            "Maggie Coldwell",
+            "Tess Bateman",
+            "Nina Farr"
+        ],
+        "correctAnswer": "Selena Donovan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Sweet Revenge",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68100",
+        "question": "What happens outside Nina and Abs’s flat while Pete’s trial continues in Casualty’s ‘Desperate Measures’?",
+        "answers": [
+            "A fire in a neighbouring flat",
+            "A gas explosion",
+            "A scaffolding collapse",
+            "A car crash"
+        ],
+        "correctAnswer": "A car crash",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Major incident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Desperate Measures",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68101",
+        "question": "Which member of Pete’s family takes the stand in Casualty’s ‘A Question of Loyalty’?",
+        "answers": [
+            "His cousin Nina",
+            "His brother Mike",
+            "His sister Claire",
+            "His mother Irene"
+        ],
+        "correctAnswer": "His sister Claire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: A Question of Loyalty",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68102",
+        "question": "Whose reaction is Sam worried about after deleting files in Casualty’s ‘Fat Chance’?",
+        "answers": [
+            "Josh’s",
+            "Charlie’s",
+            "Woody’s",
+            "Guppy’s"
+        ],
+        "correctAnswer": "Charlie’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Fat Chance",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68103",
+        "question": "Which doctor is out with Comfort and Woody when they face racial abuse in Casualty’s ‘Truth and Consequences’?",
+        "answers": [
+            "Maggie Coldwell",
+            "Selena Donovan",
+            "Harry Harper",
+            "Guppy Sandhu"
+        ],
+        "correctAnswer": "Guppy Sandhu",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Truth and Consequences",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68104",
+        "question": "Who directed the June 2005 Casualty episode ‘Baby Love’?",
+        "answers": [
+            "Chris Lovett",
+            "Ian White",
+            "Robert Del Maestro",
+            "Luke Watson"
+        ],
+        "correctAnswer": "Luke Watson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19",
+            "Episode: Baby Love"
+        ]
+    },
+    {
+        "id": "tv_68105",
+        "question": "What police operation is Selena involved in before she is taken hostage in Casualty’s ‘Swallowers’?",
+        "answers": [
+            "A robbery investigation",
+            "A drugs raid",
+            "A search for a missing child",
+            "A road safety operation"
+        ],
+        "correctAnswer": "A drugs raid",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Swallowers",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68106",
+        "question": "Which relative is Maggie struggling to care for in Casualty’s ‘The Long Goodbye’?",
+        "answers": [
+            "Her father",
+            "Her mother",
+            "Her uncle",
+            "Her sister"
+        ],
+        "correctAnswer": "Her father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: The Long Goodbye",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68107",
+        "question": "Who intervenes when Pete attacks Bex outside the department in Casualty’s ‘A Father’s Love’?",
+        "answers": [
+            "Abs Denham",
+            "Luke Warren",
+            "Josh Griffiths",
+            "Woody Joyner"
+        ],
+        "correctAnswer": "Luke Warren",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: A Father's Love",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68108",
+        "question": "What happened to Pete just before Charlie and Luke cover for Bex in Casualty’s ‘There Are Worse Things I Could Do’?",
+        "answers": [
+            "Bex knocked him off his bicycle",
+            "Bex trapped his hand in a door",
+            "Bex hit him with her car",
+            "Bex pushed him downstairs"
+        ],
+        "correctAnswer": "Bex pushed him downstairs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: There Are Worse Things I Could Do",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68109",
+        "question": "Who demands the CCTV recording of Bex and Pete from Colin in Casualty’s ‘Brief Encounters’?",
+        "answers": [
+            "Will",
+            "Charlie",
+            "Luke",
+            "Harry"
+        ],
+        "correctAnswer": "Will",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Brief Encounters",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68110",
+        "question": "Whose funeral does Luke leave in Casualty’s ‘Aftermath’, upsetting Claire?",
+        "answers": [
+            "Jim’s",
+            "Greg’s",
+            "Pete’s",
+            "Fin’s"
+        ],
+        "correctAnswer": "Pete’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Aftermath",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68111",
+        "question": "Which doctor does Guppy confront about his involvement in a drugs trial in Casualty’s ‘You Need Friends’?",
+        "answers": [
+            "Jim Brodie",
+            "Selena Donovan",
+            "Maggie Coldwell",
+            "Harry Harper"
+        ],
+        "correctAnswer": "Harry Harper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: You Need Friends",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68112",
+        "question": "What develops at the site of Selena’s wound before she collapses at work in Casualty’s ‘Smoke & Mirrors’?",
+        "answers": [
+            "A haematoma",
+            "An abscess",
+            "A pressure sore",
+            "A burn"
+        ],
+        "correctAnswer": "An abscess",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Smoke & Mirrors",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68113",
+        "question": "Whose ashes are Claire, Luke and Charlie on their way to scatter in Casualty’s ‘Truth, Lies & Videotape’?",
+        "answers": [
+            "Greg’s",
+            "Pete’s",
+            "Jim’s",
+            "Fin’s"
+        ],
+        "correctAnswer": "Pete’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-19",
+            "Episode: Truth, Lies & Videotape",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_19"
+        ]
+    },
+    {
+        "id": "tv_68114",
+        "question": "Who directed the interactive Casualty@Holby City drama ‘Something We Can Do’ in 2005?",
+        "answers": [
+            "Rob Evans",
+            "Michael Offer",
+            "Shani Grewal",
+            "Paul Harrison"
+        ],
+        "correctAnswer": "Shani Grewal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City",
+            "Episode: Something We Can Do"
+        ]
+    },
+    {
+        "id": "tv_68115",
+        "question": "Which of Maggie’s children is caught up in the collapse in the first part of Casualty’s ‘Holding On’?",
+        "answers": [
+            "Matt",
+            "Kelsey",
+            "Joanne",
+            "Jamie"
+        ],
+        "correctAnswer": "Joanne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Holding On – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68116",
+        "question": "Who learns that his father is alive after Maggie had told him otherwise in the second part of Casualty’s ‘Holding On’?",
+        "answers": [
+            "Guppy",
+            "Jamie",
+            "Sam",
+            "Matt"
+        ],
+        "correctAnswer": "Jamie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Holding On – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68117",
+        "question": "To which regulator is Harry preparing to report Jas in Casualty’s ‘Deep Water’?",
+        "answers": [
+            "The General Medical Council",
+            "The Nursing and Midwifery Council",
+            "The General Pharmaceutical Council",
+            "The General Dental Council"
+        ],
+        "correctAnswer": "The General Medical Council",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Deep Water",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68118",
+        "question": "Whose records does Woody check to see whether he could be the boy’s father in Casualty’s ‘That’s Amore’?",
+        "answers": [
+            "Matt’s",
+            "Sam’s",
+            "Jamie’s",
+            "Louis’s"
+        ],
+        "correctAnswer": "Matt’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: That's Amore",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68119",
+        "question": "Whose father tells him his family has disowned him in Casualty’s ‘Sticks and Stones’?",
+        "answers": [
+            "Abs’s",
+            "Woody’s",
+            "Josh’s",
+            "Guppy’s"
+        ],
+        "correctAnswer": "Guppy’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Sticks and Stones",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68120",
+        "question": "Who tries to deal with a body found in the toilets in Casualty’s ‘All’s Fair in Love and War’?",
+        "answers": [
+            "Josh Griffiths",
+            "Guppy Sandhu",
+            "Abs Denham",
+            "Harry Harper"
+        ],
+        "correctAnswer": "Josh Griffiths",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: All's Fair in Love and War",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68121",
+        "question": "Which boy goes missing after Woody takes him out in an ambulance in Casualty’s ‘For Better or Worse’?",
+        "answers": [
+            "Jamie",
+            "Louis",
+            "Matt",
+            "Sam"
+        ],
+        "correctAnswer": "Matt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: For Better or Worse",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68122",
+        "question": "Who wrote the 2005 Casualty@Holby City instalment ‘Crash and Burn’?",
+        "answers": [
+            "Suzie Smith",
+            "Johanne McAndrew",
+            "Gaby Chiappe",
+            "Jason Sutton"
+        ],
+        "correctAnswer": "Jason Sutton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City",
+            "Episode: Crash and Burn",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68123",
+        "question": "Who wrote ‘Test Your Metal’, the third instalment of the October 2005 Casualty@Holby City crossover?",
+        "answers": [
+            "Johanne McAndrew",
+            "Gaby Chiappe",
+            "Suzie Smith",
+            "Jason Sutton"
+        ],
+        "correctAnswer": "Suzie Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City",
+            "Episode: Test Your Metal",
+            "Source: https://www.imdb.com/title/tt0602673/"
+        ]
+    },
+    {
+        "id": "tv_68124",
+        "question": "Who directed the 2005 Casualty Bonfire Night episode ‘Big Bang Theory’?",
+        "answers": [
+            "Steve Kelly",
+            "Emma Bodger",
+            "Paul Harrison",
+            "Rob Evans"
+        ],
+        "correctAnswer": "Steve Kelly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20",
+            "Episode: Big Bang Theory"
+        ]
+    },
+    {
+        "id": "tv_68125",
+        "question": "Whom does Guppy try to contact during Casualty’s Remembrance episode ‘Love and Duty’?",
+        "answers": [
+            "His father",
+            "His mother",
+            "His uncle",
+            "His sister"
+        ],
+        "correctAnswer": "His father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Family storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Love and Duty",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68126",
+        "question": "Which nurse fails to come forward as a witness after Guppy reports his attack to the police in Casualty’s ‘Antisocial Behaviour’?",
+        "answers": [
+            "Tess Bateman",
+            "Abs Denham",
+            "Bruno Jenkins",
+            "Kelsey Phillips"
+        ],
+        "correctAnswer": "Abs Denham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Antisocial Behaviour",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68127",
+        "question": "Who directed the November 2005 Casualty episode ‘Getting Involved’?",
+        "answers": [
+            "Paul Harrison",
+            "Steve Kelly",
+            "Declan O’Dwyer",
+            "Emma Bodger"
+        ],
+        "correctAnswer": "Emma Bodger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20",
+            "Episode: Getting Involved"
+        ]
+    },
+    {
+        "id": "tv_68128",
+        "question": "From what kind of business does Bruno take money for referrals in Casualty’s ‘Skin Deep’?",
+        "answers": [
+            "A travel clinic",
+            "A physiotherapy practice",
+            "A private ambulance company",
+            "An undertaker’s"
+        ],
+        "correctAnswer": "An undertaker’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Skin Deep",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68129",
+        "question": "Whom does Abs tell that he intends to testify against the gang in Casualty’s ‘Enough’s Enough’?",
+        "answers": [
+            "Maggie Coldwell",
+            "Kelsey Phillips",
+            "Nina Farr",
+            "Ellen Zitek"
+        ],
+        "correctAnswer": "Nina Farr",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Enough's Enough",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68130",
+        "question": "Who wrote the 2005 Casualty episode ‘Do They Know It’s Christmas?’?",
+        "answers": [
+            "Ann Marie Di Mambro",
+            "Gaby Chiappe",
+            "Ray Brooking",
+            "Paul Ebbs"
+        ],
+        "correctAnswer": "Ann Marie Di Mambro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20",
+            "Episode: Do They Know It's Christmas?"
+        ]
+    },
+    {
+        "id": "tv_68131",
+        "question": "Whom does Charlie discover is missing when he returns in the first part of the 2005 Casualty@Holby City crossover ‘Deny Thy Father’?",
+        "answers": [
+            "Guppy",
+            "Josh",
+            "Louis",
+            "Luke"
+        ],
+        "correctAnswer": "Louis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Crossover",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-20",
+            "Episode: Deny Thy Father – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_20"
+        ]
+    },
+    {
+        "id": "tv_68132",
+        "question": "Who directed both parts of the 2005 Casualty@Holby City Christmas crossover ‘Deny Thy Father’?",
+        "answers": [
+            "Rob Evans",
+            "Michael Offer",
+            "Paul Harrison",
+            "Shani Grewal"
+        ],
+        "correctAnswer": "Paul Harrison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2005",
+            "Casualty (2005)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City",
+            "Episode: Deny Thy Father – Part Two",
+            "Source: https://www.holby.tv/series-8-holby/"
+        ]
     }
 ];
