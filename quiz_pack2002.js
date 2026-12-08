@@ -12532,6 +12532,341 @@ const questions = [
       "Source: https://www.officialcharts.com/albums/cliff-richard-wired-for-sound/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24535",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which Spanish city did Cliff Richard and The Shadows record When in Spain in 1963?",
+    "answers": [
+      "Madrid",
+      "Seville",
+      "Valencia",
+      "Barcelona"
+    ],
+    "correctAnswer": "Barcelona",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/When_in_Spain",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24536",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which European capital was Cliff Richard's 1965 album When in Rome actually recorded?",
+    "answers": [
+      "Lisbon",
+      "Rome",
+      "Madrid",
+      "Paris"
+    ],
+    "correctAnswer": "Lisbon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/When_in_Rome_(Cliff_Richard_album)",
+      "Source: https://www.allmusic.com/album/mw0000848908"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24537",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which language was used for Maria Ninguém on the otherwise mainly Italian-language album When in Rome?",
+    "answers": [
+      "Greek",
+      "Portuguese",
+      "Spanish",
+      "French"
+    ],
+    "correctAnswer": "Portuguese",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/When_in_Rome_(Cliff_Richard_album)",
+      "Source: https://www.allmusic.com/album/mw0000848908"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24538",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which earlier English-language hit did Cliff remake in Italian as Non l'Ascoltar on When in Rome?",
+    "answers": [
+      "Constantly",
+      "Lucky Lips",
+      "Don't Talk to Him",
+      "Living Doll"
+    ],
+    "correctAnswer": "Don't Talk to Him",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "International recordings",
+      "Source: https://en.wikipedia.org/wiki/When_in_Rome_(Cliff_Richard_album)",
+      "Source: https://www.rocky-52.net/chanteursr/richard_cliff_albums.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24539",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Italian singer-songwriter co-wrote Volare, covered by Cliff Richard on When in Rome?",
+    "answers": [
+      "Johnny Dorelli",
+      "Renato Rascel",
+      "Claudio Villa",
+      "Domenico Modugno"
+    ],
+    "correctAnswer": "Domenico Modugno",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/When_in_Rome_(Cliff_Richard_album)",
+      "Source: https://www.rocky-52.net/chanteursr/richard_cliff_albums.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24540",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was unusual about the UK chart performance of When in Rome in 1965?",
+    "answers": [
+      "It was his first album to miss the chart",
+      "It was his first number-one album",
+      "It spent a year at number one",
+      "It was only sold as an EP"
+    ],
+    "correctAnswer": "It was his first album to miss the chart",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/When_in_Rome_(Cliff_Richard_album)",
+      "Source: https://www.allmusic.com/album/mw0000848908"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24541",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Bob Dylan composition did Cliff record for Kinda Latin?",
+    "answers": [
+      "Don't Think Twice, It's All Right",
+      "Blowin' in the Wind",
+      "The Times They Are a-Changin'",
+      "Mr Tambourine Man"
+    ],
+    "correctAnswer": "Blowin' in the Wind",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Kinda_Latin",
+      "Source: https://www.lpdiscography.com/?interpret=667&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24542",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Barry Mann and Cynthia Weil composition opens Kinda Latin?",
+    "answers": [
+      "On Broadway",
+      "We Gotta Get Out of This Place",
+      "Blame It on the Bossa Nova",
+      "You've Lost That Lovin' Feelin'"
+    ],
+    "correctAnswer": "Blame It on the Bossa Nova",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Kinda_Latin",
+      "Source: https://www.lpdiscography.com/?interpret=667&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24543",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which UK number-one hit by Unit 4 + 2 closes Cliff Richard's Kinda Latin album?",
+    "answers": [
+      "You've Never Been in Love Like This Before",
+      "Hark",
+      "Baby Never Say Goodbye",
+      "Concrete and Clay"
+    ],
+    "correctAnswer": "Concrete and Clay",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Kinda_Latin",
+      "Source: https://www.lpdiscography.com/?interpret=667&page=discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24544",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Brazilian musical style is associated with One Note Samba, covered by Cliff on Kinda Latin?",
+    "answers": [
+      "Bossa nova",
+      "Flamenco",
+      "Fado",
+      "Tango"
+    ],
+    "correctAnswer": "Bossa nova",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Musical styles",
+      "Source: https://en.wikipedia.org/wiki/Kinda_Latin"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24545",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1968 album marked a decade since Cliff Richard's recording debut and alternated his songs with Shadows instrumentals?",
+    "answers": [
+      "Sincerely",
+      "Established 1958",
+      "Cliff in Japan",
+      "Good News"
+    ],
+    "correctAnswer": "Established 1958",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://www.rocky-52.net/chanteursr/richard_cliff_albums.htm",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=70974"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24546",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a Shadows instrumental on Established 1958: Voyage to the Bottom of the _____.",
+    "answers": [
+      "Ocean",
+      "Pool",
+      "Bath",
+      "Sea"
+    ],
+    "correctAnswer": "Bath",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.rocky-52.net/chanteursr/richard_cliff_albums.htm",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=70974"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24547",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which year did Cliff Richard receive his knighthood in the Queen's Birthday Honours?",
+    "answers": [
+      "1985",
+      "1990",
+      "2000",
+      "1995"
+    ],
+    "correctAnswer": "1995",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Honours",
+      "Source: https://www.rhino.com/article/this-day-in-95-cliff-richard-gets-knighted",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24548",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "For which work was Cliff Richard's 1995 knighthood awarded?",
+    "answers": [
+      "Services to charity",
+      "Services to television drama",
+      "Services to tennis coaching",
+      "Services to broadcasting"
+    ],
+    "correctAnswer": "Services to charity",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Honours",
+      "Source: https://www.rhino.com/article/this-day-in-95-cliff-richard-gets-knighted",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
   }
 ];
 
