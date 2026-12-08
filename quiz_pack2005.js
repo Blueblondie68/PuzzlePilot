@@ -20,7 +20,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Career",
-      "Source: https://www.grammy.com/news/benson-boone-beautiful-things-singer-bio-tour-american-idol/"
+      "Source: https://www.grammy.com/news/benson-boone-beautiful-things-singer-bio-tour-american-idol/",
+      "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
     "dailyEligible": true
   },
@@ -43,7 +44,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Biography",
-      "Source: https://music.apple.com/us/album/american-heart/1807490612"
+      "Source: https://music.apple.com/us/album/american-heart/1807490612",
+      "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
     "dailyEligible": true
   },
@@ -66,7 +68,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Career",
-      "Source: https://www.warnermusicanz.com/artist/benson-boone"
+      "Source: https://www.warnermusicanz.com/artist/benson-boone",
+      "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
     "dailyEligible": true
   },
@@ -89,7 +92,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Career",
-      "Source: https://www.warnermusicanz.com/artist/benson-boone"
+      "Source: https://www.warnermusicanz.com/artist/benson-boone",
+      "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
     "dailyEligible": true
   },
@@ -112,7 +116,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "US charts",
-      "Source: https://www.warnermusicanz.com/artist/benson-boone"
+      "Source: https://www.warnermusicanz.com/artist/benson-boone",
+      "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
     "dailyEligible": true
   },
@@ -227,7 +232,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Albums",
-      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades"
+      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
     "dailyEligible": true
   },
@@ -250,7 +256,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Albums",
-      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades"
+      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
     "dailyEligible": true
   },
@@ -273,7 +280,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Albums",
-      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades"
+      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
     "dailyEligible": true
   },
@@ -296,7 +304,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Album tracks",
-      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades"
+      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
     "dailyEligible": true
   },
@@ -319,7 +328,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Album tracks",
-      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades"
+      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
     "dailyEligible": true
   },
@@ -342,7 +352,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades"
+      "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
     "dailyEligible": true
   },
@@ -388,7 +399,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
+      "Source: https://www.officialcharts.com/artist/61326/benson-boone/",
+      "Source: https://www.officialcharts.com/songs/benson-boone-beautiful-things/"
     ],
     "dailyEligible": true
   },
@@ -802,7 +814,9 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "International charts",
-      "Source: https://newsroom.mgmresorts.com/press-releases?item=122852"
+      "Source: https://newsroom.mgmresorts.com/press-releases?item=122852",
+      "Source: https://www.aria.com.au/charts/news/a-boone-for-benson",
+      "Source: https://www.charts.nz/showitem.asp?cat=a&interpret=Benson+Boone&titel=American+Heart"
     ],
     "dailyEligible": true
   },
@@ -848,7 +862,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Singles",
-      "Source: https://music.apple.com/us/album/the-time-of-my-life-single/6779410286"
+      "Source: https://music.apple.com/us/album/the-time-of-my-life-single/6779410286",
+      "Source: https://www.deseret.com/entertainment/2026/06/25/benson-boone-announces-utah-show-releases-the-time-of-my-life-song/"
     ],
     "dailyEligible": true
   },
@@ -871,7 +886,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
+      "Source: https://www.officialcharts.com/artist/61326/benson-boone/",
+      "Source: https://www.officialcharts.com/songs/benson-boone-the-time-of-my-life/"
     ],
     "dailyEligible": true
   },
@@ -1147,7 +1163,9 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Albums",
-      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb",
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a",
+      "Source: https://musicbrainz.org/release/20d98b93-a4eb-434e-a680-1b61690da200"
     ],
     "dailyEligible": true
   },
@@ -1155,7 +1173,7 @@ const questions = [
     "id": "music_24794",
     "category": "Music",
     "topic": "Benson Boone",
-    "question": "Which producer collaborated with brothers Connor and Riley McDonough on Slow It Down?",
+    "question": "Which producer worked with Connor and Riley McDonough on Slow It Down?",
     "answers": [
       "Jason Suwito",
       "Evan Blair",
@@ -1262,7 +1280,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Production",
-      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
+      "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb",
+      "Source: https://www.geffenplayhouse.org/people/david-hodges/"
     ],
     "dailyEligible": true
   },
@@ -1492,7 +1511,9 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
+      "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb",
+      "Source: https://music.apple.com/us/song/1807490820",
+      "Source: https://en.wikipedia.org/wiki/Mystical_Magical"
     ],
     "dailyEligible": true
   },
@@ -1515,7 +1536,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Music videos",
-      "Source: https://www.iheart.com/content/2026-06-25-benson-boone-having-the-time-of-my-life-in-dramatic-video-with-alix-earle/"
+      "Source: https://www.iheart.com/content/2026-06-25-benson-boone-having-the-time-of-my-life-in-dramatic-video-with-alix-earle/",
+      "Source: https://people.com/benson-boone-alix-earle-the-time-of-my-life-video-12007053"
     ],
     "dailyEligible": true
   },
@@ -1607,7 +1629,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Live performances",
-      "Source: https://abcnews.com/news/story/benson-boone-brings-queens-brian-surprise-performance-coachella-120749641"
+      "Source: https://abcnews.com/news/story/benson-boone-brings-queens-brian-surprise-performance-coachella-120749641",
+      "Source: https://www.kerrang.com/benson-boone-feat-brian-may-bohemian-rhapsody-live-at-coachella-2025-beautiful-things"
     ],
     "dailyEligible": true
   },
@@ -1630,7 +1653,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Live performances",
-      "Source: https://abcnews.com/news/story/benson-boone-brings-queens-brian-surprise-performance-coachella-120749641"
+      "Source: https://abcnews.com/news/story/benson-boone-brings-queens-brian-surprise-performance-coachella-120749641",
+      "Source: https://www.youtube.com/watch?v=hxD10j0t9t4"
     ],
     "dailyEligible": true
   },
@@ -1699,7 +1723,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.axs.com/artists/1113221/benson-boone-tickets?staticDetails=staticDetails"
+      "Source: https://www.axs.com/artists/1113221/benson-boone-tickets?staticDetails=staticDetails",
+      "Source: https://press.mtvema.com/news/benson-boone%2C-raye%2C-shawn-mendes%2C-teddy-swims--and--the-warning-to-perform-at-2024-mtv-emas"
     ],
     "dailyEligible": true
   },
@@ -1883,7 +1908,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Tours",
-      "Source: https://www.setlist.fm/news/07-26/benson-boone-kicks-off-wanted-man-tour-with-live-debuts-6bd6a2e6"
+      "Source: https://www.setlist.fm/news/07-26/benson-boone-kicks-off-wanted-man-tour-with-live-debuts-6bd6a2e6",
+      "Source: https://www.setlist.fm/setlist/benson-boone/2026/ppg-paints-arena-pittsburgh-pa-2b76b87e.html"
     ],
     "dailyEligible": true
   },
@@ -1914,7 +1940,7 @@ const questions = [
     "id": "music_24827",
     "category": "Music",
     "topic": "Benson Boone",
-    "question": "Which Australian singer joined Benson Boone as the special guest on his November 2026 Australian tour dates?",
+    "question": "Which Australian singer was announced as the special guest for Benson Boone's November 2026 Australian tour dates?",
     "answers": [
       "Ruel",
       "The Kid Laroi",
@@ -1975,7 +2001,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.billboardmusicawards.com/2024/12/2024-billboard-music-awards-winners-announced/"
+      "Source: https://www.billboardmusicawards.com/2024/12/2024-billboard-music-awards-winners-announced/",
+      "Source: https://www.billboardmusicawards.com/2024-winners/"
     ],
     "dailyEligible": true
   },
@@ -1998,7 +2025,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.billboardmusicawards.com/2024/12/2024-billboard-music-awards-winners-announced/"
+      "Source: https://www.billboardmusicawards.com/2024/12/2024-billboard-music-awards-winners-announced/",
+      "Source: https://www.billboardmusicawards.com/2024-winners/"
     ],
     "dailyEligible": true
   },
@@ -2021,7 +2049,8 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.billboardmusicawards.com/2024/11/2024-billboard-music-awards-to-air-on-december-12/"
+      "Source: https://www.billboardmusicawards.com/2024/11/2024-billboard-music-awards-to-air-on-december-12/",
+      "Source: https://www.billboardmusicawards.com/2024-finalists/"
     ],
     "dailyEligible": true
   },
