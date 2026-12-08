@@ -1,0 +1,1429 @@
+// quiz_pack2010.js — Noisettes; staged candidates only
+const questions = [
+  {
+    "id": "music_25125",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who was the lead singer and bassist in the original Noisettes line-up?",
+    "answers": [
+      "Skye Edwards",
+      "Shingai Shoniwa",
+      "Nerina Pallot",
+      "VV Brown"
+    ],
+    "correctAnswer": "Shingai Shoniwa",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Band members",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.universal-music.co.jp/noisettes/biography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25126",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which member of Noisettes was the original guitarist?",
+    "answers": [
+      "Dan Smith",
+      "Russell Lissack",
+      "Nick McCarthy",
+      "Albert Hammond Jr."
+    ],
+    "correctAnswer": "Dan Smith",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Band members",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.universal-music.co.jp/noisettes/biography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25127",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who played drums in the original Noisettes trio?",
+    "answers": [
+      "Nick Hodgson",
+      "Matt Helders",
+      "Chris Sharrock",
+      "Jamie Morrison"
+    ],
+    "correctAnswer": "Jamie Morrison",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Band members",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.universal-music.co.jp/noisettes/biography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25128",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Before forming Noisettes, Shingai Shoniwa and Dan Smith played together in which band?",
+    "answers": [
+      "The Pipettes",
+      "The Long Blondes",
+      "Sonarfly",
+      "The Rumble Strips"
+    ],
+    "correctAnswer": "Sonarfly",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Early career",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.dazeddigital.com/music/article/2749/1/the-noisettes-are-wild-at-heart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25129",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "In which year did Noisettes begin performing together?",
+    "answers": [
+      "1999",
+      "2003",
+      "2007",
+      "2010"
+    ],
+    "correctAnswer": "2003",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Early career",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.dazeddigital.com/music/article/2749/1/the-noisettes-are-wild-at-heart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25130",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "In which London borough did Shingai Shoniwa and Dan Smith attend the same art school?",
+    "answers": [
+      "Croydon",
+      "Camden",
+      "Hackney",
+      "Haringey"
+    ],
+    "correctAnswer": "Croydon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Early career",
+      "Source: https://news.pollstar.com/2007/07/09/noisettes/",
+      "Source: https://www.elle.com/culture/music/interviews/a10382/were-the-band-the-noisettes-339269/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25131",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "In which year did Noisettes sign their international deal with Universal Music?",
+    "answers": [
+      "2012",
+      "2002",
+      "2009",
+      "2006"
+    ],
+    "correctAnswer": "2006",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Record labels",
+      "Source: https://transgressiverecords.com/artist/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25132",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the title of Noisettes' debut EP?",
+    "answers": [
+      "The Noisettes Sessions",
+      "Four Faces of the Noisettes",
+      "Three Moods of the Noisettes",
+      "Introducing the Noisettes"
+    ],
+    "correctAnswer": "Three Moods of the Noisettes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "EPs",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25133",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which independent label originally released the debut EP by Noisettes?",
+    "answers": [
+      "Rough Trade",
+      "Side Salad Records",
+      "Domino",
+      "Fierce Panda"
+    ],
+    "correctAnswer": "Side Salad Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Record labels",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.nts.live/artists/62603-noisettes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25134",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "In which year was the debut EP Three Moods of the Noisettes released?",
+    "answers": [
+      "2005",
+      "2001",
+      "2008",
+      "2012"
+    ],
+    "correctAnswer": "2005",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "EPs",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25135",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "How many tracks appeared on the original Three Moods of the Noisettes EP?",
+    "answers": [
+      "6",
+      "3",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "EPs",
+      "Source: https://music.amazon.com/albums/B07N3V2MPN",
+      "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25136",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which track immediately follows The Count of Monte Christo on Three Moods of the Noisettes?",
+    "answers": [
+      "Hierarchy",
+      "Burn",
+      "Signs",
+      "Bridge to Canada"
+    ],
+    "correctAnswer": "Signs",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "EPs",
+      "Source: https://music.amazon.com/albums/B07N3V2MPN"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25137",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song closes the four-track Three Moods of the Noisettes EP?",
+    "answers": [
+      "Signs",
+      "Burn",
+      "Don't Give Up",
+      "IWE"
+    ],
+    "correctAnswer": "Burn",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "EPs",
+      "Source: https://music.amazon.com/albums/B07N3V2MPN"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25138",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which of these bands invited Noisettes to tour with them after their debut EP attracted attention?",
+    "answers": [
+      "Muse",
+      "Oasis",
+      "Elbow",
+      "Keane"
+    ],
+    "correctAnswer": "Muse",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Touring",
+      "Source: https://transgressiverecords.com/artist/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25139",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the title of Noisettes' first studio album, released in 2007?",
+    "answers": [
+      "Three Moods of the Noisettes",
+      "Wild Young Hearts",
+      "Contact",
+      "What's the Time Mr Wolf?"
+    ],
+    "correctAnswer": "What's the Time Mr Wolf?",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Albums",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25140",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song opens the standard eleven-track edition of What's the Time Mr Wolf?",
+    "answers": [
+      "Bridge to Canada",
+      "Scratch Your Name",
+      "Don't Give Up",
+      "Mind the Gap"
+    ],
+    "correctAnswer": "Don't Give Up",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.qobuz.com/nz-en/album/whats-the-time-mr-wolf-noisettes/zkgzspgjh7ndc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25141",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which country completes the title of the fifth track on What's the Time Mr Wolf?, 'Bridge to ___'?",
+    "answers": [
+      "France",
+      "Canada",
+      "Japan",
+      "Spain"
+    ],
+    "correctAnswer": "Canada",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.qobuz.com/nz-en/album/whats-the-time-mr-wolf-noisettes/zkgzspgjh7ndc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25142",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes song on their debut album shares its title with a familiar London Underground warning?",
+    "answers": [
+      "Mind the Gap",
+      "Nothing to Dread",
+      "Hierarchy",
+      "IWE"
+    ],
+    "correctAnswer": "Mind the Gap",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.qobuz.com/nz-en/album/whats-the-time-mr-wolf-noisettes/zkgzspgjh7ndc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25143",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song closes the eleven-track edition of What's the Time Mr Wolf?",
+    "answers": [
+      "Nothing to Dread",
+      "Cannot Even (Break Free)",
+      "Hierarchy",
+      "Never Fall in Love Again"
+    ],
+    "correctAnswer": "Never Fall in Love Again",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.qobuz.com/nz-en/album/whats-the-time-mr-wolf-noisettes/zkgzspgjh7ndc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25144",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which of these was a track on What's the Time Mr Wolf? rather than Wild Young Hearts?",
+    "answers": [
+      "Cheap Kicks",
+      "Atticus",
+      "Hierarchy",
+      "So Complicated"
+    ],
+    "correctAnswer": "Hierarchy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.qobuz.com/nz-en/album/whats-the-time-mr-wolf-noisettes/zkgzspgjh7ndc",
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25145",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who is credited as a producer alongside Dan Smith on the album recording of The Count of Monte Christo?",
+    "answers": [
+      "Mark Ronson",
+      "Charlie Francis",
+      "Stephen Street",
+      "Paul Epworth"
+    ],
+    "correctAnswer": "Charlie Francis",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/nz-en/album/whats-the-time-mr-wolf-noisettes/zkgzspgjh7ndc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25146",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who produced the album recording of IWE for Noisettes?",
+    "answers": [
+      "Clif Norrell",
+      "Jim Abbiss",
+      "Flood",
+      "Brian Eno"
+    ],
+    "correctAnswer": "Clif Norrell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/nz-en/album/whats-the-time-mr-wolf-noisettes/zkgzspgjh7ndc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25147",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who mixed the album recording of Bridge to Canada?",
+    "answers": [
+      "Alan Moulder",
+      "Jeremy Wheatley",
+      "Mike Cave",
+      "Rich Costey"
+    ],
+    "correctAnswer": "Rich Costey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/nz-en/album/whats-the-time-mr-wolf-noisettes/zkgzspgjh7ndc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25148",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the UK Singles Chart peak of Don't Give Up by Noisettes?",
+    "answers": [
+      "38",
+      "21",
+      "73",
+      "12"
+    ],
+    "correctAnswer": "73",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25149",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the UK Singles Chart peak of Sister Rosetta (Capture the Spirit) in 2007?",
+    "answers": [
+      "23",
+      "63",
+      "39",
+      "81"
+    ],
+    "correctAnswer": "63",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25150",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "At what position did What's the Time Mr Wolf? peak on the UK Albums Chart?",
+    "answers": [
+      "75",
+      "15",
+      "42",
+      "8"
+    ],
+    "correctAnswer": "75",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25151",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes studio album followed their 2007 debut?",
+    "answers": [
+      "A Certain Trigger",
+      "Contact",
+      "Three Moods of the Noisettes",
+      "Wild Young Hearts"
+    ],
+    "correctAnswer": "Wild Young Hearts",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Albums",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25152",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "In which month of 2009 was Wild Young Hearts released in the UK?",
+    "answers": [
+      "July",
+      "January",
+      "April",
+      "November"
+    ],
+    "correctAnswer": "April",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Albums",
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/",
+      "Source: https://transgressiverecords.com/artist/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25153",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which chart position did Don't Upset the Rhythm (Go Baby Go) reach in the UK?",
+    "answers": [
+      "1",
+      "2",
+      "5",
+      "12"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25154",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the UK Singles Chart peak of Never Forget You by Noisettes?",
+    "answers": [
+      "20",
+      "2",
+      "5",
+      "41"
+    ],
+    "correctAnswer": "20",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25155",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "How high did Wild Young Hearts reach on the UK Albums Chart?",
+    "answers": [
+      "31",
+      "1",
+      "15",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25156",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes track was used in an advert for the Mazda 2 in 2009?",
+    "answers": [
+      "Scratch Your Name",
+      "Never Forget You",
+      "Don't Upset the Rhythm (Go Baby Go)",
+      "Saturday Night"
+    ],
+    "correctAnswer": "Don't Upset the Rhythm (Go Baby Go)",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Advertising",
+      "Source: https://www.nts.live/artists/62603-noisettes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25157",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song begins Wild Young Hearts?",
+    "answers": [
+      "Atticus",
+      "Sometimes",
+      "24 Hours",
+      "Never Forget You"
+    ],
+    "correctAnswer": "Sometimes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262",
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25158",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which literary-sounding first name is the title of the seventh track on Wild Young Hearts?",
+    "answers": [
+      "Atticus",
+      "Orlando",
+      "Hamlet",
+      "Dorian"
+    ],
+    "correctAnswer": "Atticus",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262",
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25159",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Complete the title of the final standard album track on Wild Young Hearts: 'Cheap ___'.",
+    "answers": [
+      "Hearts",
+      "Thrills",
+      "Tricks",
+      "Kicks"
+    ],
+    "correctAnswer": "Kicks",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25160",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Complete the title of the sixth track on Wild Young Hearts: 'Beat of My ___'.",
+    "answers": [
+      "Life",
+      "Drum",
+      "Heart",
+      "Soul"
+    ],
+    "correctAnswer": "Heart",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25161",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song appears between Never Forget You and Saturday Night on Wild Young Hearts?",
+    "answers": [
+      "Sometimes",
+      "So Complicated",
+      "Atticus",
+      "Cheap Kicks"
+    ],
+    "correctAnswer": "So Complicated",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25162",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who produced Wild Young Hearts?",
+    "answers": [
+      "Jim Abbiss",
+      "Trevor Horn",
+      "Brian Higgins",
+      "Steve Lillywhite"
+    ],
+    "correctAnswer": "Jim Abbiss",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Production",
+      "Source: https://www.allmusic.com/album/mw0000826286",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25163",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which of these writers shares a songwriting credit on Don't Upset the Rhythm (Go Baby Go)?",
+    "answers": [
+      "Ed Sheeran",
+      "Calvin Harris",
+      "Gary Barlow",
+      "George Astasio"
+    ],
+    "correctAnswer": "George Astasio",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Songwriting",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25164",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who arranged strings on Don't Upset the Rhythm (Go Baby Go)?",
+    "answers": [
+      "Jocelyn Pook",
+      "Anne Dudley",
+      "Lucy Shaw",
+      "Isobel Griffiths"
+    ],
+    "correctAnswer": "Lucy Shaw",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25165",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which member of Noisettes is credited with harmonium on Atticus?",
+    "answers": [
+      "Jamie Morrison",
+      "Dan Smith",
+      "Shingai Shoniwa",
+      "Toby Couling"
+    ],
+    "correctAnswer": "Dan Smith",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Instruments",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25166",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song by Noisettes appeared on the official 2010 BRIT Awards compilation?",
+    "answers": [
+      "Don't Upset the Rhythm (Go Baby Go)",
+      "That Girl",
+      "Winner",
+      "Wild Young Hearts"
+    ],
+    "correctAnswer": "Don't Upset the Rhythm (Go Baby Go)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Compilations",
+      "Source: https://www.brits.co.uk/news/2010/the-brits-hit-30/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25167",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "In which year did original drummer Jamie Morrison leave Noisettes?",
+    "answers": [
+      "2013",
+      "2007",
+      "2009",
+      "2010"
+    ],
+    "correctAnswer": "2010",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Band history",
+      "Source: https://transgressiverecords.com/artist/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25168",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which punk band originally recorded Ever Fallen in Love (With Someone You Shouldn't've), later covered by Noisettes?",
+    "answers": [
+      "The Damned",
+      "The Clash",
+      "Buzzcocks",
+      "The Undertones"
+    ],
+    "correctAnswer": "Buzzcocks",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Cover versions",
+      "Source: https://transgressiverecords.com/artist/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25169",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Twilight film soundtrack features a 2011 re-recording of Sister Rosetta by Noisettes?",
+    "answers": [
+      "Twilight",
+      "The Twilight Saga: Breaking Dawn – Part 1",
+      "The Twilight Saga: New Moon",
+      "The Twilight Saga: Eclipse"
+    ],
+    "correctAnswer": "The Twilight Saga: Breaking Dawn – Part 1",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Film soundtracks",
+      "Source: https://www.qobuz.com/gb-en/album/bande-originale-de-film-the-twilight-saga-breaking-dawn-bill-condon-2011-carter-burwell/0075679968371",
+      "Source: https://www.radiotimes.com/movies/twilight-soundtrack-full-song-list/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25170",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the title of the third Noisettes studio album, released in 2012?",
+    "answers": [
+      "Contact",
+      "Wild Young Hearts",
+      "Transmission",
+      "What's the Time Mr Wolf?"
+    ],
+    "correctAnswer": "Contact",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Albums",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25171",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which drummer worked with Shingai Shoniwa and Dan Smith on Contact after Jamie Morrison's departure?",
+    "answers": [
+      "Dominic Howard",
+      "Matt Helders",
+      "Will Champion",
+      "Toby Couling"
+    ],
+    "correctAnswer": "Toby Couling",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Band members",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25172",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes single from Contact was released before That Girl?",
+    "answers": [
+      "Free",
+      "Star",
+      "Winner",
+      "Love Power"
+    ],
+    "correctAnswer": "Winner",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Singles",
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.nme.com/news/music/noisettes-1272783"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25173",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the UK Albums Chart peak of Contact?",
+    "answers": [
+      "7",
+      "30",
+      "75",
+      "12"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25174",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "How high did Contact reach on the Official Independent Albums Chart?",
+    "answers": [
+      "5",
+      "30",
+      "12",
+      "20"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25175",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which single from Contact reached number seven on the Official Independent Singles Chart?",
+    "answers": [
+      "Free",
+      "Winner",
+      "Star",
+      "That Girl"
+    ],
+    "correctAnswer": "That Girl",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25176",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What is the first track on Contact?",
+    "answers": [
+      "Winner",
+      "Final Call",
+      "Transmission Will Start",
+      "I Want You Back"
+    ],
+    "correctAnswer": "Transmission Will Start",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
+      "Source: https://www.allmusic.com/album/mw0002405454"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25177",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "How many players were in the orchestra featured at the opening of Contact, according to Shingai Shoniwa?",
+    "answers": [
+      "12",
+      "30",
+      "50",
+      "80"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Production",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
+      "Source: https://www.allmusic.com/album/mw0002405454"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25178",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which guest vocalist appears on Final Call by Noisettes?",
+    "answers": [
+      "Deborah Evans-Strickland",
+      "Alison Moyet",
+      "Siouxsie Sioux",
+      "Clare Grogan"
+    ],
+    "correctAnswer": "Deborah Evans-Strickland",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25179",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "The guest singer on Final Call had previously sung on Money by which group?",
+    "answers": [
+      "The Selecter",
+      "The Slits",
+      "The Raincoats",
+      "The Flying Lizards"
+    ],
+    "correctAnswer": "The Flying Lizards",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25180",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "At which London recording studio did Noisettes record strings for Contact and Star?",
+    "answers": [
+      "Trident Studios",
+      "AIR Studios",
+      "Abbey Road Studios",
+      "RAK Studios"
+    ],
+    "correctAnswer": "Abbey Road Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Recording studios",
+      "Source: https://www.nme.com/news/music/noisettes-1272783"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25181",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Complete this song title from Contact: 'Travelling ___'.",
+    "answers": [
+      "Home",
+      "Light",
+      "Far",
+      "Alone"
+    ],
+    "correctAnswer": "Light",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25182",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which vehicle appears in the title of the eighth song on Contact?",
+    "answers": [
+      "Car",
+      "Train",
+      "Bus",
+      "Boat"
+    ],
+    "correctAnswer": "Car",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25183",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which track on Contact follows Never Enough?",
+    "answers": [
+      "That Girl",
+      "Star",
+      "Free",
+      "Love Power"
+    ],
+    "correctAnswer": "Love Power",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25184",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What is the title of the bonus track listed after Contact on the 2012 album?",
+    "answers": [
+      "Never Enough",
+      "Nothing to Dread",
+      "Nothing Is Lost",
+      "Never Fall in Love Again"
+    ],
+    "correctAnswer": "Nothing Is Lost",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25185",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song by Noisettes was listed as a 2013 release in MusicBrainz under the title of a Cole Porter standard?",
+    "answers": [
+      "Night and Day",
+      "I've Got You Under My Skin",
+      "Anything Goes",
+      "I Get a Kick Out of You"
+    ],
+    "correctAnswer": "I've Got You Under My Skin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Cover versions",
+      "Source: https://musicbrainz.org/artist/5221de81-b3cb-48d6-8e60-7c04b5daf02a"
+    ],
+    "dailyEligible": true
+  }
+];
+module.exports = questions;
