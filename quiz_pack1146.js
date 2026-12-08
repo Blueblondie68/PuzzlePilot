@@ -1077,5 +1077,880 @@ module.exports = [
             "Source: https://www.holby.tv/s5-e13/",
             "Source: https://thetvdb.com/series/casualty/allseasons/official"
         ]
+    },
+    {
+        "id": "tv_67366",
+        "question": "Which team are visiting Holby on the day of the football riot in ‘Penalty’?",
+        "answers": [
+            "Arsenal",
+            "Chelsea",
+            "Selwood",
+            "Tottenham"
+        ],
+        "correctAnswer": "Selwood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest cases",
+            "Episode: Penalty",
+            "Source: https://www.holby.tv/s5-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67367",
+        "question": "Which consultant insists Ian needs an X-ray before being discharged in ‘Penalty’?",
+        "answers": [
+            "Andrew Bower",
+            "David Rowe",
+            "Julian Chapman",
+            "Ewart Plimmer"
+        ],
+        "correctAnswer": "Julian Chapman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Staff storylines",
+            "Episode: Penalty",
+            "Source: https://www.holby.tv/s5-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67368",
+        "question": "How do Luke and Joshua bring their friend Alex to Holby after he collapses in ‘Results’?",
+        "answers": [
+            "In a builder's van",
+            "On a borrowed bicycle",
+            "In a shopping trolley",
+            "In a wheelbarrow"
+        ],
+        "correctAnswer": "In a wheelbarrow",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest cases",
+            "Episode: Results",
+            "Source: https://www.holby.tv/s5-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67369",
+        "question": "Who is Alex's girlfriend, whom Charlie comforts after Alex dies in ‘Results’?",
+        "answers": [
+            "Helen",
+            "Eileen",
+            "Denise",
+            "Melissa"
+        ],
+        "correctAnswer": "Denise",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest characters",
+            "Episode: Results",
+            "Source: https://www.holby.tv/s5-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67370",
+        "question": "Who wrote the 1990 Casualty episode ‘Results’?",
+        "answers": [
+            "Ben Aaronovitch",
+            "Ian Briggs",
+            "Tony Etchells",
+            "Jim Hill"
+        ],
+        "correctAnswer": "Ben Aaronovitch",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: Results",
+            "Source: https://www.holby.tv/s5-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67371",
+        "question": "What is the name of Megan's young neighbour, who is brought in with a head injury in ‘Close to Home’?",
+        "answers": [
+            "Scott Jameson",
+            "Kevin Hearn",
+            "Miles Philpott",
+            "Simon Walker"
+        ],
+        "correctAnswer": "Kevin Hearn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest cases",
+            "Episode: Close to Home",
+            "Source: https://www.holby.tv/s5-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67372",
+        "question": "Who wrote ‘Close to Home’, the episode in which Megan grows concerned about a child living next door?",
+        "answers": [
+            "Barbara Machin",
+            "Rona Munro",
+            "Jim Hill",
+            "Stephen Wyatt"
+        ],
+        "correctAnswer": "Jim Hill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: Close to Home",
+            "Source: https://www.holby.tv/s5-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67373",
+        "question": "What does Beth discover when Eric Hogarth comes to A&E saying he has a swollen ankle in ‘Street Life’?",
+        "answers": [
+            "Pulmonary oedema",
+            "Cellulitis",
+            "A broken ankle",
+            "A kidney stone"
+        ],
+        "correctAnswer": "Pulmonary oedema",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Patient cases",
+            "Episode: Street Life",
+            "Source: https://www.holby.tv/s5-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67374",
+        "question": "Who headbutts David after finding him with Lorraine in ‘Street Life’?",
+        "answers": [
+            "Gary Salter",
+            "Wayne Simpson",
+            "Frank Gidman",
+            "Eric Hogarth"
+        ],
+        "correctAnswer": "Gary Salter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest characters",
+            "Episode: Street Life",
+            "Source: https://www.holby.tv/s5-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67375",
+        "question": "Who wrote ‘Street Life’, first broadcast in September 1990?",
+        "answers": [
+            "Ben Aaronovitch",
+            "Ian Briggs",
+            "Jim Hill",
+            "Sam Snape"
+        ],
+        "correctAnswer": "Ian Briggs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: Street Life",
+            "Source: https://www.holby.tv/s5-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67376",
+        "question": "How does Wayne get access to more tablets after turning up at Holby in ‘Hiding Place’?",
+        "answers": [
+            "He poses as a doctor",
+            "He borrows a nurse's key",
+            "He gives a false prescription to reception",
+            "He breaks into the pharmacy"
+        ],
+        "correctAnswer": "He poses as a doctor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest cases",
+            "Episode: Hiding Place",
+            "Source: https://www.holby.tv/s5-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67377",
+        "question": "What injury does Danny suffer in the car crash in ‘Hiding Place’?",
+        "answers": [
+            "A fractured skull",
+            "A broken wrist",
+            "A dislocated shoulder",
+            "A fractured leg"
+        ],
+        "correctAnswer": "A fractured leg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Patient cases",
+            "Episode: Hiding Place",
+            "Source: https://www.holby.tv/s5-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67378",
+        "question": "Who wrote the Casualty episode ‘Hiding Place’, broadcast in October 1990?",
+        "answers": [
+            "Tony Etchells",
+            "Stephen Wyatt",
+            "Sam Snape",
+            "Jim Hill"
+        ],
+        "correctAnswer": "Tony Etchells",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: Hiding Place",
+            "Source: https://www.holby.tv/s5-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67379",
+        "question": "What treatment does Katie need that her father Duncan initially opposes in ‘Salvation’?",
+        "answers": [
+            "A liver transplant",
+            "Chemotherapy",
+            "Dialysis",
+            "Radiotherapy"
+        ],
+        "correctAnswer": "Dialysis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Patient cases",
+            "Episode: Salvation",
+            "Source: https://www.holby.tv/s5-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67380",
+        "question": "Which passenger suffers crushed legs when Stuart's car overturns in ‘Salvation’?",
+        "answers": [
+            "Agnes",
+            "Celia",
+            "Carrie",
+            "Judy"
+        ],
+        "correctAnswer": "Celia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest characters",
+            "Episode: Salvation",
+            "Source: https://www.holby.tv/s5-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67381",
+        "question": "Who wrote the Casualty episode ‘Salvation’, about a father who initially opposes his daughter's treatment?",
+        "answers": [
+            "Christopher Penfold",
+            "Rona Munro",
+            "Stephen Wyatt",
+            "Robin Mukherjee"
+        ],
+        "correctAnswer": "Robin Mukherjee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: Salvation",
+            "Source: https://www.holby.tv/s5-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67382",
+        "question": "Whose birthday does Jimmy organise a collection for in ‘Say It with Flowers’?",
+        "answers": [
+            "Megan Roach's",
+            "Beth Ramanee's",
+            "Duffy's",
+            "Helen Green's"
+        ],
+        "correctAnswer": "Helen Green's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Staff storylines",
+            "Episode: Say It with Flowers",
+            "Source: https://www.holby.tv/s5-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67383",
+        "question": "What surprises Megan about Agnes’s packed suitcase in ‘Say It with Flowers’?",
+        "answers": [
+            "It contains a collection of watches",
+            "It contains hospital records",
+            "It belongs to a missing patient",
+            "It contains several thousand pounds"
+        ],
+        "correctAnswer": "It contains several thousand pounds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Patient cases",
+            "Episode: Say It with Flowers",
+            "Source: https://www.holby.tv/s5-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67384",
+        "question": "Who wrote ‘Say It with Flowers’, the Casualty episode broadcast on 19 October 1990?",
+        "answers": [
+            "Rona Munro",
+            "Ginnie Hole",
+            "Barbara Machin",
+            "Jim Hill"
+        ],
+        "correctAnswer": "Rona Munro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: Say It with Flowers",
+            "Source: https://www.holby.tv/s5-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67385",
+        "question": "Where is Tony going for a job interview when he asks Megan to come with him in ‘Love’s a Pain’?",
+        "answers": [
+            "Liverpool",
+            "Leeds",
+            "Birmingham",
+            "Manchester"
+        ],
+        "correctAnswer": "Manchester",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Relationships",
+            "Episode: Love’s a Pain",
+            "Source: https://www.holby.tv/s5-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67386",
+        "question": "What is Tom trying to retrieve from the roof when he falls on his grandson Simon in ‘Love’s a Pain’?",
+        "answers": [
+            "A Frisbee",
+            "A kite",
+            "A football",
+            "A toy aeroplane"
+        ],
+        "correctAnswer": "A Frisbee",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Accidents",
+            "Episode: Love’s a Pain",
+            "Source: https://www.holby.tv/s5-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67387",
+        "question": "Who wrote ‘Love’s a Pain’, first broadcast in October 1990?",
+        "answers": [
+            "Jim Hill",
+            "Christopher Penfold",
+            "Rona Munro",
+            "Sam Snape"
+        ],
+        "correctAnswer": "Sam Snape",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: Love’s a Pain",
+            "Source: https://www.holby.tv/s5-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67388",
+        "question": "What injury requires surgery after prisoner Paul Grant is attacked in ‘A Will to Die’?",
+        "answers": [
+            "A ruptured spleen",
+            "A ruptured appendix",
+            "A fractured pelvis",
+            "A collapsed lung"
+        ],
+        "correctAnswer": "A ruptured spleen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest cases",
+            "Episode: A Will to Die",
+            "Source: https://www.holby.tv/s5-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67389",
+        "question": "How does Jenny Fairfax know Peter Gosford's wife Claudia in ‘A Will to Die’?",
+        "answers": [
+            "They are sisters",
+            "They are neighbours who have never spoken",
+            "They are best friends",
+            "They work for rival firms"
+        ],
+        "correctAnswer": "They are best friends",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest characters",
+            "Episode: A Will to Die",
+            "Source: https://www.holby.tv/s5-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67390",
+        "question": "Who wrote ‘A Will to Die’, the episode featuring a canal boat explosion?",
+        "answers": [
+            "Sam Snape",
+            "Barbara Machin",
+            "Christopher Penfold",
+            "Tony Etchells"
+        ],
+        "correctAnswer": "Christopher Penfold",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: A Will to Die",
+            "Source: https://www.holby.tv/s5-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67391",
+        "question": "What is the name of the baby whose repeated fractures concern the team in ‘Big Boys Don’t Cry’?",
+        "answers": [
+            "Celia",
+            "Vassiliki",
+            "Agnes",
+            "Mandy"
+        ],
+        "correctAnswer": "Vassiliki",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Guest characters",
+            "Episode: Big Boys Don’t Cry",
+            "Source: https://www.holby.tv/s5-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67392",
+        "question": "Who wrote ‘Big Boys Don’t Cry’, broadcast in November 1990?",
+        "answers": [
+            "Ginnie Hole",
+            "Barbara Machin",
+            "Stephen Wyatt",
+            "Rona Munro"
+        ],
+        "correctAnswer": "Ginnie Hole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: Big Boys Don’t Cry",
+            "Source: https://www.holby.tv/s5-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67393",
+        "question": "Who drags warehouse foreman Ron and worker Sam to safety after they collapse in ‘Remembrance’?",
+        "answers": [
+            "Frank Gidman",
+            "Jimmy Powell",
+            "Howard Collier",
+            "Jeevan"
+        ],
+        "correctAnswer": "Jeevan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Rescues",
+            "Episode: Remembrance",
+            "Source: https://www.holby.tv/s5-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67394",
+        "question": "What brings Rose Collier to hospital on the way to visit a care home in ‘Remembrance’?",
+        "answers": [
+            "She breaks her hip",
+            "She has an epileptic seizure",
+            "She vomits blood",
+            "She falls down a flight of stairs"
+        ],
+        "correctAnswer": "She vomits blood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Patient cases",
+            "Episode: Remembrance",
+            "Source: https://www.holby.tv/s5-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67395",
+        "question": "What does Malcolm fall from while out with Julian in ‘All’s Fair’?",
+        "answers": [
+            "A rock face",
+            "A watchtower",
+            "A horse",
+            "A rope bridge"
+        ],
+        "correctAnswer": "A rope bridge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Accidents",
+            "Episode: All’s Fair",
+            "Source: https://www.holby.tv/s5-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67396",
+        "question": "Who is Jane Jameson's older sister in ‘All’s Fair’?",
+        "answers": [
+            "Caroline",
+            "Claire",
+            "Denise",
+            "Jenny"
+        ],
+        "correctAnswer": "Claire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Family",
+            "Episode: All’s Fair",
+            "Source: https://www.holby.tv/s5-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67397",
+        "question": "Who wrote ‘All’s Fair’, the penultimate episode of Casualty's fifth series?",
+        "answers": [
+            "Rona Munro",
+            "Sam Snape",
+            "Stephen Wyatt",
+            "Barbara Machin"
+        ],
+        "correctAnswer": "Stephen Wyatt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: All’s Fair",
+            "Source: https://www.holby.tv/s5-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67398",
+        "question": "Whose uniform does Charlie put on to enter the room where Megan is being held in ‘A Reasonable Man’?",
+        "answers": [
+            "Julian Chapman's",
+            "Josh Griffiths's",
+            "Martin Ashford's",
+            "Jimmy Powell's"
+        ],
+        "correctAnswer": "Jimmy Powell's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Staff storylines",
+            "Episode: A Reasonable Man",
+            "Source: https://www.holby.tv/s5-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67399",
+        "question": "Whom is Megan writing to before she tears up the letter in ‘A Reasonable Man’?",
+        "answers": [
+            "Tony Walker",
+            "Beth Ramanee",
+            "Duffy",
+            "Charlie Fairhead"
+        ],
+        "correctAnswer": "Tony Walker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Relationships",
+            "Episode: A Reasonable Man",
+            "Source: https://www.holby.tv/s5-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
+    },
+    {
+        "id": "tv_67400",
+        "question": "Who wrote ‘A Reasonable Man’, the 1990 finale in which Megan is held hostage?",
+        "answers": [
+            "Barbara Machin",
+            "Ginnie Hole",
+            "Christopher Penfold",
+            "Stephen Wyatt"
+        ],
+        "correctAnswer": "Barbara Machin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1990",
+            "Casualty (1990)",
+            "Production",
+            "Episode: A Reasonable Man",
+            "Source: https://www.holby.tv/s5-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_5",
+            "Source: https://www.holby.tv/series-5/"
+        ]
     }
 ];

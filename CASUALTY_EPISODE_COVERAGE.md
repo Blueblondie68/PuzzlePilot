@@ -73,6 +73,24 @@
 | 24 Nov | [Banking for Beginners](https://www.holby.tv/caroline-quentin/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64019, 64020 | 67361, 67362 | patient cases, production | Confirm the full patient cast and Mrs Willis’s outcome |
 | 1 Dec | [Hanging On](https://www.holby.tv/s4-e12/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64021, 64022, 64023, 64024 | 67363, 67364, 67365 | patient cases, family, production | Identify the city-centre filming locations and verify the teachers’ credits |
 
+## 1990 · Pack 1146
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Added coverage | Further research |
+| --- | --- | --- | --- | --- | --- |
+| 7 Sep | [Penalty](https://www.holby.tv/s5-e1/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64041, 64042, 64043 | 67366, 67367 | guest cases, staff storylines | Confirm football ground filming and riot casualty credits |
+| 14 Sep | [Results](https://www.holby.tv/s5-e2/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64044, 64045 | 67368, 67369, 67370 | guest cases, guest characters, production | Confirm the disused site and full guest credits |
+| 21 Sep | [Close to Home](https://www.holby.tv/s5-e3/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64046, 64047 | 67371, 67372 | guest cases, production | Verify Kevin’s later outcome and guest cast |
+| 28 Sep | [Street Life](https://www.holby.tv/s5-e4/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64048, 64049 | 67373, 67374, 67375 | patient cases, guest characters, production | Confirm Eric’s long-term outcome and original guest credits |
+| 5 Oct | [Hiding Place](https://www.holby.tv/s5-e5/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64050, 64051 | 67376, 67377, 67378 | guest cases, patient cases, production | Check the car crash location and Wayne’s final outcome |
+| 12 Oct | [Salvation](https://www.holby.tv/s5-e6/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64052, 64053 | 67379, 67380, 67381 | patient cases, guest characters, production | Confirm Katie’s later outcome and the car race filming |
+| 19 Oct | [Say It with Flowers](https://www.holby.tv/s5-e7/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64054, 64055 | 67382, 67383, 67384 | staff storylines, patient cases, production | Resolve Joe’s surname across sources and verify the minor guests |
+| 26 Oct | [Love’s a Pain](https://www.holby.tv/s5-e8/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64056, 64057 | 67385, 67386, 67387 | relationships, accidents, production | Verify Simon’s outcome and identify the rooftop filming |
+| 2 Nov | [A Will to Die](https://www.holby.tv/s5-e9/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64058, 64059 | 67388, 67389, 67390 | guest cases, guest characters, production | Locate the canal scenes and confirm Jenny’s and Paul’s later outcomes |
+| 9 Nov | [Big Boys Don’t Cry](https://www.holby.tv/s5-e10/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64060, 64061, 64062 | 67391, 67392 | guest characters, production | Check the farmhouse location and the Philpott case’s original guest credits |
+| 16 Nov | [Remembrance](https://www.holby.tv/s5-e11/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64063, 64064 | 67393, 67394 | rescues, patient cases | Verify the writer and title spelling from the broadcast and locate the warehouse |
+| 30 Nov | [All’s Fair](https://www.holby.tv/s5-e12/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64065, 64066 | 67395, 67396, 67397 | accidents, family, production | Identify the woodland location and clarify Scott’s outcome |
+| 7 Dec | [A Reasonable Man](https://www.holby.tv/s5-e13/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_5) [Source 3](https://www.holby.tv/series-5/) | 64067, 64068, 64069, 64070, 64071 | 67398, 67399, 67400 | staff storylines, relationships, production | Verify Hills’s first name and confirm the timing of the cliffhanger resolution |
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.
