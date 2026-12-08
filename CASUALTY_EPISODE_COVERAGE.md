@@ -1151,3 +1151,46 @@ Further independent corroboration and additional programme, cast and craft award
 Awards and related material: IDs 67017. [Source](https://www.bafta.org/awards/television/?award-year=2024)
 
 Further independent corroboration and additional programme, cast and craft awards remain on the second-pass list.
+
+## 2025 · Pack 1216
+
+| UK broadcast | Episode | Questions and IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 4 Jan | [On Trial](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67018, 67019 | major incidents, family | Verify the nightclub patients and Elsie’s family details |
+| 11 Jan | [Bite the Bullet](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67020, 67021 | career, cast | Verify the shooting victims and training credits |
+| 18 Jan | [Defamation](https://en.wikipedia.org/wiki/Casualty_series_39) | 1 · 67022 | patient cases | Verify crash filming and hearing prognosis |
+| 25 Jan | [Precipice](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67023, 67024 | rescues, accidents | Verify cliff location and HEMS production details |
+| 1 Feb | [Freefall](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67025, 67026 | guest cases, patient cases | Verify Stefan’s outcomes and Nicole’s follow-up |
+| 8 Feb | [Out of Time](https://en.wikipedia.org/wiki/Casualty_series_39) | 3 · 67027, 67028, 67029 | career, patient cases, family | Verify detectives and treatment outcomes |
+| 15 Feb | [Jodie](https://en.wikipedia.org/wiki/Casualty_series_39) | 3 · 67030, 67031, 67032 | setting, personal history, family | Verify the midwifery cases and full flashback cast |
+| 22 Feb | [Brace, Brace, Brace](https://en.wikipedia.org/wiki/Casualty_series_39) | 3 · 67033, 67034, 67035 | major incidents, career, death | Verify plane crash filming and casualty credits |
+| 1 Mar | [Unearthed](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67036, 67037 | storyline, career | Verify supporting patient outcomes, guest credits and production details |
+| 8 Mar | [Just Like You](https://en.wikipedia.org/wiki/Casualty_series_39) | 3 · 67038, 67039, 67040 | guest characters, relationships, guest cases | Verify supporting patient outcomes, guest credits and production details |
+| 15 Mar | [Everything Changes](https://en.wikipedia.org/wiki/Casualty_series_39) [Source 2](https://tv.apple.com/gb/episode/internal-affairs-everything-changes/umc.cmc.1i5t8t9g4fonkygfrluj22cib?showId=umc.cmc.2n0gy3vbqsmvv1ic3zrnct1q1) | 4 · 67041, 67042, 67043, 67044 | arrival, family, cast, special episodes | Verify supporting patient outcomes, guest credits and production details |
+| 22 Mar | [Civil War](https://en.wikipedia.org/wiki/Casualty_series_39) | 4 · 67045, 67046, 67047, 67048 | guest cases, storyline, departure, patient cases | Verify supporting patient outcomes, guest credits and production details |
+| 29 Mar | [Stalemate](https://en.wikipedia.org/wiki/Casualty_series_39) | 1 · 67049 | patient cases | Verify supporting patient outcomes, guest credits and production details |
+| 5 Apr | [Enemy Lines](https://en.wikipedia.org/wiki/Casualty_series_39) | 1 · 67050 | patient cases | Verify supporting patient outcomes, guest credits and production details |
+| 12 Apr | [Collateral Damage](https://en.wikipedia.org/wiki/Casualty_series_39) | 1 · 67051 | storyline | Verify supporting patient outcomes, guest credits and production details |
+| 19 Apr | [Fight Bite](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67052, 67053 | major incidents, patient outcomes | Verify supporting patient outcomes, guest credits and production details |
+| 26 Apr | [Plan B](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67054, 67055 | patient cases | Verify supporting patient outcomes, guest credits and production details |
+| 3 May | [Paper Planes](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67056, 67057 | guest cases, career | Verify supporting patient outcomes, guest credits and production details |
+| 10 May | [Save Yourself](https://en.wikipedia.org/wiki/Casualty_series_39) | 1 · 67058 | patient cases | Verify supporting patient outcomes, guest credits and production details |
+| 24 May | [For the Record](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67059, 67060 | storyline, guest cases | Verify supporting patient outcomes, guest credits and production details |
+| 31 May | [Dutch Courage](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67061, 67062 | accidents, storyline | Verify supporting patient outcomes, guest credits and production details |
+| 7 Jun | [Non-Disclosure](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67063, 67064 | major incidents, family | Verify supporting patient outcomes, guest credits and production details |
+| 14 Jun | [Supply and Demand, Episode 1](https://en.wikipedia.org/wiki/Casualty_series_39) [Source 2](https://bbcinsight.pages.dev/programmes/m002ds6j) | 3 · 67065, 67066, 67067 | setting, paramedics, cast | Verify supporting patient outcomes, guest credits and production details |
+| 21 Jun | [Supply and Demand, Episode 2](https://en.wikipedia.org/wiki/Casualty_series_39) | 2 · 67068, 67069 | return, guest cases | Verify supporting patient outcomes, guest credits and production details |
+| 28 Jun | [Supply and Demand, Episode 3](https://en.wikipedia.org/wiki/Casualty_series_39) | 1 · 67070 | guest characters | Verify supporting patient outcomes, guest credits and production details |
+| 12 Jul | [Supply and Demand, Episode 4](https://en.wikipedia.org/wiki/Casualty_series_39) | 1 · 67071 | patient cases | Verify supporting patient outcomes, guest credits and production details |
+| 2 Aug | [Supply and Demand, Episode 5](https://en.wikipedia.org/wiki/Casualty_series_40) | 2 · 67072, 67073 | patient cases, guest characters | Verify supporting patient outcomes, guest credits and production details |
+| 9 Aug | [Supply and Demand, Episode 6](https://en.wikipedia.org/wiki/Casualty_series_40) | 1 · 67074 | career | Verify supporting patient outcomes, guest credits and production details |
+| 16 Aug | [Supply and Demand, Episode 7](https://en.wikipedia.org/wiki/Casualty_series_40) | 1 · 67075 | storyline | Verify supporting patient outcomes, guest credits and production details |
+| 23 Aug | [Supply and Demand, Episode 8](https://en.wikipedia.org/wiki/Casualty_series_40) | 2 · 67076, 67077 | setting, storyline | Verify supporting patient outcomes, guest credits and production details |
+| 30 Aug | [Supply and Demand, Episode 9](https://en.wikipedia.org/wiki/Casualty_series_40) | 2 · 67078, 67079 | guest cases | Verify supporting patient outcomes, guest credits and production details |
+| 6 Sep | [Supply and Demand, Episode 10](https://en.wikipedia.org/wiki/Casualty_series_40) | 2 · 67080, 67081 | setting, guest cases | Verify supporting patient outcomes, guest credits and production details |
+| 13 Sep | [Supply and Demand, Episode 11](https://en.wikipedia.org/wiki/Casualty_series_40) | 2 · 67082, 67083 | major incidents, guest characters | Verify supporting patient outcomes, guest credits and production details |
+| 20 Sep | [Supply and Demand, Episode 12](https://en.wikipedia.org/wiki/Casualty_series_40) [Source 2](https://www.whattowatch.com/drama/medical-dramas/casualty) | 3 · 67084, 67085, 67086 | guest characters, guest cases, birth | Verify supporting patient outcomes, guest credits and production details |
+
+Awards and related material: IDs 67087. [Source](https://www.bafta.org/awards/television/?award-year=2025)
+
+Further independent corroboration and additional programme, cast and craft awards remain on the second-pass list.

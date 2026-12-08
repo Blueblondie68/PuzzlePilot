@@ -54,8 +54,9 @@ The latest transmission located on 7 December 2026 was [40th Anniversary, Part 2
 | 2022 | 1210 | 71 | `tv_66813`–`tv_66883` | Reviewed 41 regular broadcasts, the improvised Thin Green Line and the BAFTA nomination. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2022--pack-1210). |
 | 2023 | 1212 | 67 | `tv_66884`–`tv_66950` | Covered 38 broadcasts, the NHS’s 75th anniversary episode and the BAFTA win. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2023--pack-1212). |
 | 2024 | 1214 | 67 | `tv_66951`–`tv_67017` | Covered 37 broadcasts including Charlie’s departure, the Christmas special and the BAFTA win. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2024--pack-1214). |
+| 2025 | 1216 | 70 | `tv_67018`–`tv_67087` | Covered 34 broadcasts across Public Property, Internal Affairs and Supply and Demand, plus the BAFTA nomination. [Episode checklist](CASUALTY_EPISODE_COVERAGE.md#2025--pack-1216). |
 
-Resume with On Trial on 4 January 2025 in Pack 1216. The next candidate ID is `tv_67018`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
+Resume with Learning Curve, Episode 1, on 10 January 2026 in Pack 1218. The next candidate ID is `tv_67088`. Complete the remaining broadcasts first, then return to every annual pack in chronological order for a second episode-level audit. Preserve valid questions, IDs and pack allocations. Revisit the recorded 2012 Nurse Factor gap in final review.
 
 ## Second-pass coverage review
 
@@ -76,3 +77,4 @@ All staged years are queued, including years that previously received an expansi
 | 2022 | 1210 | Pending for documented patient, cast, production and awards gaps |
 | 2023 | 1212 | Pending for documented patient, cast, production and awards gaps |
 | 2024 | 1214 | Pending for documented patient, cast, production and awards gaps |
+| 2025 | 1216 | Pending for documented patient, cast, production and awards gaps |
