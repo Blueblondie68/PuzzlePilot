@@ -6405,5 +6405,875 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232164/holby-city-7x05-one-is-the-loneliest-number"
         ]
+    },
+    {
+        "id": "tv_69652",
+        "question": "In Holby City’s ‘A Sense of Guilt’, which new anaesthetist makes an ill-judged remark about Zubin on his arrival?",
+        "answers": [
+            "Sean Thompson",
+            "Peter Hodges",
+            "Paul Rose",
+            "Reza Abbassi"
+        ],
+        "correctAnswer": "Sean Thompson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Arrivals",
+            "Episode: A Sense of Guilt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232165/holby-city-7x06-a-sense-of-guilt"
+        ]
+    },
+    {
+        "id": "tv_69653",
+        "question": "In Holby City’s ‘A Sense of Guilt’, which member of the couple proposes marriage after Owen suggests having a baby?",
+        "answers": [
+            "Diane Lloyd",
+            "Carlos Fashola",
+            "Chrissie Williams",
+            "Owen Davis"
+        ],
+        "correctAnswer": "Diane Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: A Sense of Guilt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232165/holby-city-7x06-a-sense-of-guilt"
+        ]
+    },
+    {
+        "id": "tv_69654",
+        "question": "In Holby City’s ‘A Sense of Guilt’, whom does Lisa ask for a reference for a more senior position?",
+        "answers": [
+            "Will Curtis",
+            "Sean Thompson",
+            "Zubin Khan",
+            "Connie Beauchamp"
+        ],
+        "correctAnswer": "Will Curtis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: A Sense of Guilt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232165/holby-city-7x06-a-sense-of-guilt"
+        ]
+    },
+    {
+        "id": "tv_69655",
+        "question": "In Holby City’s ‘A Sense of Guilt’, how long has Marsha Lague been in a coma when she wakes up to discover she is pregnant?",
+        "answers": [
+            "Three months",
+            "Three weeks",
+            "One year",
+            "Seven months"
+        ],
+        "correctAnswer": "Seven months",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: A Sense of Guilt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232165/holby-city-7x06-a-sense-of-guilt"
+        ]
+    },
+    {
+        "id": "tv_69656",
+        "question": "In Holby City’s ‘A Sense of Guilt’, who plays garage worker Kevin Sharpe?",
+        "answers": [
+            "Mark Kingston",
+            "Leon Lopez",
+            "Barry Sloane",
+            "Robin Soans"
+        ],
+        "correctAnswer": "Barry Sloane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: A Sense of Guilt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232165/holby-city-7x06-a-sense-of-guilt"
+        ]
+    },
+    {
+        "id": "tv_69657",
+        "question": "In Holby City’s ‘A Sense of Guilt’, who shares the writing credit with Paul Coates?",
+        "answers": [
+            "Colin Bytheway",
+            "Mark Holloway",
+            "Grant Watson",
+            "Jeff Dodds"
+        ],
+        "correctAnswer": "Grant Watson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: A Sense of Guilt",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232165/holby-city-7x06-a-sense-of-guilt"
+        ]
+    },
+    {
+        "id": "tv_69658",
+        "question": "In Holby City’s ‘Moment of Truth’, what do staff discover when Rosie collapses after chasing the teenager who took her phone?",
+        "answers": [
+            "She has broken her wrist",
+            "She is pregnant",
+            "She has a heart murmur",
+            "She has developed pneumonia"
+        ],
+        "correctAnswer": "She is pregnant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Moment of Truth",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232166/holby-city-7x07-moment-of-truth"
+        ]
+    },
+    {
+        "id": "tv_69659",
+        "question": "In Holby City’s ‘Moment of Truth’, what condition does Carrie Markham have an operation for?",
+        "answers": [
+            "Rheumatoid arthritis",
+            "Ankylosing spondylitis",
+            "Gout",
+            "Osteoporosis"
+        ],
+        "correctAnswer": "Ankylosing spondylitis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Moment of Truth",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232166/holby-city-7x07-moment-of-truth"
+        ]
+    },
+    {
+        "id": "tv_69660",
+        "question": "In Holby City’s ‘Moment of Truth’, what item does Lisa suspect Donna of stealing from Carrie Markham?",
+        "answers": [
+            "A watch",
+            "A necklace",
+            "A ring",
+            "A mobile phone"
+        ],
+        "correctAnswer": "A ring",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Investigation",
+            "Episode: Moment of Truth",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232166/holby-city-7x07-moment-of-truth"
+        ]
+    },
+    {
+        "id": "tv_69661",
+        "question": "In Holby City’s ‘Moment of Truth’, what does Owen publicly accept at Lisa’s surprise party?",
+        "answers": [
+            "Diane’s marriage proposal",
+            "Chrissie’s invitation to move in",
+            "Ric’s offer of a new job",
+            "Mubbs’s invitation to be a godparent"
+        ],
+        "correctAnswer": "Diane’s marriage proposal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Moment of Truth",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232166/holby-city-7x07-moment-of-truth"
+        ]
+    },
+    {
+        "id": "tv_69662",
+        "question": "In Holby City’s ‘Moment of Truth’, which midwife learns that she is HIV-positive?",
+        "answers": [
+            "Hetti Okaru",
+            "Mickie Hendrie",
+            "Rosie Sattar",
+            "Carrie Markham"
+        ],
+        "correctAnswer": "Hetti Okaru",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Moment of Truth",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232166/holby-city-7x07-moment-of-truth"
+        ]
+    },
+    {
+        "id": "tv_69663",
+        "question": "In Holby City’s ‘Moment of Truth’, who plays Carrie’s daughter Alex Markham?",
+        "answers": [
+            "Laura Pyper",
+            "Samantha Beckinsale",
+            "Carla Lang",
+            "Holly Scourfield"
+        ],
+        "correctAnswer": "Holly Scourfield",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Moment of Truth",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232166/holby-city-7x07-moment-of-truth"
+        ]
+    },
+    {
+        "id": "tv_69664",
+        "question": "In Holby City’s ‘Playing with Fire’, which post does Lisa receive on a permanent basis?",
+        "answers": [
+            "Director of Nursing",
+            "Clinical Director",
+            "Clinical Matron",
+            "Ward Sister on Darwin"
+        ],
+        "correctAnswer": "Clinical Matron",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Playing with Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232167/holby-city-7x08-playing-with-fire"
+        ]
+    },
+    {
+        "id": "tv_69665",
+        "question": "In Holby City’s ‘Playing with Fire’, who does Rosie learn has been involved with Mubbs?",
+        "answers": [
+            "Lisa Fox",
+            "Diane Lloyd",
+            "Connie Beauchamp",
+            "Donna Jackson"
+        ],
+        "correctAnswer": "Connie Beauchamp",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Playing with Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232167/holby-city-7x08-playing-with-fire"
+        ]
+    },
+    {
+        "id": "tv_69666",
+        "question": "In Holby City’s ‘Playing with Fire’, what side effect of chemotherapy repeatedly disrupts Tricia’s day?",
+        "answers": [
+            "Double vision",
+            "Nausea",
+            "A persistent cough",
+            "Nosebleeds"
+        ],
+        "correctAnswer": "Nausea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Playing with Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232167/holby-city-7x08-playing-with-fire"
+        ]
+    },
+    {
+        "id": "tv_69667",
+        "question": "In Holby City’s ‘Playing with Fire’, what is the relationship between the maternity patient and the man presented as her boyfriend?",
+        "answers": [
+            "They are stepfather and stepdaughter",
+            "They are siblings",
+            "They are cousins",
+            "They are uncle and niece"
+        ],
+        "correctAnswer": "They are siblings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Playing with Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232167/holby-city-7x08-playing-with-fire"
+        ]
+    },
+    {
+        "id": "tv_69668",
+        "question": "In Holby City’s ‘Playing with Fire’, what is the name of Kris Thaker’s existing partner?",
+        "answers": [
+            "Ronnie Coates",
+            "Guy Winters",
+            "Brian Coates",
+            "Dean Podd"
+        ],
+        "correctAnswer": "Guy Winters",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Playing with Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232167/holby-city-7x08-playing-with-fire"
+        ]
+    },
+    {
+        "id": "tv_69669",
+        "question": "In Holby City’s ‘Playing with Fire’, who plays Kris Thaker?",
+        "answers": [
+            "Steve Sarossy",
+            "Alan Turkington",
+            "Roger Barclay",
+            "Richard Sumitro"
+        ],
+        "correctAnswer": "Richard Sumitro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Playing with Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232167/holby-city-7x08-playing-with-fire"
+        ]
+    },
+    {
+        "id": "tv_69670",
+        "question": "In Holby City’s ‘A Good Day to Bury Bad News’, what unrelated result does Jess discover after arranging a test for chlamydia?",
+        "answers": [
+            "She has hepatitis",
+            "She is anaemic",
+            "She is pregnant",
+            "She has diabetes"
+        ],
+        "correctAnswer": "She is pregnant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: A Good Day to Bury Bad News",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232168/holby-city-7x09-a-good-day-to-bury-bad-news"
+        ]
+    },
+    {
+        "id": "tv_69671",
+        "question": "In Holby City’s ‘A Good Day to Bury Bad News’, who tells Maggie Thornton that her cancer has spread?",
+        "answers": [
+            "Tricia Williams",
+            "Diane Lloyd",
+            "Chrissie Williams",
+            "Carlos Fashola"
+        ],
+        "correctAnswer": "Tricia Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: A Good Day to Bury Bad News",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232168/holby-city-7x09-a-good-day-to-bury-bad-news"
+        ]
+    },
+    {
+        "id": "tv_69672",
+        "question": "In Holby City’s ‘A Good Day to Bury Bad News’, what is Bill Gibbs delivering when he collapses after a recent heart operation?",
+        "answers": [
+            "Christmas lights",
+            "Christmas hampers",
+            "Christmas trees",
+            "Christmas cards"
+        ],
+        "correctAnswer": "Christmas trees",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: A Good Day to Bury Bad News",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232168/holby-city-7x09-a-good-day-to-bury-bad-news"
+        ]
+    },
+    {
+        "id": "tv_69673",
+        "question": "In Holby City’s ‘A Good Day to Bury Bad News’, which complication brings Cass Rodarmel to Maternity?",
+        "answers": [
+            "Pre-eclampsia",
+            "Gestational diabetes",
+            "An ectopic pregnancy",
+            "Placenta praevia"
+        ],
+        "correctAnswer": "Pre-eclampsia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: A Good Day to Bury Bad News",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232168/holby-city-7x09-a-good-day-to-bury-bad-news"
+        ]
+    },
+    {
+        "id": "tv_69674",
+        "question": "In Holby City’s ‘A Good Day to Bury Bad News’, who plays nightclub casualty Maxine Framley?",
+        "answers": [
+            "Georgia Moffett",
+            "Angel Coulby",
+            "Stephanie Schonfield",
+            "Susan Earl"
+        ],
+        "correctAnswer": "Angel Coulby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: A Good Day to Bury Bad News",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232168/holby-city-7x09-a-good-day-to-bury-bad-news"
+        ]
+    },
+    {
+        "id": "tv_69675",
+        "question": "In Holby City’s ‘A Good Day to Bury Bad News’, who is credited as Emma Lenton?",
+        "answers": [
+            "Leandra Lawrence",
+            "Angel Coulby",
+            "Susan Earl",
+            "Georgia Moffett"
+        ],
+        "correctAnswer": "Georgia Moffett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: A Good Day to Bury Bad News",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232168/holby-city-7x09-a-good-day-to-bury-bad-news"
+        ]
+    },
+    {
+        "id": "tv_69676",
+        "question": "In Holby City’s ‘Elf and Happiness’, whose serious illness and need for surgery come as a surprise to Mubbs?",
+        "answers": [
+            "His cousin’s",
+            "His brother’s",
+            "His mother’s",
+            "His father’s"
+        ],
+        "correctAnswer": "His father’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Elf and Happiness",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232169/holby-city-7x10-elf-and-happiness"
+        ]
+    },
+    {
+        "id": "tv_69677",
+        "question": "In Holby City’s ‘Elf and Happiness’, who takes time off to care for Maggie Thornton as her condition worsens?",
+        "answers": [
+            "Tricia Williams",
+            "Chrissie Williams",
+            "Diane Lloyd",
+            "Donna Jackson"
+        ],
+        "correctAnswer": "Tricia Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Elf and Happiness",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232169/holby-city-7x10-elf-and-happiness"
+        ]
+    },
+    {
+        "id": "tv_69678",
+        "question": "In Holby City’s ‘Elf and Happiness’, who tells Jess he wants to be with her and the baby after working out that she is pregnant?",
+        "answers": [
+            "Sean Thompson",
+            "Carlos Fashola",
+            "Reza Abbassi",
+            "Zubin Khan"
+        ],
+        "correctAnswer": "Sean Thompson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Elf and Happiness",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232169/holby-city-7x10-elf-and-happiness"
+        ]
+    },
+    {
+        "id": "tv_69679",
+        "question": "In Holby City’s ‘Elf and Happiness’, who plays Sylvia Wheeler, the patient critical of the nurses?",
+        "answers": [
+            "Leandra Lawrence",
+            "Samantha Beckinsale",
+            "Ursula Mohan",
+            "Doreen Mantle"
+        ],
+        "correctAnswer": "Doreen Mantle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Elf and Happiness",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232169/holby-city-7x10-elf-and-happiness"
+        ]
+    },
+    {
+        "id": "tv_69680",
+        "question": "In Holby City’s ‘Elf and Happiness’, who plays Mubbs’s father Kasim Hussein?",
+        "answers": [
+            "Paul Venables",
+            "Nicholas Sidi",
+            "Jamie Michie",
+            "Albert Moses"
+        ],
+        "correctAnswer": "Albert Moses",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Elf and Happiness",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232169/holby-city-7x10-elf-and-happiness"
+        ]
+    },
+    {
+        "id": "tv_69681",
+        "question": "In Holby City’s ‘Elf and Happiness’, who wrote the episode in which Tricia takes time off to care for Maggie?",
+        "answers": [
+            "Colin Bytheway",
+            "Mark Holloway",
+            "Julia Wall",
+            "Debbie O’Malley"
+        ],
+        "correctAnswer": "Julia Wall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Elf and Happiness",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232169/holby-city-7x10-elf-and-happiness"
+        ]
+    },
+    {
+        "id": "tv_69682",
+        "question": "In Holby City’s ‘Casualty@Holby City: Part Two’, what does Mubbs tell Rosie about their baby as he helps her into the ambulance?",
+        "answers": [
+            "He thinks the baby is not his",
+            "He now wants the baby",
+            "He wants to keep the pregnancy secret from his parents",
+            "He has told her children about the pregnancy"
+        ],
+        "correctAnswer": "He now wants the baby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Casualty@Holby City: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232170/holby-city-7x11-casualtyholby-city-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69683",
+        "question": "In Holby City’s ‘Casualty@Holby City: Part Two’, who plays Kate Hindley, the patient trapped in rubble after the collision?",
+        "answers": [
+            "Kerry Peers",
+            "Freema Agyeman",
+            "Nicola Stapleton",
+            "Daniella Wilson"
+        ],
+        "correctAnswer": "Freema Agyeman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Casualty@Holby City: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232170/holby-city-7x11-casualtyholby-city-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69684",
+        "question": "In Holby City’s ‘Casualty@Holby City: Part Two’, who plays tanker driver Bob Smith?",
+        "answers": [
+            "Liam Noble",
+            "René Zagger",
+            "John Kirk",
+            "John McArdle"
+        ],
+        "correctAnswer": "René Zagger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Casualty@Holby City: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232170/holby-city-7x11-casualtyholby-city-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69685",
+        "question": "In Holby City’s ‘Casualty@Holby City: Part Two’, who produced both parts of the 2004 Christmas crossover?",
+        "answers": [
+            "Roberto Troni",
+            "Rebecca Hedderly",
+            "Oliver Kent",
+            "Belinda Campbell"
+        ],
+        "correctAnswer": "Belinda Campbell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Casualty@Holby City: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232170/holby-city-7x11-casualtyholby-city-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69686",
+        "question": "In Holby City’s ‘Casualty@Holby City: Part Two’, in which town did the 2004 Christmas crossover film at a former Ministry of Defence tank testing site?",
+        "answers": [
+            "Elstree",
+            "Caernarfon",
+            "Chobham",
+            "Brentford"
+        ],
+        "correctAnswer": "Chobham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Filming locations",
+            "Episode: Casualty@Holby City: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232170/holby-city-7x11-casualtyholby-city-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
+    },
+    {
+        "id": "tv_69687",
+        "question": "In Holby City’s ‘Casualty@Holby City: Part Two’, where was the Barratts office block used during filming of the 2004 Christmas crossover?",
+        "answers": [
+            "Chobham",
+            "Watford",
+            "Bristol",
+            "Brentford"
+        ],
+        "correctAnswer": "Brentford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Filming locations",
+            "Episode: Casualty@Holby City: Part Two",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232170/holby-city-7x11-casualtyholby-city-2",
+            "Source: https://en.wikipedia.org/wiki/Casualty%40Holby_City"
+        ]
     }
 ];

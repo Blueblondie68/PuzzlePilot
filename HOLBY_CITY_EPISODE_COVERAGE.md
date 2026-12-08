@@ -13,7 +13,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2001 | 3002 | 113 questions · all broadcasts indexed |
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
-| 2004 | 3005 | 267 questions · through 16 November |
+| 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | Reserved |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
@@ -286,8 +286,16 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 02 Nov | [S07E03 Win Some, Lose Some](https://www.tvmaze.com/episodes/232162/holby-city-7x03-win-some-lose-some) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69634, tv_69635, tv_69636, tv_69637, tv_69638, tv_69639 | career, guest cast, patient cases, patient outcomes, production, setting | Paris and the Eiffel Tower are identified in the scene description. Confirm exterior production locations from a contemporary production source. |
 | 09 Nov | [S07E04 Braver Soul than I](https://www.tvmaze.com/episodes/232163/holby-city-7x04-braver-soul-than-i) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69640, tv_69641, tv_69642, tv_69643, tv_69644, tv_69645 | guest cast, patient cases, patient outcomes, production, relationships | Verify the Paris hospital filming site and Varsha’s delivery outcome. |
 | 16 Nov | [S07E05 One is the Loneliest Number](https://www.tvmaze.com/episodes/232164/holby-city-7x05-one-is-the-loneliest-number) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69646, tv_69647, tv_69648, tv_69649, tv_69650, tv_69651 | family, guest cast, incidents, patient cases, patient outcomes | Verify the diagnosis behind Jack’s fever and which picket-line patient dies during surgery. |
+| 23 Nov | [S07E06 A Sense of Guilt](https://www.tvmaze.com/episodes/232165/holby-city-7x06-a-sense-of-guilt) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69652, tv_69653, tv_69654, tv_69655, tv_69656, tv_69657 | arrivals, career, guest cast, patient cases, production, relationships | Verify the outcome for Marsha and the result of Arthur’s heart surgery. |
+| 30 Nov | [S07E07 Moment of Truth](https://www.tvmaze.com/episodes/232166/holby-city-7x07-moment-of-truth) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69658, tv_69659, tv_69660, tv_69661, tv_69662, tv_69663 | guest cast, investigation, patient cases, patient outcomes, relationships | Verify Carrie’s recovery and the outcome of Hetti’s referral. |
+| 07 Dec | [S07E08 Playing with Fire](https://www.tvmaze.com/episodes/232167/holby-city-7x08-playing-with-fire) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69664, tv_69665, tv_69666, tv_69667, tv_69668, tv_69669 | career, family, guest cast, patient cases, relationships | Verify the baby’s clinical and safeguarding outcomes. |
+| 14 Dec | [S07E09 A Good Day to Bury Bad News](https://www.tvmaze.com/episodes/232168/holby-city-7x09-a-good-day-to-bury-bad-news) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69670, tv_69671, tv_69672, tv_69673, tv_69674, tv_69675 | guest cast, patient cases, patient outcomes | Verify the nightclub filming site and Cass’s delivery outcome. |
+| 21 Dec | [S07E10 Elf and Happiness](https://www.tvmaze.com/episodes/232169/holby-city-7x10-elf-and-happiness) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69676, tv_69677, tv_69678, tv_69679, tv_69680, tv_69681 | family, guest cast, production, relationships | Verify Kasim’s operation and the duration of Tricia’s leave. |
+| 28 Dec | [S07E11 Casualty@Holby City: Part Two](https://www.tvmaze.com/episodes/232170/holby-city-7x11-casualtyholby-city-2) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69682, tv_69683, tv_69684, tv_69685, tv_69686, tv_69687 | filming locations, guest cast, production, relationships | Cross-checked against Casualty Pack 1174. Part One aired on 26 December and is covered in the Casualty checklist. Guest and production credits apply to the two-part special. Verify which scenes use each confirmed filming site. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2004) · tv_69446.
+
+[Making It at Holby](https://en.wikipedia.org/wiki/List_of_Holby_City_episodes_(series_13%E2%80%9323)) (23 March) is indexed in the Casualty audit. Its existing questions cover the talent search and mentoring. See Pack 1174 before reusing those facts.
 
 ## Research depth
 
@@ -295,4 +303,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2004, Pack 3005. Continue with Series 7 Episode 6, A Sense of Guilt, first broadcast 23 November 2004. Next candidate ID is tv_69652.
+2005, Pack 3006. Continue with Series 7 Episode 12, Seven Days Later, first broadcast 4 January 2005. Next candidate ID is tv_69688.
