@@ -6852,7 +6852,7 @@ const questions = [
     "id": "music_24288",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which 1950s television series was celebrated in the first set of From a Distance: The Event?",
+    "question": "Which 1950s television music show inspired the first set on the original 1990 release of From a Distance: The Event?",
     "answers": [
       "Oh Boy!",
       "Six-Five Special",
@@ -6967,7 +6967,7 @@ const questions = [
     "id": "music_24293",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which track other than Saviour's Day was newly recorded in the studio for From a Distance: The Event?",
+    "question": "Which track other than Saviour's Day was newly recorded in the studio for the original 1990 release of From a Distance: The Event?",
     "answers": [
       "Share a Dream",
       "All the Time You Need",
@@ -7122,7 +7122,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.songwriter.co.uk/page722.html"
     ],
     "dailyEligible": true
   },
@@ -7222,7 +7223,7 @@ const questions = [
     "id": "music_24304",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which 1960 Cliff Richard hit appears on the companion video of Together with Cliff Richard but not the album?",
+    "question": "Which 1960 Christmas hit appeared on the original companion video of Together with Cliff Richard but not on the album?",
     "answers": [
       "I Love You",
       "Please Don't Tease",
@@ -7314,14 +7315,14 @@ const questions = [
     "id": "music_24308",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which sport was promoted to primary school pupils by Cliff Richard's Tennis Trail, launched in 1992?",
+    "question": "Which age group was the initial focus of Cliff Richard's Tennis Trail launched in 1992?",
     "answers": [
-      "Tennis",
-      "Badminton",
-      "Squash",
-      "Table tennis"
+      "Secondary school pupils",
+      "Primary school pupils",
+      "University students",
+      "Retired adults"
     ],
-    "correctAnswer": "Tennis",
+    "correctAnswer": "Primary school pupils",
     "difficulty": "Easy",
     "tags": [
       "Music",
@@ -7360,7 +7361,7 @@ const questions = [
     "id": "music_24310",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which 1993 studio album gave Cliff Richard his first UK number-one album of non-compilation, non-soundtrack material since 21 Today?",
+    "question": "Which 1993 studio album became Cliff Richard's first UK number-one album since 21 Today, excluding compilations and film soundtracks?",
     "answers": [
       "Always Guaranteed",
       "Silver",
@@ -7564,7 +7565,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Compilations",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://en.wikipedia.org/wiki/The_Hit_List_(Cliff_Richard_album)"
     ],
     "dailyEligible": true
   },
