@@ -146,7 +146,8 @@ const questions = [
       "Early career",
       "Source: https://news.pollstar.com/2007/07/09/noisettes/",
       "Source: https://www.elle.com/culture/music/interviews/a10382/were-the-band-the-noisettes-339269/",
-      "Source: https://whynow.co.uk/read/shingai-interview"
+      "Source: https://whynow.co.uk/read/shingai-interview",
+      "Source: https://elephant.art/shingai-shoniwa/"
     ],
     "dailyEligible": true
   },
@@ -1626,7 +1627,7 @@ const questions = [
     "id": "music_25193",
     "category": "Music",
     "topic": "Noisettes",
-    "question": "Which BBC Radio 1 presenter's session supplied live tracks for a 2007 three-track CD edition of Scratch Your Name?",
+    "question": "Which BBC Radio 1 presenter's session supplied two live recordings on the 2007 three-track Minimax CD of Scratch Your Name?",
     "answers": [
       "Jo Whiley",
       "Steve Lamacq",
@@ -1641,7 +1642,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Radio sessions",
-      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes"
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=398254"
     ],
     "dailyEligible": true
   },
@@ -1940,7 +1942,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "International charts",
-      "Source: https://acharts.co/song/44215"
+      "Source: https://acharts.co/song/44215",
+      "Source: https://hitparade.ch/song/Noisettes/Never-Forget-You-575952"
     ],
     "dailyEligible": true
   },
@@ -2087,7 +2090,7 @@ const questions = [
     "id": "music_25213",
     "category": "Music",
     "topic": "Noisettes",
-    "question": "Which material was etched with the song title across two editions of the 2007 Scratch Your Name single?",
+    "question": "What material was etched with parts of the song title on the two limited seven-inch editions of Scratch Your Name issued in 2007?",
     "answers": [
       "Cassette cases",
       "Vinyl",
@@ -2125,7 +2128,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Solo careers",
-      "Source: https://whynow.co.uk/read/shingai-interview"
+      "Source: https://whynow.co.uk/read/shingai-interview",
+      "Source: https://www.earthsonic.org/artists/shingai"
     ],
     "dailyEligible": true
   },
@@ -2133,7 +2137,7 @@ const questions = [
     "id": "music_25215",
     "category": "Music",
     "topic": "Noisettes",
-    "question": "Which independent record label did Shingai establish in 2019?",
+    "question": "On which independent label did Shingai release her 2019 debut solo EP and 2020 debut solo album?",
     "answers": [
       "Mono-ra-rama",
       "Side Salad Records",
@@ -2148,7 +2152,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Solo careers",
-      "Source: https://whynow.co.uk/read/shingai-interview"
+      "Source: https://whynow.co.uk/read/shingai-interview",
+      "Source: https://www.earthsonic.org/artists/shingai"
     ],
     "dailyEligible": true
   },
@@ -2405,7 +2410,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Solo careers",
-      "Source: https://www.earthsonic.org/artists/shingai"
+      "Source: https://www.earthsonic.org/artists/shingai",
+      "Source: https://skindeepmag.com/articles/shingai-releases/"
     ],
     "dailyEligible": true
   },
@@ -2429,6 +2435,77 @@ const questions = [
       "UK music",
       "Collaborations",
       "Source: https://www.earthsonic.org/artists/shingai"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25228",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "In which superhero television series did Noisettes' cover of Express Yourself feature in a 2016 episode?",
+    "answers": [
+      "Supergirl",
+      "Arrow",
+      "The Flash",
+      "Gotham"
+    ],
+    "correctAnswer": "The Flash",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Television soundtracks",
+      "Source: https://moviesost.com/show/the-flash/season-3/episode-5",
+      "Source: https://thecw.fandom.com/wiki/List_of_music_used_in_The_Flash"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25229",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song accompanied Never Forget You on a limited 2009 US red-vinyl twelve-inch single, alongside instrumental versions of both tracks?",
+    "answers": [
+      "24 Hours",
+      "Saturday Night",
+      "Atticus",
+      "Wild Young Hearts"
+    ],
+    "correctAnswer": "Saturday Night",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Rare releases",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25230",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Complete the title of Shingai's 2019 solo EP track: 'Champion ___'.",
+    "answers": [
+      "Styles",
+      "Sound",
+      "Hearts",
+      "Rhythms"
+    ],
+    "correctAnswer": "Styles",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Missing title words",
+      "Source: https://nataal.com/shingai",
+      "Source: https://www.heraldonline.co.zw/uk-based-crooner-retraces-african-footprints/"
     ],
     "dailyEligible": true
   }
