@@ -98,7 +98,7 @@ const questions = [
     "id": "music_23999",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song appeared on the reverse of Move It on Cliff Richard's debut UK single?",
+    "question": "Which song shared Cliff Richard's debut UK single with Move It in 1958?",
     "answers": [
       "High Class Baby",
       "Mean Streak",
@@ -1092,7 +1092,7 @@ const questions = [
     "id": "music_24042",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which 1967 television thriller featured Cliff Richard in an acting role?",
+    "question": "Which television thriller did Cliff Richard secure an acting role in towards the end of 1967?",
     "answers": [
       "The Avengers",
       "Danger Man",
@@ -1184,7 +1184,7 @@ const questions = [
     "id": "music_24046",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Complete the title of Cliff Richard's 1968 live album: Cliff in _____.",
+    "question": "Complete the title of Cliff Richard's live album issued in the UK in May 1968: Cliff in _____.",
     "answers": [
       "Australia",
       "America",
@@ -1199,7 +1199,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://www.cliffrichard.org/discography/"
+      "Source: https://www.cliffrichard.org/discography/",
+      "Source: https://www.allmusic.com/album/cliff-in-japan-mw0000845858"
     ],
     "dailyEligible": true
   },
@@ -1254,7 +1255,7 @@ const questions = [
     "id": "music_24049",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which 1972 single was identified as Cliff Richard's first chart miss in his official career chronology?",
+    "question": "Which November 1972 single was identified as Cliff Richard's first UK chart miss in his official career chronology?",
     "answers": [
       "Goodbye Sam, Hello Samantha",
       "A Brand New Song",
@@ -1270,7 +1271,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://www.cliffrichard.org/career/",
-      "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/"
+      "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/",
+      "Source: https://www.charts.nz/showitem.asp?cat=s&interpret=Cliff+Richard&titel=A+Brand+New+Song"
     ],
     "dailyEligible": true
   },
@@ -1349,7 +1351,7 @@ const questions = [
     "id": "music_24053",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which Cliff Richard studio album reached number one on the UK albums chart in December 2026?",
+    "question": "Which Cliff Richard studio album topped the main UK Official Albums Chart on 4 December 2026?",
     "answers": [
       "Christmas with Cliff",
       "Only Number Ones",
@@ -1365,7 +1367,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
-      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/"
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/",
+      "Source: https://www.officialcharts.com/charts/albums-chart/20261204/7502/"
     ],
     "dailyEligible": true
   },
