@@ -1863,6 +1863,282 @@ const questions = [
       "Source: https://www.bmi.com/news/benson-boone-to-receive-the-bmi-champion-award-at-the-2025-bmi-pop-awards"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24825",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which US city hosted the opening concert of Benson Boone's Wanted Man tour on 7 July 2026?",
+    "answers": [
+      "Seattle",
+      "Dallas",
+      "Pittsburgh",
+      "Boston"
+    ],
+    "correctAnswer": "Pittsburgh",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.setlist.fm/news/07-26/benson-boone-kicks-off-wanted-man-tour-with-live-debuts-6bd6a2e6"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24826",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which previously unreleased song did Benson Boone debut at the piano on the opening night of the Wanted Man tour?",
+    "answers": [
+      "Young American Heart",
+      "Love You Again",
+      "Love of Mine",
+      "My Greatest Fear"
+    ],
+    "correctAnswer": "Love You Again",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://www.setlist.fm/news/07-26/benson-boone-kicks-off-wanted-man-tour-with-live-debuts-6bd6a2e6"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24827",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which Australian singer joined Benson Boone as the special guest on his November 2026 Australian tour dates?",
+    "answers": [
+      "Ruel",
+      "The Kid Laroi",
+      "Troye Sivan",
+      "Dean Lewis"
+    ],
+    "correctAnswer": "Ruel",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.frontiertouring.com/news/benson-boone-confirms-aussie-pop-star-ruel-as-special-guest-on-wanted-man-tour-november-2026"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24828",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which singer was billed as special guest for Benson Boone's 2026 Wanted Man tour concert at Kansas City's T-Mobile Center?",
+    "answers": [
+      "Ashe",
+      "Ruel",
+      "Brooke Combe",
+      "Luna Li"
+    ],
+    "correctAnswer": "Luna Li",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.t-mobilecenter.com/events/detail/benson-boone-2026"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24829",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "How many awards did Benson Boone win at the 2024 Billboard Music Awards?",
+    "answers": [
+      "One",
+      "Three",
+      "Two",
+      "Six"
+    ],
+    "correctAnswer": "Two",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.billboardmusicawards.com/2024/12/2024-billboard-music-awards-winners-announced/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24830",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which song won both the Top Billboard Global 200 Song and Top Billboard Global (Excl. US) Song awards in 2024?",
+    "answers": [
+      "Slow It Down",
+      "Beautiful Things",
+      "In the Stars",
+      "Ghost Town"
+    ],
+    "correctAnswer": "Beautiful Things",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.billboardmusicawards.com/2024/12/2024-billboard-music-awards-winners-announced/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24831",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "How many categories was Benson Boone a finalist in at the 2024 Billboard Music Awards?",
+    "answers": [
+      "Six",
+      "Two",
+      "Four",
+      "Eight"
+    ],
+    "correctAnswer": "Six",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.billboardmusicawards.com/2024/11/2024-billboard-music-awards-to-air-on-december-12/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24832",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which US retailer used Mystical Magical in its 2025 holiday advertising campaign?",
+    "answers": [
+      "Walmart",
+      "Macy's",
+      "Costco",
+      "Target"
+    ],
+    "correctAnswer": "Target",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Advertising",
+      "Source: https://newsroom.mgmresorts.com/press-releases?item=122852"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24833",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "What was the UK Official Singles Chart peak of Cry?",
+    "answers": [
+      "Number 14",
+      "Number 43",
+      "Number 55",
+      "Number 75"
+    ],
+    "correctAnswer": "Number 55",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24834",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "What was the UK Official Singles Chart peak of Sorry I'm Here for Someone Else?",
+    "answers": [
+      "Number 13",
+      "Number 20",
+      "Number 43",
+      "Number 55"
+    ],
+    "correctAnswer": "Number 20",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24835",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "What was the UK Official Singles Chart peak of Mr Electric Blue?",
+    "answers": [
+      "Number 55",
+      "Number 13",
+      "Number 20",
+      "Number 75"
+    ],
+    "correctAnswer": "Number 55",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24836",
+    "category": "Music",
+    "topic": "Benson Boone",
+    "question": "Which Hollywood theatre was used for part of the music video for The Time of My Life?",
+    "answers": [
+      "Dolby Theatre",
+      "TCL Chinese Theatre",
+      "Pantages Theatre",
+      "El Capitan Theatre"
+    ],
+    "correctAnswer": "El Capitan Theatre",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Benson Boone",
+      "Artist: Benson Boone",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.setlist.fm/news/07-26/benson-boone-kicks-off-wanted-man-tour-with-live-debuts-6bd6a2e6"
+    ],
+    "dailyEligible": true
   }
 ];
 
