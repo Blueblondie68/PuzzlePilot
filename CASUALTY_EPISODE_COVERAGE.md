@@ -55,6 +55,24 @@
 | 4 Nov | [Caring](https://www.holby.tv/s3-e10/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_3) [Source 3](https://thetvdb.com/index.php/series/casualty/seasons/official/3) | 63974, 63975, 63976 | 67328, 67329, 67330 | guest cases, guest characters, career | Resolve writing credit disagreement and check guest credits against the broadcast |
 | 1988 | [1988 BAFTA TV Craft](https://www.bafta.org/awards/tvcraft/sound-supervisor/) |  | 67331 | awards | BAFTA confirms the nomination and winner. Search for verified additional craft awards during final review. |
 
+## 1989 · Pack 1144
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Added coverage | Further research |
+| --- | --- | --- | --- | --- | --- |
+| August | [A Wing and a Prayer](https://www.holby.tv/roy-kinnear/) [Source 2](https://holby.fandom.com/wiki/A_Wing_and_a_Prayer) [Source 3](https://genome.ch.bbc.co.uk/e9b0dcab460c44be80e9c5816879265e) | 63978, 63979, 63980 | 67332, 67333 | guest cases | Resolve the conflicting August dates and director credit against BBC transmission records |
+| 8 Sep | [Chain Reaction](https://www.holby.tv/s4-e1/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 63995, 63996 | 67334, 67335, 67336 | patient cases, arrivals, production | Identify the crash location and confirm Jane’s final outcome |
+| 15 Sep | [Accidents Happen](https://www.holby.tv/s4-e2/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 63997, 63998, 63999 | 67337 | production | Verify the original guest credits and family outcomes |
+| 22 Sep | [A Grand in the Hand](https://www.holby.tv/joe-mcgann/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64000, 64001, 64002 | 67338, 67339, 67340 | guest cast, guest cases, production | Confirm the scaffolding and road crash locations |
+| 29 Sep | [Day Off](https://www.holby.tv/s4-e4/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64003, 64004, 64005 | 67341, 67342, 67343 | patient cases, staff storylines, production | Verify the pub location and Arthur Drury’s final outcome |
+| 6 Oct | [Vital Spark](https://www.holby.tv/s4-e5/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64006, 64007 | 67344, 67345 | staff storylines, production | Verify the minor patient cast and the shooting location |
+| 13 Oct | [Charity](https://www.holby.tv/s4-e6/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64008, 64009, 64010 | 67346, 67347, 67348 | guest cases, hospital administration, production | Resolve Katie versus Emily and locate the charity-ball shots |
+| 20 Oct | [Victim of Circumstances](https://www.holby.tv/s4-e7/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64011, 64012 | 67349, 67350, 67351 | patient cases, guest characters, guest cases | Verify Carrie and Sam’s credits and Ken’s outcome |
+| 27 Oct | [Deluge](https://www.holby.tv/s4-e8/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64013, 64014 | 67352, 67353, 67354 | patient cases, guest cases, family | Confirm the boxing venue and the family’s subsequent outcome |
+| 3 Nov | [Union](https://www.holby.tv/s4-e9/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64015, 64016 | 67355, 67356, 67357 | staff storylines, guest cases, production | Verify the guest credits for Raqi’s family and Clive Jolly |
+| 10 Nov | [Taking Stock](https://www.holby.tv/s4-e10/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64017, 64018 | 67358, 67359, 67360 | guest characters, guest cases, production | Confirm the farm filming location and Mr Cunningham’s final outcome |
+| 24 Nov | [Banking for Beginners](https://www.holby.tv/caroline-quentin/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64019, 64020 | 67361, 67362 | patient cases, production | Confirm the full patient cast and Mrs Willis’s outcome |
+| 1 Dec | [Hanging On](https://www.holby.tv/s4-e12/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_4) [Source 3](https://www.holby.tv/series-4/) | 64021, 64022, 64023, 64024 | 67363, 67364, 67365 | patient cases, family, production | Identify the city-centre filming locations and verify the teachers’ credits |
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.

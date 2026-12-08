@@ -1119,5 +1119,855 @@ module.exports = [
             "Episode: Hanging On",
             "Source: https://www.holby.tv/s4-e12/"
         ]
+    },
+    {
+        "id": "tv_67332",
+        "question": "What workplace problem does Colin report after being brought to the ED with hallucinations in ‘A Wing and a Prayer’?",
+        "answers": [
+            "Poor ventilation",
+            "Excessive noise",
+            "Faulty lighting",
+            "A leaking roof"
+        ],
+        "correctAnswer": "Poor ventilation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cases",
+            "Episode: A Wing and a Prayer",
+            "Source: https://www.holby.tv/roy-kinnear/",
+            "Source: https://holby.fandom.com/wiki/A_Wing_and_a_Prayer",
+            "Source: https://genome.ch.bbc.co.uk/e9b0dcab460c44be80e9c5816879265e"
+        ]
+    },
+    {
+        "id": "tv_67333",
+        "question": "What medical emergency does Brian McCarthy suffer in ‘A Wing and a Prayer’?",
+        "answers": [
+            "An asthma attack",
+            "A heart attack",
+            "A stroke",
+            "An epileptic seizure"
+        ],
+        "correctAnswer": "A heart attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cases",
+            "Episode: A Wing and a Prayer",
+            "Source: https://www.holby.tv/roy-kinnear/",
+            "Source: https://holby.fandom.com/wiki/A_Wing_and_a_Prayer",
+            "Source: https://genome.ch.bbc.co.uk/e9b0dcab460c44be80e9c5816879265e"
+        ]
+    },
+    {
+        "id": "tv_67334",
+        "question": "What does Lucy diagnose when Barbara Hayden is admitted with heavy bleeding in ‘Chain Reaction’?",
+        "answers": [
+            "Advanced cervical cancer",
+            "An ectopic pregnancy",
+            "A ruptured appendix",
+            "An ovarian cyst"
+        ],
+        "correctAnswer": "Advanced cervical cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Patient cases",
+            "Episode: Chain Reaction",
+            "Source: https://www.holby.tv/s4-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67335",
+        "question": "Which student nurse arrives in motorcycling gear in the first episode of Casualty's fourth series?",
+        "answers": [
+            "Kiran Joghill",
+            "Alison McGrellis",
+            "Alex Spencer",
+            "Karen O'Malley"
+        ],
+        "correctAnswer": "Alex Spencer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Arrivals",
+            "Episode: Chain Reaction",
+            "Source: https://www.holby.tv/s4-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67336",
+        "question": "Who wrote ‘Chain Reaction’, the opening episode of Casualty's fourth series?",
+        "answers": [
+            "Sam Snape",
+            "Ginnie Hole",
+            "Bill Gallagher",
+            "Barry Purchese"
+        ],
+        "correctAnswer": "Ginnie Hole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: Chain Reaction",
+            "Source: https://www.holby.tv/s4-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67337",
+        "question": "Who wrote ‘Accidents Happen’, the episode in which Cyril considers an opportunity in the United States?",
+        "answers": [
+            "John Fletcher",
+            "Margaret Phelan",
+            "Bryan Elsley",
+            "Bill Gallagher"
+        ],
+        "correctAnswer": "Bill Gallagher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: Accidents Happen",
+            "Source: https://www.holby.tv/s4-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67338",
+        "question": "Who plays builder Bobby Masters in ‘A Grand in the Hand’?",
+        "answers": [
+            "Paul McGann",
+            "Joe McGann",
+            "Stephen McGann",
+            "Mark McGann"
+        ],
+        "correctAnswer": "Joe McGann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cast",
+            "Episode: A Grand in the Hand",
+            "Source: https://www.holby.tv/joe-mcgann/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67339",
+        "question": "What spills over Bobby Masters after he falls on the scaffolding in ‘A Grand in the Hand’?",
+        "answers": [
+            "Paint thinner",
+            "Wet concrete",
+            "Hot bitumen",
+            "Boiling water"
+        ],
+        "correctAnswer": "Hot bitumen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cases",
+            "Episode: A Grand in the Hand",
+            "Source: https://www.holby.tv/joe-mcgann/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67340",
+        "question": "Who wrote ‘A Grand in the Hand’, the episode in which builder Bobby Masters is injured?",
+        "answers": [
+            "John Fletcher",
+            "Sam Snape",
+            "Ginnie Hole",
+            "Bill Gallagher"
+        ],
+        "correctAnswer": "Sam Snape",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: A Grand in the Hand",
+            "Source: https://www.holby.tv/joe-mcgann/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67341",
+        "question": "What treatment does comedian Arthur Drury need after being stabbed in ‘Day Off’?",
+        "answers": [
+            "A tracheotomy",
+            "A blood transfusion",
+            "A skin graft",
+            "A chest drain"
+        ],
+        "correctAnswer": "A chest drain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Patient cases",
+            "Episode: Day Off",
+            "Source: https://www.holby.tv/s4-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67342",
+        "question": "Which student nurse gives a patient a painkiller before a doctor sees him in ‘Day Off’?",
+        "answers": [
+            "Alex Spencer",
+            "Alison McGrellis",
+            "Karen O'Malley",
+            "Kiran Joghill"
+        ],
+        "correctAnswer": "Alex Spencer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Staff storylines",
+            "Episode: Day Off",
+            "Source: https://www.holby.tv/s4-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67343",
+        "question": "Who directed ‘Day Off’, the episode featuring the injured pub comedian Arthur Drury?",
+        "answers": [
+            "Terry Iland",
+            "Michael Owen Morris",
+            "Keith Washington",
+            "Steve Goldie"
+        ],
+        "correctAnswer": "Steve Goldie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: Day Off",
+            "Source: https://www.holby.tv/s4-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67344",
+        "question": "How does Megan get rid of her pills in ‘Vital Spark’?",
+        "answers": [
+            "She throws them into a river",
+            "She gives them to Charlie",
+            "She returns them to the pharmacy",
+            "She flushes them down the toilet"
+        ],
+        "correctAnswer": "She flushes them down the toilet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Staff storylines",
+            "Episode: Vital Spark",
+            "Source: https://www.holby.tv/s4-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67345",
+        "question": "Who wrote ‘Vital Spark’, the episode in which Lucy receives her exam results?",
+        "answers": [
+            "Sam Snape",
+            "Bryan Elsley",
+            "Barry Purchese",
+            "John Fletcher"
+        ],
+        "correctAnswer": "John Fletcher",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: Vital Spark",
+            "Source: https://www.holby.tv/s4-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67346",
+        "question": "What has happened to Simon when Jimmy finds him collapsed in the hospital grounds in ‘Charity’?",
+        "answers": [
+            "He has been hit by a car",
+            "He has had a stroke",
+            "He has had an asthma attack",
+            "He has broken his hip"
+        ],
+        "correctAnswer": "He has had a stroke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cases",
+            "Episode: Charity",
+            "Source: https://www.holby.tv/s4-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67347",
+        "question": "What is the hospital raising money for at the charity ball in ‘Charity’?",
+        "answers": [
+            "A new staff canteen",
+            "A psychiatric day centre",
+            "A second ambulance depot",
+            "A new children's unit"
+        ],
+        "correctAnswer": "A new children's unit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Hospital administration",
+            "Episode: Charity",
+            "Source: https://www.holby.tv/s4-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67348",
+        "question": "Who wrote the Casualty episode ‘Charity’, first broadcast in October 1989?",
+        "answers": [
+            "Jacqueline Holborough",
+            "Margaret Phelan",
+            "Ginnie Hole",
+            "Bill Gallagher"
+        ],
+        "correctAnswer": "Margaret Phelan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: Charity",
+            "Source: https://www.holby.tv/s4-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67349",
+        "question": "What does Lucy diagnose in seven-year-old Sam in ‘Victim of Circumstances’?",
+        "answers": [
+            "Meningitis",
+            "Pneumonia",
+            "Appendicitis",
+            "Gastroenteritis"
+        ],
+        "correctAnswer": "Appendicitis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Patient cases",
+            "Episode: Victim of Circumstances",
+            "Source: https://www.holby.tv/s4-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67350",
+        "question": "What does Sam's mother Carrie do for a living in ‘Victim of Circumstances’?",
+        "answers": [
+            "She is an actress",
+            "She is a social worker",
+            "She is a taxi driver",
+            "She is a teacher"
+        ],
+        "correctAnswer": "She is an actress",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest characters",
+            "Episode: Victim of Circumstances",
+            "Source: https://www.holby.tv/s4-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67351",
+        "question": "What operation has carpenter Ken been waiting for before he collapses at work in ‘Victim of Circumstances’?",
+        "answers": [
+            "A corneal transplant",
+            "A heart bypass",
+            "A hip replacement",
+            "A hernia repair"
+        ],
+        "correctAnswer": "A heart bypass",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cases",
+            "Episode: Victim of Circumstances",
+            "Source: https://www.holby.tv/s4-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67352",
+        "question": "What becomes lodged in Bruce's lung after he is knocked out while boxing in ‘Deluge’?",
+        "answers": [
+            "A coin",
+            "A tooth",
+            "A fragment of his mouthguard",
+            "A piece of chewing gum"
+        ],
+        "correctAnswer": "A tooth",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Patient cases",
+            "Episode: Deluge",
+            "Source: https://www.holby.tv/s4-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67353",
+        "question": "At the opening of what kind of business does Trudy get drunk in ‘Deluge’?",
+        "answers": [
+            "A garden centre",
+            "A supermarket",
+            "A bowling alley",
+            "A night club"
+        ],
+        "correctAnswer": "A garden centre",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cases",
+            "Episode: Deluge",
+            "Source: https://www.holby.tv/s4-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67354",
+        "question": "What does Jean tell Alan while Bruce is treated in ‘Deluge’?",
+        "answers": [
+            "Bruce is about to leave school",
+            "She has already booked Bruce an operation",
+            "Bruce is moving in with his grandmother",
+            "Alan is not Bruce's biological father"
+        ],
+        "correctAnswer": "Alan is not Bruce's biological father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Family",
+            "Episode: Deluge",
+            "Source: https://www.holby.tv/s4-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67355",
+        "question": "Why is Duffy in charge while Charlie is away in ‘Union’?",
+        "answers": [
+            "Charlie is attending a seminar",
+            "Charlie is on jury service",
+            "Charlie is moving house",
+            "Charlie has broken his arm"
+        ],
+        "correctAnswer": "Charlie is attending a seminar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Staff storylines",
+            "Episode: Union",
+            "Source: https://www.holby.tv/s4-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67356",
+        "question": "What symptom brings anxious patient Clive Jolly to Lucy in ‘Union’?",
+        "answers": [
+            "A persistent cough",
+            "Heart palpitations",
+            "A fever",
+            "Double vision"
+        ],
+        "correctAnswer": "Heart palpitations",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cases",
+            "Episode: Union",
+            "Source: https://www.holby.tv/s4-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67357",
+        "question": "Who wrote ‘Union’, the episode in which Megan faces a disciplinary hearing?",
+        "answers": [
+            "Ginnie Hole",
+            "Bryan Elsley",
+            "Margaret Phelan",
+            "Jacqueline Holborough"
+        ],
+        "correctAnswer": "Jacqueline Holborough",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: Union",
+            "Source: https://www.holby.tv/s4-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67358",
+        "question": "What are Dennis and Joan Sedgeley preparing to auction before their confrontation in ‘Taking Stock’?",
+        "answers": [
+            "Their taxi firm",
+            "Their pub",
+            "Their restaurant",
+            "Their farm"
+        ],
+        "correctAnswer": "Their farm",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest characters",
+            "Episode: Taking Stock",
+            "Source: https://www.holby.tv/s4-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67359",
+        "question": "What symptom leads Jimmy to bring Mr Cunningham into the ED in ‘Taking Stock’?",
+        "answers": [
+            "Severe eye pain",
+            "Severe chest pain",
+            "A stiff neck",
+            "A swollen wrist"
+        ],
+        "correctAnswer": "Severe eye pain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Guest cases",
+            "Episode: Taking Stock",
+            "Source: https://www.holby.tv/s4-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67360",
+        "question": "Who wrote ‘Taking Stock’, the 1989 episode featuring an argument before a farm auction?",
+        "answers": [
+            "Barry Purchese",
+            "Bill Gallagher",
+            "John Fletcher",
+            "Bryan Elsley"
+        ],
+        "correctAnswer": "Barry Purchese",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: Taking Stock",
+            "Source: https://www.holby.tv/s4-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67361",
+        "question": "What condition does Jane Locke find Valerie's elderly neighbour Mrs Willis suffering from in ‘Banking for Beginners’?",
+        "answers": [
+            "Hypothermia",
+            "Heatstroke",
+            "Meningitis",
+            "Appendicitis"
+        ],
+        "correctAnswer": "Hypothermia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Patient cases",
+            "Episode: Banking for Beginners",
+            "Source: https://www.holby.tv/caroline-quentin/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67362",
+        "question": "Who wrote the Casualty episode ‘Banking for Beginners’, first broadcast in November 1989?",
+        "answers": [
+            "Barry Purchese",
+            "Bill Gallagher",
+            "Bryan Elsley",
+            "Sam Snape"
+        ],
+        "correctAnswer": "Bryan Elsley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: Banking for Beginners",
+            "Source: https://www.holby.tv/caroline-quentin/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67363",
+        "question": "Which schoolgirl is taken to theatre for a laparotomy after the explosion in ‘Hanging On’?",
+        "answers": [
+            "Janet",
+            "Anna",
+            "Gill",
+            "Olivia"
+        ],
+        "correctAnswer": "Anna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Patient cases",
+            "Episode: Hanging On",
+            "Source: https://www.holby.tv/s4-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67364",
+        "question": "What event is Betty worried about missing after she is injured in ‘Hanging On’?",
+        "answers": [
+            "Her grandson's christening",
+            "Her sister's retirement party",
+            "Her daughter Olivia's wedding",
+            "Her daughter's graduation"
+        ],
+        "correctAnswer": "Her daughter Olivia's wedding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Family",
+            "Episode: Hanging On",
+            "Source: https://www.holby.tv/s4-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
+    },
+    {
+        "id": "tv_67365",
+        "question": "Who wrote ‘Hanging On’, the 1989 finale involving a city-centre explosion?",
+        "answers": [
+            "Jacqueline Holborough",
+            "Sam Snape",
+            "Bryan Elsley",
+            "Ginnie Hole"
+        ],
+        "correctAnswer": "Sam Snape",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1989",
+            "Casualty (1989)",
+            "Production",
+            "Episode: Hanging On",
+            "Source: https://www.holby.tv/s4-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_4",
+            "Source: https://www.holby.tv/series-4/"
+        ]
     }
 ];
