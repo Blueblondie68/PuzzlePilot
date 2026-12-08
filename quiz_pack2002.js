@@ -3935,6 +3935,1066 @@ const questions = [
       "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24165",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff Richard's 1974 album: The 31st of _____ Street.",
+    "answers": [
+      "January",
+      "March",
+      "December",
+      "February"
+    ],
+    "correctAnswer": "February",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24166",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which earlier hit did Cliff Richard remake with strings for The 31st of February Street?",
+    "answers": [
+      "Travellin' Light",
+      "Living Doll",
+      "Move It",
+      "Summer Holiday"
+    ],
+    "correctAnswer": "Travellin' Light",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24167",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which saxophonist is credited on The 31st of February Street?",
+    "answers": [
+      "Raphael Ravenscroft",
+      "Mel Collins",
+      "Dick Parry",
+      "Andy Mackay"
+    ],
+    "correctAnswer": "Mel Collins",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24168",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which songwriter composed both Going Away and The Singer on The 31st of February Street?",
+    "answers": [
+      "Terry Britten",
+      "Dave Townsend",
+      "Raymond Froggatt",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Raymond Froggatt",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24169",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song on The 31st of February Street was written by Cliff Richard himself?",
+    "answers": [
+      "The Leaving",
+      "No Matter What",
+      "Going Away",
+      "Our Love Could Be So Real"
+    ],
+    "correctAnswer": "Our Love Could Be So Real",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24170",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who produced Cliff Richard's comeback album I'm Nearly Famous?",
+    "answers": [
+      "Bruce Welch",
+      "Alan Tarney",
+      "Norrie Paramor",
+      "Terry Britten"
+    ],
+    "correctAnswer": "Bruce Welch",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24171",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which London recording studios was I'm Nearly Famous recorded?",
+    "answers": [
+      "AIR Studios",
+      "Abbey Road Studios",
+      "Olympic Studios",
+      "Trident Studios"
+    ],
+    "correctAnswer": "Abbey Road Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24172",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote Cliff Richard's ballad Miss You Nights?",
+    "answers": [
+      "Ken Gold",
+      "Alan Tarney",
+      "Dave Townsend",
+      "Chris East"
+    ],
+    "correctAnswer": "Dave Townsend",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24173",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which two songwriters composed Devil Woman?",
+    "answers": [
+      "Alan Tarney and Trevor Spencer",
+      "Bruce Welch and Peter Chester",
+      "Hank Marvin and John Farrar",
+      "Terry Britten and Christine Holmes"
+    ],
+    "correctAnswer": "Terry Britten and Christine Holmes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24174",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was Devil Woman's peak on the US Billboard Hot 100?",
+    "answers": [
+      "Number 6",
+      "Number 9",
+      "Number 15",
+      "Number 23"
+    ],
+    "correctAnswer": "Number 6",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "US charts",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24175",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the UK singles chart peak of Miss You Nights?",
+    "answers": [
+      "Number 17",
+      "Number 15",
+      "Number 5",
+      "Number 9"
+    ],
+    "correctAnswer": "Number 15",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24176",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which position did I'm Nearly Famous reach on the UK albums chart?",
+    "answers": [
+      "Number 8",
+      "Number 15",
+      "Number 5",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24177",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track backed I Can't Ask for Anymore Than You on the 1976 single?",
+    "answers": [
+      "Lovers",
+      "If You Walked Away",
+      "Such Is the Mystery",
+      "Junior Cowboy"
+    ],
+    "correctAnswer": "Junior Cowboy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24178",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who arranged Miss You Nights for the I'm Nearly Famous album?",
+    "answers": [
+      "Andrew Powell",
+      "Richard Hewson",
+      "Alan Hawkshaw",
+      "Nick Ingman"
+    ],
+    "correctAnswer": "Andrew Powell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Arrangements",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24179",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which American songwriter composed Lovers on I'm Nearly Famous?",
+    "answers": [
+      "Tim Moore",
+      "Mickey Newbury",
+      "David Pomeranz",
+      "John Dawson Read"
+    ],
+    "correctAnswer": "Mickey Newbury",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24180",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track on I'm Nearly Famous was written by David Pomeranz?",
+    "answers": [
+      "Junior Cowboy",
+      "Such Is the Mystery",
+      "If You Walked Away",
+      "Lovers"
+    ],
+    "correctAnswer": "If You Walked Away",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24181",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a track on I'm Nearly Famous: Junior _____.",
+    "answers": [
+      "Soldier",
+      "Sailor",
+      "Rocker",
+      "Cowboy"
+    ],
+    "correctAnswer": "Cowboy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24182",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which two musicians wrote Wouldn't You Know It, included on the 2001 reissue of I'm Nearly Famous?",
+    "answers": [
+      "Alan Tarney and Trevor Spencer",
+      "Hank Marvin and John Farrar",
+      "Terry Britten and Bruce Welch",
+      "Ken Gold and Michael Denne"
+    ],
+    "correctAnswer": "Alan Tarney and Trevor Spencer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Rarities",
+      "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24183",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote My Kinda Life, the opening song on Every Face Tells a Story?",
+    "answers": [
+      "Bruce Welch",
+      "Chris East",
+      "Terry Britten",
+      "Peter Sills"
+    ],
+    "correctAnswer": "Chris East",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24184",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer-songwriter composed Up in the World, covered on Every Face Tells a Story?",
+    "answers": [
+      "Gilbert O'Sullivan",
+      "Leo Sayer",
+      "Clifford T. Ward",
+      "Gerry Rafferty"
+    ],
+    "correctAnswer": "Clifford T. Ward",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24185",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who played drums on My Kinda Life?",
+    "answers": [
+      "Brian Bennett",
+      "Trevor Spencer",
+      "Tony Meehan",
+      "Roger Pope"
+    ],
+    "correctAnswer": "Roger Pope",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24186",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which keyboard player is specifically credited on My Kinda Life?",
+    "answers": [
+      "Alan Hawkshaw",
+      "Graham Todd",
+      "Duncan Mackay",
+      "Rick Wakeman"
+    ],
+    "correctAnswer": "Alan Hawkshaw",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24187",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who photographed the album Every Face Tells a Story?",
+    "answers": [
+      "Brian Duffy",
+      "Gered Mankowitz",
+      "David Bailey",
+      "Terence Donovan"
+    ],
+    "correctAnswer": "Gered Mankowitz",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album artwork",
+      "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24188",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song on Every Face Tells a Story was written by Hank Marvin and John Farrar?",
+    "answers": [
+      "Try a Smile",
+      "Spider Man",
+      "It'll Be Me Babe",
+      "Must Be Love"
+    ],
+    "correctAnswer": "It'll Be Me Babe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24189",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer had already recorded Every Face Tells a Story before it became the title of Cliff's 1977 album?",
+    "answers": [
+      "Cilla Black",
+      "Lulu",
+      "Petula Clark",
+      "Olivia Newton-John"
+    ],
+    "correctAnswer": "Olivia Newton-John",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://jazzrocksoul.com/albums/cliff-richard-every-face-tells-a-story-1977/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24190",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff's 1977 single: When Two Worlds Drift _____.",
+    "answers": [
+      "Apart",
+      "Away",
+      "Together",
+      "Home"
+    ],
+    "correctAnswer": "Apart",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24191",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1978 album of Christian music did Cliff Richard produce himself?",
+    "answers": [
+      "Help It Along",
+      "Small Corners",
+      "Good News",
+      "His Land"
+    ],
+    "correctAnswer": "Small Corners",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Gospel",
+      "Source: https://en.wikipedia.org/wiki/Small_Corners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24192",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote the opening track on Small Corners, Why Should the Devil Have All the Good Music?",
+    "answers": [
+      "Terry Britten",
+      "Kris Kristofferson",
+      "Larry Norman",
+      "Randy Stonehill"
+    ],
+    "correctAnswer": "Larry Norman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Gospel",
+      "Source: https://en.wikipedia.org/wiki/Small_Corners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24193",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Kris Kristofferson song did Cliff record for Small Corners?",
+    "answers": [
+      "Sunday Mornin' Comin' Down",
+      "Help Me Make It Through the Night",
+      "For the Good Times",
+      "Why Me"
+    ],
+    "correctAnswer": "Why Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Small_Corners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24194",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which guitarist played alongside Terry Britten on Small Corners?",
+    "answers": [
+      "Bryn Haworth",
+      "Hank Marvin",
+      "Bruce Welch",
+      "Tim Renwick"
+    ],
+    "correctAnswer": "Bryn Haworth",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Small_Corners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24195",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which hymn closes the original Small Corners album?",
+    "answers": [
+      "Rock of Ages",
+      "When I Survey the Wondrous Cross",
+      "Amazing Grace",
+      "Abide with Me"
+    ],
+    "correctAnswer": "When I Survey the Wondrous Cross",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Gospel",
+      "Source: https://en.wikipedia.org/wiki/Small_Corners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24196",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which engineer worked on Small Corners?",
+    "answers": [
+      "Geoff Emerick",
+      "Alan Parsons",
+      "Tony Clark",
+      "Malcolm Addey"
+    ],
+    "correctAnswer": "Tony Clark",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Small_Corners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24197",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote the title track of Cliff Richard's 1978 album Green Light?",
+    "answers": [
+      "Terry Britten",
+      "Bruce Welch",
+      "Trevor Spencer",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Alan Tarney",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Green_Light_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24198",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Murray Head composition was recorded for Green Light?",
+    "answers": [
+      "Never Even Thought",
+      "One Night in Bangkok",
+      "Say It Ain't So Joe",
+      "Superstar"
+    ],
+    "correctAnswer": "Never Even Thought",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Green_Light_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24199",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer covered Green Light on her 1979 album Yvonne?",
+    "answers": [
+      "Bonnie Tyler",
+      "Yvonne Elliman",
+      "Yvonne Fair",
+      "Olivia Newton-John"
+    ],
+    "correctAnswer": "Yvonne Elliman",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Green_Light_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24200",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which earlier Cliff Richard hit was re-recorded and included as a bonus track on the 2002 Green Light reissue?",
+    "answers": [
+      "Congratulations",
+      "The Young Ones",
+      "Please Don't Tease",
+      "Living Doll"
+    ],
+    "correctAnswer": "Please Don't Tease",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Rarities",
+      "Source: https://en.wikipedia.org/wiki/Green_Light_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24201",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What position did Green Light reach on the UK albums chart?",
+    "answers": [
+      "Number 5",
+      "Number 8",
+      "Number 3",
+      "Number 25"
+    ],
+    "correctAnswer": "Number 25",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Green_Light_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24202",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which London theatre did Cliff Richard reunite with The Shadows for the concerts recorded on Thank You Very Much?",
+    "answers": [
+      "London Palladium",
+      "Royal Albert Hall",
+      "Dominion Theatre",
+      "Victoria Palace Theatre"
+    ],
+    "correctAnswer": "London Palladium",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://en.wikipedia.org/wiki/Thank_You_Very_Much_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24203",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Whose song End of the Show closes the original Thank You Very Much live album?",
+    "answers": [
+      "Mike Love",
+      "Dennis Wilson",
+      "Brian Wilson",
+      "Carl Wilson"
+    ],
+    "correctAnswer": "Dennis Wilson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Thank_You_Very_Much_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24204",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-produced Rock 'n' Roll Juvenile with Cliff Richard?",
+    "answers": [
+      "Norrie Paramor",
+      "John Farrar",
+      "Terry Britten",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Terry Britten",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Rock_'n'_Roll_Juvenile",
+      "Source: https://www.allmusic.com/album/rocknroll-juvenile-mw0000454823"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24205",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote the title track of Rock 'n' Roll Juvenile?",
+    "answers": [
+      "B. A. Robertson",
+      "Terry Britten",
+      "Alan Tarney",
+      "Cliff Richard"
+    ],
+    "correctAnswer": "Cliff Richard",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Rock_'n'_Roll_Juvenile"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24206",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which songwriter collaborated with Terry Britten on Carrie and Hot Shot?",
+    "answers": [
+      "B. A. Robertson",
+      "Chris East",
+      "Dave Townsend",
+      "Peter Sills"
+    ],
+    "correctAnswer": "B. A. Robertson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.allmusic.com/album/rocknroll-juvenile-mw0000454823"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24207",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote We Don't Talk Anymore?",
+    "answers": [
+      "B. A. Robertson",
+      "Alan Tarney",
+      "Bruce Welch",
+      "Terry Britten"
+    ],
+    "correctAnswer": "Alan Tarney",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/We_Don't_Talk_Anymore_(Cliff_Richard_song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24208",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many weeks did We Don't Talk Anymore spend at number one in the UK?",
+    "answers": [
+      "Six",
+      "Eight",
+      "Four",
+      "Two"
+    ],
+    "correctAnswer": "Four",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/We_Don't_Talk_Anymore_(Cliff_Richard_song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24209",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which group was Alan Tarney originally considering recording We Don't Talk Anymore with?",
+    "answers": [
+      "The Shadows",
+      "Marvin, Welch & Farrar",
+      "The Hollies",
+      "Tarney/Spencer Band"
+    ],
+    "correctAnswer": "Tarney/Spencer Band",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording history",
+      "Source: https://en.wikipedia.org/wiki/We_Don't_Talk_Anymore_(Cliff_Richard_song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24210",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the opening track on Rock 'n' Roll Juvenile: Monday Thru' _____.",
+    "answers": [
+      "Friday",
+      "Sunday",
+      "Thursday",
+      "Saturday"
+    ],
+    "correctAnswer": "Friday",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Rock_'n'_Roll_Juvenile"
+    ],
+    "dailyEligible": true
   }
 ];
 
