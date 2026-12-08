@@ -28,7 +28,7 @@ module.exports = [
     },
     {
         "id": "tv_64587",
-        "question": "Where are Josh and Penny running a stall in Casualty's ‘On the Edge’?",
+        "question": "Where are the ambulance service staff running a stall in Casualty's ‘On the Edge’?",
         "answers": [
             "At a shopping arcade",
             "At a sports centre",
@@ -1326,6 +1326,1470 @@ module.exports = [
             "Casualty (2001)",
             "Production",
             "Source: https://www.holby.tv/series-16/"
+        ]
+    },
+    {
+        "id": "tv_67858",
+        "question": "Which charity are staff collecting for at the sports centre in ‘On the Edge’?",
+        "answers": [
+            "The Air Ambulance Service",
+            "The Ambulance Benevolent Fund",
+            "The Royal British Legion",
+            "The British Red Cross"
+        ],
+        "correctAnswer": "The Ambulance Benevolent Fund",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: On the Edge",
+            "Source: https://www.holby.tv/s15-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67859",
+        "question": "Who directed ‘On the Edge’, the first Casualty broadcast of 2001?",
+        "answers": [
+            "Albert Barber",
+            "Paul Duane",
+            "Kate Cheeseman",
+            "Tim Holloway"
+        ],
+        "correctAnswer": "Kate Cheeseman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: On the Edge",
+            "Source: https://www.holby.tv/s15-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67860",
+        "question": "Who turns up at Chantelle's foster home unexpectedly in ‘Girl Power’?",
+        "answers": [
+            "Her grandfather",
+            "Her former teacher",
+            "Her father",
+            "Her older brother"
+        ],
+        "correctAnswer": "Her father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Guest characters",
+            "Episode: Girl Power",
+            "Source: https://www.holby.tv/s15-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67861",
+        "question": "Who wrote the January 2001 episode ‘Girl Power’?",
+        "answers": [
+            "Chris Jury",
+            "Matthew Leys",
+            "Ben Cooper",
+            "Graham Mitchell"
+        ],
+        "correctAnswer": "Matthew Leys",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Girl Power",
+            "Source: https://www.holby.tv/s15-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67862",
+        "question": "Which nurse is with Patrick when Holly comes to ask for help moving house in ‘Heart of Gold’?",
+        "answers": [
+            "Colette",
+            "Duffy",
+            "Chloe",
+            "Carol"
+        ],
+        "correctAnswer": "Carol",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: Heart of Gold",
+            "Source: https://www.holby.tv/s15-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67863",
+        "question": "Who wrote ‘Heart of Gold’, broadcast in January 2001?",
+        "answers": [
+            "Chris Jury",
+            "Ben Cooper",
+            "Len Collin",
+            "Matthew Leys"
+        ],
+        "correctAnswer": "Ben Cooper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Heart of Gold",
+            "Source: https://www.holby.tv/s15-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67864",
+        "question": "Who wrote the January 2001 episode ‘Better Safe Than Sorry’?",
+        "answers": [
+            "Len Collin",
+            "Chris Jury",
+            "Patrick Melanaphy",
+            "Matthew Leys"
+        ],
+        "correctAnswer": "Chris Jury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Better Safe Than Sorry",
+            "Source: https://www.holby.tv/s15-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67865",
+        "question": "Who wrote ‘Something from the Heart’, first broadcast in February 2001?",
+        "answers": [
+            "Simon Moss",
+            "Graham Mitchell",
+            "Patrick Melanaphy",
+            "Susan Boyd"
+        ],
+        "correctAnswer": "Graham Mitchell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Something from the Heart",
+            "Source: https://www.holby.tv/s15-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67866",
+        "question": "Why had Michael and Grieg Croft argued before Michael fell from a roof in ‘Big Mistake’?",
+        "answers": [
+            "Michael had sold their father's house",
+            "Grieg had lost the family's savings",
+            "Grieg had borrowed Michael's car",
+            "Michael was having an affair with Grieg's wife"
+        ],
+        "correctAnswer": "Michael was having an affair with Grieg's wife",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Guest cases",
+            "Episode: Big Mistake",
+            "Source: https://www.holby.tv/s15-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67867",
+        "question": "Who directed the February 2001 episode ‘Big Mistake’?",
+        "answers": [
+            "Tim Holloway",
+            "Brett Fallis",
+            "Ged Maguire",
+            "Paul Duane"
+        ],
+        "correctAnswer": "Brett Fallis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Big Mistake",
+            "Source: https://www.holby.tv/s15-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67868",
+        "question": "Who wrote the February 2001 episode ‘Ambulance Chaser’?",
+        "answers": [
+            "Simon Moss",
+            "Chris Ould",
+            "Len Collin",
+            "Susan Boyd"
+        ],
+        "correctAnswer": "Len Collin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Ambulance Chaser",
+            "Source: https://www.holby.tv/s15-e25/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67869",
+        "question": "Who directed the February 2001 episode ‘Scent of the Roses’?",
+        "answers": [
+            "Ged Maguire",
+            "Nic Phillips",
+            "Tim Leandro",
+            "Julie Edwards"
+        ],
+        "correctAnswer": "Julie Edwards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Scent of the Roses",
+            "Source: https://www.holby.tv/s15-e26/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67870",
+        "question": "Who chooses to stay beside Duffy on the ward in ‘Breaking Point’?",
+        "answers": [
+            "Andrew",
+            "Patrick",
+            "Charlie",
+            "Dan"
+        ],
+        "correctAnswer": "Andrew",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Relationships",
+            "Episode: Breaking Point",
+            "Source: https://www.holby.tv/s15-e27/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67871",
+        "question": "Who wrote the February 2001 episode ‘Breaking Point’?",
+        "answers": [
+            "Susan Boyd",
+            "Simon Moss",
+            "Suzie Smith",
+            "Isabelle Grey"
+        ],
+        "correctAnswer": "Isabelle Grey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Breaking Point",
+            "Source: https://www.holby.tv/s15-e27/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67872",
+        "question": "Which patient is being treated in resus as ‘Lost and Found’ opens?",
+        "answers": [
+            "Michael Croft",
+            "Davey Turner",
+            "Joe Bickman",
+            "Luke Cunningham"
+        ],
+        "correctAnswer": "Joe Bickman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Guest characters",
+            "Episode: Lost and Found",
+            "Source: https://www.holby.tv/s15-e28/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67873",
+        "question": "Who wrote ‘Lost and Found’, the March 2001 episode in which Anna Paul arrives?",
+        "answers": [
+            "Isabelle Grey",
+            "Simon Moss",
+            "Suzie Smith",
+            "Chris Ould"
+        ],
+        "correctAnswer": "Simon Moss",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Lost and Found",
+            "Source: https://www.holby.tv/s15-e28/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67874",
+        "question": "Who wrote ‘Kindness of Strangers’, first shown in March 2001?",
+        "answers": [
+            "Chris Ould",
+            "Suzie Smith",
+            "Simon Moss",
+            "Jeff Povey"
+        ],
+        "correctAnswer": "Suzie Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Kindness of Strangers",
+            "Source: https://www.holby.tv/s15-e29/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67875",
+        "question": "What does Tom offer to lend Holly after she likes the music he plays in the car in ‘Only You’?",
+        "answers": [
+            "A record player",
+            "A radio",
+            "A concert DVD",
+            "A CD"
+        ],
+        "correctAnswer": "A CD",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: Only You",
+            "Source: https://www.holby.tv/s15-e30/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67876",
+        "question": "Who wrote ‘Only You’, the March 2001 episode in which Holly visits Tom's home?",
+        "answers": [
+            "Katharine Way",
+            "Carolyn Sally Jones",
+            "Suzie Smith",
+            "Chris Ould"
+        ],
+        "correctAnswer": "Chris Ould",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Only You",
+            "Source: https://www.holby.tv/s15-e30/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67877",
+        "question": "Who played Len Turner in ‘Allied Forces’?",
+        "answers": [
+            "Paul McGann",
+            "Peter Martin",
+            "Gary Cross",
+            "Stuart Mackie"
+        ],
+        "correctAnswer": "Peter Martin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Guest cast",
+            "Episode: Allied Forces",
+            "Source: https://www.holby.tv/s15-e31/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67878",
+        "question": "Who directed ‘Allied Forces’, first broadcast in March 2001?",
+        "answers": [
+            "Paul Duane",
+            "Patrick Tucker",
+            "Paul Murton",
+            "Alan Wareing"
+        ],
+        "correctAnswer": "Patrick Tucker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Allied Forces",
+            "Source: https://www.holby.tv/s15-e31/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67879",
+        "question": "What does Luke say about how he and Penny are related in ‘Heroes and Villains’?",
+        "answers": [
+            "They are cousins",
+            "They are step-siblings",
+            "They share a mother",
+            "They share a father"
+        ],
+        "correctAnswer": "They share a father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Family",
+            "Episode: Heroes and Villains",
+            "Source: https://www.holby.tv/s15-e32/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67880",
+        "question": "Who wrote ‘Heroes and Villains’, the March 2001 episode in which Luke visits Penny?",
+        "answers": [
+            "Carolyn Sally Jones",
+            "Chris Webb",
+            "Katharine Way",
+            "Jeff Povey"
+        ],
+        "correctAnswer": "Carolyn Sally Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Heroes and Villains",
+            "Source: https://www.holby.tv/s15-e32/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67881",
+        "question": "What does Penny's father run on the farm visited in ‘The Long Road Home’?",
+        "answers": [
+            "A wildlife rescue centre",
+            "A holiday camp for families",
+            "An activity centre for inner-city children",
+            "A dairy training school"
+        ],
+        "correctAnswer": "An activity centre for inner-city children",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Family",
+            "Episode: The Long Road Home",
+            "Source: https://www.holby.tv/s15-e33/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67882",
+        "question": "Who wrote the April 2001 episode ‘The Long Road Home’?",
+        "answers": [
+            "Chris Webb",
+            "Carolyn Sally Jones",
+            "Jeff Povey",
+            "Katharine Way"
+        ],
+        "correctAnswer": "Jeff Povey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: The Long Road Home",
+            "Source: https://www.holby.tv/s15-e33/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67883",
+        "question": "Who wrote the April 2001 episode ‘Mix and Match’?",
+        "answers": [
+            "Chris Webb",
+            "Jeff Povey",
+            "Katharine Way",
+            "Simon Moss"
+        ],
+        "correctAnswer": "Chris Webb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Mix and Match",
+            "Source: https://www.holby.tv/s15-e34/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67884",
+        "question": "What kind of home does Chloe buy with her inheritance in ‘Breaking the Spell – Part One’?",
+        "answers": [
+            "A flat above a shop",
+            "A camper van",
+            "A cottage",
+            "A houseboat"
+        ],
+        "correctAnswer": "A houseboat",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: Breaking the Spell – Part One",
+            "Source: https://www.holby.tv/s15-e35/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67885",
+        "question": "Who wrote both parts of ‘Breaking the Spell’, shown in April 2001?",
+        "answers": [
+            "Chris Webb",
+            "Jeff Povey",
+            "Chris Ould",
+            "Katharine Way"
+        ],
+        "correctAnswer": "Katharine Way",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Breaking the Spell – Part One",
+            "Source: https://www.holby.tv/s15-e35/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67886",
+        "question": "Whom does Patrick initially suspect after finding Holly's car smashed up in ‘Breaking the Spell – Part Two’?",
+        "answers": [
+            "Ed Jameson",
+            "Dan Robinson",
+            "Tom Harvey",
+            "Jack Vincent"
+        ],
+        "correctAnswer": "Ed Jameson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: Breaking the Spell – Part Two",
+            "Source: https://www.holby.tv/s15-e36/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_15"
+        ]
+    },
+    {
+        "id": "tv_67887",
+        "question": "Which passenger's airway does Nikki clear after the crash in ‘Holding the Baby’?",
+        "answers": [
+            "Danny",
+            "Jeff",
+            "Kenny",
+            "Ben"
+        ],
+        "correctAnswer": "Kenny",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Rescues",
+            "Episode: Holding the Baby",
+            "Source: https://www.holby.tv/s16-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67888",
+        "question": "Who directed ‘Holding the Baby’, the first episode of Casualty's sixteenth series?",
+        "answers": [
+            "Adrian Bean",
+            "Paul Duane",
+            "Tim Leandro",
+            "Sue Dunderdale"
+        ],
+        "correctAnswer": "Adrian Bean",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Holding the Baby",
+            "Source: https://www.holby.tv/s16-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67889",
+        "question": "Who comes to A&E after her brother Danny Oldfield dies in ‘Dirty Laundry’?",
+        "answers": [
+            "Lynn",
+            "Natalie",
+            "Rachel",
+            "Joanna"
+        ],
+        "correctAnswer": "Lynn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Guest characters",
+            "Episode: Dirty Laundry",
+            "Source: https://www.holby.tv/s16-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67890",
+        "question": "Who suspends Josh from driving in ‘Dirty Laundry’?",
+        "answers": [
+            "Jan Goddard",
+            "Max Gallagher",
+            "Jeff McGuire",
+            "Charlie Fairhead"
+        ],
+        "correctAnswer": "Jeff McGuire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Hospital administration",
+            "Episode: Dirty Laundry",
+            "Source: https://www.holby.tv/s16-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67891",
+        "question": "Where does a motorcyclist shoot a cashier before crashing his bike in the September 2001 episode ‘All’s Fair’?",
+        "answers": [
+            "A petrol station",
+            "A supermarket",
+            "A railway station",
+            "A betting shop"
+        ],
+        "correctAnswer": "A petrol station",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Guest cases",
+            "Episode: All's Fair",
+            "Source: https://www.holby.tv/s16-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67892",
+        "question": "Who directed the September 2001 Casualty episode ‘All’s Fair’?",
+        "answers": [
+            "Tim Leandro",
+            "Adrian Bean",
+            "Paul Wroblewski",
+            "Paul Duane"
+        ],
+        "correctAnswer": "Paul Wroblewski",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: All's Fair",
+            "Source: https://www.holby.tv/s16-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67893",
+        "question": "What collapses at the building site that Comfort and Nikki attend in ‘Crash Course’?",
+        "answers": [
+            "A crane",
+            "A tower wall",
+            "Scaffolding",
+            "A roof truss"
+        ],
+        "correctAnswer": "Scaffolding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Rescues",
+            "Episode: Crash Course",
+            "Source: https://www.holby.tv/s16-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67894",
+        "question": "Who wrote the October 2001 episode ‘Crash Course’?",
+        "answers": [
+            "Dan Sefton",
+            "Jo O'Keefe",
+            "Paul Cornell",
+            "Peter Mills"
+        ],
+        "correctAnswer": "Paul Cornell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Crash Course",
+            "Source: https://www.holby.tv/s16-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67895",
+        "question": "What is the profession of Jane's husband James, who challenges Lara's decision to deliver their baby in resus in ‘Bringing Up Baby’?",
+        "answers": [
+            "Paramedic",
+            "Anaesthetist",
+            "Midwife",
+            "Solicitor"
+        ],
+        "correctAnswer": "Midwife",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Guest characters",
+            "Episode: Bringing Up Baby",
+            "Source: https://www.holby.tv/s16-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67896",
+        "question": "Who wrote ‘Bringing Up Baby’, broadcast in October 2001?",
+        "answers": [
+            "Paul Cornell",
+            "Peter Mills",
+            "Jo O'Keefe",
+            "Dan Sefton"
+        ],
+        "correctAnswer": "Dan Sefton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Bringing Up Baby",
+            "Source: https://www.holby.tv/s16-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67897",
+        "question": "Who returns the money Max thinks Amanda's son has taken in ‘White Lies’?",
+        "answers": [
+            "Nikki",
+            "Lara",
+            "Colette",
+            "Anna"
+        ],
+        "correctAnswer": "Colette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: White Lies",
+            "Source: https://www.holby.tv/s16-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67898",
+        "question": "Who wrote the October 2001 episode ‘White Lies’?",
+        "answers": [
+            "Paul Cornell",
+            "Peter Mills",
+            "Dan Sefton",
+            "Jo O'Keefe"
+        ],
+        "correctAnswer": "Peter Mills",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: White Lies",
+            "Source: https://www.holby.tv/s16-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67899",
+        "question": "Which colleague posts Josh's resignation letter in ‘Facing the Future’?",
+        "answers": [
+            "Rachel",
+            "Comfort",
+            "Colette",
+            "Nikki"
+        ],
+        "correctAnswer": "Colette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: Facing the Future",
+            "Source: https://www.holby.tv/s16-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67900",
+        "question": "Who directed the October 2001 episode ‘Facing the Future’?",
+        "answers": [
+            "Paul Wroblewski",
+            "Reza Moradi",
+            "Nic Phillips",
+            "Sue Dunderdale"
+        ],
+        "correctAnswer": "Nic Phillips",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Facing the Future",
+            "Source: https://www.holby.tv/s16-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67901",
+        "question": "Who is fronting a video at Holby when she faints in ‘For My Next Trick’?",
+        "answers": [
+            "Anna Paul",
+            "Louise Shaw",
+            "Natalie",
+            "Joanna"
+        ],
+        "correctAnswer": "Louise Shaw",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Guest characters",
+            "Episode: For My Next Trick",
+            "Source: https://www.holby.tv/s16-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67902",
+        "question": "Who co-wrote ‘For My Next Trick’, broadcast in November 2001?",
+        "answers": [
+            "Suzie Smith and Jeff Povey",
+            "Clive Dawson and Stephen McAteer",
+            "Rachel Gretton and Vicky Cleaver",
+            "Andrew Rattenbury and Katharine Way"
+        ],
+        "correctAnswer": "Rachel Gretton and Vicky Cleaver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: For My Next Trick",
+            "Source: https://www.holby.tv/s16-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67903",
+        "question": "Who wrote the November 2001 episode ‘Distant Elephants’?",
+        "answers": [
+            "Maurice Bessman",
+            "Leslie Stewart",
+            "Chris Webb",
+            "Edel Brosnan"
+        ],
+        "correctAnswer": "Leslie Stewart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Distant Elephants",
+            "Source: https://www.holby.tv/s16-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67904",
+        "question": "What does the team give Duffy when she comes back to work in ‘It’s a Family Affair’?",
+        "answers": [
+            "A new watch",
+            "Flowers",
+            "A cake",
+            "A photo album"
+        ],
+        "correctAnswer": "Flowers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Arrivals",
+            "Episode: It's a Family Affair",
+            "Source: https://www.holby.tv/s16-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67905",
+        "question": "Who wrote ‘It’s a Family Affair’, broadcast in November 2001?",
+        "answers": [
+            "Leslie Stewart",
+            "Chris Webb",
+            "Edel Brosnan",
+            "Ginnie Hole"
+        ],
+        "correctAnswer": "Chris Webb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: It's a Family Affair",
+            "Source: https://www.holby.tv/s16-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67906",
+        "question": "Who wrote the November 2001 Casualty episode titled ‘The Morning After’?",
+        "answers": [
+            "Christopher Reason",
+            "Chris Webb",
+            "Maurice Bessman",
+            "Edel Brosnan"
+        ],
+        "correctAnswer": "Edel Brosnan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: The Morning After",
+            "Source: https://www.holby.tv/s16-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67907",
+        "question": "What job does Jack want Charlie to give his brother Tony a reference for in ‘Best Intentions’?",
+        "answers": [
+            "Security guard",
+            "Ambulance technician",
+            "Hospital porter",
+            "Receptionist"
+        ],
+        "correctAnswer": "Security guard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: Best Intentions",
+            "Source: https://www.holby.tv/s16-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67908",
+        "question": "Who wrote ‘Best Intentions’, first shown in December 2001?",
+        "answers": [
+            "Maurice Bessman",
+            "Edel Brosnan",
+            "Ginnie Hole",
+            "Stuart Morris"
+        ],
+        "correctAnswer": "Maurice Bessman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Best Intentions",
+            "Source: https://www.holby.tv/s16-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67909",
+        "question": "What cover story does Chloe give to explain Anna's injuries in ‘Someone to Watch Over Me’?",
+        "answers": [
+            "Anna hurt herself at the gym",
+            "Anna slipped on a wet pavement",
+            "Anna fell off her bicycle",
+            "Anna fell down some stairs"
+        ],
+        "correctAnswer": "Anna fell down some stairs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: Someone to Watch Over Me",
+            "Source: https://www.holby.tv/s16-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67910",
+        "question": "Who directed the December 2001 episode ‘Someone to Watch Over Me’?",
+        "answers": [
+            "Ian White",
+            "Nic Phillips",
+            "Reza Moradi",
+            "Jim O'Hanlon"
+        ],
+        "correctAnswer": "Nic Phillips",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Someone to Watch Over Me",
+            "Source: https://www.holby.tv/s16-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67911",
+        "question": "Where does Natalie give birth in ‘Happily Ever After’?",
+        "answers": [
+            "In a hotel room",
+            "In an ambulance",
+            "In the hospital car park",
+            "In her own living room"
+        ],
+        "correctAnswer": "In an ambulance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Births",
+            "Episode: Happily Ever After",
+            "Source: https://www.holby.tv/s16-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67912",
+        "question": "Who wrote the December 2001 episode ‘Happily Ever After’?",
+        "answers": [
+            "Patrick Melanaphy",
+            "Maurice Bessman",
+            "Ginnie Hole",
+            "Stuart Morris"
+        ],
+        "correctAnswer": "Ginnie Hole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Happily Ever After",
+            "Source: https://www.holby.tv/s16-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67913",
+        "question": "What is the name of Natalie's foster mother, who visits her on the ward in ‘Life and Soul’?",
+        "answers": [
+            "Louise",
+            "Jan",
+            "Sue",
+            "Amanda"
+        ],
+        "correctAnswer": "Sue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Family",
+            "Episode: Life and Soul",
+            "Source: https://www.holby.tv/s16-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67914",
+        "question": "Which pair wrote ‘Life and Soul’, the episode featuring Josh and Colette's wedding?",
+        "answers": [
+            "Clive Dawson and Stephen McAteer",
+            "Andrew Rattenbury and Katharine Way",
+            "Rachel Gretton and Vicky Cleaver",
+            "Suzie Smith and Jeff Povey"
+        ],
+        "correctAnswer": "Andrew Rattenbury and Katharine Way",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Life and Soul",
+            "Source: https://www.holby.tv/s16-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67915",
+        "question": "Who wants to press charges after Patrick and Greg fight in resus in ‘Consequences’?",
+        "answers": [
+            "Max",
+            "Lara",
+            "Charlie",
+            "Jan"
+        ],
+        "correctAnswer": "Charlie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Staff storylines",
+            "Episode: Consequences",
+            "Source: https://www.holby.tv/s16-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67916",
+        "question": "Who wrote ‘Consequences’, the Boxing Day 2001 episode?",
+        "answers": [
+            "Maurice Bessman",
+            "Patrick Melanaphy",
+            "Stuart Morris",
+            "Ginnie Hole"
+        ],
+        "correctAnswer": "Stuart Morris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Consequences",
+            "Source: https://www.holby.tv/s16-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67917",
+        "question": "What is the name of Lara's boyfriend who is with her at the cottage in ‘Playing with Fire’?",
+        "answers": [
+            "Greg",
+            "Tony",
+            "Lenny",
+            "Craig"
+        ],
+        "correctAnswer": "Craig",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Guest characters",
+            "Episode: Playing with Fire",
+            "Source: https://www.holby.tv/s16-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67918",
+        "question": "Who wrote ‘Playing with Fire’, the last Casualty broadcast of 2001?",
+        "answers": [
+            "Ginnie Hole",
+            "Stuart Morris",
+            "Patrick Melanaphy",
+            "Leslie Stewart"
+        ],
+        "correctAnswer": "Patrick Melanaphy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2001",
+            "Casualty (2001)",
+            "Production",
+            "Episode: Playing with Fire",
+            "Source: https://www.holby.tv/s16-e17/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
         ]
     }
 ];

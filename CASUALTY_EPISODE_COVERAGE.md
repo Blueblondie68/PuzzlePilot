@@ -401,6 +401,48 @@ The specialist recap and [transmission listing](https://thetvdb.com/series/casua
 
 The Travelling Light recap and episode tables disagree on the writer credit. No question was added on that credit. The programme’s UK number-one theme sample remains covered in the original pack.
 
+## 2001 · Pack 1168
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 6 Jan | [On the Edge](https://www.holby.tv/s15-e19/) | 64586, 64587 | 67858, 67859 | Recap names Fin and Penny at the stall. Check the original scene and sports centre location |
+| 13 Jan | [Girl Power](https://www.holby.tv/s15-e20/) | 64588 | 67860, 67861 | Verify Beth’s later outcome and house location |
+| 20 Jan | [Heart of Gold](https://www.holby.tv/s15-e21/) | 64589 | 67862, 67863 | Confirm the original guest billing and patient outcomes |
+| 27 Jan | [Better Safe Than Sorry](https://www.holby.tv/s15-e22/) | 64590 | 67864 | Confirm infection testing and patient outcomes |
+| 2 Feb | [Something from the Heart](https://www.holby.tv/s15-e23/) | 64591 | 67865 | Identify the explosion filming location and guest credits |
+| 3 Feb | [Big Mistake](https://www.holby.tv/s15-e24/) | 64592 | 67866, 67867 | Verify the roof location and the Croft brothers’ outcomes |
+| 10 Feb | [Ambulance Chaser](https://www.holby.tv/s15-e25/) | 64593 | 67868 | Verify the transfer route and patient outcome |
+| 17 Feb | [Scent of the Roses](https://www.holby.tv/s15-e26/) | 64594 | 67869 | Confirm the exercise location and other cases |
+| 24 Feb | [Breaking Point](https://www.holby.tv/s15-e27/) | 64595 | 67870, 67871 | Confirm Duffy’s clinical timeline and guest credits |
+| 3 Mar | [Lost and Found](https://www.holby.tv/s15-e28/) | 64596, 64597 | 67872, 67873 | Confirm Joe’s outcome and minor guest roles |
+| 10 Mar | [Kindness of Strangers](https://www.holby.tv/s15-e29/) | 64598 | 67874 | Verify the other patient cases and cast |
+| 17 Mar | [Only You](https://www.holby.tv/s15-e30/) | 64599 | 67875, 67876 | Confirm driving locations and other guests |
+| 24 Mar | [Allied Forces](https://www.holby.tv/s15-e31/) | 64600, 64601 | 67877, 67878 | Check the guest cast against original end credits |
+| 31 Mar | [Heroes and Villains](https://www.holby.tv/s15-e32/) | 64602 | 67879, 67880 | Verify Luke’s credit and the other patient outcomes |
+| 7 Apr | [The Long Road Home](https://www.holby.tv/s15-e33/) | 64603 | 67881, 67882 | Verify the farm and sports facilities used in filming |
+| 14 Apr | [Mix and Match](https://www.holby.tv/s15-e34/) | 64604 | 67883 | Confirm the guest cast and patient outcomes |
+| 21 Apr | [Breaking the Spell – Part One](https://www.holby.tv/s15-e35/) | 64605 | 67884, 67885 | Verify houseboat filming and Janine’s exact role |
+| 28 Apr | [Breaking the Spell – Part Two](https://www.holby.tv/s15-e36/) | 64606, 64607 | 67886 | Confirm disused hospital filming and other case outcomes |
+| 15 Sep | [Holding the Baby](https://www.holby.tv/s16-e1/) | 64608, 64609, 64610, 64611, 64634, 64635 | 67887, 67888 | Locate the rail bridge shoot and check other passenger credits |
+| 22 Sep | [Dirty Laundry](https://www.holby.tv/s16-e2/) | 64612 | 67889, 67890 | Confirm crash investigation timeline and other guest roles |
+| 29 Sep | [All's Fair](https://www.holby.tv/s16-e3/) | 64613, 64614, 64636 | 67891, 67892 | Resolve Lara’s first episode against BBC records and verify petrol station location |
+| 6 Oct | [Crash Course](https://www.holby.tv/s16-e4/) | 64615 | 67893, 67894 | Confirm the scaffold filming site and patient outcomes |
+| 13 Oct | [Bringing Up Baby](https://www.holby.tv/s16-e5/) | 64616 | 67895, 67896 | Confirm Jane and baby’s outcomes and guest cast |
+| 20 Oct | [White Lies](https://www.holby.tv/s16-e6/) | 64617 | 67897, 67898 | Verify racing footage and minor guest billing |
+| 27 Oct | [Facing the Future](https://www.holby.tv/s16-e7/) | 64618 | 67899, 67900 | Verify funeral venue and guest credits |
+| 3 Nov | [For My Next Trick](https://www.holby.tv/s16-e8/) | 64619 | 67901, 67902 | Identify the filming references and other guests |
+| 10 Nov | [Distant Elephants](https://www.holby.tv/s16-e9/) | 64620 | 67903 | Confirm original guest credits and road location |
+| 17 Nov | [It's a Family Affair](https://www.holby.tv/s16-e10/) | 64621 | 67904, 67905 | Verify family guest billing and other patients |
+| 24 Nov | [The Morning After](https://www.holby.tv/s16-e11/) | 64622, 64623 | 67906 | Confirm Ben’s later care and original guest billing |
+| 1 Dec | [Best Intentions](https://www.holby.tv/s16-e12/) | 64624 | 67907, 67908 | Verify boxing gym and security recruitment credits |
+| 8 Dec | [Someone to Watch Over Me](https://www.holby.tv/s16-e13/) | 64625, 64626 | 67909, 67910 | Verify warehouse location and minor patient cast |
+| 15 Dec | [Happily Ever After](https://www.holby.tv/s16-e14/) | 64627 | 67911, 67912 | Identify hen-night venue and birth filming details |
+| 22 Dec | [Life and Soul](https://www.holby.tv/s16-e15/) | 64628, 64629, 64630, 64637, 64638 | 67913, 67914 | Check chapel footage and surviving guest credits |
+| 26 Dec | [Consequences](https://www.holby.tv/s16-e16/) | 64631 | 67915, 67916 | Verify pub location and police case chronology |
+| 29 Dec | [Playing with Fire](https://www.holby.tv/s16-e17/) | 64632, 64633 | 67917, 67918 | Confirm the lake location and minor guest credits |
+
+The recap for On the Edge names Fin and Penny at the stall. The original question about its location retains its ID and answer with the staff names removed pending review of the broadcast.
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.
