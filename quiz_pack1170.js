@@ -1345,5 +1345,1566 @@ module.exports = [
             "Related programmes",
             "Source: https://en.wikipedia.org/wiki/Holby_City"
         ]
+    },
+    {
+        "id": "tv_67919",
+        "question": "Who wrote ‘Checking In, Checking Out’, the first Casualty episode of 2002?",
+        "answers": [
+            "Paul Cornell",
+            "Andrew Holden",
+            "Dan Sefton",
+            "David Lane"
+        ],
+        "correctAnswer": "Dan Sefton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Checking In, Checking Out",
+            "Source: https://www.holby.tv/s16-e18/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67920",
+        "question": "Whom does Chloe confide in when the police are looking into Lewis's escape in ‘Blowing the Whistle’?",
+        "answers": [
+            "Duffy",
+            "Anna",
+            "Lara",
+            "Colette"
+        ],
+        "correctAnswer": "Anna",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Staff storylines",
+            "Episode: Blowing the Whistle",
+            "Source: https://www.holby.tv/s16-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67921",
+        "question": "Who wrote the January 2002 episode ‘Blowing the Whistle’?",
+        "answers": [
+            "David Lane",
+            "Paul Cornell",
+            "Dan Sefton",
+            "Andrew Holden"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Blowing the Whistle",
+            "Source: https://www.holby.tv/s16-e19/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67922",
+        "question": "What condition is Ian suffering from when the ambulance crew are called to his flat in ‘You're Going Home in the Back of an Ambulance’?",
+        "answers": [
+            "A pulmonary embolism",
+            "A stroke",
+            "An asthma attack",
+            "Appendicitis"
+        ],
+        "correctAnswer": "A pulmonary embolism",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Patient cases",
+            "Episode: You're Going Home in the Back of an Ambulance",
+            "Source: https://www.holby.tv/s16-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67923",
+        "question": "Whose place out on observation does Chloe take in the January 2002 episode ‘You're Going Home in the Back of an Ambulance’?",
+        "answers": [
+            "Anna's",
+            "Colette's",
+            "Duffy's",
+            "Lara's"
+        ],
+        "correctAnswer": "Anna's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Staff storylines",
+            "Episode: You're Going Home in the Back of an Ambulance",
+            "Source: https://www.holby.tv/s16-e20/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67924",
+        "question": "Who wrote the January 2002 episode of Casualty titled ‘Only the Lonely’?",
+        "answers": [
+            "Dan Sefton",
+            "David Lane",
+            "Edel Brosnan",
+            "Leslie Stewart"
+        ],
+        "correctAnswer": "David Lane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Only the Lonely",
+            "Source: https://www.holby.tv/s16-e21/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67925",
+        "question": "What breaks down in A&E in ‘In the Heat of the Night’?",
+        "answers": [
+            "The boiler",
+            "The lift",
+            "The main telephone switchboard",
+            "The X-ray machine"
+        ],
+        "correctAnswer": "The boiler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Staff storylines",
+            "Episode: In the Heat of the Night",
+            "Source: https://www.holby.tv/s16-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67926",
+        "question": "Where has Lara been on a course before returning in ‘In the Heat of the Night’?",
+        "answers": [
+            "Dublin",
+            "Cardiff",
+            "Belfast",
+            "Edinburgh"
+        ],
+        "correctAnswer": "Dublin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Career",
+            "Episode: In the Heat of the Night",
+            "Source: https://www.holby.tv/s16-e22/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67927",
+        "question": "What is Mr Evvans's occupation in ‘Acceptance’?",
+        "answers": [
+            "Teacher",
+            "Solicitor",
+            "Architect",
+            "Taxi driver"
+        ],
+        "correctAnswer": "Solicitor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Guest characters",
+            "Episode: Acceptance",
+            "Source: https://www.holby.tv/s16-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67928",
+        "question": "Which sport is Mr Evvans playing when he breaks his wrist in ‘Acceptance’?",
+        "answers": [
+            "Squash",
+            "Tennis",
+            "Golf",
+            "Badminton"
+        ],
+        "correctAnswer": "Squash",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Guest cases",
+            "Episode: Acceptance",
+            "Source: https://www.holby.tv/s16-e23/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67929",
+        "question": "From which country has Charlie just returned in ‘Nobody's Perfect’, broadcast in February 2002?",
+        "answers": [
+            "Canada",
+            "Australia",
+            "New Zealand",
+            "The United States"
+        ],
+        "correctAnswer": "Canada",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Staff storylines",
+            "Episode: Nobody's Perfect",
+            "Source: https://www.holby.tv/s16-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67930",
+        "question": "What toy does Nikki bring Jack while he waits for his operation in ‘Nobody's Perfect’?",
+        "answers": [
+            "A bear",
+            "A tiger",
+            "A lion",
+            "A rabbit"
+        ],
+        "correctAnswer": "A tiger",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Staff storylines",
+            "Episode: Nobody's Perfect",
+            "Source: https://www.holby.tv/s16-e24/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67931",
+        "question": "Whom does Katid call an ambulance for in ‘What Becomes of the Broken Hearted?’",
+        "answers": [
+            "Her son Ian",
+            "Her husband Madjek",
+            "Her brother Scott",
+            "Her neighbour Alan"
+        ],
+        "correctAnswer": "Her husband Madjek",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Guest characters",
+            "Episode: What Becomes of the Broken Hearted?",
+            "Source: https://www.holby.tv/s16-e25/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67932",
+        "question": "Who wrote the February 2002 episode ‘What Becomes of the Broken Hearted?’?",
+        "answers": [
+            "David Joss Buckley",
+            "Edel Brosnan",
+            "Stephen McAteer",
+            "Jo O'Keefe"
+        ],
+        "correctAnswer": "Stephen McAteer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: What Becomes of the Broken Hearted?",
+            "Source: https://www.holby.tv/s16-e25/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67933",
+        "question": "What do the youths steal from patients in reception in ‘Life Incognito’?",
+        "answers": [
+            "Their bags",
+            "Their coats",
+            "Their medication",
+            "Their shoes"
+        ],
+        "correctAnswer": "Their bags",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Guest cases",
+            "Episode: Life Incognito",
+            "Source: https://www.holby.tv/s16-e26/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67934",
+        "question": "Who wrote the March 2002 episode ‘Life Incognito’?",
+        "answers": [
+            "Leslie Stewart",
+            "Tony McHale",
+            "Peter Mills",
+            "Paul Cornell"
+        ],
+        "correctAnswer": "Tony McHale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Life Incognito",
+            "Source: https://www.holby.tv/s16-e26/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67935",
+        "question": "Where does Dillon take Gemma in ‘You Can't Take Them All Home With You’?",
+        "answers": [
+            "A police station",
+            "A hostel",
+            "A railway station",
+            "A guest house"
+        ],
+        "correctAnswer": "A hostel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Staff storylines",
+            "Episode: You Can't Take Them All Home With You",
+            "Source: https://www.holby.tv/s16-e27/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67936",
+        "question": "What role does Tony start in ‘You Can't Take Them All Home With You’?",
+        "answers": [
+            "Emergency department assistant",
+            "Ambulance technician",
+            "Security guard",
+            "Junior doctor"
+        ],
+        "correctAnswer": "Emergency department assistant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Career",
+            "Episode: You Can't Take Them All Home With You",
+            "Source: https://www.holby.tv/s16-e27/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67937",
+        "question": "What causes a businessman to crash on the motorway in ‘Past, Present, Future’?",
+        "answers": [
+            "He swerves to miss a dog",
+            "He falls asleep at the wheel",
+            "His brakes fail",
+            "His tyre bursts"
+        ],
+        "correctAnswer": "He falls asleep at the wheel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Accidents",
+            "Episode: Past, Present, Future",
+            "Source: https://www.holby.tv/s16-e28/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67938",
+        "question": "Who wrote the March 2002 episode ‘Past, Present, Future’?",
+        "answers": [
+            "Tony McHale",
+            "Peter Mills",
+            "Leslie Stewart",
+            "Paul Cornell"
+        ],
+        "correctAnswer": "Paul Cornell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Past, Present, Future",
+            "Source: https://www.holby.tv/s16-e28/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67939",
+        "question": "What is the first name of Patrick's father, who asks to see where his son worked in ‘Memories’?",
+        "answers": [
+            "Eddie",
+            "David",
+            "Harry",
+            "Gordon"
+        ],
+        "correctAnswer": "Gordon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Family",
+            "Episode: Memories",
+            "Source: https://www.holby.tv/s16-e29/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67940",
+        "question": "Which doctor arrives in a tuxedo on the day of Patrick's funeral in ‘Memories’?",
+        "answers": [
+            "Andrew Bower",
+            "Simon Kaminski",
+            "Harry Harper",
+            "Max Gallagher"
+        ],
+        "correctAnswer": "Simon Kaminski",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Arrivals",
+            "Episode: Memories",
+            "Source: https://www.holby.tv/s16-e29/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67941",
+        "question": "What medical equipment do the youths take after stealing the ambulance in ‘Hearts and Minds’?",
+        "answers": [
+            "A defibrillator",
+            "A spinal board",
+            "An oxygen mask",
+            "A suction pump"
+        ],
+        "correctAnswer": "A defibrillator",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Guest cases",
+            "Episode: Hearts and Minds",
+            "Source: https://www.holby.tv/s16-e30/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67942",
+        "question": "Which pair wrote the March 2002 episode ‘Hearts and Minds’?",
+        "answers": [
+            "Andrew Rattenbury and Katharine Way",
+            "Danny McCahon and David Lane",
+            "Paul Cornell and Peter Mills",
+            "Clive Dawson and Stephen McAteer"
+        ],
+        "correctAnswer": "Danny McCahon and David Lane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Hearts and Minds",
+            "Source: https://www.holby.tv/s16-e30/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67943",
+        "question": "How long does Alan wait to hear that his brother has died in ‘Dominoes’?",
+        "answers": [
+            "One hour",
+            "Six hours",
+            "Three hours",
+            "Twelve hours"
+        ],
+        "correctAnswer": "Six hours",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Guest cases",
+            "Episode: Dominoes",
+            "Source: https://www.holby.tv/s16-e31/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67944",
+        "question": "Who wrote ‘Dominoes’, broadcast in April 2002?",
+        "answers": [
+            "Edel Brosnan",
+            "James Wood",
+            "Colin Wyatt",
+            "David Joss Buckley"
+        ],
+        "correctAnswer": "James Wood",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Dominoes",
+            "Source: https://www.holby.tv/s16-e31/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67945",
+        "question": "How many wards close when the virus hits Holby in ‘Waving Not Drowning’?",
+        "answers": [
+            "Two",
+            "One",
+            "Three",
+            "Four"
+        ],
+        "correctAnswer": "Two",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Hospital administration",
+            "Episode: Waving Not Drowning",
+            "Source: https://www.holby.tv/s16-e32/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67946",
+        "question": "Who wrote the April 2002 episode ‘Waving Not Drowning’?",
+        "answers": [
+            "Colin Wyatt",
+            "James Wood",
+            "Edel Brosnan",
+            "David Joss Buckley"
+        ],
+        "correctAnswer": "Edel Brosnan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Waving Not Drowning",
+            "Source: https://www.holby.tv/s16-e32/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67947",
+        "question": "Where does Jan persuade Max to put mobile beds during the outbreak in ‘Big Rocks and Very Hard Places’?",
+        "answers": [
+            "In the ambulance station",
+            "In the chapel",
+            "In the corridors",
+            "In the staff room"
+        ],
+        "correctAnswer": "In the corridors",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Hospital administration",
+            "Episode: Big Rocks and Very Hard Places",
+            "Source: https://www.holby.tv/s16-e33/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67948",
+        "question": "Who demands Jan's resignation at the press conference in ‘Scapegoat’?",
+        "answers": [
+            "Harry",
+            "Charlie",
+            "Max",
+            "Justine"
+        ],
+        "correctAnswer": "Justine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Hospital administration",
+            "Episode: Scapegoat",
+            "Source: https://www.holby.tv/s16-e34/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67949",
+        "question": "Who directed the April 2002 episode ‘Scapegoat’?",
+        "answers": [
+            "Adrian Bean",
+            "Graham Wetherell",
+            "Gwennan Sage",
+            "Andy Hay"
+        ],
+        "correctAnswer": "Andy Hay",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Scapegoat",
+            "Source: https://www.holby.tv/s16-e34/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67950",
+        "question": "Who wrote ‘Too Close for Comfort’, broadcast in May 2002?",
+        "answers": [
+            "David Joss Buckley",
+            "Ann Marie Di Mambro",
+            "Colin Wyatt",
+            "Leslie Stewart"
+        ],
+        "correctAnswer": "Colin Wyatt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Too Close for Comfort",
+            "Source: https://www.holby.tv/s16-e35/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67951",
+        "question": "Who wrote the May 2002 episode ‘The Sting’?",
+        "answers": [
+            "Leslie Stewart",
+            "Colin Wyatt",
+            "Andrew Holden",
+            "Ann Marie Di Mambro"
+        ],
+        "correctAnswer": "Leslie Stewart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: The Sting",
+            "Source: https://www.holby.tv/s16-e36/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67952",
+        "question": "What is the name of the pregnant woman Duffy nearly runs over in ‘Denial’?",
+        "answers": [
+            "Kate",
+            "Justine",
+            "Shonagh",
+            "Melanie Collier"
+        ],
+        "correctAnswer": "Melanie Collier",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Guest characters",
+            "Episode: Denial",
+            "Source: https://www.holby.tv/s16-e37/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67953",
+        "question": "What is the name of Harry Harper's baby daughter who comes with him to Holby in ‘Denial’?",
+        "answers": [
+            "Gemma",
+            "Roxanne",
+            "Tally",
+            "Daisy"
+        ],
+        "correctAnswer": "Daisy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Family",
+            "Episode: Denial",
+            "Source: https://www.holby.tv/s16-e37/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67954",
+        "question": "What post are Lara and Simon waiting to hear about in ‘Taking It All Back to the Streets’?",
+        "answers": [
+            "Medical registrar",
+            "Consultant anaesthetist",
+            "Surgical registrar",
+            "Clinical director"
+        ],
+        "correctAnswer": "Medical registrar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Career",
+            "Episode: Taking It All Back to the Streets",
+            "Source: https://www.holby.tv/s16-e38/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67955",
+        "question": "Who wrote the June 2002 episode ‘Taking It All Back to the Streets’?",
+        "answers": [
+            "Leslie Stewart",
+            "Paul Cornell",
+            "Stuart Morris",
+            "Andrew Holden"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Taking It All Back to the Streets",
+            "Source: https://www.holby.tv/s16-e38/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67956",
+        "question": "Who treats Lara after the incident with DI David Collier in ‘Broken Hearts’?",
+        "answers": [
+            "Colette",
+            "Comfort",
+            "Duffy",
+            "Nikki"
+        ],
+        "correctAnswer": "Colette",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Staff storylines",
+            "Episode: Broken Hearts",
+            "Source: https://www.holby.tv/s16-e39/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67957",
+        "question": "Who directed ‘Broken Hearts’, broadcast in June 2002?",
+        "answers": [
+            "Adrian Bean",
+            "Jeremy Webb",
+            "A.J. Quinn",
+            "Gill Wilkinson"
+        ],
+        "correctAnswer": "Adrian Bean",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Broken Hearts",
+            "Source: https://www.holby.tv/s16-e39/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67958",
+        "question": "Whom does Charlie break up with in ‘Code Red’?",
+        "answers": [
+            "Baz",
+            "Jan",
+            "Duffy",
+            "Colette"
+        ],
+        "correctAnswer": "Jan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Relationships",
+            "Episode: Code Red",
+            "Source: https://www.holby.tv/s16-e40/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67959",
+        "question": "Who wrote ‘Code Red’, Casualty's Series 16 finale?",
+        "answers": [
+            "Andrew Holden",
+            "David Joss Buckley",
+            "Stuart Morris",
+            "Paul Cornell"
+        ],
+        "correctAnswer": "Paul Cornell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Code Red",
+            "Source: https://www.holby.tv/s16-e40/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_16"
+        ]
+    },
+    {
+        "id": "tv_67960",
+        "question": "Where does Harry take his children at the start of ‘Déjà Vu’, broadcast in September 2002?",
+        "answers": [
+            "The Holby City County Fair",
+            "The coast",
+            "A theme park",
+            "A football ground"
+        ],
+        "correctAnswer": "The Holby City County Fair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Locations",
+            "Episode: Déjà Vu",
+            "Source: https://www.holby.tv/s17-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67961",
+        "question": "What is the name of Tally's boyfriend in the September 2002 episode ‘Déjà Vu’?",
+        "answers": [
+            "Jordan",
+            "John",
+            "Hugh",
+            "Simon"
+        ],
+        "correctAnswer": "Hugh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Family",
+            "Episode: Déjà Vu",
+            "Source: https://www.holby.tv/s17-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67962",
+        "question": "Who wrote ‘Protection’, the second episode of Casualty's seventeenth series?",
+        "answers": [
+            "Leslie Stewart",
+            "Peter Mills",
+            "Stephen McAteer",
+            "Colin Wyatt"
+        ],
+        "correctAnswer": "Stephen McAteer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Protection",
+            "Source: https://www.holby.tv/s17-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67963",
+        "question": "What is the first name of Duffy's mother, who is admitted to A&E during Lara's court case in ‘Judgement Day’?",
+        "answers": [
+            "Melanie",
+            "Daisy",
+            "Kate",
+            "Justine"
+        ],
+        "correctAnswer": "Kate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Family",
+            "Episode: Judgement Day",
+            "Source: https://www.holby.tv/s17-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67964",
+        "question": "Who wrote the September 2002 episode of Casualty titled ‘Judgement Day’?",
+        "answers": [
+            "Leslie Stewart",
+            "Stephen McAteer",
+            "Jo O'Keefe",
+            "Colin Wyatt"
+        ],
+        "correctAnswer": "Colin Wyatt",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Judgement Day",
+            "Source: https://www.holby.tv/s17-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67965",
+        "question": "Whom does Lara turn to for support after the sentence is passed in ‘Thicker than Water’?",
+        "answers": [
+            "Simon",
+            "Harry",
+            "Dillon",
+            "Charlie"
+        ],
+        "correctAnswer": "Dillon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Staff storylines",
+            "Episode: Thicker than Water",
+            "Source: https://www.holby.tv/s17-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67966",
+        "question": "Who wrote the October 2002 Casualty episode ‘Thicker than Water’?",
+        "answers": [
+            "Stephen McAteer",
+            "Jo O'Keefe",
+            "Leslie Stewart",
+            "Colin Wyatt"
+        ],
+        "correctAnswer": "Leslie Stewart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Thicker than Water",
+            "Source: https://www.holby.tv/s17-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67967",
+        "question": "What is the name of the girl Nikki and Comfort find with a head wound in ‘What Little Girls Are Made Of’?",
+        "answers": [
+            "Shonagh",
+            "Gemma",
+            "Daisy",
+            "Tally"
+        ],
+        "correctAnswer": "Shonagh",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Guest characters",
+            "Episode: What Little Girls Are Made Of",
+            "Source: https://www.holby.tv/s17-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67968",
+        "question": "Who wrote the October 2002 episode ‘What Little Girls Are Made Of’?",
+        "answers": [
+            "Andrew Holden",
+            "Jo O'Keefe",
+            "Leslie Stewart",
+            "Peter Mills"
+        ],
+        "correctAnswer": "Jo O'Keefe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: What Little Girls Are Made Of",
+            "Source: https://www.holby.tv/s17-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67969",
+        "question": "Who directed ‘What's Love Got to Do with It?’, broadcast in October 2002?",
+        "answers": [
+            "Sven Arnstein",
+            "Gwennan Sage",
+            "Jeremy Webb",
+            "Ian White"
+        ],
+        "correctAnswer": "Ian White",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: What's Love Got to Do with It?",
+            "Source: https://www.holby.tv/s17-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67970",
+        "question": "Who wrote the October 2002 Casualty episode titled ‘The Ties That Bind’?",
+        "answers": [
+            "Ann Marie Di Mambro",
+            "Peter Mills",
+            "Gregory Evans",
+            "Andrew Holden"
+        ],
+        "correctAnswer": "Ann Marie Di Mambro",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: The Ties That Bind",
+            "Source: https://www.holby.tv/s17-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67971",
+        "question": "Who wrote ‘It's a Boy Thing’, broadcast in November 2002?",
+        "answers": [
+            "Andrew Holden",
+            "Edel Brosnan",
+            "Robert Scott-Fraser",
+            "Gregory Evans"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: It's a Boy Thing",
+            "Source: https://www.holby.tv/s17-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67972",
+        "question": "Who directed ‘Innocence’, first broadcast in November 2002?",
+        "answers": [
+            "Jim O'Hanlon",
+            "A.J. Quinn",
+            "Nic Phillips",
+            "Euros Lyn"
+        ],
+        "correctAnswer": "Jim O'Hanlon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Innocence",
+            "Source: https://www.holby.tv/s17-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67973",
+        "question": "Who directed the November 2002 episode ‘Return of the Native’?",
+        "answers": [
+            "Nic Phillips",
+            "Jim O'Hanlon",
+            "A.J. Quinn",
+            "Euros Lyn"
+        ],
+        "correctAnswer": "A.J. Quinn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Return of the Native",
+            "Source: https://www.holby.tv/s17-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67974",
+        "question": "Whom does Jack call after he is arrested in ‘Up to Your Neck in It’?",
+        "answers": [
+            "His brother Tony",
+            "His father Eddie",
+            "His colleague Dillon",
+            "His friend Josh"
+        ],
+        "correctAnswer": "His father Eddie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Family",
+            "Episode: Up to Your Neck in It",
+            "Source: https://www.holby.tv/s17-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67975",
+        "question": "Who wrote the November 2002 episode ‘Up to Your Neck in It’?",
+        "answers": [
+            "Robert Scott-Fraser",
+            "Stuart Blackburn",
+            "Edel Brosnan",
+            "Julian Spilsbury"
+        ],
+        "correctAnswer": "Edel Brosnan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Up to Your Neck in It",
+            "Source: https://www.holby.tv/s17-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67976",
+        "question": "Who directed ‘Gimme Shelter’, broadcast in November 2002?",
+        "answers": [
+            "Sven Arnstein",
+            "Nic Phillips",
+            "Chris Lovett",
+            "Euros Lyn"
+        ],
+        "correctAnswer": "Euros Lyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Gimme Shelter",
+            "Source: https://www.holby.tv/s17-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67977",
+        "question": "Who plays Greg Flowers, whose family is involved in a road crash in ‘Blame’?",
+        "answers": [
+            "Stephen McGann",
+            "Mark McGann",
+            "Paul McGann",
+            "Joe McGann"
+        ],
+        "correctAnswer": "Joe McGann",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Guest cast",
+            "Episode: Blame",
+            "Source: https://www.holby.tv/s17-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17",
+            "Source: https://www.holby.tv/joe-mcgann/"
+        ]
+    },
+    {
+        "id": "tv_67978",
+        "question": "Who wrote the December 2002 episode ‘Blame’?",
+        "answers": [
+            "Julian Spilsbury",
+            "Stuart Blackburn",
+            "David Joss Buckley",
+            "Robert Scott-Fraser"
+        ],
+        "correctAnswer": "Stuart Blackburn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Blame",
+            "Source: https://www.holby.tv/s17-e13/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17",
+            "Source: https://www.holby.tv/joe-mcgann/"
+        ]
+    },
+    {
+        "id": "tv_67979",
+        "question": "Who directed ‘Feuds and Fury’, broadcast in December 2002?",
+        "answers": [
+            "Chris Lovett",
+            "Jim O'Hanlon",
+            "Lawrence Gordon Clark",
+            "Sven Arnstein"
+        ],
+        "correctAnswer": "Lawrence Gordon Clark",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Feuds and Fury",
+            "Source: https://www.holby.tv/s17-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67980",
+        "question": "Whose first wedding anniversary has Josh forgotten in the 2002 Christmas party episode?",
+        "answers": [
+            "His and Colette's",
+            "His and Comfort's",
+            "Charlie and Baz's",
+            "Fin and Comfort's"
+        ],
+        "correctAnswer": "His and Colette's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Relationships",
+            "Episode: Some Comfort, No Joy and a Bit Too Much Love",
+            "Source: https://www.holby.tv/s17-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67981",
+        "question": "Who wrote ‘Some Comfort, No Joy and a Bit Too Much Love’, broadcast in December 2002?",
+        "answers": [
+            "Robert Scott-Fraser",
+            "Stuart Blackburn",
+            "Julian Spilsbury",
+            "David Joss Buckley"
+        ],
+        "correctAnswer": "David Joss Buckley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Some Comfort, No Joy and a Bit Too Much Love",
+            "Source: https://www.holby.tv/s17-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67982",
+        "question": "Who directed ‘Living for the Moment’, the last Casualty episode broadcast in 2002?",
+        "answers": [
+            "Jim O'Hanlon",
+            "Chris Lovett",
+            "Nic Phillips",
+            "Euros Lyn"
+        ],
+        "correctAnswer": "Chris Lovett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Production",
+            "Episode: Living for the Moment",
+            "Source: https://www.holby.tv/s17-e16/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_17"
+        ]
+    },
+    {
+        "id": "tv_67983",
+        "question": "Which programme won Most Popular Drama at the 2002 National Television Awards when Casualty was shortlisted?",
+        "answers": [
+            "Auf Wiedersehen, Pet",
+            "A Touch of Frost",
+            "Bad Girls",
+            "Holby City"
+        ],
+        "correctAnswer": "Auf Wiedersehen, Pet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2002",
+            "Casualty (2002)",
+            "Awards",
+            "Source: https://www.theguardian.com/media/2002/oct/16/realitytv.broadcasting",
+            "Source: https://www.nationaltvawards.com/winners"
+        ]
     }
 ];

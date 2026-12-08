@@ -443,6 +443,52 @@ The Travelling Light recap and episode tables disagree on the writer credit. No 
 
 The recap for On the Edge names Fin and Penny at the stall. The original question about its location retains its ID and answer with the staff names removed pending review of the broadcast.
 
+## 2002 · Pack 1170
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 5 Jan | [Checking In, Checking Out](https://www.holby.tv/s16-e18/) | 64641, 64642 | 67919 | Confirm Lewis’s escape location and other cases |
+| 12 Jan | [Blowing the Whistle](https://www.holby.tv/s16-e19/) | 64643 | 67920, 67921 | Verify evidence timeline and guest credits |
+| 19 Jan | [You're Going Home in the Back of an Ambulance](https://www.holby.tv/s16-e20/) | 64644, 64645 | 67922, 67923 | Verify Ian’s later outcome and flat location |
+| 26 Jan | [Only the Lonely](https://www.holby.tv/s16-e21/) | 64646 | 67924 | Verify taxi storyline and original cast credits |
+| 2 Feb | [In the Heat of the Night](https://www.holby.tv/s16-e22/) | 64647 | 67925, 67926 | Check boiler sequence and minor patients |
+| 9 Feb | [Acceptance](https://www.holby.tv/s16-e23/) | 64648, 64692 | 67927, 67928 | Confirm Mr Evvans’s credit and other cases |
+| 16 Feb | [Nobody's Perfect](https://www.holby.tv/s16-e24/) | 64649 | 67929, 67930 | Verify Jack’s postoperative outcome and family credits |
+| 23 Feb | [What Becomes of the Broken Hearted?](https://www.holby.tv/s16-e25/) | 64650 | 67931, 67932 | Confirm spelling of Polish guest names in closing credits |
+| 2 Mar | [Life Incognito](https://www.holby.tv/s16-e26/) | 64651 | 67933, 67934 | Verify guest cast and theft outcome |
+| 9 Mar | [You Can't Take Them All Home With You](https://www.holby.tv/s16-e27/) | 64652 | 67935, 67936 | Identify hostel location and secondary cases |
+| 16 Mar | [Past, Present, Future](https://www.holby.tv/s16-e28/) | 64653, 64654 | 67937, 67938 | Identify motorway filming and other casualties |
+| 23 Mar | [Memories](https://www.holby.tv/s16-e29/) | 64655, 64656 | 67939, 67940 | Verify funeral location and Gordon’s credit |
+| 30 Mar | [Hearts and Minds](https://www.holby.tv/s16-e30/) | 64657, 64658 | 67941, 67942 | Verify stolen ambulance location and guest cast |
+| 6 Apr | [Dominoes](https://www.holby.tv/s16-e31/) | 64659 | 67943, 67944 | Confirm Pete’s case timeline and cast |
+| 13 Apr | [Waving Not Drowning](https://www.holby.tv/s16-e32/) | 64660, 64661 | 67945, 67946 | Confirm the outbreak ward details and guest credits |
+| 20 Apr | [Big Rocks and Very Hard Places](https://www.holby.tv/s16-e33/) | 64662 | 67947 | Verify corridor patient outcomes and staffing details |
+| 27 Apr | [Scapegoat](https://www.holby.tv/s16-e34/) | 64663 | 67948, 67949 | Check the press conference location and other cases |
+| 4 May | [Too Close for Comfort](https://www.holby.tv/s16-e35/) | 64664 | 67950 | Confirm Rob’s guest credit and other patient outcomes |
+| 18 May | [The Sting](https://www.holby.tv/s16-e36/) | 64665 | 67951 | Verify newspaper billing and patient cases |
+| 8 Jun | [Denial](https://www.holby.tv/s16-e37/) | 64666, 64667 | 67952, 67953 | Check Melanie’s outcome and child guest credits |
+| 15 Jun | [Taking It All Back to the Streets](https://www.holby.tv/s16-e38/) | 64668 | 67954, 67955 | Identify the street filming location and Scott’s credit |
+| 22 Jun | [Broken Hearts](https://www.holby.tv/s16-e39/) | 64669 | 67956, 67957 | Verify minor roles and police interview chronology |
+| 29 Jun | [Code Red](https://www.holby.tv/s16-e40/) | 64670, 64671 | 67958, 67959 | Confirm the executive and ITU story details |
+| 14 Sep | [Déjà Vu](https://www.holby.tv/s17-e1/) | 64672 | 67960, 67961 | Verify county fair location and secondary casualties |
+| 21 Sep | [Protection](https://www.holby.tv/s17-e2/) | 64673, 64693 | 67962 | Confirm primary recap and remaining patient outcomes |
+| 28 Sep | [Judgement Day](https://www.holby.tv/s17-e3/) | 64674, 64675 | 67963, 67964 | Verify court and ward filming and minor guests |
+| 5 Oct | [Thicker than Water](https://www.holby.tv/s17-e4/) | 64676 | 67965, 67966 | Confirm the prison footage and other patient outcomes |
+| 12 Oct | [What Little Girls Are Made Of](https://www.holby.tv/s17-e5/) | 64677 | 67967, 67968 | Identify estate location and Shonagh’s credit |
+| 19 Oct | [What's Love Got to Do with It?](https://www.holby.tv/s17-e6/) | 64678 | 67969 | Verify primary patient recap and guest billing |
+| 26 Oct | [The Ties That Bind](https://www.holby.tv/s17-e7/) | 64679 | 67970 | Verify supporting cast and filming sites |
+| 2 Nov | [It's a Boy Thing](https://www.holby.tv/s17-e8/) | 64680 | 67971 | Verify primary recap and minor patient roles |
+| 9 Nov | [Innocence](https://www.holby.tv/s17-e9/) | 64681, 64682, 64683 | 67972 | Check patient outcomes and original guest credits |
+| 16 Nov | [Return of the Native](https://www.holby.tv/s17-e10/) | 64684 | 67973 | Resolve writer-credit variants and confirm remaining cases |
+| 23 Nov | [Up to Your Neck in It](https://www.holby.tv/s17-e11/) | 64685 | 67974, 67975 | Find original patient recap and guest roles |
+| 30 Nov | [Gimme Shelter](https://www.holby.tv/s17-e12/) | 64686 | 67976 | Verify river shoot location and guest credits |
+| 7 Dec | [Blame](https://www.holby.tv/s17-e13/) | 64687 | 67977, 67978 | Verify full family guest credits and crash location |
+| 14 Dec | [Feuds and Fury](https://www.holby.tv/s17-e14/) | 64688 | 67979 | Confirm other patient outcomes and guest billing |
+| 21 Dec | [Some Comfort, No Joy and a Bit Too Much Love](https://www.holby.tv/s17-e15/) | 64689 | 67980, 67981 | Identify party venue and verify the full guest cast |
+| 28 Dec | [Living for the Moment](https://www.holby.tv/s17-e16/) | 64690 | 67982 | Verify snowboarding scenes and minor patient outcomes |
+
+The Most Popular Drama nomination and winner are documented in the [contemporary report](https://www.theguardian.com/media/2002/oct/16/realitytv.broadcasting) (tv_67983). The dates of the Ben Saunders and Tony Vincent crossover appearances remain open.
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.
