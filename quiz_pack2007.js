@@ -21,7 +21,8 @@ const questions = [
       "Career",
       "Source: https://www.theguardian.com/music/2003/nov/08/shopping.fashion",
       "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426",
-      "Source: https://www.irishexaminer.com/lifestyle/arid-30116252.html"
+      "Source: https://www.irishexaminer.com/lifestyle/arid-30116252.html",
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937"
     ],
     "dailyEligible": true
   },
@@ -46,7 +47,8 @@ const questions = [
       "Career",
       "Source: https://www.the-independent.com/arts-entertainment/music/features/alex-parks-super-slacker-67557.html",
       "Source: https://www.theguardian.com/music/2003/nov/08/shopping.fashion",
-      "Source: https://www.irishexaminer.com/lifestyle/arid-30116252.html"
+      "Source: https://www.irishexaminer.com/lifestyle/arid-30116252.html",
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937"
     ],
     "dailyEligible": true
   },
@@ -70,7 +72,8 @@ const questions = [
       "Pop",
       "Career",
       "Source: https://ukgameshows.com/ukgs/Fame_Academy",
-      "Source: https://www.theguardian.com/music/2003/nov/08/shopping.fashion"
+      "Source: https://www.theguardian.com/music/2003/nov/08/shopping.fashion",
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937"
     ],
     "dailyEligible": true
   },
@@ -143,7 +146,8 @@ const questions = [
       "Pop",
       "Albums",
       "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426",
-      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
     ],
     "dailyEligible": true
   },
@@ -282,7 +286,8 @@ const questions = [
       "Pop",
       "Albums",
       "Source: https://www.officialcharts.com/artist/14604/alex-parks/",
-      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924"
     ],
     "dailyEligible": true
   },
@@ -558,7 +563,7 @@ const questions = [
     "id": "music_24978",
     "category": "Music",
     "topic": "Alex Parks",
-    "question": "Which fellow Fame Academy finalist co-wrote Not Your Average Kind of Girl with Alex Parks and James Fox?",
+    "question": "Which Fame Academy contestant co-wrote Not Your Average Kind of Girl with Alex Parks and James Fox?",
     "answers": [
       "Lorna Grant",
       "Carolynne Good",
@@ -623,7 +628,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Albums",
-      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924"
     ],
     "dailyEligible": true
   },
@@ -647,7 +653,9 @@ const questions = [
       "Pop",
       "Songwriting",
       "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
-      "Source: https://www.allmusic.com/artist/alex-parks-p623116"
+      "Source: https://www.allmusic.com/artist/alex-parks-p623116",
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924",
+      "Source: https://www.youtube.com/watch?v=DrCWgvulBvE"
     ],
     "dailyEligible": true
   },
@@ -670,7 +678,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924"
     ],
     "dailyEligible": true
   },
@@ -693,7 +702,9 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924",
+      "Source: https://musicbrainz.org/artist/92ce49a3-09ee-4ddd-82b5-a377ba6775e5/works"
     ],
     "dailyEligible": true
   },
@@ -716,7 +727,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Albums",
-      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924"
     ],
     "dailyEligible": true
   },
@@ -787,7 +799,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Missing words",
-      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)"
+      "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924"
     ],
     "dailyEligible": true
   },
@@ -834,7 +847,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Production",
-      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes"
+      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That's_What_It_Takes"
     ],
     "dailyEligible": true
   },
@@ -857,7 +871,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Musicians",
-      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes"
+      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That's_What_It_Takes"
     ],
     "dailyEligible": true
   },
@@ -904,7 +919,8 @@ const questions = [
       "Pop",
       "Singles",
       "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes",
-      "Source: https://recordsale.de/en/artists/alex-parks/albums/maybe-that-s-what-it-takes"
+      "Source: https://recordsale.de/en/artists/alex-parks/albums/maybe-that-s-what-it-takes",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That's_What_It_Takes"
     ],
     "dailyEligible": true
   },
@@ -983,7 +999,7 @@ const questions = [
     "id": "music_24996",
     "category": "Music",
     "topic": "Alex Parks",
-    "question": "Which pair of non-album songs appears on the 2006 CD single release of Honesty?",
+    "question": "Which two previously unreleased recordings were included across the UK two-CD single set of Honesty?",
     "answers": [
       "Black & White and Just Love",
       "Chasing the Blue and Wandering Soul",
@@ -1091,7 +1107,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "International charts",
-      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes"
+      "Source: https://en.wikipedia.org/wiki/Maybe_That%27s_What_It_Takes",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That's_What_It_Takes"
     ],
     "dailyEligible": true
   },
@@ -1138,7 +1155,267 @@ const questions = [
       "Pop",
       "Songwriting",
       "Source: https://en.wikipedia.org/wiki/Honesty_(Alex_Parks_album)",
-      "Source: https://www.allmusic.com/artist/alex-parks-p623116"
+      "Source: https://www.allmusic.com/artist/alex-parks-p623116",
+      "Source: https://www.qobuz.com/ie-en/album/honesty-alex-parks/0060249873924"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25003",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which song, also a hit for Rod Stewart, did Alex Parks record for Fame Academy – The Finalists?",
+    "answers": [
+      "I Don't Want to Talk About It",
+      "Sailing",
+      "The First Cut Is the Deepest",
+      "You're in My Heart"
+    ],
+    "correctAnswer": "I Don't Want to Talk About It",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Compilations",
+      "Source: https://en.wikipedia.org/wiki/Fame_Academy_series_2",
+      "Source: https://www.fishpond.co.nz/Music/Fame-Academy-Finalists-Fame-Academy-Finalists/0602498658352"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25004",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which song made famous by Soft Cell did Alex Parks record for Fame Academy – The Finalists?",
+    "answers": [
+      "Say Hello, Wave Goodbye",
+      "Torch",
+      "Bedsitter",
+      "Tainted Love"
+    ],
+    "correctAnswer": "Tainted Love",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Compilations",
+      "Source: https://en.wikipedia.org/wiki/Fame_Academy_series_2",
+      "Source: https://www.fishpond.co.nz/Music/Fame-Academy-Finalists-Fame-Academy-Finalists/0602498658352"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25005",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which 2006 British film features Alex Parks' Maybe That's What It Takes on its soundtrack?",
+    "answers": [
+      "Kinky Boots",
+      "Starter for 10",
+      "Nina's Heavenly Delights",
+      "Imagine Me & You"
+    ],
+    "correctAnswer": "Nina's Heavenly Delights",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Film soundtracks",
+      "Source: https://filmmusic.com/album/ninas-heavenly-delights/",
+      "Source: https://en.wikipedia.org/wiki/Nina%27s_Heavenly_Delights"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25006",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which title track from Alex Parks' second album was commercially released in live versions recorded in London, Manchester and Edinburgh?",
+    "answers": [
+      "Moment",
+      "Honesty",
+      "Lie",
+      "Adore"
+    ],
+    "correctAnswer": "Honesty",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Live recordings",
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25007",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which local band did Alex Parks perform with before entering Fame Academy?",
+    "answers": [
+      "One Trick Pony",
+      "The Cornish Rebels",
+      "The Beautiful South",
+      "The Mutton Birds"
+    ],
+    "correctAnswer": "One Trick Pony",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Biography",
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937",
+      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25008",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which European city had Alex Parks planned to move to in order to study clowning before entering Fame Academy?",
+    "answers": [
+      "Berlin",
+      "Paris",
+      "Brussels",
+      "Amsterdam"
+    ],
+    "correctAnswer": "Amsterdam",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Biography",
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937",
+      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25009",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Who submitted Alex Parks' application to the second series of Fame Academy?",
+    "answers": [
+      "Her sister",
+      "Her band manager",
+      "Her father",
+      "Her college tutor"
+    ],
+    "correctAnswer": "Her father",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Career",
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937",
+      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25010",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Who played drums on Alex Parks' debut single Maybe That's What It Takes?",
+    "answers": [
+      "Simon B Hale",
+      "Bobby Irwin",
+      "Graham Kearns",
+      "Gavyn Wright"
+    ],
+    "correctAnswer": "Bobby Irwin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Musicians",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That's_What_It_Takes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25011",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which London studio was used to mix Alex Parks' debut single Maybe That's What It Takes?",
+    "answers": [
+      "Metropolis Studios",
+      "Abbey Road Studios",
+      "AIR Studios",
+      "Sarm West Studios"
+    ],
+    "correctAnswer": "Metropolis Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Maybe_That's_What_It_Takes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25012",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which songwriter co-wrote Over Conscious with Alex Parks and Glen Skinner?",
+    "answers": [
+      "Helen Boulding",
+      "Karen Poole",
+      "Judie Tzuke",
+      "Luciana Caporaso"
+    ],
+    "correctAnswer": "Luciana Caporaso",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25013",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which Alex Parks song was issued in a separate acoustic digital release in 2005?",
+    "answers": [
+      "Moment",
+      "Adore",
+      "Looking for Water",
+      "Lie"
+    ],
+    "correctAnswer": "Looking for Water",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Acoustic recordings",
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937"
     ],
     "dailyEligible": true
   }
