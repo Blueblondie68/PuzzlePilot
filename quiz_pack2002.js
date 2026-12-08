@@ -10536,6 +10536,725 @@ const questions = [
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24449",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song opens Cliff Richard's 2016 album as a posthumous duet with Elvis Presley?",
+    "answers": [
+      "His Latest Flame",
+      "Move It",
+      "You Send Me",
+      "Blue Suede Shoes"
+    ],
+    "correctAnswer": "Blue Suede Shoes",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.sonymusic.co.uk/sir-cliff-richard-announces-new-album-just-fabulous-rock-n-roll/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24450",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Nashville studio was used for Just... Fabulous Rock 'n' Roll?",
+    "answers": [
+      "Blackbird Studio",
+      "RCA Studio B",
+      "Ocean Way",
+      "Sound Emporium"
+    ],
+    "correctAnswer": "Blackbird Studio",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.sonymusic.co.uk/sir-cliff-richard-announces-new-album-just-fabulous-rock-n-roll/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24451",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which guitarist guests on the 2016 recording of Dimples?",
+    "answers": [
+      "Mark Knopfler",
+      "Peter Frampton",
+      "Eric Clapton",
+      "Jeff Beck"
+    ],
+    "correctAnswer": "Peter Frampton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Just..._Fabulous_Rock_%27n%27_Roll"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24452",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which new composition closes Just... Fabulous Rock 'n' Roll?",
+    "answers": [
+      "Golden",
+      "Reborn",
+      "It's Better to Dream",
+      "One More Sunny Day"
+    ],
+    "correctAnswer": "It's Better to Dream",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://www.sonymusic.co.uk/sir-cliff-richard-announces-new-album-just-fabulous-rock-n-roll/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24453",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which two Jerry Lee Lewis hits are combined in a medley on Cliff's 2016 album?",
+    "answers": [
+      "Breathless and High School Confidential",
+      "Wild One and What'd I Say",
+      "Crazy Arms and You Win Again",
+      "Great Balls of Fire and Whole Lotta Shakin'"
+    ],
+    "correctAnswer": "Great Balls of Fire and Whole Lotta Shakin'",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://www.sonymusic.co.uk/sir-cliff-richard-announces-new-album-just-fabulous-rock-n-roll/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24454",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which Greenwich landmark did Cliff Richard conclude his 2017 summer tour?",
+    "answers": [
+      "Old Royal Naval College",
+      "Royal Observatory",
+      "Cutty Sark",
+      "National Maritime Museum"
+    ],
+    "correctAnswer": "Old Royal Naval College",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24455",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which Middle Eastern capital did Cliff Richard perform at the Royal Opera House in 2017?",
+    "answers": [
+      "Amman",
+      "Muscat",
+      "Doha",
+      "Abu Dhabi"
+    ],
+    "correctAnswer": "Muscat",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24456",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Irish town hosted the opening show of Cliff Richard's 60th anniversary tour?",
+    "answers": [
+      "Cork",
+      "Dublin",
+      "Killarney",
+      "Galway"
+    ],
+    "correctAnswer": "Killarney",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24457",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Manchester concert hall hosted the 2018 anniversary performance streamed to cinemas?",
+    "answers": [
+      "Palace Theatre",
+      "Manchester Apollo",
+      "Free Trade Hall",
+      "Bridgewater Hall"
+    ],
+    "correctAnswer": "Bridgewater Hall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24458",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Miami recording studio did Cliff use for Rise Up?",
+    "answers": [
+      "Criteria Studios",
+      "Hit Factory New York",
+      "Capitol Studios",
+      "Electric Lady Studios"
+    ],
+    "correctAnswer": "Criteria Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24459",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote Rise Up with Terry Britten?",
+    "answers": [
+      "John Farrar",
+      "Graham Lyle",
+      "Bruce Welch",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Graham Lyle",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24460",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1958 track accompanied Rise Up on its limited-edition vinyl single?",
+    "answers": [
+      "High Class Baby",
+      "My Feet Hit the Ground",
+      "Schoolboy Crush",
+      "Move It"
+    ],
+    "correctAnswer": "Schoolboy Crush",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-announces-rise-up-album-his-first-new-material-in-14-years__23751/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24461",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote Reborn with Chris Eaton?",
+    "answers": [
+      "Rupert Christie",
+      "Alan Tarney",
+      "Graham Lyle",
+      "Steve Mandile"
+    ],
+    "correctAnswer": "Steve Mandile",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24462",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer reunited with Cliff on Everybody's Someone in 2018?",
+    "answers": [
+      "Olivia Newton-John",
+      "Bonnie Tyler",
+      "Anne Murray",
+      "Dionne Warwick"
+    ],
+    "correctAnswer": "Olivia Newton-John",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=376",
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-announces-rise-up-album-his-first-new-material-in-14-years__23751/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24463",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which two singers originally recorded Everybody's Someone?",
+    "answers": [
+      "Shania Twain and Bryan White",
+      "LeAnn Rimes and Brian McFadden",
+      "Celine Dion and Peabo Bryson",
+      "Faith Hill and Tim McGraw"
+    ],
+    "correctAnswer": "LeAnn Rimes and Brian McFadden",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24464",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which orchestra supplied new backing for four classic recordings on Rise Up?",
+    "answers": [
+      "BBC Concert Orchestra",
+      "Hallé Orchestra",
+      "Royal Philharmonic Orchestra",
+      "London Symphony Orchestra"
+    ],
+    "correctAnswer": "Royal Philharmonic Orchestra",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=376",
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-announces-rise-up-album-his-first-new-material-in-14-years__23751/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24465",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which producer worked on the new songs on Rise Up?",
+    "answers": [
+      "Larry Klein",
+      "Alan Tarney",
+      "Peter Wolf",
+      "Rupert Christie"
+    ],
+    "correctAnswer": "Rupert Christie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24466",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a 2018 album track: Dancing into _____.",
+    "answers": [
+      "Nightfall",
+      "Sunlight",
+      "Morning",
+      "Midnight"
+    ],
+    "correctAnswer": "Nightfall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=376"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24467",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song shared a double A-side with Everything That I Am in 2018?",
+    "answers": [
+      "River Flow",
+      "The Miracle of Love",
+      "Reborn",
+      "Stardust"
+    ],
+    "correctAnswer": "The Miracle of Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/Rise_Up_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24468",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which classical soprano duetted with Cliff at a Lost Chord charity dinner in 2019?",
+    "answers": [
+      "Sarah Brightman",
+      "Aled Jones",
+      "Lesley Garrett",
+      "Katherine Jenkins"
+    ],
+    "correctAnswer": "Lesley Garrett",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Charity",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24469",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song opens Music... The Air That I Breathe?",
+    "answers": [
+      "Older",
+      "PS Please",
+      "Here Comes the Sun",
+      "Falling for You"
+    ],
+    "correctAnswer": "Falling for You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=379"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24470",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which guitarist plays lead guitar on PS Please?",
+    "answers": [
+      "Mark Knopfler",
+      "Peter Frampton",
+      "Brian May",
+      "Hank Marvin"
+    ],
+    "correctAnswer": "Mark Knopfler",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24471",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer-songwriter joined Cliff on The Air That I Breathe, a song he co-wrote?",
+    "answers": [
+      "Paul McCartney",
+      "Albert Hammond",
+      "Barry Gibb",
+      "Leo Sayer"
+    ],
+    "correctAnswer": "Albert Hammond",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24472",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Whose song Older did Cliff cover in 2020?",
+    "answers": [
+      "Sam Smith",
+      "James Bay",
+      "Ben Platt",
+      "Ed Sheeran"
+    ],
+    "correctAnswer": "Ben Platt",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24473",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which country duo joined Cliff on I Could Be Persuaded?",
+    "answers": [
+      "The Everly Brothers",
+      "Brooks & Dunn",
+      "The Judds",
+      "The Bellamy Brothers"
+    ],
+    "correctAnswer": "The Bellamy Brothers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24474",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer duetted with Cliff on Taking Control?",
+    "answers": [
+      "Bonnie Tyler",
+      "Cilla Black",
+      "Sheila Walsh",
+      "Olivia Newton-John"
+    ],
+    "correctAnswer": "Bonnie Tyler",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24475",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which instrumental group joined Cliff on (It's Gonna Be) Okay?",
+    "answers": [
+      "The Shadows",
+      "The Piano Guys",
+      "Bond",
+      "2Cellos"
+    ],
+    "correctAnswer": "The Piano Guys",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24476",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which producer worked on Falling for You and Here Comes the Sun for Cliff's 2020 album?",
+    "answers": [
+      "David Mackay",
+      "Bruce Welch",
+      "Larry Klein",
+      "Rupert Christie"
+    ],
+    "correctAnswer": "Larry Klein",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24477",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff's 2020 lead single: Falling for _____.",
+    "answers": [
+      "Love",
+      "Me",
+      "Ever",
+      "You"
+    ],
+    "correctAnswer": "You",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Music..._The_Air_That_I_Breathe",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=379"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24478",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In how many consecutive decades had Cliff achieved UK top-five albums by November 2020?",
+    "answers": [
+      "Eight",
+      "Six",
+      "Seven",
+      "Nine"
+    ],
+    "correctAnswer": "Eight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-breaks-all-time-official-albums-chart-record-with-new-album-music-the-air-that-i-breathe__31557/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24479",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What UK albums chart position did Music... The Air That I Breathe reach in November 2020?",
+    "answers": [
+      "Number 8",
+      "Number 3",
+      "Number 1",
+      "Number 5"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/cliff-richard-breaks-all-time-official-albums-chart-record-with-new-album-music-the-air-that-i-breathe__31557/"
+    ],
+    "dailyEligible": true
   }
 ];
 
