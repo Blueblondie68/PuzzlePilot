@@ -2421,7 +2421,7 @@ const questions = [
     "id": "music_24099",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which number did Me and My Shadows reach on the UK albums chart?",
+    "question": "What was the UK albums chart peak of Me and My Shadows?",
     "answers": [
       "4",
       "6",
@@ -2437,7 +2437,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows",
-      "Source: https://hitstory.app/artist/cliff-richard"
+      "Source: https://hitstory.app/artist/cliff-richard",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-and-the-shadows-me-and-my-shadows/"
     ],
     "dailyEligible": true
   },
@@ -2606,7 +2607,7 @@ const questions = [
     "id": "music_24107",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which UK chart position did Listen to Cliff! reach?",
+    "question": "What was the UK albums chart peak of Listen to Cliff!?",
     "answers": [
       "Number 3",
       "Number 7",
@@ -2622,7 +2623,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!",
-      "Source: https://hitstory.app/artist/cliff-richard"
+      "Source: https://hitstory.app/artist/cliff-richard",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-listen-to-cliff/"
     ],
     "dailyEligible": true
   },
@@ -2646,7 +2648,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://en.wikipedia.org/wiki/21_Today",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-21-today/"
     ],
     "dailyEligible": true
   },
@@ -2816,7 +2819,7 @@ const questions = [
     "id": "music_24116",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What was the UK chart peak of 32 Minutes and 17 Seconds with Cliff Richard?",
+    "question": "What was the UK albums chart peak of 32 Minutes and 17 Seconds with Cliff Richard?",
     "answers": [
       "Number 1",
       "Number 2",
@@ -2832,7 +2835,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard",
-      "Source: https://hitstory.app/artist/cliff-richard"
+      "Source: https://hitstory.app/artist/cliff-richard",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-32-minutes-and-17-seconds/"
     ],
     "dailyEligible": true
   },
@@ -2933,7 +2937,7 @@ const questions = [
     "id": "music_24121",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Complete the title of a track on 32 Minutes and 17 Seconds: When My Dreamboat Comes _____.",
+    "question": "Complete the title of a track on 32 Minutes and 17 Seconds: When My Dream Boat Comes _____.",
     "answers": [
       "Home",
       "Back",
@@ -2956,7 +2960,7 @@ const questions = [
     "id": "music_24122",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song was paired with I'm the Lonely One on its 1964 single?",
+    "question": "Which song was paired with I'm the Lonely One on its 1964 UK single?",
     "answers": [
       "The Night",
       "Watch What You Do with My Baby",
@@ -2979,7 +2983,7 @@ const questions = [
     "id": "music_24123",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song accompanied The Twelfth of Never on its 1964 single?",
+    "question": "Which song accompanied The Twelfth of Never on its 1964 UK single?",
     "answers": [
       "Just Another Guy",
       "Look Before You Love",
@@ -3025,7 +3029,7 @@ const questions = [
     "id": "music_24125",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which track was paired with Time in Between in 1965?",
+    "question": "Which track was paired with The Time in Between on its original 1965 UK single?",
     "answers": [
       "Look Before You Love",
       "The Night",
@@ -3071,7 +3075,7 @@ const questions = [
     "id": "music_24127",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song was paired with Visions on its 1966 single?",
+    "question": "Which song was paired with Visions on its 1966 UK single?",
     "answers": [
       "Somebody Loses",
       "Sweet Little Jesus Boy",
@@ -3094,7 +3098,7 @@ const questions = [
     "id": "music_24128",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which track accompanied Time Drags By on its 1966 single?",
+    "question": "Which track accompanied Time Drags By on its 1966 UK single?",
     "answers": [
       "Somebody Loses",
       "Finders Keepers",
@@ -3186,7 +3190,7 @@ const questions = [
     "id": "music_24132",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song accompanied The Day I Met Marie on its 1967 single?",
+    "question": "Which song accompanied The Day I Met Marie on its 1967 UK single?",
     "answers": [
       "I Get the Feelin'",
       "The Night",
