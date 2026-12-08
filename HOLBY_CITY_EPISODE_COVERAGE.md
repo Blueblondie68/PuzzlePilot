@@ -15,7 +15,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
-| 2006 | 3007 | 45 questions · through 14 March |
+| 2006 | 3007 | 91 questions · through 23 May |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
@@ -292,6 +292,16 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Dec | [S07E09 A Good Day to Bury Bad News](https://www.tvmaze.com/episodes/232168/holby-city-7x09-a-good-day-to-bury-bad-news) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69670, tv_69671, tv_69672, tv_69673, tv_69674, tv_69675 | guest cast, patient cases, patient outcomes | Verify the nightclub filming site and Cass’s delivery outcome. |
 | 21 Dec | [S07E10 Elf and Happiness](https://www.tvmaze.com/episodes/232169/holby-city-7x10-elf-and-happiness) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69676, tv_69677, tv_69678, tv_69679, tv_69680, tv_69681 | family, guest cast, production, relationships | Verify Kasim’s operation and the duration of Tricia’s leave. |
 | 28 Dec | [S07E11 Casualty@Holby City: Part Two](https://www.tvmaze.com/episodes/232170/holby-city-7x11-casualtyholby-city-2) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69682, tv_69683, tv_69684, tv_69685, tv_69686, tv_69687 | filming locations, guest cast, production, relationships | Cross-checked against Casualty Pack 1174. Part One aired on 26 December and is covered in the Casualty checklist. Guest and production credits apply to the two-part special. Verify which scenes use each confirmed filming site. |
+| 21 Mar | [S08E23 Leap in the Dark](https://www.tvmaze.com/episodes/232255/holby-city-8x23-leap-in-the-dark) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69974, tv_69975, tv_69976, tv_69977, tv_69978 | arrivals, family, guest cast, patient cases | Verify Sandra’s exact diagnosis and the concert venue if any scenes were filmed there. |
+| 28 Mar | [S08E24 Snake in the Grass](https://www.tvmaze.com/episodes/232256/holby-city-8x24-snake-in-the-grass) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69979, tv_69980, tv_69981, tv_69982, tv_69983 | career, family, guest cast, staff storylines | Verify the patient’s diagnosis and outcome. Resolve differing writing credits against the broadcast. |
+| 04 Apr | [S08E25 Passing On](https://www.tvmaze.com/episodes/232257/holby-city-8x25-passing-on) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69984, tv_69985, tv_69986, tv_69987, tv_69988 | career, guest cast, patient cases, patient outcomes | Verify the device name and the outcomes of the Payne and Sutherland cases. |
+| 11 Apr | [S08E26 Quality Time](https://www.tvmaze.com/episodes/232258/holby-city-8x26-quality-time) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69989, tv_69990, tv_69991, tv_69992, tv_69993 | family, guest cast, patient cases, staff storylines | Verify the secret operation’s outcome and the Slattery case. The listings differ on the director. |
+| 18 Apr | [S08E27 Honesty](https://www.tvmaze.com/episodes/232259/holby-city-8x27-honesty) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69994, tv_69995, tv_69996, tv_69997 | guest cast, production, relationships | Verify Matt’s career decision and the Logan and Kovacevic cases. |
+| 25 Apr | [S08E28 Judge Not, Lest Ye Be Judged](https://www.tvmaze.com/episodes/232260/holby-city-8x28-judge-not-lest-ye-be-judged) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69998, tv_69999, tv_70000, tv_70001 | guest cast, relationships | Verify the Bremmen, Verity and Tanner patient outcomes. |
+| 02 May | [S08E29 Short Cuts](https://www.tvmaze.com/episodes/232261/holby-city-8x29-short-cuts) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70002, tv_70003, tv_70004, tv_70005 | guest cast, production, relationships | Verify the clinical decisions and the Lomax family outcomes. |
+| 09 May | [S08E30 Lead Us Not into Temptation](https://www.tvmaze.com/episodes/232262/holby-city-8x30-lead-us-not-into-temptation) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70006, tv_70007, tv_70008, tv_70009, tv_70010 | family, guest cast, patient cases | Verify Helena’s initial complication and the eventual disposition of the heart transplant case. |
+| 16 May | [S08E31 Games of Chance](https://www.tvmaze.com/episodes/232263/holby-city-8x31-games-of-chance) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70011, tv_70012, tv_70013, tv_70014 | guest cast, investigation, staff storylines | Verify the inquest venue, verdict wording and the Cooke patient outcome. |
+| 23 May | [S08E32 One Tender Kiss](https://www.tvmaze.com/episodes/232264/holby-city-8x32-one-tender-kiss) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_70015, tv_70016, tv_70017, tv_70018, tv_70019 | career, guest cast, investigation, production | Verify the outcome of Diane’s recording attempt and the Hume and Berryman cases. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2004) · tv_69446.
 
@@ -382,4 +392,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2006, Pack 3007. Continue with Series 8 Episode 23, Leap in the Dark, first broadcast 21 March 2006. Next candidate ID is tv_69974.
+2006, Pack 3007. Continue with Series 8 Episode 33, Abracadabra, first broadcast 6 June 2006. Next candidate ID is tv_70020.

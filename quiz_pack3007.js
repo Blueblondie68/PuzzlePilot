@@ -1102,5 +1102,1155 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232254/holby-city-8x22-let-it-shine"
         ]
+    },
+    {
+        "id": "tv_69974",
+        "question": "In Holby City’s ‘Leap in the Dark’, what is Justin Fuller’s job when he arrives at Holby?",
+        "answers": [
+            "Porter",
+            "Radiographer",
+            "Physiotherapist",
+            "Anaesthetist"
+        ],
+        "correctAnswer": "Physiotherapist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Arrivals",
+            "Episode: Leap in the Dark",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232255/holby-city-8x23-leap-in-the-dark",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69975",
+        "question": "In Holby City’s ‘Leap in the Dark’, who is Elliot trying to get well enough for a heart transplant?",
+        "answers": [
+            "Vera Halliday",
+            "Gina Hope",
+            "Elise Parker",
+            "Sandra Wilson"
+        ],
+        "correctAnswer": "Sandra Wilson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Leap in the Dark",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232255/holby-city-8x23-leap-in-the-dark",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69976",
+        "question": "In Holby City’s ‘Leap in the Dark’, what is Elliot trying to obtain for his ill wife Gina?",
+        "answers": [
+            "A passport for a holiday",
+            "Tickets to a football match",
+            "A place on a cooking course",
+            "Tickets to a concert recital"
+        ],
+        "correctAnswer": "Tickets to a concert recital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Family",
+            "Episode: Leap in the Dark",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232255/holby-city-8x23-leap-in-the-dark",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69977",
+        "question": "In Holby City’s ‘Leap in the Dark’, who plays Gina Hope?",
+        "answers": [
+            "Rachael Hayden",
+            "Gillian Bevan",
+            "Diana Payan",
+            "Orla Charlton"
+        ],
+        "correctAnswer": "Gillian Bevan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Leap in the Dark",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232255/holby-city-8x23-leap-in-the-dark",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69978",
+        "question": "In Holby City’s ‘Leap in the Dark’, who plays Justin Fuller?",
+        "answers": [
+            "Ben Richards",
+            "Niall MacGregor",
+            "Derek Sith",
+            "B. J. Hogg"
+        ],
+        "correctAnswer": "Ben Richards",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Leap in the Dark",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232255/holby-city-8x23-leap-in-the-dark",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69979",
+        "question": "In Holby City’s ‘Snake in the Grass’, which two medical students apply for the scholarship?",
+        "answers": [
+            "Sam Strachan and Joseph Byrne",
+            "Matt Parker and Joseph Byrne",
+            "Dean West and Sam Strachan",
+            "Matt Parker and Dean West"
+        ],
+        "correctAnswer": "Matt Parker and Dean West",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Career",
+            "Episode: Snake in the Grass",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232256/holby-city-8x24-snake-in-the-grass",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69980",
+        "question": "In Holby City’s ‘Snake in the Grass’, who chooses not to page Nick when a patient he has worked on deteriorates?",
+        "answers": [
+            "Chrissie Williams",
+            "Connie Beauchamp",
+            "Jac Naylor",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Jac Naylor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Staff storylines",
+            "Episode: Snake in the Grass",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232256/holby-city-8x24-snake-in-the-grass",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69981",
+        "question": "In Holby City’s ‘Snake in the Grass’, who tells Mark to take time off because she is concerned about his behaviour?",
+        "answers": [
+            "Kyla Tyson",
+            "Tricia Williams",
+            "Mickie Hendrie",
+            "Chrissie Williams"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Family",
+            "Episode: Snake in the Grass",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232256/holby-city-8x24-snake-in-the-grass",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69982",
+        "question": "In Holby City’s ‘Snake in the Grass’, who plays Philip Jennssen?",
+        "answers": [
+            "Richard Shanks",
+            "Sam Hazeldine",
+            "Ben Tillett",
+            "Satnam Bhogal"
+        ],
+        "correctAnswer": "Sam Hazeldine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Snake in the Grass",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232256/holby-city-8x24-snake-in-the-grass",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69983",
+        "question": "In Holby City’s ‘Snake in the Grass’, who plays Maddy Jennssen?",
+        "answers": [
+            "Frances Low",
+            "Lexi Strauss",
+            "Adie Allen",
+            "Rachael Hayden"
+        ],
+        "correctAnswer": "Frances Low",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Snake in the Grass",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232256/holby-city-8x24-snake-in-the-grass",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69984",
+        "question": "In Holby City’s ‘Passing On’, which existing condition explains why Kyla checks Max’s blood sugar?",
+        "answers": [
+            "Epilepsy",
+            "Asthma",
+            "Diabetes",
+            "Sickle cell disease"
+        ],
+        "correctAnswer": "Diabetes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Passing On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232257/holby-city-8x25-passing-on",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69985",
+        "question": "In Holby City’s ‘Passing On’, whom is Connie unable to save with the new device she champions?",
+        "answers": [
+            "Dawn Loader",
+            "Gloria Wilson",
+            "Angela Bryan",
+            "Sandra Wilson"
+        ],
+        "correctAnswer": "Sandra Wilson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient outcomes",
+            "Episode: Passing On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232257/holby-city-8x25-passing-on",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69986",
+        "question": "In Holby City’s ‘Passing On’, which specialty does Nick hope to return to by strengthening his relationship with Diane?",
+        "answers": [
+            "Neurosurgery",
+            "Plastic surgery",
+            "Paediatric surgery",
+            "Cardiothoracic surgery"
+        ],
+        "correctAnswer": "Cardiothoracic surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Career",
+            "Episode: Passing On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232257/holby-city-8x25-passing-on",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69987",
+        "question": "In Holby City’s ‘Passing On’, who plays Gerald Payne?",
+        "answers": [
+            "Guy Flanagan",
+            "Roger Frost",
+            "Duncan Preston",
+            "Patrick Toomey"
+        ],
+        "correctAnswer": "Duncan Preston",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Passing On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232257/holby-city-8x25-passing-on",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69988",
+        "question": "In Holby City’s ‘Passing On’, who plays Heather Wilson?",
+        "answers": [
+            "Di Sherlock",
+            "Skye Bennett",
+            "Rebekah Fortune",
+            "Julia Laudano"
+        ],
+        "correctAnswer": "Skye Bennett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Passing On",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232257/holby-city-8x25-passing-on",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69989",
+        "question": "In Holby City’s ‘Quality Time’, which progressive illness does Gina Hope have?",
+        "answers": [
+            "Huntington’s disease",
+            "Parkinson’s disease",
+            "Motor neurone disease",
+            "Multiple sclerosis"
+        ],
+        "correctAnswer": "Motor neurone disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Family",
+            "Episode: Quality Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232258/holby-city-8x26-quality-time",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69990",
+        "question": "In Holby City’s ‘Quality Time’, whom does Elliot recruit to help with the secret operation?",
+        "answers": [
+            "Joseph Byrne",
+            "Sam Strachan",
+            "Connie Beauchamp",
+            "Paul Rose"
+        ],
+        "correctAnswer": "Joseph Byrne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Staff storylines",
+            "Episode: Quality Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232258/holby-city-8x26-quality-time",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69991",
+        "question": "In Holby City’s ‘Quality Time’, which organ does the boy Sam treats need transplanted?",
+        "answers": [
+            "A lung",
+            "A kidney",
+            "A heart",
+            "A liver"
+        ],
+        "correctAnswer": "A heart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Quality Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232258/holby-city-8x26-quality-time",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69992",
+        "question": "In Holby City’s ‘Quality Time’, who plays Kris Slattery?",
+        "answers": [
+            "Jacob Scipio",
+            "Ben Richards",
+            "Holly Lucas",
+            "Andrew Lewis"
+        ],
+        "correctAnswer": "Jacob Scipio",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Quality Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232258/holby-city-8x26-quality-time",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69993",
+        "question": "In Holby City’s ‘Quality Time’, who plays Rhetta Slattery?",
+        "answers": [
+            "Gillian Bevan",
+            "Rachael Hayden",
+            "Charlotte Comer",
+            "Michelle Forbes"
+        ],
+        "correctAnswer": "Michelle Forbes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Quality Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232258/holby-city-8x26-quality-time",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
+    },
+    {
+        "id": "tv_69994",
+        "question": "In Holby City’s ‘Honesty’, whose friendship does Ric risk while trying to protect her from Nick?",
+        "answers": [
+            "Diane Lloyd’s",
+            "Jac Naylor’s",
+            "Connie Beauchamp’s",
+            "Chrissie Williams’s"
+        ],
+        "correctAnswer": "Diane Lloyd’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Relationships",
+            "Episode: Honesty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232259/holby-city-8x27-honesty",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_69995",
+        "question": "In Holby City’s ‘Honesty’, who plays Helen Logan?",
+        "answers": [
+            "Jessica Tomcjak",
+            "Karen Bryson",
+            "Remi Wilson",
+            "Melinda Kremo Hart"
+        ],
+        "correctAnswer": "Karen Bryson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Honesty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232259/holby-city-8x27-honesty",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_69996",
+        "question": "In Holby City’s ‘Honesty’, who plays David Harlam?",
+        "answers": [
+            "Andrew Lewis",
+            "Steven Cree",
+            "Martin Hancock",
+            "Karl Morgan"
+        ],
+        "correctAnswer": "Steven Cree",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Honesty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232259/holby-city-8x27-honesty",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_69997",
+        "question": "In Holby City’s ‘Honesty’, who wrote the episode in which Ric risks his friendship with Diane to help her?",
+        "answers": [
+            "Veronica Henry",
+            "Pete Hambly",
+            "Jenny Lecoat",
+            "Paul Coates"
+        ],
+        "correctAnswer": "Jenny Lecoat",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Production",
+            "Episode: Honesty",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232259/holby-city-8x27-honesty",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_69998",
+        "question": "In Holby City’s ‘Judge Not, Lest Ye Be Judged’, whom is Diane determined to prove wrong about Nick?",
+        "answers": [
+            "Sam Strachan",
+            "Elliot Hope",
+            "Joseph Byrne",
+            "Ric Griffin"
+        ],
+        "correctAnswer": "Ric Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Relationships",
+            "Episode: Judge Not, Lest Ye Be Judged",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232260/holby-city-8x28-judge-not-lest-ye-be-judged",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_69999",
+        "question": "In Holby City’s ‘Judge Not, Lest Ye Be Judged’, who plays Naomi Verity?",
+        "answers": [
+            "Gwyneth Powell",
+            "Mel Martin",
+            "Amy Marston",
+            "Annabel Scholey"
+        ],
+        "correctAnswer": "Annabel Scholey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Judge Not, Lest Ye Be Judged",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232260/holby-city-8x28-judge-not-lest-ye-be-judged",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70000",
+        "question": "In Holby City’s ‘Judge Not, Lest Ye Be Judged’, who plays Lawrence Bremmen?",
+        "answers": [
+            "Thor Guichard",
+            "Luke de Lacey",
+            "Michael Jayston",
+            "Ian Peck"
+        ],
+        "correctAnswer": "Michael Jayston",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Judge Not, Lest Ye Be Judged",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232260/holby-city-8x28-judge-not-lest-ye-be-judged",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70001",
+        "question": "In Holby City’s ‘Judge Not, Lest Ye Be Judged’, who plays Margaret Tanner?",
+        "answers": [
+            "Annabel Scholey",
+            "Gwyneth Powell",
+            "Mel Martin",
+            "Amy Marston"
+        ],
+        "correctAnswer": "Gwyneth Powell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Judge Not, Lest Ye Be Judged",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232260/holby-city-8x28-judge-not-lest-ye-be-judged",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70002",
+        "question": "In Holby City’s ‘Short Cuts’, which physiotherapist is Donna excited to have in her life?",
+        "answers": [
+            "Joseph Byrne",
+            "Nick Jordan",
+            "Justin Fuller",
+            "Sam Strachan"
+        ],
+        "correctAnswer": "Justin Fuller",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Relationships",
+            "Episode: Short Cuts",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232261/holby-city-8x29-short-cuts",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70003",
+        "question": "In Holby City’s ‘Short Cuts’, who plays Helena Bosman?",
+        "answers": [
+            "Rebecca Atkinson",
+            "Gwyneth Powell",
+            "Carol Starks",
+            "Regina Freedman"
+        ],
+        "correctAnswer": "Regina Freedman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Short Cuts",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232261/holby-city-8x29-short-cuts",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70004",
+        "question": "In Holby City’s ‘Short Cuts’, who plays Savanna?",
+        "answers": [
+            "Mel Martin",
+            "Regina Freedman",
+            "Rebecca Atkinson",
+            "Annabel Scholey"
+        ],
+        "correctAnswer": "Rebecca Atkinson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Short Cuts",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232261/holby-city-8x29-short-cuts",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70005",
+        "question": "In Holby City’s ‘Short Cuts’, who wrote the episode ‘Short Cuts’?",
+        "answers": [
+            "Veronica Henry",
+            "Jenny Lecoat",
+            "Debbie O’Malley",
+            "Paul Coates"
+        ],
+        "correctAnswer": "Veronica Henry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Production",
+            "Episode: Short Cuts",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232261/holby-city-8x29-short-cuts",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70006",
+        "question": "In Holby City’s ‘Lead Us Not into Temptation’, which patient develops complications after Nick’s rushed operation?",
+        "answers": [
+            "Savanna",
+            "Helena Bosman",
+            "Bella Carey",
+            "Alice Winford"
+        ],
+        "correctAnswer": "Helena Bosman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Lead Us Not into Temptation",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232262/holby-city-8x30-lead-us-not-into-temptation",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70007",
+        "question": "In Holby City’s ‘Lead Us Not into Temptation’, what transplant does Sam try to help a recovering alcoholic receive?",
+        "answers": [
+            "A kidney transplant",
+            "A lung transplant",
+            "A liver transplant",
+            "A heart transplant"
+        ],
+        "correctAnswer": "A heart transplant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Patient cases",
+            "Episode: Lead Us Not into Temptation",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232262/holby-city-8x30-lead-us-not-into-temptation",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70008",
+        "question": "In Holby City’s ‘Lead Us Not into Temptation’, what does Sam learn about the recovering alcoholic that prompts him to intervene?",
+        "answers": [
+            "His brother works at Holby",
+            "He has a daughter training as a nurse",
+            "He has a young son",
+            "His wife is expecting twins"
+        ],
+        "correctAnswer": "He has a young son",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Family",
+            "Episode: Lead Us Not into Temptation",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232262/holby-city-8x30-lead-us-not-into-temptation",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70009",
+        "question": "In Holby City’s ‘Lead Us Not into Temptation’, who plays Dillon Ellis?",
+        "answers": [
+            "Jesse Birdsall",
+            "Adhir Kalyan",
+            "Richard Hawley",
+            "Ciaran Joyce"
+        ],
+        "correctAnswer": "Jesse Birdsall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Lead Us Not into Temptation",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232262/holby-city-8x30-lead-us-not-into-temptation",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70010",
+        "question": "In Holby City’s ‘Lead Us Not into Temptation’, who plays Arjmand Younis?",
+        "answers": [
+            "Jesse Birdsall",
+            "Kriss Dosanjh",
+            "Adhir Kalyan",
+            "Ciaran Joyce"
+        ],
+        "correctAnswer": "Adhir Kalyan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Lead Us Not into Temptation",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232262/holby-city-8x30-lead-us-not-into-temptation",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70011",
+        "question": "In Holby City’s ‘Games of Chance’, whose death is the subject of the inquest involving Nick and Diane?",
+        "answers": [
+            "Helena Bosman’s",
+            "Alice Winford’s",
+            "Amber Quigly’s",
+            "Linda Cooke’s"
+        ],
+        "correctAnswer": "Helena Bosman’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Investigation",
+            "Episode: Games of Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232263/holby-city-8x31-games-of-chance",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70012",
+        "question": "In Holby City’s ‘Games of Chance’, on whom does Sam play a practical joke?",
+        "answers": [
+            "Joseph Byrne",
+            "Ric Griffin",
+            "Justin Fuller",
+            "Nick Jordan"
+        ],
+        "correctAnswer": "Joseph Byrne",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Staff storylines",
+            "Episode: Games of Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232263/holby-city-8x31-games-of-chance",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70013",
+        "question": "In Holby City’s ‘Games of Chance’, who plays Cameron Cooke?",
+        "answers": [
+            "Paul Goodwin",
+            "Kieran Hill",
+            "Andrew Lewis",
+            "Todd Carty"
+        ],
+        "correctAnswer": "Todd Carty",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Games of Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232263/holby-city-8x31-games-of-chance",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70014",
+        "question": "In Holby City’s ‘Games of Chance’, who plays Linda Cooke?",
+        "answers": [
+            "Carol Starks",
+            "Kate Spiro",
+            "Susan Hanson",
+            "Rebecca Oldfield"
+        ],
+        "correctAnswer": "Susan Hanson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: Games of Chance",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232263/holby-city-8x31-games-of-chance",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70015",
+        "question": "In Holby City’s ‘One Tender Kiss’, what does Diane try to do to obtain proof of Nick’s mistake?",
+        "answers": [
+            "Interview a witness in court",
+            "Obtain a new post-mortem",
+            "Ask the police to search his home",
+            "Secretly record his confession"
+        ],
+        "correctAnswer": "Secretly record his confession",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Investigation",
+            "Episode: One Tender Kiss",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232264/holby-city-8x32-one-tender-kiss",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70016",
+        "question": "In Holby City’s ‘One Tender Kiss’, whose supervision is Diane put under after she is blamed for the patient’s death?",
+        "answers": [
+            "Ric Griffin’s",
+            "Connie Beauchamp’s",
+            "Sam Strachan’s",
+            "Joseph Byrne’s"
+        ],
+        "correctAnswer": "Ric Griffin’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Career",
+            "Episode: One Tender Kiss",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232264/holby-city-8x32-one-tender-kiss",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70017",
+        "question": "In Holby City’s ‘One Tender Kiss’, who plays Bradley Hume?",
+        "answers": [
+            "Shaney Gittens",
+            "Daren Hart",
+            "Scott Adkins",
+            "Ciaran MacIntyre"
+        ],
+        "correctAnswer": "Scott Adkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: One Tender Kiss",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232264/holby-city-8x32-one-tender-kiss",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70018",
+        "question": "In Holby City’s ‘One Tender Kiss’, who plays Father John Landini?",
+        "answers": [
+            "Ciaran MacIntyre",
+            "Daren Hart",
+            "Scott Adkins",
+            "Shaney Gittens"
+        ],
+        "correctAnswer": "Ciaran MacIntyre",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Guest cast",
+            "Episode: One Tender Kiss",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232264/holby-city-8x32-one-tender-kiss",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
+    },
+    {
+        "id": "tv_70019",
+        "question": "In Holby City’s ‘One Tender Kiss’, who wrote the episode in which Diane tries to record Nick confessing?",
+        "answers": [
+            "Peter Lloyd",
+            "Veronica Henry",
+            "Graham Mitchell",
+            "Paul Coates"
+        ],
+        "correctAnswer": "Graham Mitchell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2006",
+            "Holby City (2006)",
+            "Production",
+            "Episode: One Tender Kiss",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232264/holby-city-8x32-one-tender-kiss",
+            "Source: https://www.tvheat.com/show/holby-city"
+        ]
     }
 ];
