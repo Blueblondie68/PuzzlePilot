@@ -112,6 +112,29 @@
 | 1991 award year | [RTS Drama Series](https://rts.org.uk/sites/default/files/file/PDF%27s/Awards/Awards_Archive_February_2011.pdf#page=19) [Source 2](https://www.worldradiohistory.com/UK/BBC/BBC-Annual/BBC-Annual-Report-1991-92.pdf#page=74) |  | 67434 | awards | RTS and BBC describe the award as 1991. The actual presentation date remains open. |
 | 1991 award year | [RTS Team Award](https://rts.org.uk/sites/default/files/file/PDF%27s/Awards/Awards_Archive_February_2011.pdf#page=85) |  | 67435 | awards | Confirm the presentation date and individual design team credits. |
 
+## 1992 · Pack 1150
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Further research |
+| --- | --- | --- | --- | --- |
+| 27 Feb | [Cascade](https://www.holby.tv/s6-e15/) | 64121, 64122, 64123, 64124, 64125, 64126 | 67436, 67437, 67438 | Confirm crash site and the full passenger cast |
+| 12 Sep | [Rates of Exchange](https://www.holby.tv/s7-e1/) | 64131, 64132 | 67439, 67440, 67441 | Confirm Neil’s longer-term outcome |
+| 19 Sep | [Cry Wolf](https://www.holby.tv/s7-e2/) | 64133, 64134 | 67442, 67443, 67444 | Check Alan’s final diagnosis and the crash location |
+| 26 Sep | [Body Politic](https://www.holby.tv/s7-e3/) | 64135, 64136 | 67445, 67446, 67447 | Identify the crossbow guest cast |
+| 3 Oct | [Will You Still Love Me?](https://www.holby.tv/s7-e4/) | 64137, 64138 | 67448, 67449, 67450 | Verify Danny’s medical outcome and guest credit |
+| 10 Oct | [Cherish](https://www.holby.tv/s7-e5/) | 64139, 64140 | 67451, 67452, 67453 | Verify the supermarket location and guest credits |
+| 17 Oct | [Profit and Loss](https://www.holby.tv/s7-e6/) | 64141, 64142 | 67454, 67455, 67456 | Confirm the printing premises and George’s outcome |
+| 24 Oct | [One Step Forward](https://www.holby.tv/s7-e7/) | 64143, 64144 | 67457, 67458, 67459 | Verify the tea party location and guest billing |
+| 31 Oct | [Body and Soul](https://www.holby.tv/s7-e8/) | 64145, 64146 | 67460, 67461 | Confirm the protest footage location and guest credits |
+| 7 Nov | [Tender Loving Care](https://www.holby.tv/s7-e9/) | 64147, 64148 | 67462, 67463, 67464 | Check the ceremony location and confirm minor patient credits |
+| 14 Nov | [Money Talks](https://www.holby.tv/s7-e10/) | 64149, 64150 | 67465, 67466, 67467 | Identify the pylon location and check Jan’s final outcome |
+| 21 Nov | [Making Waves](https://www.holby.tv/s7-e11/) | 64151, 64152 | 67468, 67469, 67470 | Identify the boating location and verify Natasha’s later care |
+| 28 Nov | [If It Isn’t Hurting](https://www.thetvdb.com/series/casualty/episodes/58300) | 64153, 64154 | 67471 | Confirm the patient’s name and later arrangements |
+| 5 Dec | [Act of Faith](https://www.holby.tv/s7-e13/) | 64155, 64156 | 67472, 67473, 67474 | Verify the circus location and performers’ credits |
+| 19 Dec | [Point of Principle](https://www.holby.tv/s7-e14/) | 64157, 64158 | 67475, 67476 | Confirm the cycling location and guest credits |
+| 24 Dec | [Silent Night](https://www.tvmaze.com/episodes/64258/casualty/7x15-silent-night) | 64159, 64160 | 67477, 67478 | Verify the full Christmas Eve patient cast and outcomes |
+
+The 1992 programme and craft awards were checked against the [BAFTA Television archive](https://www.bafta.org/awards/television/?award-year=1992) and the [BAFTA TV Craft archive](https://www.bafta.org/awards/tv-craft/?award-year=1992). The four existing awards questions are retained.
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.
