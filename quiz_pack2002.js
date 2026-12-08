@@ -8316,6 +8316,752 @@ const questions = [
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24354",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who returned as Cliff Richard's producer for the 2001 album Wanted?",
+    "answers": [
+      "Peter Wolf",
+      "Bruce Welch",
+      "Mike Batt",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Alan Tarney",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.allmusic.com/album/wanted-mw0000463133"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24355",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which independent label released Wanted in the UK?",
+    "answers": [
+      "Papillon",
+      "Decca",
+      "Liberty",
+      "Polydor"
+    ],
+    "correctAnswer": "Papillon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Record labels",
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
+      "Source: https://www.allmusic.com/album/wanted-mw0000463133"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24356",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which studio was used to record Wanted?",
+    "answers": [
+      "Trident Studios",
+      "Wilmer Studios",
+      "Abbey Road Studios",
+      "AIR Studios"
+    ],
+    "correctAnswer": "Wilmer Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24357",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Whose medley of Over the Rainbow and What a Wonderful World inspired Cliff Richard's version on Wanted?",
+    "answers": [
+      "Harry Belafonte",
+      "Don Ho",
+      "Israel Kamakawiwo'ole",
+      "Louis Armstrong"
+    ],
+    "correctAnswer": "Israel Kamakawiwo'ole",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24358",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which UK albums chart position did Wanted reach?",
+    "answers": [
+      "Number 3",
+      "Number 7",
+      "Number 19",
+      "Number 11"
+    ],
+    "correctAnswer": "Number 11",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24359",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which songwriter wrote Let Me Be the One, Cliff Richard's 2002 single from Wanted?",
+    "answers": [
+      "Chris Eaton",
+      "Alan Tarney",
+      "Don Black",
+      "Mike Batt"
+    ],
+    "correctAnswer": "Chris Eaton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=65"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24360",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which lyricist co-wrote This Love You Will Never Forget with Alan Tarney for Wanted?",
+    "answers": [
+      "Peter Sinfield",
+      "Don Black",
+      "Tim Rice",
+      "Leslie Bricusse"
+    ],
+    "correctAnswer": "Don Black",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24361",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Jackie DeShannon composition closes the original Wanted album?",
+    "answers": [
+      "Put a Little Love in Your Heart",
+      "What the World Needs Now Is Love",
+      "When You Walk in the Room",
+      "Needles and Pins"
+    ],
+    "correctAnswer": "When You Walk in the Room",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=65"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24362",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the original Alan Tarney song on Wanted: Do You _____.",
+    "answers": [
+      "Remember",
+      "Believe",
+      "Know",
+      "Wonder"
+    ],
+    "correctAnswer": "Wonder",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Wanted_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=65"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24363",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which ITV television special promoted Cliff Richard's Wanted album in 2001?",
+    "answers": [
+      "The Hits I Missed",
+      "An Evening of Memories",
+      "The Golden Years",
+      "The Story So Far"
+    ],
+    "correctAnswer": "The Hits I Missed",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24364",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which city did Cliff Richard begin his Wanted tour in October 2002?",
+    "answers": [
+      "Cardiff",
+      "Belfast",
+      "Dublin",
+      "Glasgow"
+    ],
+    "correctAnswer": "Belfast",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24365",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which pop group performed with Cliff Richard at the Queen's Golden Jubilee concert in 2002?",
+    "answers": [
+      "Atomic Kitten",
+      "Westlife",
+      "S Club 7",
+      "Steps"
+    ],
+    "correctAnswer": "S Club 7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24366",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which charity organised Cliff Richard's 60th birthday dinner in 2000?",
+    "answers": [
+      "Tearfund",
+      "British Heart Foundation",
+      "Children in Need",
+      "Roy Castle Lung Cancer Foundation"
+    ],
+    "correctAnswer": "Roy Castle Lung Cancer Foundation",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Charity",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24367",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which record company did Cliff Richard briefly return to for Cliff at Christmas in 2003?",
+    "answers": [
+      "EMI",
+      "Decca",
+      "Papillon",
+      "Sony"
+    ],
+    "correctAnswer": "EMI",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Record labels",
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24368",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Belgian singer joined Cliff Richard on Mary's Boy Child on Cliff at Christmas?",
+    "answers": [
+      "Axelle Red",
+      "Helmut Lotti",
+      "Jacques Brel",
+      "Salvatore Adamo"
+    ],
+    "correctAnswer": "Helmut Lotti",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas",
+      "Source: https://www.qobuz.com/gb-en/album/cliff-at-christmas-cliff-richard/0825646248339"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24369",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote Santa's List with Chris Eaton?",
+    "answers": [
+      "Keith Strachan",
+      "Paul Field",
+      "Nick Trevisick",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Nick Trevisick",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas",
+      "Source: https://www.qobuz.com/gb-en/album/cliff-at-christmas-cliff-richard/0825646248339"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24370",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was the B-side of Cliff Richard's 2003 single Santa's List?",
+    "answers": [
+      "Come to Us",
+      "Christmas Is Quiet",
+      "Little Town",
+      "It's a Boy"
+    ],
+    "correctAnswer": "It's a Boy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.crossrhythms.co.uk/articles/news/Cliffs_Christmas_Single/12216/p1/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24371",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the UK singles chart peak of Santa's List?",
+    "answers": [
+      "Number 5",
+      "Number 1",
+      "Number 9",
+      "Number 14"
+    ],
+    "correctAnswer": "Number 5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24372",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What UK albums chart position did Cliff at Christmas reach?",
+    "answers": [
+      "Number 17",
+      "Number 9",
+      "Number 5",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 9",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24373",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a song on Cliff at Christmas: Christmas Is _____.",
+    "answers": [
+      "Coming",
+      "Magic",
+      "Quiet",
+      "Here"
+    ],
+    "correctAnswer": "Quiet",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Cliff_at_Christmas"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24374",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which record label released Cliff Richard's 2004 studio album Something's Goin' On in the UK?",
+    "answers": [
+      "EMI",
+      "Papillon",
+      "Columbia",
+      "Decca"
+    ],
+    "correctAnswer": "Decca",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Record labels",
+      "Source: https://en.wikipedia.org/wiki/Something%27s_Goin%27_On"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24375",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Under what title was Something's Goin' On released in a revised European edition in 2005?",
+    "answers": [
+      "For Life",
+      "Field of Love",
+      "Simplicity",
+      "Thousand Miles to Go"
+    ],
+    "correctAnswer": "For Life",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "International releases",
+      "Source: https://en.wikipedia.org/wiki/Something%27s_Goin%27_On"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24376",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Bee Gees member co-wrote and produced Cliff Richard's I Cannot Give You My Love?",
+    "answers": [
+      "Andy Gibb",
+      "Barry Gibb",
+      "Maurice Gibb",
+      "Robin Gibb"
+    ],
+    "correctAnswer": "Barry Gibb",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Something%27s_Goin%27_On"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24377",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which of Barry Gibb's sons co-wrote I Cannot Give You My Love?",
+    "answers": [
+      "Travis Gibb",
+      "Michael Gibb",
+      "Ashley Gibb",
+      "Stephen Gibb"
+    ],
+    "correctAnswer": "Ashley Gibb",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Something%27s_Goin%27_On"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24378",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who produced the title single from Something's Goin' On?",
+    "answers": [
+      "Dann Huff",
+      "Trey Bruce",
+      "Michael Omartian",
+      "Tommy Sims"
+    ],
+    "correctAnswer": "Tommy Sims",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Something%27s_Goin%27_On"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24379",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who produced Cliff Richard's 2005 single What Car?",
+    "answers": [
+      "Trey Bruce",
+      "Barry Gibb",
+      "Alan Tarney",
+      "Bruce Welch"
+    ],
+    "correctAnswer": "Trey Bruce",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Something%27s_Goin%27_On",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-what-car/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24380",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track backed the 2004 single I Cannot Give You My Love on the edition listed in Cliff Richard's official shop?",
+    "answers": [
+      "For Life",
+      "She's All Mine",
+      "Sometimes Love",
+      "Simplicity"
+    ],
+    "correctAnswer": "She's All Mine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/shopping/index.cfm/1000"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24381",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the opening track of Something's Goin' On: Thousand Miles to _____.",
+    "answers": [
+      "Home",
+      "You",
+      "Go",
+      "Travel"
+    ],
+    "correctAnswer": "Go",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Something%27s_Goin%27_On",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=74"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24382",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Kent castle was the filming location for Cliff Richard's 2004 Castles in the Air concert video?",
+    "answers": [
+      "Dover Castle",
+      "Hever Castle",
+      "Rochester Castle",
+      "Leeds Castle"
+    ],
+    "correctAnswer": "Leeds Castle",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24383",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which charity did Cliff Richard visit in Cambodia in 2004?",
+    "answers": [
+      "Tearfund",
+      "Oxfam",
+      "ActionAid",
+      "Christian Aid"
+    ],
+    "correctAnswer": "Tearfund",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Charity",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24384",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which orchestra accompanied Cliff Richard for a radio concert at Amsterdam's Carré Theatre in June 2005?",
+    "answers": [
+      "Rotterdam Philharmonic Orchestra",
+      "Metropole Orchestra",
+      "Royal Concertgebouw Orchestra",
+      "London Philharmonic Orchestra"
+    ],
+    "correctAnswer": "Metropole Orchestra",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24385",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which German city did Cliff Richard perform at World Youth Day in August 2005?",
+    "answers": [
+      "Munich",
+      "Frankfurt",
+      "Cologne",
+      "Berlin"
+    ],
+    "correctAnswer": "Cologne",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
   }
 ];
 
