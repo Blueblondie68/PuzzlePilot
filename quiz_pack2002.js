@@ -9767,6 +9767,775 @@ const questions = [
       "Source: https://www.officialcharts.com/albums/cliff-richard-bold-as-brass/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24416",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Motown songwriter produced most of Cliff Richard's 2011 album Soulicious?",
+    "answers": [
+      "Smokey Robinson",
+      "Norman Whitfield",
+      "Berry Gordy",
+      "Lamont Dozier"
+    ],
+    "correctAnswer": "Lamont Dozier",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits",
+      "Source: https://musicbase.net/soulicious"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24417",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who was the executive producer of Soulicious?",
+    "answers": [
+      "David Gest",
+      "Simon Cowell",
+      "David Foster",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "David Gest",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24418",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which husband-and-wife songwriting team produced four tracks on Soulicious?",
+    "answers": [
+      "Bacharach and Bayer Sager",
+      "Ashford and Simpson",
+      "Goffin and King",
+      "Barry and Greenwich"
+    ],
+    "correctAnswer": "Ashford and Simpson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://musicbase.net/soulicious"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24419",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which soul singer joined Cliff Richard on the opening track of Soulicious, Saving a Life?",
+    "answers": [
+      "Candi Staton",
+      "Deniece Williams",
+      "Freda Payne",
+      "Brenda Holloway"
+    ],
+    "correctAnswer": "Freda Payne",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)",
+      "Source: https://www.allmusic.com/album/soulicious-mw0002218296/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24420",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which former Temptations lead singer performed Go On and Tell Him with Cliff Richard?",
+    "answers": [
+      "David Ruffin",
+      "Eddie Kendricks",
+      "Paul Williams",
+      "Dennis Edwards"
+    ],
+    "correctAnswer": "Dennis Edwards",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24421",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer duetted with Cliff Richard on Do You Ever?",
+    "answers": [
+      "Brenda Holloway",
+      "Freda Payne",
+      "Valerie Simpson",
+      "Roberta Flack"
+    ],
+    "correctAnswer": "Brenda Holloway",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24422",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Womack & Womack hit did Cliff Richard cover with Candi Staton on Soulicious?",
+    "answers": [
+      "Celebrate the World",
+      "Teardrops",
+      "Love Wars",
+      "Baby I'm Scared of You"
+    ],
+    "correctAnswer": "Teardrops",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24423",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which former Doobie Brothers singer co-wrote When I Was Your Baby with Ashford and Simpson for Soulicious?",
+    "answers": [
+      "Patrick Simmons",
+      "Jeffrey Baxter",
+      "Michael McDonald",
+      "Tom Johnston"
+    ],
+    "correctAnswer": "Michael McDonald",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24424",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer performed Are You Feeling Me with Cliff Richard?",
+    "answers": [
+      "Candi Staton",
+      "Freda Payne",
+      "Roberta Flack",
+      "Deniece Williams"
+    ],
+    "correctAnswer": "Deniece Williams",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24425",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which former members of the 5th Dimension joined Cliff on Oh How Happy?",
+    "answers": [
+      "Marilyn McCoo and Billy Davis Jr.",
+      "Florence LaRue and Lamonte McLemore",
+      "Ron Townson and Florence LaRue",
+      "Marilyn McCoo and Ron Townson"
+    ],
+    "correctAnswer": "Marilyn McCoo and Billy Davis Jr.",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24426",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which former Stylistics lead vocalist appears on How We Get Down?",
+    "answers": [
+      "Herb Murrell",
+      "Russell Thompkins Jr.",
+      "Eban Brown",
+      "Airrion Love"
+    ],
+    "correctAnswer": "Russell Thompkins Jr.",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24427",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer joined Cliff on I'm Your Puppet on Soulicious?",
+    "answers": [
+      "Peabo Bryson",
+      "Dennis Edwards",
+      "Percy Sledge",
+      "Billy Paul"
+    ],
+    "correctAnswer": "Percy Sledge",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24428",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which songwriter composed Always and Forever, recorded by Cliff with Billy Paul?",
+    "answers": [
+      "Lamont Dozier",
+      "Dan Penn",
+      "Spooner Oldham",
+      "Rod Temperton"
+    ],
+    "correctAnswer": "Rod Temperton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24429",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the closing duet on Soulicious: Birds of a _____.",
+    "answers": [
+      "Feather",
+      "Kind",
+      "Colour",
+      "Song"
+    ],
+    "correctAnswer": "Feather",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Soulicious_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24430",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which city hosted the opening night of the Soulicious Tour on 15 October 2011?",
+    "answers": [
+      "Manchester",
+      "Nottingham",
+      "Newcastle",
+      "Birmingham"
+    ],
+    "correctAnswer": "Nottingham",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24431",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which UK concert venue was used for the Soulicious Tour DVD?",
+    "answers": [
+      "Wembley Arena",
+      "Manchester Arena",
+      "The O2, London",
+      "Royal Albert Hall"
+    ],
+    "correctAnswer": "The O2, London",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Video releases",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24432",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which country was Cliff Richard made a Knight of the Order of St John in 2011?",
+    "answers": [
+      "Cyprus",
+      "Portugal",
+      "Greece",
+      "Malta"
+    ],
+    "correctAnswer": "Malta",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Honours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24433",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which English city did Cliff Richard carry the Olympic torch in 2012?",
+    "answers": [
+      "Birmingham",
+      "London",
+      "Manchester",
+      "Coventry"
+    ],
+    "correctAnswer": "Birmingham",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Public appearances",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24434",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer invited Cliff Richard to perform at a Hunger Project charity gala at the Royal Albert Hall in 2012?",
+    "answers": [
+      "Candi Staton",
+      "Dionne Warwick",
+      "Freda Payne",
+      "Olivia Newton-John"
+    ],
+    "correctAnswer": "Dionne Warwick",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Charity",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24435",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Australian concert venue hosted the show recorded for Cliff's 2013 Still Reelin' and A-Rockin' DVD?",
+    "answers": [
+      "Perth Concert Hall",
+      "Brisbane City Hall",
+      "Sydney Opera House",
+      "Melbourne Town Hall"
+    ],
+    "correctAnswer": "Sydney Opera House",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24436",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which historic palace hosted two concerts at the end of Cliff Richard's 2013 UK outdoor tour?",
+    "answers": [
+      "Blenheim Palace",
+      "Kensington Palace",
+      "Buckingham Palace",
+      "Hampton Court Palace"
+    ],
+    "correctAnswer": "Hampton Court Palace",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.cliffrichard.org/mailing/midsummernights_04122012/midsummernights_04122012.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24437",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 2013 release was promoted as Cliff Richard's 100th album, counting compilations and live releases?",
+    "answers": [
+      "The Fabulous Rock 'n' Roll Songbook",
+      "Soulicious",
+      "Bold as Brass",
+      "Just... Fabulous Rock 'n' Roll"
+    ],
+    "correctAnswer": "The Fabulous Rock 'n' Roll Songbook",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://media.rhino.com/press-release/fabulous-rock-n-roll-songbook",
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-to-release-his-100th-album-in-november__3498/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24438",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who produced The Fabulous Rock 'n' Roll Songbook?",
+    "answers": [
+      "Lamont Dozier",
+      "Steve Mandile",
+      "Eddie Healy",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Steve Mandile",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://media.rhino.com/press-release/fabulous-rock-n-roll-songbook"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24439",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which two Nashville recording studios were used for The Fabulous Rock 'n' Roll Songbook?",
+    "answers": [
+      "Sound Emporium and The Castle",
+      "Ardent Studios and Royal Studios",
+      "Blackbird Studio and The Parlor",
+      "RCA Studio B and Ocean Way"
+    ],
+    "correctAnswer": "Blackbird Studio and The Parlor",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://media.rhino.com/press-release/fabulous-rock-n-roll-songbook",
+      "Source: https://catalogue.royalalberthall.com/record/performance/PERF11734",
+      "Source: https://www.officialcharts.com/chart-news/sir-cliff-richard-to-release-his-100th-album-in-november__3498/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24440",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which new song closes The Fabulous Rock 'n' Roll Songbook?",
+    "answers": [
+      "Golden",
+      "Saving a Life",
+      "Rise Up",
+      "One More Sunny Day"
+    ],
+    "correctAnswer": "One More Sunny Day",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://media.rhino.com/press-release/fabulous-rock-n-roll-songbook"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24441",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which two Elvis Presley hits are combined in a medley on The Fabulous Rock 'n' Roll Songbook?",
+    "answers": [
+      "Teddy Bear and Too Much",
+      "Hound Dog and Jailhouse Rock",
+      "Don't Be Cruel and Heartbreak Hotel",
+      "Blue Suede Shoes and All Shook Up"
+    ],
+    "correctAnswer": "Teddy Bear and Too Much",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://media.rhino.com/press-release/fabulous-rock-n-roll-songbook"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24442",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff's 2013 cover of a Bobby Darin hit: Dream _____.",
+    "answers": [
+      "World",
+      "Lover",
+      "Baby",
+      "Girl"
+    ],
+    "correctAnswer": "Lover",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://media.rhino.com/press-release/fabulous-rock-n-roll-songbook"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24443",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which artist was due to share a New York concert with Cliff Richard in 2014 before it was cancelled?",
+    "answers": [
+      "Paul McCartney",
+      "Tom Jones",
+      "Morrissey",
+      "Elton John"
+    ],
+    "correctAnswer": "Morrissey",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24444",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which new song appeared on the 2015 compilation 75 at 75?",
+    "answers": [
+      "One More Sunny Day",
+      "Rise Up",
+      "Reborn",
+      "Golden"
+    ],
+    "correctAnswer": "Golden",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/75_at_75"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24445",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote Golden for Cliff Richard's 75th birthday compilation?",
+    "answers": [
+      "Chris Eaton",
+      "Alan Tarney",
+      "Steve Mandile",
+      "Bruce Welch"
+    ],
+    "correctAnswer": "Chris Eaton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/75_at_75"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24446",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many concerts did Cliff Richard perform at the Royal Albert Hall at the end of his 2015 birthday tour?",
+    "answers": [
+      "Ten",
+      "Six",
+      "Four",
+      "Eight"
+    ],
+    "correctAnswer": "Six",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://catalogue.royalalberthall.com/record/performance/PERF11734"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24447",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song did Olivia Newton-John perform with Cliff Richard at his 75th birthday concert?",
+    "answers": [
+      "Xanadu",
+      "Magic",
+      "Suddenly",
+      "Hopelessly Devoted to You"
+    ],
+    "correctAnswer": "Suddenly",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://catalogue.royalalberthall.com/record/performance/PERF11734"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24448",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which television presenter introduced video tributes at Cliff Richard's 75th birthday concert?",
+    "answers": [
+      "Graham Norton",
+      "Jonathan Ross",
+      "Alan Titchmarsh",
+      "Paul O'Grady"
+    ],
+    "correctAnswer": "Paul O'Grady",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
   }
 ];
 
