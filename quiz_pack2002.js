@@ -6008,7 +6008,7 @@ const questions = [
     "id": "music_24253",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Who choreographed the original West End production of Time?",
+    "question": "Who was credited with special choreography for the original West End production of Time, alongside director and choreographer Larry Fuller?",
     "answers": [
       "Gillian Lynne",
       "Bob Fosse",
@@ -6023,7 +6023,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Stage",
-      "Source: https://theatrecrafts.com/pages/home/shows/time/"
+      "Source: https://theatrecrafts.com/pages/home/shows/time/",
+      "Source: https://ovrtur.com/production/2882078"
     ],
     "dailyEligible": true
   },
@@ -6124,7 +6125,7 @@ const questions = [
     "id": "music_24258",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "At which London recording studios was Always Guaranteed recorded?",
+    "question": "At which recording studios in Wimbledon was Always Guaranteed recorded?",
     "answers": [
       "RG Jones",
       "Abbey Road",
@@ -6139,7 +6140,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Recording",
-      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218"
     ],
     "dailyEligible": true
   },
@@ -6147,7 +6149,7 @@ const questions = [
     "id": "music_24259",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which songwriter composed Under Your Spell, the only original Always Guaranteed track not written by Alan Tarney?",
+    "question": "Which songwriter wrote Under Your Spell, the only song on the original ten-track Always Guaranteed album not written by Alan Tarney?",
     "answers": [
       "Trevor Spencer",
       "Chris Eaton",
@@ -6162,7 +6164,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218"
     ],
     "dailyEligible": true
   },
@@ -6185,7 +6188,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218"
     ],
     "dailyEligible": true
   },
@@ -6208,7 +6212,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Covers",
-      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218"
     ],
     "dailyEligible": true
   },
@@ -6216,7 +6221,7 @@ const questions = [
     "id": "music_24262",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "What UK albums chart peak did Always Guaranteed achieve?",
+    "question": "What was the UK albums chart peak of Always Guaranteed?",
     "answers": [
       "Number 5",
       "Number 1",
@@ -6232,7 +6237,9 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-always-guaranteed/"
     ],
     "dailyEligible": true
   },
@@ -6256,7 +6263,9 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
-      "Source: https://en.wikipedia.org/wiki/Cliff_Richard_singles_discography"
+      "Source: https://en.wikipedia.org/wiki/Cliff_Richard_singles_discography",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-some-people/"
     ],
     "dailyEligible": true
   },
@@ -6280,7 +6289,9 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
-      "Source: https://en.wikipedia.org/wiki/Cliff_Richard_singles_discography"
+      "Source: https://en.wikipedia.org/wiki/Cliff_Richard_singles_discography",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-my-pretty-one/"
     ],
     "dailyEligible": true
   },
@@ -6303,7 +6314,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Singles",
-      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218",
+      "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
   },
@@ -6350,7 +6363,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Record labels",
-      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218"
     ],
     "dailyEligible": true
   },
@@ -6373,7 +6387,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album artwork",
-      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218",
+      "Source: https://flipcollect.com/products/a-273"
     ],
     "dailyEligible": true
   },
@@ -6419,7 +6435,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Musicals",
-      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/",
+      "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
   },
@@ -6442,7 +6459,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Musicals",
-      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/",
+      "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
   },
@@ -6465,7 +6483,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/",
+      "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
   },
@@ -6488,7 +6507,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Recording",
-      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/",
+      "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
   },
@@ -6511,7 +6531,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/",
+      "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
   },
@@ -6565,7 +6586,7 @@ const questions = [
     "id": "music_24277",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which single marked Cliff Richard's 100th UK single release in 1989?",
+    "question": "Which 1989 single was marketed by EMI as Cliff Richard's 100th single?",
     "answers": [
       "Lean on You",
       "Mistletoe and Wine",
@@ -6580,7 +6601,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Singles",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.charts.nz/showitem.asp?cat=s&interpret=Cliff+Richard&titel=The+Best+Of+Me"
     ],
     "dailyEligible": true
   },
@@ -6628,7 +6650,8 @@ const questions = [
       "Production",
       "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
       "Source: https://www.chartsurfer.de/artist/cliff-richard/stronger-album_ffhhcf.html",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.qobuz.com/us-en/album/stronger-cliff-richard/0724358339253"
     ],
     "dailyEligible": true
   },
@@ -6652,7 +6675,8 @@ const questions = [
       "Pop/Rock",
       "Collaborations",
       "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
-      "Source: https://www.chartsurfer.de/artist/cliff-richard/stronger-album_ffhhcf.html"
+      "Source: https://www.chartsurfer.de/artist/cliff-richard/stronger-album_ffhhcf.html",
+      "Source: https://www.qobuz.com/us-en/album/stronger-cliff-richard/0724358339253"
     ],
     "dailyEligible": true
   },
@@ -6675,7 +6699,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/us-en/album/stronger-cliff-richard/0724358339253"
     ],
     "dailyEligible": true
   },
@@ -6698,7 +6723,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/us-en/album/stronger-cliff-richard/0724358339253"
     ],
     "dailyEligible": true
   },
@@ -6721,7 +6747,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/us-en/album/stronger-cliff-richard/0724358339253"
     ],
     "dailyEligible": true
   },
@@ -6744,7 +6771,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Missing Word",
-      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/us-en/album/stronger-cliff-richard/0724358339253"
     ],
     "dailyEligible": true
   },
@@ -6767,7 +6795,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Rarities",
-      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/us-en/album/stronger-cliff-richard/0724358339253"
     ],
     "dailyEligible": true
   },
@@ -6775,7 +6804,7 @@ const questions = [
     "id": "music_24286",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which position did Stronger reach on the UK albums chart?",
+    "question": "What was the UK albums chart peak of Stronger?",
     "answers": [
       "Number 7",
       "Number 1",
@@ -6790,7 +6819,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
+      "Source: https://www.qobuz.com/us-en/album/stronger-cliff-richard/0724358339253",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-stronger/"
     ],
     "dailyEligible": true
   },
