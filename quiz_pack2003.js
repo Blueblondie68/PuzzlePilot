@@ -309,7 +309,7 @@ const questions = [
     "id": "music_24562",
     "category": "Music",
     "topic": "Alex Warren",
-    "question": "How many consecutive weeks did Ordinary spend at number one in the UK in 2025?",
+    "question": "How many weeks in total did Ordinary spend at number one in the UK in 2025?",
     "answers": [
       "13",
       "10",
@@ -325,7 +325,8 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/",
-      "Source: https://www.paramountpressexpress.com/cbs-entertainment/talent/?view=alex-warren"
+      "Source: https://www.paramountpressexpress.com/cbs-entertainment/talent/?view=alex-warren",
+      "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-song-of-summer-2025/"
     ],
     "dailyEligible": true
   },
@@ -510,7 +511,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491"
+      "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491",
+      "Source: https://www.mtv.com/info-page/prnkr6/winners-for-2025-mtv-video-music-awards"
     ],
     "dailyEligible": true
   },
@@ -533,7 +535,8 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
-      "Source: https://www.grammy.com/artists/alex-warren/61517/"
+      "Source: https://www.grammy.com/artists/alex-warren/61517/",
+      "Source: https://www.grammy.com/news/2026-grammys-nominations-best-new-artist/"
     ],
     "dailyEligible": true
   },
@@ -1370,6 +1373,490 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://www.officialcharts.com/chart-news/alex-warren-number-1-album-wildchild/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24608",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "How many consecutive weeks did Ordinary initially spend at number one on the UK Official Singles Chart in 2025?",
+    "answers": [
+      "10",
+      "12",
+      "13",
+      "15"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-record-breaker-longest-running-number-1-us-male-artist/",
+      "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-song-of-summer-2025/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24609",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "On which date did Ordinary first reach number one on the UK Official Singles Chart?",
+    "answers": [
+      "21 March 2025",
+      "7 February 2025",
+      "14 March 2025",
+      "4 April 2025"
+    ],
+    "correctAnswer": "21 March 2025",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24610",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which song by Alex Warren was named the UK's Official Song of the Summer for 2025?",
+    "answers": [
+      "Eternity",
+      "Bloodline",
+      "On My Mind",
+      "Ordinary"
+    ],
+    "correctAnswer": "Ordinary",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-song-of-summer-2025/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24611",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which former Chic guitarist played electric guitar and contributed additional production to Emerald Eyes?",
+    "answers": [
+      "John Mayer",
+      "Mark Knopfler",
+      "Nile Rodgers",
+      "Carlos Santana"
+    ],
+    "correctAnswer": "Nile Rodgers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24612",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which American singer-songwriter contributed electric guitar and additional production to the title track of WILDCHILD?",
+    "answers": [
+      "Charlie Puth",
+      "John Mayer",
+      "Jason Mraz",
+      "Ed Sheeran"
+    ],
+    "correctAnswer": "John Mayer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24613",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which musician produced all 13 tracks on WILDCHILD?",
+    "answers": [
+      "Adam Yaron",
+      "John Ryan",
+      "Ryan Tedder",
+      "Finneas"
+    ],
+    "correctAnswer": "Adam Yaron",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24614",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What nickname did Alex Warren's late father give him, inspiring the title of his second album?",
+    "answers": [
+      "Little Lion",
+      "Firecracker",
+      "Troublemaker",
+      "Wildchild"
+    ],
+    "correctAnswer": "Wildchild",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Biography",
+      "Source: https://www.alexwarrenofficial.com/fyc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24615",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which musician played drums on Emerald Eyes and the title track of WILDCHILD?",
+    "answers": [
+      "Dan Bailey",
+      "Aaron Sterling",
+      "Jon Truman",
+      "Josh Freese"
+    ],
+    "correctAnswer": "Jon Truman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24616",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which drummer is credited on Passenger and Cry Wolf?",
+    "answers": [
+      "Jon Truman",
+      "Aaron Sterling",
+      "Dan Bailey",
+      "Matt Chamberlain"
+    ],
+    "correctAnswer": "Aaron Sterling",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24617",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which bass guitarist played on both Cry Wolf and the title track of WILDCHILD?",
+    "answers": [
+      "Sean Hurley",
+      "Pino Palladino",
+      "Tim Lefebvre",
+      "Nathan East"
+    ],
+    "correctAnswer": "Sean Hurley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24618",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which string musician played cello on Cry Wolf and Only Thing Left?",
+    "answers": [
+      "Daniel Lim",
+      "Benz Marston Duglio",
+      "Tiger Darrow",
+      "Isaiah Gage"
+    ],
+    "correctAnswer": "Isaiah Gage",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24619",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Who mixed Emerald Eyes on WILDCHILD?",
+    "answers": [
+      "Pedro Calloni",
+      "Alex Ghenea",
+      "Manny Marroquin",
+      "Mark 'Spike' Stent"
+    ],
+    "correctAnswer": "Manny Marroquin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24620",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which song on WILDCHILD has Alex Ghenea credited as mixer?",
+    "answers": [
+      "Rescuer",
+      "Passenger",
+      "Same Stars",
+      "Last Time"
+    ],
+    "correctAnswer": "Passenger",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24621",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Who mastered all 13 tracks on WILDCHILD?",
+    "answers": [
+      "Nathan Dantzler",
+      "Bob Ludwig",
+      "Chris Gehringer",
+      "Randy Merrill"
+    ],
+    "correctAnswer": "Nathan Dantzler",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24622",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which instrument did Shawn Law Yone Gilad play alongside string arranging on Same Stars?",
+    "answers": [
+      "Cello",
+      "Trumpet",
+      "Double bass",
+      "Violin"
+    ],
+    "correctAnswer": "Violin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24623",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which musical tradition influenced the powerful vocals on Cry Wolf, according to the Apple Music album description?",
+    "answers": [
+      "Reggae",
+      "Flamenco",
+      "Gospel",
+      "Bluegrass"
+    ],
+    "correctAnswer": "Gospel",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Musical styles",
+      "Source: https://music.apple.com/us/album/wildchild/6773456078"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24624",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Complete the title of a WILDCHILD track: Only Thing _____.",
+    "answers": [
+      "Missing",
+      "Left",
+      "Right",
+      "Lost"
+    ],
+    "correctAnswer": "Left",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24625",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Complete the title of a WILDCHILD track: Won't Go Back _____.",
+    "answers": [
+      "Again",
+      "Home",
+      "Alone",
+      "Tonight"
+    ],
+    "correctAnswer": "Again",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24626",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "In which category was Ordinary nominated at the 2026 BRIT Awards?",
+    "answers": [
+      "British Single of the Year",
+      "International Group of the Year",
+      "International Artist of the Year",
+      "International Song of the Year"
+    ],
+    "correctAnswer": "International Song of the Year",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.brits.co.uk/news/2026/alex-warren-to-play-brits-2026/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24627",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which song beat Ordinary to the International Song of the Year award at the 2026 BRITs?",
+    "answers": [
+      "Birds of a Feather",
+      "Pink Pony Club",
+      "APT.",
+      "Espresso"
+    ],
+    "correctAnswer": "APT.",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.brits.co.uk/news/2026/the-brit-awards-2026-winners/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24628",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which British singer won the 2026 Best New Artist Grammy, for which Alex Warren was nominated?",
+    "answers": [
+      "Lola Young",
+      "Olivia Dean",
+      "RAYE",
+      "PinkPantheress"
+    ],
+    "correctAnswer": "Olivia Dean",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.reuters.com/business/media-telecom/olivia-dean-takes-home-best-new-artist-grammy-2026-02-02/"
     ],
     "dailyEligible": true
   }
