@@ -583,7 +583,7 @@ const questions = [
     "id": "music_24020",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which song was paired with Gee Whiz It's You on the single listed in Cliff's official discography?",
+    "question": "Which song was paired with Gee Whizz It's You on the 1961 export single?",
     "answers": [
       "I Cannot Find a True Love",
       "Since I Lost You",
@@ -598,7 +598,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.cliffrichard.org/discography/"
+      "Source: https://www.cliffrichard.org/discography/",
+      "Source: https://austriancharts.at/song/cliff-richard-the-shadows/gee-whizz-it-s-you-94801"
     ],
     "dailyEligible": true
   },
@@ -1204,7 +1205,7 @@ const questions = [
     "id": "music_24047",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which 1970 stage play featured Cliff Richard in a straight-acting role?",
+    "question": "Which Peter Shaffer play featured Cliff Richard in 1970?",
     "answers": [
       "The Entertainer",
       "Look Back in Anger",
@@ -1219,7 +1220,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Stage",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://www.silversirens.co.uk/productions/bbc-play-of-the-month-1965-83/five-finger-exercise-1970/"
     ],
     "dailyEligible": true
   },
@@ -1250,14 +1252,14 @@ const questions = [
     "id": "music_24049",
     "category": "Music",
     "topic": "Cliff Richard",
-    "question": "Which of Cliff Richard's singles was his first to miss the UK chart, according to his official career chronology?",
+    "question": "Which 1972 single was identified as Cliff Richard's first chart miss in his official career chronology?",
     "answers": [
       "Goodbye Sam, Hello Samantha",
-      "Brand New Song",
+      "A Brand New Song",
       "Sing a Song of Freedom",
       "The Day I Met Marie"
     ],
-    "correctAnswer": "Brand New Song",
+    "correctAnswer": "A Brand New Song",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -1265,7 +1267,8 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
-      "Source: https://www.cliffrichard.org/career/"
+      "Source: https://www.cliffrichard.org/career/",
+      "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/"
     ],
     "dailyEligible": true
   },
