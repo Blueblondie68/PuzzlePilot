@@ -14,7 +14,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
-| 2005 | 3006 | Reserved |
+| 2005 | 3006 | 64 questions · through 5 April |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
@@ -297,10 +297,29 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 [Making It at Holby](https://en.wikipedia.org/wiki/List_of_Holby_City_episodes_(series_13%E2%80%9323)) (23 March) is indexed in the Casualty audit. Its existing questions cover the talent search and mentoring. See Pack 1174 before reusing those facts.
 
+## 2005 · Pack 3006
+
+| Original UK broadcast | Episode and evidence | Question IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 04 Jan | [S07E12 Seven Days Later](https://www.tvmaze.com/episodes/232171/holby-city-7x12-seven-days-later) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69688, tv_69689, tv_69690, tv_69691 | family, guest cast, patient outcomes, relationships | Verify the guest patients’ outcomes and Rosie’s initial assessment. |
+| 11 Jan | [S07E13 Actions Speak Louder](https://www.tvmaze.com/episodes/232172/holby-city-7x13-actions-speak-louder) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69692, tv_69693, tv_69694, tv_69695, tv_69696 | career, guest cast, patient cases, patient outcomes, relationships | Verify Brian’s final diagnosis and the original credit for Ruksana Anwar. |
+| 18 Jan | [S07E14 Overload](https://www.tvmaze.com/episodes/232173/holby-city-7x14-overload) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69697, tv_69698, tv_69699, tv_69700, tv_69701 | career, deaths, guest cast, production, relationships | Verify the Hill and Walsh cases and the original director billing. |
+| 25 Jan | [S07E15 War and Peace](https://www.tvmaze.com/episodes/232174/holby-city-7x15-war-and-peace) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69702, tv_69703, tv_69704, tv_69705, tv_69706 | family, guest cast, relationships | Verify the featured patients’ diagnoses and outcomes. |
+| 01 Feb | [S07E16 Live and Let Die](https://www.tvmaze.com/episodes/232175/holby-city-7x16-live-and-let-die) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69707, tv_69708, tv_69709, tv_69710, tv_69711, tv_69712 | career, guest cast, relationships | Verify the minister’s original billing and the Faulds and Papworth cases. |
+| 08 Feb | [S07E17 Thin Ice](https://www.tvmaze.com/episodes/232176/holby-city-7x17-thin-ice) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69713, tv_69714, tv_69715, tv_69716 | career, guest cast, relationships, staff storylines | Verify the O’Connor and King cases and the bailiff scene location. |
+| 15 Feb | [S07E18 Stick or Twist](https://www.tvmaze.com/episodes/232177/holby-city-7x18-stick-or-twist) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69717, tv_69718, tv_69719, tv_69720 | family, guest cast, patient cases, setting | Verify the London seminar filming venue and the boy’s treatment outcome. |
+| 22 Feb | [S07E19 Chain Reaction](https://www.tvmaze.com/episodes/232178/holby-city-7x19-chain-reaction) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69721, tv_69722, tv_69723, tv_69724, tv_69725 | family, guest cast, relationships, staff storylines | Verify the outcome of the food poisoning and the prison patient’s case. |
+| 01 Mar | [S07E20 Another Car Wreck](https://www.tvmaze.com/episodes/232179/holby-city-7x20-another-car-wreck) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69726, tv_69727, tv_69728, tv_69729, tv_69730 | career, guest cast, patient outcomes, staff storylines | Verify the injuries and outcomes in the guest cases. |
+| 08 Mar | [S07E21 Awakenings](https://www.tvmaze.com/episodes/232180/holby-city-7x21-awakenings) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69731, tv_69732, tv_69733, tv_69734, tv_69735 | career, guest cast, relationships, weddings | Verify the Blackdale patient outcome and location of the bar scenes. |
+| 15 Mar | [S07E22 Total Recall](https://www.tvmaze.com/episodes/232181/holby-city-7x22-total-recall) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69736, tv_69737, tv_69738, tv_69739 | guest cast, patient cases, relationships, weddings | Verify the statue and party filming venues and the guest patients’ outcomes. |
+| 22 Mar | [S07E23 Love and Marriage](https://www.tvmaze.com/episodes/232182/holby-city-7x23-love-and-marriage) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69740, tv_69741, tv_69742, tv_69743 | guest cast, patient cases, relationships, weddings | Verify the wedding venue and the original registrar credit. |
+| 29 Mar | [S07E24 Be Careful What You Wish For](https://www.tvmaze.com/episodes/232183/holby-city-7x24-be-careful-what-you-wish-for) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69744, tv_69745, tv_69746, tv_69747 | characters, incidents, patient cases, production | Verify Jodie’s injury in Sierra Leone and the outcomes for the guest patients. |
+| 05 Apr | [S07E25 Shock to the Heart](https://www.tvmaze.com/episodes/232184/holby-city-7x25-shock-to-the-heart) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69748, tv_69749, tv_69750, tv_69751 | crossovers, deaths, investigation, patient cases | Verify the scaffolding scene filming location and Dermot’s recovery. |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2005, Pack 3006. Continue with Series 7 Episode 12, Seven Days Later, first broadcast 4 January 2005. Next candidate ID is tv_69688.
+2005, Pack 3006. Continue with Series 7 Episode 26, The Honeymoon Is Over, first broadcast 12 April 2005. Next candidate ID is tv_69752.
