@@ -2,7 +2,7 @@
 
 8 December 2026. Staged only; no master registration or deployment.
 
-- 103 new written candidates, music_25125–music_25227. Next candidate: music_25228, recheck allocations before use.
+- 106 new written candidates, music_25125–music_25230. Next candidate: music_25231, recheck allocations before use.
 - Preserve all ten legacy questions in Pack 103 (music_8406–music_8415). These are artist identification questions; do not add equivalent wording.
 - Allocation check: master and all 19 pre-existing staging branch trees were checked for Pack 2010; no file clash. Packs 2000–2009 checked for IDs and Noisettes references; maximum music_25124. Dot's available register is older than these allocations; current reservation must be reconciled with Dot.
 - Legacy artist-index search: 14,100 indexed rows across Packs 1–160; found ten matching Noisettes records in Pack 103. This is NOT a full master or staging-bank duplicate scan. Noisettes questions have distinct normalised question text, unique sequential IDs, four distinct options, correctAnswer present, and source links.
@@ -20,3 +20,7 @@ Added 12 source-supported candidates for the Mini-Wolf EP, IWE label, recording 
 ## Independent review pass — 8 December
 
 All 103 staged IDs retained. 29 entries amended with clearer wording or corroborating source links. Independently opened Official Charts artist history (all 14 UK chart questions), Transgressive label biography, AllMusic artist biography and Contact album review, Amazon's four-track EP listing, Qobuz debut and Wild Young Hearts album credits, Digital Spy and NME Contact announcements, MusicBrainz release groups, EIL discography, acharts overseas charts, Jamie Morrison's own biography and Shingai interview. IWE release year differs across catalogues (2005 vs 2006), so the question now specifies catalogue number TRANS021 rather than year. The orchestra-size question attributes the number to AllMusic's review, not a quotation from Shingai. BRIT School wording clarified. Direct BPI certification unavailable in search; reported platinum remains a research lead, not included as a question. This is a partial independent review, not all 103 entries certified. Remaining: independently check individual sources for later credits and less common releases, full master/staging ID and semantic reconciliation, licensed JPEG, Dot reservation confirmation. Next candidate music_25228, after ID recheck. Nothing connected or deployed.
+
+## Fourth research / verification pass
+
+106 staged questions, 10 legacy questions. Rechecked MusicBrainz release groups, Official Charts, EIL original-format listings, Swiss Hitparade, EarthSonic artist profile and contemporary Shingai interviews. Clarified Zimtron label question to ask about releases rather than unsubstantiated founding date, clarified Minimax CD and etched vinyl wording, added three questions covering The Flash, 2009 US red vinyl and Champion Styles. BPI direct award searches did not produce individual certification records. No certification claims added. Full wider duplicate reconciliation and independent review of any uncorroborated individual credits remain open. Picture not prepared. All prior IDs retained. Next candidate music_25231 after fresh allocation check. No live changes.
