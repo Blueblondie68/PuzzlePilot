@@ -3195,6 +3195,746 @@ const questions = [
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24133",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song appeared on the reverse of Cliff Richard's 1968 Eurovision single Congratulations?",
+    "answers": [
+      "Mr Nice",
+      "Reflections",
+      "Occasional Rain",
+      "High 'n' Dry"
+    ],
+    "correctAnswer": "High 'n' Dry",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24134",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote the UK's 1968 Eurovision entry Congratulations for Cliff Richard?",
+    "answers": [
+      "Bill Martin and Phil Coulter",
+      "Burt Bacharach and Hal David",
+      "Gerry Goffin and Carole King",
+      "Roger Cook and Roger Greenaway"
+    ],
+    "correctAnswer": "Bill Martin and Phil Coulter",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.eurovision.com/eurovision-song-contest/london-1968/participants/cliff-richard/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24135",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was paired with Marianne on Cliff Richard's September 1968 single?",
+    "answers": [
+      "She's Leaving You",
+      "Mr Nice",
+      "High 'n' Dry",
+      "So Long"
+    ],
+    "correctAnswer": "Mr Nice",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24136",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff Richard's November 1968 single: Don't Forget to _____ Me.",
+    "answers": [
+      "Find",
+      "Love",
+      "Catch",
+      "Call"
+    ],
+    "correctAnswer": "Catch",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24137",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track accompanied Don't Forget to Catch Me on its original UK single?",
+    "answers": [
+      "Occasional Rain",
+      "So Long",
+      "Mr Nice",
+      "What's More (I Don't Need Her)"
+    ],
+    "correctAnswer": "What's More (I Don't Need Her)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24138",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was paired with Good Times on Cliff's February 1969 single?",
+    "answers": [
+      "Occasional Rain",
+      "Mr Nice",
+      "Reflections",
+      "So Long"
+    ],
+    "correctAnswer": "Occasional Rain",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24139",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track accompanied Big Ship on the 1969 single?",
+    "answers": [
+      "Occasional Rain",
+      "She's Leaving You",
+      "So Long",
+      "Reflections"
+    ],
+    "correctAnswer": "She's Leaving You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24140",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Shadows guitarist shared the artist credit with Cliff Richard on Throw Down a Line?",
+    "answers": [
+      "Jet Harris",
+      "John Rostill",
+      "Hank Marvin",
+      "Bruce Welch"
+    ],
+    "correctAnswer": "Hank Marvin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Throw_Down_a_Line"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24141",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track was paired with Throw Down a Line on the 1969 single?",
+    "answers": [
+      "So Long",
+      "Mr Nice",
+      "Pigeon",
+      "Reflections"
+    ],
+    "correctAnswer": "Reflections",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24142",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track accompanied With the Eyes of a Child on its 1969 single?",
+    "answers": [
+      "So Long",
+      "Reflections",
+      "Mr Nice",
+      "Pigeon"
+    ],
+    "correctAnswer": "So Long",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24143",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which country did Cliff Richard visit to film a documentary about the Holy Land in 1969?",
+    "answers": [
+      "Turkey",
+      "Israel",
+      "Greece",
+      "Italy"
+    ],
+    "correctAnswer": "Israel",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24144",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which London venue featured in the title of Cliff Richard's live album released in January 1970?",
+    "answers": [
+      "London Palladium",
+      "Royal Festival Hall",
+      "Talk of the Town",
+      "Royal Albert Hall"
+    ],
+    "correctAnswer": "Talk of the Town",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Live albums",
+      "Source: https://www.cliffrichard.org/discography/",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=28"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24145",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff Richard's 1970 single: Goodbye Sam, Hello _____.",
+    "answers": [
+      "Susanna",
+      "Sarah",
+      "Sandra",
+      "Samantha"
+    ],
+    "correctAnswer": "Samantha",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24146",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was paired with I Ain't Got Time Anymore on the August 1970 single?",
+    "answers": [
+      "Monday Comes Too Soon",
+      "You Never Can Tell",
+      "Time Flies",
+      "I Was Only Fooling Myself"
+    ],
+    "correctAnswer": "Monday Comes Too Soon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24147",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff Richard's November 1970 album: Tracks 'n' _____.",
+    "answers": [
+      "Rhythms",
+      "Grooves",
+      "Tunes",
+      "Beats"
+    ],
+    "correctAnswer": "Grooves",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24148",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which female singer duetted with Cliff Richard on Don't Move Away, issued on the 1971 Sunny Honey Girl single?",
+    "answers": [
+      "Dusty Springfield",
+      "Lulu",
+      "Olivia Newton-John",
+      "Cilla Black"
+    ],
+    "correctAnswer": "Olivia Newton-John",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24149",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who composed Cliff Richard's 1971 single Silvery Rain?",
+    "answers": [
+      "Bruce Welch",
+      "John Farrar",
+      "Brian Bennett",
+      "Hank Marvin"
+    ],
+    "correctAnswer": "Hank Marvin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Silvery_Rain"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24150",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which two tracks accompanied Silvery Rain on its original UK single?",
+    "answers": [
+      "Annabella Umbrella and Time Flies",
+      "Pigeon and Empty Chairs",
+      "Mr Cloud and Reflections",
+      "So Long and The Old Accordion"
+    ],
+    "correctAnswer": "Annabella Umbrella and Time Flies",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/",
+      "Source: https://en.wikipedia.org/wiki/Silvery_Rain"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24151",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which guitarist is credited on Cliff Richard's recording of Silvery Rain?",
+    "answers": [
+      "Jeff Beck",
+      "Big Jim Sullivan",
+      "Eric Clapton",
+      "Jimmy Page"
+    ],
+    "correctAnswer": "Big Jim Sullivan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Silvery_Rain"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24152",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which album by Olivia Newton-John included her version of Silvery Rain?",
+    "answers": [
+      "Soul Kiss",
+      "Clearly Love",
+      "Physical",
+      "Totally Hot"
+    ],
+    "correctAnswer": "Physical",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Silvery_Rain"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24153",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was paired with Flying Machine on Cliff's June 1971 single?",
+    "answers": [
+      "Mr Cloud",
+      "Empty Chairs",
+      "The Old Accordion",
+      "Pigeon"
+    ],
+    "correctAnswer": "Pigeon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24154",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track accompanied Sing a Song of Freedom on its original UK single?",
+    "answers": [
+      "A Thousand Conversations",
+      "Mr Cloud",
+      "Time Flies",
+      "Pigeon"
+    ],
+    "correctAnswer": "A Thousand Conversations",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24155",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track appeared alongside Living in Harmony on Cliff Richard's 1972 single?",
+    "answers": [
+      "Mr Cloud",
+      "Empty Chairs",
+      "The Old Accordion",
+      "A Thousand Conversations"
+    ],
+    "correctAnswer": "Empty Chairs",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24156",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song accompanied Cliff Richard's February 1972 single Jesus?",
+    "answers": [
+      "Pigeon",
+      "Celestial Houses",
+      "Mr Cloud",
+      "Empty Chairs"
+    ],
+    "correctAnswer": "Mr Cloud",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24157",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track was paired with Power to All Our Friends on its 1973 single?",
+    "answers": [
+      "Celestial Houses",
+      "Empty Chairs",
+      "The Old Accordion",
+      "Come Back Billie Joe"
+    ],
+    "correctAnswer": "Come Back Billie Joe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24158",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track appeared on the reverse of the November 1973 single Take Me High?",
+    "answers": [
+      "Celestial Houses",
+      "Come Back Billie Joe",
+      "Mr Cloud",
+      "Pigeon"
+    ],
+    "correctAnswer": "Celestial Houses",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24159",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What is the name of Cliff Richard's character in Take Me High?",
+    "answers": [
+      "Bert Rudge",
+      "Tim Matthews",
+      "Don",
+      "Nicky Black"
+    ],
+    "correctAnswer": "Tim Matthews",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://www.comedy.co.uk/film/take_me_high/cast_crew/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24160",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In Take Me High, to which English city is Cliff Richard's character sent for work?",
+    "answers": [
+      "Liverpool",
+      "Bristol",
+      "Birmingham",
+      "Manchester"
+    ],
+    "correctAnswer": "Birmingham",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://british-film-database.org.uk/films/take-me-high-1973/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24161",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What name is given to the fast-food creation in Take Me High?",
+    "answers": [
+      "Midlands Melt",
+      "Birmingham Bap",
+      "Brumwich",
+      "Brumburger"
+    ],
+    "correctAnswer": "Brumburger",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Film",
+      "Source: https://british-film-database.org.uk/films/take-me-high-1973/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24162",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Paul Simon composition did Cliff Richard cover on Don't Stop Me Now?",
+    "answers": [
+      "Homeward Bound",
+      "The Boxer",
+      "America",
+      "The Sound of Silence"
+    ],
+    "correctAnswer": "Homeward Bound",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=20",
+      "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24163",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Beatles song included on Don't Stop Me Now was originally the opening track on Please Please Me?",
+    "answers": [
+      "Help!",
+      "I Saw Her Standing There",
+      "I'll Be Back",
+      "All My Loving"
+    ],
+    "correctAnswer": "I Saw Her Standing There",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=20",
+      "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24164",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1967 gospel album includes Cliff Richard's recording of What a Friend We Have in Jesus?",
+    "answers": [
+      "About That Man",
+      "Small Corners",
+      "Good News",
+      "His Land"
+    ],
+    "correctAnswer": "Good News",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Gospel",
+      "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm"
+    ],
+    "dailyEligible": true
   }
 ];
 
