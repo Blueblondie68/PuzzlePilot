@@ -1404,5 +1404,1181 @@ module.exports = [
             "Departures",
             "Source: https://www.holby.tv/series-1/"
         ]
+    },
+    {
+        "id": "tv_67207",
+        "question": "What smell helps Kuba recognise the toxic substance in ‘Gas’, the first episode of Casualty?",
+        "answers": [
+            "Burnt rubber",
+            "Peppermint",
+            "Garlic",
+            "Vinegar"
+        ],
+        "correctAnswer": "Garlic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Gas",
+            "Source: https://www.holby.tv/s1-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67208",
+        "question": "What does Charlie give Kuba to thank him for helping identify the toxic gas in Casualty's first episode?",
+        "answers": [
+            "A hospital commendation",
+            "Flowers",
+            "A bottle of wine",
+            "A box of chocolates"
+        ],
+        "correctAnswer": "Flowers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Staff storylines",
+            "Episode: Gas",
+            "Source: https://www.holby.tv/s1-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67209",
+        "question": "What Billy Ocean song is playing on Charlie's car radio as he drives to work in Casualty's first episode?",
+        "answers": [
+            "Caribbean Queen",
+            "When the Going Gets Tough, the Tough Get Going",
+            "Suddenly",
+            "Loverboy"
+        ],
+        "correctAnswer": "Loverboy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Music",
+            "Episode: Gas",
+            "Source: https://www.holby.tv/s1-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67210",
+        "question": "How does Baz already know Danni Bennett, who was in charge at the docks in ‘Gas’?",
+        "answers": [
+            "They trained as doctors together",
+            "They are cousins",
+            "They once shared a flat",
+            "They went to school together"
+        ],
+        "correctAnswer": "They went to school together",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest characters",
+            "Episode: Gas",
+            "Source: https://www.holby.tv/s1-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67211",
+        "question": "Who directed ‘Gas’, the first episode of Casualty?",
+        "answers": [
+            "Frank W. Smith",
+            "Jan Sargent",
+            "Renny Rye",
+            "Antonia Bird"
+        ],
+        "correctAnswer": "Frank W. Smith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Production",
+            "Episode: Gas",
+            "Source: https://www.holby.tv/s1-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67212",
+        "question": "What happened to Debbie before her stepsister Jackie called an ambulance in ‘Hide and Seek’?",
+        "answers": [
+            "She was hit by a motorcycle",
+            "She fell from a bridge",
+            "She was injured in a kitchen fire",
+            "She was knocked down by a horse"
+        ],
+        "correctAnswer": "She fell from a bridge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Accidents",
+            "Episode: Hide and Seek",
+            "Source: https://www.holby.tv/s1-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67213",
+        "question": "Which member of the night shift finally gets Jackie to explain what happened to Debbie in ‘Hide and Seek’?",
+        "answers": [
+            "Kuba Trzcinski",
+            "Sandra Mute",
+            "Susie Mercier",
+            "Clive King"
+        ],
+        "correctAnswer": "Clive King",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Staff storylines",
+            "Episode: Hide and Seek",
+            "Source: https://www.holby.tv/s1-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67214",
+        "question": "What does Jonathan learn is causing the pain he fears is a heart attack in ‘Hide and Seek’?",
+        "answers": [
+            "A chest infection",
+            "A collapsed lung",
+            "A cracked rib",
+            "Muscle spasms"
+        ],
+        "correctAnswer": "Muscle spasms",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Patient cases",
+            "Episode: Hide and Seek",
+            "Source: https://www.holby.tv/s1-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67215",
+        "question": "Who is the woman who locks herself in the hospital toilets with a baby in ‘Hide and Seek’?",
+        "answers": [
+            "Danni Bennett",
+            "Rose Sherman",
+            "Beryl Ponting",
+            "Ruth White"
+        ],
+        "correctAnswer": "Ruth White",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest characters",
+            "Episode: Hide and Seek",
+            "Source: https://www.holby.tv/s1-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67216",
+        "question": "What is the name of Baz's boyfriend who visits her at work in ‘Night Runners’?",
+        "answers": [
+            "Charles",
+            "Rupert",
+            "Jonathan",
+            "Edward"
+        ],
+        "correctAnswer": "Charles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest characters",
+            "Episode: Night Runners",
+            "Source: https://www.holby.tv/s1-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67217",
+        "question": "Which visiting team is playing Holby on the day a policeman is stabbed in ‘Night Runners’?",
+        "answers": [
+            "West Ham",
+            "Tottenham",
+            "Arsenal",
+            "Chelsea"
+        ],
+        "correctAnswer": "Tottenham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Night Runners",
+            "Source: https://www.holby.tv/s1-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67218",
+        "question": "What is the name of the young woman with appendicitis whose boyfriend Steve brings her in during ‘Night Runners’?",
+        "answers": [
+            "Jackie",
+            "Karen",
+            "Tuesday",
+            "Nuala"
+        ],
+        "correctAnswer": "Tuesday",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Patient cases",
+            "Episode: Night Runners",
+            "Source: https://www.holby.tv/s1-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67219",
+        "question": "Who directed ‘Night Runners’, the third episode of Casualty?",
+        "answers": [
+            "Renny Rye",
+            "Frank W. Smith",
+            "Antonia Bird",
+            "Michael Brayshaw"
+        ],
+        "correctAnswer": "Antonia Bird",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Production",
+            "Episode: Night Runners",
+            "Source: https://www.holby.tv/s1-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67220",
+        "question": "What does Baz discover is causing Errol's symptoms after a head injury in ‘Jump Start’?",
+        "answers": [
+            "A broken jaw",
+            "An extradural haematoma",
+            "A ruptured eardrum",
+            "A detached retina"
+        ],
+        "correctAnswer": "An extradural haematoma",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Jump Start",
+            "Source: https://www.holby.tv/s1-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67221",
+        "question": "What do Lindsay's parents tell Baz about their daughter after the motorway pile-up in ‘Jump Start’?",
+        "answers": [
+            "She was training as a nurse",
+            "She was pregnant",
+            "She had been due to start a new job",
+            "She was planning to move abroad"
+        ],
+        "correctAnswer": "She was pregnant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Jump Start",
+            "Source: https://www.holby.tv/s1-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67222",
+        "question": "Who wrote ‘Jump Start’, the episode in which a Fleet Street reporter visits Holby's night shift?",
+        "answers": [
+            "Roy Mitchell",
+            "Ray Brennan",
+            "Susan Wilkins",
+            "Lise Mayer"
+        ],
+        "correctAnswer": "Susan Wilkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Production",
+            "Episode: Jump Start",
+            "Source: https://www.holby.tv/s1-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67223",
+        "question": "Who goes to find Carrie after she calls the Samaritans in ‘Blood Brothers’?",
+        "answers": [
+            "Jed Carver",
+            "Rupert Thalton",
+            "Harry Horner",
+            "DI Fox"
+        ],
+        "correctAnswer": "Jed Carver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Blood Brothers",
+            "Source: https://www.holby.tv/s1-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67224",
+        "question": "What does David cut his hand on in ‘Blood Brothers’?",
+        "answers": [
+            "A broken window",
+            "A garden saw",
+            "A food processor blade",
+            "An electric carving knife"
+        ],
+        "correctAnswer": "An electric carving knife",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Accidents",
+            "Episode: Blood Brothers",
+            "Source: https://www.holby.tv/s1-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67225",
+        "question": "Who wrote ‘Blood Brothers’, the episode featuring a ferret loose in Holby's emergency department?",
+        "answers": [
+            "Ray Brennan",
+            "Wally K. Daly",
+            "Jeremy Brock",
+            "Matthew Bardsley"
+        ],
+        "correctAnswer": "Wally K. Daly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Production",
+            "Episode: Blood Brothers",
+            "Source: https://www.holby.tv/s1-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67226",
+        "question": "What was Nuala riding when a lorry hit her in ‘High Noon’?",
+        "answers": [
+            "A bicycle",
+            "A skateboard",
+            "A moped",
+            "A horse"
+        ],
+        "correctAnswer": "A bicycle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: High Noon",
+            "Source: https://www.holby.tv/s1-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67227",
+        "question": "Where is Mark Richards when he collapses in ‘High Noon’?",
+        "answers": [
+            "A lecture theatre",
+            "A library",
+            "A cinema",
+            "A railway station"
+        ],
+        "correctAnswer": "A library",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: High Noon",
+            "Source: https://www.holby.tv/s1-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67228",
+        "question": "Where does Charlie take Mark Richards after Mark discharges himself in ‘High Noon’?",
+        "answers": [
+            "To the law courts",
+            "Out for breakfast",
+            "To the ambulance station",
+            "To a football match"
+        ],
+        "correctAnswer": "Out for breakfast",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Staff storylines",
+            "Episode: High Noon",
+            "Source: https://www.holby.tv/s1-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67229",
+        "question": "What does Mrs Cook bring into the department with her when she comes in with an ankle injury in ‘Professionals’?",
+        "answers": [
+            "A stray cat",
+            "Fleas",
+            "A suitcase of stolen clothes",
+            "A broken walking frame"
+        ],
+        "correctAnswer": "Fleas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Professionals",
+            "Source: https://www.holby.tv/s1-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67230",
+        "question": "What is the profession of Philip, Edward's father and an old friend of Mr Thalton, in ‘Professionals’?",
+        "answers": [
+            "Architect",
+            "Accountant",
+            "Solicitor",
+            "Teacher"
+        ],
+        "correctAnswer": "Architect",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest characters",
+            "Episode: Professionals",
+            "Source: https://www.holby.tv/s1-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67231",
+        "question": "Why has Baz been taking stimulants in ‘Professionals’?",
+        "answers": [
+            "To help her cope with a fear of flying",
+            "To lose weight",
+            "To stay awake on the night shift",
+            "To improve her performance in a race"
+        ],
+        "correctAnswer": "To stay awake on the night shift",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Staff storylines",
+            "Episode: Professionals",
+            "Source: https://www.holby.tv/s1-e7/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67232",
+        "question": "What is thrown into the faces of taxi drivers Ken and Les in ‘Crazies’?",
+        "answers": [
+            "Engine oil",
+            "Paint thinner",
+            "Petrol",
+            "Ammonia"
+        ],
+        "correctAnswer": "Ammonia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Crazies",
+            "Source: https://www.holby.tv/s1-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67233",
+        "question": "What operation does Megan tell Ted she needs in ‘Crazies’?",
+        "answers": [
+            "A gallbladder removal",
+            "A hysterectomy",
+            "An appendicectomy",
+            "A hip replacement"
+        ],
+        "correctAnswer": "A hysterectomy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Staff storylines",
+            "Episode: Crazies",
+            "Source: https://www.holby.tv/s1-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67234",
+        "question": "Where does nurse Trish work part-time outside the hospital in ‘Crazies’?",
+        "answers": [
+            "In a café",
+            "In a cinema",
+            "In a pub",
+            "In a bookshop"
+        ],
+        "correctAnswer": "In a pub",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Occupations",
+            "Episode: Crazies",
+            "Source: https://www.holby.tv/s1-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67235",
+        "question": "Who directed ‘Crazies’, the episode about a series of attacks on taxi drivers?",
+        "answers": [
+            "Jan Sargent",
+            "Renny Rye",
+            "Antonia Bird",
+            "Frank W. Smith"
+        ],
+        "correctAnswer": "Renny Rye",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Production",
+            "Episode: Crazies",
+            "Source: https://www.holby.tv/s1-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67236",
+        "question": "What vehicle do Harry's friends take from their care home to visit him in ‘Moonlight Becomes You’?",
+        "answers": [
+            "A delivery van",
+            "An ambulance",
+            "A minibus",
+            "A taxi"
+        ],
+        "correctAnswer": "A minibus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Moonlight Becomes You",
+            "Source: https://www.holby.tv/s1-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67237",
+        "question": "Who are Harry's friends getting him ready to see when he dies in ‘Moonlight Becomes You’?",
+        "answers": [
+            "Sister Phillips",
+            "Mrs Cook",
+            "Mrs Eccles",
+            "Rose Sherman"
+        ],
+        "correctAnswer": "Mrs Eccles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Moonlight Becomes You",
+            "Source: https://www.holby.tv/s1-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67238",
+        "question": "Which teenager dies after a dare on his birthday in ‘Teeny Poppers’?",
+        "answers": [
+            "Edward",
+            "Amrit",
+            "Salim",
+            "Jackie"
+        ],
+        "correctAnswer": "Amrit",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest characters",
+            "Episode: Teeny Poppers",
+            "Source: https://www.holby.tv/s1-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67239",
+        "question": "What is the name of Amrit's sister, who challenges Ewart over his treatment in ‘Teeny Poppers’?",
+        "answers": [
+            "Annabel",
+            "Gail",
+            "Nuala",
+            "Rama"
+        ],
+        "correctAnswer": "Rama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Family",
+            "Episode: Teeny Poppers",
+            "Source: https://www.holby.tv/s1-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67240",
+        "question": "What is Kuba trying to raise money for with raffle tickets in ‘Teeny Poppers’?",
+        "answers": [
+            "A new ventilator",
+            "A new ambulance",
+            "A new staff kitchenette",
+            "A children's playroom"
+        ],
+        "correctAnswer": "A new ventilator",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Hospital administration",
+            "Episode: Teeny Poppers",
+            "Source: https://www.holby.tv/s1-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67241",
+        "question": "What do the restaurant staff use to keep Demitri's severed finger cold in ‘Drunk’?",
+        "answers": [
+            "A bag of ice cubes",
+            "Strawberry ice cream",
+            "A chilled bottle of milk",
+            "A packet of frozen peas"
+        ],
+        "correctAnswer": "Strawberry ice cream",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Drunk",
+            "Source: https://www.holby.tv/s1-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67242",
+        "question": "Who finds Salim after he goes missing from the school disco in ‘Drunk’?",
+        "answers": [
+            "Annabel",
+            "Karen",
+            "Rama",
+            "Nuala"
+        ],
+        "correctAnswer": "Annabel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest characters",
+            "Episode: Drunk",
+            "Source: https://www.holby.tv/s1-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67243",
+        "question": "Who wrote the Casualty episode ‘Drunk’?",
+        "answers": [
+            "Lise Mayer",
+            "Ben Elton",
+            "Rik Mayall",
+            "Alexei Sayle"
+        ],
+        "correctAnswer": "Lise Mayer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Production",
+            "Episode: Drunk",
+            "Source: https://www.holby.tv/s1-e11/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67244",
+        "question": "What type of injury does boxer Henry McCarthy suffer in ‘Quiet’?",
+        "answers": [
+            "An extradural brain injury",
+            "A ruptured spleen",
+            "A dislocated shoulder",
+            "A fractured wrist"
+        ],
+        "correctAnswer": "An extradural brain injury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Quiet",
+            "Source: https://www.holby.tv/s1-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67245",
+        "question": "What is the name of Henry McCarthy's manager, who clashes with Baz over boxing in ‘Quiet’?",
+        "answers": [
+            "Terry Fairbrother",
+            "Jed Carver",
+            "Alex McAlon",
+            "Harry Horner"
+        ],
+        "correctAnswer": "Terry Fairbrother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest characters",
+            "Episode: Quiet",
+            "Source: https://www.holby.tv/s1-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67246",
+        "question": "Who wrote ‘Quiet’, the 1986 episode in which a boxer collapses after winning a bout?",
+        "answers": [
+            "Ray Brennan",
+            "Roy Mitchell",
+            "Matthew Bardsley",
+            "Susan Wilkins"
+        ],
+        "correctAnswer": "Roy Mitchell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Production",
+            "Episode: Quiet",
+            "Source: https://www.holby.tv/s1-e12/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67247",
+        "question": "What does Megan's neighbour John say caused his cancer in ‘No Future’?",
+        "answers": [
+            "Smoke from a factory fire",
+            "Exposure during an atomic bomb test",
+            "Dust from working in a coal mine",
+            "A chemical spill at the docks"
+        ],
+        "correctAnswer": "Exposure during an atomic bomb test",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: No Future",
+            "Source: https://www.holby.tv/s1-e13-534/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67248",
+        "question": "Where does Megan's neighbour John lock himself during the siege in ‘No Future’?",
+        "answers": [
+            "In his car",
+            "In a disused garage",
+            "In his shed",
+            "In the loft"
+        ],
+        "correctAnswer": "In his shed",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: No Future",
+            "Source: https://www.holby.tv/s1-e13-534/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67249",
+        "question": "What test does Baz give herself in ‘No Future’?",
+        "answers": [
+            "A pregnancy test",
+            "An eye test",
+            "An allergy test",
+            "A blood sugar test"
+        ],
+        "correctAnswer": "A pregnancy test",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Staff storylines",
+            "Episode: No Future",
+            "Source: https://www.holby.tv/s1-e13-534/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67250",
+        "question": "Where does Roz ask Ewart to meet her in ‘Survival’?",
+        "answers": [
+            "At their daughter's school",
+            "Outside their first home",
+            "Where he proposed to her",
+            "In the hospital canteen"
+        ],
+        "correctAnswer": "Where he proposed to her",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Relationships",
+            "Episode: Survival",
+            "Source: https://www.holby.tv/s1-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67251",
+        "question": "What upcoming event is worrying the man whose case Clive discusses with Charlie in ‘Survival’?",
+        "answers": [
+            "His driving test",
+            "A job interview",
+            "His wedding night",
+            "A boxing match"
+        ],
+        "correctAnswer": "His wedding night",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Guest cases",
+            "Episode: Survival",
+            "Source: https://www.holby.tv/s1-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67252",
+        "question": "Who directed ‘Survival’, the penultimate episode of Casualty's first series?",
+        "answers": [
+            "Antonia Bird",
+            "Jan Sargent",
+            "Michael Brayshaw",
+            "Renny Rye"
+        ],
+        "correctAnswer": "Michael Brayshaw",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Production",
+            "Episode: Survival",
+            "Source: https://www.holby.tv/s1-e14/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67253",
+        "question": "Who invites Kuba to spend New Year with him after Bob threatens Kuba in ‘Closure’?",
+        "answers": [
+            "Charlie Fairhead",
+            "Clive King",
+            "Ewart Plimmer",
+            "Andrew Ponting"
+        ],
+        "correctAnswer": "Ewart Plimmer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Staff storylines",
+            "Episode: Closure",
+            "Source: https://www.holby.tv/s1-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67254",
+        "question": "How much notice of closure is Holby's night shift given in the 1986 finale?",
+        "answers": [
+            "One month",
+            "Three months",
+            "One week",
+            "Six months"
+        ],
+        "correctAnswer": "One month",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Hospital administration",
+            "Episode: Closure",
+            "Source: https://www.holby.tv/s1-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
+    },
+    {
+        "id": "tv_67255",
+        "question": "Who directed ‘Closure’, the first Casualty Christmas finale?",
+        "answers": [
+            "Renny Rye",
+            "Michael Brayshaw",
+            "Frank W. Smith",
+            "Jan Sargent"
+        ],
+        "correctAnswer": "Jan Sargent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1986",
+            "Casualty (1986)",
+            "Production",
+            "Episode: Closure",
+            "Source: https://www.holby.tv/s1-e15/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_1"
+        ]
     }
 ];

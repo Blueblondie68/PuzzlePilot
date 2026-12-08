@@ -1,5 +1,25 @@
 # Casualty episode coverage
 
+## 1986 · Pack 1138
+
+| UK broadcast | Episode and evidence | Original IDs | Added IDs | Added coverage | Further research |
+| --- | --- | --- | --- | --- | --- |
+| 6 Sep | [Gas](https://www.holby.tv/s1-e1/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63839, 63840, 63841 | 67207, 67208, 67209, 67210, 67211 | guest cases, staff storylines, music, guest characters, production | Verify dock filming location and Sophie’s full credit |
+| 13 Sep | [Hide and Seek](https://www.holby.tv/s1-e2/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63842, 63843 | 67212, 67213, 67214, 67215 | accidents, staff storylines, patient cases, guest characters | Verify Debbie’s eventual outcome and Ruth’s original screen credit |
+| 20 Sep | [Night Runners](https://www.holby.tv/s1-e3/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63844, 63845 | 67216, 67217, 67218, 67219 | guest characters, guest cases, patient cases, production | Check the credit for Tuesday and the football crowd location |
+| 27 Sep | [Jump Start](https://www.holby.tv/s1-e4/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63846, 63847, 63848, 63849 | 67220, 67221, 67222 | guest cases, production | Check the pile-up filming site and lorry passenger’s credit |
+| 4 Oct | [Blood Brothers](https://www.holby.tv/s1-e5/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63850, 63851, 63852 | 67223, 67224, 67225 | guest cases, accidents, production | Confirm Carrie’s discharge and DI Fox’s screen credit |
+| 11 Oct | [High Noon](https://www.holby.tv/s1-e6/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63853, 63854, 63855 | 67226, 67227, 67228 | guest cases, staff storylines | Confirm Nuala’s discharge and family outcome |
+| 18 Oct | [Professionals](https://www.holby.tv/s1-e7/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63856, 63857 | 67229, 67230, 67231 | guest cases, guest characters, staff storylines | Check Mr McFarlen’s outcome and the original guest credits |
+| 25 Oct | [Crazies](https://www.holby.tv/s1-e8/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63858, 63859 | 67232, 67233, 67234, 67235 | guest cases, staff storylines, occupations, production | Identify the pub location and verify the taxi drivers’ credits |
+| 8 Nov | [Moonlight Becomes You](https://www.holby.tv/s1-e9/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63860, 63861, 63862 | 67236, 67237 | guest cases | Confirm the older men’s original credits and the shooting investigation |
+| 15 Nov | [Teeny Poppers](https://www.holby.tv/s1-e10/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63863, 63864 | 67238, 67239, 67240 | guest characters, family, hospital administration | Verify Amrit’s clinical sequence and reconcile writer surname spelling |
+| 22 Nov | [Drunk](https://www.holby.tv/s1-e11/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63865, 63866 | 67241, 67242, 67243 | guest cases, guest characters, production | Confirm Salim’s outcome and the swimming pool location |
+| 6 Dec | [Quiet](https://www.holby.tv/s1-e12/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63867, 63868, 63869, 63870 | 67244, 67245, 67246 | guest cases, guest characters, production | Verify the boxing venue and Henry’s outcome |
+| 13 Dec | [No Future](https://www.holby.tv/s1-e13-534/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63871, 63872 | 67247, 67248, 67249 | guest cases, staff storylines | Confirm John’s family guest credits and scene locations |
+| 20 Dec | [Survival](https://www.holby.tv/s1-e14/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63873, 63874 | 67250, 67251, 67252 | relationships, guest cases, production | Verify the visible exterior location of Roz’s meeting with Ewart |
+| 27 Dec | [Closure](https://www.holby.tv/s1-e15/) [Source 2](https://en.wikipedia.org/wiki/Casualty_series_1) | 63875, 63876, 63877 | 67253, 67254, 67255 | staff storylines, hospital administration, production | Confirm the warehouse location and Mr Whitefinch’s test result |
+
 ## 2003 · Pack 1172
 
 Dates are original UK broadcasts. Each row lists the retained question IDs, the subjects covered, and a follow-up. The pack tags carry the source URLs. Series-level awards and filming leads are recorded in the annual checklist.
