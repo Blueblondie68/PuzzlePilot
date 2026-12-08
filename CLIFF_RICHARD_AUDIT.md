@@ -2,7 +2,7 @@
 
 Status: staged, incomplete, pale pink. No live connection or Render deployment.
 
-- 292 written questions: music_23995–music_24286 inclusive (59 + 38 + 41 + 32 + 46 + 38 + 38).
+- 325 written questions: music_23995–music_24319 inclusive (59 + 38 + 41 + 32 + 46 + 38 + 38 + 33).
 - Pack 2002 not found in the supplied master ZIP or the compared branch file lists. Prior music audit ranges: David Bowie through music_23501, Tom Jones through music_23914, Dasha through music_23994.
 - Master ZIP (6): 1,063 quiz packs. Reviewed Cliff Richard references and selected song/title/fact terms against its pack files. Existing general-bank questions are preserved. Final full-bank semantic duplicate pass and staging-branch ID reconciliation still outstanding.
 - Initial coverage: 1958–1973, including early singles, B-sides, album titles, backing group, television, stage, films, awards, Eurovision, plus the December 2026 chart milestone. Missing title words included.
@@ -10,7 +10,7 @@ Status: staged, incomplete, pale pink. No live connection or Render deployment.
 - Schema checks: contiguous IDs, unique normalised question strings, four distinct answers, correct answer present, and source tag on every entry.
 
 ## Resume
-Next candidate music_24287. Deepen 1958–1973 before proceeding chronologically from 1974. Check individual album track lists, songwriters, producers, session credits, film roles, TV series, both Eurovision entries, chart positions and tours, then later albums and singles through December 2026. Include further missing-word questions, collaborations, awards, gospel and stage work. Picture research is separate and must not block written audit. Do not connect to live bank. Retain the existing questions/IDs except necessary verified corrections.
+Next candidate music_24320. Deepen 1958–1973 before proceeding chronologically from 1974. Check individual album track lists, songwriters, producers, session credits, film roles, TV series, both Eurovision entries, chart positions and tours, then later albums and singles through December 2026. Include further missing-word questions, collaborations, awards, gospel and stage work. Picture research is separate and must not block written audit. Do not connect to live bank. Retain the existing questions/IDs except necessary verified corrections.
 
 ## Second research pass — 8 December 2026
 Added 38 questions on the debut album and Cliff Sings (session personnel, production, covers, songwriting, track lists), early films, gospel, television and chart facts. Reviewed relevant question/title matches across the supplied master ZIP; full semantic duplicate reconciliation remains outstanding. Two additional missing-title-word questions. Sources include BFI, TCM, BBFC, Vintage Classics, Powerhouse Films, original-album credit transcriptions and official career chronology. Next: deepen 1960–1973 albums, singles, EPs, collaborations and touring, before 1974 onwards. No live connection.
@@ -29,3 +29,6 @@ Added 38 questions covering 1980–1984 albums, singles, music videos, orchestra
 
 ## Seventh research pass — 8 December 2026
 Added 38 questions on Time, Always Guaranteed, Private Collection, Mistletoe and Wine, Stronger, the Wembley Event, awards and charity work. Consulted the official career chronology, Official Charts, Theatrecrafts and album credit sources. Two missing-title-word questions. Targeted master ZIP scan across 1,063 packs identified existing Living Doll collaboration (291) and Slow Rivers album (840) questions; neither was repeated. Structural and staged exact-question checks passed; full semantic reconciliation and primary-source review of previous batches remain open. Next: 1990–1994, From a Distance: The Event, Together with Cliff Richard, The Album, singles, tours, B-sides and collaborations. Return to remaining 1985–1989 singles and B-sides in final review. No live connection or deployment.
+
+## Eighth research pass — 8 December 2026
+Added 33 questions covering 1990–1994: From a Distance: The Event, guest performers, Saviour's Day, Together, More to Life, The Album, charity work and the Hit List Tour. Sources consulted include official artist chronology, discography, Official Charts, MusicBrainz and detailed album histories. Two missing-title-word questions. Targeted scan of 1,063 master ZIP quiz packs for principal song and compilation titles identified unrelated same-title items; questions explicitly distinguish Cliff's recordings. Structural checks passed. Full semantic duplicate reconciliation and primary-source review of earlier batches remain outstanding. Remaining 1990–1994 B-sides, collaborations and tour details to be revisited. Next: 1995–1999, Heathcliff, stage production and recordings, Real as I Wanna Be, 40th anniversary, The Millennium Prayer. No live connection or deployment.
