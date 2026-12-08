@@ -2626,5 +2626,1757 @@ module.exports = [
             "Source: https://epguides.com/holbycity/guide.shtml",
             "Source: https://www.tvmaze.com/episodes/232087/holby-city-5x32-by-any-other-name"
         ]
+    },
+    {
+        "id": "tv_69181",
+        "question": "In Holby City’s ‘Think Again’, who confirms that Diane is pregnant with Steve Waring's child?",
+        "answers": [
+            "Tom Campbell-Gore",
+            "Ric Griffin",
+            "Ed Keating",
+            "Mubbs Hussein"
+        ],
+        "correctAnswer": "Mubbs Hussein",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Think Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232088/holby-city-5x33-think-again"
+        ]
+    },
+    {
+        "id": "tv_69182",
+        "question": "In Holby City’s ‘Think Again’, at which clinic does Ric carry out his first private operation for Marcus Denby?",
+        "answers": [
+            "The Lister Clinic",
+            "The St James's Clinic",
+            "The Wyvern Clinic",
+            "The Hadlington Clinic"
+        ],
+        "correctAnswer": "The Hadlington Clinic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: Think Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232088/holby-city-5x33-think-again"
+        ]
+    },
+    {
+        "id": "tv_69183",
+        "question": "In Holby City’s ‘Think Again’, why does Ric promise Jess part of his private earnings?",
+        "answers": [
+            "So she can buy a car",
+            "So she can travel to Australia",
+            "So she can pay her tuition fees",
+            "So she can pay Lisa rent"
+        ],
+        "correctAnswer": "So she can pay Lisa rent",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Think Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232088/holby-city-5x33-think-again"
+        ]
+    },
+    {
+        "id": "tv_69184",
+        "question": "In Holby City’s ‘Think Again’, what injuries does Ashley Haines have when he arrives on AAU?",
+        "answers": [
+            "Multiple rib fractures",
+            "A torn Achilles tendon",
+            "A dislocated shoulder",
+            "A fractured pelvis"
+        ],
+        "correctAnswer": "Multiple rib fractures",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Think Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232088/holby-city-5x33-think-again"
+        ]
+    },
+    {
+        "id": "tv_69185",
+        "question": "In Holby City’s ‘Think Again’, who plays Ashley's grandfather Pete Haines?",
+        "answers": [
+            "Alan McKenna",
+            "Tony Caunter",
+            "Adam James",
+            "Keir Mills"
+        ],
+        "correctAnswer": "Tony Caunter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Think Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232088/holby-city-5x33-think-again"
+        ]
+    },
+    {
+        "id": "tv_69186",
+        "question": "In Holby City’s ‘Think Again’, who plays agency nurse Dawn Smyth?",
+        "answers": [
+            "Emma Buckley",
+            "Nathalie Armin",
+            "Philippa Waller",
+            "Nina Marc"
+        ],
+        "correctAnswer": "Nathalie Armin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Think Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232088/holby-city-5x33-think-again"
+        ]
+    },
+    {
+        "id": "tv_69187",
+        "question": "In Holby City’s ‘Think Again’, what treatment does the chronically ill child of one of the estranged brothers need?",
+        "answers": [
+            "A kidney transplant",
+            "A bone marrow transplant",
+            "A skin graft",
+            "A heart bypass"
+        ],
+        "correctAnswer": "A bone marrow transplant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Think Again",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232088/holby-city-5x33-think-again"
+        ]
+    },
+    {
+        "id": "tv_69188",
+        "question": "In Holby City’s ‘Seasons in the Sun’, who plays Victor Garrison, whose experience of Parkinson's influences Alex?",
+        "answers": [
+            "Antonio Fargas",
+            "Keir Charles",
+            "Gareth Miller",
+            "Don Warrington"
+        ],
+        "correctAnswer": "Antonio Fargas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Seasons in the Sun",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232089/holby-city-5x34-seasons-in-the-sun"
+        ]
+    },
+    {
+        "id": "tv_69189",
+        "question": "In Holby City’s ‘Seasons in the Sun’, who steps in to assist with Lucy Emerson's keyhole operation after Ed is called away?",
+        "answers": [
+            "Tom Campbell-Gore",
+            "Mubbs Hussein",
+            "Owen Davis",
+            "Ric Griffin"
+        ],
+        "correctAnswer": "Tom Campbell-Gore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Seasons in the Sun",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232089/holby-city-5x34-seasons-in-the-sun"
+        ]
+    },
+    {
+        "id": "tv_69190",
+        "question": "In Holby City’s ‘Seasons in the Sun’, what emergency procedure does Owen perform after Chrissie develops increasing pain and bleeding?",
+        "answers": [
+            "A forceps delivery",
+            "A blood transfusion",
+            "A caesarean section",
+            "A hysterectomy"
+        ],
+        "correctAnswer": "A caesarean section",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Births",
+            "Episode: Seasons in the Sun",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232089/holby-city-5x34-seasons-in-the-sun"
+        ]
+    },
+    {
+        "id": "tv_69191",
+        "question": "In Holby City’s ‘Seasons in the Sun’, where is Chrissie when Owen tells her that their baby will not survive?",
+        "answers": [
+            "In outpatients",
+            "In the staff room",
+            "In intensive care",
+            "In the hospital chapel"
+        ],
+        "correctAnswer": "In intensive care",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: Seasons in the Sun",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232089/holby-city-5x34-seasons-in-the-sun"
+        ]
+    },
+    {
+        "id": "tv_69192",
+        "question": "In Holby City’s ‘Seasons in the Sun’, who plays the demanding patient Declan Callaghan?",
+        "answers": [
+            "Antonio Fargas",
+            "Keir Charles",
+            "Don Warrington",
+            "Gareth Miller"
+        ],
+        "correctAnswer": "Keir Charles",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Seasons in the Sun",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232089/holby-city-5x34-seasons-in-the-sun"
+        ]
+    },
+    {
+        "id": "tv_69193",
+        "question": "In Holby City’s ‘Seasons in the Sun’, who wrote the episode broadcast on 27 May 2003?",
+        "answers": [
+            "Tony McHale",
+            "Andrew Holden",
+            "Chris Webb",
+            "Len Collin"
+        ],
+        "correctAnswer": "Andrew Holden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Production",
+            "Episode: Seasons in the Sun",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232089/holby-city-5x34-seasons-in-the-sun"
+        ]
+    },
+    {
+        "id": "tv_69194",
+        "question": "In Holby City’s ‘Mum's the Word’, what name does Chrissie give her daughter before the funeral?",
+        "answers": [
+            "Rosie",
+            "Amanda",
+            "Ella",
+            "Grace"
+        ],
+        "correctAnswer": "Amanda",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Mum's the Word",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232090/holby-city-5x35-mums-the-word"
+        ]
+    },
+    {
+        "id": "tv_69195",
+        "question": "In Holby City’s ‘Mum's the Word’, whom does Chrissie initially ask to arrange the funeral?",
+        "answers": [
+            "Her mother",
+            "Lisa Fox",
+            "Owen",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Her mother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Mum's the Word",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232090/holby-city-5x35-mums-the-word"
+        ]
+    },
+    {
+        "id": "tv_69196",
+        "question": "In Holby City’s ‘Mum's the Word’, which organs does Nigel Kimber need from two living donors?",
+        "answers": [
+            "Kidneys",
+            "Corneas",
+            "Heart valves",
+            "Lungs"
+        ],
+        "correctAnswer": "Lungs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Mum's the Word",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232090/holby-city-5x35-mums-the-word"
+        ]
+    },
+    {
+        "id": "tv_69197",
+        "question": "In Holby City’s ‘Mum's the Word’, what initially brings Holly Singleton into the assessment unit before staff discover she is in premature labour?",
+        "answers": [
+            "A severe nosebleed",
+            "An asthma attack",
+            "A broken wrist",
+            "A seizure"
+        ],
+        "correctAnswer": "An asthma attack",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Mum's the Word",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232090/holby-city-5x35-mums-the-word"
+        ]
+    },
+    {
+        "id": "tv_69198",
+        "question": "In Holby City’s ‘Mum's the Word’, who plays Holly's mother June Singleton?",
+        "answers": [
+            "Allyson Brown",
+            "Sharon D Clarke",
+            "Jacqueline Leonard",
+            "Mary Jo Randle"
+        ],
+        "correctAnswer": "Sharon D Clarke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Mum's the Word",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232090/holby-city-5x35-mums-the-word"
+        ]
+    },
+    {
+        "id": "tv_69199",
+        "question": "In Holby City’s ‘Mum's the Word’, what side effect is Alex experiencing from his L-dopa medication?",
+        "answers": [
+            "A persistent cough",
+            "Blurred vision",
+            "Severe nausea",
+            "Hearing loss"
+        ],
+        "correctAnswer": "Severe nausea",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: Mum's the Word",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232090/holby-city-5x35-mums-the-word"
+        ]
+    },
+    {
+        "id": "tv_69200",
+        "question": "In Holby City’s ‘Endgame’, what is Nic Yorke's job when he starts at Holby?",
+        "answers": [
+            "Theatre nurse",
+            "Registrar",
+            "Healthcare assistant",
+            "Hospital porter"
+        ],
+        "correctAnswer": "Healthcare assistant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Arrivals",
+            "Episode: Endgame",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232091/holby-city-5x36-endgame"
+        ]
+    },
+    {
+        "id": "tv_69201",
+        "question": "In Holby City’s ‘Endgame’, who is Lisa's first love, admitted to AAU after years apart?",
+        "answers": [
+            "David Jones",
+            "Gerry Taylor",
+            "Perry Green",
+            "Stephen Green"
+        ],
+        "correctAnswer": "David Jones",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Endgame",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232091/holby-city-5x36-endgame"
+        ]
+    },
+    {
+        "id": "tv_69202",
+        "question": "In Holby City’s ‘Endgame’, who plays Lisa's first love David Jones?",
+        "answers": [
+            "David Webber",
+            "Tom Ellis",
+            "Michael Obiora",
+            "Paul Shearer"
+        ],
+        "correctAnswer": "Tom Ellis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Endgame",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232091/holby-city-5x36-endgame"
+        ]
+    },
+    {
+        "id": "tv_69203",
+        "question": "In Holby City’s ‘Endgame’, who plays young patient Perry Green?",
+        "answers": [
+            "Tom Ellis",
+            "Michael Obiora",
+            "David Webber",
+            "Paul Shearer"
+        ],
+        "correctAnswer": "Michael Obiora",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Endgame",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232091/holby-city-5x36-endgame"
+        ]
+    },
+    {
+        "id": "tv_69204",
+        "question": "In Holby City’s ‘Endgame’, what is Kim Taylor being treated for?",
+        "answers": [
+            "A ruptured spleen",
+            "Kidney cancer",
+            "Lung cancer",
+            "Bowel cancer"
+        ],
+        "correctAnswer": "Lung cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Endgame",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232091/holby-city-5x36-endgame"
+        ]
+    },
+    {
+        "id": "tv_69205",
+        "question": "In Holby City’s ‘Endgame’, who takes over when Alex's symptoms worsen during Kim Taylor's operation?",
+        "answers": [
+            "Diane Lloyd",
+            "Tom Campbell-Gore",
+            "Ric Griffin",
+            "Ed Keating"
+        ],
+        "correctAnswer": "Tom Campbell-Gore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient outcomes",
+            "Episode: Endgame",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232091/holby-city-5x36-endgame"
+        ]
+    },
+    {
+        "id": "tv_69206",
+        "question": "In Holby City’s ‘Private Lives’, what is Professor Zubin Khan's specialty when he joins Holby?",
+        "answers": [
+            "Cardiothoracic surgery",
+            "Anaesthetics",
+            "Obstetrics",
+            "Orthopaedics"
+        ],
+        "correctAnswer": "Anaesthetics",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Arrivals",
+            "Episode: Private Lives",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232092/holby-city-5x37-private-lives"
+        ]
+    },
+    {
+        "id": "tv_69207",
+        "question": "In Holby City’s ‘Private Lives’, what kind of injuries does the woman brought into the country by Zubin's daughter have?",
+        "answers": [
+            "Multiple fractures from a fall",
+            "Severe burns",
+            "Multiple shrapnel wounds",
+            "Crush injuries"
+        ],
+        "correctAnswer": "Multiple shrapnel wounds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Private Lives",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232092/holby-city-5x37-private-lives"
+        ]
+    },
+    {
+        "id": "tv_69208",
+        "question": "In Holby City’s ‘Private Lives’, what is the name of Zubin's daughter?",
+        "answers": [
+            "Simone",
+            "Sandy",
+            "Sahar",
+            "Sonia"
+        ],
+        "correctAnswer": "Sahar",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Private Lives",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232092/holby-city-5x37-private-lives"
+        ]
+    },
+    {
+        "id": "tv_69209",
+        "question": "In Holby City’s ‘Private Lives’, what is Elizabeth Woods admitted to the Hadlington for?",
+        "answers": [
+            "A broken hip",
+            "A collapsed lung",
+            "A heart attack",
+            "A bleeding ulcer"
+        ],
+        "correctAnswer": "A bleeding ulcer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Private Lives",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232092/holby-city-5x37-private-lives"
+        ]
+    },
+    {
+        "id": "tv_69210",
+        "question": "In Holby City’s ‘Private Lives’, who plays Elizabeth Woods?",
+        "answers": [
+            "Emma Samms",
+            "Psyche Thompson",
+            "Jacquetta May",
+            "Rebecca Bowden"
+        ],
+        "correctAnswer": "Emma Samms",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Private Lives",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232092/holby-city-5x37-private-lives"
+        ]
+    },
+    {
+        "id": "tv_69211",
+        "question": "In Holby City’s ‘Private Lives’, which surgeon does Tom guide by phone when needed back at Holby?",
+        "answers": [
+            "Owen Davis",
+            "Ric Griffin",
+            "Alex Adams",
+            "Ed Keating"
+        ],
+        "correctAnswer": "Ed Keating",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Private Lives",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232092/holby-city-5x37-private-lives"
+        ]
+    },
+    {
+        "id": "tv_69212",
+        "question": "In Holby City’s ‘Can't Always Get What You Want’, which department is Alex offered a transfer to after his misconduct review?",
+        "answers": [
+            "Paediatrics",
+            "Intensive care",
+            "Outpatients",
+            "Maternity"
+        ],
+        "correctAnswer": "Outpatients",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: Can't Always Get What You Want",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232093/holby-city-5x38-cant-always-get-what-you-want"
+        ]
+    },
+    {
+        "id": "tv_69213",
+        "question": "In Holby City’s ‘Can't Always Get What You Want’, which city does Diane invite Tom to visit for a weekend?",
+        "answers": [
+            "Amsterdam",
+            "Barcelona",
+            "Paris",
+            "Rome"
+        ],
+        "correctAnswer": "Paris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Can't Always Get What You Want",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232093/holby-city-5x38-cant-always-get-what-you-want"
+        ]
+    },
+    {
+        "id": "tv_69214",
+        "question": "In Holby City’s ‘Can't Always Get What You Want’, what was patient Don Holloway's former occupation?",
+        "answers": [
+            "Wrestler",
+            "Boxer",
+            "Rugby player",
+            "Footballer"
+        ],
+        "correctAnswer": "Wrestler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest characters",
+            "Episode: Can't Always Get What You Want",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232093/holby-city-5x38-cant-always-get-what-you-want"
+        ]
+    },
+    {
+        "id": "tv_69215",
+        "question": "In Holby City’s ‘Can't Always Get What You Want’, what emergency operation does Don Holloway need?",
+        "answers": [
+            "An appendicectomy",
+            "A hip replacement",
+            "Heart bypass surgery",
+            "A liver transplant"
+        ],
+        "correctAnswer": "Heart bypass surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Can't Always Get What You Want",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232093/holby-city-5x38-cant-always-get-what-you-want"
+        ]
+    },
+    {
+        "id": "tv_69216",
+        "question": "In Holby City’s ‘Can't Always Get What You Want’, what does Louise Farley discover while in hospital for heart surgery?",
+        "answers": [
+            "She has a broken rib",
+            "She is pregnant again",
+            "She needs a kidney transplant",
+            "She has asthma"
+        ],
+        "correctAnswer": "She is pregnant again",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Can't Always Get What You Want",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232093/holby-city-5x38-cant-always-get-what-you-want"
+        ]
+    },
+    {
+        "id": "tv_69217",
+        "question": "In Holby City’s ‘Can't Always Get What You Want’, which Holby City actor is commemorated in the closing dedication on 24 June 2003?",
+        "answers": [
+            "Angela Griffin",
+            "Lisa Faulkner",
+            "Nicola Stephenson",
+            "Laura Sadler"
+        ],
+        "correctAnswer": "Laura Sadler",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Production",
+            "Episode: Can't Always Get What You Want",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232093/holby-city-5x38-cant-always-get-what-you-want"
+        ]
+    },
+    {
+        "id": "tv_69218",
+        "question": "In Holby City’s ‘Loss of Faith’, which nurse starts work on Keller Ward?",
+        "answers": [
+            "Sandy Harper",
+            "Jess Griffin",
+            "Kelly Yorke",
+            "Lisa Fox"
+        ],
+        "correctAnswer": "Kelly Yorke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Arrivals",
+            "Episode: Loss of Faith",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232094/holby-city-5x39-loss-of-faith"
+        ]
+    },
+    {
+        "id": "tv_69219",
+        "question": "In Holby City’s ‘Loss of Faith’, how are Kelly and Nic Yorke related?",
+        "answers": [
+            "They are aunt and nephew",
+            "They are cousins",
+            "They are childhood friends",
+            "They are siblings"
+        ],
+        "correctAnswer": "They are siblings",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Loss of Faith",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232094/holby-city-5x39-loss-of-faith"
+        ]
+    },
+    {
+        "id": "tv_69220",
+        "question": "In Holby City’s ‘Loss of Faith’, what does Chrissie announce after her mother tries to reconcile her with Owen?",
+        "answers": [
+            "She wants to renew her vows",
+            "She is leaving Holby with him",
+            "She wants him to move back in",
+            "She wants a divorce"
+        ],
+        "correctAnswer": "She wants a divorce",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Loss of Faith",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232094/holby-city-5x39-loss-of-faith"
+        ]
+    },
+    {
+        "id": "tv_69221",
+        "question": "In Holby City’s ‘Loss of Faith’, who plays the terminally ill clergyman Mitchell Hubbard?",
+        "answers": [
+            "Ken Drury",
+            "Russell Layton",
+            "Daniel Fredenburgh",
+            "Clint Dyer"
+        ],
+        "correctAnswer": "Ken Drury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Loss of Faith",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232094/holby-city-5x39-loss-of-faith"
+        ]
+    },
+    {
+        "id": "tv_69222",
+        "question": "In Holby City’s ‘Loss of Faith’, who brings Rhetta Kirkpatrick to hospital when she goes into labour and her husband is absent?",
+        "answers": [
+            "Her neighbour Clive Gifford",
+            "Her colleague Anthony Woods",
+            "Her father Mitchell Hubbard",
+            "Her brother Nic Yorke"
+        ],
+        "correctAnswer": "Her neighbour Clive Gifford",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Births",
+            "Episode: Loss of Faith",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232094/holby-city-5x39-loss-of-faith"
+        ]
+    },
+    {
+        "id": "tv_69223",
+        "question": "In Holby City’s ‘Loss of Faith’, who suspends Zubin after Elizabeth makes an allegation against him?",
+        "answers": [
+            "Ed Keating",
+            "Ric Griffin",
+            "Owen Davis",
+            "Tom Campbell-Gore"
+        ],
+        "correctAnswer": "Tom Campbell-Gore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: Loss of Faith",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232094/holby-city-5x39-loss-of-faith"
+        ]
+    },
+    {
+        "id": "tv_69224",
+        "question": "In Holby City’s ‘Crossing the Line’, which physician's proposed brain operation does Alex consider for his Parkinson's disease?",
+        "answers": [
+            "Charles Merrick's",
+            "Ric Griffin's",
+            "Ethan Hope's",
+            "Zubin Khan's"
+        ],
+        "correctAnswer": "Charles Merrick's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Crossing the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232095/holby-city-5x40-crossing-the-line"
+        ]
+    },
+    {
+        "id": "tv_69225",
+        "question": "In Holby City’s ‘Crossing the Line’, which sport is Ric betting on by telephone?",
+        "answers": [
+            "Greyhound racing",
+            "Horse racing",
+            "Cricket",
+            "Football"
+        ],
+        "correctAnswer": "Horse racing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Crossing the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232095/holby-city-5x40-crossing-the-line"
+        ]
+    },
+    {
+        "id": "tv_69226",
+        "question": "In Holby City’s ‘Crossing the Line’, who plays Abigail Meredith, who tells her injured mother she is pregnant?",
+        "answers": [
+            "Emma Rydal",
+            "Emma Samms",
+            "Zawe Ashton",
+            "Angie LeMar"
+        ],
+        "correctAnswer": "Zawe Ashton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Crossing the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232095/holby-city-5x40-crossing-the-line"
+        ]
+    },
+    {
+        "id": "tv_69227",
+        "question": "In Holby City’s ‘Crossing the Line’, who plays heart patient Dave Ross?",
+        "answers": [
+            "Simon Williams",
+            "Nitin Ganatra",
+            "Jonathan Guy Lewis",
+            "Cavan Clerkin"
+        ],
+        "correctAnswer": "Cavan Clerkin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Crossing the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232095/holby-city-5x40-crossing-the-line"
+        ]
+    },
+    {
+        "id": "tv_69228",
+        "question": "In Holby City’s ‘Crossing the Line’, where has Penny previously seen Ed when she recognises him at the hospital?",
+        "answers": [
+            "In a prison visiting room",
+            "In the hospital chapel",
+            "At a racecourse",
+            "At a private clinic"
+        ],
+        "correctAnswer": "In a prison visiting room",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cases",
+            "Episode: Crossing the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232095/holby-city-5x40-crossing-the-line"
+        ]
+    },
+    {
+        "id": "tv_69229",
+        "question": "In Holby City’s ‘Crossing the Line’, which nurse recognises similarities between Elizabeth's marriage and her own first marriage?",
+        "answers": [
+            "Kelly Yorke",
+            "Chrissie Davis",
+            "Lisa Fox",
+            "Kath Fox"
+        ],
+        "correctAnswer": "Kath Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Crossing the Line",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232095/holby-city-5x40-crossing-the-line"
+        ]
+    },
+    {
+        "id": "tv_69230",
+        "question": "In Holby City’s ‘Eyes Wide Open’, at which hospital does Alex undergo brain surgery?",
+        "answers": [
+            "Holby General",
+            "The Hadlington",
+            "St James's",
+            "Wyvern General"
+        ],
+        "correctAnswer": "The Hadlington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Setting",
+            "Episode: Eyes Wide Open",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232096/holby-city-5x41-eyes-wide-open"
+        ]
+    },
+    {
+        "id": "tv_69231",
+        "question": "In Holby City’s ‘Eyes Wide Open’, whom does Alex ask to observe his brain operation?",
+        "answers": [
+            "Ric Griffin",
+            "Tom Campbell-Gore",
+            "Ed Keating",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Diane Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Eyes Wide Open",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232096/holby-city-5x41-eyes-wide-open"
+        ]
+    },
+    {
+        "id": "tv_69232",
+        "question": "In Holby City’s ‘Eyes Wide Open’, who plays surrogate mother Sinead Quinlan?",
+        "answers": [
+            "Nancy Carroll",
+            "Jayne Ashbourne",
+            "Hannah Barrie",
+            "Emma Rydal"
+        ],
+        "correctAnswer": "Hannah Barrie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Eyes Wide Open",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232096/holby-city-5x41-eyes-wide-open"
+        ]
+    },
+    {
+        "id": "tv_69233",
+        "question": "In Holby City’s ‘Eyes Wide Open’, who plays Rosie's husband Sami Sattar?",
+        "answers": [
+            "Peter McNamara",
+            "Eoin McCarthy",
+            "Nitin Ganatra",
+            "Darryl Clark"
+        ],
+        "correctAnswer": "Nitin Ganatra",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Eyes Wide Open",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232096/holby-city-5x41-eyes-wide-open"
+        ]
+    },
+    {
+        "id": "tv_69234",
+        "question": "In Holby City’s ‘Eyes Wide Open’, what condition is Maria Locke admitted with?",
+        "answers": [
+            "A heart attack",
+            "Appendicitis",
+            "A severe bleeding ulcer",
+            "A ruptured spleen"
+        ],
+        "correctAnswer": "A severe bleeding ulcer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Eyes Wide Open",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232096/holby-city-5x41-eyes-wide-open"
+        ]
+    },
+    {
+        "id": "tv_69235",
+        "question": "In Holby City’s ‘Eyes Wide Open’, for whom is Sinead carrying a baby?",
+        "answers": [
+            "Her neighbours, the Lockes",
+            "Her employers, the Gills",
+            "Rosie and Sami Sattar",
+            "Her sister and brother-in-law"
+        ],
+        "correctAnswer": "Her employers, the Gills",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Eyes Wide Open",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232096/holby-city-5x41-eyes-wide-open"
+        ]
+    },
+    {
+        "id": "tv_69236",
+        "question": "In Holby City’s ‘The Parent Trap’, whose personal assistant does Tricia become?",
+        "answers": [
+            "Ric Griffin's",
+            "Owen Davis's",
+            "Tom Campbell-Gore's",
+            "Zubin Khan's"
+        ],
+        "correctAnswer": "Owen Davis's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: The Parent Trap",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232097/holby-city-5x42-the-parent-trap"
+        ]
+    },
+    {
+        "id": "tv_69237",
+        "question": "In Holby City’s ‘The Parent Trap’, what caused the adhesions behind Nina Sharma's abdominal pain?",
+        "answers": [
+            "A ruptured appendix",
+            "A previous caesarean",
+            "Chlamydia",
+            "Crohn's disease"
+        ],
+        "correctAnswer": "Chlamydia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: The Parent Trap",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232097/holby-city-5x42-the-parent-trap"
+        ]
+    },
+    {
+        "id": "tv_69238",
+        "question": "In Holby City’s ‘The Parent Trap’, which university offers Anita a place in New York?",
+        "answers": [
+            "Cornell University",
+            "Fordham University",
+            "New York University",
+            "Columbia University"
+        ],
+        "correctAnswer": "Columbia University",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Career",
+            "Episode: The Parent Trap",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232097/holby-city-5x42-the-parent-trap"
+        ]
+    },
+    {
+        "id": "tv_69239",
+        "question": "In Holby City’s ‘The Parent Trap’, which consultant does Leo shadow on his first day?",
+        "answers": [
+            "Ric Griffin",
+            "Zubin Khan",
+            "Owen Davis",
+            "Tom Campbell-Gore"
+        ],
+        "correctAnswer": "Zubin Khan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: The Parent Trap",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232097/holby-city-5x42-the-parent-trap"
+        ]
+    },
+    {
+        "id": "tv_69240",
+        "question": "In Holby City’s ‘The Parent Trap’, who plays Chloe Palmer?",
+        "answers": [
+            "Sallyanne Law",
+            "Rebecca Sarker",
+            "Lolita Chakrabarti",
+            "Phoebe Thomas"
+        ],
+        "correctAnswer": "Phoebe Thomas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: The Parent Trap",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232097/holby-city-5x42-the-parent-trap"
+        ]
+    },
+    {
+        "id": "tv_69241",
+        "question": "In Holby City’s ‘The Parent Trap’, who plays patient Nina Sharma?",
+        "answers": [
+            "Lolita Chakrabarti",
+            "Sallyanne Law",
+            "Phoebe Thomas",
+            "Rebecca Sarker"
+        ],
+        "correctAnswer": "Rebecca Sarker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: The Parent Trap",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232097/holby-city-5x42-the-parent-trap"
+        ]
+    },
+    {
+        "id": "tv_69242",
+        "question": "In Holby City’s ‘Carpe Diem’, what illness is initially suspected when Leo is admitted?",
+        "answers": [
+            "Glandular fever",
+            "Tuberculosis",
+            "Pneumonia",
+            "Meningitis"
+        ],
+        "correctAnswer": "Pneumonia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Carpe Diem",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232098/holby-city-5x43-carpe-diem"
+        ]
+    },
+    {
+        "id": "tv_69243",
+        "question": "In Holby City’s ‘Carpe Diem’, whom does Tom stand up while trying to persuade Anita to stay?",
+        "answers": [
+            "Lisa Fox",
+            "Rosie Sattar",
+            "Diane Lloyd",
+            "Chrissie Davis"
+        ],
+        "correctAnswer": "Diane Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Carpe Diem",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232098/holby-city-5x43-carpe-diem"
+        ]
+    },
+    {
+        "id": "tv_69244",
+        "question": "In Holby City’s ‘Carpe Diem’, what is Jack Swan's blackout traced to?",
+        "answers": [
+            "An allergic reaction to food",
+            "The painkillers he has been taking",
+            "A chest infection",
+            "A blow to the head"
+        ],
+        "correctAnswer": "The painkillers he has been taking",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cases",
+            "Episode: Carpe Diem",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232098/holby-city-5x43-carpe-diem"
+        ]
+    },
+    {
+        "id": "tv_69245",
+        "question": "In Holby City’s ‘Carpe Diem’, what is Sophie Mitchell due to have removed?",
+        "answers": [
+            "Gallstones",
+            "Fibroids",
+            "Her appendix",
+            "A kidney cyst"
+        ],
+        "correctAnswer": "Fibroids",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Carpe Diem",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232098/holby-city-5x43-carpe-diem"
+        ]
+    },
+    {
+        "id": "tv_69246",
+        "question": "In Holby City’s ‘Carpe Diem’, what is discovered when Sophie's daughter Debbie visits her?",
+        "answers": [
+            "Debbie is pregnant",
+            "Debbie has fractured her wrist",
+            "Debbie has lost her hearing",
+            "Debbie has the same fibroids"
+        ],
+        "correctAnswer": "Debbie is pregnant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cases",
+            "Episode: Carpe Diem",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232098/holby-city-5x43-carpe-diem"
+        ]
+    },
+    {
+        "id": "tv_69247",
+        "question": "In Holby City’s ‘Carpe Diem’, who plays Jack Swan?",
+        "answers": [
+            "Frank Grimes",
+            "Terence Maynard",
+            "Junior Laniyan",
+            "Mark Bazeley"
+        ],
+        "correctAnswer": "Frank Grimes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Carpe Diem",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232098/holby-city-5x43-carpe-diem"
+        ]
+    },
+    {
+        "id": "tv_69248",
+        "question": "In Holby City’s ‘Home’, whose funeral does Alex go home to attend?",
+        "answers": [
+            "His father's",
+            "His mother's",
+            "His uncle's",
+            "His brother's"
+        ],
+        "correctAnswer": "His father's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Family",
+            "Episode: Home",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232099/holby-city-5x44-home"
+        ]
+    },
+    {
+        "id": "tv_69249",
+        "question": "In Holby City’s ‘Home’, how is Alex's former girlfriend Jenny now related to him?",
+        "answers": [
+            "She is his aunt",
+            "She is his sister-in-law",
+            "She is his stepsister",
+            "She is his cousin"
+        ],
+        "correctAnswer": "She is his sister-in-law",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Relationships",
+            "Episode: Home",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232099/holby-city-5x44-home"
+        ]
+    },
+    {
+        "id": "tv_69250",
+        "question": "In Holby City’s ‘Home’, which two colleagues travel to find Alex?",
+        "answers": [
+            "Lisa and Chrissie",
+            "Ric and Tom",
+            "Diane and Jess",
+            "Anita and Sandy"
+        ],
+        "correctAnswer": "Diane and Jess",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Staff storylines",
+            "Episode: Home",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232099/holby-city-5x44-home"
+        ]
+    },
+    {
+        "id": "tv_69251",
+        "question": "In Holby City’s ‘Home’, what is Ali Burton having removed?",
+        "answers": [
+            "A lung tumour",
+            "A kidney stone",
+            "A cyst on her wrist",
+            "An intestinal tumour"
+        ],
+        "correctAnswer": "An intestinal tumour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Patient cases",
+            "Episode: Home",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232099/holby-city-5x44-home"
+        ]
+    },
+    {
+        "id": "tv_69252",
+        "question": "In Holby City’s ‘Home’, who plays Ali's sister Gaby Burton?",
+        "answers": [
+            "Julia Marsen",
+            "Kathryn Drysdale",
+            "Rochelle Gadd",
+            "Sarah Ozeke"
+        ],
+        "correctAnswer": "Kathryn Drysdale",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Home",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232099/holby-city-5x44-home"
+        ]
+    },
+    {
+        "id": "tv_69253",
+        "question": "In Holby City’s ‘Home’, who plays Alex's brother Peter Adams?",
+        "answers": [
+            "Mark Bazeley",
+            "Jordan Cole",
+            "Sean Verey",
+            "Charles Cork"
+        ],
+        "correctAnswer": "Mark Bazeley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2003",
+            "Holby City (2003)",
+            "Guest cast",
+            "Episode: Home",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232099/holby-city-5x44-home"
+        ]
     }
 ];

@@ -12,7 +12,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2000 | 3001 | 62 questions · all broadcasts indexed |
 | 2001 | 3002 | 113 questions · all broadcasts indexed |
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
-| 2003 | 3004 | 109 questions · through 13 May |
+| 2003 | 3004 | 182 questions · through 5 August |
 | 2004 | 3005 | Reserved |
 | 2005 | 3006 | Reserved |
 | 2006 | 3007 | Reserved |
@@ -204,6 +204,18 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 29 Apr | [S05E30 Glass Half Empty](https://www.tvmaze.com/episodes/232085/holby-city-5x30-glass-half-empty) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69165, tv_69166, tv_69167, tv_69168, tv_69169, tv_69170 | career, departures, guest cast, patient cases, patient outcomes | Confirm Molly’s pregnancy decision and Andy’s postoperative recovery. |
 | 06 May | [S05E31 Going It Alone](https://www.tvmaze.com/episodes/232086/holby-city-5x31-going-it-alone) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69171, tv_69172, tv_69173, tv_69174, tv_69175 | deaths, guest cast, patient cases, staff storylines | Verify the genetic heart diagnosis, Sally’s treatment outcome and the original supporting credits. |
 | 13 May | [S05E32 By Any Other Name](https://www.tvmaze.com/episodes/232087/holby-city-5x32-by-any-other-name) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69176, tv_69177, tv_69178, tv_69179, tv_69180 | arrivals, guest cast, patient cases, staff storylines | Verify Lee’s treatment, Sarah’s discharge and the cause of Diane’s symptoms. |
+| 20 May | [S05E33 Think Again](https://www.tvmaze.com/episodes/232088/holby-city-5x33-think-again) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69181, tv_69182, tv_69183, tv_69184, tv_69185, tv_69186, tv_69187 | career, family, guest cast, patient cases | Verify supporting case outcomes and original filming locations. |
+| 27 May | [S05E34 Seasons in the Sun](https://www.tvmaze.com/episodes/232089/holby-city-5x34-seasons-in-the-sun) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69188, tv_69189, tv_69190, tv_69191, tv_69192, tv_69193 | births, guest cast, patient cases, patient outcomes, production | Verify supporting case outcomes and original filming locations. |
+| 03 Jun | [S05E35 Mum's the Word](https://www.tvmaze.com/episodes/232090/holby-city-5x35-mums-the-word) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69194, tv_69195, tv_69196, tv_69197, tv_69198, tv_69199 | family, guest cast, patient cases, patient outcomes | Verify supporting case outcomes and original filming locations. |
+| 10 Jun | [S05E36 Endgame](https://www.tvmaze.com/episodes/232091/holby-city-5x36-endgame) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69200, tv_69201, tv_69202, tv_69203, tv_69204, tv_69205 | arrivals, guest cast, patient cases, patient outcomes, relationships | Verify supporting case outcomes and original filming locations. |
+| 17 Jun | [S05E37 Private Lives](https://www.tvmaze.com/episodes/232092/holby-city-5x37-private-lives) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69206, tv_69207, tv_69208, tv_69209, tv_69210, tv_69211 | arrivals, family, guest cast, patient cases, staff storylines | Verify supporting case outcomes and original filming locations. |
+| 24 Jun | [S05E38 Can't Always Get What You Want](https://www.tvmaze.com/episodes/232093/holby-city-5x38-cant-always-get-what-you-want) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69212, tv_69213, tv_69214, tv_69215, tv_69216, tv_69217 | career, guest characters, patient cases, production, relationships | Verify supporting case outcomes and original filming locations. |
+| 01 Jul | [S05E39 Loss of Faith](https://www.tvmaze.com/episodes/232094/holby-city-5x39-loss-of-faith) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69218, tv_69219, tv_69220, tv_69221, tv_69222, tv_69223 | arrivals, births, career, family, guest cast, relationships | Verify supporting case outcomes and original filming locations. |
+| 08 Jul | [S05E40 Crossing the Line](https://www.tvmaze.com/episodes/232095/holby-city-5x40-crossing-the-line) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69224, tv_69225, tv_69226, tv_69227, tv_69228, tv_69229 | guest cases, guest cast, patient cases, staff storylines | Verify supporting case outcomes and original filming locations. |
+| 15 Jul | [S05E41 Eyes Wide Open](https://www.tvmaze.com/episodes/232096/holby-city-5x41-eyes-wide-open) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69230, tv_69231, tv_69232, tv_69233, tv_69234, tv_69235 | guest cast, patient cases, setting | Verify supporting case outcomes and original filming locations. |
+| 22 Jul | [S05E42 The Parent Trap](https://www.tvmaze.com/episodes/232097/holby-city-5x42-the-parent-trap) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69236, tv_69237, tv_69238, tv_69239, tv_69240, tv_69241 | career, guest cast, patient cases, staff storylines | Verify supporting case outcomes and original filming locations. |
+| 29 Jul | [S05E43 Carpe Diem](https://www.tvmaze.com/episodes/232098/holby-city-5x43-carpe-diem) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69242, tv_69243, tv_69244, tv_69245, tv_69246, tv_69247 | guest cases, guest cast, patient cases, relationships | Verify supporting case outcomes and original filming locations. |
+| 05 Aug | [S05E44 Home](https://www.tvmaze.com/episodes/232099/holby-city-5x44-home) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69248, tv_69249, tv_69250, tv_69251, tv_69252, tv_69253 | family, guest cast, patient cases, relationships, staff storylines | Verify supporting case outcomes and original filming locations. |
 
 ## Research depth
 
@@ -211,4 +223,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2003, Pack 3004. Continue with Series 5 Episode 33, Think Again, first broadcast 20 May 2003. Next candidate ID is tv_69181.
+2003, Pack 3004. Continue with Series 5 Episode 45, On the Inside, first broadcast 6 August 2003. Next candidate ID is tv_69254.
