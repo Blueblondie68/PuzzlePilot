@@ -1334,6 +1334,566 @@ const questions = [
       "Source: https://www.universalmusic.it/popular-music/album/im-only-f-king-myself_38131050935/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24709",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "How many tracks were included on Lola Young's 2019 Intro EP?",
+    "answers": [
+      "Three",
+      "Four",
+      "Seven",
+      "Five"
+    ],
+    "correctAnswer": "Seven",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://readdork.com/album/lola-young-intro"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24710",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which two colours appear in the title of the opening track on Intro?",
+    "answers": [
+      "Black and gold",
+      "Grey and lilac",
+      "Pink and blue",
+      "Red and white"
+    ],
+    "correctAnswer": "Grey and lilac",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://readdork.com/album/lola-young-intro"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24711",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Complete the title of a song on Intro: 3rd of _____.",
+    "answers": [
+      "Jan",
+      "May",
+      "June",
+      "July"
+    ],
+    "correctAnswer": "Jan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://readdork.com/album/lola-young-intro"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24712",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "How many songs appear on the original 2020 Renaissance release?",
+    "answers": [
+      "Four",
+      "Five",
+      "Seven",
+      "Three"
+    ],
+    "correctAnswer": "Three",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://music.apple.com/us/album/renaissance-single/1507851579"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24713",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which track on After Midnight is subtitled 2AM?",
+    "answers": [
+      "Bad Game",
+      "Pill or a Lullaby",
+      "Blue",
+      "After Midnight"
+    ],
+    "correctAnswer": "Blue",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "EPs",
+      "Source: https://lolayoung.lnk.to/AfterMidnight_EP",
+      "Source: https://singers.beyouth.me/artist/lola-young"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24714",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Complete the title of the closing track on After Midnight: Pill or a _____.",
+    "answers": [
+      "Dream",
+      "Lullaby",
+      "Promise",
+      "Memory"
+    ],
+    "correctAnswer": "Lullaby",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://lolayoung.lnk.to/AfterMidnight_EP",
+      "Source: https://singers.beyouth.me/artist/lola-young"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24715",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which Wham! song did Lola Young record for her 2020 Apple Music Home Session?",
+    "answers": [
+      "Last Christmas",
+      "Everything She Wants",
+      "Freedom",
+      "Wake Me Up Before You Go-Go"
+    ],
+    "correctAnswer": "Last Christmas",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://music.apple.com/us/album/apple-music-home-session-lola-young/1541135960",
+      "Source: https://singers.beyouth.me/artist/lola-young"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24716",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which rapper collaborated with Lola Young on Who Woulda Thought?",
+    "answers": [
+      "Aitch",
+      "Dave",
+      "Central Cee",
+      "ArrDee"
+    ],
+    "correctAnswer": "ArrDee",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.qobuz.com/gb-en/album/pier-pressure-arrdee/nufxjrr6ntawc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24717",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "On which 2022 ArrDee mixtape does his collaboration with Lola Young, Who Woulda Thought, appear?",
+    "answers": [
+      "Close to Home",
+      "Psychodrama",
+      "Pier Pressure",
+      "Wild West"
+    ],
+    "correctAnswer": "Pier Pressure",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://www.qobuz.com/gb-en/album/pier-pressure-arrdee/nufxjrr6ntawc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24718",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who produced and programmed the drums on Revolve Around You?",
+    "answers": [
+      "Malay",
+      "Jim-E Stack",
+      "Cass Lowe",
+      "Dave Hamelin"
+    ],
+    "correctAnswer": "Jim-E Stack",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/my-mind-wanders-and-sometimes-leaves-completely-lola-young/jzaou9lf0o7gb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24719",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who is credited as the main producer of Annabel's House?",
+    "answers": [
+      "Cass Lowe",
+      "Charlie Perry",
+      "Malay",
+      "Jim-E Stack"
+    ],
+    "correctAnswer": "Cass Lowe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/my-mind-wanders-and-sometimes-leaves-completely-lola-young/jzaou9lf0o7gb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24720",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which producer is credited on What Is It About Me from Lola Young's 2023 debut album?",
+    "answers": [
+      "Cass Lowe",
+      "Manuka",
+      "Dave Hamelin",
+      "Malay"
+    ],
+    "correctAnswer": "Malay",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/my-mind-wanders-and-sometimes-leaves-completely-lola-young/jzaou9lf0o7gb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24721",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which musician produced and programmed the closing track Chill Out?",
+    "answers": [
+      "Malay",
+      "Charlie Perry",
+      "Dave Hamelin",
+      "Jim-E Stack"
+    ],
+    "correctAnswer": "Dave Hamelin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/my-mind-wanders-and-sometimes-leaves-completely-lola-young/jzaou9lf0o7gb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24722",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who mastered all ten tracks of Lola Young's 2023 debut album?",
+    "answers": [
+      "Dale Becker",
+      "Chris Gehringer",
+      "Nathan Boddy",
+      "Mark Stent"
+    ],
+    "correctAnswer": "Chris Gehringer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/my-mind-wanders-and-sometimes-leaves-completely-lola-young/jzaou9lf0o7gb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24723",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which engineer mixed both Stream of Consciousness and Black Cab?",
+    "answers": [
+      "Nathan Boddy",
+      "Mark 'Spike' Stent",
+      "Chris Gehringer",
+      "David Wrench"
+    ],
+    "correctAnswer": "Nathan Boddy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/my-mind-wanders-and-sometimes-leaves-completely-lola-young/jzaou9lf0o7gb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24724",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who directed the official music video for One Thing?",
+    "answers": [
+      "Sarah Dattani Tucker",
+      "Hannah Lux Davis",
+      "Andrew Donoho",
+      "Dave Meyers"
+    ],
+    "correctAnswer": "Dave Meyers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.promonews.tv/videos/2025/05/28/lola-young-one-thing-dave-meyers/91185"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24725",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who directed the visualiser for Messy?",
+    "answers": [
+      "Dave Meyers",
+      "Blythe Thomas",
+      "Sarah Dattani Tucker",
+      "Hannah Lux Davis"
+    ],
+    "correctAnswer": "Sarah Dattani Tucker",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.desiblitz.com/content/meet-sarah-dattani-tucker-the-brit-asian-director-of-lola-youngs-messy",
+      "Source: https://www.lauraguilera.com/film/messy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24726",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which London theatre hosted Lola Young's first full headline concert after her touring break on 4 March 2026?",
+    "answers": [
+      "Royal Albert Hall",
+      "London Palladium",
+      "Dominion Theatre",
+      "London Coliseum"
+    ],
+    "correctAnswer": "London Palladium",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://www.nme.com/news/music/lola-young-plays-first-show-since-touring-break-cant-wait-to-put-new-music-out-3932877"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24727",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which musician co-produced and co-wrote Lola Young's May 2026 single From Down Here?",
+    "answers": [
+      "James Blake",
+      "Jamie xx",
+      "Sampha",
+      "Tom Misch"
+    ],
+    "correctAnswer": "James Blake",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.rollingstone.co.uk/music/lola-young-returns-with-reflective-single-from-down-here-61396/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24728",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which English city hosted Radio 1's Big Weekend where Lola Young performed From Down Here in May 2026?",
+    "answers": [
+      "Newcastle upon Tyne",
+      "Liverpool",
+      "Hull",
+      "Sunderland"
+    ],
+    "correctAnswer": "Sunderland",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://www.youtube.com/watch?v=IYaVAxqbCL0",
+      "Source: https://www.nme.com/news/music/lola-young-opens-up-about-her-healing-journey-and-entering-a-bright-new-chapter-with-new-single-from-down-here-3946860"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24729",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "At which music festival in Mexico City did Lola Young perform on 22 November 2026?",
+    "answers": [
+      "Vive Latino",
+      "Pal Norte",
+      "Corona Capital",
+      "Bahidorá"
+    ],
+    "correctAnswer": "Corona Capital",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://www.lola-young.com/home/",
+      "Source: https://www.excelsior.com.mx/espectaculos/the-xx-y-lola-young-british-power-y-setlists-inolvidables-corona-capital"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24730",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "What is the title of Lola Young's 2027 headline tour announced in October 2026?",
+    "answers": [
+      "Everything Ends",
+      "Everything Begins",
+      "From Down Here",
+      "After Midnight"
+    ],
+    "correctAnswer": "Everything Begins",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.jambase.com/article/lola-young-tour-dates-2027-everything-begins",
+      "Source: https://readdork.com/news/lola-young-heading-back-europe-2027-six"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24731",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which act was announced as support for the US and Canadian leg of Lola Young's 2027 tour?",
+    "answers": [
+      "Sofia and the Antoinettes",
+      "The Last Dinner Party",
+      "Wet Leg",
+      "English Teacher"
+    ],
+    "correctAnswer": "Sofia and the Antoinettes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.jambase.com/article/lola-young-tour-dates-2027-everything-begins"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24732",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which video platform partnered with Lola Young for the November 2026 release of her London Palladium concert recording?",
+    "answers": [
+      "Netflix",
+      "Twitch",
+      "Disney+",
+      "YouTube"
+    ],
+    "correctAnswer": "YouTube",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Live performances",
+      "Source: https://www.musicweek.com/live/read/youtube-to-host-livestream-of-lola-young-s-london-palladium-show/095608",
+      "Source: https://readdork.com/news/lola-young-heading-back-europe-2027-six"
+    ],
+    "dailyEligible": true
   }
 ];
 
