@@ -934,9 +934,9 @@ const questions = [
       "A Matter of Moments",
       "Say You're Mine",
       "The Night",
-      "True Lovin'"
+      "True, True Lovin'"
     ],
-    "correctAnswer": "True Lovin'",
+    "correctAnswer": "True, True Lovin'",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -944,7 +944,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
-      "Source: https://www.cliffrichard.org/discography/"
+      "Source: https://www.cliffrichard.org/discography/",
+      "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=351",
+      "Source: https://www.allmusic.com/album/rare-b-sides-1963-1989-mw0001282019"
     ],
     "dailyEligible": true
   },
@@ -12064,6 +12066,470 @@ const questions = [
       "Pop/Rock",
       "UK charts",
       "Source: https://www.officialcharts.com/songs/cliff-richard-i-cannot-give-you-my-love/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24515",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which city hosted eight Cliff Richard concerts during his 1976 Soviet tour?",
+    "answers": [
+      "Kyiv",
+      "Riga",
+      "Minsk",
+      "Moscow"
+    ],
+    "correctAnswer": "Moscow",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24516",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Soviet city hosted twelve Cliff Richard concerts in 1976?",
+    "answers": [
+      "Leningrad",
+      "Moscow",
+      "Tallinn",
+      "Tbilisi"
+    ],
+    "correctAnswer": "Leningrad",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24517",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Australian venue hosted Cliff Richard in 1975, coinciding with the local release of Cliff Entertains?",
+    "answers": [
+      "Perth Concert Hall",
+      "Sydney Opera House",
+      "Melbourne Town Hall",
+      "Brisbane City Hall"
+    ],
+    "correctAnswer": "Sydney Opera House",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24518",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which music industry award did Cliff Richard receive from the music therapy charity in 1977?",
+    "answers": [
+      "Mercury Prize",
+      "Grammy Award",
+      "Silver Clef Award",
+      "Ivor Novello Award"
+    ],
+    "correctAnswer": "Silver Clef Award",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24519",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff Richard's 1977 autobiography: Which One's _____?",
+    "answers": [
+      "Harry",
+      "Richard",
+      "Mine",
+      "Cliff"
+    ],
+    "correctAnswer": "Cliff",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24520",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which London department store hosted Cliff Richard's record-breaking autobiography signing session in 1977?",
+    "answers": [
+      "Selfridges",
+      "Harrods",
+      "Liberty",
+      "Fortnum & Mason"
+    ],
+    "correctAnswer": "Selfridges",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Books",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24521",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song accompanied Miss You Nights on the original November 1975 UK single?",
+    "answers": [
+      "Love Is Here",
+      "Love Enough",
+      "Junior Cowboy",
+      "No One Waits"
+    ],
+    "correctAnswer": "Love Enough",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24522",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was paired with Hey Mr Dream Maker on Cliff's November 1976 UK single?",
+    "answers": [
+      "Junior Cowboy",
+      "Love Is Here",
+      "No One Waits",
+      "Love Enough"
+    ],
+    "correctAnswer": "No One Waits",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24523",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song was on the B-side of the original 1976 UK Devil Woman single?",
+    "answers": [
+      "No One Waits",
+      "Junior Cowboy",
+      "Love Enough",
+      "Love On (Shine On)"
+    ],
+    "correctAnswer": "Love On (Shine On)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24524",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which London studio hosted the main recording sessions for the album Wired for Sound?",
+    "answers": [
+      "Gallery Studios",
+      "Abbey Road Studios",
+      "Olympic Studios",
+      "Trident Studios"
+    ],
+    "correctAnswer": "Gallery Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24525",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which London venue was used to record Cliff Richard's live version of Daddy's Home in May 1981?",
+    "answers": [
+      "Wembley Arena",
+      "Hammersmith Odeon",
+      "Royal Albert Hall",
+      "London Palladium"
+    ],
+    "correctAnswer": "Hammersmith Odeon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24526",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which group originally had a hit with Daddy's Home in 1961?",
+    "answers": [
+      "The Drifters",
+      "The Coasters",
+      "Shep and the Limelites",
+      "The Platters"
+    ],
+    "correctAnswer": "Shep and the Limelites",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24527",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Wreckless Eric song did Cliff Richard record for Wired for Sound?",
+    "answers": [
+      "Whole Wide World",
+      "Reconnez Cherie",
+      "Semaphore Signals",
+      "Broken Doll"
+    ],
+    "correctAnswer": "Broken Doll",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound",
+      "Source: https://www.qobuz.com/au-en/album/wired-for-sound-cliff-richard/0724353311254"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24528",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer originally recorded Once in a While, which Cliff covered on Wired for Sound?",
+    "answers": [
+      "Leo Sayer",
+      "Gilbert O'Sullivan",
+      "Elton John",
+      "David Essex"
+    ],
+    "correctAnswer": "Leo Sayer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24529",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song from Wired for Sound was later rewritten as The Last Kiss for David Cassidy?",
+    "answers": [
+      "Broken Doll",
+      "Young Love",
+      "Summer Rain",
+      "Say You Don't Mind"
+    ],
+    "correctAnswer": "Young Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24530",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote Lost in a Lonely World and Summer Rain on Wired for Sound?",
+    "answers": [
+      "Terry Britten",
+      "Bruce Welch",
+      "Chris Eaton",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Chris Eaton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound",
+      "Source: https://www.qobuz.com/au-en/album/wired-for-sound-cliff-richard/0724353311254"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24531",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which keyboard player is credited with playing piano on Young Love on Wired for Sound?",
+    "answers": [
+      "Alan Hawkshaw",
+      "Rick Wakeman",
+      "Graham Todd",
+      "Nick Glennie-Smith"
+    ],
+    "correctAnswer": "Nick Glennie-Smith",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24532",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track was omitted from the original US edition of Wired for Sound?",
+    "answers": [
+      "Say You Don't Mind",
+      "Broken Doll",
+      "Young Love",
+      "Summer Rain"
+    ],
+    "correctAnswer": "Say You Don't Mind",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "International releases",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24533",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which live cover was the B-side of Daddy's Home in 1981?",
+    "answers": [
+      "Blue Suede Shoes",
+      "Shakin' All Over",
+      "Move It",
+      "Living Doll"
+    ],
+    "correctAnswer": "Shakin' All Over",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound",
+      "Source: https://www.qobuz.com/au-en/album/wired-for-sound-cliff-richard/0724353311254"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24534",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the peak of the Wired for Sound album on the UK albums chart, rather than the singles chart?",
+    "answers": [
+      "Number 2",
+      "Number 8",
+      "Number 4",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Wired_for_Sound",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-wired-for-sound/"
     ],
     "dailyEligible": true
   }
