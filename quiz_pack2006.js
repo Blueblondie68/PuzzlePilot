@@ -92,7 +92,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Career",
-      "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
+      "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
+      "Source: https://abc17news.com/entertainment/cnn-entertainment/2024/09/11/a-timeline-of-chappell-roans-rise-to-stardom/"
     ],
     "dailyEligible": true
   },
@@ -526,7 +527,7 @@ const questions = [
     "id": "music_24859",
     "category": "Music",
     "topic": "Chappell Roan",
-    "question": "Who plays piano on the recording of Pink Pony Club?",
+    "question": "According to the official album credits, who plays piano on Pink Pony Club?",
     "answers": [
       "Sterling Laws",
       "Sam Stewart",
@@ -933,7 +934,8 @@ const questions = [
       "Pop",
       "Awards",
       "Source: https://www.grammy.com/artists/chappell-roan/56864/",
-      "Source: https://www.grammy.com/songs/the-subway/"
+      "Source: https://www.grammy.com/songs/the-subway/",
+      "Source: https://www.grammy.com/news/2026-grammys-nominations-revealed/"
     ],
     "dailyEligible": true
   },
@@ -981,7 +983,8 @@ const questions = [
       "Pop",
       "Music videos",
       "Source: https://www.nme.com/news/music/olivia-rodrigo-teams-up-with-chappell-roan-for-expectations-remix-and-david-byrne-and-dan-nigro-for-video-3973347",
-      "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/"
+      "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/",
+      "Source: https://pitchfork.com/story/olivia-rodrigo-and-chappell-roan-play-david-byrnes-gameshow-in-expectations-video/"
     ],
     "dailyEligible": true
   },
@@ -1073,7 +1076,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Career",
-      "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
+      "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
+      "Source: https://abc17news.com/entertainment/cnn-entertainment/2024/09/11/a-timeline-of-chappell-roans-rise-to-stardom/"
     ],
     "dailyEligible": true
   },
@@ -1560,7 +1564,8 @@ const questions = [
       "Pop",
       "Live performances",
       "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/",
-      "Source: https://concerts.consequence.net/articles/chappell-roan-super-graphic-spectacular-trans-lgbtq-fundraiser"
+      "Source: https://concerts.consequence.net/articles/chappell-roan-super-graphic-spectacular-trans-lgbtq-fundraiser",
+      "Source: https://www.grrrlmusic.com/post/super-graphic-spectacular"
     ],
     "dailyEligible": true
   },
@@ -1615,7 +1620,7 @@ const questions = [
     "id": "music_24906",
     "category": "Music",
     "topic": "Chappell Roan",
-    "question": "Which PinkPantheress song did she perform with Chappell Roan at the closing night of The Super Graphic Spectacular?",
+    "question": "Which PinkPantheress song was performed during her guest appearance at the closing night of The Super Graphic Spectacular?",
     "answers": [
       "Break It Off",
       "Tonight",
@@ -1653,7 +1658,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Live performances",
-      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
+      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/",
+      "Source: https://ca.rollingstone.com/music/chappell-roan-performance-pinkpantheress-lola-young/"
     ],
     "dailyEligible": true
   },
@@ -1661,7 +1667,7 @@ const questions = [
     "id": "music_24908",
     "category": "Music",
     "topic": "Chappell Roan",
-    "question": "Which singer made a surprise appearance in Chappell Roan's first headline set at The Super Graphic Spectacular in October 2026?",
+    "question": "Which singer joined Chappell Roan on the first night of The Super Graphic Spectacular in October 2026?",
     "answers": [
       "Britney Spears",
       "Katy Perry",
@@ -1676,7 +1682,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Live performances",
-      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
+      "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/",
+      "Source: https://www.theguardian.com/music/2026/oct/22/chappell-roan-super-graphic-spectacular-review"
     ],
     "dailyEligible": true
   },
@@ -1890,7 +1897,8 @@ const questions = [
       "Pop",
       "UK charts",
       "Source: https://www.officialcharts.com/artist/chappell-roan/",
-      "Source: https://www.officialcharts.com/charts/end-of-year-singles-chart/20240101/37501/"
+      "Source: https://www.officialcharts.com/charts/end-of-year-singles-chart/20240101/37501/",
+      "Source: https://www.officialcharts.com/chart-news/the-official-biggest-songs-of-2024/"
     ],
     "dailyEligible": true
   },
@@ -1993,7 +2001,7 @@ const questions = [
     "id": "music_24922",
     "category": "Music",
     "topic": "Chappell Roan",
-    "question": "Which museum housed the railway carriage used for the nightclub scene in The Subway video?",
+    "question": "Which museum supplied a historic subway carriage for the music video for The Subway?",
     "answers": [
       "Museum of the City of New York",
       "Brooklyn Museum",
@@ -2008,7 +2016,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
-      "Source: https://www.vogue.com/article/chappell-roan-the-subway-interview"
+      "Source: https://www.vogue.com/article/chappell-roan-the-subway-interview",
+      "Source: https://www.amny.com/entertainment/transit-museum-chappell-roans-subway/"
     ],
     "dailyEligible": true
   },
@@ -2054,7 +2063,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
-      "Source: https://ethos.studio/project/chappell-roan-hot-to-go"
+      "Source: https://ethos.studio/project/chappell-roan-hot-to-go",
+      "Source: https://www.youtube.com/watch?v=xaPNR-_Cfn0"
     ],
     "dailyEligible": true
   },
@@ -2101,7 +2111,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
-      "Source: https://www.iamchappellroan.com/videos/"
+      "Source: https://www.iamchappellroan.com/videos/",
+      "Source: https://muvvoo.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
   },
@@ -2148,7 +2159,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Touring",
-      "Source: https://www.papermag.com/chappell-roan-forest-hills"
+      "Source: https://www.papermag.com/chappell-roan-forest-hills",
+      "Source: https://www.nme.com/news/music/watch-chappell-roan-bring-out-hearts-nancy-wilson-for-barracuda-in-new-york-3894232"
     ],
     "dailyEligible": true
   },
@@ -2171,7 +2183,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Touring",
-      "Source: https://www.papermag.com/chappell-roan-forest-hills"
+      "Source: https://www.papermag.com/chappell-roan-forest-hills",
+      "Source: https://www.nme.com/news/music/watch-chappell-roan-bring-out-hearts-nancy-wilson-for-barracuda-in-new-york-3894232"
     ],
     "dailyEligible": true
   },
