@@ -2595,5 +2595,189 @@ module.exports = [
             "Awards",
             "Source: https://www.broadcastnow.co.uk/broadcast-awards-2018/best-soap-or-continuing-drama-hollyoaks/5126314.article"
         ]
+    },
+    {
+        "id": "tv_68530",
+        "question": "In Casualty, why does Dylan take a breathalyser test in the episode broadcast on 6 January 2018?",
+        "answers": [
+            "He is stopped while leaving a pub",
+            "He runs over a woman while driving to work",
+            "He crashes into a hospital ambulance",
+            "He finds a bottle in a patient's car"
+        ],
+        "correctAnswer": "He runs over a woman while driving to work",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Staff storylines",
+            "Episode: Series 32, Episode 18",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68531",
+        "question": "In Casualty, what is embedded in Blake's hand when he comes to the ED on 13 January 2018?",
+        "answers": [
+            "A pair of scissors",
+            "A pencil",
+            "A sewing needle",
+            "A drawing compass"
+        ],
+        "correctAnswer": "A drawing compass",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Guest cases",
+            "Episode: Series 32, Episode 19",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68532",
+        "question": "In Casualty, what does Connie give Maggie and Ray to help pay for cancer treatment in the episode of 27 January 2018?",
+        "answers": [
+            "An insurance policy",
+            "A cheque",
+            "A collection tin",
+            "A bank loan application"
+        ],
+        "correctAnswer": "A cheque",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Guest cases",
+            "Episode: Series 32, Episode 21",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68533",
+        "question": "In Casualty, what does Bea miss while examining one of the robbery suspects on 14 April 2018?",
+        "answers": [
+            "A wound on his back",
+            "A broken collarbone",
+            "A detached retina",
+            "A dislocated knee"
+        ],
+        "correctAnswer": "A wound on his back",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Patient cases",
+            "Episode: Series 32, Episode 32",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68534",
+        "question": "In Casualty, who decides to amputate the trapped boy's leg when the storm drain fills with water on 19 May 2018?",
+        "answers": [
+            "Sam",
+            "Iain",
+            "Jan",
+            "Dylan"
+        ],
+        "correctAnswer": "Sam",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Rescues",
+            "Episode: Series 32, Episode 35",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68535",
+        "question": "In Casualty, what happens to Eddie's job after he is interviewed by the police and released on bail on 4 August 2018?",
+        "answers": [
+            "He resigns",
+            "He is suspended",
+            "He moves to the ambulance service",
+            "He is promoted"
+        ],
+        "correctAnswer": "He is suspended",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Staff storylines",
+            "Episode: Series 32, Episode 44",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68536",
+        "question": "In Casualty, what specialty does Alicia decide to pursue after treating a family injured in a crash on 25 August 2018?",
+        "answers": [
+            "General surgery",
+            "Cardiology",
+            "Paediatrics",
+            "Geriatrics"
+        ],
+        "correctAnswer": "Paediatrics",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Career",
+            "Episode: Series 33, Episode 3",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
+        ]
+    },
+    {
+        "id": "tv_68537",
+        "question": "In Casualty, what piece of equipment has the agency nurse taken in the episode broadcast on 22 December 2018?",
+        "answers": [
+            "A defibrillator",
+            "A rapid infuser",
+            "An ultrasound scanner",
+            "A pulse oximeter"
+        ],
+        "correctAnswer": "A rapid infuser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2018",
+            "Casualty (2018)",
+            "Guest cases",
+            "Episode: Series 33, Episode 17",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
+        ]
     }
 ];

@@ -1626,5 +1626,210 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2023"
         ]
+    },
+    {
+        "id": "tv_68569",
+        "question": "In Casualty, what does Dylan photograph after finding it among Jemima's things in ‘Start the Fire’?",
+        "answers": [
+            "An appointment card",
+            "A medicine chart",
+            "A staff rota",
+            "A notebook of names and numbers"
+        ],
+        "correctAnswer": "A notebook of names and numbers",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Evidence",
+            "Episode: Start the Fire",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
+    },
+    {
+        "id": "tv_68570",
+        "question": "In Casualty, what condition does Paige identify in the homeless patient in ‘Fear Not’?",
+        "answers": [
+            "Meningitis",
+            "Toxic shock syndrome",
+            "Heatstroke",
+            "A pulmonary embolism"
+        ],
+        "correctAnswer": "Toxic shock syndrome",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Patient cases",
+            "Episode: Fear Not",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
+    },
+    {
+        "id": "tv_68571",
+        "question": "In Casualty, which plant poison affects several care-home residents in ‘Lost in Translation’?",
+        "answers": [
+            "Belladonna",
+            "Aconite",
+            "Digitalis",
+            "Hemlock"
+        ],
+        "correctAnswer": "Aconite",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Patient cases",
+            "Episode: Lost in Translation",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
+    },
+    {
+        "id": "tv_68572",
+        "question": "In Casualty, where does Stevie find evidence that Marcus and Eloise had a relationship in ‘Not Important’?",
+        "answers": [
+            "In Eloise's handbag",
+            "In a hospital locker",
+            "In a photo album",
+            "On Marcus's phone"
+        ],
+        "correctAnswer": "On Marcus's phone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Staff storylines",
+            "Episode: Not Important",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
+    },
+    {
+        "id": "tv_68573",
+        "question": "In Casualty, which surgeon operates on Amartya's heart in ‘How to Save a Life’?",
+        "answers": [
+            "Rash Masum",
+            "Dylan Keogh",
+            "Rob Watts",
+            "Eli Ebrahimi"
+        ],
+        "correctAnswer": "Eli Ebrahimi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Patient cases",
+            "Episode: How to Save a Life",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
+    },
+    {
+        "id": "tv_68574",
+        "question": "In Casualty, what birthday is the patient with the broken leg celebrating in ‘How to Save a Life’?",
+        "answers": [
+            "Her 70th",
+            "Her 75th",
+            "Her 80th",
+            "Her 60th"
+        ],
+        "correctAnswer": "Her 75th",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Guest cases",
+            "Episode: How to Save a Life",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
+    },
+    {
+        "id": "tv_68575",
+        "question": "In Casualty, what job does the mother of the boy who dies after the festival have in ‘Too Young, Too Soon’?",
+        "answers": [
+            "Paramedic",
+            "Prison officer",
+            "Police officer",
+            "Schoolteacher"
+        ],
+        "correctAnswer": "Prison officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Guest cases",
+            "Episode: Too Young, Too Soon",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
+    },
+    {
+        "id": "tv_68576",
+        "question": "Which Casualty actor won Best Drama Star at the 2023 Inside Soap Awards?",
+        "answers": [
+            "Charles Venn",
+            "Nigel Harman",
+            "Neet Mohan",
+            "William Beck"
+        ],
+        "correctAnswer": "Nigel Harman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Awards",
+            "Source: https://www.rte.ie/entertainment/2023/0925/1407282-eastenders-the-big-winner-at-inside-soap-awards/"
+        ]
+    },
+    {
+        "id": "tv_68577",
+        "question": "Which two shows were the other Soap and Continuing Drama nominees when Casualty won at the 2023 RTS Programme Awards?",
+        "answers": [
+            "EastEnders and Hollyoaks",
+            "EastEnders and Coronation Street",
+            "Hollyoaks and Emmerdale",
+            "Emmerdale and Coronation Street"
+        ],
+        "correctAnswer": "EastEnders and Hollyoaks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2023",
+            "Casualty (2023)",
+            "Awards",
+            "Source: https://rts.org.uk/article/winners-announced-rts-programme-awards-2023"
+        ]
     }
 ];

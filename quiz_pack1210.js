@@ -1720,5 +1720,166 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2022"
         ]
+    },
+    {
+        "id": "tv_68562",
+        "question": "In Casualty, what does Dylan suspect is causing Heath's seizures in ‘Handcuffs’?",
+        "answers": [
+            "Epilepsy",
+            "A stroke",
+            "A brain abscess",
+            "A brain tumour"
+        ],
+        "correctAnswer": "Epilepsy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Patient cases",
+            "Episode: Handcuffs",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_36"
+        ]
+    },
+    {
+        "id": "tv_68563",
+        "question": "In Casualty, for whom is the older pregnant patient acting as a surrogate in ‘She's My Baby’?",
+        "answers": [
+            "Her sister",
+            "Her best friend",
+            "Her daughter",
+            "Her niece"
+        ],
+        "correctAnswer": "Her daughter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Guest cases",
+            "Episode: She's My Baby",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_36"
+        ]
+    },
+    {
+        "id": "tv_68564",
+        "question": "In Casualty, what had the woman in ‘Apron Strings’ suffered since arguing with her daughter, who she no longer recognises?",
+        "answers": [
+            "A series of transient ischaemic attacks",
+            "Repeated bouts of vertigo",
+            "Repeated asthma attacks",
+            "A series of epileptic seizures"
+        ],
+        "correctAnswer": "A series of transient ischaemic attacks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Patient cases",
+            "Episode: Apron Strings",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_36"
+        ]
+    },
+    {
+        "id": "tv_68565",
+        "question": "In Casualty, who rescues Iain from the grain silo in ‘Judgement Call’?",
+        "answers": [
+            "Chrissie",
+            "Ffion",
+            "Jan",
+            "Teddy"
+        ],
+        "correctAnswer": "Chrissie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Rescues",
+            "Episode: Judgement Call",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_36"
+        ]
+    },
+    {
+        "id": "tv_68566",
+        "question": "In Casualty, what does the new father do with the money Teddy collects in ‘No Good Deed’?",
+        "answers": [
+            "He pays his rent",
+            "He gives it back",
+            "He bets it",
+            "He buys a pram"
+        ],
+        "correctAnswer": "He bets it",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Guest cases",
+            "Episode: No Good Deed",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_36"
+        ]
+    },
+    {
+        "id": "tv_68567",
+        "question": "In Casualty, what does the ED discover when the teenage girl faints while trying to run away in ‘Skin Deep’?",
+        "answers": [
+            "She has epilepsy",
+            "She is pregnant",
+            "She has a heart defect",
+            "She has diabetes"
+        ],
+        "correctAnswer": "She is pregnant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Patient cases",
+            "Episode: Skin Deep",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
+    },
+    {
+        "id": "tv_68568",
+        "question": "In Casualty, where does the woman go into labour before Iain and Teddy help her deliver in ‘Thin Green Line’?",
+        "answers": [
+            "On a train",
+            "On a bus",
+            "In a supermarket",
+            "In a taxi"
+        ],
+        "correctAnswer": "On a bus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2022",
+            "Casualty (2022)",
+            "Guest cases",
+            "Episode: Thin Green Line",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_37"
+        ]
     }
 ];

@@ -1950,5 +1950,258 @@ module.exports = [
             "Awards",
             "Source: https://rts.org.uk/article/winners-rts-programme-awards-2020-announced"
         ]
+    },
+    {
+        "id": "tv_68545",
+        "question": "In Casualty, which couple offer to babysit Harmony in the episode broadcast on 11 January 2020?",
+        "answers": [
+            "Charlie and Duffy",
+            "Jacob and Connie",
+            "Dylan and Faith",
+            "Lev and Faith"
+        ],
+        "correctAnswer": "Lev and Faith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Relationships",
+            "Episode: Series 34, Episode 19",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68546",
+        "question": "In Casualty, what does Ruby decide to apply for after Robyn asks her and Violette to move out on 15 February 2020?",
+        "answers": [
+            "A fostering placement for herself",
+            "A court order against Robyn",
+            "A residence order for Harmony",
+            "A council flat for Violette"
+        ],
+        "correctAnswer": "A residence order for Harmony",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Family",
+            "Episode: Series 34, Episode 24",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68547",
+        "question": "In Casualty, what kind of meeting does Faith ask Lev to attend with her on 22 February 2020?",
+        "answers": [
+            "A meeting for prospective foster parents",
+            "A meeting about changing Luka's school",
+            "A support group for families affected by cancer",
+            "A bereavement group for hospital staff"
+        ],
+        "correctAnswer": "A support group for families affected by cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Family",
+            "Episode: Series 34, Episode 25",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68548",
+        "question": "In Casualty, why does Zsa Zsa stop Luka's operation in the episode broadcast on 29 February 2020?",
+        "answers": [
+            "His blood pressure drops",
+            "The scanner breaks down",
+            "He has an allergic reaction",
+            "She finds another tumour"
+        ],
+        "correctAnswer": "She finds another tumour",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Patient outcomes",
+            "Episode: Series 34, Episode 26",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68549",
+        "question": "In Casualty, what does the graffiti artist help Luka do while he is receiving chemotherapy in the episode of 28 March 2020?",
+        "answers": [
+            "Paint a wheelchair",
+            "Spray-paint a wall",
+            "Decorate his hospital room",
+            "Make a birthday card"
+        ],
+        "correctAnswer": "Spray-paint a wall",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Guest cases",
+            "Episode: Series 34, Episode 29",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68550",
+        "question": "In Casualty, where does Connie catch Charlie trying to take medication on 25 April 2020?",
+        "answers": [
+            "At an ambulance locker",
+            "In the staff room",
+            "In the hospital pharmacy",
+            "At the medicine cabinet"
+        ],
+        "correctAnswer": "At the medicine cabinet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Staff storylines",
+            "Episode: Series 34, Episode 32",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68551",
+        "question": "In Casualty, which member of the ED team has previously been in a relationship with wrestler Malc, who is injured on 23 May 2020?",
+        "answers": [
+            "Jade",
+            "Robyn",
+            "Faith",
+            "Connie"
+        ],
+        "correctAnswer": "Jade",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Relationships",
+            "Episode: Series 34, Episode 34",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68552",
+        "question": "In Casualty, what occasion are Jan and Ffion trying to celebrate on 18 July 2020?",
+        "answers": [
+            "Their anniversary",
+            "Jan's birthday",
+            "Ffion's promotion",
+            "Their first evening in a new house"
+        ],
+        "correctAnswer": "Their anniversary",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Family",
+            "Episode: Series 34, Episode 37",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68553",
+        "question": "In Casualty, who encourages David to tell Rosa more about his bipolar disorder on 8 August 2020?",
+        "answers": [
+            "Jacob",
+            "Dylan",
+            "Connie",
+            "Robyn"
+        ],
+        "correctAnswer": "Robyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Relationships",
+            "Episode: Series 34, Episode 40",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68554",
+        "question": "In Casualty, which step does an overworked Noel forget for the patient with a head injury in the episode of 22 August 2020?",
+        "answers": [
+            "Booking her for triage",
+            "Checking her identity",
+            "Calling her family",
+            "Asking for a discharge letter"
+        ],
+        "correctAnswer": "Booking her for triage",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Patient outcomes",
+            "Episode: Series 34, Episode 42",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
+    },
+    {
+        "id": "tv_68555",
+        "question": "In Casualty, who overhears Fenisha telling Ethan he is the father in ‘Code Orange’?",
+        "answers": [
+            "Jan",
+            "Rash",
+            "Will",
+            "Dylan"
+        ],
+        "correctAnswer": "Will",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2020",
+            "Casualty (2020)",
+            "Family",
+            "Episode: Code Orange",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_34"
+        ]
     }
 ];

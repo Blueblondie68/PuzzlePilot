@@ -2391,5 +2391,143 @@ module.exports = [
             "Awards",
             "Source: https://rts.org.uk/article/winners-rts-programme-awards-2021-announced"
         ]
+    },
+    {
+        "id": "tv_68556",
+        "question": "In Casualty, which role does Rosa take on to help the ED during the pandemic in the episode of 2 January 2021?",
+        "answers": [
+            "Porter",
+            "Ward clerk",
+            "Student paramedic",
+            "Healthcare assistant"
+        ],
+        "correctAnswer": "Healthcare assistant",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2021",
+            "Casualty (2021)",
+            "Career",
+            "Episode: Series 35, Episode 1",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_35"
+        ]
+    },
+    {
+        "id": "tv_68557",
+        "question": "In Casualty, where does Connie ask Rosa to move Noel's memorial in the episode broadcast on 9 January 2021?",
+        "answers": [
+            "The hospital chapel",
+            "The staff room",
+            "The peace garden",
+            "The ambulance bay"
+        ],
+        "correctAnswer": "The peace garden",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2021",
+            "Casualty (2021)",
+            "Staff storylines",
+            "Episode: Series 35, Episode 2",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_35"
+        ]
+    },
+    {
+        "id": "tv_68558",
+        "question": "In Casualty, how does Lev locate Faith after the ambulance crash in the episode of 23 January 2021?",
+        "answers": [
+            "He spots the crash from the hospital",
+            "He tracks her location on his phone",
+            "He follows the lorry driver",
+            "He sees a television news report"
+        ],
+        "correctAnswer": "He tracks her location on his phone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2021",
+            "Casualty (2021)",
+            "Rescues",
+            "Episode: Series 35, Episode 4",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_35"
+        ]
+    },
+    {
+        "id": "tv_68559",
+        "question": "In Casualty, where are Jan and Leon called to treat an assault victim on 6 March 2021?",
+        "answers": [
+            "A shopping centre",
+            "A nightclub",
+            "A train station",
+            "A prison"
+        ],
+        "correctAnswer": "A prison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2021",
+            "Casualty (2021)",
+            "Staff storylines",
+            "Episode: Series 35, Episode 10",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_35"
+        ]
+    },
+    {
+        "id": "tv_68560",
+        "question": "In Casualty, what happens to Jade's hearing aids after her drink is spiked on 24 April 2021?",
+        "answers": [
+            "They are stolen",
+            "They are left in her locker",
+            "They are dropped down a drain",
+            "They are stepped on"
+        ],
+        "correctAnswer": "They are stepped on",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2021",
+            "Casualty (2021)",
+            "Staff storylines",
+            "Episode: Series 35, Episode 16",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_35"
+        ]
+    },
+    {
+        "id": "tv_68561",
+        "question": "In Casualty, what does Tina throw at Jacob, injuring his hand, on 24 July 2021?",
+        "answers": [
+            "A clipboard",
+            "A mug",
+            "A glass award",
+            "A stapler"
+        ],
+        "correctAnswer": "A glass award",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2021",
+            "Casualty (2021)",
+            "Staff storylines",
+            "Episode: Series 35, Episode 28",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_35"
+        ]
     }
 ];

@@ -3674,5 +3674,739 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2015"
         ]
+    },
+    {
+        "id": "tv_68478",
+        "question": "In Casualty, in ‘Next Year's Words’, whom does Connie initially blame when footage of the chaotic emergency department appears online?",
+        "answers": [
+            "Rita",
+            "Tess",
+            "Lily",
+            "Zoe"
+        ],
+        "correctAnswer": "Zoe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Staff storylines",
+            "Episode: Next Year's Words",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68479",
+        "question": "In Casualty, in ‘Next Year's Words’, which colleague offers Connie support when she fears losing Grace?",
+        "answers": [
+            "Dylan",
+            "Ethan",
+            "Cal",
+            "Charlie"
+        ],
+        "correctAnswer": "Charlie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Family",
+            "Episode: Next Year's Words",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68480",
+        "question": "In Casualty, who encourages Rita to apply for the clinical nurse manager post in ‘Clinging On’?",
+        "answers": [
+            "Noel",
+            "Max",
+            "Robyn",
+            "Lofty"
+        ],
+        "correctAnswer": "Lofty",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Staff storylines",
+            "Episode: Clinging On",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68481",
+        "question": "In Casualty, what has the patient with the abdominal scar taken before Ethan treats her in ‘Muddling Through’?",
+        "answers": [
+            "Ketamine",
+            "Ecstasy",
+            "Heroin",
+            "LSD"
+        ],
+        "correctAnswer": "LSD",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Patient cases",
+            "Episode: Muddling Through",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68482",
+        "question": "In Casualty, what is the first name of Rita's ex-husband who visits the ED after his release from prison in ‘The Last Goodbye’?",
+        "answers": [
+            "Trevor",
+            "Dave",
+            "Peter",
+            "Mark"
+        ],
+        "correctAnswer": "Mark",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Guest characters",
+            "Episode: The Last Goodbye",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68483",
+        "question": "In Casualty, what spreads through the ED's computers after Robyn plugs in a memory stick in ‘Front Line’?",
+        "answers": [
+            "A failed software update",
+            "A power cut",
+            "A computer virus",
+            "A server-room flood"
+        ],
+        "correctAnswer": "A computer virus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Patient cases",
+            "Episode: Front Line",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68484",
+        "question": "In Casualty, how is Susie personally connected to Olive's crimes in ‘Sweetie’?",
+        "answers": [
+            "Susie's husband was a witness",
+            "Susie's daughter was a victim",
+            "Susie's sister was a victim",
+            "Susie's son was a witness"
+        ],
+        "correctAnswer": "Susie's daughter was a victim",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Patient cases",
+            "Episode: Sweetie",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68485",
+        "question": "In Casualty, what does the colleague of the patient with severe stomach cramps wrongly believe about her in ‘Sweet Little Lies’?",
+        "answers": [
+            "She is recovering from a stroke",
+            "She has just returned from maternity leave",
+            "She has just had an appendix removed",
+            "She has recently recovered from cancer"
+        ],
+        "correctAnswer": "She has recently recovered from cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Guest cases",
+            "Episode: Sweet Little Lies",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68486",
+        "question": "In Casualty, how does Dylan offer to get an exhausted Lily home in ‘Excess Baggage’?",
+        "answers": [
+            "By giving her a lift",
+            "By paying for a taxi",
+            "By calling an ambulance",
+            "By buying her a train ticket"
+        ],
+        "correctAnswer": "By paying for a taxi",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Staff storylines",
+            "Episode: Excess Baggage",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68487",
+        "question": "In Casualty, what does the schoolgirl's father discover about her collision with Lily in ‘Toxic Relationships’?",
+        "answers": [
+            "She slipped off the kerb",
+            "She stepped out deliberately",
+            "A friend pushed her into the road",
+            "She ran into the road after a dog"
+        ],
+        "correctAnswer": "She stepped out deliberately",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Patient outcomes",
+            "Episode: Toxic Relationships",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68488",
+        "question": "In Casualty, who directed ‘The Road Not Taken’, the episode that presents three versions of Zoe's day?",
+        "answers": [
+            "Julie Edwards",
+            "Simon Massey",
+            "Ian Barnes",
+            "David Tucker"
+        ],
+        "correctAnswer": "Ian Barnes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Production",
+            "Episode: The Road Not Taken",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68489",
+        "question": "In Casualty, where does Connie take the benzodiazepine tablets from in ‘Under Pressure’?",
+        "answers": [
+            "The ED's medicine cabinet",
+            "Her own handbag",
+            "A care-home medicine trolley",
+            "Alfred's bedside drawer"
+        ],
+        "correctAnswer": "The ED's medicine cabinet",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Staff storylines",
+            "Episode: Under Pressure",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68490",
+        "question": "In Casualty, which drug class is detected by toxicology after Alfred's death in ‘The King's Crossing’?",
+        "answers": [
+            "Anticoagulants",
+            "Benzodiazepines",
+            "Beta blockers",
+            "Antihistamines"
+        ],
+        "correctAnswer": "Benzodiazepines",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Patient cases",
+            "Episode: The King's Crossing",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68491",
+        "question": "In Casualty, what happens to the murder charge against Connie after Rita hands over the medication in ‘The Department of Secrets’?",
+        "answers": [
+            "It goes to trial",
+            "It is dropped",
+            "It is reduced to manslaughter",
+            "It is transferred to another court"
+        ],
+        "correctAnswer": "It is dropped",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Staff storylines",
+            "Episode: The Department of Secrets",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68492",
+        "question": "In Casualty, which couple move into a flat together in ‘Fix You’, while Dylan is acting clinical lead?",
+        "answers": [
+            "Zoe and Max",
+            "Connie and Jacob",
+            "Rita and Iain",
+            "Lily and Ethan"
+        ],
+        "correctAnswer": "Zoe and Max",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Relationships",
+            "Episode: Fix You",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68493",
+        "question": "In Casualty, where does Charlie lock Louis after Louis admits he needs help in ‘The Golden Hours’?",
+        "answers": [
+            "In the cellar",
+            "In the garage",
+            "In the attic",
+            "In a garden shed"
+        ],
+        "correctAnswer": "In the attic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Family",
+            "Episode: The Golden Hours",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68494",
+        "question": "In Casualty, where does Max spend the night after arguing with Zoe about money in ‘A Moment of Clarity’?",
+        "answers": [
+            "On Dylan's boathouse",
+            "At his mother's house",
+            "In his car",
+            "In the staff room"
+        ],
+        "correctAnswer": "In his car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Relationships",
+            "Episode: A Moment of Clarity",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68495",
+        "question": "In Casualty, what symptom is Dylan treating when the patient calls on a holistic therapist in ‘Heart over Head’?",
+        "answers": [
+            "A persistent cough",
+            "A severe headache",
+            "Chest pain",
+            "Abdominal pain"
+        ],
+        "correctAnswer": "Abdominal pain",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Patient cases",
+            "Episode: Heart over Head",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68496",
+        "question": "In Casualty, what does Bonnie do before Ethan can report her to the police in ‘Holby Sin City’?",
+        "answers": [
+            "She blames the paramedics",
+            "She flees the UK",
+            "She takes Clyde home",
+            "She turns herself in"
+        ],
+        "correctAnswer": "She flees the UK",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Guest characters",
+            "Episode: Holby Sin City",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68497",
+        "question": "In Casualty, what substance links the two patients in Jacob's first episode, ‘If You Could Bottle It’?",
+        "answers": [
+            "Ammonia",
+            "Methanol",
+            "Antifreeze",
+            "Carbon monoxide"
+        ],
+        "correctAnswer": "Methanol",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Patient cases",
+            "Episode: If You Could Bottle It",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68498",
+        "question": "In Casualty, what condition sends Louis back to the emergency department in ‘The Long Haul’?",
+        "answers": [
+            "Acute pancreatitis",
+            "A ruptured appendix",
+            "A chest infection",
+            "Deep vein thrombosis"
+        ],
+        "correctAnswer": "Deep vein thrombosis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Patient cases",
+            "Episode: The Long Haul",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68499",
+        "question": "In Casualty, where are the people Dixie and Iain must rescue trapped in ‘Knock Knock Who's There?’?",
+        "answers": [
+            "Inside a crate",
+            "In a cellar",
+            "Inside a lift",
+            "In a railway tunnel"
+        ],
+        "correctAnswer": "Inside a crate",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Rescues",
+            "Episode: Knock Knock Who's There?",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68500",
+        "question": "In Casualty, what is knocked over during the fight at Zoe and Max's wedding, starting the fire?",
+        "answers": [
+            "A barbecue",
+            "A candle",
+            "A heater",
+            "A gas cooker"
+        ],
+        "correctAnswer": "A heater",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Accidents",
+            "Episode: Forsaking All Others – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_29"
+        ]
+    },
+    {
+        "id": "tv_68501",
+        "question": "In Casualty, which career does Louise decide to pursue after speaking to Duffy in Part Two of ‘A Child's Heart’?",
+        "answers": [
+            "Paramedicine",
+            "Radiography",
+            "Physiotherapy",
+            "Nursing"
+        ],
+        "correctAnswer": "Nursing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Career",
+            "Episode: A Child's Heart – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68502",
+        "question": "In Casualty, what is the traffic warden trying to do when injured in ‘Objectum Sexual’?",
+        "answers": [
+            "Clamp an ambulance",
+            "Close a car park",
+            "Move a skip",
+            "Tow away a taxi"
+        ],
+        "correctAnswer": "Clamp an ambulance",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Guest cases",
+            "Episode: Objectum Sexual",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68503",
+        "question": "In Casualty, what news does Lily receive from her mother in ‘Rules of Attraction’?",
+        "answers": [
+            "Her father is coming to Holby",
+            "Her brother has been injured",
+            "Her father has died",
+            "Her mother is moving abroad"
+        ],
+        "correctAnswer": "Her father has died",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Family",
+            "Episode: Rules of Attraction",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68504",
+        "question": "In Casualty, what does Alicia do after Lily's bullying and Connie's warning in ‘Avoidable Harm’?",
+        "answers": [
+            "She hands in her resignation",
+            "She takes compassionate leave",
+            "She applies for promotion",
+            "She asks Lily for a transfer"
+        ],
+        "correctAnswer": "She hands in her resignation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Departures",
+            "Episode: Avoidable Harm",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68505",
+        "question": "In Casualty, what symptoms prompt Cal to bring baby Matilda to the ED in ‘Strangers’?",
+        "answers": [
+            "A rash and a raised temperature",
+            "A nosebleed and dizziness",
+            "A cough and wheezing",
+            "Vomiting and diarrhoea"
+        ],
+        "correctAnswer": "A rash and a raised temperature",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Patient cases",
+            "Episode: Strangers",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68506",
+        "question": "In Casualty, how do Connie and Jacob compete in the staff room after Jacob discharges his patient in ‘Estranged’?",
+        "answers": [
+            "They play darts",
+            "They arm-wrestle",
+            "They play table football",
+            "They play pool"
+        ],
+        "correctAnswer": "They arm-wrestle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Relationships",
+            "Episode: Estranged",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68507",
+        "question": "In Casualty, which two nurses apply for the same Band 6 post without knowing the other has applied in ‘Silence Speaks’?",
+        "answers": [
+            "Charlie and Jacob",
+            "Rita and Louise",
+            "Lofty and Robyn",
+            "Duffy and Tess"
+        ],
+        "correctAnswer": "Lofty and Robyn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Career",
+            "Episode: Silence Speaks",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68508",
+        "question": "Which category did Casualty win at the 2015 Inside Soap Awards?",
+        "answers": [
+            "Best Soap",
+            "Best Daytime Soap",
+            "Best Showstopper",
+            "Best Drama"
+        ],
+        "correctAnswer": "Best Drama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Awards",
+            "Source: https://www.ibtimes.co.uk/inside-soap-awards-2015-eastenders-buckles-top-winners-emmerdale-coronation-street-1522636"
+        ]
+    },
+    {
+        "id": "tv_68509",
+        "question": "In Casualty, which actor was on the 2015 National Television Awards newcomer longlist for playing Lofty Chiltern?",
+        "answers": [
+            "Richard Winsor",
+            "Charles Venn",
+            "Lee Mead",
+            "George Rainsford"
+        ],
+        "correctAnswer": "Lee Mead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2015",
+            "Casualty (2015)",
+            "Awards",
+            "Source: https://www.digitalspy.com/soaps/coronation-street/a603255/national-television-awards-2015-which-soap-stars-made-the-longlist/"
+        ]
     }
 ];

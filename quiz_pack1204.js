@@ -2692,5 +2692,165 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2019"
         ]
+    },
+    {
+        "id": "tv_68538",
+        "question": "In Casualty, whose spare room does Jade unknowingly enquire about in the episode of 5 January 2019?",
+        "answers": [
+            "Marty's",
+            "Gem's",
+            "Ruby's",
+            "Louise's"
+        ],
+        "correctAnswer": "Marty's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2019",
+            "Casualty (2019)",
+            "Relationships",
+            "Episode: Series 33, Episode 18",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
+        ]
+    },
+    {
+        "id": "tv_68539",
+        "question": "In Casualty, what treatment does Alicia suggest when the newborn is brought back cyanosed on 12 January 2019?",
+        "answers": [
+            "A chest drain",
+            "Umbilical catheterisation",
+            "A lumbar puncture",
+            "An exchange transfusion"
+        ],
+        "correctAnswer": "Umbilical catheterisation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2019",
+            "Casualty (2019)",
+            "Patient cases",
+            "Episode: Series 33, Episode 19",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
+        ]
+    },
+    {
+        "id": "tv_68540",
+        "question": "In Casualty, what has Donnie's mother been giving him, as Alicia discovers on 19 January 2019?",
+        "answers": [
+            "Insulin",
+            "Antihistamines",
+            "Antibiotics",
+            "Steroids"
+        ],
+        "correctAnswer": "Insulin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2019",
+            "Casualty (2019)",
+            "Guest cases",
+            "Episode: Series 33, Episode 20",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
+        ]
+    },
+    {
+        "id": "tv_68541",
+        "question": "In Casualty, where does Gem find the discarded notes Iain wrote to her in the episode of 9 March 2019?",
+        "answers": [
+            "At Iain's home",
+            "In Iain's ambulance",
+            "At the ambulance station",
+            "In the hospital chapel"
+        ],
+        "correctAnswer": "At Iain's home",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2019",
+            "Casualty (2019)",
+            "Family",
+            "Episode: Series 33, Episode 27",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
+        ]
+    },
+    {
+        "id": "tv_68542",
+        "question": "In Casualty, which hospital had Connie given Elle a reference for in the episode of 25 May 2019?",
+        "answers": [
+            "Holby General",
+            "Wyvern Hospital",
+            "St James's",
+            "Royal Wiltshire"
+        ],
+        "correctAnswer": "Royal Wiltshire",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2019",
+            "Casualty (2019)",
+            "Career",
+            "Episode: Series 33, Episode 36",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
+        ]
+    },
+    {
+        "id": "tv_68543",
+        "question": "In Casualty, what does Dylan identify on Bibi's heart monitor in the episode of 3 August 2019?",
+        "answers": [
+            "Heart block",
+            "Ventricular tachycardia",
+            "Sinus tachycardia",
+            "Atrial fibrillation"
+        ],
+        "correctAnswer": "Heart block",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2019",
+            "Casualty (2019)",
+            "Patient cases",
+            "Episode: Series 33, Episode 45",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_33"
+        ]
+    },
+    {
+        "id": "tv_68544",
+        "question": "Which drama beat Casualty and Coronation Street in the Soap and Continuing Drama category at the 2019 RTS Programme Awards?",
+        "answers": [
+            "EastEnders",
+            "Hollyoaks",
+            "Brookside",
+            "Emmerdale"
+        ],
+        "correctAnswer": "Hollyoaks",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2019",
+            "Casualty (2019)",
+            "Awards",
+            "Source: https://rts.org.uk/article/winners-rts-programme-awards-2019-announced"
+        ]
     }
 ];

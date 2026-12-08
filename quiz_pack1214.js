@@ -1632,5 +1632,187 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2024"
         ]
+    },
+    {
+        "id": "tv_68578",
+        "question": "In Casualty, what is the woman Teddy looks after trapped under in ‘Aftershock’?",
+        "answers": [
+            "A lorry",
+            "A horse",
+            "A car",
+            "A fallen tree"
+        ],
+        "correctAnswer": "A car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Guest cases",
+            "Episode: Aftershock",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_38"
+        ]
+    },
+    {
+        "id": "tv_68579",
+        "question": "In Casualty, which two colleagues is Teddy torn between in ‘Take the Strain’?",
+        "answers": [
+            "Jodie and Rida",
+            "Paige and Jodie",
+            "Rida and Faith",
+            "Paige and Faith"
+        ],
+        "correctAnswer": "Paige and Jodie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Relationships",
+            "Episode: Take the Strain",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_38"
+        ]
+    },
+    {
+        "id": "tv_68580",
+        "question": "In Casualty, what is Siobhan's job when she is introduced in ‘Haunted’?",
+        "answers": [
+            "Consultant surgeon",
+            "Clinical nurse manager",
+            "Healthcare assistant",
+            "Operations duty manager"
+        ],
+        "correctAnswer": "Clinical nurse manager",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Career",
+            "Episode: Haunted",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_38"
+        ]
+    },
+    {
+        "id": "tv_68581",
+        "question": "In Casualty, where does new doctor Nicole find an abandoned baby in ‘Core Wounds’?",
+        "answers": [
+            "In an ambulance",
+            "At a bus stop",
+            "Outside the hospital",
+            "At her own front door"
+        ],
+        "correctAnswer": "Outside the hospital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Guest cases",
+            "Episode: Core Wounds",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_38"
+        ]
+    },
+    {
+        "id": "tv_68582",
+        "question": "In Casualty, what does Rash admit to having done in ‘The Last Post’ as Patrick prepares to leave?",
+        "answers": [
+            "Blown the whistle",
+            "Transferred a patient to St James's",
+            "Reported the ambulance service",
+            "Changed the ED rota"
+        ],
+        "correctAnswer": "Blown the whistle",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Career",
+            "Episode: The Last Post",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_38"
+        ]
+    },
+    {
+        "id": "tv_68583",
+        "question": "In Casualty, which metabolic condition does Jodie help identify in the girl brought in after an asthma attack in ‘Off Duty’?",
+        "answers": [
+            "Gaucher disease",
+            "Galactosaemia",
+            "Phenylketonuria",
+            "Wilson's disease"
+        ],
+        "correctAnswer": "Phenylketonuria",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Patient cases",
+            "Episode: Off Duty",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68584",
+        "question": "Which two Casualty actors were among the 2024 Inside Soap Awards Best Drama Star nominees?",
+        "answers": [
+            "Melanie Hill and Charles Venn",
+            "Kirsty Mitchell and William Beck",
+            "Elinor Lawless and Neet Mohan",
+            "Barney Walsh and Michael Stevenson"
+        ],
+        "correctAnswer": "Elinor Lawless and Neet Mohan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Awards",
+            "Source: https://www.digitalspy.com/soaps/emmerdale/a61602668/inside-soap-awards-nominations-2024/"
+        ]
+    },
+    {
+        "id": "tv_68585",
+        "question": "Which school drama was nominated alongside Casualty and EastEnders at the 2024 RTS Programme Awards?",
+        "answers": [
+            "Teachers",
+            "Ackley Bridge",
+            "Grange Hill",
+            "Waterloo Road"
+        ],
+        "correctAnswer": "Waterloo Road",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2024",
+            "Casualty (2024)",
+            "Awards",
+            "Source: https://rts.org.uk/award/rts-programme-awards-2024"
+        ]
     }
 ];

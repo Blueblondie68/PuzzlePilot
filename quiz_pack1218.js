@@ -2881,5 +2881,425 @@ module.exports = [
             "Awards",
             "Source: https://mediamole.co.uk/eastenders/inside-soap-awards-2026-the-winners-in-full/37674/"
         ]
+    },
+    {
+        "id": "tv_68599",
+        "question": "In Casualty, which emergency procedure does Stevie talk Kim through when Kim is trapped with Oscar in ‘Learning Curve’, Episode 2?",
+        "answers": [
+            "A pericardiocentesis",
+            "A finger thoracostomy",
+            "A lumbar puncture",
+            "A needle cricothyrotomy"
+        ],
+        "correctAnswer": "A finger thoracostomy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Rescues",
+            "Episode: Learning Curve, Episode 2",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68600",
+        "question": "In Casualty, how is the teenager found in the car boot related to the man with the branch injury in ‘Learning Curve’, Episode 6?",
+        "answers": [
+            "She is his sister",
+            "She is his niece",
+            "She is his cousin",
+            "She is his daughter"
+        ],
+        "correctAnswer": "She is his sister",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Family",
+            "Episode: Learning Curve, Episode 6",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68601",
+        "question": "In Casualty, whose welfare prompts the pizza delivery worker to call for help in ‘Learning Curve’, Episode 7?",
+        "answers": [
+            "A reclusive customer",
+            "A fellow delivery worker",
+            "A traffic warden",
+            "A child locked in a car"
+        ],
+        "correctAnswer": "A reclusive customer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Patient cases",
+            "Episode: Learning Curve, Episode 7",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68602",
+        "question": "In Casualty, which relative does the mother contact after her baby's pram is hit in ‘Learning Curve’, Episode 8?",
+        "answers": [
+            "Her uncle",
+            "Her estranged mother",
+            "Her grandmother",
+            "Her brother"
+        ],
+        "correctAnswer": "Her estranged mother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Family",
+            "Episode: Learning Curve, Episode 8",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68603",
+        "question": "In Casualty, what is Nia's actual connection to Kim in ‘Learning Curve’, Episode 9?",
+        "answers": [
+            "She is Kim's therapist",
+            "She is Kim's former landlord",
+            "She is Kim's godmother",
+            "She is Kim's former lecturer"
+        ],
+        "correctAnswer": "She is Kim's therapist",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest characters",
+            "Episode: Learning Curve, Episode 9",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68604",
+        "question": "In Casualty, what has the teenager really used after blaming her reaction on face cream in ‘Learning Curve’, Episode 10?",
+        "answers": [
+            "Her mother's medication",
+            "Fillers from a friend",
+            "Hair dye",
+            "An expired face mask"
+        ],
+        "correctAnswer": "Fillers from a friend",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cases",
+            "Episode: Learning Curve, Episode 10",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68605",
+        "question": "In Casualty, what evidence has cleared Clive, who is awaiting an appeal in ‘Learning Curve’, Episode 11?",
+        "answers": [
+            "A signed confession",
+            "CCTV footage",
+            "DNA evidence",
+            "Phone records"
+        ],
+        "correctAnswer": "DNA evidence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cases",
+            "Episode: Learning Curve, Episode 11",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68606",
+        "question": "In Casualty, who receives the last oxygen cylinder from Cam in the ‘Lethal Legacy’ opener?",
+        "answers": [
+            "Laura",
+            "Eileen",
+            "Alan",
+            "Beryl"
+        ],
+        "correctAnswer": "Alan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Patient cases",
+            "Episode: Lethal Legacy, Episode 1",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68607",
+        "question": "In Casualty, what does Nicole give Rachel to help her and Cory in ‘Lethal Legacy’, Episode 4?",
+        "answers": [
+            "A bus ticket",
+            "A house key",
+            "The number of a refuge",
+            "A spare phone"
+        ],
+        "correctAnswer": "The number of a refuge",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cases",
+            "Episode: Lethal Legacy, Episode 4",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68608",
+        "question": "In Casualty, which injury leaves the soldier Kevin in intensive care in ‘Lethal Legacy’, Episode 5?",
+        "answers": [
+            "Spinal injuries",
+            "Severe burns",
+            "A serious head injury",
+            "A fractured pelvis"
+        ],
+        "correctAnswer": "A serious head injury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Patient outcomes",
+            "Episode: Lethal Legacy, Episode 5",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68609",
+        "question": "In Casualty, what does Rex use to contaminate the hospital's water in ‘Lethal Legacy’, Episode 8?",
+        "answers": [
+            "Detergent",
+            "Charcoal",
+            "Paint",
+            "Diesel"
+        ],
+        "correctAnswer": "Charcoal",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cases",
+            "Episode: Lethal Legacy, Episode 8",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68610",
+        "question": "In Casualty, what restriction does Flynn place on Stevie in ‘Lethal Legacy’, Episode 9?",
+        "answers": [
+            "She cannot see children",
+            "She cannot leave the hospital",
+            "She cannot work nights",
+            "She cannot work in Resus"
+        ],
+        "correctAnswer": "She cannot work in Resus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Career",
+            "Episode: Lethal Legacy, Episode 9",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68611",
+        "question": "In Casualty, what had Ella taken at the wheel before the crash in ‘Lethal Legacy’, Episode 11?",
+        "answers": [
+            "Diazepam",
+            "Cannabis",
+            "Ketamine",
+            "Nitrous oxide"
+        ],
+        "correctAnswer": "Nitrous oxide",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cases",
+            "Episode: Lethal Legacy, Episode 11",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68612",
+        "question": "In Casualty, which condition explains why the skater collapses and fits in Part 1 of the 40th anniversary special?",
+        "answers": [
+            "Diabetes",
+            "A heart murmur",
+            "Epilepsy",
+            "Asthma"
+        ],
+        "correctAnswer": "Diabetes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cases",
+            "Episode: 40th Anniversary, Part 1",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40",
+            "Source: https://bbcinsight.pages.dev/programmes/m0031b9s"
+        ]
+    },
+    {
+        "id": "tv_68613",
+        "question": "In Casualty, what does Cheryl learn about her missing son in Part 2 of the 40th anniversary special after she is taken to see a body?",
+        "answers": [
+            "He has gone to look for Ahmed",
+            "He is found alive",
+            "He has been moved to St James's",
+            "He has already gone home"
+        ],
+        "correctAnswer": "He is found alive",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Patient outcomes",
+            "Episode: 40th Anniversary, Part 2",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40",
+            "Source: https://bbcinsight.pages.dev/programmes/m0031b9w"
+        ]
+    },
+    {
+        "id": "tv_68614",
+        "question": "In Casualty, who pulls Stevie out of the water in Part 2 of the 40th anniversary special?",
+        "answers": [
+            "Iain",
+            "Flynn",
+            "Indie",
+            "Leo"
+        ],
+        "correctAnswer": "Flynn",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Rescues",
+            "Episode: 40th Anniversary, Part 2",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40",
+            "Source: https://bbcinsight.pages.dev/programmes/m0031b9w",
+            "Source: https://www.youtube.com/watch?v=cPejNPBtmd0"
+        ]
+    },
+    {
+        "id": "tv_68615",
+        "question": "In Casualty, who plays Cheryl Pritchard in the 40th anniversary double bill?",
+        "answers": [
+            "Kellie Shirley",
+            "Clare Perkins",
+            "Joy Richardson",
+            "Pippa Haywood"
+        ],
+        "correctAnswer": "Clare Perkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Guest cast",
+            "Episode: 40th Anniversary, Part 2",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40",
+            "Source: https://bbcinsight.pages.dev/programmes/m0031b9w"
+        ]
+    },
+    {
+        "id": "tv_68616",
+        "question": "In Casualty, who is credited as producer on both parts of the 40th anniversary special?",
+        "answers": [
+            "Nest Gwenllian Roberts",
+            "Liza Mellody",
+            "Roxanne Harvey",
+            "Jon Sen"
+        ],
+        "correctAnswer": "Nest Gwenllian Roberts",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2026",
+            "Casualty (2026)",
+            "Production",
+            "Episode: 40th Anniversary, Part 2",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40",
+            "Source: https://bbcinsight.pages.dev/programmes/m0031b9w"
+        ]
     }
 ];

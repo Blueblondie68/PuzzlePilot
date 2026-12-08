@@ -2482,5 +2482,211 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/cymru/?award-year=2016"
         ]
+    },
+    {
+        "id": "tv_68510",
+        "question": "In Casualty, where does the woman Cal meets at a nightclub end up trapped in ‘A Life Less Ordinary’?",
+        "answers": [
+            "In the boot of her husband's car",
+            "In a police van",
+            "In a lift at her flat",
+            "In the nightclub's cellar"
+        ],
+        "correctAnswer": "In the boot of her husband's car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Guest cases",
+            "Episode: A Life Less Ordinary",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68511",
+        "question": "In Casualty, who goes back into the burning house to rescue Nikki in ‘Lie to Me’?",
+        "answers": [
+            "Iain",
+            "Cal",
+            "Dixie",
+            "Ethan"
+        ],
+        "correctAnswer": "Dixie",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Rescues",
+            "Episode: Lie to Me",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68512",
+        "question": "In Casualty, what serious illness does Cal's pregnant patient have to tell her husband about in ‘Lie to Me’?",
+        "answers": [
+            "Multiple sclerosis",
+            "Cancer",
+            "Kidney failure",
+            "Tuberculosis"
+        ],
+        "correctAnswer": "Cancer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Patient cases",
+            "Episode: Lie to Me",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68513",
+        "question": "In Casualty, what is the result of Lofty's application for the Band 6 post in ‘Black Alert’ despite the interrupted interview?",
+        "answers": [
+            "He withdraws his application",
+            "He gets the job",
+            "He is offered a post at St James's",
+            "The post is frozen"
+        ],
+        "correctAnswer": "He gets the job",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Career",
+            "Episode: Black Alert",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68514",
+        "question": "In Casualty, what does Murray fake to make Claire think she has won £100,000 in ‘Shame’?",
+        "answers": [
+            "A scratchcard",
+            "A lottery email",
+            "A bank statement",
+            "A cheque"
+        ],
+        "correctAnswer": "A scratchcard",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Guest cases",
+            "Episode: Shame",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68515",
+        "question": "In Casualty, what is the name of the agency nurse who comes in to help during the first part of ‘Fatal Error’?",
+        "answers": [
+            "Maggie Coldwell",
+            "Rebecca Hutton",
+            "Diana Stuart",
+            "Jess Cranham"
+        ],
+        "correctAnswer": "Diana Stuart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Guest characters",
+            "Episode: Fatal Error – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68516",
+        "question": "In Casualty, what part of a toy aeroplane injures the patient Zoe treats in the first part of ‘Fatal Error’?",
+        "answers": [
+            "A wing",
+            "A wheel",
+            "A tail fin",
+            "A propeller"
+        ],
+        "correctAnswer": "A wing",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Patient cases",
+            "Episode: Fatal Error – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68517",
+        "question": "In Casualty, where does Shelle hold Elle and Zoe hostage in ‘Hello, I Must Be Going’?",
+        "answers": [
+            "In a shop storeroom",
+            "In a pub basement",
+            "In a station toilet",
+            "In a hospital lift"
+        ],
+        "correctAnswer": "In a pub basement",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Guest cases",
+            "Episode: Hello, I Must Be Going",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_30"
+        ]
+    },
+    {
+        "id": "tv_68518",
+        "question": "What milestone was recognised by Casualty's Special Award at the 2016 TRIC Awards?",
+        "answers": [
+            "Its 30th year on air",
+            "Its 35th year on air",
+            "Its 40th year on air",
+            "Its 25th year on air"
+        ],
+        "correctAnswer": "Its 30th year on air",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2016",
+            "Casualty (2016)",
+            "Awards",
+            "Source: https://www.digitalspy.com/soaps/eastenders/a786128/eastenders-adam-woodyatt-and-casualty-win-prizes-at-the-tric-awards-2016/"
+        ]
     }
 ];

@@ -2204,5 +2204,258 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2017"
         ]
+    },
+    {
+        "id": "tv_68519",
+        "question": "In Casualty, why does Dylan miss his HR meeting about Seb in ‘What Lurks in the Heart’?",
+        "answers": [
+            "A patient needs an emergency operation",
+            "He is taking Cal to London",
+            "Elle cancels the meeting",
+            "He is attending a tribunal"
+        ],
+        "correctAnswer": "A patient needs an emergency operation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Career",
+            "Episode: What Lurks in the Heart",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_31"
+        ]
+    },
+    {
+        "id": "tv_68520",
+        "question": "In Casualty, what injury does Elle initially miss in a casualty from the nightclub in ‘Back to School’?",
+        "answers": [
+            "A head injury",
+            "A fractured pelvis",
+            "A punctured lung",
+            "A fractured wrist"
+        ],
+        "correctAnswer": "A head injury",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Patient outcomes",
+            "Episode: Back to School",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_31"
+        ]
+    },
+    {
+        "id": "tv_68521",
+        "question": "In Casualty, what does the patient Elle discharges choke on when he is readmitted in ‘Little Sister’?",
+        "answers": [
+            "A boiled sweet",
+            "A piece of chicken",
+            "A loose tooth",
+            "His dentures"
+        ],
+        "correctAnswer": "His dentures",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Patient cases",
+            "Episode: Little Sister",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_31"
+        ]
+    },
+    {
+        "id": "tv_68522",
+        "question": "In Casualty, where do Louise and Noel save a young boy in ‘Crazy Little Thing Called Love’?",
+        "answers": [
+            "In the hospital car park",
+            "In the canteen",
+            "In the ambulance bay",
+            "In the hospital toilets"
+        ],
+        "correctAnswer": "In the hospital toilets",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Staff storylines",
+            "Episode: Crazy Little Thing Called Love",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_31"
+        ]
+    },
+    {
+        "id": "tv_68523",
+        "question": "In Casualty, how does Arnie get burnt in ‘The Good Samaritan’?",
+        "answers": [
+            "A bonfire flares while he is helping a neighbour",
+            "A crashed car catches fire while he is moving it",
+            "An electrical fire breaks out in his garage",
+            "An oven catches fire while he is cooking"
+        ],
+        "correctAnswer": "A crashed car catches fire while he is moving it",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Guest cases",
+            "Episode: The Good Samaritan",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_31"
+        ]
+    },
+    {
+        "id": "tv_68524",
+        "question": "In Casualty, what happens to Roy Ellisson after Mickey comes out to him in the first part of ‘Reap the Whirlwind’?",
+        "answers": [
+            "He suffers a seizure",
+            "He goes into cardiac arrest",
+            "He loses his sight",
+            "He has a stroke"
+        ],
+        "correctAnswer": "He goes into cardiac arrest",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Patient outcomes",
+            "Episode: Reap the Whirlwind – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_31"
+        ]
+    },
+    {
+        "id": "tv_68525",
+        "question": "In Casualty, which police officer do Connie and Hugo help save after he goes into cardiac arrest in ‘End of the Road’?",
+        "answers": [
+            "PC Walker",
+            "PC Harris",
+            "PC Jones",
+            "PC Paterson"
+        ],
+        "correctAnswer": "PC Paterson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Rescues",
+            "Episode: End of the Road",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_31"
+        ]
+    },
+    {
+        "id": "tv_68526",
+        "question": "In Casualty, what are Diamond and Chloe doing in the ED in ‘One’, the single-take episode?",
+        "answers": [
+            "Training as paramedics",
+            "Visiting a relative",
+            "Observing the department",
+            "Interviewing nurses"
+        ],
+        "correctAnswer": "Observing the department",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Career",
+            "Episode: One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_31"
+        ]
+    },
+    {
+        "id": "tv_68527",
+        "question": "In Casualty, what gives way underneath Dylan when he goes to investigate a shout for help on 2 September 2017?",
+        "answers": [
+            "A ladder",
+            "The floor of a boat",
+            "A warehouse roof",
+            "A gangplank"
+        ],
+        "correctAnswer": "The floor of a boat",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Accidents",
+            "Episode: Series 32, Episode 3",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68528",
+        "question": "In Casualty, who discovers Sanosi is staying on Dylan's boathouse on 21 October 2017?",
+        "answers": [
+            "Elle",
+            "Duffy",
+            "Robyn",
+            "Louise"
+        ],
+        "correctAnswer": "Louise",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Guest cases",
+            "Episode: Series 32, Episode 9",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
+    },
+    {
+        "id": "tv_68529",
+        "question": "In Casualty, what is Connie treating Kim for before Kim tries to take her necklace on 23 December 2017?",
+        "answers": [
+            "Kidney stones",
+            "Gallstones",
+            "Pancreatitis",
+            "A stomach ulcer"
+        ],
+        "correctAnswer": "A stomach ulcer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2017",
+            "Casualty (2017)",
+            "Patient cases",
+            "Episode: Series 32, Episode 17",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_32"
+        ]
     }
 ];

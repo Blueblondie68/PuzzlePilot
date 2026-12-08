@@ -1620,5 +1620,302 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2025"
         ]
+    },
+    {
+        "id": "tv_68586",
+        "question": "In Casualty, who is Rash's uncle and Tariq's father, introduced in ‘On Trial’?",
+        "answers": [
+            "Sean",
+            "Ashok",
+            "Kareem",
+            "Nadeem"
+        ],
+        "correctAnswer": "Kareem",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Family",
+            "Episode: On Trial",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68587",
+        "question": "In Casualty, whom does Luka choose to live with at the social work meeting in ‘Bite the Bullet’?",
+        "answers": [
+            "His father",
+            "His aunt",
+            "His grandmother",
+            "His brother"
+        ],
+        "correctAnswer": "His grandmother",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Family",
+            "Episode: Bite the Bullet",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68588",
+        "question": "In Casualty, which complication of measles do Rash and Tariq diagnose in ‘Defamation’?",
+        "answers": [
+            "Myocarditis",
+            "Encephalitis",
+            "Pneumonia",
+            "Hepatitis"
+        ],
+        "correctAnswer": "Encephalitis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Patient cases",
+            "Episode: Defamation",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68589",
+        "question": "In Casualty, in which country might Nicole's patient have contracted an infection in ‘Precipice’?",
+        "answers": [
+            "Kenya",
+            "Chad",
+            "Sudan",
+            "Nigeria"
+        ],
+        "correctAnswer": "Chad",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Guest cases",
+            "Episode: Precipice",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68590",
+        "question": "In Casualty, where is Indie accidentally shut in with a patient in ‘Freefall’?",
+        "answers": [
+            "A hotel lift",
+            "A pub cellar",
+            "A restaurant cold room",
+            "An ambulance"
+        ],
+        "correctAnswer": "A restaurant cold room",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Rescues",
+            "Episode: Freefall",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68591",
+        "question": "In Casualty, what is Jodie training to be in the 2020 flashback in the episode ‘Jodie’?",
+        "answers": [
+            "A pharmacist",
+            "A paramedic",
+            "A physiotherapist",
+            "A midwife"
+        ],
+        "correctAnswer": "A midwife",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Career",
+            "Episode: Jodie",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68592",
+        "question": "In Casualty, which medicine is Gloria taking when she suffers bleeding after trying to remove her own tooth in ‘Civil War’?",
+        "answers": [
+            "Warfarin",
+            "Omeprazole",
+            "Ramipril",
+            "Metformin"
+        ],
+        "correctAnswer": "Warfarin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Patient cases",
+            "Episode: Civil War",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68593",
+        "question": "In Casualty, where does Indie find the newborn whose mother comes in with septic shock in ‘Dutch Courage’?",
+        "answers": [
+            "At an ambulance station",
+            "In her mother's car",
+            "In a waiting room",
+            "In a supermarket toilet"
+        ],
+        "correctAnswer": "In her mother's car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Rescues",
+            "Episode: Dutch Courage",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68594",
+        "question": "In Casualty, what team has Iain applied to join at the start of ‘Supply and Demand’?",
+        "answers": [
+            "HART",
+            "The ED nursing team",
+            "The CQC inspection team",
+            "HEMS"
+        ],
+        "correctAnswer": "HART",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Career",
+            "Episode: Supply and Demand, Episode 1",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_39"
+        ]
+    },
+    {
+        "id": "tv_68595",
+        "question": "In Casualty, where is Badger admitted after Indie finds him unconscious in the sixth part of ‘Supply and Demand’?",
+        "answers": [
+            "A rehabilitation ward",
+            "A burns unit",
+            "A stroke unit",
+            "Intensive care"
+        ],
+        "correctAnswer": "Intensive care",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Patient outcomes",
+            "Episode: Supply and Demand, Episode 6",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68596",
+        "question": "In Casualty, what does Iain discover is making the sound he mistakes for a crying baby in the last episode of ‘Supply and Demand’?",
+        "answers": [
+            "A television",
+            "A radio",
+            "A toy",
+            "A recording on a phone"
+        ],
+        "correctAnswer": "A toy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Guest cases",
+            "Episode: Supply and Demand, Episode 12",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_40"
+        ]
+    },
+    {
+        "id": "tv_68597",
+        "question": "Which Casualty paramedic did 2025 Inside Soap Best Drama Star winner Michael Stevenson play?",
+        "answers": [
+            "Iain Dean",
+            "Jeff Collier",
+            "Teddy Gowan",
+            "Jacob Masters"
+        ],
+        "correctAnswer": "Iain Dean",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Awards",
+            "Source: https://www.the-independent.com/arts-entertainment/tv/news/coronation-street-soap-awards-winner-b2836081.html"
+        ]
+    },
+    {
+        "id": "tv_68598",
+        "question": "In which category did Casualty win at the 2025 Royal Television Society Programme Awards?",
+        "answers": [
+            "Limited Series",
+            "Single Drama",
+            "Scripted Comedy",
+            "Soap and Continuing Drama"
+        ],
+        "correctAnswer": "Soap and Continuing Drama",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2025",
+            "Casualty (2025)",
+            "Awards",
+            "Source: https://rts.org.uk/award/rts-programme-awards-2025"
+        ]
     }
 ];
