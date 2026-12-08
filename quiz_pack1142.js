@@ -917,14 +917,14 @@ module.exports = [
     },
     {
         "id": "tv_63975",
-        "question": "What connection does David discover between the new locum and Robert, the patient who dies in Casualty's ‘Caring’?",
+        "question": "What connection does David discover between the new locum and the patient who dies in Casualty's ‘Caring’?",
         "answers": [
-            "The locum was Robert's GP",
-            "The locum was Robert's employer",
-            "The locum was Robert's brother",
-            "The locum was Robert's former surgeon"
+            "The locum was the patient's GP",
+            "The locum was the patient's employer",
+            "The locum was the patient's brother",
+            "The locum was the patient's former surgeon"
         ],
-        "correctAnswer": "The locum was Robert's GP",
+        "correctAnswer": "The locum was the patient's GP",
         "difficulty": "Medium",
         "dailyEligible": true,
         "topic": "Casualty",
@@ -935,7 +935,7 @@ module.exports = [
             "Casualty (1988)",
             "Storyline",
             "Episode: Caring",
-            "Source: https://thetvdb.com/series/casualty/allseasons/official"
+            "Source: https://www.holby.tv/s3-e10/"
         ]
     },
     {
@@ -959,6 +959,778 @@ module.exports = [
             "Relationship",
             "Episode: Caring",
             "Source: https://thetvdb.com/series/casualty/allseasons/official"
+        ]
+    },
+    {
+        "id": "tv_67301",
+        "question": "What falls on Viv Baxter, leaving her paralysed, in ‘Welcome to Casualty’?",
+        "answers": [
+            "A lift door",
+            "A steel shelving unit",
+            "A car",
+            "A hoist motor"
+        ],
+        "correctAnswer": "A car",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest cases",
+            "Episode: Welcome to Casualty",
+            "Source: https://www.holby.tv/s3-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67302",
+        "question": "What job did security officer George Dunwoody have before the attack in ‘Welcome to Casualty’?",
+        "answers": [
+            "Ambulance driver",
+            "Police officer",
+            "Firefighter",
+            "Prison officer"
+        ],
+        "correctAnswer": "Police officer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest characters",
+            "Episode: Welcome to Casualty",
+            "Source: https://www.holby.tv/s3-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67303",
+        "question": "Who directed ‘Welcome to Casualty’, the opening episode of the third series?",
+        "answers": [
+            "Keith Washington",
+            "Graham Theakston",
+            "Alan Wareing",
+            "Michael Owen Morris"
+        ],
+        "correctAnswer": "Michael Owen Morris",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Production",
+            "Episode: Welcome to Casualty",
+            "Source: https://www.holby.tv/s3-e1/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67304",
+        "question": "What is the name of the prisoner brought to the department with chest pains in ‘Desperate Odds’?",
+        "answers": [
+            "George Dunwoody",
+            "John Albert Newgent",
+            "Kevin Forbes",
+            "Archie Higgs"
+        ],
+        "correctAnswer": "Archie Higgs",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest characters",
+            "Episode: Desperate Odds",
+            "Source: https://www.holby.tv/s3-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67305",
+        "question": "What injury does the young boy Neil suffer in ‘Desperate Odds’?",
+        "answers": [
+            "A dislocated shoulder",
+            "A deep cut to the scalp",
+            "A broken ankle",
+            "A fractured arm"
+        ],
+        "correctAnswer": "A fractured arm",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest cases",
+            "Episode: Desperate Odds",
+            "Source: https://www.holby.tv/s3-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67306",
+        "question": "Who wrote ‘Desperate Odds’, the episode in which Cyril returns to work and a wedding party falls ill?",
+        "answers": [
+            "Ginnie Hole",
+            "David Ashton",
+            "Keith Dewhurst",
+            "Jeremy Brock"
+        ],
+        "correctAnswer": "Ginnie Hole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Production",
+            "Episode: Desperate Odds",
+            "Source: https://www.holby.tv/s3-e2/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67307",
+        "question": "Who was Ewart once engaged to, according to the reminiscences in ‘Drake’s Drum’?",
+        "answers": [
+            "Mollie Gibbons",
+            "Valerie Sinclair",
+            "Sadie Tomkins",
+            "Elizabeth Straker"
+        ],
+        "correctAnswer": "Mollie Gibbons",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Personal histories",
+            "Episode: Drake’s Drum",
+            "Source: https://www.holby.tv/s3-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67308",
+        "question": "Who wrote ‘Drake’s Drum’, broadcast in September 1988?",
+        "answers": [
+            "Keith Dewhurst",
+            "David Ashton",
+            "Sam Snape",
+            "Wally K. Daly"
+        ],
+        "correctAnswer": "Keith Dewhurst",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Production",
+            "Episode: Drake’s Drum",
+            "Source: https://www.holby.tv/s3-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67309",
+        "question": "Who directed ‘Drake’s Drum’, in which Ewart takes a boat trip?",
+        "answers": [
+            "Michael Owen Morris",
+            "Graham Theakston",
+            "Keith Washington",
+            "Christopher Menaul"
+        ],
+        "correctAnswer": "Keith Washington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Production",
+            "Episode: Drake’s Drum",
+            "Source: https://www.holby.tv/s3-e3/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67310",
+        "question": "What are managers planning to use the observation ward space for in ‘Absolution’?",
+        "answers": [
+            "A pharmacy",
+            "Physiotherapy",
+            "Hospital records",
+            "Day surgery"
+        ],
+        "correctAnswer": "Day surgery",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Hospital administration",
+            "Episode: Absolution",
+            "Source: https://www.holby.tv/s3-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67311",
+        "question": "Who takes over suturing when Duffy is unsettled by a patient's resemblance to Peter in ‘Absolution’?",
+        "answers": [
+            "Kiran Joghill",
+            "Cyril James",
+            "Megan Roach",
+            "David Rowe"
+        ],
+        "correctAnswer": "Cyril James",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Staff storylines",
+            "Episode: Absolution",
+            "Source: https://www.holby.tv/s3-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67312",
+        "question": "Who wrote ‘Absolution’, the episode in which Duffy struggles to care for a patient who reminds her of Peter?",
+        "answers": [
+            "Ginnie Hole",
+            "Wally K. Daly",
+            "David Ashton",
+            "Jeremy Brock"
+        ],
+        "correctAnswer": "Wally K. Daly",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Production",
+            "Episode: Absolution",
+            "Source: https://www.holby.tv/s3-e4/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67313",
+        "question": "Who comes in looking for clean needles in ‘Burn Out’?",
+        "answers": [
+            "Alec Carter",
+            "Tony Price",
+            "John Albert Newgent",
+            "Jeffrey Holt"
+        ],
+        "correctAnswer": "Tony Price",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest characters",
+            "Episode: Burn Out",
+            "Source: https://www.holby.tv/s3-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67314",
+        "question": "Who does Ewart go directly to in order to save the observation ward in ‘Burn Out’?",
+        "answers": [
+            "Elizabeth Straker",
+            "Major Franklin",
+            "Sadie Tomkins",
+            "Valerie Sinclair"
+        ],
+        "correctAnswer": "Major Franklin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Hospital administration",
+            "Episode: Burn Out",
+            "Source: https://www.holby.tv/s3-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67315",
+        "question": "Who wrote ‘Burn Out’, the episode in which Ewart Plimmer dies?",
+        "answers": [
+            "Sam Snape",
+            "Ginnie Hole",
+            "Jeremy Brock",
+            "Keith Dewhurst"
+        ],
+        "correctAnswer": "Jeremy Brock",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Production",
+            "Episode: Burn Out",
+            "Source: https://www.holby.tv/s3-e5/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67316",
+        "question": "What do Charlie and Cyril use as a puck when playing hockey in the corridor in ‘A Quiet Night’?",
+        "answers": [
+            "A clock",
+            "A bottle top",
+            "A roll of tape",
+            "An ashtray"
+        ],
+        "correctAnswer": "An ashtray",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Staff storylines",
+            "Episode: A Quiet Night",
+            "Source: https://www.holby.tv/s3-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67317",
+        "question": "What injury does sewage worker Mr Smithson suffer in ‘A Quiet Night’?",
+        "answers": [
+            "A dislocated shoulder",
+            "A broken ankle",
+            "A broken nose",
+            "A fractured rib"
+        ],
+        "correctAnswer": "A dislocated shoulder",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest cases",
+            "Episode: A Quiet Night",
+            "Source: https://www.holby.tv/s3-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67318",
+        "question": "What piece of equipment cuts Alec Carter's hand before he sets off for A&E in ‘A Quiet Night’?",
+        "answers": [
+            "A tractor",
+            "A cement mixer",
+            "A chainsaw",
+            "A forklift"
+        ],
+        "correctAnswer": "A tractor",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest cases",
+            "Episode: A Quiet Night",
+            "Source: https://www.holby.tv/s3-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67319",
+        "question": "Who wrote ‘A Quiet Night’, the episode featuring a collision involving schoolchildren?",
+        "answers": [
+            "Sam Snape",
+            "David Ashton",
+            "Keith Dewhurst",
+            "Wally K. Daly"
+        ],
+        "correctAnswer": "David Ashton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Production",
+            "Episode: A Quiet Night",
+            "Source: https://www.holby.tv/s3-e6/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67320",
+        "question": "What urgent procedure does medical registrar Peter perform on Rachel when she cannot breathe in ‘Living Memories’?",
+        "answers": [
+            "A tracheotomy",
+            "An appendicectomy",
+            "A lumbar puncture",
+            "An emergency caesarean"
+        ],
+        "correctAnswer": "A tracheotomy",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Patient cases",
+            "Episode: Living Memories",
+            "Source: https://www.holby.tv/s3-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67321",
+        "question": "Who conducts a patient satisfaction survey in ‘Living Memories’?",
+        "answers": [
+            "Valerie Sinclair",
+            "Sadie Tomkins",
+            "Shirley Franklin",
+            "Megan Roach"
+        ],
+        "correctAnswer": "Valerie Sinclair",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Staff storylines",
+            "Episode: Living Memories",
+            "Source: https://www.holby.tv/s3-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67322",
+        "question": "Which relative of the teenage cyclist initially refuses to consent to organ donation in ‘Living Memories’?",
+        "answers": [
+            "His grandmother",
+            "His sister",
+            "His father",
+            "His uncle"
+        ],
+        "correctAnswer": "His father",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Family",
+            "Episode: Living Memories",
+            "Source: https://www.holby.tv/s3-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67323",
+        "question": "Who wrote ‘Living Memories’, the episode about organ donation after a suspected hit-and-run?",
+        "answers": [
+            "David Ashton",
+            "Sam Snape",
+            "Jeremy Brock",
+            "Ginnie Hole"
+        ],
+        "correctAnswer": "Sam Snape",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Production",
+            "Episode: Living Memories",
+            "Source: https://www.holby.tv/s3-e8/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67324",
+        "question": "What do David and Charlie diagnose when Imogen comes in with a rash and headache after the bonfire party in ‘Inferno’?",
+        "answers": [
+            "Glandular fever",
+            "Rubella",
+            "Meningitis",
+            "Measles"
+        ],
+        "correctAnswer": "Meningitis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Patient cases",
+            "Episode: Inferno",
+            "Source: https://www.holby.tv/s3-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67325",
+        "question": "What is Thea's occupation when she cuts her wrist in ‘Inferno’?",
+        "answers": [
+            "Schoolteacher",
+            "Hairdresser",
+            "Newsagent",
+            "Taxi driver"
+        ],
+        "correctAnswer": "Hairdresser",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest cases",
+            "Episode: Inferno",
+            "Source: https://www.holby.tv/s3-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67326",
+        "question": "Which child does Charlie credit Valerie with saving after the firework incident in ‘Inferno’?",
+        "answers": [
+            "Rachel",
+            "Neil",
+            "Emma",
+            "Nicky"
+        ],
+        "correctAnswer": "Nicky",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Rescues",
+            "Episode: Inferno",
+            "Source: https://www.holby.tv/s3-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67327",
+        "question": "Who wrote ‘Inferno’, the episode featuring the bonfire party?",
+        "answers": [
+            "David Ashton",
+            "Jeremy Brock",
+            "Sam Snape",
+            "Ginnie Hole"
+        ],
+        "correctAnswer": "Ginnie Hole",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Production",
+            "Episode: Inferno",
+            "Source: https://www.holby.tv/s3-e9/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67328",
+        "question": "What illness is Bill Potter living with when he takes an overdose in ‘Caring’?",
+        "answers": [
+            "Parkinson's disease",
+            "Motor neurone disease",
+            "Multiple sclerosis",
+            "Leukaemia"
+        ],
+        "correctAnswer": "Leukaemia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest cases",
+            "Episode: Caring",
+            "Source: https://www.holby.tv/s3-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67329",
+        "question": "What work did Mrs Patent and her husband Richard do before retiring in ‘Caring’?",
+        "answers": [
+            "They were police officers",
+            "They were teachers",
+            "They were doctors",
+            "They were judges"
+        ],
+        "correctAnswer": "They were doctors",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Guest characters",
+            "Episode: Caring",
+            "Source: https://www.holby.tv/s3-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67330",
+        "question": "Which specialty does David say he hopes to work in during ‘Caring’?",
+        "answers": [
+            "Neurology",
+            "Paediatrics",
+            "Cardiology",
+            "Dermatology"
+        ],
+        "correctAnswer": "Paediatrics",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Career",
+            "Episode: Caring",
+            "Source: https://www.holby.tv/s3-e10/",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_3",
+            "Source: https://thetvdb.com/index.php/series/casualty/seasons/official/3"
+        ]
+    },
+    {
+        "id": "tv_67331",
+        "question": "Which production won the 1988 BAFTA for Sound Supervisor in the category where Rod Lewis was nominated for Casualty?",
+        "answers": [
+            "Shostakovich: The Golden Age",
+            "The Royal Variety Performance",
+            "Tutti Frutti",
+            "The Dame Edna Experience"
+        ],
+        "correctAnswer": "Tutti Frutti",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 1988",
+            "Casualty (1988)",
+            "Awards",
+            "Source: https://www.bafta.org/awards/tvcraft/sound-supervisor/"
         ]
     }
 ];
