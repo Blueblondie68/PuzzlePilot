@@ -5869,6 +5869,889 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/The_Rock_Connection"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24249",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which West End theatre did the musical Time premiere in 1986?",
+    "answers": [
+      "London Palladium",
+      "Palace Theatre",
+      "Prince Edward Theatre",
+      "Dominion Theatre"
+    ],
+    "correctAnswer": "Dominion Theatre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/time/",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24250",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who devised and created the musical Time in which Cliff Richard starred?",
+    "answers": [
+      "Dave Clark",
+      "Andrew Lloyd Webber",
+      "Tim Rice",
+      "Mike Batt"
+    ],
+    "correctAnswer": "Dave Clark",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24251",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which actor portrayed Akash using a projected image in Time?",
+    "answers": [
+      "Alec Guinness",
+      "Laurence Olivier",
+      "John Gielgud",
+      "Ralph Richardson"
+    ],
+    "correctAnswer": "Laurence Olivier",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24252",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which American singer succeeded Cliff Richard in the lead role of Time?",
+    "answers": [
+      "David Essex",
+      "Barry Manilow",
+      "David Cassidy",
+      "Donny Osmond"
+    ],
+    "correctAnswer": "David Cassidy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24253",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who choreographed the original West End production of Time?",
+    "answers": [
+      "Gillian Lynne",
+      "Bob Fosse",
+      "Wayne Sleep",
+      "Arlene Phillips"
+    ],
+    "correctAnswer": "Arlene Phillips",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24254",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who designed the set for the musical Time?",
+    "answers": [
+      "John Napier",
+      "Maria Björnson",
+      "Anthony Ward",
+      "William Dudley"
+    ],
+    "correctAnswer": "John Napier",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24255",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who was the production musical director for the original Time musical?",
+    "answers": [
+      "Richard Hewson",
+      "Mike Moran",
+      "Mike Batt",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Mike Moran",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24256",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Queen singer filmed the music video for his song Time on the Dominion Theatre set?",
+    "answers": [
+      "Roger Taylor",
+      "John Deacon",
+      "Freddie Mercury",
+      "Brian May"
+    ],
+    "correctAnswer": "Freddie Mercury",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://theatrecrafts.com/pages/home/shows/time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24257",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who produced Cliff Richard's 1987 album Always Guaranteed?",
+    "answers": [
+      "Bruce Welch",
+      "Terry Britten",
+      "Mike Batt",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Alan Tarney",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24258",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which London recording studios was Always Guaranteed recorded?",
+    "answers": [
+      "RG Jones",
+      "Abbey Road",
+      "Trident",
+      "Olympic"
+    ],
+    "correctAnswer": "RG Jones",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24259",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which songwriter composed Under Your Spell, the only original Always Guaranteed track not written by Alan Tarney?",
+    "answers": [
+      "Trevor Spencer",
+      "Chris Eaton",
+      "Terry Britten",
+      "Bruce Welch"
+    ],
+    "correctAnswer": "Chris Eaton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24260",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who had previously recorded My Pretty One as a single in 1985?",
+    "answers": [
+      "Leo Sayer",
+      "David Essex",
+      "Jamie Rae",
+      "David Cassidy"
+    ],
+    "correctAnswer": "Jamie Rae",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24261",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which earlier David Cassidy album included Remember Me before Cliff Richard recorded it?",
+    "answers": [
+      "Dreams Are Nuthin' More Than Wishes",
+      "The Higher They Climb",
+      "Home Is Where the Heart Is",
+      "Romance"
+    ],
+    "correctAnswer": "Romance",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Covers",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24262",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What UK albums chart peak did Always Guaranteed achieve?",
+    "answers": [
+      "Number 5",
+      "Number 1",
+      "Number 7",
+      "Number 12"
+    ],
+    "correctAnswer": "Number 5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24263",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the UK singles chart peak of Some People in 1987?",
+    "answers": [
+      "Number 10",
+      "Number 3",
+      "Number 1",
+      "Number 6"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Richard_singles_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24264",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What was the UK singles chart peak of My Pretty One in 1987?",
+    "answers": [
+      "Number 1",
+      "Number 15",
+      "Number 6",
+      "Number 3"
+    ],
+    "correctAnswer": "Number 6",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://en.wikipedia.org/wiki/Cliff_Richard_singles_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24265",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which single from Always Guaranteed was released in February 1988?",
+    "answers": [
+      "My Pretty One",
+      "Some People",
+      "Remember Me",
+      "Two Hearts"
+    ],
+    "correctAnswer": "Two Hearts",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24266",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the opening track on Always Guaranteed: One _____.",
+    "answers": [
+      "Night",
+      "Day",
+      "Heart",
+      "Dream"
+    ],
+    "correctAnswer": "Night",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed",
+      "Source: https://www.allmusic.com/album/always-guaranteed-mw0000462218"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24267",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which US record label issued the 1987 album Always Guaranteed under the title Cliff Richard?",
+    "answers": [
+      "Geffen Records",
+      "Striped Horse Records",
+      "Atlantic Records",
+      "Motown Records"
+    ],
+    "correctAnswer": "Striped Horse Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Record labels",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24268",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who photographed Cliff Richard for Always Guaranteed?",
+    "answers": [
+      "David Bailey",
+      "Anton Corbijn",
+      "Paul Cox",
+      "Gered Mankowitz"
+    ],
+    "correctAnswer": "Paul Cox",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album artwork",
+      "Source: https://en.wikipedia.org/wiki/Always_Guaranteed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24269",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which compilation released in 1988 covered Cliff Richard's hits from 1979 to 1988?",
+    "answers": [
+      "40 Golden Greats",
+      "The Whole Story",
+      "The Best of Cliff",
+      "Private Collection"
+    ],
+    "correctAnswer": "Private Collection",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Compilations",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24270",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which original stage musical contained the song that became Cliff Richard's 1988 hit Mistletoe and Wine?",
+    "answers": [
+      "Scraps",
+      "Time",
+      "Heathcliff",
+      "Chess"
+    ],
+    "correctAnswer": "Scraps",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Musicals",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24271",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Hans Christian Andersen story inspired the musical for which Mistletoe and Wine was written?",
+    "answers": [
+      "The Ugly Duckling",
+      "The Little Match Girl",
+      "The Snow Queen",
+      "The Little Mermaid"
+    ],
+    "correctAnswer": "The Little Match Girl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Musicals",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24272",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which three writers composed Mistletoe and Wine?",
+    "answers": [
+      "Tim Rice, Benny Andersson and Björn Ulvaeus",
+      "Alan Tarney, Trevor Spencer and Chris Eaton",
+      "Jeremy Paul, Leslie Stewart and Keith Strachan",
+      "Dave Clark, David Soames and Jeff Daniels"
+    ],
+    "correctAnswer": "Jeremy Paul, Leslie Stewart and Keith Strachan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24273",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which season of 1988 did Cliff Richard record Mistletoe and Wine?",
+    "answers": [
+      "Winter",
+      "Spring",
+      "Autumn",
+      "Summer"
+    ],
+    "correctAnswer": "Summer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24274",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many weeks did Mistletoe and Wine spend at number one in the UK?",
+    "answers": [
+      "Four",
+      "Two",
+      "Three",
+      "Six"
+    ],
+    "correctAnswer": "Four",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-mistletoe-and-wine/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24275",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which city hosted Cliff Richard's annual fundraising pro-celebrity tennis tournament in 1988?",
+    "answers": [
+      "Portsmouth",
+      "Brighton",
+      "Eastbourne",
+      "Bournemouth"
+    ],
+    "correctAnswer": "Brighton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Charity",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24276",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which magazine's readers voted Cliff Richard Best Male Singer in 1989?",
+    "answers": [
+      "Smash Hits",
+      "Melody Maker",
+      "TV Times",
+      "Radio Times"
+    ],
+    "correctAnswer": "TV Times",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24277",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which single marked Cliff Richard's 100th UK single release in 1989?",
+    "answers": [
+      "Lean on You",
+      "Mistletoe and Wine",
+      "Stronger Than That",
+      "The Best of Me"
+    ],
+    "correctAnswer": "The Best of Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24278",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which stadium hosted Cliff Richard's two-night concert The Event in June 1989?",
+    "answers": [
+      "Wembley Stadium",
+      "Twickenham Stadium",
+      "Hampden Park",
+      "Old Trafford"
+    ],
+    "correctAnswer": "Wembley Stadium",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24279",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which production trio wrote and produced I Just Don't Have the Heart?",
+    "answers": [
+      "Nervo",
+      "Stock Aitken Waterman",
+      "Holland Dozier Holland",
+      "The Matrix"
+    ],
+    "correctAnswer": "Stock Aitken Waterman",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
+      "Source: https://www.chartsurfer.de/artist/cliff-richard/stronger-album_ffhhcf.html",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24280",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which reggae group collaborated with Cliff on Share a Dream from Stronger?",
+    "answers": [
+      "Steel Pulse",
+      "Third World",
+      "Aswad",
+      "UB40"
+    ],
+    "correctAnswer": "Aswad",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)",
+      "Source: https://www.chartsurfer.de/artist/cliff-richard/stronger-album_ffhhcf.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24281",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which American singer-songwriter co-wrote The Best of Me with David Foster and Jeremy Lubbock?",
+    "answers": [
+      "Michael Bolton",
+      "Bryan Adams",
+      "Lionel Richie",
+      "Richard Marx"
+    ],
+    "correctAnswer": "Richard Marx",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24282",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track from Stronger was written by Dave Cooke and Chris Turner?",
+    "answers": [
+      "Clear Blue Skies",
+      "Joanna",
+      "Keep Me Warm",
+      "Better Day"
+    ],
+    "correctAnswer": "Clear Blue Skies",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24283",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote Joanna for Cliff Richard's album Stronger?",
+    "answers": [
+      "Terry Britten",
+      "Chris Eaton",
+      "Alan Tarney",
+      "Richard Marx"
+    ],
+    "correctAnswer": "Chris Eaton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24284",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a track on Stronger: Keep Me _____.",
+    "answers": [
+      "Safe",
+      "Near",
+      "Warm",
+      "Close"
+    ],
+    "correctAnswer": "Warm",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24285",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song written by Cliff Richard appeared as a bonus track on the 2004 Stronger reissue?",
+    "answers": [
+      "Hey Mister",
+      "Marmaduke",
+      "Wide Open Space",
+      "Lindsay Jane"
+    ],
+    "correctAnswer": "Lindsay Jane",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Rarities",
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24286",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which position did Stronger reach on the UK albums chart?",
+    "answers": [
+      "Number 7",
+      "Number 1",
+      "Number 3",
+      "Number 12"
+    ],
+    "correctAnswer": "Number 7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
   }
 ];
 
