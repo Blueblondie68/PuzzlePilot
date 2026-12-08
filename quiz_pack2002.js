@@ -6752,6 +6752,772 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/Stronger_(Cliff_Richard_album)"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24287",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which outdoor concert in aid of Nordoff-Robbins Music Therapy featured Cliff Richard on 30 June 1990?",
+    "answers": [
+      "Live Aid",
+      "The Prince's Trust Rock Gala",
+      "Nelson Mandela 70th Birthday Tribute",
+      "Knebworth"
+    ],
+    "correctAnswer": "Knebworth",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24288",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1950s television series was celebrated in the first set of From a Distance: The Event?",
+    "answers": [
+      "Oh Boy!",
+      "Six-Five Special",
+      "Ready Steady Go!",
+      "Juke Box Jury"
+    ],
+    "correctAnswer": "Oh Boy!",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Television",
+      "Source: https://en.wikipedia.org/wiki/From_a_Distance:_The_Event"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24289",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which vocal group performed Zing Went the Strings of My Heart on From a Distance: The Event?",
+    "answers": [
+      "The Jordanaires",
+      "The Dallas Boys",
+      "The Fourmost",
+      "The Searchers"
+    ],
+    "correctAnswer": "The Dallas Boys",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/From_a_Distance:_The_Event"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24290",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which twin brothers performed When during the concerts released as From a Distance: The Event?",
+    "answers": [
+      "The Walker Brothers",
+      "The Everly Brothers",
+      "The Kalin Twins",
+      "The Proclaimers"
+    ],
+    "correctAnswer": "The Kalin Twins",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/From_a_Distance:_The_Event"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24291",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which female vocal group performed Don't Look Now But on From a Distance: The Event?",
+    "answers": [
+      "The Breakaways",
+      "The Ladybirds",
+      "The Beverley Sisters",
+      "The Vernons Girls"
+    ],
+    "correctAnswer": "The Vernons Girls",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/From_a_Distance:_The_Event"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24292",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which two former members of The Shadows joined Cliff on the live version of Move It featured on his 1990 album?",
+    "answers": [
+      "Jet Harris and Tony Meehan",
+      "John Rostill and Brian Bennett",
+      "Hank Marvin and Brian Locking",
+      "Bruce Welch and John Farrar"
+    ],
+    "correctAnswer": "Jet Harris and Tony Meehan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/From_a_Distance:_The_Event"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24293",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track other than Saviour's Day was newly recorded in the studio for From a Distance: The Event?",
+    "answers": [
+      "Share a Dream",
+      "All the Time You Need",
+      "Silhouettes",
+      "Some People"
+    ],
+    "correctAnswer": "All the Time You Need",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/From_a_Distance:_The_Event"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24294",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "What UK albums chart peak did From a Distance: The Event achieve?",
+    "answers": [
+      "Number 5",
+      "Number 10",
+      "Number 3",
+      "Number 1"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/From_a_Distance:_The_Event",
+      "Source: https://www.officialcharts.com/albums/cliff-richard-from-a-distance-the-event/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24295",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote Cliff Richard's 1990 Christmas hit Saviour's Day?",
+    "answers": [
+      "Alan Tarney",
+      "Mike Batt",
+      "Bruce Welch",
+      "Chris Eaton"
+    ],
+    "correctAnswer": "Chris Eaton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Saviour%27s_Day_(song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24296",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which limestone arch in Dorset appears in the music video for Saviour's Day?",
+    "answers": [
+      "Durdle Door",
+      "Old Harry Rocks",
+      "Stair Hole",
+      "Lulworth Cove"
+    ],
+    "correctAnswer": "Durdle Door",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Saviour%27s_Day_(song)",
+      "Source: https://dorseteye.com/who-remembers-saviours-day-filming-at-durdle-door/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24297",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-produced Saviour's Day with Cliff Richard?",
+    "answers": [
+      "Bruce Welch",
+      "Paul Moessl",
+      "Craig Pruess",
+      "Alan Tarney"
+    ],
+    "correctAnswer": "Paul Moessl",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Saviour%27s_Day_(song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24298",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which BBC drama about horse racing used Cliff Richard's More to Life as its theme?",
+    "answers": [
+      "The House of Eliott",
+      "Howards' Way",
+      "Trainer",
+      "All Creatures Great and Small"
+    ],
+    "correctAnswer": "Trainer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24299",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote More to Life with Simon May?",
+    "answers": [
+      "Tim Rice",
+      "Don Black",
+      "John Farrar",
+      "Mike Read"
+    ],
+    "correctAnswer": "Mike Read",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24300",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which London studio was Together with Cliff Richard recorded?",
+    "answers": [
+      "RG Jones",
+      "Abbey Road",
+      "Olympic",
+      "Trident"
+    ],
+    "correctAnswer": "RG Jones",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://en.wikipedia.org/wiki/Together_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24301",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Christmas standard opens Together with Cliff Richard?",
+    "answers": [
+      "Winter Wonderland",
+      "Have Yourself a Merry Little Christmas",
+      "Silent Night",
+      "White Christmas"
+    ],
+    "correctAnswer": "Have Yourself a Merry Little Christmas",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Together_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24302",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote Cliff Richard's 1991 single We Should Be Together?",
+    "answers": [
+      "David Pomeranz",
+      "Paul Moessl",
+      "Bruce Roberts",
+      "Chris Eaton"
+    ],
+    "correctAnswer": "Bruce Roberts",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Together_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24303",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song from Together with Cliff Richard was released as a single in Europe and New Zealand rather than the UK?",
+    "answers": [
+      "This New Year",
+      "We Should Be Together",
+      "Mistletoe and Wine",
+      "Scarlet Ribbons"
+    ],
+    "correctAnswer": "Scarlet Ribbons",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "International releases",
+      "Source: https://en.wikipedia.org/wiki/Together_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24304",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1960 Cliff Richard hit appears on the companion video of Together with Cliff Richard but not the album?",
+    "answers": [
+      "I Love You",
+      "Please Don't Tease",
+      "Nine Times Out of Ten",
+      "Fall in Love with You"
+    ],
+    "correctAnswer": "I Love You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Video releases",
+      "Source: https://en.wikipedia.org/wiki/Together_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24305",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which country did Together with Cliff Richard reach number two on the albums chart?",
+    "answers": [
+      "Australia",
+      "New Zealand",
+      "Germany",
+      "Ireland"
+    ],
+    "correctAnswer": "New Zealand",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/Together_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24306",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of Cliff Richard's single from his 1991 Christmas album: This New _____.",
+    "answers": [
+      "Life",
+      "World",
+      "Year",
+      "Day"
+    ],
+    "correctAnswer": "Year",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Together_with_Cliff_Richard"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24307",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "In which African country did Cliff Richard film a promotional film for Tear Fund in 1992?",
+    "answers": [
+      "Kenya",
+      "Ghana",
+      "Zambia",
+      "Uganda"
+    ],
+    "correctAnswer": "Uganda",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Charity",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24308",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which sport was promoted to primary school pupils by Cliff Richard's Tennis Trail, launched in 1992?",
+    "answers": [
+      "Tennis",
+      "Badminton",
+      "Squash",
+      "Table tennis"
+    ],
+    "correctAnswer": "Tennis",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Charity",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24309",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote Cliff Richard's biography published by Lion Books in March 1993?",
+    "answers": [
+      "Bob Spitz",
+      "Steve Turner",
+      "Philip Norman",
+      "Hunter Davies"
+    ],
+    "correctAnswer": "Steve Turner",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Books",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24310",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1993 studio album gave Cliff Richard his first UK number-one album of non-compilation, non-soundtrack material since 21 Today?",
+    "answers": [
+      "Always Guaranteed",
+      "Silver",
+      "The Album",
+      "Stronger"
+    ],
+    "correctAnswer": "The Album",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://en.wikipedia.org/wiki/The_Album_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24311",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote Peace in Our Time with Andy Hill?",
+    "answers": [
+      "Tim Rice",
+      "Chris Eaton",
+      "Mike Read",
+      "Peter Sinfield"
+    ],
+    "correctAnswer": "Peter Sinfield",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Album_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24312",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which songwriting duo wrote I Still Believe in You?",
+    "answers": [
+      "David Pomeranz and Dean Pitchford",
+      "Andy Hill and Peter Sinfield",
+      "John Farrar and Tim Rice",
+      "Alan Tarney and Trevor Spencer"
+    ],
+    "correctAnswer": "David Pomeranz and Dean Pitchford",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Album_(Cliff_Richard_album)",
+      "Source: https://musicbrainz.org/release/c684698d-f654-4c5e-b41d-51831fcb51fc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24313",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song on The Album was co-written by Nik Kershaw and Dennis Morgan?",
+    "answers": [
+      "Only Angel",
+      "Healing Love",
+      "Never Let Go",
+      "Human Work of Art"
+    ],
+    "correctAnswer": "Healing Love",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Album_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24314",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which two writers composed both Love Is the Strongest Emotion and Human Work of Art?",
+    "answers": [
+      "John Wilson and Alan Gorrie",
+      "John Daniels and Phil Thomson",
+      "Mick Leeson and Peter Vale",
+      "Paul Moessl and Steve Glen"
+    ],
+    "correctAnswer": "Mick Leeson and Peter Vale",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Album_(Cliff_Richard_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24315",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who co-wrote Hold Us Together with Cliff Richard?",
+    "answers": [
+      "Alan Tarney",
+      "Bruce Welch",
+      "Chris Eaton",
+      "Paul Moessl"
+    ],
+    "correctAnswer": "Paul Moessl",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/The_Album_(Cliff_Richard_album)",
+      "Source: https://musicbrainz.org/release/c684698d-f654-4c5e-b41d-51831fcb51fc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24316",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the final track on the original 1993 release of The Album: Brother to _____.",
+    "answers": [
+      "Brother",
+      "Sister",
+      "Father",
+      "Friend"
+    ],
+    "correctAnswer": "Brother",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/The_Album_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24317",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track from The Album reached number eight on the UK singles chart in 1993?",
+    "answers": [
+      "Human Work of Art",
+      "Peace in Our Time",
+      "Never Let Go",
+      "Healing Love"
+    ],
+    "correctAnswer": "Peace in Our Time",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/The_Album_(Cliff_Richard_album)",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24318",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which 1994 compilation celebrated 35 of Cliff Richard's UK top-five singles?",
+    "answers": [
+      "40 Golden Greats",
+      "The Whole Story",
+      "The Hit List",
+      "Private Collection"
+    ],
+    "correctAnswer": "The Hit List",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Compilations",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24319",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which Birmingham venue did Cliff Richard's 1994 Hit List Tour begin?",
+    "answers": [
+      "Birmingham Town Hall",
+      "Symphony Hall",
+      "Villa Park",
+      "National Exhibition Centre"
+    ],
+    "correctAnswer": "National Exhibition Centre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
   }
 ];
 
