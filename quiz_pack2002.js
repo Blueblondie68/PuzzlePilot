@@ -7518,6 +7518,804 @@ const questions = [
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24320",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who composed the music for Cliff Richard's stage musical Heathcliff?",
+    "answers": [
+      "Mike Moran",
+      "Alan Tarney",
+      "Mike Batt",
+      "John Farrar"
+    ],
+    "correctAnswer": "John Farrar",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/heathcliff/",
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24321",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote the lyrics for Heathcliff?",
+    "answers": [
+      "Tim Rice",
+      "Don Black",
+      "Leslie Bricusse",
+      "David Soames"
+    ],
+    "correctAnswer": "Tim Rice",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/heathcliff/",
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24322",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which director co-wrote the book of Heathcliff with Cliff Richard?",
+    "answers": [
+      "Peter Hall",
+      "Frank Dunlop",
+      "Trevor Nunn",
+      "John Caird"
+    ],
+    "correctAnswer": "Frank Dunlop",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/heathcliff/",
+      "Source: https://www.muzines.co.uk/articles/moor-music/13596?theme=2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24323",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who played Cathy opposite Cliff Richard in the stage production of Heathcliff?",
+    "answers": [
+      "Sarah Brightman",
+      "Ruthie Henshall",
+      "Helen Hobson",
+      "Elaine Paige"
+    ],
+    "correctAnswer": "Helen Hobson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://www.muzines.co.uk/articles/moor-music/13596?theme=2",
+      "Source: https://www.allmusic.com/album/mw0000969686"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24324",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who choreographed Heathcliff?",
+    "answers": [
+      "Arlene Phillips",
+      "Gillian Lynne",
+      "Matthew Bourne",
+      "Brad Jeffries"
+    ],
+    "correctAnswer": "Brad Jeffries",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/heathcliff/",
+      "Source: https://www.muzines.co.uk/articles/moor-music/13596?theme=2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24325",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which venue did Heathcliff open in October 1996?",
+    "answers": [
+      "National Indoor Arena, Birmingham",
+      "Edinburgh Playhouse",
+      "Palace Theatre, Manchester",
+      "Hammersmith Apollo"
+    ],
+    "correctAnswer": "National Indoor Arena, Birmingham",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/heathcliff/",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24326",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Manchester theatre hosted Heathcliff in early 1997?",
+    "answers": [
+      "Contact Theatre",
+      "Palace Theatre",
+      "Opera House",
+      "Royal Exchange Theatre"
+    ],
+    "correctAnswer": "Palace Theatre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/heathcliff/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24327",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which London venue did Heathcliff end its run in May 1997?",
+    "answers": [
+      "London Palladium",
+      "Prince Edward Theatre",
+      "Hammersmith Apollo",
+      "Dominion Theatre"
+    ],
+    "correctAnswer": "Hammersmith Apollo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Stage",
+      "Source: https://theatrecrafts.com/pages/home/shows/heathcliff/",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24328",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Australian guitarist played acoustic guitar on the studio recording of Had to Be?",
+    "answers": [
+      "Phil Emmanuel",
+      "Rick Springfield",
+      "Ian Moss",
+      "Tommy Emmanuel"
+    ],
+    "correctAnswer": "Tommy Emmanuel",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24329",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which bass guitarist played on Had to Be from Songs from Heathcliff?",
+    "answers": [
+      "Leland Sklar",
+      "Pino Palladino",
+      "John Deacon",
+      "Nathan East"
+    ],
+    "correctAnswer": "Leland Sklar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24330",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which singer appears on five of the ten tracks on the 1995 studio album Songs from Heathcliff?",
+    "answers": [
+      "Elaine Paige",
+      "Olivia Newton-John",
+      "Helen Hobson",
+      "Barbara Dickson"
+    ],
+    "correctAnswer": "Olivia Newton-John",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff",
+      "Source: https://www.allmusic.com/album/mw0000969686"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24331",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which single from Songs from Heathcliff reached number 19 in the UK in 1995?",
+    "answers": [
+      "The Wedding",
+      "Be with Me Always",
+      "A Misunderstood Man",
+      "Had to Be"
+    ],
+    "correctAnswer": "A Misunderstood Man",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24332",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of a track on Songs from Heathcliff: Sleep of the _____.",
+    "answers": [
+      "Just",
+      "Innocent",
+      "Dead",
+      "Good"
+    ],
+    "correctAnswer": "Good",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24333",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which track from Songs from Heathcliff was retitled The Wedding for the 1996 single?",
+    "answers": [
+      "I Do Not Love You Isabella",
+      "Choosing When It's Too Late",
+      "Dream Tomorrow",
+      "When You Thought of Me"
+    ],
+    "correctAnswer": "I Do Not Love You Isabella",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24334",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which UK chart peak did Songs from Heathcliff achieve?",
+    "answers": [
+      "Number 22",
+      "Number 15",
+      "Number 1",
+      "Number 5"
+    ],
+    "correctAnswer": "Number 15",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Songs_from_Heathcliff"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24335",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which orchestra joined Cliff Richard on his 1997 gospel tour?",
+    "answers": [
+      "Royal Philharmonic Orchestra",
+      "BBC Concert Orchestra",
+      "All Souls Orchestra",
+      "London Philharmonic Orchestra"
+    ],
+    "correctAnswer": "All Souls Orchestra",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24336",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many consecutive weeks did the Heathcliff video spend at the top of the music video chart, according to Cliff's official career history?",
+    "answers": [
+      "Four",
+      "Six",
+      "Twelve",
+      "Eight"
+    ],
+    "correctAnswer": "Eight",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Video releases",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24337",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which country hosted the filming of music videos for Real as I Wanna Be in 1998?",
+    "answers": [
+      "Portugal",
+      "France",
+      "Spain",
+      "Italy"
+    ],
+    "correctAnswer": "Portugal",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Music videos",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24338",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who produced Cliff Richard's 1998 studio album Real as I Wanna Be?",
+    "answers": [
+      "Bruce Welch",
+      "Peter Wolf",
+      "Alan Tarney",
+      "John Farrar"
+    ],
+    "correctAnswer": "Peter Wolf",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be",
+      "Source: https://www.allmusic.com/album/real-as-i-wanna-be-mw0000058267"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24339",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Who wrote the title track of Real as I Wanna Be?",
+    "answers": [
+      "Dennis Morgan",
+      "Shelly Peiken",
+      "Peter Zizzo",
+      "Peter Wolf"
+    ],
+    "correctAnswer": "Peter Zizzo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be",
+      "Source: https://www.allmusic.com/album/real-as-i-wanna-be-mw0000058267"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24340",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Italian tenor sang Vita Mia with Cliff Richard?",
+    "answers": [
+      "Andrea Bocelli",
+      "Luciano Pavarotti",
+      "Alessandro Safina",
+      "Vincenzo La Scola"
+    ],
+    "correctAnswer": "Vincenzo La Scola",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=63"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24341",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which mountain features in the title of a track on Real as I Wanna Be?",
+    "answers": [
+      "Everest",
+      "Kilimanjaro",
+      "Ben Nevis",
+      "K2"
+    ],
+    "correctAnswer": "Everest",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=63"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24342",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which American singer co-wrote Snowfall on the Sahara, recorded by Cliff in 1998?",
+    "answers": [
+      "Patti LaBelle",
+      "Natalie Cole",
+      "Dionne Warwick",
+      "Whitney Houston"
+    ],
+    "correctAnswer": "Natalie Cole",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24343",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which Scorpions guitarist is credited on Real as I Wanna Be?",
+    "answers": [
+      "Uli Jon Roth",
+      "Michael Schenker",
+      "Matthias Jabs",
+      "Rudolf Schenker"
+    ],
+    "correctAnswer": "Matthias Jabs",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Personnel",
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be",
+      "Source: https://www.allmusic.com/album/real-as-i-wanna-be-mw0000058267"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24344",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which song from the 1995 Heathcliff album appeared as a bonus track on the US edition of Real as I Wanna Be?",
+    "answers": [
+      "Dream Tomorrow",
+      "A Misunderstood Man",
+      "Marked with Death",
+      "Had to Be"
+    ],
+    "correctAnswer": "Had to Be",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "International releases",
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24345",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Complete the title of the 1999 single from Real as I Wanna Be: The _____.",
+    "answers": [
+      "Miracle",
+      "Promise",
+      "Dream",
+      "Answer"
+    ],
+    "correctAnswer": "Miracle",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be",
+      "Source: https://www.cliffrichard.org/discography/detail/?collection_id=63"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24346",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which UK albums chart position did Real as I Wanna Be reach?",
+    "answers": [
+      "Number 20",
+      "Number 10",
+      "Number 1",
+      "Number 5"
+    ],
+    "correctAnswer": "Number 10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://en.wikipedia.org/wiki/Real_as_I_Wanna_Be"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24347",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which musical originally featured the arrangement later released as The Millennium Prayer?",
+    "answers": [
+      "Time",
+      "The Little Match Girl",
+      "Hopes & Dreams",
+      "Heathcliff"
+    ],
+    "correctAnswer": "Hopes & Dreams",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Musicals",
+      "Source: https://en.wikipedia.org/wiki/The_Millennium_Prayer"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24348",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which independent label originally released The Millennium Prayer after EMI declined it?",
+    "answers": [
+      "Creation Records",
+      "Factory Records",
+      "Island Records",
+      "Papillon Records"
+    ],
+    "correctAnswer": "Papillon Records",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Record labels",
+      "Source: https://en.wikipedia.org/wiki/The_Millennium_Prayer",
+      "Source: https://www.allmusic.com/song/the-millennium-prayer-mt0033413575"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24349",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which charity received proceeds from the original release of The Millennium Prayer?",
+    "answers": [
+      "Children's Promise",
+      "Children in Need",
+      "Comic Relief",
+      "Save the Children"
+    ],
+    "correctAnswer": "Children's Promise",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Charity",
+      "Source: https://en.wikipedia.org/wiki/The_Millennium_Prayer"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24350",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "How many weeks did The Millennium Prayer spend at number one on the UK singles chart?",
+    "answers": [
+      "Seven",
+      "Three",
+      "One",
+      "Five"
+    ],
+    "correctAnswer": "Three",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/cliff-richard-the-millennium-prayer/",
+      "Source: https://www.allmusic.com/song/the-millennium-prayer-mt0033413575"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24351",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which London park hosted three open-air Cliff Richard concerts in summer 1999?",
+    "answers": [
+      "Victoria Park",
+      "Battersea Park",
+      "Hyde Park",
+      "Regent's Park"
+    ],
+    "correctAnswer": "Hyde Park",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24352",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "Which television programme provided the launch performance of The Millennium Prayer in autumn 1999?",
+    "answers": [
+      "Top of the Pops",
+      "Later... with Jools Holland",
+      "The National Lottery Live",
+      "An Audience with Cliff Richard"
+    ],
+    "correctAnswer": "An Audience with Cliff Richard",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24353",
+    "category": "Music",
+    "topic": "Cliff Richard",
+    "question": "At which Birmingham arena were Cliff Richard's ten Countdown concerts held in December 1999?",
+    "answers": [
+      "National Indoor Arena",
+      "NEC Arena",
+      "Villa Park",
+      "Birmingham Town Hall"
+    ],
+    "correctAnswer": "National Indoor Arena",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Cliff Richard",
+      "Artist: Cliff Richard",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://www.cliffrichard.org/career/"
+    ],
+    "dailyEligible": true
   }
 ];
 
