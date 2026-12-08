@@ -19,7 +19,8 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Biography",
-      "Source: https://eurovoix.com/2023/02/28/norway-who-is-alessandra/"
+      "Source: https://eurovoix.com/2023/02/28/norway-who-is-alessandra/",
+      "Source: https://www.qobuz.com/gb-en/interpreter/alessandra/717535"
     ],
     "dailyEligible": true
   },
@@ -27,7 +28,7 @@ const questions = [
     "id": "music_25070",
     "category": "Music",
     "topic": "Alessandra Mele",
-    "question": "What is the middle name of singer Alessandra Mele?",
+    "question": "Which name appears between Alessandra and Mele in the singer's full name?",
     "answers": [
       "Marie",
       "Sofia",
@@ -42,7 +43,8 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Biography",
-      "Source: https://eurovoix.com/2023/02/28/norway-who-is-alessandra/"
+      "Source: https://eurovoix.com/2023/02/28/norway-who-is-alessandra/",
+      "Source: https://www.qobuz.com/gb-en/interpreter/alessandra/717535"
     ],
     "dailyEligible": true
   },
@@ -946,6 +948,238 @@ const questions = [
       "Pop",
       "Biography",
       "Source: https://www.qobuz.com/gb-en/interpreter/alessandra/717535"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25110",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which single did Alessandra Mele release on 11 September 2026?",
+    "answers": [
+      "Head Over Water",
+      "Pretty Devil",
+      "Toscana",
+      "Narcissist"
+    ],
+    "correctAnswer": "Head Over Water",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Singles",
+      "Source: https://www.qobuz.com/it-it/album/head-over-water-alessandra/gdbhvqxd94tkl",
+      "Source: https://www.radiobrunolombardia.it/alessandra-head-over-water/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25111",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which co-producer is credited alongside Alessandra Mele on her 2026 single Head Over Water?",
+    "answers": [
+      "Henning Olerud",
+      "James Birt",
+      "Cj Philip",
+      "Joonas Parkkonen"
+    ],
+    "correctAnswer": "Joonas Parkkonen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/it-it/album/head-over-water-alessandra/gdbhvqxd94tkl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25112",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Who mastered Alessandra's original recording of Queen of Kings?",
+    "answers": [
+      "Henrik Jonsson",
+      "Simon Bergseth",
+      "Björn Engelmann",
+      "George Tanderø"
+    ],
+    "correctAnswer": "Björn Engelmann",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Production",
+      "Source: https://www.universalmusic.it/popular-music/album/queen-of-kings_36112050489/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25113",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which Italian DJ released a remix of Alessandra's Queen of Kings in 2023?",
+    "answers": [
+      "Alex Gaudino",
+      "Gabry Ponte",
+      "Benny Benassi",
+      "Gigi D'Agostino"
+    ],
+    "correctAnswer": "Gabry Ponte",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Remixes",
+      "Source: https://www.kworb.net/spotify/artist/35HMF6Y8dSzNfeJs3X65fw_songs.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25114",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which Norwegian DJ worked with Da Tweekaz on a remix of Queen of Kings?",
+    "answers": [
+      "Tungevaag",
+      "Kygo",
+      "Matoma",
+      "Alan Walker"
+    ],
+    "correctAnswer": "Tungevaag",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Remixes",
+      "Source: https://www.kworb.net/spotify/artist/35HMF6Y8dSzNfeJs3X65fw_songs.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25115",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Alessandra's 2024 single Sarà Lì Che Mi Troverai is the Italian version of which song?",
+    "answers": [
+      "Pretty Devil",
+      "Heavy",
+      "Non Stop",
+      "Supposed To Be"
+    ],
+    "correctAnswer": "Supposed To Be",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Singles",
+      "Source: https://www.universalmusic.it/popular-music/album/sara-li-che-mi-troverai_37311564858/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25116",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Who directed the official music video for Alessandra's Queen of Kings?",
+    "answers": [
+      "Oda Marøy",
+      "Tore Odiin",
+      "Alexander Zarare Frez",
+      "Theodor Hjelmtveit"
+    ],
+    "correctAnswer": "Alexander Zarare Frez",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Music videos",
+      "Source: https://www.esc-plus.com/norway-2023-alessandra-releases-official-music-video-of-her-entry-queen-of-kings/",
+      "Source: https://muvvoo.com/alessandra-queen-of-kings/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25117",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "What position did Alessandra finish in the first semi-final of Eurovision 2023?",
+    "answers": [
+      "10th",
+      "6th",
+      "1st",
+      "3rd"
+    ],
+    "correctAnswer": "6th",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Eurovision",
+      "Source: https://www.eurovision.com/eurovision-song-contest/liverpool-2023/participants/alessandra/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25118",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Who produced Alessandra's recording of Mama I'm Sorry?",
+    "answers": [
+      "Tormod Løkling",
+      "Johan Lindbrandt",
+      "James Birt",
+      "Cj Philip"
+    ],
+    "correctAnswer": "Tormod Løkling",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Production",
+      "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25119",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which songwriter is credited alongside Alessandra Mele and Carl-Philip Ström on Narcissist?",
+    "answers": [
+      "Iselin Solheim",
+      "Phoebe Ryan",
+      "Linda Dale",
+      "Clara Hagman"
+    ],
+    "correctAnswer": "Clara Hagman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
   }
