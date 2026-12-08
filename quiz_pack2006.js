@@ -53,7 +53,7 @@ const questions = [
     "id": "music_24839",
     "category": "Music",
     "topic": "Chappell Roan",
-    "question": "Which song by Marty Robbins helped inspire the second part of Chappell Roan's stage name?",
+    "question": "Which song, recorded by Marty Robbins, helped inspire the second part of Chappell Roan's stage name?",
     "answers": [
       "Big Iron",
       "A White Sport Coat",
@@ -68,7 +68,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Biography",
-      "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
+      "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
+      "Source: https://www.biography.com/musicians/a61100342/how-did-chappell-roan-get-famous"
     ],
     "dailyEligible": true
   },
@@ -137,7 +138,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
-      "Source: https://music.apple.com/us/album/school-nights-ep/1285415885"
+      "Source: https://music.apple.com/us/album/school-nights-ep/1285415885",
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
     "dailyEligible": true
   },
@@ -160,7 +162,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
-      "Source: https://music.apple.com/us/album/school-nights-ep/1285415885"
+      "Source: https://music.apple.com/us/album/school-nights-ep/1285415885",
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
     "dailyEligible": true
   },
@@ -183,7 +186,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
-      "Source: https://music.apple.com/us/album/school-nights-ep/1285415885"
+      "Source: https://music.apple.com/us/album/school-nights-ep/1285415885",
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
     "dailyEligible": true
   },
@@ -299,7 +303,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Television",
-      "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
+      "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
+      "Source: https://www.biography.com/musicians/a61100342/how-did-chappell-roan-get-famous"
     ],
     "dailyEligible": true
   },
@@ -346,7 +351,8 @@ const questions = [
       "Pop",
       "Albums",
       "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988",
-      "Source: https://shopuk.iamchappellroan.com/collections/the-rise-and-fall-of-a-midwest-princess/products/the-rise-fall-of-a-midwest-princess-cd"
+      "Source: https://shopuk.iamchappellroan.com/collections/the-rise-and-fall-of-a-midwest-princess/products/the-rise-fall-of-a-midwest-princess-cd",
+      "Source: https://www.universalmusic.ca/2023/08/02/chappell-roan-announces-highly-anticipated-debut-album-the-rise-and-fall-of-a-midwest-princess-out-september-22/"
     ],
     "dailyEligible": true
   },
@@ -370,7 +376,8 @@ const questions = [
       "Pop",
       "Albums",
       "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988",
-      "Source: https://www.iamchappellroan.com/albumcredits/"
+      "Source: https://www.iamchappellroan.com/albumcredits/",
+      "Source: https://www.universalmusic.ca/2023/08/02/chappell-roan-announces-highly-anticipated-debut-album-the-rise-and-fall-of-a-midwest-princess-out-september-22/"
     ],
     "dailyEligible": true
   },
@@ -395,7 +402,8 @@ const questions = [
       "Albums",
       "Source: https://www.iamchappellroan.com/albumcredits/",
       "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988",
-      "Source: https://shopuk.iamchappellroan.com/collections/the-rise-and-fall-of-a-midwest-princess/products/the-rise-fall-of-a-midwest-princess-cd"
+      "Source: https://shopuk.iamchappellroan.com/collections/the-rise-and-fall-of-a-midwest-princess/products/the-rise-fall-of-a-midwest-princess-cd",
+      "Source: https://www.universalmusic.ca/2023/08/02/chappell-roan-announces-highly-anticipated-debut-album-the-rise-and-fall-of-a-midwest-princess-out-september-22/"
     ],
     "dailyEligible": true
   },
@@ -403,7 +411,7 @@ const questions = [
     "id": "music_24854",
     "category": "Music",
     "topic": "Chappell Roan",
-    "question": "Who produced every track on The Rise and Fall of a Midwest Princess, either alone or with collaborators?",
+    "question": "Who is credited as a producer on all 14 tracks of The Rise and Fall of a Midwest Princess?",
     "answers": [
       "Greg Kurstin",
       "Daniel Nigro",
@@ -924,7 +932,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
-      "Source: https://www.grammy.com/artists/chappell-roan/56864/"
+      "Source: https://www.grammy.com/artists/chappell-roan/56864/",
+      "Source: https://www.grammy.com/songs/the-subway/"
     ],
     "dailyEligible": true
   },
@@ -1157,7 +1166,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Singles",
-      "Source: https://music.apple.com/us/album/school-nights-single/1357335912"
+      "Source: https://music.apple.com/us/album/school-nights-single/1357335912",
+      "Source: https://www.youtube.com/watch?v=IdM38ePUMM4"
     ],
     "dailyEligible": true
   },
@@ -1234,7 +1244,7 @@ const questions = [
     "id": "music_24890",
     "category": "Music",
     "topic": "Chappell Roan",
-    "question": "Who is credited with playing drums on the studio recording of HOT TO GO!?",
+    "question": "Who is credited with playing live drums, rather than programming them, on HOT TO GO!?",
     "answers": [
       "Benjamin Romans",
       "Sterling Laws",
@@ -1456,7 +1466,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
-      "Source: https://www.grammy.com/songs/the-subway/"
+      "Source: https://www.grammy.com/songs/the-subway/",
+      "Source: https://www.grammy.com/artists/chappell-roan/56864/"
     ],
     "dailyEligible": true
   },
@@ -1711,7 +1722,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
-      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1734,7 +1746,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
-      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1757,7 +1770,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
-      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1780,7 +1794,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
-      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1803,7 +1818,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
-      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1826,7 +1842,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
-      "Source: https://www.chartvault.fm/artist/11160/chappell-roan"
+      "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan"
     ],
     "dailyEligible": true
   },
@@ -1872,7 +1889,8 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/chappell-roan/"
+      "Source: https://www.officialcharts.com/artist/chappell-roan/",
+      "Source: https://www.officialcharts.com/charts/end-of-year-singles-chart/20240101/37501/"
     ],
     "dailyEligible": true
   },
@@ -2222,6 +2240,330 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Missing words",
+      "Source: https://www.iamchappellroan.com/albumcredits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24933",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which song opens the original School Nights EP?",
+    "answers": [
+      "Die Young",
+      "Good Hurt",
+      "Meantime",
+      "Sugar High"
+    ],
+    "correctAnswer": "Die Young",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "EPs",
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24934",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which song closes the original School Nights EP?",
+    "answers": [
+      "Die Young",
+      "Sugar High",
+      "Good Hurt",
+      "Bad for You"
+    ],
+    "correctAnswer": "Bad for You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "EPs",
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24935",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who co-wrote Meantime with Chappell Roan?",
+    "answers": [
+      "Ryan Linvill",
+      "Justin Tranter",
+      "Andrew Wells",
+      "Daniel Nigro"
+    ],
+    "correctAnswer": "Andrew Wells",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "EPs",
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24936",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which songwriter and producer is credited alongside Andrew Wells on Good Hurt?",
+    "answers": [
+      "Annika Bennett",
+      "Jennifer Decilveo",
+      "Amy Kuney",
+      "Casey Smith"
+    ],
+    "correctAnswer": "Jennifer Decilveo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "EPs",
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24937",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Who shares a songwriting credit with Chappell Roan on Sugar High?",
+    "answers": [
+      "Phili Stelios",
+      "Andrew Wells",
+      "Eric Leva",
+      "Jonah Shy"
+    ],
+    "correctAnswer": "Phili Stelios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "EPs",
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24938",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which month saw the original release of the School Nights EP in 2017?",
+    "answers": [
+      "March",
+      "June",
+      "December",
+      "September"
+    ],
+    "correctAnswer": "September",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "EPs",
+      "Source: https://music.apple.com/us/album/school-nights-ep/1285415885",
+      "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24939",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What position did The Rise and Fall of a Midwest Princess reach on the New Zealand albums chart?",
+    "answers": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "International charts",
+      "Source: https://charts.nz/artist/chappell-roan-344673"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24940",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the New Zealand singles chart peak of Good Luck, Babe!?",
+    "answers": [
+      "15",
+      "5",
+      "1",
+      "10"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "International charts",
+      "Source: https://charts.nz/artist/chappell-roan-344673"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24941",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the New Zealand singles chart peak of The Subway?",
+    "answers": [
+      "3",
+      "1",
+      "6",
+      "9"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "International charts",
+      "Source: https://charts.nz/artist/chappell-roan-344673"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24942",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the US Billboard Hot 100 peak of Red Wine Supernova?",
+    "answers": [
+      "21",
+      "31",
+      "51",
+      "41"
+    ],
+    "correctAnswer": "41",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24943",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "What was the US Billboard Hot 100 peak of the Olivia Rodrigo and Chappell Roan collaboration Expectations?",
+    "answers": [
+      "5",
+      "7",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "US charts",
+      "Source: https://musicchartsarchive.com/artists/chappell-roan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24944",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which song did Chappell Roan perform on The Late Show with Stephen Colbert in February 2024?",
+    "answers": [
+      "Pink Pony Club",
+      "Red Wine Supernova",
+      "HOT TO GO!",
+      "Casual"
+    ],
+    "correctAnswer": "Red Wine Supernova",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Television",
+      "Source: https://www.biography.com/musicians/a61100342/how-did-chappell-roan-get-famous",
+      "Source: https://stereogum.com/2252148/watch-chappell-roan-make-her-ultra-theatrical-tv-debut-singing-red-wine-supernova-on-colbert/news"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24945",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "In which month was The Rise and Fall of a Midwest Princess first released in 2023?",
+    "answers": [
+      "September",
+      "February",
+      "May",
+      "December"
+    ],
+    "correctAnswer": "September",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Albums",
+      "Source: https://www.universalmusic.ca/2023/08/02/chappell-roan-announces-highly-anticipated-debut-album-the-rise-and-fall-of-a-midwest-princess-out-september-22/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24946",
+    "category": "Music",
+    "topic": "Chappell Roan",
+    "question": "Which musician is credited with playing viola and violin on Guilty Pleasure?",
+    "answers": [
+      "Sam Stewart",
+      "Sterling Laws",
+      "Jared Solomon",
+      "Paul Cartwright"
+    ],
+    "correctAnswer": "Paul Cartwright",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Chappell Roan",
+      "Artist: Chappell Roan",
+      "Pop",
+      "Production",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
