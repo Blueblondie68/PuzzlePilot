@@ -2,7 +2,7 @@
 
 Status: staged, incomplete, pale pink. No live connection or Render deployment.
 
-- 391 written questions: music_23995–music_24385 inclusive (59 + 38 + 41 + 32 + 46 + 38 + 38 + 33 + 34 + 32).
+- 421 written questions: music_23995–music_24415 inclusive (59 + 38 + 41 + 32 + 46 + 38 + 38 + 33 + 34 + 32 + 30).
 - Pack 2002 not found in the supplied master ZIP or the compared branch file lists. Prior music audit ranges: David Bowie through music_23501, Tom Jones through music_23914, Dasha through music_23994.
 - Master ZIP (6): 1,063 quiz packs. Reviewed Cliff Richard references and selected song/title/fact terms against its pack files. Existing general-bank questions are preserved. Final full-bank semantic duplicate pass and staging-branch ID reconciliation still outstanding.
 - Initial coverage: 1958–1973, including early singles, B-sides, album titles, backing group, television, stage, films, awards, Eurovision, plus the December 2026 chart milestone. Missing title words included.
@@ -10,7 +10,7 @@ Status: staged, incomplete, pale pink. No live connection or Render deployment.
 - Schema checks: contiguous IDs, unique normalised question strings, four distinct answers, correct answer present, and source tag on every entry.
 
 ## Resume
-Next candidate music_24386. Deepen 1958–1973 before proceeding chronologically from 1974. Check individual album track lists, songwriters, producers, session credits, film roles, TV series, both Eurovision entries, chart positions and tours, then later albums and singles through December 2026. Include further missing-word questions, collaborations, awards, gospel and stage work. Picture research is separate and must not block written audit. Do not connect to live bank. Retain the existing questions/IDs except necessary verified corrections.
+Next candidate music_24416. Deepen 1958–1973 before proceeding chronologically from 1974. Check individual album track lists, songwriters, producers, session credits, film roles, TV series, both Eurovision entries, chart positions and tours, then later albums and singles through December 2026. Include further missing-word questions, collaborations, awards, gospel and stage work. Picture research is separate and must not block written audit. Do not connect to live bank. Retain the existing questions/IDs except necessary verified corrections.
 
 ## Second research pass — 8 December 2026
 Added 38 questions on the debut album and Cliff Sings (session personnel, production, covers, songwriting, track lists), early films, gospel, television and chart facts. Reviewed relevant question/title matches across the supplied master ZIP; full semantic duplicate reconciliation remains outstanding. Two additional missing-title-word questions. Sources include BFI, TCM, BBFC, Vintage Classics, Powerhouse Films, original-album credit transcriptions and official career chronology. Next: deepen 1960–1973 albums, singles, EPs, collaborations and touring, before 1974 onwards. No live connection.
@@ -38,3 +38,6 @@ Added 34 questions covering 1995–1999. Consulted Theatrecrafts, contemporary t
 
 ## Tenth research pass — 8 December 2026
 Added 32 questions covering 2000–2005, Wanted, Cliff at Christmas, Something's Goin' On, Christmas singles and B-sides, Barry Gibb, international concerts and charity appearances. Consulted official career chronology, official discography, album histories, Qobuz credits, Cross Rhythms and AllMusic. Three missing-title-word questions. Master ZIP (6) reopened: 1,063 quiz packs; targeted quoted-question text scan completed, full semantic scan across both quoted and unquoted JS properties remains outstanding. Staged exact-question and structural validation passed. Held chart peak of I Cannot Give You My Love because official artist chronology and secondary sources disagree; use individual Official Charts entry before adding. Next: 2006–2010, Two's Company, Love... The Album, Time Machine tour, Shadows reunion and Bold as Brass. No live connection or deployment.
+
+## Eleventh research pass — 8 December 2026
+Added 30 questions covering 2006–2010 duets, Love... The Album, autobiography, anniversary tour and box set, Reunited and Bold as Brass. Consulted official artist chronology, Official Charts, official shopping tracklist search results, AllMusic and album histories. Two missing-title-word questions. Reopened master ZIP (6), scanned quoted and unquoted question properties in 1,063 pack files for selected artist and release terms; reviewed staged questions for related titles and personnel. Structural and exact staged-question validation passed. Full semantic cross-bank reconciliation remains outstanding. Held Reunited UK peak because current Official Charts lists 3 and secondary sources list 4; verify individual chart entry before adding. Next: 2011–2015, Soulicious, The Fabulous Rock 'n' Roll Songbook, anniversary concerts and releases. No live connection or deployment.
