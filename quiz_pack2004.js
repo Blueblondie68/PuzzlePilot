@@ -1894,6 +1894,259 @@ const questions = [
       "Source: https://readdork.com/news/lola-young-heading-back-europe-2027-six"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24733",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "What position did Messy finish at on the UK Official end-of-year singles chart for 2025?",
+    "answers": [
+      "Number 1",
+      "Number 3",
+      "Number 2",
+      "Number 5"
+    ],
+    "correctAnswer": "Number 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/the-official-biggest-songs-of-2025/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24734",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "How many nominations did Lola Young receive at the 2026 BRIT Awards?",
+    "answers": [
+      "Three",
+      "Five",
+      "Four",
+      "Six"
+    ],
+    "correctAnswer": "Five",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.brits.co.uk/news/2026/brits-2026-nominees-announced/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24735",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "What was the UK Official Singles Chart peak of Spiders?",
+    "answers": [
+      "Number 88",
+      "Number 53",
+      "Number 63",
+      "Number 27"
+    ],
+    "correctAnswer": "Number 88",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/61410/lola-young/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24736",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "What was the UK Official Singles Chart peak of Post Sex Clarity?",
+    "answers": [
+      "Number 51",
+      "Number 18",
+      "Number 27",
+      "Number 60"
+    ],
+    "correctAnswer": "Number 60",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/61410/lola-young/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24737",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "What was the UK Official Singles Sales Chart peak of Lola Young's version of Together in Electric Dreams in 2021?",
+    "answers": [
+      "Number 1",
+      "Number 35",
+      "Number 7",
+      "Number 90"
+    ],
+    "correctAnswer": "Number 7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/61410/lola-young/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24738",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "On which date was Lola Young's single From Down Here released?",
+    "answers": [
+      "1 May 2026",
+      "22 May 2026",
+      "15 May 2026",
+      "29 May 2026"
+    ],
+    "correctAnswer": "22 May 2026",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://music.apple.com/us/album/from-down-here-single/6768357139"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24739",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which actress and television presenter is credited as a producer and co-writer of From Down Here?",
+    "answers": [
+      "Jameela Jamil",
+      "Maya Jama",
+      "Fearne Cotton",
+      "Clara Amfo"
+    ],
+    "correctAnswer": "Jameela Jamil",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/from-down-here-lola-young/kx8y9zs6cb0hw"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24740",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which producer is credited with drum programming on From Down Here?",
+    "answers": [
+      "James Blake",
+      "Jon Castelli",
+      "Brad Lauchert",
+      "Dom Maker"
+    ],
+    "correctAnswer": "Dom Maker",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/from-down-here-lola-young/kx8y9zs6cb0hw"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24741",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who mixed From Down Here?",
+    "answers": [
+      "Dom Maker",
+      "Nathan Phillips",
+      "Jon Castelli",
+      "David Wrench"
+    ],
+    "correctAnswer": "Jon Castelli",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/from-down-here-lola-young/kx8y9zs6cb0hw"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24742",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Who mastered From Down Here?",
+    "answers": [
+      "Dale Becker",
+      "Ruairi O'Flaherty",
+      "Chris Gehringer",
+      "Nathan Boddy"
+    ],
+    "correctAnswer": "Ruairi O'Flaherty",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/from-down-here-lola-young/kx8y9zs6cb0hw"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24743",
+    "category": "Music",
+    "topic": "Lola Young",
+    "question": "Which British singer received a special Ivors Academy Honour presented by Lola Young at the 2026 Ivor Novello Awards?",
+    "answers": [
+      "Elton John",
+      "Sam Fender",
+      "George Michael",
+      "Thom Yorke"
+    ],
+    "correctAnswer": "Elton John",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Lola Young",
+      "Artist: Lola Young",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://bbc.com.im/news/articles/c74rvezve80o"
+    ],
+    "dailyEligible": true
   }
 ];
 
