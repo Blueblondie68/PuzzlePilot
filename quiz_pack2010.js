@@ -20,7 +20,8 @@ const questions = [
       "UK music",
       "Band members",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://www.universal-music.co.jp/noisettes/biography/"
+      "Source: https://www.universal-music.co.jp/noisettes/biography/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -44,7 +45,8 @@ const questions = [
       "UK music",
       "Band members",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://www.universal-music.co.jp/noisettes/biography/"
+      "Source: https://www.universal-music.co.jp/noisettes/biography/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -68,7 +70,8 @@ const questions = [
       "UK music",
       "Band members",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://www.universal-music.co.jp/noisettes/biography/"
+      "Source: https://www.universal-music.co.jp/noisettes/biography/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -92,7 +95,8 @@ const questions = [
       "UK music",
       "Early career",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://www.dazeddigital.com/music/article/2749/1/the-noisettes-are-wild-at-heart"
+      "Source: https://www.dazeddigital.com/music/article/2749/1/the-noisettes-are-wild-at-heart",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -116,7 +120,8 @@ const questions = [
       "UK music",
       "Early career",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://www.dazeddigital.com/music/article/2749/1/the-noisettes-are-wild-at-heart"
+      "Source: https://www.dazeddigital.com/music/article/2749/1/the-noisettes-are-wild-at-heart",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -124,7 +129,7 @@ const questions = [
     "id": "music_25130",
     "category": "Music",
     "topic": "Noisettes",
-    "question": "In which London borough did Shingai Shoniwa and Dan Smith attend the same art school?",
+    "question": "In which London borough did Shingai Shoniwa and Dan Smith attend the BRIT School?",
     "answers": [
       "Croydon",
       "Camden",
@@ -140,7 +145,8 @@ const questions = [
       "UK music",
       "Early career",
       "Source: https://news.pollstar.com/2007/07/09/noisettes/",
-      "Source: https://www.elle.com/culture/music/interviews/a10382/were-the-band-the-noisettes-339269/"
+      "Source: https://www.elle.com/culture/music/interviews/a10382/were-the-band-the-noisettes-339269/",
+      "Source: https://whynow.co.uk/read/shingai-interview"
     ],
     "dailyEligible": true
   },
@@ -187,7 +193,8 @@ const questions = [
       "UK music",
       "EPs",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893"
+      "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -211,7 +218,8 @@ const questions = [
       "UK music",
       "Record labels",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://www.nts.live/artists/62603-noisettes"
+      "Source: https://www.nts.live/artists/62603-noisettes",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -235,7 +243,8 @@ const questions = [
       "UK music",
       "EPs",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893"
+      "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -260,7 +269,8 @@ const questions = [
       "EPs",
       "Source: https://music.amazon.com/albums/B07N3V2MPN",
       "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893",
-      "Source: https://transgressiverecords.com/artist/noisettes/"
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -329,7 +339,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Touring",
-      "Source: https://transgressiverecords.com/artist/noisettes/"
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -353,7 +364,8 @@ const questions = [
       "UK music",
       "Albums",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -891,7 +903,8 @@ const questions = [
       "UK music",
       "Production",
       "Source: https://www.allmusic.com/album/mw0000826286",
-      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262"
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262",
+      "Source: https://mikedolbear.com/interviews/jamie-morrison/"
     ],
     "dailyEligible": true
   },
@@ -1006,7 +1019,9 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Band history",
-      "Source: https://transgressiverecords.com/artist/noisettes/"
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800",
+      "Source: https://popmorrison.com/about"
     ],
     "dailyEligible": true
   },
@@ -1029,7 +1044,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Cover versions",
-      "Source: https://transgressiverecords.com/artist/noisettes/"
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -1054,7 +1070,8 @@ const questions = [
       "Film soundtracks",
       "Source: https://www.qobuz.com/gb-en/album/bande-originale-de-film-the-twilight-saga-breaking-dawn-bill-condon-2011-carter-burwell/0075679968371",
       "Source: https://www.radiotimes.com/movies/twilight-soundtrack-full-song-list/",
-      "Source: https://transgressiverecords.com/artist/noisettes/"
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -1078,7 +1095,8 @@ const questions = [
       "UK music",
       "Albums",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -1125,7 +1143,8 @@ const questions = [
       "UK music",
       "Singles",
       "Source: https://transgressiverecords.com/artist/noisettes/",
-      "Source: https://www.nme.com/news/music/noisettes-1272783"
+      "Source: https://www.nme.com/news/music/noisettes-1272783",
+      "Source: https://www.allmusic.com/artist/the-noisettes-mn0000866800"
     ],
     "dailyEligible": true
   },
@@ -1218,7 +1237,8 @@ const questions = [
       "UK music",
       "Album tracks",
       "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
-      "Source: https://www.allmusic.com/album/mw0002405454"
+      "Source: https://www.allmusic.com/album/mw0002405454",
+      "Source: https://www.nme.com/news/music/noisettes-1272783"
     ],
     "dailyEligible": true
   },
@@ -1226,7 +1246,7 @@ const questions = [
     "id": "music_25177",
     "category": "Music",
     "topic": "Noisettes",
-    "question": "How many players were in the orchestra featured at the opening of Contact, according to Shingai Shoniwa?",
+    "question": "How many players were in the orchestra featured at the opening of Contact, according to AllMusic's album review?",
     "answers": [
       "12",
       "30",
@@ -1265,7 +1285,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Collaborations",
-      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
+      "Source: https://www.nme.com/news/music/noisettes-1272783"
     ],
     "dailyEligible": true
   },
@@ -1288,7 +1309,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Collaborations",
-      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
+      "Source: https://www.nme.com/news/music/noisettes-1272783"
     ],
     "dailyEligible": true
   },
@@ -1334,7 +1356,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Missing title words",
-      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
+      "Source: https://www.nme.com/news/music/noisettes-1272783"
     ],
     "dailyEligible": true
   },
@@ -1357,7 +1380,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Album tracks",
-      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
+      "Source: https://www.nme.com/news/music/noisettes-1272783"
     ],
     "dailyEligible": true
   },
@@ -1380,7 +1404,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Album tracks",
-      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
+      "Source: https://www.nme.com/news/music/noisettes-1272783"
     ],
     "dailyEligible": true
   },
@@ -1403,7 +1428,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Album tracks",
-      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/"
+      "Source: https://www.digitalspy.com/music/a390428/noisettes-announce-new-album-contact/",
+      "Source: https://www.nme.com/news/music/noisettes-1272783"
     ],
     "dailyEligible": true
   },
@@ -1497,7 +1523,8 @@ const questions = [
       "UK music",
       "B-sides",
       "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes",
-      "Source: https://grunnenrocks.nl/bands/n/noisettes.htm"
+      "Source: https://grunnenrocks.nl/bands/n/noisettes.htm",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=435820"
     ],
     "dailyEligible": true
   },
@@ -1520,7 +1547,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "B-sides",
-      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes"
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Noisettes",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=435820"
     ],
     "dailyEligible": true
   },
@@ -2128,7 +2156,7 @@ const questions = [
     "id": "music_25216",
     "category": "Music",
     "topic": "Noisettes",
-    "question": "Which London record label released IWE as a single in 2006?",
+    "question": "Which independent record label issued the Noisettes single IWE under catalogue number TRANS021?",
     "answers": [
       "Factory Records",
       "Island Records",
@@ -2143,7 +2171,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Record labels",
-      "Source: https://transgressiverecords.com/artist/noisettes/"
+      "Source: https://transgressiverecords.com/artist/noisettes/",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=435820"
     ],
     "dailyEligible": true
   },
