@@ -2140,6 +2140,236 @@ const questions = [
       "Source: https://content.iheartmedia.com/taxonomy/term/5666"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24641",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which award ceremony did Alex Warren host on 14 November 2026?",
+    "answers": [
+      "MTV Europe Music Awards",
+      "Nickelodeon Kids' Choice Awards",
+      "American Music Awards",
+      "Teen Choice Awards"
+    ],
+    "correctAnswer": "Nickelodeon Kids' Choice Awards",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Television",
+      "Source: https://www.paramountpressexpress.com/nickelodeon/shows/cbs-presents-nickelodeon-kids-choice-awards-kcas/releases/?view=113581-cbs-presents-nickelodeon-kids-choice-awards-2026-kcas-highlights-and-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24642",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which magazine included Alex Warren in its TIME100 Next list in 2026?",
+    "answers": [
+      "TIME",
+      "Rolling Stone",
+      "Billboard",
+      "Forbes"
+    ],
+    "correctAnswer": "TIME",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Honours",
+      "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-dates-for-his-finding-more-family-on-the-road"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24643",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which Alex Warren song was nominated for Song of the Summer at the 2026 American Music Awards?",
+    "answers": [
+      "Passenger",
+      "Rescuer",
+      "Eternity",
+      "Fever Dream"
+    ],
+    "correctAnswer": "Fever Dream",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.theamas.com/winners/2026-winners/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24644",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which group won New Artist of the Year at the 2026 American Music Awards, where Alex Warren was nominated?",
+    "answers": [
+      "BTS",
+      "The Marías",
+      "KATSEYE",
+      "BLACKPINK"
+    ],
+    "correctAnswer": "KATSEYE",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Awards",
+      "Source: https://www.theamas.com/winners/2026-winners/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24645",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which charity partnership did Alex Warren announce he would continue for his 2027 tour, donating part of each ticket sale?",
+    "answers": [
+      "War Child",
+      "PLUS1",
+      "Global Citizen",
+      "Music for Relief"
+    ],
+    "correctAnswer": "PLUS1",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Charity",
+      "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-dates-for-his-finding-more-family-on-the-road"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24646",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which actor appeared in the announcement video for Alex Warren's 2027 North American tour dates in November 2026?",
+    "answers": [
+      "Eric Stonestreet",
+      "Ty Burrell",
+      "Jesse Tyler Ferguson",
+      "Ed O'Neill"
+    ],
+    "correctAnswer": "Eric Stonestreet",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-dates-for-his-finding-more-family-on-the-road"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24647",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What was the title of Alex Warren's 2027 world tour announced in November 2026?",
+    "answers": [
+      "Cheaper Than Therapy",
+      "Little Orphan Alex Live",
+      "Wildchild in Concert",
+      "Finding (More) Family on the Road"
+    ],
+    "correctAnswer": "Finding (More) Family on the Road",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Tours",
+      "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-dates-for-his-finding-more-family-on-the-road"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24648",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which New York venue was announced in November 2026 for Alex Warren's December SiriusXM Small Stage Series concert?",
+    "answers": [
+      "Radio City Music Hall",
+      "Beacon Theatre",
+      "Irving Plaza",
+      "Terminal 5"
+    ],
+    "correctAnswer": "Irving Plaza",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Concerts",
+      "Source: https://investor.siriusxm.com/news-events/press-releases/detail/2324/alex-warren-takes-on-new-york-city-for-exclusive-siriusxm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24649",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What position did WILDCHILD debut at on Australia's ARIA Albums Chart in September 2026?",
+    "answers": [
+      "Number 2",
+      "Number 1",
+      "Number 3",
+      "Number 5"
+    ],
+    "correctAnswer": "Number 1",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "International charts",
+      "Source: https://www.aria.com.au/charts/news/alex-warrens-wild-debut"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24650",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "How many consecutive weeks at UK number one did Slim Whitman's Rose Marie achieve in 1955, before Alex Warren broke the US-artist record?",
+    "answers": [
+      "11",
+      "9",
+      "10",
+      "13"
+    ],
+    "correctAnswer": "11",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
   }
 ];
 
