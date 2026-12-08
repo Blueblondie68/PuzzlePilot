@@ -2,7 +2,7 @@
 
 Status: staged, incomplete, pale pink. No live connection or Render deployment.
 
-- 520 written questions: music_23995–music_24514 inclusive (485 + 33 recent-career questions + 2 resolved chart questions).
+- 540 written questions: music_23995–music_24534 inclusive (520 chronological + 20 coverage additions).
 - Pack 2002 not found in the supplied master ZIP or the compared branch file lists. Prior music audit ranges: David Bowie through music_23501, Tom Jones through music_23914, Dasha through music_23994.
 - Master ZIP (6): 1,063 quiz packs. Reviewed Cliff Richard references and selected song/title/fact terms against its pack files. Existing general-bank questions are preserved. Final full-bank semantic duplicate pass and staging-branch ID reconciliation still outstanding.
 - Initial coverage: 1958–1973, including early singles, B-sides, album titles, backing group, television, stage, films, awards, Eurovision, plus the December 2026 chart milestone. Missing title words included.
@@ -10,7 +10,7 @@ Status: staged, incomplete, pale pink. No live connection or Render deployment.
 - Schema checks: contiguous IDs, unique normalised question strings, four distinct answers, correct answer present, and source tag on every entry.
 
 ## Resume
-Next candidate music_24515. Deepen 1958–1973 before proceeding chronologically from 1974. Check individual album track lists, songwriters, producers, session credits, film roles, TV series, both Eurovision entries, chart positions and tours, then later albums and singles through December 2026. Include further missing-word questions, collaborations, awards, gospel and stage work. Picture research is separate and must not block written audit. Do not connect to live bank. Retain the existing questions/IDs except necessary verified corrections.
+Next candidate music_24535. Deepen 1958–1973 before proceeding chronologically from 1974. Check individual album track lists, songwriters, producers, session credits, film roles, TV series, both Eurovision entries, chart positions and tours, then later albums and singles through December 2026. Include further missing-word questions, collaborations, awards, gospel and stage work. Picture research is separate and must not block written audit. Do not connect to live bank. Retain the existing questions/IDs except necessary verified corrections.
 
 ## Second research pass — 8 December 2026
 Added 38 questions on the debut album and Cliff Sings (session personnel, production, covers, songwriting, track lists), early films, gospel, television and chart facts. Reviewed relevant question/title matches across the supplied master ZIP; full semantic duplicate reconciliation remains outstanding. Two additional missing-title-word questions. Sources include BFI, TCM, BBFC, Vintage Classics, Powerhouse Films, original-album credit transcriptions and official career chronology. Next: deepen 1960–1973 albums, singles, EPs, collaborations and touring, before 1974 onwards. No live connection.
@@ -55,3 +55,6 @@ Added 33 questions covering 2021–8 December 2026, sourced from the official ar
 - Reunited: main UK Official Albums Chart peak 4; physical albums peak 3, explaining the discrepancy. https://www.officialcharts.com/albums/cliff-richard-and-the-shadows-reunited/
 - I Cannot Give You My Love: Official Singles Chart peak 13. https://www.officialcharts.com/songs/cliff-richard-i-cannot-give-you-my-love/
 Both added as music_24513–music_24514. Total 520. Next: final semantic reconciliation and factual review, remaining early album, B-side, touring and awards gaps; do not declare complete until verified. Picture outstanding separately. No live connection or deployment.
+
+## Fifteenth pass — 8 December 2026
+Added 20 questions covering 1975–1977 tours, awards, autobiography and B-sides, and 1981 Wired for Sound album tracks, personnel and recording history. Checked official discography and career history, Parlophone credits via Qobuz, album histories and Official Charts. Corrected music_24035 B-side title to True, True Lovin' as shown on the Rare B-Sides release and contemporary single listings. All 540 IDs are contiguous, distinct, and have four distinct choices with the correct answer present. Opened the supplied master ZIP and scanned 1,063 quiz packs: 16,231 distinct music IDs, none in music_23995–music_24540. Targeted question-line search for new subjects found unrelated same-title and awards questions, but no direct equivalents. Full semantic matching and factual source review across earlier batches remain open. Next music_24535; continue early album and later single coverage and systematic factual review. No live connection or deployment.
