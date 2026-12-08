@@ -2627,5 +2627,1107 @@ module.exports = [
             "Awards",
             "Source: https://msntvsoapsuk.wordpress.com/2008/07/16/inside-soap-awards-2008-nominations/"
         ]
+    },
+    {
+        "id": "tv_68224",
+        "question": "Who played Aiden Frazer in Casualty’s ‘Broken Homes’?",
+        "answers": [
+            "Karl Collins",
+            "Justin McDonald",
+            "Perry Benson",
+            "Mark Dexter"
+        ],
+        "correctAnswer": "Karl Collins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/156493/casualty-aiden-frazer",
+            "Episode: Broken Homes",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68225",
+        "question": "Who leads the nurses’ work-to-rule campaign after Charlie’s dismissal in Casualty’s ‘Broken Homes’?",
+        "answers": [
+            "Zoe Hanna",
+            "Abs Denham",
+            "Dixie Dixon",
+            "Tess Bateman"
+        ],
+        "correctAnswer": "Abs Denham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Broken Homes",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68226",
+        "question": "Who played Andrew in Casualty’s ‘Adrenaline Rush’ in January 2008?",
+        "answers": [
+            "Mark Bagnall",
+            "Mark Dexter",
+            "Perry Benson",
+            "Karl Collins"
+        ],
+        "correctAnswer": "Mark Dexter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64773/casualty-22x21-adrenaline-rush",
+            "Episode: Adrenaline Rush",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68227",
+        "question": "Which paramedic finds a case changes his life in Casualty’s ‘Where’s the Art in Heartache?’?",
+        "answers": [
+            "Curtis Cooper",
+            "Josh Griffiths",
+            "Greg Fallon",
+            "Jeff Collier"
+        ],
+        "correctAnswer": "Greg Fallon",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Where's the Art in Heartache",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68228",
+        "question": "Who accompanies Abs when he goes to Ruth’s home in Casualty’s ‘Before a Fall’?",
+        "answers": [
+            "Charlie",
+            "Harry",
+            "Toby",
+            "Tony"
+        ],
+        "correctAnswer": "Tony",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Before a Fall",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68229",
+        "question": "Who played Dr Doom in Casualty’s ‘Sex and Death’ in 2008?",
+        "answers": [
+            "Simon Williams",
+            "Mark Dexter",
+            "Matt Green",
+            "Rhys Thomas"
+        ],
+        "correctAnswer": "Rhys Thomas",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64777/casualty-22x25-sex-and-death",
+            "Episode: Sex and Death",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68230",
+        "question": "Which paramedic helps Toby deliver Joanne’s baby in Casualty’s ‘Say Say My Playmate’?",
+        "answers": [
+            "Jeff Collier",
+            "Curtis Cooper",
+            "Snezana Lalovic",
+            "Dixie Dixon"
+        ],
+        "correctAnswer": "Snezana Lalovic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Say Say My Playmate",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68231",
+        "question": "Who wrote the March 2008 Casualty episode ‘Silent All These Years’?",
+        "answers": [
+            "Abi Bown",
+            "Paul Jenkins",
+            "Laura Watson",
+            "Rachel Flowerday"
+        ],
+        "correctAnswer": "Laura Watson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Silent All These Years",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68232",
+        "question": "Which doctor leaks Ruth’s diary to the press in the March 2008 Casualty storyline?",
+        "answers": [
+            "Adam Trueman",
+            "Toby De Silva",
+            "Sean Anderson",
+            "Harry Harper"
+        ],
+        "correctAnswer": "Harry Harper",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Thicker than Water",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68233",
+        "question": "What kind of dangerous animal is on the loose in Casualty’s ‘Diamond Dogs’?",
+        "answers": [
+            "A bull",
+            "A snake",
+            "A dog",
+            "A horse"
+        ],
+        "correctAnswer": "A dog",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Patient cases",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Diamond Dogs",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68234",
+        "question": "Who wrote the March 2008 Casualty episode ‘Face the World’?",
+        "answers": [
+            "Jason Sutton",
+            "David Bowker",
+            "Jeff Povey",
+            "Jeff Young"
+        ],
+        "correctAnswer": "Jeff Young",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Face the World",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68235",
+        "question": "Who is upset when Adam goes off with another woman after she gives him another chance in Casualty’s ‘To Thine Own Self Be True’?",
+        "answers": [
+            "Zoe Hanna",
+            "Jessica Harrison",
+            "Kelsey Phillips",
+            "Ruth Winters"
+        ],
+        "correctAnswer": "Jessica Harrison",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: To Thine Own Self Be True",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68236",
+        "question": "Whose advice contributes to Toby putting a patient at risk during his rotation in Casualty’s ‘Bricks and Daughters’?",
+        "answers": [
+            "Maggie Coldwell’s",
+            "Jessica Harrison’s",
+            "Ruth Winters’s",
+            "Zoe Hanna’s"
+        ],
+        "correctAnswer": "Ruth Winters’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Bricks and Daughters",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68237",
+        "question": "Who directed the April 2008 Casualty episode ‘Someone’s Lucky Night’?",
+        "answers": [
+            "Ian Barnes",
+            "Christopher King",
+            "Robert Bierman",
+            "Jon Sen"
+        ],
+        "correctAnswer": "Jon Sen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Someone's Lucky Night",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68238",
+        "question": "Who directed the April 2008 Casualty episode ‘The Great Pretenders’?",
+        "answers": [
+            "Jon Sen",
+            "Julie Edwards",
+            "Piotr Szkopiak",
+            "Nic Phillips"
+        ],
+        "correctAnswer": "Piotr Szkopiak",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: The Great Pretenders",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68239",
+        "question": "Which nurse tries to help Ruth improve her people skills in Casualty’s ‘Saturday Night Fever’?",
+        "answers": [
+            "Tess Bateman",
+            "Snezana Lalovic",
+            "Kelsey Phillips",
+            "Abs Denham"
+        ],
+        "correctAnswer": "Abs Denham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Saturday Night Fever",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68240",
+        "question": "What type of private clinic do Zoe and Marilyn try to persuade Charlie to open in Casualty’s ‘When Love Came to Town’?",
+        "answers": [
+            "A vaccination clinic",
+            "A sleep clinic",
+            "A dermatology clinic",
+            "A minor injuries clinic"
+        ],
+        "correctAnswer": "A minor injuries clinic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: When Love Came to Town",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68241",
+        "question": "Who directed the May 2008 Casualty episode ‘Opposing Forces’?",
+        "answers": [
+            "Peter Nicholson",
+            "Christopher King",
+            "Simon Massey",
+            "Edward Bennett"
+        ],
+        "correctAnswer": "Edward Bennett",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Opposing Forces",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68242",
+        "question": "Whose feelings for Maggie grow after she puts herself in danger in Casualty’s ‘Have a Go, Hero’?",
+        "answers": [
+            "Abs’s",
+            "Adam’s",
+            "Harry’s",
+            "Charlie’s"
+        ],
+        "correctAnswer": "Charlie’s",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Have a Go, Hero",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68243",
+        "question": "Which nurse is tempted by the promise of his own clinic in Casualty’s ‘Is She Really Going Out With Him?’?",
+        "answers": [
+            "Noel Garcia",
+            "Big Mac",
+            "Abs Denham",
+            "Charlie Fairhead"
+        ],
+        "correctAnswer": "Abs Denham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: Is She Really Going Out With Him?",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68244",
+        "question": "Who wrote the June 2008 Casualty episode ‘They May Not Mean to, But They Do’?",
+        "answers": [
+            "Paul Logue",
+            "Ian Kershaw",
+            "Jason Sutton",
+            "Martin Jameson"
+        ],
+        "correctAnswer": "Paul Logue",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: They May Not Mean to, But They Do",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68245",
+        "question": "Who wrote the July 2008 Casualty episode ‘I Can Hear the Grass Grow’?",
+        "answers": [
+            "Ellen Taylor",
+            "Dana Fainaru",
+            "Ian Kershaw",
+            "Paul Logue"
+        ],
+        "correctAnswer": "Ian Kershaw",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: I Can Hear the Grass Grow",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68246",
+        "question": "Who directed the July 2008 Casualty episode ‘Salt and Sugar’?",
+        "answers": [
+            "Julie Edwards",
+            "Edward Bennett",
+            "Peter Nicholson",
+            "Simon Massey"
+        ],
+        "correctAnswer": "Peter Nicholson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Salt and Sugar",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68247",
+        "question": "Who played Jessica’s son Lucas Anderson in Casualty’s ‘Paradise Lost’?",
+        "answers": [
+            "Eros Vlahos",
+            "Gregory Foreman",
+            "Danny Emes",
+            "Mykola Allen"
+        ],
+        "correctAnswer": "Danny Emes",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/characters/158737/casualty-lucas-anderson",
+            "Episode: Paradise Lost",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68248",
+        "question": "Which immigrant community does Jeff discover Snezana has been helping in Casualty’s ‘The Things We Do For...’?",
+        "answers": [
+            "Polish",
+            "Serbian",
+            "Romanian",
+            "Ukrainian"
+        ],
+        "correctAnswer": "Serbian",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: The Things We Do For...",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68249",
+        "question": "Whom does Charlie ask to look for another file in the first part of Casualty’s ‘This Mess We’re In’?",
+        "answers": [
+            "Noel Garcia",
+            "Big Mac",
+            "Abs Denham",
+            "Toby De Silva"
+        ],
+        "correctAnswer": "Noel Garcia",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: This Mess We're In – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68250",
+        "question": "What type of site is the scene of a disaster in the second part of Casualty’s ‘This Mess We’re In’?",
+        "answers": [
+            "A shopping centre",
+            "A sawmill",
+            "A railway yard",
+            "A quarry"
+        ],
+        "correctAnswer": "A quarry",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Major incident",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-22",
+            "Episode: This Mess We're In – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_22"
+        ]
+    },
+    {
+        "id": "tv_68251",
+        "question": "Who played Sammy Malone in the opening episode of Casualty’s ‘Farmead Menace’?",
+        "answers": [
+            "Finn Atkins",
+            "Adrianna Bertola",
+            "Amy Manson",
+            "Elize du Toit"
+        ],
+        "correctAnswer": "Finn Atkins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64801/casualty-23x01-farmead-menace-part-one",
+            "Episode: Farmead Menace – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68252",
+        "question": "Which actor played Ryan Malone in the first part of Casualty’s ‘Farmead Menace’?",
+        "answers": [
+            "Michael Socha",
+            "Bradley Gardner",
+            "Joseph Morgan",
+            "Danny Szam"
+        ],
+        "correctAnswer": "Michael Socha",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64801/casualty-23x01-farmead-menace-part-one",
+            "Episode: Farmead Menace – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68253",
+        "question": "Who directed the opening episode of Casualty’s ‘Farmead Menace’ in 2008?",
+        "answers": [
+            "Jon Sen",
+            "Keith Boak",
+            "Angus Jackson",
+            "Jim Loach"
+        ],
+        "correctAnswer": "Keith Boak",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://www.tvmaze.com/episodes/64801/casualty-23x01-farmead-menace-part-one",
+            "Episode: Farmead Menace – Part One",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68254",
+        "question": "Who wrote both parts of Casualty’s September 2008 opener ‘Farmead Menace’?",
+        "answers": [
+            "Jeff Povey",
+            "Mark Catley",
+            "Paul Logue",
+            "Michael Levine"
+        ],
+        "correctAnswer": "Mark Catley",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Farmead Menace – Part Two",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68255",
+        "question": "Who feels responsible after Stacey is accused of hurting a girl in Casualty’s ‘Interventions’?",
+        "answers": [
+            "Charlie Fairhead",
+            "Abs Denham",
+            "Nick Jordan",
+            "Tess Bateman"
+        ],
+        "correctAnswer": "Abs Denham",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Interventions",
+            "Source: https://www.holby.tv/s23-e3/"
+        ]
+    },
+    {
+        "id": "tv_68256",
+        "question": "Who co-wrote Casualty’s ‘Guilt Complex’ with Paul Logue?",
+        "answers": [
+            "Paul Campbell",
+            "Jason Sutton",
+            "Paul Jenkins",
+            "Mark Cairns"
+        ],
+        "correctAnswer": "Paul Campbell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Guilt Complex",
+            "Source: https://www.holby.tv/s23-e4/"
+        ]
+    },
+    {
+        "id": "tv_68257",
+        "question": "Whom does Dixie ask for help dealing with her problems in Casualty’s ‘Face Up’?",
+        "answers": [
+            "Curtis Cooper",
+            "Jeff Collier",
+            "Ben Harding",
+            "Nick Jordan"
+        ],
+        "correctAnswer": "Ben Harding",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Face Up",
+            "Source: https://www.holby.tv/s23-e5/"
+        ]
+    },
+    {
+        "id": "tv_68258",
+        "question": "Who directed the October 2008 Casualty episode ‘Hurt’?",
+        "answers": [
+            "Paul Murphy",
+            "Ian Barnes",
+            "Jim Loach",
+            "Jon Sen"
+        ],
+        "correctAnswer": "Jon Sen",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: Hurt",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68259",
+        "question": "Who tries to persuade Abs to stay in Casualty’s ‘There and Back Again’?",
+        "answers": [
+            "Nick Jordan",
+            "Tess Bateman",
+            "Adam Trueman",
+            "Charlie Fairhead"
+        ],
+        "correctAnswer": "Charlie Fairhead",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: There and Back Again",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68260",
+        "question": "Who played Taylor Blair in Casualty’s ‘The Evil That Men Do’?",
+        "answers": [
+            "Paul Barber",
+            "Sylvester McCoy",
+            "Mark Letheren",
+            "Tom Chadbon"
+        ],
+        "correctAnswer": "Paul Barber",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Guest cast",
+            "Source: https://www.tvmaze.com/episodes/64808/casualty-23x08-the-evil-that-men-do",
+            "Episode: The Evil That Men Do",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68261",
+        "question": "Who wrote the November 2008 Casualty episode ‘The Line of Fire’?",
+        "answers": [
+            "Michael Levine",
+            "Mark Cairns",
+            "David Bowker",
+            "Dana Fainaru"
+        ],
+        "correctAnswer": "Michael Levine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: The Line of Fire",
+            "Source: https://www.holby.tv/s23-e9/"
+        ]
+    },
+    {
+        "id": "tv_68262",
+        "question": "Which two doctors compete to impress Nick Jordan in Casualty’s ‘Impact’?",
+        "answers": [
+            "Adam and Zoe",
+            "Ruth and Toby",
+            "Sean and Jessica",
+            "Harry and Maggie"
+        ],
+        "correctAnswer": "Ruth and Toby",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Impact",
+            "Source: https://www.holby.tv/s23-e10/"
+        ]
+    },
+    {
+        "id": "tv_68263",
+        "question": "Which nurse does Zoe confront in Casualty’s ‘Own Personal Jesus’?",
+        "answers": [
+            "Tess Bateman",
+            "Jessica Harrison",
+            "Abby Evans",
+            "Kelsey Phillips"
+        ],
+        "correctAnswer": "Abby Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff storyline",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Own Personal Jesus",
+            "Source: https://www.holby.tv/s23-e11/"
+        ]
+    },
+    {
+        "id": "tv_68264",
+        "question": "Whom does Nick Jordan regret spending the night with in Casualty’s ‘Reality Bites’?",
+        "answers": [
+            "Alice Chantrey",
+            "Zoe Hanna",
+            "Ruth Winters",
+            "Jessica Harrison"
+        ],
+        "correctAnswer": "Ruth Winters",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Reality Bites",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68265",
+        "question": "Who directed ‘A Slip in Time’, first shown on Casualty in November 2008?",
+        "answers": [
+            "Will Sinclair",
+            "Suri Krishnamma",
+            "Angus Jackson",
+            "Roberto Bangura"
+        ],
+        "correctAnswer": "Suri Krishnamma",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: A Slip In Time",
+            "Source: https://www.holby.tv/s23-e13/"
+        ]
+    },
+    {
+        "id": "tv_68266",
+        "question": "Which colleague does Jessica tell she is pregnant after collapsing in Casualty’s ‘Happiness’?",
+        "answers": [
+            "Zoe Hanna",
+            "Kelsey Phillips",
+            "Ruth Winters",
+            "Tess Bateman"
+        ],
+        "correctAnswer": "Tess Bateman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: Happiness",
+            "Source: https://en.wikipedia.org/wiki/Casualty_series_23"
+        ]
+    },
+    {
+        "id": "tv_68267",
+        "question": "Who directed both episodes of Casualty’s Christmas 2008 weekend double bill ‘This Will Be Our Year’ and ‘Took a Long Time to Come’?",
+        "answers": [
+            "Suri Krishnamma",
+            "Paul Murphy",
+            "Will Sinclair",
+            "Roberto Bangura"
+        ],
+        "correctAnswer": "Roberto Bangura",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Production",
+            "Source: https://en.wikipedia.org/wiki/List_of_Casualty_episodes_(series_21%E2%80%9334)",
+            "Episode: This Will Be Our Year",
+            "Source: https://www.holby.tv/s23-e16/"
+        ]
+    },
+    {
+        "id": "tv_68268",
+        "question": "Who confronts Jessica about her affair with Adam in the first part of Casualty’s ‘My Last Day’?",
+        "answers": [
+            "Sean Anderson",
+            "Toby De Silva",
+            "Nick Jordan",
+            "Ben Harding"
+        ],
+        "correctAnswer": "Sean Anderson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Staff relationships",
+            "Source: https://www.pogdesign.co.uk/cat/Casualty/Season-23",
+            "Episode: My Last Day – Part One",
+            "Source: https://www.holby.tv/s23-e18/"
+        ]
+    },
+    {
+        "id": "tv_68269",
+        "question": "Which programme beat Casualty to Best Serial Drama at the inaugural Digital Spy Soap Awards in 2008?",
+        "answers": [
+            "The Bill",
+            "Doctors",
+            "Holby City",
+            "Waterloo Road"
+        ],
+        "correctAnswer": "The Bill",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Casualty",
+        "category": "TV",
+        "tags": [
+            "Programme: Casualty",
+            "UK broadcast: 2008",
+            "Casualty (2008)",
+            "Awards",
+            "Source: https://www.digitalspy.com/soaps/a92054/digital-spy-soap-awards-2008-the-winners/"
+        ]
     }
 ];

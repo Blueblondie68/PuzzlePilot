@@ -770,55 +770,57 @@ The BAFTA win and Inside Soap Awards nomination are covered by IDs 65294–65295
 
 | UK broadcast | Episode | Questions and IDs | Coverage | Further research |
 | --- | --- | --- | --- | --- |
-| 5 Jan | [Broken Homes](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65296, 65297, 65298, 65299 | arrival, career, patient cases, cast | Confirm crash locations and hitchhiker guest credits |
-| 12 Jan | [Adrenaline Rush](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65300, 65301, 65302 | rescues, storyline, cast | Chocolate factory location and Lewis’s guest credit |
+| 5 Jan | [Broken Homes](https://en.wikipedia.org/wiki/Casualty_series_22) | 6 · 65296, 65297, 65298, 65299, 68224, 68225 | arrival, career, patient cases, cast, guest cast, staff storyline | Confirm crash locations and hitchhiker guest credits |
+| 12 Jan | [Adrenaline Rush](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65300, 65301, 65302, 68226 | rescues, storyline, cast, guest cast | Chocolate factory location and Lewis’s guest credit |
 | 19 Jan | [Take it Back](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65303, 65304 | career, patient cases | Workshop filming and guest credits |
-| 26 Jan | [Where's the Art in Heartache](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65305, 65306 | accidents, departure | Bridge filming site, Ruby and Chloe’s cast credits |
-| 2 Feb | [Before a Fall](https://en.wikipedia.org/wiki/Casualty_series_22) | 1 · 65307 | patient cases | Confirm the patient and family guest credits |
-| 9 Feb | [Sex and Death](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65308, 65309, 65310 | storyline, career, production | Check diary chronology and guest credits |
-| 16 Feb | [Say Say My Playmate](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65311, 65312 | birth, accidents | Pub filming and guest family credits |
-| 1 Mar | [Silent All These Years](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65313, 65314, 65315, 65316 | storyline, patient cases, cast | Confirm injured girl and her mother’s guest credits |
-| 8 Mar | [Thicker than Water](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65317, 65318 | production, storyline | Verify on-screen title against listings also using To Serve and Protect |
-| 15 Mar | [Diamond Dogs](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65319, 65320, 65321 | return, family, career | Confirm dog owner and victim credits |
-| 22 Mar | [Face the World](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65322, 65323 | storyline, career | Corroborate wake venue and case guest credits |
-| 29 Mar | [To Thine Own Self Be True](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65324, 65325, 65326 | accidents, career | Boxing location and performer credits |
-| 5 Apr | [Bricks and Daughters](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65327, 65328 | career, return | Hostel filming and Emanuel’s guest credit |
-| 12 Apr | [Someone's Lucky Night](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65329, 65330 | storyline, guest characters | Guest credits for the stag-night and returning patient cases |
+| 26 Jan | [Where's the Art in Heartache](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65305, 65306, 68227 | accidents, departure, staff storyline | Bridge filming site, Ruby and Chloe’s cast credits |
+| 2 Feb | [Before a Fall](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65307, 68228 | patient cases, staff storyline | Confirm the patient and family guest credits |
+| 9 Feb | [Sex and Death](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65308, 65309, 65310, 68229 | storyline, career, production, guest cast | Check diary chronology and guest credits |
+| 16 Feb | [Say Say My Playmate](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65311, 65312, 68230 | birth, accidents, patient cases | Pub filming and guest family credits |
+| 1 Mar | [Silent All These Years](https://en.wikipedia.org/wiki/Casualty_series_22) | 5 · 65313, 65314, 65315, 65316, 68231 | storyline, patient cases, cast, production | Confirm injured girl and her mother’s guest credits |
+| 8 Mar | [Thicker than Water](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65317, 65318, 68232 | production, storyline, staff storyline | Verify on-screen title against listings also using To Serve and Protect |
+| 15 Mar | [Diamond Dogs](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65319, 65320, 65321, 68233 | return, family, career, patient cases | Confirm dog owner and victim credits |
+| 22 Mar | [Face the World](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65322, 65323, 68234 | storyline, career, production | Corroborate wake venue and case guest credits |
+| 29 Mar | [To Thine Own Self Be True](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65324, 65325, 65326, 68235 | accidents, career, staff relationships | Boxing location and performer credits |
+| 5 Apr | [Bricks and Daughters](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65327, 65328, 68236 | career, return, staff storyline | Hostel filming and Emanuel’s guest credit |
+| 12 Apr | [Someone's Lucky Night](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65329, 65330, 68237 | storyline, guest characters, production | Guest credits for the stag-night and returning patient cases |
 | 19 Apr | [Walk the Line](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65331, 65332 | patient cases, family | Corroborate Daz and Terry’s guest credits |
-| 26 Apr | [The Great Pretenders](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65333, 65334 | career, relationship | Family guest roles and fire filming location |
+| 26 Apr | [The Great Pretenders](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65333, 65334, 68238 | career, relationship, production | Family guest roles and fire filming location |
 | 3 May | [Love Is...](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65335, 65336 | relationship, patient cases | Corroborate Rose and David’s casting |
-| 10 May | [Saturday Night Fever](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65337, 65338 | storyline, patient cases | Link named cast to the concert and park stories |
-| 17 May | [When Love Came to Town](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65339, 65340 | patient cases, storyline | Confirm hotel location and supporting guest cast |
-| 31 May | [Opposing Forces](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65341, 65342, 65343 | career, guest characters, patient cases | Convention filming and guest credits |
-| 7 Jun | [Have a Go, Hero](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65344, 65345 | patient cases, career | Corroborate clinical referral subplot and family guest credits |
-| 14 Jun | [Is She Really Going Out With Him?](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65346, 65347 | patient cases, accidents | Confirm Sheila and Howard’s guest credits |
-| 28 Jun | [They May Not Mean to, But They Do](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65348, 65349 | family, patient cases | Shopping centre location and guest cast |
-| 5 Jul | [I Can Hear the Grass Grow](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65350, 65351 | patient cases, guest characters | Corroborate Nigel and the crash family’s credits |
-| 12 Jul | [Salt and Sugar](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65352, 65353 | patient cases, family | Confirm clinic guest credits and Holly’s treatment outcome |
-| 19 Jul | [Paradise Lost](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65354, 65355 | accidents, storyline | Verify crossing location and patient guest credits |
-| 26 Jul | [The Things We Do For...](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65356, 65357 | career, patient outcomes | Nursing-home filming location and guest credits |
-| 2 Aug | [This Mess We're In – Part One](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65358, 65359 | storyline, major incidents | Quarry location and guest credits |
-| 9 Aug | [This Mess We're In – Part Two](https://en.wikipedia.org/wiki/Casualty_series_22) | 2 · 65360, 65361 | departure, storyline | Corroborate post-inquest scenes and quarry guest credits |
-| 13 Sep | [Farmead Menace – Part One](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65362, 65363 | major incidents, production | Confirm estate filming location and guest credits |
-| 14 Sep | [Farmead Menace – Part Two](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65364, 65365 | rescues, storyline | Confirm rescue account and filming credits |
-| 20 Sep | [Interventions](https://www.holby.tv/s23-e3/) | 4 · 65366, 65367, 65368, 65369 | crossover, arrival, storyline, cast | Verify the underpass location and young patient credits |
-| 27 Sep | [Guilt Complex](https://www.holby.tv/s23-e4/) | 2 · 65370, 65371 | patient cases, storyline | Corroborate Penny and Jean’s guest credits |
-| 4 Oct | [Face Up](https://www.holby.tv/s23-e5/) | 3 · 65372, 65373, 65374 | return, storyline, relationship | Verify further Farmead fallout and minor cast |
-| 11 Oct | [Hurt](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65375, 65376 | storyline, production | Expand patient cases from a detailed recap |
-| 18 Oct | [There and Back Again](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65377, 65378 | departure, storyline | Confirm final episode supporting cast and locations |
-| 25 Oct | [The Evil That Men Do](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65379, 65380, 65381 | arrival, production, cast | Confirm bedside cases and Jay’s arrival timeline |
-| 1 Nov | [The Line of Fire](https://www.holby.tv/s23-e9/) | 3 · 65382, 65383, 65384 | patient cases, family | Corroborate young asthma patient and guest credits |
-| 8 Nov | [Impact](https://www.holby.tv/s23-e10/) | 3 · 65385, 65386, 65387 | accidents, storyline, patient outcomes | Road crash location and teenagers’ credits |
-| 15 Nov | [Own Personal Jesus](https://www.holby.tv/s23-e11/) | 3 · 65388, 65389, 65390 | major incidents, personal history, departure | Confirm patient names and departure details |
-| 22 Nov | [Reality Bites](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65391, 65392 | storyline, relationship | Expand events surrounding the documentary screening |
-| 29 Nov | [A Slip In Time](https://www.holby.tv/s23-e13/) | 3 · 65393, 65394, 65395 | guest characters, family, storyline | Confirm family crash guests and filming location |
-| 6 Dec | [Happiness](https://en.wikipedia.org/wiki/Casualty_series_23) | 2 · 65396, 65397 | relationship, production | Corroborate additional patient stories and credits |
+| 10 May | [Saturday Night Fever](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65337, 65338, 68239 | storyline, patient cases, staff storyline | Link named cast to the concert and park stories |
+| 17 May | [When Love Came to Town](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65339, 65340, 68240 | patient cases, storyline, staff storyline | Confirm hotel location and supporting guest cast |
+| 31 May | [Opposing Forces](https://en.wikipedia.org/wiki/Casualty_series_22) | 4 · 65341, 65342, 65343, 68241 | career, guest characters, patient cases, production | Convention filming and guest credits |
+| 7 Jun | [Have a Go, Hero](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65344, 65345, 68242 | patient cases, career, staff relationships | Corroborate clinical referral subplot and family guest credits |
+| 14 Jun | [Is She Really Going Out With Him?](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65346, 65347, 68243 | patient cases, accidents, staff storyline | Confirm Sheila and Howard’s guest credits |
+| 28 Jun | [They May Not Mean to, But They Do](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65348, 65349, 68244 | family, patient cases, production | Shopping centre location and guest cast |
+| 5 Jul | [I Can Hear the Grass Grow](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65350, 65351, 68245 | patient cases, guest characters, production | Corroborate Nigel and the crash family’s credits |
+| 12 Jul | [Salt and Sugar](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65352, 65353, 68246 | patient cases, family, production | Confirm clinic guest credits and Holly’s treatment outcome |
+| 19 Jul | [Paradise Lost](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65354, 65355, 68247 | accidents, storyline, guest cast | Verify crossing location and patient guest credits |
+| 26 Jul | [The Things We Do For...](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65356, 65357, 68248 | career, patient outcomes, staff storyline | Nursing-home filming location and guest credits |
+| 2 Aug | [This Mess We're In – Part One](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65358, 65359, 68249 | storyline, major incidents, staff storyline | Quarry location and guest credits |
+| 9 Aug | [This Mess We're In – Part Two](https://en.wikipedia.org/wiki/Casualty_series_22) | 3 · 65360, 65361, 68250 | departure, storyline, major incident | Corroborate post-inquest scenes and quarry guest credits |
+| 13 Sep | [Farmead Menace – Part One](https://en.wikipedia.org/wiki/Casualty_series_23) | 5 · 65362, 65363, 68251, 68252, 68253 | major incidents, production, guest cast | Confirm estate filming location and guest credits |
+| 14 Sep | [Farmead Menace – Part Two](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65364, 65365, 68254 | rescues, storyline, production | Confirm rescue account and filming credits |
+| 20 Sep | [Interventions](https://www.holby.tv/s23-e3/) | 5 · 65366, 65367, 65368, 65369, 68255 | crossover, arrival, storyline, cast, staff storyline | Verify the underpass location and young patient credits |
+| 27 Sep | [Guilt Complex](https://www.holby.tv/s23-e4/) | 3 · 65370, 65371, 68256 | patient cases, storyline, production | Corroborate Penny and Jean’s guest credits |
+| 4 Oct | [Face Up](https://www.holby.tv/s23-e5/) | 4 · 65372, 65373, 65374, 68257 | return, storyline, relationship, staff storyline | Verify further Farmead fallout and minor cast |
+| 11 Oct | [Hurt](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65375, 65376, 68258 | storyline, production | Expand patient cases from a detailed recap |
+| 18 Oct | [There and Back Again](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65377, 65378, 68259 | departure, storyline, staff storyline | Confirm final episode supporting cast and locations |
+| 25 Oct | [The Evil That Men Do](https://en.wikipedia.org/wiki/Casualty_series_23) | 4 · 65379, 65380, 65381, 68260 | arrival, production, cast, guest cast | Confirm bedside cases and Jay’s arrival timeline |
+| 1 Nov | [The Line of Fire](https://www.holby.tv/s23-e9/) | 4 · 65382, 65383, 65384, 68261 | patient cases, family, production | Corroborate young asthma patient and guest credits |
+| 8 Nov | [Impact](https://www.holby.tv/s23-e10/) | 4 · 65385, 65386, 65387, 68262 | accidents, storyline, patient outcomes, staff storyline | Road crash location and teenagers’ credits |
+| 15 Nov | [Own Personal Jesus](https://www.holby.tv/s23-e11/) | 4 · 65388, 65389, 65390, 68263 | major incidents, personal history, departure, staff storyline | Confirm patient names and departure details |
+| 22 Nov | [Reality Bites](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65391, 65392, 68264 | storyline, relationship, staff relationships | Expand events surrounding the documentary screening |
+| 29 Nov | [A Slip In Time](https://www.holby.tv/s23-e13/) | 4 · 65393, 65394, 65395, 68265 | guest characters, family, storyline, production | Confirm family crash guests and filming location |
+| 6 Dec | [Happiness](https://en.wikipedia.org/wiki/Casualty_series_23) | 3 · 65396, 65397, 68266 | relationship, production, staff relationships | Corroborate additional patient stories and credits |
 | 13 Dec | [Doing the Right Thing](https://www.holby.tv/s23-e15/) | 2 · 65398, 65399 | storyline, career | Confirm Alex and Jessica’s supporting scenes and cases |
-| 20 Dec | [This Will Be Our Year](https://www.holby.tv/s23-e16/) | 2 · 65400, 65401 | accidents, patient cases | Identify patient and guest cast in festive episode |
+| 20 Dec | [This Will Be Our Year](https://www.holby.tv/s23-e16/) | 3 · 65400, 65401, 68267 | accidents, patient cases, production | Identify patient and guest cast in festive episode |
 | 21 Dec | [Took a Long Time to Come](https://www.holby.tv/s23-e17/) | 2 · 65402, 65403 | personal history, relationship | Confirm Christmas patient case names and locations |
-| 27 Dec | [My Last Day – Part One](https://www.holby.tv/s23-e18/) | 2 · 65404, 65405 | accidents, production | Corroborate rowing boat filming site and party credits |
+| 27 Dec | [My Last Day – Part One](https://www.holby.tv/s23-e18/) | 3 · 65404, 65405, 68268 | accidents, production, staff relationships | Corroborate rowing boat filming site and party credits |
 
 Two further items cover the 28 June Weakest Link charity special and the Inside Soap Best Drama nomination, IDs 65406–65407.
+
+Second-pass factual programme coverage adds tv_68269.
 
 ## 2009 · Pack 1184
 
