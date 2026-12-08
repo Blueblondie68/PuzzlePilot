@@ -652,6 +652,726 @@ const questions = [
       "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_24577",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which song was Alex Warren's first major-label single in September 2022?",
+    "answers": [
+      "Yard Sale",
+      "Give You Love",
+      "Headlights",
+      "Chasing Shadows"
+    ],
+    "correctAnswer": "Headlights",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography",
+      "Source: https://www.youtube.com/watch?v=9wXV2fvXD6A"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24578",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Complete the title of a 2021 Alex Warren single: Screaming _____.",
+    "answers": [
+      "Inside",
+      "Underwater",
+      "Outside",
+      "Aloud"
+    ],
+    "correctAnswer": "Underwater",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24579",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Complete the title of Alex Warren's 2021 single: Remember Me _____.",
+    "answers": [
+      "Happy",
+      "Always",
+      "Tonight",
+      "Forever"
+    ],
+    "correctAnswer": "Happy",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24580",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which 2023 single by Alex Warren takes its title from a sale of household possessions?",
+    "answers": [
+      "Headlights",
+      "Give You Love",
+      "Change Your Mind",
+      "Yard Sale"
+    ],
+    "correctAnswer": "Yard Sale",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24581",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What was Alex Warren's first entry on the UK Official Singles Chart in March 2024?",
+    "answers": [
+      "Headlights",
+      "Save You a Seat",
+      "Before You Leave Me",
+      "Chasing Shadows"
+    ],
+    "correctAnswer": "Before You Leave Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24582",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What was the UK Official Singles Chart peak of Save You a Seat?",
+    "answers": [
+      "Number 50",
+      "Number 93",
+      "Number 19",
+      "Number 35"
+    ],
+    "correctAnswer": "Number 93",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24583",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which British singer featured on an alternative version of Carry You Home released in August 2024?",
+    "answers": [
+      "Ella Henderson",
+      "Anne-Marie",
+      "Becky Hill",
+      "Jess Glynne"
+    ],
+    "correctAnswer": "Ella Henderson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://musicbrainz.org/release/ca890800-a436-4965-968a-32fcc345d533",
+      "Source: https://dutchcharts.nl/artist/Alex_Warren"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24584",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which Jonas Brothers member recorded a version of Burning Down with Alex Warren in 2024?",
+    "answers": [
+      "Nick Jonas",
+      "Kevin Jonas",
+      "Frankie Jonas",
+      "Joe Jonas"
+    ],
+    "correctAnswer": "Joe Jonas",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.youtube.com/watch?v=4zcvNOJTC9s",
+      "Source: https://dutchcharts.nl/artist/Alex_Warren"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24585",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "How many tracks were on the original 2024 release You'll Be Alright, Kid (Chapter 1)?",
+    "answers": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-chapter-1-alex-warren/sbe8jfsjrlkpb",
+      "Source: https://musicbrainz.org/release/69efc1d5-34e9-43c1-8aee-7d176a9798a5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24586",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which instrument is Adam Yaron credited with playing on both Catch My Breath and Yard Sale?",
+    "answers": [
+      "Trumpet",
+      "Harmonica",
+      "Cello",
+      "Flute"
+    ],
+    "correctAnswer": "Harmonica",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24587",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Who co-wrote Chasing Shadows with Alex Warren and Adam Yaron?",
+    "answers": [
+      "Nolan Sipe",
+      "John Ryan",
+      "Ray Dalton",
+      "Jason DeFord"
+    ],
+    "correctAnswer": "Nolan Sipe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24588",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which drummer is credited on Burning Down and Yard Sale?",
+    "answers": [
+      "Josh Freese",
+      "Aaron Sterling",
+      "Matt Chamberlain",
+      "Dan Bailey"
+    ],
+    "correctAnswer": "Dan Bailey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24589",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Who mixed the original recording of Before You Leave Me?",
+    "answers": [
+      "Alex Ghenea",
+      "Manny Marroquin",
+      "Pedro Calloni",
+      "John O'Mahoney"
+    ],
+    "correctAnswer": "Pedro Calloni",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24590",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which musician is credited with string arrangements, cello and viola on First Time on Earth?",
+    "answers": [
+      "Chase Potter",
+      "Tiger Darrow",
+      "Tiffany Ibáñez Weiss",
+      "Dan Bailey"
+    ],
+    "correctAnswer": "Tiger Darrow",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24591",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which instrument does Enzo Ianello play on Getaway Car?",
+    "answers": [
+      "Electric guitar",
+      "Violin",
+      "Piano",
+      "Trumpet"
+    ],
+    "correctAnswer": "Electric guitar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24592",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which member of BLACKPINK collaborated with Alex Warren on On My Mind?",
+    "answers": [
+      "Jennie",
+      "Lisa",
+      "Jisoo",
+      "Rosé"
+    ],
+    "correctAnswer": "Rosé",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Collaborations",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24593",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which two producers are credited on the 2025 recording On My Mind?",
+    "answers": [
+      "Adam Yaron and Ryan Tedder",
+      "Jack Antonoff and Dan Nigro",
+      "Ammo and John Ryan",
+      "Max Martin and Shellback"
+    ],
+    "correctAnswer": "Ammo and John Ryan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24594",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What UK Official Singles Chart peak did On My Mind reach?",
+    "answers": [
+      "Number 3",
+      "Number 37",
+      "Number 9",
+      "Number 20"
+    ],
+    "correctAnswer": "Number 37",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24595",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which real name is listed in the songwriting credits for Jelly Roll on Bloodline?",
+    "answers": [
+      "Jason DeFord",
+      "Austin Post",
+      "Colson Baker",
+      "Ben Haggerty"
+    ],
+    "correctAnswer": "Jason DeFord",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24596",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which Alex Warren album track includes brass musician Jesse McGinty and trumpet player Michael Cordone?",
+    "answers": [
+      "Who I Am",
+      "Everything",
+      "The Outside",
+      "You Can't Stop This"
+    ],
+    "correctAnswer": "You Can't Stop This",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24597",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which number did Eternity reach on the UK Official Singles Chart?",
+    "answers": [
+      "Number 9",
+      "Number 15",
+      "Number 3",
+      "Number 23"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24598",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which date in August 2026 was WILDCHILD released?",
+    "answers": [
+      "7 August",
+      "28 August",
+      "14 August",
+      "21 August"
+    ],
+    "correctAnswer": "28 August",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Albums",
+      "Source: https://austore.alexwarrenofficial.com/products/wildchild-digital-download",
+      "Source: https://music.apple.com/us/album/wildchild/6773456078"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24599",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which song opens the standard edition of WILDCHILD?",
+    "answers": [
+      "Emerald Eyes",
+      "Passenger",
+      "Rescuer",
+      "Same Stars"
+    ],
+    "correctAnswer": "Emerald Eyes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://shop.alexwarrenofficial.com/products/wildchild-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24600",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which song immediately follows Emerald Eyes on WILDCHILD?",
+    "answers": [
+      "Passenger",
+      "Fever Dream",
+      "Last Time",
+      "Same Stars"
+    ],
+    "correctAnswer": "Same Stars",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Album tracks",
+      "Source: https://shop.alexwarrenofficial.com/products/wildchild-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24601",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Complete the title of a WILDCHILD track: I Miss You _____.",
+    "answers": [
+      "Now",
+      "Already",
+      "More",
+      "Again"
+    ],
+    "correctAnswer": "More",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Missing Word",
+      "Source: https://shop.alexwarrenofficial.com/products/wildchild-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24602",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which WILDCHILD song incorporates beatboxing and vocal percussion according to Apple Music's album description?",
+    "answers": [
+      "Cry Wolf",
+      "Won't Go Back Again",
+      "Emerald Eyes",
+      "Passenger"
+    ],
+    "correctAnswer": "Won't Go Back Again",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "Recording",
+      "Source: https://music.apple.com/us/album/wildchild/6773456078"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24603",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What was the UK Official Singles Chart peak of Fever Dream?",
+    "answers": [
+      "Number 3",
+      "Number 8",
+      "Number 12",
+      "Number 20"
+    ],
+    "correctAnswer": "Number 3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24604",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What was the UK Official Singles Chart peak of Fine Place to Die?",
+    "answers": [
+      "Number 3",
+      "Number 10",
+      "Number 39",
+      "Number 20"
+    ],
+    "correctAnswer": "Number 20",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24605",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What was the UK Official Singles Chart peak of Passenger?",
+    "answers": [
+      "Number 8",
+      "Number 14",
+      "Number 22",
+      "Number 35"
+    ],
+    "correctAnswer": "Number 22",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24606",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "What was the UK Official Singles Chart peak of Rescuer?",
+    "answers": [
+      "Number 7",
+      "Number 39",
+      "Number 15",
+      "Number 26"
+    ],
+    "correctAnswer": "Number 39",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/alex-warren/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_24607",
+    "category": "Music",
+    "topic": "Alex Warren",
+    "question": "Which position did WILDCHILD achieve on the main UK Official Albums Chart?",
+    "answers": [
+      "Number 1",
+      "Number 2",
+      "Number 5",
+      "Number 10"
+    ],
+    "correctAnswer": "Number 1",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Alex Warren",
+      "Artist: Alex Warren",
+      "Pop/Rock",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/alex-warren-number-1-album-wildchild/"
+    ],
+    "dailyEligible": true
   }
 ];
 
