@@ -1485,5 +1485,1613 @@ module.exports = [
             "Awards",
             "Source: https://www.bafta.org/awards/television/?award-year=2004"
         ]
+    },
+    {
+        "id": "tv_69447",
+        "question": "In Holby City’s ‘Baptism of Fire’, which new Keller nurse arrives late after spending the night with Peter Hodges?",
+        "answers": [
+            "Chrissie Williams",
+            "Mickie Hendrie",
+            "Lisa Fox",
+            "Donna Jackson"
+        ],
+        "correctAnswer": "Donna Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Arrivals",
+            "Episode: Baptism of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232131/holby-city-6x24-baptism-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69448",
+        "question": "In Holby City’s ‘Baptism of Fire’, which position does Ric suggest that Kath apply for?",
+        "answers": [
+            "Clinical Director",
+            "Ward Sister on Darwin",
+            "Clinical Matron",
+            "Director of Midwifery"
+        ],
+        "correctAnswer": "Clinical Matron",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Baptism of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232131/holby-city-6x24-baptism-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69449",
+        "question": "In Holby City’s ‘Baptism of Fire’, what complication leads Mubbs to recommend a Caesarean section for Keesha Richards?",
+        "answers": [
+            "Pre-eclampsia",
+            "Placenta praevia",
+            "A breech presentation",
+            "A transverse lie"
+        ],
+        "correctAnswer": "A breech presentation",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Baptism of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232131/holby-city-6x24-baptism-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69450",
+        "question": "In Holby City’s ‘Baptism of Fire’, what operation brings Howard Martin to Keller?",
+        "answers": [
+            "A coronary bypass",
+            "A blood vessel graft in his leg",
+            "A kidney transplant",
+            "A hip replacement"
+        ],
+        "correctAnswer": "A blood vessel graft in his leg",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Baptism of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232131/holby-city-6x24-baptism-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69451",
+        "question": "In Holby City’s ‘Baptism of Fire’, who plays Howard Martin?",
+        "answers": [
+            "Femi Oguns",
+            "Paul Panting",
+            "George Layton",
+            "Dominic Mafham"
+        ],
+        "correctAnswer": "George Layton",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Baptism of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232131/holby-city-6x24-baptism-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69452",
+        "question": "In Holby City’s ‘Baptism of Fire’, who plays maternity patient Keesha Richards?",
+        "answers": [
+            "Evelyn Duah",
+            "Johanne Murdock",
+            "Joanne Farrell",
+            "Rebecca Raybone"
+        ],
+        "correctAnswer": "Evelyn Duah",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Baptism of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232131/holby-city-6x24-baptism-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69453",
+        "question": "In Holby City’s ‘Under Pressure’, who interviews for the Clinical Matron job as well as Kath?",
+        "answers": [
+            "Lisa Fox",
+            "Donna Jackson",
+            "Chrissie Williams",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Under Pressure",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232132/holby-city-6x25-under-pressure"
+        ]
+    },
+    {
+        "id": "tv_69454",
+        "question": "In Holby City’s ‘Under Pressure’, which organ is involved in the transplant for the Palfrey twins?",
+        "answers": [
+            "A lung",
+            "A liver",
+            "A kidney",
+            "A heart"
+        ],
+        "correctAnswer": "A lung",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Under Pressure",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232132/holby-city-6x25-under-pressure"
+        ]
+    },
+    {
+        "id": "tv_69455",
+        "question": "In Holby City’s ‘Under Pressure’, what does Ric suspect caused Jack Fenton's rare cancer?",
+        "answers": [
+            "Exposure to a banned chemical at work",
+            "A virus contracted overseas",
+            "Radiation from a previous operation",
+            "An inherited gene mutation"
+        ],
+        "correctAnswer": "Exposure to a banned chemical at work",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Under Pressure",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232132/holby-city-6x25-under-pressure"
+        ]
+    },
+    {
+        "id": "tv_69456",
+        "question": "In Holby City’s ‘Under Pressure’, who gives Mickie free rein to handle her first solo delivery?",
+        "answers": [
+            "Ric Griffin",
+            "Tom Campbell-Gore",
+            "Mubbs Hussein",
+            "Owen Davis"
+        ],
+        "correctAnswer": "Owen Davis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Births",
+            "Episode: Under Pressure",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232132/holby-city-6x25-under-pressure"
+        ]
+    },
+    {
+        "id": "tv_69457",
+        "question": "In Holby City’s ‘Under Pressure’, who plays Jack Fenton?",
+        "answers": [
+            "Christopher Bisson",
+            "Ifan Meredith",
+            "Donald Pickering",
+            "Billy Carter"
+        ],
+        "correctAnswer": "Ifan Meredith",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Under Pressure",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232132/holby-city-6x25-under-pressure"
+        ]
+    },
+    {
+        "id": "tv_69458",
+        "question": "In Holby City’s ‘Under Pressure’, who wrote the episode about the Palfrey twins?",
+        "answers": [
+            "Paul Coates",
+            "Andrew Holden",
+            "Paul Cornell",
+            "Neil McKay"
+        ],
+        "correctAnswer": "Paul Cornell",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Under Pressure",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232132/holby-city-6x25-under-pressure"
+        ]
+    },
+    {
+        "id": "tv_69459",
+        "question": "In Holby City’s ‘Pastures New’, who organises Kath Fox's leaving party at the bar?",
+        "answers": [
+            "Donna Jackson",
+            "Lisa Fox",
+            "Chrissie Williams",
+            "Rosie Sattar"
+        ],
+        "correctAnswer": "Donna Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Departures",
+            "Episode: Pastures New",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232133/holby-city-6x26-pastures-new"
+        ]
+    },
+    {
+        "id": "tv_69460",
+        "question": "In Holby City’s ‘Pastures New’, whose heart transplant finally goes ahead after Ed interferes with the paperwork?",
+        "answers": [
+            "Robert Pullman's",
+            "Vince Armstrong's",
+            "Ron Collins's",
+            "George Keating's"
+        ],
+        "correctAnswer": "George Keating's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Pastures New",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232133/holby-city-6x26-pastures-new"
+        ]
+    },
+    {
+        "id": "tv_69461",
+        "question": "In Holby City’s ‘Pastures New’, whom does Jess break up with?",
+        "answers": [
+            "Carl Stoves",
+            "Ed Keating",
+            "Larry Phillips",
+            "Robert Pullman"
+        ],
+        "correctAnswer": "Robert Pullman",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Pastures New",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232133/holby-city-6x26-pastures-new"
+        ]
+    },
+    {
+        "id": "tv_69462",
+        "question": "In Holby City’s ‘Pastures New’, why do Rosie and Mubbs split up?",
+        "answers": [
+            "He refuses to attend a custody hearing",
+            "He accepts a job overseas",
+            "He loses his temper with her daughters",
+            "She discovers that he has gambled away her savings"
+        ],
+        "correctAnswer": "He loses his temper with her daughters",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Pastures New",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232133/holby-city-6x26-pastures-new"
+        ]
+    },
+    {
+        "id": "tv_69463",
+        "question": "In Holby City’s ‘Pastures New’, whose sperm would be used in the IVF treatment Lilly Morton is considering?",
+        "answers": [
+            "An anonymous donor's",
+            "Her late husband's",
+            "Carl Stoves's",
+            "Her former husband's brother's"
+        ],
+        "correctAnswer": "Her late husband's",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Pastures New",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232133/holby-city-6x26-pastures-new"
+        ]
+    },
+    {
+        "id": "tv_69464",
+        "question": "In Holby City’s ‘Pastures New’, who plays Lilly Morton?",
+        "answers": [
+            "Jaye Griffiths",
+            "Hilary Hamilton",
+            "Angela Douglas",
+            "Alexandra Weaver"
+        ],
+        "correctAnswer": "Jaye Griffiths",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Pastures New",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232133/holby-city-6x26-pastures-new"
+        ]
+    },
+    {
+        "id": "tv_69465",
+        "question": "In Holby City’s ‘Pastures New’, who plays Carl Stoves?",
+        "answers": [
+            "Dominic Mafham",
+            "Ben Illis",
+            "Joseph Beattie",
+            "Nicholas Pinnock"
+        ],
+        "correctAnswer": "Nicholas Pinnock",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Pastures New",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232133/holby-city-6x26-pastures-new"
+        ]
+    },
+    {
+        "id": "tv_69466",
+        "question": "In Holby City’s ‘Past Caring’, what is the job of the man who tries to blackmail Ed about the altered transplant tests?",
+        "answers": [
+            "Laboratory technician",
+            "Hospital solicitor",
+            "Anaesthetist",
+            "Porter"
+        ],
+        "correctAnswer": "Laboratory technician",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Investigation",
+            "Episode: Past Caring",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232134/holby-city-6x27-past-caring"
+        ]
+    },
+    {
+        "id": "tv_69467",
+        "question": "In Holby City’s ‘Past Caring’, what does Ric remove from Elinor Morton's stomach?",
+        "answers": [
+            "A bag of heroin",
+            "A swallowed razor blade",
+            "A loose dental plate",
+            "A packet of cocaine"
+        ],
+        "correctAnswer": "A packet of cocaine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Past Caring",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232134/holby-city-6x27-past-caring"
+        ]
+    },
+    {
+        "id": "tv_69468",
+        "question": "In Holby City’s ‘Past Caring’, who plays patient Elinor Morton before later joining as Jac Naylor?",
+        "answers": [
+            "Alexandra Weaver",
+            "Sara Stephens",
+            "Suzan Sylvester",
+            "Rosie Marcel"
+        ],
+        "correctAnswer": "Rosie Marcel",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Past Caring",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232134/holby-city-6x27-past-caring"
+        ]
+    },
+    {
+        "id": "tv_69469",
+        "question": "In Holby City’s ‘Past Caring’, what does Robert Pullman claim caused the injury that brings him back to Holby?",
+        "answers": [
+            "A kitchen accident",
+            "A rugby tackle",
+            "A bicycle accident",
+            "A fall from a ladder"
+        ],
+        "correctAnswer": "A bicycle accident",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Past Caring",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232134/holby-city-6x27-past-caring"
+        ]
+    },
+    {
+        "id": "tv_69470",
+        "question": "In Holby City’s ‘Past Caring’, who plays Tania Burgess, the schoolgirl Owen finds is pregnant?",
+        "answers": [
+            "Sara Stephens",
+            "Alexandra Weaver",
+            "Julie Peasgood",
+            "Jane Wall"
+        ],
+        "correctAnswer": "Alexandra Weaver",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Past Caring",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232134/holby-city-6x27-past-caring"
+        ]
+    },
+    {
+        "id": "tv_69471",
+        "question": "In Holby City’s ‘Past Caring’, who directed the episode in which Ed is blackmailed over his father's transplant?",
+        "answers": [
+            "Simon Massey",
+            "Indra Bhose",
+            "James Strong",
+            "Simon Meyers"
+        ],
+        "correctAnswer": "Indra Bhose",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: Past Caring",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232134/holby-city-6x27-past-caring"
+        ]
+    },
+    {
+        "id": "tv_69472",
+        "question": "In Holby City’s ‘When Lightning Strikes Twice’, where does Rosie tell Mubbs that she loves him and persuade him to stay?",
+        "answers": [
+            "In the hospital chapel",
+            "In the car park",
+            "In the staff bar",
+            "In his flat"
+        ],
+        "correctAnswer": "In the car park",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: When Lightning Strikes Twice",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232135/holby-city-6x28-when-lightning-strikes-twice"
+        ]
+    },
+    {
+        "id": "tv_69473",
+        "question": "In Holby City’s ‘When Lightning Strikes Twice’, which form of anaesthesia does Tom propose for a bypass patient too weak for a general anaesthetic?",
+        "answers": [
+            "An epidural",
+            "Local anaesthetic at the incision",
+            "Intravenous sedation alone",
+            "A spinal block"
+        ],
+        "correctAnswer": "An epidural",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: When Lightning Strikes Twice",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232135/holby-city-6x28-when-lightning-strikes-twice"
+        ]
+    },
+    {
+        "id": "tv_69474",
+        "question": "In Holby City’s ‘When Lightning Strikes Twice’, who spots that a patient with oesophageal damage has bulimia?",
+        "answers": [
+            "Rosie Sattar",
+            "Chrissie Williams",
+            "Lisa Fox",
+            "Donna Jackson"
+        ],
+        "correctAnswer": "Donna Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: When Lightning Strikes Twice",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232135/holby-city-6x28-when-lightning-strikes-twice"
+        ]
+    },
+    {
+        "id": "tv_69475",
+        "question": "In Holby City’s ‘When Lightning Strikes Twice’, which maternity patient has a miscarriage after being diagnosed with multiple sclerosis?",
+        "answers": [
+            "Jenny Hallow",
+            "Alison Gray",
+            "Julie Sweeny",
+            "Francis Hudson"
+        ],
+        "correctAnswer": "Alison Gray",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: When Lightning Strikes Twice",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232135/holby-city-6x28-when-lightning-strikes-twice"
+        ]
+    },
+    {
+        "id": "tv_69476",
+        "question": "In Holby City’s ‘When Lightning Strikes Twice’, who plays heart patient Glen Holiwell?",
+        "answers": [
+            "Ben Elliot",
+            "Richard Burke",
+            "Sean Francis",
+            "Ian Reddington"
+        ],
+        "correctAnswer": "Ian Reddington",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: When Lightning Strikes Twice",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232135/holby-city-6x28-when-lightning-strikes-twice"
+        ]
+    },
+    {
+        "id": "tv_69477",
+        "question": "In Holby City’s ‘When Lightning Strikes Twice’, who wrote the episode in which Tom proposes a bypass under epidural anaesthesia?",
+        "answers": [
+            "Paula Webb",
+            "Paul Cornell",
+            "Joe Ainsworth",
+            "Rob Fraser"
+        ],
+        "correctAnswer": "Paula Webb",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: When Lightning Strikes Twice",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232135/holby-city-6x28-when-lightning-strikes-twice"
+        ]
+    },
+    {
+        "id": "tv_69478",
+        "question": "In Holby City’s ‘In the Line of Fire’, where is Diane advising on surgical technique during a live-fire exercise?",
+        "answers": [
+            "A prison hospital",
+            "An army field hospital",
+            "An air ambulance base",
+            "A naval training ship"
+        ],
+        "correctAnswer": "An army field hospital",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Setting",
+            "Episode: In the Line of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232136/holby-city-6x29-in-the-line-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69479",
+        "question": "In Holby City’s ‘In the Line of Fire’, who plays Colonel Humphries?",
+        "answers": [
+            "Dylan Charles",
+            "Anthony Daniels",
+            "Saeed Jaffrey",
+            "Luke de Woolfson"
+        ],
+        "correctAnswer": "Anthony Daniels",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: In the Line of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232136/holby-city-6x29-in-the-line-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69480",
+        "question": "In Holby City’s ‘In the Line of Fire’, who plays Vikas Vidyarthi?",
+        "answers": [
+            "Ashok Kumar",
+            "Gareth Glen",
+            "Anthony Daniels",
+            "Saeed Jaffrey"
+        ],
+        "correctAnswer": "Saeed Jaffrey",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: In the Line of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232136/holby-city-6x29-in-the-line-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69481",
+        "question": "In Holby City’s ‘In the Line of Fire’, which existing condition makes Madu Vidyarthi's pregnancy especially risky?",
+        "answers": [
+            "A previous stroke",
+            "A weak heart",
+            "Epilepsy",
+            "Kidney failure"
+        ],
+        "correctAnswer": "A weak heart",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: In the Line of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232136/holby-city-6x29-in-the-line-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69482",
+        "question": "In Holby City’s ‘In the Line of Fire’, why does Lisa tell Mubbs that Owen cannot operate on Madu?",
+        "answers": [
+            "Owen has been drinking",
+            "Owen has been suspended",
+            "Owen has injured his hand",
+            "Owen has developed a fever"
+        ],
+        "correctAnswer": "Owen has been drinking",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Staff storylines",
+            "Episode: In the Line of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232136/holby-city-6x29-in-the-line-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69483",
+        "question": "In Holby City’s ‘In the Line of Fire’, who directed Diane's army field hospital episode?",
+        "answers": [
+            "Indra Bhose",
+            "Simon Massey",
+            "James Strong",
+            "James Erskine"
+        ],
+        "correctAnswer": "James Erskine",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: In the Line of Fire",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232136/holby-city-6x29-in-the-line-of-fire"
+        ]
+    },
+    {
+        "id": "tv_69484",
+        "question": "In Holby City’s ‘Night Fever’, how does Robert get back into Jess's flat?",
+        "answers": [
+            "He uses keys he stole from her",
+            "He poses as a delivery driver",
+            "He persuades a neighbour to let him in",
+            "He climbs through a window"
+        ],
+        "correctAnswer": "He uses keys he stole from her",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Staff storylines",
+            "Episode: Night Fever",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232137/holby-city-6x30-night-fever"
+        ]
+    },
+    {
+        "id": "tv_69485",
+        "question": "In Holby City’s ‘Night Fever’, who saves Robert in theatre before learning what happened at the flat?",
+        "answers": [
+            "Ed Keating",
+            "Will Curtis",
+            "Ric Griffin",
+            "Tom Campbell-Gore"
+        ],
+        "correctAnswer": "Ric Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: Night Fever",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232137/holby-city-6x30-night-fever"
+        ]
+    },
+    {
+        "id": "tv_69486",
+        "question": "In Holby City’s ‘Night Fever’, which condition do Ric and Diane diagnose in nightclub singer Chantelle Mills?",
+        "answers": [
+            "Coeliac disease",
+            "Crohn's disease",
+            "Diverticular disease",
+            "Appendicitis"
+        ],
+        "correctAnswer": "Crohn's disease",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Night Fever",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232137/holby-city-6x30-night-fever"
+        ]
+    },
+    {
+        "id": "tv_69487",
+        "question": "In Holby City’s ‘Night Fever’, what type of pregnancy is Rosanna Webb found to have?",
+        "answers": [
+            "Twin",
+            "Ectopic",
+            "Molar",
+            "Post-term"
+        ],
+        "correctAnswer": "Ectopic",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Night Fever",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232137/holby-city-6x30-night-fever"
+        ]
+    },
+    {
+        "id": "tv_69488",
+        "question": "In Holby City’s ‘Night Fever’, who plays Chantelle Mills?",
+        "answers": [
+            "Debbie Arnold",
+            "Gay Hamilton",
+            "Alison Mac",
+            "Lois Winstone"
+        ],
+        "correctAnswer": "Lois Winstone",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Night Fever",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232137/holby-city-6x30-night-fever"
+        ]
+    },
+    {
+        "id": "tv_69489",
+        "question": "In Holby City’s ‘Night Fever’, who plays Phil Locke?",
+        "answers": [
+            "Joseph Beattie",
+            "Chris Jarman",
+            "Paul Reynolds",
+            "Matthew Tait"
+        ],
+        "correctAnswer": "Paul Reynolds",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Night Fever",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232137/holby-city-6x30-night-fever"
+        ]
+    },
+    {
+        "id": "tv_69490",
+        "question": "In Holby City’s ‘Out of Control’, which new registrar starts work at Holby?",
+        "answers": [
+            "Will Curtis",
+            "Peter Hodges",
+            "Paul Rose",
+            "Ed Keating"
+        ],
+        "correctAnswer": "Will Curtis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Arrivals",
+            "Episode: Out of Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232138/holby-city-6x31-out-of-control"
+        ]
+    },
+    {
+        "id": "tv_69491",
+        "question": "In Holby City’s ‘Out of Control’, who asks Owen Davis out after his reconciliation with Mubbs?",
+        "answers": [
+            "Chrissie Williams",
+            "Lisa Fox",
+            "Diane Lloyd",
+            "Donna Jackson"
+        ],
+        "correctAnswer": "Diane Lloyd",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Relationships",
+            "Episode: Out of Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232138/holby-city-6x31-out-of-control"
+        ]
+    },
+    {
+        "id": "tv_69492",
+        "question": "In Holby City’s ‘Out of Control’, which virus associated with George Keating's donor heart prompts Zubin's suspicions?",
+        "answers": [
+            "Epstein–Barr virus",
+            "Norovirus",
+            "Cytomegalovirus",
+            "Influenza"
+        ],
+        "correctAnswer": "Cytomegalovirus",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Out of Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232138/holby-city-6x31-out-of-control"
+        ]
+    },
+    {
+        "id": "tv_69493",
+        "question": "In Holby City’s ‘Out of Control’, which patient gives birth while her injured son Russell is also in hospital?",
+        "answers": [
+            "Rosanna Webb",
+            "Avril Coulter",
+            "Georgia Sheldon",
+            "Cherise Patterson"
+        ],
+        "correctAnswer": "Avril Coulter",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Births",
+            "Episode: Out of Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232138/holby-city-6x31-out-of-control"
+        ]
+    },
+    {
+        "id": "tv_69494",
+        "question": "In Holby City’s ‘Out of Control’, who plays Avril Coulter?",
+        "answers": [
+            "Sandra Voe",
+            "Annie Farr",
+            "Race Davies",
+            "Josie Lawrence"
+        ],
+        "correctAnswer": "Josie Lawrence",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Out of Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232138/holby-city-6x31-out-of-control"
+        ]
+    },
+    {
+        "id": "tv_69495",
+        "question": "In Holby City’s ‘Out of Control’, who plays Russell Coulter?",
+        "answers": [
+            "Matthew Tait",
+            "Nathan Constance",
+            "Simon Chadwick",
+            "Gerard Kearns"
+        ],
+        "correctAnswer": "Gerard Kearns",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Out of Control",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232138/holby-city-6x31-out-of-control"
+        ]
+    },
+    {
+        "id": "tv_69496",
+        "question": "In Holby City’s ‘The Eleventh Commandment’, what does Tom recommend before Faruq Ahmed is considered for a heart transplant?",
+        "answers": [
+            "Transfer him for immediate surgery",
+            "Stop all medication",
+            "Try other treatments first",
+            "Put him at the top of the waiting list"
+        ],
+        "correctAnswer": "Try other treatments first",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: The Eleventh Commandment",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232139/holby-city-6x32-the-eleventh-commandment"
+        ]
+    },
+    {
+        "id": "tv_69497",
+        "question": "In Holby City’s ‘The Eleventh Commandment’, who spots that Ed has moved Faruq up the transplant list and reports it to Ric?",
+        "answers": [
+            "Mubbs Hussein",
+            "Will Curtis",
+            "Zubin Khan",
+            "Owen Davis"
+        ],
+        "correctAnswer": "Zubin Khan",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Investigation",
+            "Episode: The Eleventh Commandment",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232139/holby-city-6x32-the-eleventh-commandment"
+        ]
+    },
+    {
+        "id": "tv_69498",
+        "question": "In Holby City’s ‘The Eleventh Commandment’, what brings Sami to AAU when Mubbs is planning to propose to Rosie?",
+        "answers": [
+            "A bleeding ulcer",
+            "A head injury",
+            "A severe asthma attack",
+            "A broken wrist"
+        ],
+        "correctAnswer": "A bleeding ulcer",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: The Eleventh Commandment",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232139/holby-city-6x32-the-eleventh-commandment"
+        ]
+    },
+    {
+        "id": "tv_69499",
+        "question": "In Holby City’s ‘The Eleventh Commandment’, which maternity patient goes into premature labour while Mubbs investigates signs of cancer?",
+        "answers": [
+            "Avril Coulter",
+            "Georgia Sheldon",
+            "Nadia Ahmed",
+            "Cherise Patterson"
+        ],
+        "correctAnswer": "Cherise Patterson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient outcomes",
+            "Episode: The Eleventh Commandment",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232139/holby-city-6x32-the-eleventh-commandment"
+        ]
+    },
+    {
+        "id": "tv_69500",
+        "question": "In Holby City’s ‘The Eleventh Commandment’, who plays Faruq Ahmed?",
+        "answers": [
+            "Nadim Sawalha",
+            "Nitin Ganatra",
+            "Nathan Constance",
+            "Edward Hardwicke"
+        ],
+        "correctAnswer": "Nadim Sawalha",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: The Eleventh Commandment",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232139/holby-city-6x32-the-eleventh-commandment"
+        ]
+    },
+    {
+        "id": "tv_69501",
+        "question": "In Holby City’s ‘The Eleventh Commandment’, who shares the writing credit with Debbie O’Malley?",
+        "answers": [
+            "Paul Cornell",
+            "Peter Jukes",
+            "Rob Fraser",
+            "Matt Parker"
+        ],
+        "correctAnswer": "Matt Parker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Production",
+            "Episode: The Eleventh Commandment",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232139/holby-city-6x32-the-eleventh-commandment"
+        ]
+    },
+    {
+        "id": "tv_69502",
+        "question": "In Holby City’s ‘If You Can't Do the Time’, who gives evidence that contradicts Ed's account at his suspension hearing?",
+        "answers": [
+            "Lisa Fox",
+            "Donna Jackson",
+            "Chrissie Williams",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Chrissie Williams",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Investigation",
+            "Episode: If You Can't Do the Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232140/holby-city-6x33-if-you-cant-do-the-time"
+        ]
+    },
+    {
+        "id": "tv_69503",
+        "question": "In Holby City’s ‘If You Can't Do the Time’, what operation is under way when Tom continues without Mick Sheldon's permission?",
+        "answers": [
+            "Separation of his conjoined twins",
+            "A kidney transplant for his daughter",
+            "A heart transplant for his son",
+            "A Caesarean section for his wife"
+        ],
+        "correctAnswer": "Separation of his conjoined twins",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: If You Can't Do the Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232140/holby-city-6x33-if-you-cant-do-the-time"
+        ]
+    },
+    {
+        "id": "tv_69504",
+        "question": "In Holby City’s ‘If You Can't Do the Time’, which surgeon is forced to resign after continuing the twins' operation?",
+        "answers": [
+            "Tom Campbell-Gore",
+            "Ric Griffin",
+            "Will Curtis",
+            "Zubin Khan"
+        ],
+        "correctAnswer": "Tom Campbell-Gore",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Departures",
+            "Episode: If You Can't Do the Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232140/holby-city-6x33-if-you-cant-do-the-time"
+        ]
+    },
+    {
+        "id": "tv_69505",
+        "question": "In Holby City’s ‘If You Can't Do the Time’, who takes Kath's former Ward Sister post on Keller?",
+        "answers": [
+            "Lisa Fox",
+            "Chrissie Williams",
+            "Diane Lloyd",
+            "Donna Jackson"
+        ],
+        "correctAnswer": "Lisa Fox",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: If You Can't Do the Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232140/holby-city-6x33-if-you-cant-do-the-time"
+        ]
+    },
+    {
+        "id": "tv_69506",
+        "question": "In Holby City’s ‘If You Can't Do the Time’, who plays Ruth Manders?",
+        "answers": [
+            "Sarah Winman",
+            "Jan Chappell",
+            "Annie Farr",
+            "Sandra Voe"
+        ],
+        "correctAnswer": "Sandra Voe",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: If You Can't Do the Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232140/holby-city-6x33-if-you-cant-do-the-time"
+        ]
+    },
+    {
+        "id": "tv_69507",
+        "question": "In Holby City’s ‘If You Can't Do the Time’, who plays Ruth's husband Roy Manders?",
+        "answers": [
+            "Simon Chadwick",
+            "Nadim Sawalha",
+            "Edward Hardwicke",
+            "Michael Cochrane"
+        ],
+        "correctAnswer": "Edward Hardwicke",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: If You Can't Do the Time",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232140/holby-city-6x33-if-you-cant-do-the-time"
+        ]
+    },
+    {
+        "id": "tv_69508",
+        "question": "In Holby City’s ‘Striking a Chord’, whom does Mubbs tell Chrissie was the father of her baby Amanda?",
+        "answers": [
+            "Tom Campbell-Gore",
+            "Ed Keating",
+            "Owen Davis",
+            "Mubbs Hussein"
+        ],
+        "correctAnswer": "Owen Davis",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Family",
+            "Episode: Striking a Chord",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232141/holby-city-6x34-striking-a-chord"
+        ]
+    },
+    {
+        "id": "tv_69509",
+        "question": "In Holby City’s ‘Striking a Chord’, who turns up late on Lisa's first day in charge of Keller?",
+        "answers": [
+            "Mickie Hendrie",
+            "Tricia Williams",
+            "Donna Jackson",
+            "Chrissie Williams"
+        ],
+        "correctAnswer": "Donna Jackson",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Career",
+            "Episode: Striking a Chord",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232141/holby-city-6x34-striking-a-chord"
+        ]
+    },
+    {
+        "id": "tv_69510",
+        "question": "In Holby City’s ‘Striking a Chord’, why does John Dunne resist the cancer treatment Will recommends?",
+        "answers": [
+            "He has already had it twice",
+            "He is waiting for a transplant",
+            "He fears it could damage his career",
+            "He wants to move to another country that day"
+        ],
+        "correctAnswer": "He fears it could damage his career",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Striking a Chord",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232141/holby-city-6x34-striking-a-chord"
+        ]
+    },
+    {
+        "id": "tv_69511",
+        "question": "In Holby City’s ‘Striking a Chord’, how is Gayle Horton injured between her maternity appointment and her admission to AAU?",
+        "answers": [
+            "She is hurt in a fire",
+            "She is run down in a road accident",
+            "She is injured in a lift failure",
+            "She falls down the hospital stairs"
+        ],
+        "correctAnswer": "She is run down in a road accident",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Patient cases",
+            "Episode: Striking a Chord",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232141/holby-city-6x34-striking-a-chord"
+        ]
+    },
+    {
+        "id": "tv_69512",
+        "question": "In Holby City’s ‘Striking a Chord’, who plays Gayle's husband Sean Horton?",
+        "answers": [
+            "Steve Toussaint",
+            "Elliot Stedman",
+            "Michael Cochrane",
+            "Brian Peck"
+        ],
+        "correctAnswer": "Steve Toussaint",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Striking a Chord",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232141/holby-city-6x34-striking-a-chord"
+        ]
+    },
+    {
+        "id": "tv_69513",
+        "question": "In Holby City’s ‘Striking a Chord’, who plays former surgeon John Dunne?",
+        "answers": [
+            "Brian Peck",
+            "Edward Hardwicke",
+            "Michael Cochrane",
+            "Steve Toussaint"
+        ],
+        "correctAnswer": "Michael Cochrane",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "UK broadcast: 2004",
+            "Holby City (2004)",
+            "Guest cast",
+            "Episode: Striking a Chord",
+            "Source: https://epguides.com/holbycity/guide.shtml",
+            "Source: https://www.tvmaze.com/episodes/232141/holby-city-6x34-striking-a-chord"
+        ]
     }
 ];

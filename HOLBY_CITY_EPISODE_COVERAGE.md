@@ -13,7 +13,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2001 | 3002 | 113 questions · all broadcasts indexed |
 | 2002 | 3003 | 139 questions · all broadcasts indexed |
 | 2003 | 3004 | 313 questions · through 30 December |
-| 2004 | 3005 | 62 questions · through 9 March |
+| 2004 | 3005 | 129 questions · through 25 May |
 | 2005 | 3006 | Reserved |
 | 2006 | 3007 | Reserved |
 | 2007 | 3008 | Reserved |
@@ -252,6 +252,17 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 24 Feb | [S06E21 Honour Thy Father](https://www.tvmaze.com/episodes/232128/holby-city-6x21-honour-thy-father) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69428, tv_69429, tv_69430, tv_69431, tv_69432 | guest cast, patient cases, patient outcomes, production | Verify the nightclub filming site, the identity of John Smith and Claudia’s diagnosis. |
 | 02 Mar | [S06E22 The Kindness of Strangers](https://www.tvmaze.com/episodes/232129/holby-city-6x22-kindness-of-strangers) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69433, tv_69434, tv_69435, tv_69436, tv_69437, tv_69438, tv_69439 | guest cast, patient cases, patient outcomes, relationships | Verify Bradley’s diagnosis and the outcome of Diane’s safeguarding concern. |
 | 09 Mar | [S06E23 The Heart of the Matter](https://www.tvmaze.com/episodes/232130/holby-city-6x23-the-heart-of-the-matter) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69440, tv_69441, tv_69442, tv_69443, tv_69444, tv_69445 | guest cast, investigation, patient cases, patient outcomes | Verify Ron’s transplant outcome and the circumstances of Robert’s crash. |
+| 16 Mar | [S06E24 Baptism of Fire](https://www.tvmaze.com/episodes/232131/holby-city-6x24-baptism-of-fire) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69447, tv_69448, tv_69449, tv_69450, tv_69451, tv_69452 | arrivals, career, guest cast, patient cases | Verify the outcome of Keesha’s delivery and Howard’s surgery. |
+| 23 Mar | [S06E25 Under Pressure](https://www.tvmaze.com/episodes/232132/holby-city-6x25-under-pressure) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69453, tv_69454, tv_69455, tv_69456, tv_69457, tv_69458 | births, career, guest cast, patient cases, production | Verify the precise sequence and outcome of the twins’ transplant and Jack’s occupational exposure. |
+| 30 Mar | [S06E26 Pastures New](https://www.tvmaze.com/episodes/232133/holby-city-6x26-pastures-new) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69459, tv_69460, tv_69461, tv_69462, tv_69463, tv_69464, tv_69465 | departures, guest cast, patient cases, patient outcomes, relationships | Verify the IVF decision and George’s recovery following transplantation. |
+| 06 Apr | [S06E27 Past Caring](https://www.tvmaze.com/episodes/232134/holby-city-6x27-past-caring) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69466, tv_69467, tv_69468, tv_69469, tv_69470, tv_69471 | guest cast, investigation, patient cases, production | Verify the final outcomes for Elinor and Tania, and original billing of the lab technician. |
+| 13 Apr | [S06E28 When Lightning Strikes Twice](https://www.tvmaze.com/episodes/232135/holby-city-6x28-when-lightning-strikes-twice) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69472, tv_69473, tv_69474, tv_69475, tv_69476, tv_69477 | guest cast, patient cases, patient outcomes, production, relationships | The guide assigns both the bypass and oesophageal cases to Glen. Verify patient identities and operative outcome. |
+| 20 Apr | [S06E29 In the Line of Fire](https://www.tvmaze.com/episodes/232136/holby-city-6x29-in-the-line-of-fire) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69478, tv_69479, tv_69480, tv_69481, tv_69482, tv_69483 | guest cast, patient cases, production, setting, staff storylines | Verify the military filming location, the casualties’ outcomes and Madu’s delivery. |
+| 27 Apr | [S06E30 Night Fever](https://www.tvmaze.com/episodes/232137/holby-city-6x30-night-fever) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69484, tv_69485, tv_69486, tv_69487, tv_69488, tv_69489 | guest cast, patient cases, patient outcomes, staff storylines | Verify the bankruptcy court filming location and Rosanna’s treatment outcome. |
+| 04 Apr | [S06E31 Out of Control](https://www.tvmaze.com/episodes/232138/holby-city-6x31-out-of-control) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69490, tv_69491, tv_69492, tv_69493, tv_69494, tv_69495 | arrivals, births, guest cast, patient cases, relationships | Verify George’s subsequent recovery and the outcome of Russell’s injuries. |
+| 11 May | [S06E32 The Eleventh Commandment](https://www.tvmaze.com/episodes/232139/holby-city-6x32-the-eleventh-commandment) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69496, tv_69497, tv_69498, tv_69499, tv_69500, tv_69501 | guest cast, investigation, patient cases, patient outcomes, production | Verify Faruq’s treatment after the suspension and the outcome of Cherise’s premature labour. |
+| 18 May | [S06E33 If You Can't Do the Time](https://www.tvmaze.com/episodes/232140/holby-city-6x33-if-you-cant-do-the-time) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69502, tv_69503, tv_69504, tv_69505, tv_69506, tv_69507 | career, departures, guest cast, investigation, patient cases | Verify the twins’ individual outcomes and Ruth’s surgical management. |
+| 25 May | [S06E34 Striking a Chord](https://www.tvmaze.com/episodes/232141/holby-city-6x34-striking-a-chord) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69508, tv_69509, tv_69510, tv_69511, tv_69512, tv_69513 | career, family, guest cast, patient cases | Verify John’s treatment decision and the outcomes for Gayle and her pregnancy. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2004) · tv_69446.
 
@@ -261,4 +272,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2004, Pack 3005. Continue with Series 6 Episode 24, Baptism of Fire, first broadcast 16 March 2004. Next candidate ID is tv_69447.
+2004, Pack 3005. Continue with Series 6 Episode 35, In at the Deep End, first broadcast 1 June 2004. Next candidate ID is tv_69514.
