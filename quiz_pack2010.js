@@ -259,7 +259,8 @@ const questions = [
       "UK music",
       "EPs",
       "Source: https://music.amazon.com/albums/B07N3V2MPN",
-      "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893"
+      "Source: https://music.apple.com/us/album/three-moods-of-the-noisettes-ep/1449914893",
+      "Source: https://transgressiverecords.com/artist/noisettes/"
     ],
     "dailyEligible": true
   },
@@ -817,7 +818,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Missing title words",
-      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/"
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262"
     ],
     "dailyEligible": true
   },
@@ -840,7 +842,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Missing title words",
-      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/"
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262"
     ],
     "dailyEligible": true
   },
@@ -863,7 +866,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Album tracks",
-      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/"
+      "Source: https://www.capitalfm.com/artists/the-noisettes/news/wild-young-hearts/",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262"
     ],
     "dailyEligible": true
   },
@@ -1049,7 +1053,8 @@ const questions = [
       "UK music",
       "Film soundtracks",
       "Source: https://www.qobuz.com/gb-en/album/bande-originale-de-film-the-twilight-saga-breaking-dawn-bill-condon-2011-carter-burwell/0075679968371",
-      "Source: https://www.radiotimes.com/movies/twilight-soundtrack-full-song-list/"
+      "Source: https://www.radiotimes.com/movies/twilight-soundtrack-full-song-list/",
+      "Source: https://transgressiverecords.com/artist/noisettes/"
     ],
     "dailyEligible": true
   },
@@ -2045,7 +2050,8 @@ const questions = [
       "Artist: Noisettes",
       "UK music",
       "Cover versions",
-      "Source: https://www.coverville.com/artist/noisettes/"
+      "Source: https://www.coverville.com/artist/noisettes/",
+      "Source: https://www.coverville.com/album/express-yourself-by-noisettes/"
     ],
     "dailyEligible": true
   },
@@ -2115,6 +2121,285 @@ const questions = [
       "UK music",
       "Solo careers",
       "Source: https://whynow.co.uk/read/shingai-interview"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25216",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which London record label released IWE as a single in 2006?",
+    "answers": [
+      "Factory Records",
+      "Island Records",
+      "Transgressive Records",
+      "Mute Records"
+    ],
+    "correctAnswer": "Transgressive Records",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Record labels",
+      "Source: https://transgressiverecords.com/artist/noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25217",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What was the title of the digital EP announced in December 2006 before Noisettes' first album?",
+    "answers": [
+      "Three Moods of the Noisettes",
+      "What's the Time Mini-Wolf?",
+      "Contact Sessions",
+      "Wild Young Hearts Live"
+    ],
+    "correctAnswer": "What's the Time Mini-Wolf?",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "EPs",
+      "Source: https://drownedinsound.com/news/1423513",
+      "Source: https://musicbrainz.org/artist/5221de81-b3cb-48d6-8e60-7c04b5daf02a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25218",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who produced the album recording of Scratch Your Name?",
+    "answers": [
+      "Sam Williams",
+      "Jim Abbiss",
+      "Charlie Francis",
+      "Clif Norrell"
+    ],
+    "correctAnswer": "Sam Williams",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/nz-en/album/whats-the-time-mr-wolf-noisettes/zkgzspgjh7ndc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25219",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who is credited as recording engineer on the Noisettes album version of Never Forget You?",
+    "answers": [
+      "Paul Alger",
+      "Dave Eve",
+      "Robert Gatley",
+      "Ewan Davies"
+    ],
+    "correctAnswer": "Ewan Davies",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/dk-en/album/wild-young-hearts-noisettes/0060252703262"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25220",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which musical film's 2009 soundtrack album includes Noisettes' Io Bacio... Tu Baci?",
+    "answers": [
+      "Hairspray",
+      "Mamma Mia!",
+      "Nine",
+      "Burlesque"
+    ],
+    "correctAnswer": "Nine",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Film soundtracks",
+      "Source: https://music.apple.com/us/album/nine-original-motion-picture-soundtrack/1443222857",
+      "Source: https://www.qobuz.com/us-en/album/nine-various-artists/0060252727501"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25221",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song originally recorded by The Killers did Noisettes cover for Radio 1's Live Lounge, Volume 4?",
+    "answers": [
+      "Human",
+      "When You Were Young",
+      "Spaceman",
+      "Read My Mind"
+    ],
+    "correctAnswer": "When You Were Young",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Cover versions",
+      "Source: https://www.musicmagpie.co.uk/store/products/radio-1s-live-lounge-volume-4/",
+      "Source: https://www.onbuy.com/gb/p/radio-1s-live-lounge-volume-4~p1140365/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25222",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which song by The Clash was covered for the 2006 Strummerville charity single featuring Noisettes among its contributors?",
+    "answers": [
+      "Janie Jones",
+      "London Calling",
+      "White Riot",
+      "Rock the Casbah"
+    ],
+    "correctAnswer": "Janie Jones",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Charity recordings",
+      "Source: https://www.nme.com/news/music/the-libertines-233-1354428"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25223",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which footwear company commissioned Noisettes' 2010 Buzzcocks cover as part of its 50th anniversary campaign?",
+    "answers": [
+      "Converse",
+      "Clarks",
+      "Timberland",
+      "Dr. Martens"
+    ],
+    "correctAnswer": "Dr. Martens",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Advertising",
+      "Source: https://www.teenvogue.com/story/win-an-exclusive-signed-vinyl-from-the-noisettes-courtesy-of-dr-martens"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25224",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which remix team produced a dance remix of Noisettes' Ever Fallen in Love in 2010?",
+    "answers": [
+      "Wideboys",
+      "Freemasons",
+      "7th Heaven",
+      "Cahill"
+    ],
+    "correctAnswer": "7th Heaven",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Remixes",
+      "Source: https://www.7hproductions.com/7th-heaven-remix-noisettes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25225",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who directed the 2009 Never Forget You music video?",
+    "answers": [
+      "Ollie Evans",
+      "Paul Gore",
+      "Kinga Burza",
+      "Sarah Chatfield"
+    ],
+    "correctAnswer": "Paul Gore",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Music videos",
+      "Source: https://www.promonews.tv/videos/2009/05/20/noisettes%E2%80%99-never-forget-you-paul-gore/2614"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25226",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "What is the title of Shingai's debut solo EP, released in 2019?",
+    "answers": [
+      "Ancient Futures",
+      "Too Bold",
+      "Final Call",
+      "Contact"
+    ],
+    "correctAnswer": "Ancient Futures",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Solo careers",
+      "Source: https://www.earthsonic.org/artists/shingai"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25227",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which house music producer collaborated with Shingai on Hey Hey?",
+    "answers": [
+      "Armand Van Helden",
+      "David Guetta",
+      "Roger Sanchez",
+      "Denis Ferrer"
+    ],
+    "correctAnswer": "Denis Ferrer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.earthsonic.org/artists/shingai"
     ],
     "dailyEligible": true
   }
