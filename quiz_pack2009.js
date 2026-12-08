@@ -277,7 +277,8 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/64142/alessandra/"
+      "Source: https://www.officialcharts.com/artist/64142/alessandra/",
+      "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/20230526/750140/"
     ],
     "dailyEligible": true
   },
@@ -300,7 +301,8 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "International charts",
-      "Source: https://www.officialcharts.com/artist/64142/alessandra/"
+      "Source: https://www.officialcharts.com/artist/64142/alessandra/",
+      "Source: https://www.officialcharts.com/charts/irish-singles-chart/20230526/ie7501/"
     ],
     "dailyEligible": true
   },
@@ -508,7 +510,8 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "EPs",
-      "Source: https://kommunikasjon.ntb.no/pressemelding/18719711/alessandra-slipper-ep-en-peperoncina-en-feiring-av-dualitet-styrke-og-selvinnsikt?lang=no&publisherId=6987388"
+      "Source: https://kommunikasjon.ntb.no/pressemelding/18719711/alessandra-slipper-ep-en-peperoncina-en-feiring-av-dualitet-styrke-og-selvinnsikt?lang=no&publisherId=6987388",
+      "Source: https://music.apple.com/us/album/peperoncina-ep/1848244759"
     ],
     "dailyEligible": true
   },
@@ -1040,7 +1043,8 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Remixes",
-      "Source: https://www.kworb.net/spotify/artist/35HMF6Y8dSzNfeJs3X65fw_songs.html"
+      "Source: https://www.kworb.net/spotify/artist/35HMF6Y8dSzNfeJs3X65fw_songs.html",
+      "Source: https://kommunikasjon.ntb.no/pressemelding/17969845/alessandra-far-med-seg-hitmaskinen-gabry-ponte-pa-ny-remix-av-queen-of-kings?publisherId=6987388"
     ],
     "dailyEligible": true
   },
@@ -1063,7 +1067,8 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Remixes",
-      "Source: https://www.kworb.net/spotify/artist/35HMF6Y8dSzNfeJs3X65fw_songs.html"
+      "Source: https://www.kworb.net/spotify/artist/35HMF6Y8dSzNfeJs3X65fw_songs.html",
+      "Source: https://www.universalmusic.it/popular-music/album/queen-of-kings_36274547116/"
     ],
     "dailyEligible": true
   },
@@ -1133,7 +1138,8 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Eurovision",
-      "Source: https://www.eurovision.com/eurovision-song-contest/liverpool-2023/participants/alessandra/"
+      "Source: https://www.eurovision.com/eurovision-song-contest/liverpool-2023/participants/alessandra/",
+      "Source: https://twelvepoints.tv/songs/2023-no"
     ],
     "dailyEligible": true
   },
@@ -1180,6 +1186,122 @@ const questions = [
       "Pop",
       "Songwriting",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25120",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which certification did Queen of Kings receive in Norway on 22 March 2023?",
+    "answers": [
+      "Gold",
+      "Silver",
+      "Diamond",
+      "Platinum"
+    ],
+    "correctAnswer": "Platinum",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Certification",
+      "Source: https://ifpi.no/trofe/trofeoversikt/?searchterm=Queen"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25121",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which Alessandra single was awarded platinum certification in Norway on 24 November 2023?",
+    "answers": [
+      "Narcissist",
+      "Toscana",
+      "Pretty Devil",
+      "Heavy"
+    ],
+    "correctAnswer": "Pretty Devil",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Certification",
+      "Source: https://ifpi.no/trofe/trofeoversikt/?limit=0&pg=6"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25122",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Which two producers are credited on Alessandra's 2025 recording Non Stop?",
+    "answers": [
+      "Jarly and Alfred Haavelsrud",
+      "Anders Nilsen and Mathias Nilsen",
+      "Henning Olerud and Stanley Ferdinandez",
+      "James Birt and Cj Philip"
+    ],
+    "correctAnswer": "Anders Nilsen and Mathias Nilsen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Production",
+      "Source: https://www.universalmusic.it/popular-music/album/non-stop_38030626124/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25123",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "Under which name is the producer of Alessandra's 2025 single Language of Love credited?",
+    "answers": [
+      "Heviteemu",
+      "Kygo",
+      "Matoma",
+      "Tungevaag"
+    ],
+    "correctAnswer": "Heviteemu",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Production",
+      "Source: https://www.universalmusic.it/popular-music/album/language-of-love_37976310216/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25124",
+    "category": "Music",
+    "topic": "Alessandra Mele",
+    "question": "What was the name of Alessandra's 2025 tour promoted alongside the Peperoncina EP?",
+    "answers": [
+      "The Queen of Kings Tour",
+      "The Language of Love Tour",
+      "The Best Year Tour",
+      "The Queen Is Back Tour"
+    ],
+    "correctAnswer": "The Queen Is Back Tour",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alessandra Mele",
+      "Artist: Alessandra Mele",
+      "Pop",
+      "Touring",
+      "Source: https://linktr.ee/alessandramusic",
+      "Source: https://www.mediterraneangirlsinmusic.com/post/interview-alessandra-mele-peperoncina"
     ],
     "dailyEligible": true
   }
