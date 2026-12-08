@@ -903,7 +903,7 @@ const questions = [
     "id": "music_24992",
     "category": "Music",
     "topic": "Alex Parks",
-    "question": "Which non-title track appeared alongside Beautiful on the original UK CD single of Maybe That's What It Takes?",
+    "question": "Which song was listed as the third track on the UK CD single of Maybe That's What It Takes, after Beautiful?",
     "answers": [
       "Over Conscious",
       "Chasing the Blue",
@@ -976,7 +976,7 @@ const questions = [
     "id": "music_24995",
     "category": "Music",
     "topic": "Alex Parks",
-    "question": "Which additional song was listed on the 2005 two-track CD of Looking for Water?",
+    "question": "Which song was paired with Looking for Water on a 2005 promotional CD single?",
     "answers": [
       "Over Conscious",
       "Near Death Experience",
@@ -991,7 +991,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "B-sides",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=338167"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=338167",
+      "Source: https://musicbase.net/alex-parks"
     ],
     "dailyEligible": true
   },
@@ -1228,7 +1229,8 @@ const questions = [
       "Pop",
       "Film soundtracks",
       "Source: https://filmmusic.com/album/ninas-heavenly-delights/",
-      "Source: https://en.wikipedia.org/wiki/Nina%27s_Heavenly_Delights"
+      "Source: https://en.wikipedia.org/wiki/Nina%27s_Heavenly_Delights",
+      "Source: https://www.listal.com/music/ninas-heavenly-delights"
     ],
     "dailyEligible": true
   },
@@ -1251,7 +1253,8 @@ const questions = [
       "Artist: Alex Parks",
       "Pop",
       "Live recordings",
-      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937"
+      "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937",
+      "Source: https://www.qobuz.com/gb-en/interpreter/alex-parks/678937"
     ],
     "dailyEligible": true
   },
@@ -1275,7 +1278,8 @@ const questions = [
       "Pop",
       "Biography",
       "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937",
-      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426"
+      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426",
+      "Source: https://www.independent.co.uk/arts-entertainment/music/features/alex-parks-super-slacker-67557.html"
     ],
     "dailyEligible": true
   },
@@ -1299,7 +1303,8 @@ const questions = [
       "Pop",
       "Biography",
       "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937",
-      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426"
+      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426",
+      "Source: https://www.allmusic.com/artist/alex-parks-p623116"
     ],
     "dailyEligible": true
   },
@@ -1323,7 +1328,8 @@ const questions = [
       "Pop",
       "Career",
       "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937",
-      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426"
+      "Source: https://www.allmusic.com/artist/alex-parks-mn0000096426",
+      "Source: https://www.allmusic.com/artist/alex-parks-p623116"
     ],
     "dailyEligible": true
   },
@@ -1416,6 +1422,147 @@ const questions = [
       "Pop",
       "Acoustic recordings",
       "Source: https://www.qobuz.com/ie-en/interpreter/alex-parks/678937"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25014",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which song from Alex Parks' debut album was adapted into French as De l'eau by Élodie Frégé?",
+    "answers": [
+      "Dirty Pretty Words",
+      "Over Conscious",
+      "Wandering Soul",
+      "Stones & Feathers"
+    ],
+    "correctAnswer": "Stones & Feathers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Cover versions",
+      "Source: https://www.ultratop.be/fr/song/17bb/Elodie-Frege-De-l%27eau",
+      "Source: https://en.wikipedia.org/wiki/Introduction_(Alex_Parks_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25015",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which numbered UK Now That's What I Call Music! compilation featured Maybe That's What It Takes?",
+    "answers": [
+      "56",
+      "58",
+      "57",
+      "55"
+    ],
+    "correctAnswer": "57",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Compilations",
+      "Source: https://musicbase.net/now-thats-what-i-call-music-57",
+      "Source: https://www.nowmusicwiki.org/w/Now_That%27s_What_I_Call_Music%21_57_%28UK_series%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25016",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which public transport network features in Alex Parks' music video for Cry?",
+    "answers": [
+      "New York City Subway",
+      "London Underground",
+      "Paris Métro",
+      "Glasgow Subway"
+    ],
+    "correctAnswer": "London Underground",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Cry_(Alex_Parks_song)",
+      "Source: https://www.youtube.com/watch?v=chf6IZJgq5M"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25017",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which two songwriters co-produced Alex Parks' single Cry?",
+    "answers": [
+      "Gary Clark and Boo Hewerdine",
+      "Glenn Skinner and Ash Howes",
+      "Greg Wells and Alan Branch",
+      "Stephen Lipson and John Reynolds"
+    ],
+    "correctAnswer": "Gary Clark and Boo Hewerdine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Production",
+      "Source: https://en.wikipedia.org/wiki/Cry_(Alex_Parks_song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25018",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "Which vocal producer is credited on both Maybe That's What It Takes and Mad World on Alex Parks' debut album?",
+    "answers": [
+      "Alan Branch",
+      "Graham Kearns",
+      "Bobby Irwin",
+      "Lawrence Johnson"
+    ],
+    "correctAnswer": "Lawrence Johnson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Recording credits",
+      "Source: https://www.chartsurfer.de/artist/alex-parks/introduction-album_fhgrhn.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25019",
+    "category": "Music",
+    "topic": "Alex Parks",
+    "question": "What subject did Alex Parks study for a national diploma at Cornwall College?",
+    "answers": [
+      "Music technology",
+      "Fashion design",
+      "Performing arts",
+      "Graphic design"
+    ],
+    "correctAnswer": "Performing arts",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alex Parks",
+      "Artist: Alex Parks",
+      "Pop",
+      "Biography",
+      "Source: https://www.theguardian.com/education/2007/apr/10/furthereducation.uk"
     ],
     "dailyEligible": true
   }
