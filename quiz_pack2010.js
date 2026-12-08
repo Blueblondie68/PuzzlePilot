@@ -2508,6 +2508,121 @@ const questions = [
       "Source: https://www.heraldonline.co.zw/uk-based-crooner-retraces-african-footprints/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25231",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which footwear brand used Don't Give Up by Noisettes in its 2009 Bait advertising campaign?",
+    "answers": [
+      "Vans",
+      "Dr. Martens",
+      "Clarks",
+      "Timberland"
+    ],
+    "correctAnswer": "Timberland",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Advertising",
+      "Source: https://www.snewsnet.com/press-release/timberland-launches-marketing-campaign-to-bring-outdoor-adventure-and-authentic-new-england-style-to-millennials"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25232",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Who mixed the Noisettes album Contact and contributed additional production and recording at The Loft?",
+    "answers": [
+      "Rich Costey",
+      "Jim Abbiss",
+      "Mike Cave",
+      "Charlie Francis"
+    ],
+    "correctAnswer": "Mike Cave",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Production",
+      "Source: https://mikecave.co.uk/projects/noisettes-contact/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25233",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes track was made available as a free download to support Team GB at the 2012 Olympics?",
+    "answers": [
+      "That Girl",
+      "Winner",
+      "Free",
+      "Star"
+    ],
+    "correctAnswer": "Winner",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Singles",
+      "Source: https://www.digitalspy.com/music/a392841/noisettes-debut-new-single-that-girl-listen/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25234",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Besides England and the United States, in which country was Contact recorded, according to the band's 2012 Official Charts interview?",
+    "answers": [
+      "Ireland",
+      "France",
+      "Germany",
+      "Canada"
+    ],
+    "correctAnswer": "Ireland",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "Recording studios",
+      "Source: https://www.officialcharts.com/chart-news/noisettes-give-officialchartscom-the-low-down-on-new-album-contact__4451/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25235",
+    "category": "Music",
+    "topic": "Noisettes",
+    "question": "Which Noisettes album reached number five on the Official Scottish Albums Chart in May 2009?",
+    "answers": [
+      "Three Moods of the Noisettes",
+      "Contact",
+      "What's the Time Mr Wolf?",
+      "Wild Young Hearts"
+    ],
+    "correctAnswer": "Wild Young Hearts",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Noisettes",
+      "Artist: Noisettes",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/2032/noisettes/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
