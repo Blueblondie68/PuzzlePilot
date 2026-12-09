@@ -1468,7 +1468,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Television",
-      "Source: https://rts.org.uk/index.php/article/strictly-come-dancings-best-moments"
+      "Source: https://www.rte.ie/entertainment/2017/1014/912413-strictlys-alexandra-burke-scores/"
     ],
     "dailyEligible": true
   },
@@ -1560,7 +1560,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Awards",
-      "Source: https://www.bfi.org.uk/news/bifas-2023-nominations-full"
+      "Source: https://www.rte.ie/entertainment/2023/1102/1414308-paul-mescal-andrew-scott-among-bifa-nominees/"
     ],
     "dailyEligible": true
   },
@@ -1629,7 +1629,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Tours",
-      "Source: https://www.femalefirst.co.uk/music/events/Alexandra%2BBurke%2BOn%2BTour-13342.html"
+      "Source: https://www.irishtimes.com/culture/music/rock-pop/alexandra-burke-1.1278365"
     ],
     "dailyEligible": true
   },
@@ -1859,7 +1859,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "International charts",
-      "Source: https://acharts.co/album/51318"
+      "Source: https://www.hitparade.ch/album/Alexandra-Burke/Overcome-120459"
     ],
     "dailyEligible": true
   },
@@ -1882,7 +1882,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "International charts",
-      "Source: https://acharts.co/album/51318"
+      "Source: https://dutchcharts.nl/showitem.asp?cat=a&interpret=Alexandra+Burke&titel=Overcome"
     ],
     "dailyEligible": true
   },
@@ -2319,7 +2319,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Collaborations",
-      "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
+      "Source: https://shop.decca.com/products/the-truth-is-1"
     ],
     "dailyEligible": true
   },
