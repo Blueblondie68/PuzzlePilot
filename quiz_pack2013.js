@@ -1218,6 +1218,512 @@ const questions = [
       "Source: https://www.officialcharts.com/chart-news/alexandra-burke-debuts-new-single-renegade__8767/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25843",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which character did Alexandra Burke play in Chess at the London Coliseum?",
+    "answers": [
+      "Svetlana Sergievsky",
+      "Florence Vassy",
+      "The Arbiter",
+      "Anatoly Sergievsky"
+    ],
+    "correctAnswer": "Svetlana Sergievsky",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25844",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which theatre hosted Alexandra Burke's 2018 West End appearance as Roxie Hart in Chicago?",
+    "answers": [
+      "Novello Theatre",
+      "Phoenix Theatre",
+      "Adelphi Theatre",
+      "Dominion Theatre"
+    ],
+    "correctAnswer": "Phoenix Theatre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25845",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which role did Alexandra Burke play in Joseph and the Amazing Technicolor Dreamcoat at the London Palladium?",
+    "answers": [
+      "Jacob",
+      "Pharaoh",
+      "The Narrator",
+      "Potiphar's wife"
+    ],
+    "correctAnswer": "The Narrator",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25846",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which character did Alexandra Burke portray in The Addams Family musical?",
+    "answers": [
+      "Wednesday Addams",
+      "Grandma Addams",
+      "Alice Beineke",
+      "Morticia Addams"
+    ],
+    "correctAnswer": "Morticia Addams",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25847",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which singer did Alexandra Burke portray in the 2026 biographical musical I'm Every Woman?",
+    "answers": [
+      "Chaka Khan",
+      "Diana Ross",
+      "Tina Turner",
+      "Aretha Franklin"
+    ],
+    "correctAnswer": "Chaka Khan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25848",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which London venue hosted the extended summer 2026 run of I'm Every Woman starring Alexandra Burke?",
+    "answers": [
+      "London Palladium",
+      "Troubadour Wembley Park Theatre",
+      "Peacock Theatre",
+      "London Coliseum"
+    ],
+    "correctAnswer": "Troubadour Wembley Park Theatre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25849",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which performer was cast as Alexandra Burke's alternate in the title role of the Chaka Khan musical at Wembley in 2026?",
+    "answers": [
+      "Sophie Earl",
+      "Chrissie Bhima",
+      "Jordan Frazier",
+      "Ashley Stroud"
+    ],
+    "correctAnswer": "Jordan Frazier",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25850",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Who wrote the book for I'm Every Woman, the Chaka Khan musical starring Alexandra Burke?",
+    "answers": [
+      "Catherine Johnson",
+      "Tim Rice",
+      "Richard Curtis",
+      "Nia T Hill"
+    ],
+    "correctAnswer": "Nia T Hill",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25851",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Who directed the 2026 London production of I'm Every Woman starring Alexandra Burke?",
+    "answers": [
+      "Racky Plews",
+      "Laurence Connor",
+      "Michael Grandage",
+      "Matthew Warchus"
+    ],
+    "correctAnswer": "Racky Plews",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25852",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which theatre's essential building repairs forced a change to the original 2026 premiere plans for I'm Every Woman?",
+    "answers": [
+      "Dominion Theatre",
+      "Peacock Theatre",
+      "Adelphi Theatre",
+      "Phoenix Theatre"
+    ],
+    "correctAnswer": "Peacock Theatre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25853",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which professional dancer partnered Alexandra Burke on Strictly Come Dancing in 2017?",
+    "answers": [
+      "Aljaž Škorjanec",
+      "Kevin Clifton",
+      "Gorka Márquez",
+      "Giovanni Pernice"
+    ],
+    "correctAnswer": "Gorka Márquez",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Television",
+      "Source: https://rts.org.uk/index.php/article/strictly-come-dancings-best-moments"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25854",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which Tina Turner recording accompanied Alexandra Burke's jive that earned the first tens of the 2017 Strictly Come Dancing series?",
+    "answers": [
+      "The Best",
+      "Private Dancer",
+      "Nutbush City Limits",
+      "Proud Mary"
+    ],
+    "correctAnswer": "Proud Mary",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Television",
+      "Source: https://www.rte.ie/entertainment/2017/1014/912413-strictlys-alexandra-burke-scores/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25855",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "How many judges awarded Alexandra Burke and Gorka Márquez a ten for their week-four jive in 2017?",
+    "answers": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Television",
+      "Source: https://www.rte.ie/entertainment/2017/1014/912413-strictlys-alexandra-burke-scores/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25856",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "What was the name of Alexandra Burke's character in her feature film debut Pretty Red Dress?",
+    "answers": [
+      "Deloris Van Cartier",
+      "Candice May",
+      "Rachel Marron",
+      "Helen Jones"
+    ],
+    "correctAnswer": "Candice May",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Film",
+      "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25857",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "In which category was Alexandra Burke nominated at the 2023 British Independent Film Awards for Pretty Red Dress?",
+    "answers": [
+      "Breakthrough Performance",
+      "Best Debut Screenwriter",
+      "Best Supporting Performance",
+      "Best Lead Performance"
+    ],
+    "correctAnswer": "Best Supporting Performance",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Awards",
+      "Source: https://www.bfi.org.uk/news/bifas-2023-nominations-full"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25858",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "On which streaming service did the 2024 drama Curfew featuring Alexandra Burke premiere in the UK?",
+    "answers": [
+      "Netflix",
+      "Disney+",
+      "Apple TV+",
+      "Paramount+"
+    ],
+    "correctAnswer": "Paramount+",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Television",
+      "Source: https://www.intl.paramountplus.com/gb/shows/curfew/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25859",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "On which charity baking competition was Alexandra Burke named Star Baker?",
+    "answers": [
+      "The Great Celebrity Bake Off",
+      "Celebrity MasterChef",
+      "Cooking with the Stars",
+      "The Great British Menu"
+    ],
+    "correctAnswer": "The Great Celebrity Bake Off",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Television",
+      "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25860",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "What was the name of Alexandra Burke's first headlining UK concert tour, which took place in 2011?",
+    "answers": [
+      "Heartbreak on Hold Tour",
+      "All Night Long Tour",
+      "Overcome Tour",
+      "Renegade Tour"
+    ],
+    "correctAnswer": "All Night Long Tour",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Tours",
+      "Source: https://www.femalefirst.co.uk/music/events/Alexandra%2BBurke%2BOn%2BTour-13342.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25861",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "What is the name of the foundation Alexandra Burke set up in honour of her mother?",
+    "answers": [
+      "The Amy Winehouse Foundation",
+      "The Diana Award",
+      "The Melissa Bell Foundation",
+      "The Sylvia Young Foundation"
+    ],
+    "correctAnswer": "The Melissa Bell Foundation",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Charity",
+      "Source: https://nhcarnival.org/who-we-are/ambassadors/alexandra-burke"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25862",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which theatre school provides music, dance and drama classes supported by Alexandra Burke's Melissa Bell Foundation?",
+    "answers": [
+      "Italia Conti Academy",
+      "Mountview",
+      "Bristol Old Vic Theatre School",
+      "Sylvia Young Theatre School"
+    ],
+    "correctAnswer": "Sylvia Young Theatre School",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Charity",
+      "Source: https://nhcarnival.org/who-we-are/ambassadors/alexandra-burke"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25863",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "In which year did Alexandra Burke establish the Melissa Bell Foundation, according to Notting Hill Carnival's ambassador biography?",
+    "answers": [
+      "2018",
+      "2014",
+      "2016",
+      "2020"
+    ],
+    "correctAnswer": "2018",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Charity",
+      "Source: https://nhcarnival.org/who-we-are/ambassadors/alexandra-burke"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25864",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "How many BRIT Award nominations did Alexandra Burke receive following her initial chart success, according to her 2026 WhatsOnStage interview?",
+    "answers": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Awards",
+      "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
