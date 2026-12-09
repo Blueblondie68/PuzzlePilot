@@ -164,7 +164,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
-      "Source: https://www.allmusic.com/artist/adele-mn0000503460/biography"
+      "Source: https://www.allmusic.com/artist/adele-mn0000503460/biography",
+      "Source: https://www.hotpress.com/music/happy-35th-birthday-adele-revisiting-a-classic-2008-interview-22966556"
     ],
     "dailyEligible": true
   },
@@ -2405,7 +2406,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://en.wikipedia.org/wiki/19_%28Adele_album%29"
     ],
     "dailyEligible": true
   },
@@ -2452,7 +2454,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://en.wikipedia.org/wiki/19_%28Adele_album%29"
     ],
     "dailyEligible": true
   },
@@ -3584,7 +3587,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://solotech.com/en-uk/adeles-record-breaking-led-screen/"
+      "Source: https://solotech.com/en-uk/adeles-record-breaking-led-screen/",
+      "Source: https://www.roevisual.com/en/roe-visual-press-releases/adeles-munich-spectacle-breaks-records-with-roe-visual"
     ],
     "dailyEligible": true
   },
@@ -3655,7 +3659,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://en.wikipedia.org/wiki/Adele_Live_2016%E2%80%932017"
+      "Source: https://en.wikipedia.org/wiki/Adele_Live_2016%E2%80%932017",
+      "Source: https://www.wembleystadium.com/news/2017/jul/01/adele-cancels-remaining-wembley-nights"
     ],
     "dailyEligible": true
   },
@@ -3679,7 +3684,8 @@ const questions = [
       "UK music",
       "Early career",
       "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
-      "Source: https://ew.com/bill-hader-recalls-everyone-stopping-work-at-snl-when-adele-rehearsed-8784324"
+      "Source: https://ew.com/bill-hader-recalls-everyone-stopping-work-at-snl-when-adele-rehearsed-8784324",
+      "Source: https://snl.jt.org/ep.php-i%3D200810180.html"
     ],
     "dailyEligible": true
   },
@@ -3702,7 +3708,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://en.wikipedia.org/wiki/19_%28Adele_album%29"
     ],
     "dailyEligible": true
   },
@@ -3939,7 +3946,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://radiox.cms.socastsrm.com/2021/10/15/adeles-biggest-billboard-hot-100-hits-rolling-in-the-deep-hello-more/"
+      "Source: https://radiox.cms.socastsrm.com/2021/10/15/adeles-biggest-billboard-hot-100-hits-rolling-in-the-deep-hello-more/",
+      "Source: https://chartiversary.com/songs/set-fire-to-the-rain--adele/"
     ],
     "dailyEligible": true
   },
@@ -4034,7 +4042,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://chartiversary.com/artists/adele/"
+      "Source: https://chartiversary.com/artists/adele/",
+      "Source: https://digital.abcaudio.com/news/adele-makes-it-look-easy-easy-me-tops-billboard-hot-100"
     ],
     "dailyEligible": true
   },
@@ -4971,7 +4980,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Live recordings",
-      "Source: https://www.setlist.fm/setlist/adele/2011/roundhouse-london-england-53d35fe9.html"
+      "Source: https://www.setlist.fm/setlist/adele/2011/roundhouse-london-england-53d35fe9.html",
+      "Source: https://musicbrainz.org/release/382fd749-87a0-432b-8953-f2655181c02a"
     ],
     "dailyEligible": true
   },
@@ -6300,7 +6310,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://www.billboard.com/artist/adele/"
+      "Source: https://www.billboard.com/artist/adele/",
+      "Source: https://headlineplanet.com/home/2015/11/29/adeles-25-leads-billboard-200-with-3-48-million-units-3-38-million-came-from-sales/"
     ],
     "dailyEligible": true
   },
@@ -6323,7 +6334,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Sales records",
-      "Source: https://www.officialcharts.com/chart-news/adele-breaks-starnsyncs-first-week-album-sales-record-in-america__12389/"
+      "Source: https://www.officialcharts.com/chart-news/adele-breaks-starnsyncs-first-week-album-sales-record-in-america__12389/",
+      "Source: https://headlineplanet.com/home/2015/11/29/adeles-25-leads-billboard-200-with-3-48-million-units-3-38-million-came-from-sales/"
     ],
     "dailyEligible": true
   },
@@ -6764,7 +6776,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
-      "Source: https://www.prnewswire.com/news-releases/adele-someone-like-you-video-premieres-this-week-130640488.html"
+      "Source: https://www.prnewswire.com/news-releases/adele-someone-like-you-video-premieres-this-week-130640488.html",
+      "Source: https://www.filmfrance.net/en/once-upon-a-time/adele-someone-like-you-2/"
     ],
     "dailyEligible": true
   },
@@ -6787,7 +6800,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
-      "Source: https://www.promonews.tv/videos/2011/09/30/adele-someone-you-jake-nava/10221"
+      "Source: https://www.promonews.tv/videos/2011/09/30/adele-someone-you-jake-nava/10221",
+      "Source: https://www.filmfrance.net/en/once-upon-a-time/adele-someone-like-you-2/"
     ],
     "dailyEligible": true
   },
@@ -7485,7 +7499,7 @@ const questions = [
     "id": "music_25555",
     "category": "Music",
     "topic": "Adele",
-    "question": "According to Official Charts' 2021 retrospective, how many weeks did 21 take to sell three million copies in the UK?",
+    "question": "According to Official Charts' tenth-anniversary retrospective of 19, how many weeks did 21 take to sell three million copies in the UK?",
     "answers": [
       "23",
       "43",
@@ -7500,7 +7514,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
-      "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/"
+      "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
     "dailyEligible": true
   }
