@@ -1,0 +1,1315 @@
+// quiz_pack2011.js — Adele; staged candidates only
+const questions = [
+  {
+    "id": "music_25236",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What is Adele's full birth name?",
+    "answers": [
+      "Adele Laurie Blue Adkins",
+      "Adele Louise Rose Atkins",
+      "Adele Laura May Adams",
+      "Adele Lauren Grace Austin"
+    ],
+    "correctAnswer": "Adele Laurie Blue Adkins",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Biography",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25237",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "On which date was Adele born?",
+    "answers": [
+      "5 May 1987",
+      "5 May 1988",
+      "15 May 1988",
+      "5 March 1988"
+    ],
+    "correctAnswer": "5 May 1988",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Biography",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25238",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which performing arts school did Adele attend?",
+    "answers": [
+      "Sylvia Young Theatre School",
+      "Italia Conti Academy",
+      "BRIT School",
+      "Royal Academy of Music"
+    ],
+    "correctAnswer": "BRIT School",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early career",
+      "Source: https://www.brits.co.uk/news/2023/meet-our-2023-rising-stars/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25239",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which independent record label signed Adele at the beginning of her recording career?",
+    "answers": [
+      "Island Records",
+      "Rough Trade Records",
+      "Domino Recording Company",
+      "XL Recordings"
+    ],
+    "correctAnswer": "XL Recordings",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early career",
+      "Source: https://www.allmusic.com/artist/adele-mn0000503460/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25240",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which social networking site helped bring Adele's early recordings to the attention of XL Recordings?",
+    "answers": [
+      "MySpace",
+      "Bebo",
+      "Friends Reunited",
+      "Vine"
+    ],
+    "correctAnswer": "MySpace",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early career",
+      "Source: https://www.musicbusinessworldwide.com/artists/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25241",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which music executive at XL Recordings contacted Adele after hearing her early songs online?",
+    "answers": [
+      "Alan McGee",
+      "Richard Russell",
+      "Geoff Travis",
+      "Daniel Miller"
+    ],
+    "correctAnswer": "Richard Russell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early career",
+      "Source: https://www.musicbusinessworldwide.com/artists/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25242",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "On which BBC music programme did Adele appear alongside Paul McCartney and Björk early in her career?",
+    "answers": [
+      "Top of the Pops",
+      "The Old Grey Whistle Test",
+      "Later... with Jools Holland",
+      "The Tube"
+    ],
+    "correctAnswer": "Later... with Jools Holland",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early career",
+      "Source: https://www.allmusic.com/artist/adele-mn0000503460/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25243",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song opens the standard edition of Adele's debut album 19?",
+    "answers": [
+      "First Love",
+      "Cold Shoulder",
+      "Hometown Glory",
+      "Daydreamer"
+    ],
+    "correctAnswer": "Daydreamer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25244",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song closes the standard edition of Adele's album 19?",
+    "answers": [
+      "Hometown Glory",
+      "Tired",
+      "My Same",
+      "Right as Rain"
+    ],
+    "correctAnswer": "Hometown Glory",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25245",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who wrote Make You Feel My Love, which Adele covered on 19?",
+    "answers": [
+      "Leonard Cohen",
+      "Bob Dylan",
+      "Paul Simon",
+      "Neil Young"
+    ],
+    "correctAnswer": "Bob Dylan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25246",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced Adele's recording of Cold Shoulder?",
+    "answers": [
+      "Rick Rubin",
+      "Paul Epworth",
+      "Mark Ronson",
+      "Greg Kurstin"
+    ],
+    "correctAnswer": "Mark Ronson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25247",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote Chasing Pavements with Adele?",
+    "answers": [
+      "Dan Wilson",
+      "Ryan Tedder",
+      "Sacha Skarbek",
+      "Eg White"
+    ],
+    "correctAnswer": "Eg White",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25248",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which producer worked on Daydreamer and Hometown Glory for Adele's debut album?",
+    "answers": [
+      "Jim Abbiss",
+      "Mark Ronson",
+      "Rick Rubin",
+      "Fraser T. Smith"
+    ],
+    "correctAnswer": "Jim Abbiss",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25249",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete this Adele song title: Melt My Heart to ___.",
+    "answers": [
+      "Gold",
+      "Stone",
+      "Dust",
+      "Glass"
+    ],
+    "correctAnswer": "Stone",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25250",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which bonus song appears alongside Now and Then on the Japanese and New Zealand edition of 19?",
+    "answers": [
+      "I Found a Boy",
+      "Can't Let Go",
+      "Painting Pictures",
+      "Why Do You Love Me"
+    ],
+    "correctAnswer": "Painting Pictures",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25251",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which Los Angeles venue was the acoustic bonus disc of the expanded edition of 19 recorded?",
+    "answers": [
+      "Troubadour",
+      "The Roxy",
+      "The Wiltern",
+      "Hotel Café"
+    ],
+    "correctAnswer": "Hotel Café",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25252",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Adele's Chasing Pavements?",
+    "answers": [
+      "2",
+      "1",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25253",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Hometown Glory?",
+    "answers": [
+      "9",
+      "19",
+      "2",
+      "29"
+    ],
+    "correctAnswer": "19",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25254",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Cold Shoulder?",
+    "answers": [
+      "8",
+      "3",
+      "18",
+      "28"
+    ],
+    "correctAnswer": "18",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25255",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How high did Adele's Make You Feel My Love climb on the UK Singles Chart?",
+    "answers": [
+      "1",
+      "7",
+      "11",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25256",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Rolling in the Deep?",
+    "answers": [
+      "2",
+      "1",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25257",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Someone Like You spend at number one on the UK Singles Chart?",
+    "answers": [
+      "2",
+      "5",
+      "8",
+      "11"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25258",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Set Fire to the Rain?",
+    "answers": [
+      "1",
+      "6",
+      "11",
+      "21"
+    ],
+    "correctAnswer": "11",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25259",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song opens the standard edition of Adele's album 21?",
+    "answers": [
+      "Someone Like You",
+      "Turning Tables",
+      "Rumour Has It",
+      "Rolling in the Deep"
+    ],
+    "correctAnswer": "Rolling in the Deep",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25260",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote Rolling in the Deep with Adele?",
+    "answers": [
+      "Paul Epworth",
+      "Mark Ronson",
+      "Dan Wilson",
+      "Eg White"
+    ],
+    "correctAnswer": "Paul Epworth",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25261",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which OneRepublic frontman co-wrote Rumour Has It with Adele?",
+    "answers": [
+      "Adam Levine",
+      "Ryan Tedder",
+      "Brendon Urie",
+      "Patrick Stump"
+    ],
+    "correctAnswer": "Ryan Tedder",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25262",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote and produced Set Fire to the Rain with Adele?",
+    "answers": [
+      "Paul Epworth",
+      "Greg Kurstin",
+      "Fraser T. Smith",
+      "Jim Abbiss"
+    ],
+    "correctAnswer": "Fraser T. Smith",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25263",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote Someone Like You with Adele?",
+    "answers": [
+      "Ryan Tedder",
+      "Eg White",
+      "Greg Wells",
+      "Dan Wilson"
+    ],
+    "correctAnswer": "Dan Wilson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25264",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced Adele's version of Lovesong on 21?",
+    "answers": [
+      "Rick Rubin",
+      "Mark Ronson",
+      "Greg Kurstin",
+      "Danger Mouse"
+    ],
+    "correctAnswer": "Rick Rubin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25265",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song was included as an iTunes bonus track on Adele's 21?",
+    "answers": [
+      "Painting Pictures",
+      "I Found a Boy",
+      "Can't Let Go",
+      "My Little Love"
+    ],
+    "correctAnswer": "I Found a Boy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25266",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which production duo worked on Send My Love (To Your New Lover)?",
+    "answers": [
+      "The Neptunes",
+      "Stargate",
+      "Max Martin and Shellback",
+      "Stock Aitken Waterman"
+    ],
+    "correctAnswer": "Max Martin and Shellback",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://www.allmusic.com/album/25-mw0002828987/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25267",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Canadian songwriter co-wrote When We Were Young with Adele?",
+    "answers": [
+      "Bryan Adams",
+      "Jim Vallance",
+      "Daniel Lanois",
+      "Tobias Jesso Jr."
+    ],
+    "correctAnswer": "Tobias Jesso Jr.",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://www.allmusic.com/album/25-mw0002828987/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25268",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which producer worked with Adele on River Lea?",
+    "answers": [
+      "Danger Mouse",
+      "Mark Ronson",
+      "Rick Rubin",
+      "Jack Antonoff"
+    ],
+    "correctAnswer": "Danger Mouse",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://www.allmusic.com/album/25-mw0002828987/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25269",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which record label released Adele's album 30 in November 2021?",
+    "answers": [
+      "Island Records",
+      "Columbia Records",
+      "Atlantic Records",
+      "Capitol Records"
+    ],
+    "correctAnswer": "Columbia Records",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25270",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced the opening track Strangers by Nature on 30?",
+    "answers": [
+      "Greg Kurstin",
+      "Inflo",
+      "Ludwig Göransson",
+      "Max Martin"
+    ],
+    "correctAnswer": "Ludwig Göransson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25271",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced Easy on Me?",
+    "answers": [
+      "Ryan Tedder",
+      "Mark Ronson",
+      "Rick Rubin",
+      "Greg Kurstin"
+    ],
+    "correctAnswer": "Greg Kurstin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25272",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which recording studio in New York was used by Tom Elmhirst to mix Easy on Me?",
+    "answers": [
+      "Electric Lady Studios",
+      "The Hit Factory",
+      "Power Station",
+      "Avatar Studios"
+    ],
+    "correctAnswer": "Electric Lady Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25273",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Whose voice notes appear alongside Adele's on My Little Love?",
+    "answers": [
+      "Her mother Penny",
+      "Her son Angelo",
+      "Oprah Winfrey",
+      "Her producer Greg Kurstin"
+    ],
+    "correctAnswer": "Her son Angelo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25274",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which country singer collaborated with Adele on a bonus version of Easy on Me?",
+    "answers": [
+      "Luke Combs",
+      "Keith Urban",
+      "Chris Stapleton",
+      "Tim McGraw"
+    ],
+    "correctAnswer": "Chris Stapleton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25275",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who interviewed Adele during her November 2021 CBS television special?",
+    "answers": [
+      "Ellen DeGeneres",
+      "Drew Barrymore",
+      "Kelly Clarkson",
+      "Oprah Winfrey"
+    ],
+    "correctAnswer": "Oprah Winfrey",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25276",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song from 30 was previewed in a festive Amazon advertisement in 2021?",
+    "answers": [
+      "Hold On",
+      "Oh My God",
+      "I Drink Wine",
+      "Can I Get It"
+    ],
+    "correctAnswer": "Hold On",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25277",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which American sketch comedy show did Adele host in 2020?",
+    "answers": [
+      "MADtv",
+      "Saturday Night Live",
+      "In Living Color",
+      "The Kids in the Hall"
+    ],
+    "correctAnswer": "Saturday Night Live",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25278",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele television special earned her an Emmy as an executive producer in 2022?",
+    "answers": [
+      "Adele Live in New York City",
+      "An Audience with Adele",
+      "Adele: One Night Only",
+      "Adele at the BBC"
+    ],
+    "correctAnswer": "Adele: One Night Only",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.televisionacademy.com/bios/adele"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25279",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which US network broadcast Adele Live in New York City, nominated for a variety special Emmy in 2016?",
+    "answers": [
+      "CBS",
+      "ABC",
+      "Fox",
+      "NBC"
+    ],
+    "correctAnswer": "NBC",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.televisionacademy.com/bios/adele"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25280",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which year did Adele win the Grammy for Best New Artist?",
+    "answers": [
+      "2009",
+      "2008",
+      "2010",
+      "2012"
+    ],
+    "correctAnswer": "2009",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25281",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song earned Adele Best Female Pop Vocal Performance at the 2009 Grammys?",
+    "answers": [
+      "Hometown Glory",
+      "Chasing Pavements",
+      "Cold Shoulder",
+      "Make You Feel My Love"
+    ],
+    "correctAnswer": "Chasing Pavements",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25282",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which country duo performed Chasing Pavements with Adele at the 2009 Grammys?",
+    "answers": [
+      "The Judds",
+      "Brooks & Dunn",
+      "Sugarland",
+      "Big & Rich"
+    ],
+    "correctAnswer": "Sugarland",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25283",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which George Michael song did Adele perform in tribute to him at the 2017 Grammys?",
+    "answers": [
+      "Faith",
+      "Careless Whisper",
+      "Freedom! '90",
+      "Fastlove"
+    ],
+    "correctAnswer": "Fastlove",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25284",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which live recording won Adele Best Pop Solo Performance at the 2013 Grammys?",
+    "answers": [
+      "Set Fire to the Rain",
+      "Someone Like You",
+      "Rolling in the Deep",
+      "Turning Tables"
+    ],
+    "correctAnswer": "Set Fire to the Rain",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25285",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Neil Diamond song did Adele perform at the 2009 MusiCares Person of the Year gala?",
+    "answers": [
+      "Sweet Caroline",
+      "Cracklin' Rosie",
+      "Song Sung Blue",
+      "America"
+    ],
+    "correctAnswer": "Cracklin' Rosie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25286",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which album by Adele won Album of the Year at the 2017 Grammys?",
+    "answers": [
+      "19",
+      "21",
+      "25",
+      "30"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25287",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele single won Record of the Year at the 2017 Grammys?",
+    "answers": [
+      "Send My Love (To Your New Lover)",
+      "When We Were Young",
+      "Water Under the Bridge",
+      "Hello"
+    ],
+    "correctAnswer": "Hello",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25288",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele single won Best Pop Solo Performance at the 2023 Grammys?",
+    "answers": [
+      "Easy on Me",
+      "Oh My God",
+      "I Drink Wine",
+      "Can I Get It"
+    ],
+    "correctAnswer": "Easy on Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25289",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the original name of the BRITs Rising Star award, first won by Adele in 2008?",
+    "answers": [
+      "Breakthrough Artist",
+      "Critics' Choice",
+      "Best Newcomer",
+      "Introducing Award"
+    ],
+    "correctAnswer": "Critics' Choice",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BRIT Awards",
+      "Source: https://www.brits.co.uk/news/2023/meet-our-2023-rising-stars/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25290",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which city did Adele perform her Weekends with Adele residency?",
+    "answers": [
+      "Atlantic City",
+      "New York",
+      "Las Vegas",
+      "Los Angeles"
+    ],
+    "correctAnswer": "Las Vegas",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.ticketmaster.com/Adele-ticket/artist/1159272"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25291",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "On which date did the Weekends with Adele residency end?",
+    "answers": [
+      "23 November 2023",
+      "30 August 2024",
+      "14 June 2025",
+      "23 November 2024"
+    ],
+    "correctAnswer": "23 November 2024",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.ticketmaster.com/Adele-ticket/artist/1159272"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25292",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which German city did Adele begin a series of outdoor concerts on 2 August 2024?",
+    "answers": [
+      "Munich",
+      "Berlin",
+      "Hamburg",
+      "Frankfurt"
+    ],
+    "correctAnswer": "Munich",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.sonymusic.eu/adele-kicks-off-summer-shows-in-munich/"
+    ],
+    "dailyEligible": true
+  }
+];
+module.exports = questions;
