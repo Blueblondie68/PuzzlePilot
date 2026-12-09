@@ -5943,6 +5943,351 @@ const questions = [
       "Source: https://news.sky.com/story/adele-leads-awards-shortlist-10485889"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25491",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Approximately how many copies of Adele's 25 were sold in its first UK chart week in 2015?",
+    "answers": [
+      "300,000",
+      "500,000",
+      "1.5 million",
+      "800,000"
+    ],
+    "correctAnswer": "800,000",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Sales records",
+      "Source: https://www.officialcharts.com/chart-news/adele-s-25-is-officially-the-uk-s-biggest-selling-number-1-album-ever__12416/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25492",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Approximately what percentage of the first UK chart week's sales of 25 came from downloads?",
+    "answers": [
+      "32%",
+      "12%",
+      "52%",
+      "72%"
+    ],
+    "correctAnswer": "32%",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Sales records",
+      "Source: https://www.officialcharts.com/chart-news/adeles-record-breaking-week-with-25-explained__12437/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25493",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Approximately how many copies of Adele's 19 sold in its first UK chart week?",
+    "answers": [
+      "23,000",
+      "73,000",
+      "173,000",
+      "273,000"
+    ],
+    "correctAnswer": "73,000",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Sales records",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25494",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Approximately how many UK chart sales did 30 achieve in its opening week in November 2021?",
+    "answers": [
+      "61,000",
+      "461,000",
+      "261,000",
+      "661,000"
+    ],
+    "correctAnswer": "261,000",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Sales records",
+      "Source: https://www.officialcharts.com/chart-news/adele-scores-official-charts-double-as-30-makes-record-breaking-number-1-debut__34552/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25495",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which ABBA album held the biggest opening-week UK album sales total of 2021 before 30 overtook it?",
+    "answers": [
+      "Arrival",
+      "Super Trouper",
+      "The Visitors",
+      "Voyage"
+    ],
+    "correctAnswer": "Voyage",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adele-scores-official-charts-double-as-30-makes-record-breaking-number-1-debut__34552/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25496",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many Emmy Awards did Adele: One Night Only win in 2022?",
+    "answers": [
+      "5",
+      "2",
+      "7",
+      "9"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Emmy Awards",
+      "Source: https://www.televisionacademy.com/shows/adele-one-night-only"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25497",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who won the Emmy for directing Adele: One Night Only?",
+    "answers": [
+      "Sam Wrench",
+      "Paul Dugdale",
+      "Hamish Hamilton",
+      "Beth McCarthy-Miller"
+    ],
+    "correctAnswer": "Paul Dugdale",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Emmy Awards",
+      "Source: https://www.televisionacademy.com/shows/adele-one-night-only"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25498",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who received an Emmy as lighting designer for Adele: One Night Only?",
+    "answers": [
+      "Tom Elmhirst",
+      "Ben Winston",
+      "Noah Mitz",
+      "Raj Kapoor"
+    ],
+    "correctAnswer": "Noah Mitz",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Emmy Awards",
+      "Source: https://www.televisionacademy.com/shows/adele-one-night-only"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25499",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which Los Angeles landmark did Adele perform in the special Adele: One Night Only?",
+    "answers": [
+      "Hollywood Bowl",
+      "Dodger Stadium",
+      "Getty Center",
+      "Griffith Observatory"
+    ],
+    "correctAnswer": "Griffith Observatory",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.televisionacademy.com/features/news/mix/noah-mitz"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25500",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which US certification did Adele's 25 achieve in September 2016?",
+    "answers": [
+      "Diamond",
+      "Gold",
+      "Silver",
+      "Platinum for the first time"
+    ],
+    "correctAnswer": "Diamond",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Certifications",
+      "Source: https://www.officialcharts.com/chart-news/adeles-25-certified-diamond-in-the-united-states__16479/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25501",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Adele's 21 spend at number one on the Billboard 200?",
+    "answers": [
+      "12",
+      "24",
+      "18",
+      "30"
+    ],
+    "correctAnswer": "24",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://musicnow.iprorecords.com/?p=2461"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25502",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Adele's 25 spend at number one on the Billboard 200?",
+    "answers": [
+      "4",
+      "16",
+      "10",
+      "24"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://musicnow.iprorecords.com/?p=2461"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25503",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Approximately how many copies of 25 were sold in its first US sales week in 2015?",
+    "answers": [
+      "1.38 million",
+      "2.38 million",
+      "4.38 million",
+      "3.38 million"
+    ],
+    "correctAnswer": "3.38 million",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://www.billboard.com/artist/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25504",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which group held the US opening-week album sales record that Adele's 25 broke in 2015?",
+    "answers": [
+      "NSYNC",
+      "Backstreet Boys",
+      "One Direction",
+      "Destiny's Child"
+    ],
+    "correctAnswer": "NSYNC",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Sales records",
+      "Source: https://www.officialcharts.com/chart-news/adele-breaks-starnsyncs-first-week-album-sales-record-in-america__12389/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25505",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Simon & Garfunkel album had spent 33 weeks at number one in the UK in 1970, a benchmark cited in reports about 21?",
+    "answers": [
+      "Bookends",
+      "Bridge over Troubled Water",
+      "Parsley, Sage, Rosemary and Thyme",
+      "Sounds of Silence"
+    ],
+    "correctAnswer": "Bridge over Troubled Water",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
