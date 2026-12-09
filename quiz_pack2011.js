@@ -6565,6 +6565,259 @@ const questions = [
       "Source: https://www.grammy.com/artists/adele/528/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25518",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who played piano on both Make You Feel My Love and Hometown Glory on Adele's 19?",
+    "answers": [
+      "Dan Wilson",
+      "Greg Wells",
+      "Neil Cowley",
+      "Ryan Tedder"
+    ],
+    "correctAnswer": "Neil Cowley",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25519",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which string ensemble performed the arrangements on Adele's Crazy for You and Make You Feel My Love?",
+    "answers": [
+      "The Kronos Quartet",
+      "The Brodsky Quartet",
+      "The London Mozart Players",
+      "Wired Strings"
+    ],
+    "correctAnswer": "Wired Strings",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25520",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which California recording studio hosted the sessions for Don't You Remember and He Won't Go on 21?",
+    "answers": [
+      "Shangri-La Studios",
+      "Sunset Sound",
+      "Capitol Studios",
+      "Ocean Way Nashville"
+    ],
+    "correctAnswer": "Shangri-La Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25521",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who played trumpet on I'll Be Waiting?",
+    "answers": [
+      "Guy Barker",
+      "Noel Langley",
+      "Tom Browne",
+      "Chris Botti"
+    ],
+    "correctAnswer": "Noel Langley",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25522",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song on 30 was recorded at a location credited as Will's Grandma's House?",
+    "answers": [
+      "My Little Love",
+      "Easy on Me",
+      "To Be Loved",
+      "Hold On"
+    ],
+    "correctAnswer": "To Be Loved",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25523",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who directed Adele's music video for Someone Like You?",
+    "answers": [
+      "Sam Brown",
+      "Xavier Dolan",
+      "Joe Talbot",
+      "Jake Nava"
+    ],
+    "correctAnswer": "Jake Nava",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://www.prnewswire.com/news-releases/adele-someone-like-you-video-premieres-this-week-130640488.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25524",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Along the banks of which river was Adele's Someone Like You video filmed?",
+    "answers": [
+      "Seine",
+      "Thames",
+      "Danube",
+      "Tiber"
+    ],
+    "correctAnswer": "Seine",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://www.promonews.tv/videos/2011/09/30/adele-someone-you-jake-nava/10221"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25525",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song won Adele and Paul Epworth the Golden Globe for Best Original Song in 2013?",
+    "answers": [
+      "Rolling in the Deep",
+      "Skyfall",
+      "Someone Like You",
+      "Set Fire to the Rain"
+    ],
+    "correctAnswer": "Skyfall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Awards",
+      "Source: https://goldenglobes.com/film/skyfall/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25526",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who presented Adele with her MBE at Buckingham Palace in December 2013?",
+    "answers": [
+      "Queen Elizabeth II",
+      "Prince William",
+      "Prince Charles",
+      "Princess Anne"
+    ],
+    "correctAnswer": "Prince Charles",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Honours",
+      "Source: https://www.itv.com/news/london/update/2013-12-19/adele-awarded-mbe-by-prince-charles-at-palace/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25527",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song was on the reverse of Adele's original 2007 Pacemaker vinyl single Hometown Glory?",
+    "answers": [
+      "Fool That I Am",
+      "Cold Shoulder",
+      "First Love",
+      "Best for Last"
+    ],
+    "correctAnswer": "Best for Last",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early singles",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=428333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25528",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which award, in addition to Best Track, did Adele win at the 2011 Q Awards?",
+    "answers": [
+      "Best Female Artist",
+      "Best Live Act",
+      "Best Album",
+      "Best New Act"
+    ],
+    "correctAnswer": "Best Female Artist",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Q Awards",
+      "Source: https://www.stylist.co.uk/people/adele-storms-q-awards/13665"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
