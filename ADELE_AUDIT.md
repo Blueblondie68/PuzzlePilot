@@ -79,3 +79,30 @@ Added 40 candidates (music_25293–music_25332); 97 staged, plus 38 previously i
 - Recording Academy interviews (https://www.grammy.com/news/adele-oral-history/): 25398, 25399, 25400
 - Television Academy award record (https://www.televisionacademy.com/shows/adele-one-night-only): 25278, 25496, 25497, 25498
 - Television Academy production interview (https://www.televisionacademy.com/features/news/mix/noah-mitz): 25499
+
+## Fifteenth pass — 9 December
+
+43 previously outstanding IDs compared with retrieved source excerpts or tables; 26 new supporting source tags. All 320 staged IDs retained; no new candidates in this verification-only pass. Clarified music_25348 to identify the specific Japanese CD catalogue number BGJ-10107, because Japanese editions can differ. Australian and German peak positions corroborated by independent chart archives; German archive not established as the official chart provider. Some bonus-track and TV details rely on secondary tables. Cumulative recorded tally is 233/320 (prior 190 carried forward, not independently revalidated in this pass); remaining 87. Exact checked IDs and sources follow. Structural checks across all 320 passed. Full master/staging semantic and ID reconciliation and image remain open. Next candidate music_25556. No master or deployment changes.
+
+- Early career biography (https://www.biography.com/musicians/adele): 25238, 25240
+- Record label biography (https://www.musicbusinessworldwide.com/artists/adele/): 25239
+- Japanese 19 physical release listing (https://www.cdjapan.co.jp/product/WPCB-10049): 25250
+- Expanded 19 release information (https://newikis.com/en/19_%28Adele_album%29): 25251, 25336
+- 21 release and bonus-track table (https://en.wikipedia.org/wiki/21_(Adele_album)): 25265, 25349, 25350, 25351, 25352, 25395
+- Japanese 21 catalogue BGJ-10107 (https://www.cdjapan.co.jp/product/BGJ-10107): 25348
+- Residency date and venue (https://pitchfork.com/news/adele-sets-rescheduled-las-vegas-dates-for-the-fall/): 25290, 25291, 25388
+- Residency contemporary closing report (https://www.latimes.com/entertainment-arts/music/story/2024-11-25/adele-final-show-las-vegas-residency-tearful-speech): 25386, 25389
+- US chart peaks and number-one durations (https://toptunetales.com/adele-on-the-billboard-hot-100/): 25401, 25403, 25510
+- 2011 Billboard year-end chart (https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2011): 25404
+- Piano and voice chart record (https://en.wikipedia.org/wiki/Someone_like_You_(Adele_song)): 25405
+- Easy on Me video reporting (https://www.the-independent.com/arts-entertainment/music/news/new-adele-song-easy-on-me-music-video-b1938788.html): 25407, 25408, 25409
+- Official video credits (https://www.youtube.com/watch?v=niG3YMU6jFk): 25411
+- I Drink Wine video coverage (https://www.sfchronicle.com/entertainment/music/article/how-adele-tapped-a-san-francisco-director-for-21185073.php): 25412, 25413
+- Send My Love video announcement (https://www.officialcharts.com/chart-news/adele-premieres-send-my-love-to-your-new-lover-music-video-watch__15127/): 25414, 25415, 25431
+- Australian chart archive (https://australian-charts.com/artist/adele-79259): 25418
+- German chart archive (https://germancharts.de/bestenliste/4): 25419
+- German chart archive track entry (https://germancharts.de/song/adele/set-fire-to-the-rain-792463): 25420
+- Original Pacemaker release listing (https://eil.com/shop/moreinfo.asp?catalogid=428333): 25433, 25434, 25527
+- Original retailer listing (https://www.banquetrecords.com/adele/hometown-glory/adele): 25435
+- BBC special details (https://en.wikipedia.org/wiki/Adele_at_the_BBC): 25481, 25482, 25489
+- NBC special announcement (https://pitchfork.com/news/61868-adele-announces-nbc-bbc-concert-specials/): 25487
