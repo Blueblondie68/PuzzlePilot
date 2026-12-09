@@ -1891,7 +1891,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "30",
-      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/",
+      "Source: https://www.allmusic.com/album/mw0003606012"
     ],
     "dailyEligible": true
   },
@@ -1960,7 +1961,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "30",
-      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/",
+      "Source: https://www.allmusic.com/album/mw0003606012"
     ],
     "dailyEligible": true
   },
@@ -3015,7 +3017,8 @@ const questions = [
       "UK music",
       "BRIT Awards",
       "Source: https://www.guinnessworldrecords.com/news/2022/5/five-times-adele-broke-records-while-making-us-sob-702603",
-      "Source: https://www.guinnessworldrecords.com/world-records/83807-most-brit-award-wins-by-a-female-artist"
+      "Source: https://www.guinnessworldrecords.com/world-records/83807-most-brit-award-wins-by-a-female-artist",
+      "Source: https://www.brits.co.uk/news/2016/the-winners-2017/"
     ],
     "dailyEligible": true
   },
@@ -3719,7 +3722,7 @@ const questions = [
     "id": "music_25395",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which country singer performed Need You Now with Adele at the CMT Artists of the Year Awards?",
+    "question": "Which country singer performed Need You Now with Adele at the 2010 CMT Artists of the Year event?",
     "answers": [
       "Keith Urban",
       "Blake Shelton",
@@ -3735,7 +3738,8 @@ const questions = [
       "UK music",
       "21",
       "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
-      "Source: https://musicrow.com/2010/12/cmt-salutes-artists-of-the-year/"
+      "Source: https://musicrow.com/2010/12/cmt-salutes-artists-of-the-year/",
+      "Source: https://ir.paramount.com/news-releases/news-release-details/its-jason-aldeans-kinda-party-he-leads-nominees-2011-cmt-music/"
     ],
     "dailyEligible": true
   },
@@ -5190,7 +5194,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "MTV awards",
-      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv"
+      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv",
+      "Source: https://ir.paramount.com/news-releases/news-release-details/katy-perry-and-adele-are-musics-leading-ladies-2011-mtv-video"
     ],
     "dailyEligible": true
   },
@@ -5213,7 +5218,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "MTV awards",
-      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv"
+      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv",
+      "Source: https://ir.paramount.com/news-releases/news-release-details/katy-perry-and-adele-are-musics-leading-ladies-2011-mtv-video"
     ],
     "dailyEligible": true
   },
@@ -5259,7 +5265,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BBC Music Awards",
-      "Source: https://www.rte.ie/entertainment/2016/1212/838420-bbc-music-awards-adele/"
+      "Source: https://www.rte.ie/entertainment/2016/1212/838420-bbc-music-awards-adele/",
+      "Source: https://www.officialcharts.com/chart-news/adele-wins-best-british-artist-at-the-bbc-music-awards-2015__13144/"
     ],
     "dailyEligible": true
   },
@@ -5581,7 +5588,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Festivals",
-      "Source: https://www.glastonburyfestivals.co.uk/news/adele-to-headline-saturday-night-at-glastonbury-2016/"
+      "Source: https://www.glastonburyfestivals.co.uk/news/adele-to-headline-saturday-night-at-glastonbury-2016/",
+      "Source: https://www.nme.com/news/music/adele-13-1195998"
     ],
     "dailyEligible": true
   },
@@ -5627,7 +5635,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Festivals",
-      "Source: https://www.officialcharts.com/chart-news/adeles-bst-at-hyde-park-setlist-in-full-what-songs-did-the-superstar-perform-live-in-london__36736/"
+      "Source: https://www.officialcharts.com/chart-news/adeles-bst-at-hyde-park-setlist-in-full-what-songs-did-the-superstar-perform-live-in-london__36736/",
+      "Source: https://www.nme.com/news/music/adele-british-summer-time-hyde-park-bst-shows-official-stage-times-3260175"
     ],
     "dailyEligible": true
   },
@@ -5650,7 +5659,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Festivals",
-      "Source: https://www.officialcharts.com/chart-news/adeles-bst-at-hyde-park-setlist-in-full-what-songs-did-the-superstar-perform-live-in-london__36736/"
+      "Source: https://www.officialcharts.com/chart-news/adeles-bst-at-hyde-park-setlist-in-full-what-songs-did-the-superstar-perform-live-in-london__36736/",
+      "Source: https://www.nme.com/news/music/adele-british-summer-time-hyde-park-bst-shows-official-stage-times-3260175"
     ],
     "dailyEligible": true
   },
@@ -5673,7 +5683,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
-      "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc"
+      "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc",
+      "Source: https://www.televisionacademy.com/shows/adele-live-new-york-city"
     ],
     "dailyEligible": true
   },
@@ -5696,7 +5707,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
-      "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc"
+      "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc",
+      "Source: https://www.televisionacademy.com/shows/adele-live-new-york-city"
     ],
     "dailyEligible": true
   },
@@ -5788,7 +5800,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Q Awards",
-      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Adele"
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Adele",
+      "Source: https://www.stylist.co.uk/people/adele-storms-q-awards/13665"
     ],
     "dailyEligible": true
   },
@@ -5811,7 +5824,123 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BET Awards",
-      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Adele"
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Adele",
+      "Source: https://ir.paramount.com/news-releases/news-release-details/bet-networks-announces-official-nominees-2016-bet-awards"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25486",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song from 30 received its live debut at Adele's Hyde Park concert on 1 July 2022?",
+    "answers": [
+      "I Drink Wine",
+      "Easy on Me",
+      "Oh My God",
+      "Hold On"
+    ],
+    "correctAnswer": "Oh My God",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.radiox.co.uk/festivals/adele-bst-hyde-park-highlights-setlists/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25487",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which New York venue was Adele's November 2015 NBC concert special recorded?",
+    "answers": [
+      "Madison Square Garden",
+      "Beacon Theatre",
+      "Carnegie Hall",
+      "Radio City Music Hall"
+    ],
+    "correctAnswer": "Radio City Music Hall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25488",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who hosted Adele Live in New York City in 2015?",
+    "answers": [
+      "Jimmy Fallon",
+      "Jimmy Kimmel",
+      "Stephen Colbert",
+      "James Corden"
+    ],
+    "correctAnswer": "Jimmy Fallon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25489",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele television special was recorded on 2 November 2015 at The London Studios?",
+    "answers": [
+      "An Audience with Adele",
+      "Adele at the BBC",
+      "Adele One Night Only",
+      "Adele Live in New York City"
+    ],
+    "correctAnswer": "Adele at the BBC",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://en.wikipedia.org/wiki/Adele_at_the_BBC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25490",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which other Adele single was nominated alongside Rolling in the Deep for Best Track at the 2011 Q Awards?",
+    "answers": [
+      "Turning Tables",
+      "Set Fire to the Rain",
+      "Someone Like You",
+      "Rumour Has It"
+    ],
+    "correctAnswer": "Someone Like You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Q Awards",
+      "Source: https://news.sky.com/story/adele-leads-awards-shortlist-10485889"
     ],
     "dailyEligible": true
   }
