@@ -1591,7 +1591,7 @@ const questions = [
     "id": "music_25628",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "By December 2026, how many weeks had Back to Black spent at number one on the main UK Albums Chart?",
+    "question": "How many weeks had the original edition of Back to Black spent at number one on the main UK Albums Chart by December 2026, excluding the separately charted deluxe edition?",
     "answers": [
       "2",
       "6",
@@ -3592,7 +3592,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
+      "Source: https://www.officialcharts.com/chart-news/official-charts-pop-gem-72-amy-winehouse-back-to-black__6066/"
     ],
     "dailyEligible": true
   },
@@ -4144,7 +4144,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Box sets",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4259,7 +4259,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Collaborations",
-      "Source: https://www.huckmag.com/article/amy-winehouses-best-collaborations"
+      "Source: https://www.nme.com/news/music/amy-winehouse-205-1302451"
     ],
     "dailyEligible": true
   },
@@ -4374,7 +4374,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
-      "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
+      "Source: https://www.gigwise.com/features/3385773/every-single-mercury-winner-nominee-from-the-prizes-history/"
     ],
     "dailyEligible": true
   },
@@ -4397,7 +4397,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
-      "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
+      "Source: https://www.theguardian.com/music/2007/jul/17/amywinehouse"
     ],
     "dailyEligible": true
   },
@@ -4466,7 +4466,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4489,7 +4489,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4512,7 +4512,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4535,7 +4535,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4543,7 +4543,7 @@ const questions = [
     "id": "music_25756",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Which UK garage producer remixed Fuck Me Pumps on the Remixes disc of Amy Winehouse's 2020 The Collection box set?",
+    "question": "Which UK garage producer's remix of Fuck Me Pumps is listed on the 2020 The Collection box set alongside Mylo's version?",
     "answers": [
       "Todd Edwards",
       "MJ Cole",
@@ -4558,7 +4558,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4581,7 +4581,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4604,7 +4604,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4627,7 +4627,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Missing title words",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4650,7 +4650,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Missing title words",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4673,7 +4673,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Missing title words",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4742,7 +4742,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Legacy",
-      "Source: https://amywinehousefoundation.org/2016/08/01/amys-place-new-recovery-house-women/"
+      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
   },
@@ -4811,7 +4811,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
-      "Source: https://www.grammy.com/awards/categories/best-female-pop-vocal-performance/2008/"
+      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
   },
@@ -4926,7 +4926,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.universalmusic.ca/2021/03/24/amy-winehouse-at-the-bbc-3lp-and-3cd-collections-announced-for-release-on-may-7/"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4949,7 +4949,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.universalmusic.ca/2021/03/24/amy-winehouse-at-the-bbc-3lp-and-3cd-collections-announced-for-release-on-may-7/"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4972,7 +4972,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.universalmusic.ca/2021/03/24/amy-winehouse-at-the-bbc-3lp-and-3cd-collections-announced-for-release-on-may-7/"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4995,7 +4995,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -5018,7 +5018,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -5041,7 +5041,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -5049,7 +5049,7 @@ const questions = [
     "id": "music_25778",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "On what would have been which birthday of Amy Winehouse was her bronze Camden statue unveiled?",
+    "question": "Which birthday would Amy Winehouse have celebrated on the day her bronze Camden statue was unveiled?",
     "answers": [
       "40th",
       "31st",
