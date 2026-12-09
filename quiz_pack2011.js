@@ -735,7 +735,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "25",
-      "Source: https://www.allmusic.com/album/25-mw0002828987/credits"
+      "Source: https://www.allmusic.com/album/25-mw0002828987/credits",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
     ],
     "dailyEligible": true
   },
@@ -758,7 +759,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "25",
-      "Source: https://www.allmusic.com/album/25-mw0002828987/credits"
+      "Source: https://www.allmusic.com/album/25-mw0002828987/credits",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
     ],
     "dailyEligible": true
   },
@@ -781,7 +783,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "25",
-      "Source: https://www.allmusic.com/album/25-mw0002828987/credits"
+      "Source: https://www.allmusic.com/album/25-mw0002828987/credits",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
     ],
     "dailyEligible": true
   },
@@ -1011,7 +1014,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
-      "Source: https://www.televisionacademy.com/bios/adele"
+      "Source: https://www.televisionacademy.com/bios/adele",
+      "Source: https://www.televisionacademy.com/shows/adele-one-night-only"
     ],
     "dailyEligible": true
   },
@@ -1264,7 +1268,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BRIT Awards",
-      "Source: https://www.brits.co.uk/news/2023/meet-our-2023-rising-stars/"
+      "Source: https://www.brits.co.uk/news/2023/meet-our-2023-rising-stars/",
+      "Source: https://www.guinnessworldrecords.com/world-records/83807-most-brit-award-wins-by-a-female-artist"
     ],
     "dailyEligible": true
   },
@@ -2911,7 +2916,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "25",
-      "Source: https://musicbrainz.org/release/b2dbd919-229f-41df-a6bf-eaa042c1a550"
+      "Source: https://musicbrainz.org/release/b2dbd919-229f-41df-a6bf-eaa042c1a550",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
     ],
     "dailyEligible": true
   },
@@ -2980,7 +2986,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "25",
-      "Source: https://musicbrainz.org/release/b2dbd919-229f-41df-a6bf-eaa042c1a550"
+      "Source: https://musicbrainz.org/release/b2dbd919-229f-41df-a6bf-eaa042c1a550",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
     ],
     "dailyEligible": true
   },
@@ -3051,7 +3058,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BRIT Awards",
-      "Source: https://www.brits.co.uk/news/2016/adele-wins-british-female-solo-artist/"
+      "Source: https://www.brits.co.uk/news/2016/adele-wins-british-female-solo-artist/",
+      "Source: https://www.guinnessworldrecords.com/world-records/83807-most-brit-award-wins-by-a-female-artist"
     ],
     "dailyEligible": true
   },
@@ -3075,7 +3083,8 @@ const questions = [
       "UK music",
       "BRIT Awards",
       "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners",
-      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners"
+      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners",
+      "Source: https://www.guinnessworldrecords.com/world-records/83807-most-brit-award-wins-by-a-female-artist"
     ],
     "dailyEligible": true
   },
@@ -3123,7 +3132,8 @@ const questions = [
       "UK music",
       "BRIT Awards",
       "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners",
-      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners"
+      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners",
+      "Source: https://www.guinnessworldrecords.com/world-records/83807-most-brit-award-wins-by-a-female-artist"
     ],
     "dailyEligible": true
   },
@@ -3146,7 +3156,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Ivor Novello Awards",
-      "Source: https://www.bmi.com/news/adele_leads_bmi_wins_at_57th_annual_ivor_novellos"
+      "Source: https://www.bmi.com/news/adele_leads_bmi_wins_at_57th_annual_ivor_novellos",
+      "Source: https://www.rte.ie/entertainment/2012/0517/437462-novelloi/"
     ],
     "dailyEligible": true
   },
@@ -3238,7 +3249,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Live recordings",
-      "Source: https://www.banquetrecords.com/adele/live-at-the-royal-albert-hall/XLDVD559"
+      "Source: https://www.banquetrecords.com/adele/live-at-the-royal-albert-hall/XLDVD559",
+      "Source: https://www.nme.com/news/music/adele-311-1282935"
     ],
     "dailyEligible": true
   },
@@ -4609,7 +4621,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BRIT Awards",
-      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners"
+      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners",
+      "Source: https://www.guinnessworldrecords.com/world-records/83807-most-brit-award-wins-by-a-female-artist"
     ],
     "dailyEligible": true
   },
@@ -7316,6 +7329,144 @@ const questions = [
       "UK music",
       "Missing title words",
       "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25550",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "On which track from 25 is Adele credited with playing piano?",
+    "answers": [
+      "Water Under the Bridge",
+      "Remedy",
+      "Sweetest Devotion",
+      "River Lea"
+    ],
+    "correctAnswer": "Sweetest Devotion",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25551",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which member of Haim played tambourine on Adele's bonus track Lay Me Down?",
+    "answers": [
+      "Danielle Haim",
+      "Alana Haim",
+      "None of the Haim sisters",
+      "Este Haim"
+    ],
+    "correctAnswer": "Este Haim",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25552",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which orchestra performed the strings on Love in the Dark?",
+    "answers": [
+      "FILMharmonic Orchestra",
+      "London Symphony Orchestra",
+      "Royal Philharmonic Orchestra",
+      "BBC Concert Orchestra"
+    ],
+    "correctAnswer": "FILMharmonic Orchestra",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25553",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote the bonus track Lay Me Down with Adele?",
+    "answers": [
+      "Rick Nowels",
+      "Tobias Jesso Jr.",
+      "Greg Kurstin",
+      "Ryan Tedder"
+    ],
+    "correctAnswer": "Tobias Jesso Jr.",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25554",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What is the title of the behind-the-scenes feature included with Adele's Live at the Royal Albert Hall film?",
+    "answers": [
+      "A Night in London",
+      "Behind the Curtain",
+      "You, Me and Albert",
+      "Before the Show"
+    ],
+    "correctAnswer": "You, Me and Albert",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Live recordings",
+      "Source: https://www.grammy.com/news/adele-oral-history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25555",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "According to Official Charts' 2021 retrospective, how many weeks did 21 take to sell three million copies in the UK?",
+    "answers": [
+      "23",
+      "43",
+      "53",
+      "33"
+    ],
+    "correctAnswer": "33",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.televisionacademy.com/features/news/mix/noah-mitz"
     ],
     "dailyEligible": true
   }
