@@ -2112,7 +2112,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Lioness",
-      "Source: https://amywinehousefoundation.org/2011/11/15/lioness-hidden-treasures/"
+      "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
     ],
     "dailyEligible": true
   },
@@ -2135,7 +2135,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Lioness",
-      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+      "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
     ],
     "dailyEligible": true
   },
@@ -2166,7 +2166,7 @@ const questions = [
     "id": "music_25653",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Who produced the 2011 arrangement of Will You Still Love Me Tomorrow?",
+    "question": "Which producer worked with Amy Winehouse on the arrangement of Will You Still Love Me Tomorrow issued on Lioness: Hidden Treasures?",
     "answers": [
       "Paul O'Duffy",
       "Jimmy Hogarth",
@@ -2181,7 +2181,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Lioness",
-      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+      "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
     ],
     "dailyEligible": true
   },
@@ -2273,7 +2273,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Lioness",
-      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+      "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
     ],
     "dailyEligible": true
   },
@@ -2419,14 +2419,14 @@ const questions = [
     "id": "music_25664",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "On which date did Amy Winehouse record Body and Soul with Tony Bennett?",
+    "question": "In which month of 2011 did Amy Winehouse record Body and Soul with Tony Bennett?",
     "answers": [
-      "23 January 2011",
-      "23 March 2011",
-      "23 February 2011",
-      "23 April 2011"
+      "January",
+      "March",
+      "May",
+      "June"
     ],
-    "correctAnswer": "23 March 2011",
+    "correctAnswer": "March",
     "difficulty": "Medium",
     "tags": [
       "Music",
@@ -2434,7 +2434,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Collaborations",
-      "Source: https://sony.mediaroom.com/2011-09-12-Worldwide-Release-of-Amy-Winehouse-and-Tony-Bennett-Duet-of-Body-and-Soul-Single-and-Video-on-Wednesday-September-14-in-Commemoration-of-Amys-Birthday-with-Donations-Going-to-the-Amy-Winehouse-Foundation"
+      "Source: https://amywinehousefoundation.org/2011/09/15/body-and-soul/"
     ],
     "dailyEligible": true
   },
@@ -2526,7 +2526,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Collaborations",
-      "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
+      "Source: https://www.qobuz.com/dk-en/album/duets-ii-tony-bennett/0886443116818"
     ],
     "dailyEligible": true
   },
@@ -2549,7 +2549,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Collaborations",
-      "Source: https://music.apple.com/bg/album/version/477018876"
+      "Source: https://music.apple.com/us/album/version/259214420"
     ],
     "dailyEligible": true
   },
@@ -2756,7 +2756,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Collaborations",
-      "Source: https://www.youtube.com/watch?v=9InvRAeUby8"
+      "Source: https://www.banquetrecords.com/ghostface-killah/more-fish/gfkmorefish"
     ],
     "dailyEligible": true
   },
@@ -2986,7 +2986,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Soundtracks",
-      "Source: https://www.focusfeatures.com/article/back-to-black_preorder-soundtrack"
+      "Source: https://www.nickcave.com/releases/back-to-black/"
     ],
     "dailyEligible": true
   },
@@ -4649,7 +4649,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Missing title words",
-      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
     ],
     "dailyEligible": true
   },
