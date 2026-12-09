@@ -1591,7 +1591,7 @@ const questions = [
     "id": "music_25628",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "As of December 2026, how many weeks had Back to Black spent at number one on the main UK Albums Chart, excluding the separately listed deluxe edition?",
+    "question": "According to the 2015 Official Charts retrospective, how many weeks had the original edition of Back to Black spent at number one on the UK Albums Chart, excluding the deluxe edition?",
     "answers": [
       "2",
       "6",
@@ -1606,7 +1606,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
     ],
     "dailyEligible": true
   },
@@ -2342,7 +2342,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Ivor Novello Awards",
-      "Source: https://www.theguardian.com/music/2008/may/22/amywinehouse.awardsandprizes"
+      "Source: https://www.theguardian.com/music/2008/may/23/popandrock.amywinehouse"
     ],
     "dailyEligible": true
   },
@@ -2365,7 +2365,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Ivor Novello Awards",
-      "Source: https://www.theguardian.com/music/2008/apr/21/news.amywinehouse"
+      "Source: https://www.theguardian.com/music/2008/may/23/popandrock.amywinehouse"
     ],
     "dailyEligible": true
   },
@@ -2388,7 +2388,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Ivor Novello Awards",
-      "Source: https://www.theguardian.com/music/2008/apr/21/news.amywinehouse"
+      "Source: https://ivorsacademy.com/awards-archive/?award-type=The+Ivors&date=2007"
     ],
     "dailyEligible": true
   },
@@ -3193,7 +3193,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "BBC recordings",
-      "Source: https://musicbrainz.org/release/af2d77af-5998-47bf-9607-fbf61fb1fc03"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -3201,7 +3201,7 @@ const questions = [
     "id": "music_25698",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Which jazz standard did Amy perform with Jools Holland on Later... on 3 November 2006?",
+    "question": "Which jazz standard did Amy perform with Jools Holland on Later... in the edition broadcast on 3 November 2006?",
     "answers": [
       "Misty",
       "Summertime",
@@ -3262,7 +3262,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live recordings",
-      "Source: https://musicbrainz.org/release/af2d77af-5998-47bf-9607-fbf61fb1fc03"
+      "Source: https://www.othervoices.ie/news/remember-amy-10-years-on"
     ],
     "dailyEligible": true
   },
@@ -3448,7 +3448,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
+      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
   },
@@ -3471,7 +3471,6 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
       "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
@@ -3495,7 +3494,6 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
       "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
@@ -3519,7 +3517,6 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
       "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
@@ -3528,7 +3525,7 @@ const questions = [
     "id": "music_25712",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "What was the Billboard Hot 100 peak of You Know I'm No Good?",
+    "question": "What was the Billboard Hot 100 peak of You Know I'm No Good, credited to Amy Winehouse featuring Ghostface Killah?",
     "answers": [
       "37",
       "77",
@@ -3543,7 +3540,6 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
       "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
@@ -3567,7 +3563,6 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
       "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
@@ -3591,7 +3586,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/official-charts-pop-gem-72-amy-winehouse-back-to-black__6066/"
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
     ],
     "dailyEligible": true
   },
@@ -3982,7 +3977,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides",
-      "Source: https://www.officialcharts.com/chart-news/looking-back-at-amy-winehouses-back-to-black-ten-10-years-on__15545/"
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
     ],
     "dailyEligible": true
   },
@@ -4465,7 +4460,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4488,7 +4483,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4511,7 +4506,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4534,7 +4529,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4787,7 +4782,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
-      "Source: https://www.mobo.com/history/2007"
+      "Source: https://mobo.com/history"
     ],
     "dailyEligible": true
   },
@@ -4902,7 +4897,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live releases",
-      "Source: https://www.universalmusic.ca/2021/03/24/amy-winehouse-at-the-bbc-3lp-and-3cd-collections-announced-for-release-on-may-7/"
+      "Source: https://musicbrainz.org/release/7ce319a3-ad91-429f-b720-6fdfb9416557"
     ],
     "dailyEligible": true
   },
@@ -4925,7 +4920,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4948,7 +4943,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
@@ -4971,7 +4966,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
   },
