@@ -2414,6 +2414,627 @@ const questions = [
       "Source: https://www.brits.co.uk/news/2016/british-female-solo-artist-nominations-announced/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25664",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which date did Amy Winehouse record Body and Soul with Tony Bennett?",
+    "answers": [
+      "23 January 2011",
+      "23 March 2011",
+      "23 February 2011",
+      "23 April 2011"
+    ],
+    "correctAnswer": "23 March 2011",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://sony.mediaroom.com/2011-09-12-Worldwide-Release-of-Amy-Winehouse-and-Tony-Bennett-Duet-of-Body-and-Soul-Single-and-Video-on-Wednesday-September-14-in-Commemoration-of-Amys-Birthday-with-Donations-Going-to-the-Amy-Winehouse-Foundation"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25665",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "At which London recording studios did Amy and Tony Bennett record their duet Body and Soul?",
+    "answers": [
+      "RAK Studios",
+      "AIR Studios",
+      "Abbey Road Studios",
+      "Olympic Studios"
+    ],
+    "correctAnswer": "Abbey Road Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://amywinehousefoundation.org/2011/09/15/body-and-soul/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25666",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Tony Bennett album included his duet with Amy Winehouse?",
+    "answers": [
+      "Duets: An American Classic",
+      "Cheek to Cheek",
+      "Love for Sale",
+      "Duets II"
+    ],
+    "correctAnswer": "Duets II",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://amywinehousefoundation.org/2011/09/15/body-and-soul/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25667",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which anniversary of Amy Winehouse's birth was Body and Soul released?",
+    "answers": [
+      "28th",
+      "25th",
+      "26th",
+      "27th"
+    ],
+    "correctAnswer": "28th",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://amywinehousefoundation.org/2011/09/15/body-and-soul/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25668",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who produced the Tony Bennett and Amy Winehouse recording of Body and Soul?",
+    "answers": [
+      "Mark Ronson",
+      "Phil Ramone",
+      "Salaam Remi",
+      "T Bone Burnett"
+    ],
+    "correctAnswer": "Phil Ramone",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25669",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which Mark Ronson studio album did his recording of Valerie with Amy Winehouse originally appear?",
+    "answers": [
+      "Record Collection",
+      "Uptown Special",
+      "Version",
+      "Here Comes the Fuzz"
+    ],
+    "correctAnswer": "Version",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://music.apple.com/bg/album/version/477018876"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25670",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which drummer played on Mark Ronson's version of Valerie featuring Amy Winehouse?",
+    "answers": [
+      "Steve Gadd",
+      "Gilson Lavis",
+      "Troy Auxilly-Wilson",
+      "Homer Steinweiss"
+    ],
+    "correctAnswer": "Homer Steinweiss",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.qobuz.com/us-en/album/valerie-mark-ronson-feat-amy-winehouse/0886971636420"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25671",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which musician played trumpet on Mark Ronson's recording of Valerie featuring Amy Winehouse?",
+    "answers": [
+      "Dave Guy",
+      "Bruce Purse",
+      "Steve Sidwell",
+      "Mark Pender"
+    ],
+    "correctAnswer": "Dave Guy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.qobuz.com/us-en/album/valerie-mark-ronson-feat-amy-winehouse/0886971636420"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25672",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which member of the Roots contributed percussion to Mark Ronson's recording of Valerie?",
+    "answers": [
+      "Black Thought",
+      "Questlove",
+      "Kamal Gray",
+      "Kirk Douglas"
+    ],
+    "correctAnswer": "Questlove",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.qobuz.com/us-en/album/valerie-mark-ronson-feat-amy-winehouse/0886971636420"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25673",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which guitarist shares the instrumental guitar credits with Binky Griptite on Mark Ronson's Valerie?",
+    "answers": [
+      "Earl Smith",
+      "Paul O'Duffy",
+      "Thomas Brenneck",
+      "Vincent Henry"
+    ],
+    "correctAnswer": "Thomas Brenneck",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.qobuz.com/us-en/album/valerie-mark-ronson-feat-amy-winehouse/0886971636420"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25674",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which producer remixed Valerie for the second track of Mark Ronson's 2007 single listed in MusicBrainz release 5970b57f?",
+    "answers": [
+      "Paul Oakenfold",
+      "Seamus Haji",
+      "Mark Knight",
+      "Baby J"
+    ],
+    "correctAnswer": "Baby J",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Which producer supplied a remix of Valerie for Mark Ronson's 2007 single that featured Amy Winehouse?",
+      "Source: https://musicbrainz.org/release/5970b57f-9ee2-4e46-bdc4-758c91d7e7c3"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25675",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which 2007 Mutya Buena studio album features Amy Winehouse's backing vocals on B Boy Baby?",
+    "answers": [
+      "Real Girl",
+      "Sweet 7",
+      "Three",
+      "Change"
+    ],
+    "correctAnswer": "Real Girl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.qobuz.com/au-en/album/real-girl-mutya-buena/0060251734610"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25676",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who produced Mutya Buena's B Boy Baby featuring backing vocals by Amy Winehouse?",
+    "answers": [
+      "Mark Ronson",
+      "Salaam Remi",
+      "Brian Higgins",
+      "Richard X"
+    ],
+    "correctAnswer": "Salaam Remi",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.qobuz.com/au-en/album/real-girl-mutya-buena/0060251734610"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25677",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who mixed Mutya Buena's B Boy Baby?",
+    "answers": [
+      "Gary Noble",
+      "Phil Ramone",
+      "Tom Elmhirst",
+      "Gabriel Roth"
+    ],
+    "correctAnswer": "Tom Elmhirst",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.qobuz.com/au-en/album/real-girl-mutya-buena/0060251734610"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25678",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Ghostface Killah album includes a version of You Know I'm No Good featuring Amy Winehouse?",
+    "answers": [
+      "Fishscale",
+      "The Big Doe Rehab",
+      "Pretty Toney Album",
+      "More Fish"
+    ],
+    "correctAnswer": "More Fish",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.youtube.com/watch?v=9InvRAeUby8"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25679",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "At which London venue were the 2007 MOBO Awards held when Amy Winehouse performed?",
+    "answers": [
+      "The O2 Arena",
+      "Wembley Arena",
+      "Royal Albert Hall",
+      "Roundhouse"
+    ],
+    "correctAnswer": "The O2 Arena",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.mobo.com/history/2007"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25680",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which pair of presenters hosted the 2007 MOBO Awards?",
+    "answers": [
+      "Alesha Dixon and Craig David",
+      "Jamelia and Shaggy",
+      "Beverley Knight and Kano",
+      "Myleene Klass and Ne-Yo"
+    ],
+    "correctAnswer": "Jamelia and Shaggy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.mobo.com/history/2007"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25681",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "How many nominations did Amy Winehouse receive for the 2007 MOBO Awards?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.mobo.com/history/2007"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25682",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song did Amy Winehouse perform alongside Tears Dry on Their Own at the 2007 MOBO Awards?",
+    "answers": [
+      "Rehab",
+      "Just Friends",
+      "Addicted",
+      "Me & Mr Jones"
+    ],
+    "correctAnswer": "Me & Mr Jones",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.mobo.com/history/2007"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25683",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which award did Amy Winehouse win at the 2007 MTV Europe Music Awards, voted for by fellow musicians?",
+    "answers": [
+      "Artists' Choice",
+      "Best Album",
+      "Best UK and Ireland Act",
+      "Best Solo Artist"
+    ],
+    "correctAnswer": "Artists' Choice",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.rte.ie/entertainment/2007/1102/411660-mtv/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25684",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who composed the original score for the 2015 documentary Amy?",
+    "answers": [
+      "Thomas Newman",
+      "Antonio Pinto",
+      "Alexandre Desplat",
+      "John Williams"
+    ],
+    "correctAnswer": "Antonio Pinto",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Soundtracks",
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-documentary-soundtrack-announced__10978/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25685",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "How many tracks were announced for the original 2015 Amy soundtrack?",
+    "answers": [
+      "13",
+      "18",
+      "23",
+      "28"
+    ],
+    "correctAnswer": "23",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Soundtracks",
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-documentary-soundtrack-announced__10978/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25686",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "At which venue was the live recording of We're Still Friends on the 2015 Amy soundtrack made?",
+    "answers": [
+      "Royal Albert Hall",
+      "Roundhouse",
+      "Jazz Cafe",
+      "Union Chapel"
+    ],
+    "correctAnswer": "Union Chapel",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Soundtracks",
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-documentary-soundtrack-announced__10978/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25687",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "At which awards ceremony was the live version of Love Is a Losing Game included on the Amy soundtrack recorded?",
+    "answers": [
+      "Mercury Prize",
+      "BRIT Awards",
+      "MOBO Awards",
+      "Ivor Novello Awards"
+    ],
+    "correctAnswer": "Mercury Prize",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Soundtracks",
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-documentary-soundtrack-announced__10978/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25688",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which two musicians composed the score for the 2024 Amy Winehouse biopic Back to Black?",
+    "answers": [
+      "Trent Reznor and Atticus Ross",
+      "Nick Cave and Warren Ellis",
+      "Hans Zimmer and James Newton Howard",
+      "Ben Salisbury and Geoff Barrow"
+    ],
+    "correctAnswer": "Nick Cave and Warren Ellis",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Soundtracks",
+      "Source: https://www.focusfeatures.com/article/back-to-black_preorder-soundtrack"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25689",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What is the title of the Nick Cave song written for the end credits of Back to Black?",
+    "answers": [
+      "Amy's Theme",
+      "Camden Lullaby",
+      "Song for Amy",
+      "Remembering Amy"
+    ],
+    "correctAnswer": "Song for Amy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Soundtracks",
+      "Source: https://www.nickcave.com/releases/back-to-black/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25690",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who was the music producer quoted in Nick Cave's official announcement of the 2024 Back to Black score?",
+    "answers": [
+      "George Martin",
+      "Mark Ronson",
+      "Trevor Horn",
+      "Giles Martin"
+    ],
+    "correctAnswer": "Giles Martin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Soundtracks",
+      "Source: https://www.nickcave.com/releases/back-to-black/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
