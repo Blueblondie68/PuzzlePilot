@@ -3448,7 +3448,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
+      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
   },
@@ -3471,7 +3472,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
+      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
   },
@@ -3494,7 +3496,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
+      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
   },
@@ -3517,7 +3520,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
+      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
   },
@@ -3540,7 +3544,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
+      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
   },
@@ -3563,7 +3568,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
+      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
     ],
     "dailyEligible": true
   },
@@ -3679,6 +3685,558 @@ const questions = [
       "UK music",
       "UK charts",
       "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25719",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the Australian singles chart peak of Rehab?",
+    "answers": [
+      "27",
+      "7",
+      "17",
+      "37"
+    ],
+    "correctAnswer": "27",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Australian charts",
+      "Source: https://australian-charts.com/artist/amy-winehouse-4500"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25720",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What position did Amy Winehouse's solo recording of Valerie reach in Australia in 2011?",
+    "answers": [
+      "14",
+      "34",
+      "24",
+      "44"
+    ],
+    "correctAnswer": "34",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Australian charts",
+      "Source: https://australian-charts.com/artist/amy-winehouse-4500"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25721",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the Australian albums chart peak of Back to Black?",
+    "answers": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Australian charts",
+      "Source: https://australian-charts.com/artist/amy-winehouse-4500"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25722",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What position did Frank reach on the Australian albums chart?",
+    "answers": [
+      "13",
+      "33",
+      "43",
+      "23"
+    ],
+    "correctAnswer": "23",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Australian charts",
+      "Source: https://australian-charts.com/artist/amy-winehouse-4500"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25723",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the Australian albums chart peak of Lioness: Hidden Treasures?",
+    "answers": [
+      "8",
+      "2",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Australian charts",
+      "Source: https://australian-charts.com/artist/amy-winehouse-4500"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25724",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What position did the combined Frank / Back to Black release reach on the Australian albums chart?",
+    "answers": [
+      "8",
+      "18",
+      "28",
+      "38"
+    ],
+    "correctAnswer": "18",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Australian charts",
+      "Source: https://australian-charts.com/artist/amy-winehouse-4500"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25725",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the Billboard 200 peak of the EP Back to Black: B-Sides?",
+    "answers": [
+      "51",
+      "71",
+      "101",
+      "91"
+    ],
+    "correctAnswer": "101",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25726",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What position did Amy Winehouse's Remixes collection reach on the Billboard 200 in 2021?",
+    "answers": [
+      "51",
+      "101",
+      "125",
+      "151"
+    ],
+    "correctAnswer": "151",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25727",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "At which London theatre school did Amy Winehouse train?",
+    "answers": [
+      "Sylvia Young Theatre School",
+      "Italia Conti Academy",
+      "Mountview",
+      "Guildhall School of Music and Drama"
+    ],
+    "correctAnswer": "Sylvia Young Theatre School",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Early career",
+      "Source: https://www.npg.org.uk/collections/search/person/mp88025/amy-jade-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25728",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "In which year did Amy Winehouse sign to Island/Universal, according to the National Portrait Gallery biography?",
+    "answers": [
+      "1999",
+      "2002",
+      "2000",
+      "2004"
+    ],
+    "correctAnswer": "2002",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Early career",
+      "Source: https://www.npg.org.uk/collections/search/person/mp88025/amy-jade-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25729",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who shared the 2004 Ivor Novello songwriting award with Amy Winehouse for Stronger Than Me?",
+    "answers": [
+      "Mark Ronson",
+      "Paul O'Duffy",
+      "Salaam Remi",
+      "Jimmy Hogarth"
+    ],
+    "correctAnswer": "Salaam Remi",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://completemusicupdate.com/ivor-novello-award-winners-in-full/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25730",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Sheffield band covered You Know I'm No Good in a Radio 1 Live Lounge session?",
+    "answers": [
+      "Pulp",
+      "Def Leppard",
+      "The Human League",
+      "Arctic Monkeys"
+    ],
+    "correctAnswer": "Arctic Monkeys",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Covers",
+      "Source: https://www.officialcharts.com/chart-news/looking-back-at-amy-winehouses-back-to-black-ten-10-years-on__15545/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25731",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which radio presenter hosted Amy Winehouse's acoustic Live Lounge recording of Valerie, issued as the B-side of Back to Black?",
+    "answers": [
+      "Jo Whiley",
+      "Janice Long",
+      "Annie Mac",
+      "Sara Cox"
+    ],
+    "correctAnswer": "Jo Whiley",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides",
+      "Source: https://www.officialcharts.com/chart-news/looking-back-at-amy-winehouses-back-to-black-ten-10-years-on__15545/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25732",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which date was the first Frank picture-disc edition scheduled for release by Universal Music?",
+    "answers": [
+      "2 January 2024",
+      "2 February 2024",
+      "2 March 2024",
+      "2 April 2024"
+    ],
+    "correctAnswer": "2 February 2024",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary editions",
+      "Source: https://www.universalmusic.ca/2023/11/15/amy-winehouses-debut-album-frank-celebrates-20th-anniversary-with-vinyl-picture-disc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25733",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which photographer took the 2003 photographs used on the second LP of the Frank anniversary picture-disc set?",
+    "answers": [
+      "Annie Leibovitz",
+      "Rankin",
+      "Valerie Phillips",
+      "Lauren Dukoff"
+    ],
+    "correctAnswer": "Valerie Phillips",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Artwork",
+      "Source: https://www.universalmusic.ca/2023/11/15/amy-winehouses-debut-album-frank-celebrates-20th-anniversary-with-vinyl-picture-disc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25734",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which track is paired with Stronger Than Me on the 2020 singles vinyl collection?",
+    "answers": [
+      "Do Me Good",
+      "Monkey Man",
+      "Round Midnight",
+      "What It Is"
+    ],
+    "correctAnswer": "What It Is",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides",
+      "Source: https://us-store.amywinehouse.com/products/12x7-the-singles-collection-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25735",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which track is paired with Take the Box in the 2020 singles vinyl collection?",
+    "answers": [
+      "Round Midnight",
+      "What It Is",
+      "Cupid",
+      "Addicted"
+    ],
+    "correctAnswer": "Round Midnight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides",
+      "Source: https://us-store.amywinehouse.com/products/12x7-the-singles-collection-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25736",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which track is paired with Rehab on the 2020 singles vinyl collection?",
+    "answers": [
+      "Monkey Man",
+      "Do Me Good",
+      "What It Is",
+      "You're Wondering Now"
+    ],
+    "correctAnswer": "Do Me Good",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides",
+      "Source: https://us-store.amywinehouse.com/products/12x7-the-singles-collection-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25737",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which track is paired with Tears Dry on Their Own in the 2020 singles vinyl collection?",
+    "answers": [
+      "Cupid",
+      "Do Me Good",
+      "You're Wondering Now",
+      "What It Is"
+    ],
+    "correctAnswer": "You're Wondering Now",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides",
+      "Source: https://us-store.amywinehouse.com/products/12x7-the-singles-collection-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25738",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "How many CDs were included in Amy Winehouse's 2020 The Collection box set?",
+    "answers": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Box sets",
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25739",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which date does the UMe catalogue announcement say Back to Black was originally released?",
+    "answers": [
+      "27 October 2006",
+      "27 September 2006",
+      "27 November 2006",
+      "27 December 2006"
+    ],
+    "correctAnswer": "27 October 2006",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Albums",
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25740",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which electronic group supplied a remix of Rehab included on the 2006 French special edition of Back to Black?",
+    "answers": [
+      "Basement Jaxx",
+      "Hot Chip",
+      "Faithless",
+      "Groove Armada"
+    ],
+    "correctAnswer": "Hot Chip",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Remixes",
+      "Source: https://australian-charts.com/album/amy-winehouse/back-to-black-45534"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25741",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which British band supplied the Back to Black remix included on the 2006 French special edition CD?",
+    "answers": [
+      "The Zutons",
+      "The Coral",
+      "The Rumble Strips",
+      "The Kooks"
+    ],
+    "correctAnswer": "The Rumble Strips",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Remixes",
+      "Source: https://australian-charts.com/album/amy-winehouse/back-to-black-45534"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25742",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which German city hosted the Kalkscheune concert recordings included on the European limited edition CD of Back to Black, catalogue 530 039 1?",
+    "answers": [
+      "Hamburg",
+      "Munich",
+      "Cologne",
+      "Berlin"
+    ],
+    "correctAnswer": "Berlin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Release variants",
+      "Source: https://australian-charts.com/album/amy-winehouse/back-to-black-45534"
     ],
     "dailyEligible": true
   }
