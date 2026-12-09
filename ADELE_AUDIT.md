@@ -155,3 +155,23 @@ Added 40 candidates (music_25293–music_25332); 97 staged, plus 38 previously i
 - Wembley event cancellation notice (https://www.wembleystadium.com/news/2017/jul/01/adele-cancels-remaining-wembley-nights): 25390
 - ITV contemporary teacher report (https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert): 25539
 - Contemporary syndicated Billboard report (https://radiox.cms.socastsrm.com/2021/11/29/adeles-easy-on-me-rebounds-for-fifth-week-atop-billboard-hot-100-oh-my-god-debuts-at-no-5/): 25512
+
+## Eighteenth pass — 9 December
+
+Final 15 previously outstanding candidates checked against the search results and source excerpts listed below. Cumulative recorded checklist 320/320; this includes earlier passes, not a fresh independent verification of all prior claims. Two questions tightened: music_25443 now identifies the US ten-inch vinyl instead of relying on the Record Store Day claim; music_25470 now asks about the directly corroborated Dublin Olympia show in April 2011 instead of a particular UK tour leg. The Script support claim still rests on a secondary tour summary and should receive stronger corroboration before final clearance if available. 25 Billboard duration corroborated by Pitchfork. 10 new source tags. All 320 sequential IDs, four distinct options, answer membership and exact normalised question uniqueness passed. No new candidates; next ID music_25556. Full semantic duplicate reconciliation, all-branch ID checks, licensed JPEG and any outstanding research gaps remain open. No master registration or deployment.
+
+- Television Academy 2016 nominees (https://www.televisionacademy.com/awards/nominees-winners/2016/outstanding-variety-music-or-comedy-special): 25279
+- Official Charts duet listing (https://www.officialcharts.com/songs/daniel-merriweather-ft-adele-water-and-a-flame/): 25416
+- Official UK Music Video Chart (https://www.officialcharts.com/videos/adele-live-at-the-royal-albert-hall/): 25417
+- XL official remix listing (https://shop.xlrecordings.com/release/346640-adele-rolling-in-the-deep-jamie-xx-shuffle?lang=en_GB): 25441
+- Physical 10-inch vinyl listing (https://www.phonicarecords.com/product/adele-rolling-in-the-deep-jamie-xx-remix-10-inch-us-xl-recordings/105577): 25443
+- Contemporary Matinée album review (https://www.musicomh.com/reviews/albums/jack-peate-matine): 25444
+- Official Albums Chart 17 April 2011 (https://www.officialcharts.com/charts/albums-chart/20110417/7502/): 25449
+- Recording Academy 2017 winners (https://www.grammy.com/awards/59th-annual-grammy-awards/): 25455
+- Early tour secondary summary (https://en.wikipedia.org/wiki/An_Evening_with_Adele): 25465
+- Michael Kiwanuka interview (https://www.rte.ie/entertainment/2012/0530/437776-kiwanukam/): 25470
+- Wanda Jackson label tour announcement (https://www.nonesuch.com/journal/wanda-jackson-tour-north-america-spring-summer-opening-adele-2011-04-21): 25471
+- Billboard Canada retrospective (https://ca.billboard.com/music/chart-beat/taylor-swift-tortured-poets-department-number-one-anthology-target-billboard-200-1235847986/): 25501
+- Pitchfork Billboard chart retrospective (https://pitchfork.com/news/szas-sos-spends-most-weeks-at-no-1-among-albums-by-women-in-7-years): 25502
+- Virgin Radio retrospective (https://www.virginradio.co.uk/music/80659/hometown-glory-revisiting-adeles-debut-single-15-years-on): 25507
+- Adele interview with Irish Times (https://www.irishtimes.com/culture/music/rock-pop/voice-of-experience-1.1277701): 25509
