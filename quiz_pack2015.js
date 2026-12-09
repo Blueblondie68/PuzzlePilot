@@ -1775,7 +1775,7 @@ const questions = [
     "id": "music_26135",
     "category": "Music",
     "topic": "A Flock of Seagulls",
-    "question": "On which date was the 2026 Best Of compilation scheduled for release by Townsend Music?",
+    "question": "On which date was the 2026 Best Of compilation released, according to the Roan Records listing?",
     "answers": [
       "20 August 2026",
       "20 December 2026",
