@@ -1131,7 +1131,7 @@ const questions = [
     "id": "music_25608",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Who is credited with the cover photograph in the Back to Black liner-note transcription that includes the bonus track You Know I'm No Good featuring Ghostface Killah?",
+    "question": "Who is credited with the cover photograph in the Back to Black liner notes that also credit Harry Benson for the centre-page photography?",
     "answers": [
       "Harry Benson",
       "Phil Griffin",
@@ -1269,7 +1269,7 @@ const questions = [
     "id": "music_25614",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Which Jamaican guitarist played on October Song and What Is It About Men?",
+    "question": "Which guitarist is credited on both October Song and What Is It About Men in the digital deluxe edition of Frank?",
     "answers": [
       "Ernest Ranglin",
       "Lynn Taitt",
@@ -1453,7 +1453,7 @@ const questions = [
     "id": "music_25622",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Who was credited with bass on those Concorde recordings of Take the Box and In My Bed?",
+    "question": "Which member of Amy Winehouse's band is credited with bass on the Concorde live recordings of Take the Box and In My Bed?",
     "answers": [
       "Nick Movshon",
       "Pete Cochrane",
@@ -2043,7 +2043,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060254745670"
     ],
     "dailyEligible": true
   },
@@ -2066,7 +2066,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+      "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
   },
@@ -4626,7 +4626,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Missing title words",
-      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
+      "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
   },
@@ -4672,7 +4672,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Missing title words",
-      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
   },
@@ -4741,7 +4741,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Legacy",
-      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
+      "Source: https://amywinehousefoundation.org/2016/08/01/amys-place-new-recovery-house-women/"
     ],
     "dailyEligible": true
   },
