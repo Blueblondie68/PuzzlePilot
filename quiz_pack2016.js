@@ -525,7 +525,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Remixes",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=371401"
+      "Source: https://lostinthecharts.substack.com/p/adam-rickitt-i-breathe-again"
     ],
     "dailyEligible": true
   },
@@ -548,7 +548,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Single editions",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=417355"
+      "Source: https://lostinthecharts.substack.com/p/adam-rickitt-i-breathe-again"
     ],
     "dailyEligible": true
   },
@@ -1032,6 +1032,351 @@ const questions = [
       "UK music",
       "Early life",
       "Source: https://association.sedberghschool.org/os-club/adam-rickitt-e-1991-96-reflects-on-the-rewards-and-challenges-of-his-extraordinary-acting-career/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26221",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "What was the peak of Good Times on the Official Scottish Albums Chart?",
+    "answers": [
+      "68",
+      "41",
+      "25",
+      "15"
+    ],
+    "correctAnswer": "68",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Scottish charts",
+      "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26222",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "How many weeks did Good Times spend on the main UK Albums Chart according to Official Charts?",
+    "answers": [
+      "Four",
+      "Six",
+      "Eight",
+      "Two"
+    ],
+    "correctAnswer": "Two",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26223",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Which member of Living in a Box co-wrote Adam Rickitt's album track Hold On to Our Love?",
+    "answers": [
+      "Anthony Critchlow",
+      "Martin Fry",
+      "Richard Darbyshire",
+      "Marcus Vere"
+    ],
+    "correctAnswer": "Richard Darbyshire",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26224",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Who is credited with playing all the instruments on Take You High?",
+    "answers": [
+      "Tim Lever",
+      "Tim Laws",
+      "Todd Terry",
+      "Mike Percy"
+    ],
+    "correctAnswer": "Tim Laws",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26225",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "In which month of 1999 was the original UK CD of Good Times released?",
+    "answers": [
+      "October",
+      "June",
+      "August",
+      "December"
+    ],
+    "correctAnswer": "October",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Release dates",
+      "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26226",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Which non-album song appeared on the first original UK CD single of I Breathe Again?",
+    "answers": [
+      "Dreaming",
+      "Believe in Us",
+      "You Got Me Good",
+      "Stars Are Falling"
+    ],
+    "correctAnswer": "Stars Are Falling",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "B-sides",
+      "Source: https://lostinthecharts.substack.com/p/adam-rickitt-i-breathe-again"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26227",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Which singer known for I Can Make You Feel Good joined Adam Rickitt in 5th Story?",
+    "answers": [
+      "Mark Owen",
+      "H from Steps",
+      "Kavana",
+      "Peter Andre"
+    ],
+    "correctAnswer": "Kavana",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Music television",
+      "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26228",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "For which award was Adam Rickitt nominated at the 2000 BRIT Awards?",
+    "answers": [
+      "Best British Album",
+      "Best British Newcomer",
+      "Best British Male",
+      "Best British Dance Act"
+    ],
+    "correctAnswer": "Best British Newcomer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Awards",
+      "Source: https://www.nme.com/news/music/adam-rickitt-1385224"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26229",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "What was the title of the song Adam Rickitt promoted on his return to music in 2010?",
+    "answers": [
+      "Tonight",
+      "Dreaming",
+      "Good Times",
+      "Take You High"
+    ],
+    "correctAnswer": "Tonight",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Singles",
+      "Source: https://pop-smith.com/adam-rickitt/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26230",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Who directed the music video for Adam Rickitt's single The Best Thing?",
+    "answers": [
+      "David Mallet",
+      "Julien Temple",
+      "Nigel Dick",
+      "Tim Royes"
+    ],
+    "correctAnswer": "Tim Royes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/The_Best_Thing_(Adam_Rickitt_song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26231",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "What position did I Breathe Again reach on the Irish singles chart in 1999?",
+    "answers": [
+      "9",
+      "25",
+      "16",
+      "5"
+    ],
+    "correctAnswer": "16",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Irish charts",
+      "Source: https://justapedia.org/I_Breathe_Again"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26232",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Which record label released the acoustic version of I Breathe Again in 2026?",
+    "answers": [
+      "Virgin",
+      "Tristar Records",
+      "Polydor",
+      "Jive"
+    ],
+    "correctAnswer": "Tristar Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Recent releases",
+      "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26233",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Who is credited as producer and pianist on Adam Rickitt's 2026 acoustic single?",
+    "answers": [
+      "Simon Dorey",
+      "Eliot Kennedy",
+      "Ray Hedges",
+      "Tim Laws"
+    ],
+    "correctAnswer": "Simon Dorey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26234",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Who is credited with playing cello on the 2026 acoustic recording of I Breathe Again?",
+    "answers": [
+      "Daniel Wheeler",
+      "Jay Reynolds",
+      "Simon Dorey",
+      "Gareth Huw Davies"
+    ],
+    "correctAnswer": "Gareth Huw Davies",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26235",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "How many albums was Adam Rickitt's original recording deal with Polydor intended to cover?",
+    "answers": [
+      "Three",
+      "Eight",
+      "Six",
+      "Two"
+    ],
+    "correctAnswer": "Six",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Early career",
+      "Source: https://www.qobuz.com/us-en/interpreter/adam-rickitt/71407"
     ],
     "dailyEligible": true
   }
