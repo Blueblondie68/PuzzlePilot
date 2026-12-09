@@ -3355,7 +3355,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.nme.com/news/music/amy-winehouse-340-1324284"
+      "Source: https://www.theguardian.com/music/2008/jun/29/popandrock.features"
     ],
     "dailyEligible": true
   },
@@ -3378,8 +3378,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Music videos",
-      "Source: https://store.amywinehouse.com/pages/pause-videos/you-know-im-no-good",
       "Source: https://www.youtube.com/watch?v=KUmZp8pR1uc",
+      "Source: https://store.amywinehouse.com/pages/pause-videos/you-know-im-no-good",
       "Source: https://www.youtube.com/watch?v=TJAfLE39ZZ8"
     ],
     "dailyEligible": true
@@ -3426,7 +3426,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Music videos",
-      "Source: https://www.thelineofbestfit.com/news/unseen-footage-of-amy-winehouse-shared-in-new-lyric-video-for-tears-dry-on-their-own"
+      "Source: https://www.nme.com/news/music/unseen-amy-winehouse-footage-used-in-new-tears-dry-on-their-own-lyric-video-3615878"
     ],
     "dailyEligible": true
   },
@@ -3633,7 +3633,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Television",
-      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
+      "Source: https://www.imdb.com/title/tt1000734/soundtrack/"
     ],
     "dailyEligible": true
   },
@@ -3932,7 +3932,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
-      "Source: https://completemusicupdate.com/ivor-novello-award-winners-in-full/"
+      "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-darkness-are-named-songwriters-of-year-62465.html"
     ],
     "dailyEligible": true
   },
@@ -3955,7 +3955,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Covers",
-      "Source: https://www.officialcharts.com/chart-news/looking-back-at-amy-winehouses-back-to-black-ten-10-years-on__15545/"
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
     ],
     "dailyEligible": true
   },
@@ -4185,7 +4185,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://australian-charts.com/album/amy-winehouse/back-to-black-45534"
+      "Source: https://australian-charts.com/album/amy-winehouse/back-to-black-45534",
+      "Source: https://www.ultratop.be/nl/album/b1de/Amy-Winehouse-Back-To-Black"
     ],
     "dailyEligible": true
   },
@@ -4231,7 +4232,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Release variants",
-      "Source: https://australian-charts.com/album/amy-winehouse/back-to-black-45534"
+      "Source: https://www.musik-sammler.de/release/amy-winehouse-back-to-black-cd-130796/"
     ],
     "dailyEligible": true
   },
@@ -4254,7 +4255,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Collaborations",
-      "Source: https://www.nme.com/news/music/amy-winehouse-205-1302451"
+      "Source: https://www.wbur.org/onpoint/2010/11/10/quincy-jones-amy-winehouse"
     ],
     "dailyEligible": true
   },
@@ -4323,7 +4324,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.officialcharts.com/chart-news/record-store-day-2019-the-full-list-of-545-exclusive-music-releases-revealed__25694/"
+      "Source: https://www.nme.com/news/music/the-specials-25-1317628"
     ],
     "dailyEligible": true
   },
@@ -4369,7 +4370,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
-      "Source: https://www.gigwise.com/features/3385773/every-single-mercury-winner-nominee-from-the-prizes-history/"
+      "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
     ],
     "dailyEligible": true
   },
@@ -4392,7 +4393,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
-      "Source: https://www.theguardian.com/music/2007/jul/17/amywinehouse"
+      "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
     ],
     "dailyEligible": true
   },
@@ -4760,7 +4761,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Certifications",
-      "Source: https://www.riaa.com/wp-content/uploads/2016/01/RIAAS-2015-GOLD-PLATINUM-AWARDS.pdf#page=25"
+      "Source: https://www.riaa.com/wp-content/uploads/2016/01/RIAAS-2015-GOLD-PLATINUM-AWARDS1.pdf#page=25"
     ],
     "dailyEligible": true
   },
@@ -4875,7 +4876,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.theguardian.com/world/2008/jun/28/nelsonmandela.southafrica"
+      "Source: https://www.theguardian.com/media/2008/jun/30/tvratings.television2",
+      "Source: https://www.gigwise.com/news/44178/amy-winehouse-confirmed-for-specials-collaboration-at-nelson-mandela-concert/"
     ],
     "dailyEligible": true
   },
