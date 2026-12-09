@@ -594,7 +594,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
-      "Source: https://alexandraburkeofficial.com/about-alex/"
+      "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
     ],
     "dailyEligible": true
   },
@@ -617,7 +617,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
-      "Source: https://alexandraburkeofficial.com/about-alex/"
+      "Source: https://www.londontheatre.co.uk/stars-on-stage/alexandra-burke"
     ],
     "dailyEligible": true
   },
@@ -640,7 +640,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
-      "Source: https://alexandraburkeofficial.com/about-alex/"
+      "Source: https://alexandraburkeofficial.com/theatre/alexandra-to-star-as-deloris-van-cartier-in-the-national-tour-of-curves-all-new-production-of-sister-act/"
     ],
     "dailyEligible": true
   },
@@ -809,7 +809,7 @@ const questions = [
     "id": "music_25825",
     "category": "Music",
     "topic": "Alexandra Burke",
-    "question": "Which producer and songwriter is credited on the title track of Heartbreak on Hold alongside James Reynolds?",
+    "question": "Which songwriter is credited with composition and production on Heartbreak on Hold, alongside co-producer James Reynolds?",
     "answers": [
       "Fred Falke",
       "Josh Wilkinson",
@@ -855,7 +855,7 @@ const questions = [
     "id": "music_25827",
     "category": "Music",
     "topic": "Alexandra Burke",
-    "question": "Which DJ is featured on Tonight on Heartbreak on Hold?",
+    "question": "Which DJ is credited as the featured artist on Tonight, rather than as a remixer, in the Sony digital recording credits?",
     "answers": [
       "DJ Smash",
       "DJ Fresh",
@@ -870,7 +870,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Collaborations",
-      "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
+      "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
     ],
     "dailyEligible": true
   },
@@ -1215,7 +1215,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "EPs",
-      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-debuts-new-single-renegade__8767/"
+      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-debuts-dramatic-new-renegade-video__9044/"
     ],
     "dailyEligible": true
   },
@@ -1261,7 +1261,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
-      "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
+      "Source: https://www.londontheatre.co.uk/stars-on-stage/alexandra-burke"
     ],
     "dailyEligible": true
   },
@@ -1284,7 +1284,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
-      "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
+      "Source: https://www.londontheatre.co.uk/stars-on-stage/alexandra-burke"
     ],
     "dailyEligible": true
   },
@@ -1307,7 +1307,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
-      "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
+      "Source: https://theaddamsfamily.co.uk/about/"
     ],
     "dailyEligible": true
   },
@@ -2297,6 +2297,98 @@ const questions = [
       "UK music",
       "EPs",
       "Source: https://completemusicupdate.com/alexandra-burke-to-premiere-new-ep-via-mail-online/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25890",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which Irish singer duets with Alexandra Burke on Say We'll Meet Again?",
+    "answers": [
+      "Ronan Keating",
+      "Westlife's Nicky Byrne",
+      "Keith Duffy",
+      "Brian McFadden"
+    ],
+    "correctAnswer": "Ronan Keating",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25891",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which Strictly Come Dancing judge directed and choreographed the 2016 touring production of Sister Act starring Alexandra Burke?",
+    "answers": [
+      "Len Goodman",
+      "Craig Revel Horwood",
+      "Bruno Tonioli",
+      "Darcey Bussell"
+    ],
+    "correctAnswer": "Craig Revel Horwood",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://alexandraburkeofficial.com/theatre/alexandra-to-star-as-deloris-van-cartier-in-the-national-tour-of-curves-all-new-production-of-sister-act/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25892",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Who played Gomez opposite Alexandra Burke's Morticia in the 2025 UK tour of The Addams Family?",
+    "answers": [
+      "Nicholas McLean",
+      "Dale Rapley",
+      "Ricardo Afonso",
+      "Clive Rowe"
+    ],
+    "correctAnswer": "Ricardo Afonso",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musical theatre",
+      "Source: https://theaddamsfamily.co.uk/about/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25893",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which singer was announced as the featured artist on Go Down from Alexandra Burke's Renegade EP?",
+    "answers": [
+      "Wretch 32",
+      "Tinie Tempah",
+      "Labrinth",
+      "Shakka"
+    ],
+    "correctAnswer": "Shakka",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "EPs",
+      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-debuts-new-single-renegade__8767/"
     ],
     "dailyEligible": true
   }
