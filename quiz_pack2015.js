@@ -988,6 +988,880 @@ const questions = [
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26101",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which song opens the original eleven-track debut album by A Flock of Seagulls?",
+    "answers": [
+      "Modern Love Is Automatic",
+      "Telecommunication",
+      "Messages",
+      "Space Age Love Song"
+    ],
+    "correctAnswer": "Modern Love Is Automatic",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26102",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which song closes the original debut album by A Flock of Seagulls?",
+    "answers": [
+      "Tokyo",
+      "D.N.A.",
+      "You Can Run",
+      "Man Made"
+    ],
+    "correctAnswer": "Man Made",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26103",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Complete the debut album track title: Standing in the ...",
+    "answers": [
+      "Shadows",
+      "Light",
+      "Doorway",
+      "Rain"
+    ],
+    "correctAnswer": "Doorway",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26104",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which song was a B-side of I Ran, as listed on Cherry Pop's reissue of the debut album?",
+    "answers": [
+      "Quicksand",
+      "Pick Me Up",
+      "Windows",
+      "Committed"
+    ],
+    "correctAnswer": "Pick Me Up",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "B-sides",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26105",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which track was a B-side of Space Age Love Song?",
+    "answers": [
+      "Windows",
+      "Messages",
+      "Tokyo",
+      "Intro"
+    ],
+    "correctAnswer": "Windows",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "B-sides",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26106",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which unusually named track was issued as a B-side of Telecommunication?",
+    "answers": [
+      "Quicksand",
+      "Electrics",
+      "Cosmos",
+      "Tanglimara"
+    ],
+    "correctAnswer": "Tanglimara",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "B-sides",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26107",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which track backed the original UK 7-inch single (It's Not Me) Talking on Cocteau?",
+    "answers": [
+      "Windows",
+      "Pick Me Up",
+      "Factory Music",
+      "Intro"
+    ],
+    "correctAnswer": "Factory Music",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Early releases",
+      "Source: https://www.worthlesstrash.co.uk/discography/A.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26108",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which A Flock of Seagulls studio album features Electrics and The Traveller?",
+    "answers": [
+      "The Story of a Young Heart",
+      "Listen",
+      "Dream Come True",
+      "Some Dreams"
+    ],
+    "correctAnswer": "Listen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.cherryred.co.uk/genres/pop/listen"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26109",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Complete the Listen album track title: Over the ...",
+    "answers": [
+      "Border",
+      "Hill",
+      "Moon",
+      "Sea"
+    ],
+    "correctAnswer": "Border",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.cherryred.co.uk/genres/pop/listen"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26110",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which clock time is the title of a track on Listen?",
+    "answers": [
+      "3:15",
+      "4:45",
+      "6:00",
+      "2:30"
+    ],
+    "correctAnswer": "2:30",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.cherryred.co.uk/genres/pop/listen"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26111",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which track beginning with Q appears as a bonus track on Cherry Pop's reissue of Listen?",
+    "answers": [
+      "Question",
+      "Queen of Hearts",
+      "Quicksand",
+      "Quiet Life"
+    ],
+    "correctAnswer": "Quicksand",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Reissues",
+      "Source: https://www.cherryred.co.uk/genres/pop/listen"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26112",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Complete the title of the 1984 single Never Again (...).",
+    "answers": [
+      "The Lover",
+      "The Dancer",
+      "The Dreamer",
+      "The Traveller"
+    ],
+    "correctAnswer": "The Dancer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26113",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which studio album contains the tracks European (I Wish I Was) and Over My Head?",
+    "answers": [
+      "The Story of a Young Heart",
+      "Listen",
+      "Dream Come True",
+      "Some Dreams"
+    ],
+    "correctAnswer": "The Story of a Young Heart",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26114",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Complete the 1984 album track title: Heart of ...",
+    "answers": [
+      "Stone",
+      "Glass",
+      "Gold",
+      "Steel"
+    ],
+    "correctAnswer": "Steel",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26115",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the name of the extended mix of The More You Live, the More You Love included on the Cherry Pop reissue?",
+    "answers": [
+      "Solar Mix",
+      "Midnight Mix",
+      "Full Moon Mix",
+      "Blue Moon Mix"
+    ],
+    "correctAnswer": "Full Moon Mix",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Remixes",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26116",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which track with the subtitle Totally appears as a bonus track on the Cherry Pop reissue of The Story of a Young Heart?",
+    "answers": [
+      "The End",
+      "Lost Control",
+      "Never Again",
+      "Over My Head"
+    ],
+    "correctAnswer": "Lost Control",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Reissues",
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26117",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which song opens the original Dream Come True album?",
+    "answers": [
+      "Better & Better",
+      "Hot Tonight",
+      "Cry Like a Baby",
+      "Say So Much"
+    ],
+    "correctAnswer": "Better & Better",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26118",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which album features Heartbeat Like a Drum and Hot Tonight?",
+    "answers": [
+      "Listen",
+      "The Light at the End of the World",
+      "Some Dreams",
+      "Dream Come True"
+    ],
+    "correctAnswer": "Dream Come True",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26119",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Complete the Dream Come True track title: Love on Your ...",
+    "answers": [
+      "Side",
+      "Shoulders",
+      "Knees",
+      "Mind"
+    ],
+    "correctAnswer": "Knees",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26120",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Complete the title of the bonus track on Dream Come True: (Cosmos) The Effect of the ...",
+    "answers": [
+      "Earth",
+      "Sun",
+      "Moon",
+      "Stars"
+    ],
+    "correctAnswer": "Sun",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Reissues",
+      "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26121",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Who shared production credits with Mike Score on Dream Come True?",
+    "answers": [
+      "Wayne Brathwaite",
+      "Mike Howlett",
+      "Bill Nelson",
+      "Trevor Horn"
+    ],
+    "correctAnswer": "Wayne Brathwaite",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.allmusic.com/album/dream-come-true-mw0000360650"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26122",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which singer is credited with backing vocals on Heartbeat Like a Drum?",
+    "answers": [
+      "Alison Moyet",
+      "Annie Lennox",
+      "Kim Wilde",
+      "Beverley Skeete"
+    ],
+    "correctAnswer": "Beverley Skeete",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26123",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which song opens The Light at the End of the World?",
+    "answers": [
+      "Magic",
+      "Setting Sun",
+      "Burnin' Up",
+      "Rainfall"
+    ],
+    "correctAnswer": "Burnin' Up",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26124",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which album contains Ordinary Man and Walking in the Garden?",
+    "answers": [
+      "Some Dreams",
+      "The Light at the End of the World",
+      "Listen",
+      "Dream Come True"
+    ],
+    "correctAnswer": "The Light at the End of the World",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26125",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "In which US state was Mike Score based when The Light at the End of the World was originally recorded?",
+    "answers": [
+      "Pennsylvania",
+      "California",
+      "Florida",
+      "Texas"
+    ],
+    "correctAnswer": "Pennsylvania",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording history",
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26126",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "In which year did the expanded special edition of The Light at the End of the World appear on Bandcamp?",
+    "answers": [
+      "2022",
+      "2023",
+      "2026",
+      "2025"
+    ],
+    "correctAnswer": "2025",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Reissues",
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26127",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which song's 1995 extended version is included on the 2025 reissue alongside the extended Say You Love Me?",
+    "answers": [
+      "Ordinary Man",
+      "Setting Sun",
+      "Hearts on Fire",
+      "Magic"
+    ],
+    "correctAnswer": "Hearts on Fire",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Remixes",
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26128",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which album includes the tracks Him and Lovers?",
+    "answers": [
+      "Dream Come True",
+      "Some Dreams",
+      "Listen",
+      "Ascension"
+    ],
+    "correctAnswer": "Some Dreams",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Album tracks",
+      "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26129",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Complete the Some Dreams track title: We Want It Back ...",
+    "answers": [
+      "Again",
+      "Now",
+      "Forever",
+      "Tonight"
+    ],
+    "correctAnswer": "Again",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Missing title words",
+      "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26130",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "How many CDs are included in the limited special edition of Some Dreams advertised on the band's Bandcamp page?",
+    "answers": [
+      "Two",
+      "Three",
+      "Five",
+      "Four"
+    ],
+    "correctAnswer": "Four",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Special editions",
+      "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26131",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What type of versions are collected on the second CD of the Some Dreams limited special edition?",
+    "answers": [
+      "Radio edits",
+      "Orchestral",
+      "Instrumental",
+      "Acoustic live"
+    ],
+    "correctAnswer": "Instrumental",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Special editions",
+      "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26132",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which London venue hosted the BBC concert included in the 2023 deluxe edition of the debut album?",
+    "answers": [
+      "The Roundhouse",
+      "Paris Theatre",
+      "Royal Albert Hall",
+      "Hammersmith Odeon"
+    ],
+    "correctAnswer": "Paris Theatre",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Archival recordings",
+      "Source: https://www.noise11.com/news/a-flock-of-seagulls-debut-expanded-to-3disc-set-20230218"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26133",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which Liverpool-born broadcaster's BBC sessions appear on the 2023 deluxe edition of the debut album?",
+    "answers": [
+      "Janice Long",
+      "Annie Nightingale",
+      "Jo Whiley",
+      "Clare Teal"
+    ],
+    "correctAnswer": "Janice Long",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Archival recordings",
+      "Source: https://www.noise11.com/news/a-flock-of-seagulls-debut-expanded-to-3disc-set-20230218"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26134",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Who wrote the sleeve notes for the 2023 deluxe edition of the band's debut album?",
+    "answers": [
+      "Paul Morley",
+      "Simon Reynolds",
+      "Mark Ellen",
+      "John Earls"
+    ],
+    "correctAnswer": "John Earls",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Reissues",
+      "Source: https://www.noise11.com/news/a-flock-of-seagulls-debut-expanded-to-3disc-set-20230218"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26135",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "On which date was the 2026 Best Of compilation scheduled for release by Townsend Music?",
+    "answers": [
+      "20 August 2026",
+      "20 December 2026",
+      "20 November 2026",
+      "20 October 2026"
+    ],
+    "correctAnswer": "20 November 2026",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Compilations",
+      "Source: https://townsendmusic.store/product/the-best-of-a-flock-of-seagulls-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26136",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "How many CDs make up the expanded 2026 Best Of compilation?",
+    "answers": [
+      "Five",
+      "Three",
+      "Two",
+      "Four"
+    ],
+    "correctAnswer": "Three",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Compilations",
+      "Source: https://townsendmusic.store/product/the-best-of-a-flock-of-seagulls-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26137",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the debut album's peak on the UK Independent Albums Chart in March 2023?",
+    "answers": [
+      "4",
+      "7",
+      "16",
+      "32"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26138",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the UK Independent Albums Chart peak of Remixes & Rarities in 2017?",
+    "answers": [
+      "17",
+      "7",
+      "32",
+      "45"
+    ],
+    "correctAnswer": "45",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
