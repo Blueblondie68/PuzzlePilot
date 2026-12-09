@@ -1269,7 +1269,7 @@ const questions = [
     "id": "music_25949",
     "category": "Music",
     "topic": "ABC",
-    "question": "Which film-related instrumental was issued as a B-side of The Look of Love?",
+    "question": "Which film-related instrumental was issued on the B-side of ABC's original UK 7-inch single Poison Arrow?",
     "answers": [
       "The Theme from Local Hero",
       "The Theme from Midnight Express",
@@ -1284,7 +1284,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
-      "Source: https://www.classicpopmag.com/features/classic-album/abc-lexicon-love-classic-album/"
+      "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
   },
@@ -2113,6 +2113,903 @@ const questions = [
       "UK music",
       "Tour announcements",
       "Source: https://brightoncentre.co.uk/whats-on/2027/abc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25986",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which song was on the B-side of ABC's original UK single Tears Are Not Enough?",
+    "answers": [
+      "Alphabet Soup",
+      "Overture",
+      "Vertigo",
+      "A to Z"
+    ],
+    "correctAnswer": "Alphabet Soup",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25987",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which instrumental was the B-side of the original UK single All of My Heart?",
+    "answers": [
+      "Vertigo",
+      "Alphabet Soup",
+      "Minneapolis",
+      "Overture"
+    ],
+    "correctAnswer": "Overture",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25988",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which track was the B-side of That Was Then but This Is Now on its original UK 7-inch release?",
+    "answers": [
+      "Judy's Jewels",
+      "A to Z",
+      "Vertigo",
+      "Chicago"
+    ],
+    "correctAnswer": "Vertigo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25989",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which Beauty Stab track was on the B-side of ABC's original UK single S.O.S.?",
+    "answers": [
+      "Hey Citizen",
+      "United Kingdom",
+      "King Money",
+      "Unzip"
+    ],
+    "correctAnswer": "United Kingdom",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25990",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which title was on the B-side of the original UK 7-inch of (How to Be a) Millionaire?",
+    "answers": [
+      "How to Be a Billionaire",
+      "Fear of the World",
+      "Vanity Kills",
+      "15 Storey Halo"
+    ],
+    "correctAnswer": "How to Be a Billionaire",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25991",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which track was the B-side of ABC's original UK single Be Near Me?",
+    "answers": [
+      "Judy's Jewels",
+      "Overture",
+      "Minneapolis",
+      "A to Z"
+    ],
+    "correctAnswer": "A to Z",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25992",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which track was on the B-side of ABC's original UK 7-inch single Vanity Kills?",
+    "answers": [
+      "Alphabet Soup",
+      "Avenue Z",
+      "Judy's Jewels",
+      "Vertigo"
+    ],
+    "correctAnswer": "Judy's Jewels",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25993",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which American city gave its name to the B-side of ABC's original UK single When Smokey Sings?",
+    "answers": [
+      "Philadelphia",
+      "Chicago",
+      "Boston",
+      "Detroit"
+    ],
+    "correctAnswer": "Chicago",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25994",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which American city gave its name to the B-side of ABC's original UK single The Night You Murdered Love?",
+    "answers": [
+      "Minneapolis",
+      "Chicago",
+      "Boston",
+      "Miami"
+    ],
+    "correctAnswer": "Minneapolis",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25995",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "In which US city was the live version of The Look of Love on the original UK 7-inch of King Without a Crown recorded?",
+    "answers": [
+      "Chicago",
+      "New York",
+      "Seattle",
+      "Boston"
+    ],
+    "correctAnswer": "Boston",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Live recordings",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25996",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the name of the mix on the B-side of the original UK 7-inch single One Better World?",
+    "answers": [
+      "Dub Mix",
+      "Special Remix",
+      "Percapella Mix",
+      "Miami Mix"
+    ],
+    "correctAnswer": "Percapella Mix",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Remixes",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25997",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which song appeared on the B-side of ABC's original UK single The Real Thing?",
+    "answers": [
+      "Paper Thin",
+      "The Greatest Love of All",
+      "Never More Than Now",
+      "North"
+    ],
+    "correctAnswer": "The Greatest Love of All",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25998",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which record label issued ABC's original UK 7-inch single Tears Are Not Enough?",
+    "answers": [
+      "Neutron",
+      "Factory",
+      "Mute",
+      "Stiff"
+    ],
+    "correctAnswer": "Neutron",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Record labels",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25999",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which earlier ABC song was on the B-side of the standard UK 7-inch release of The Look of Love 1990 Mix?",
+    "answers": [
+      "Poison Arrow",
+      "S.O.S.",
+      "All of My Heart",
+      "Ocean Blue"
+    ],
+    "correctAnswer": "Ocean Blue",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Remixes",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26000",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the UK Singles Chart peak of Love Conquers All?",
+    "answers": [
+      "57",
+      "68",
+      "47",
+      "42"
+    ],
+    "correctAnswer": "47",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK singles chart",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26001",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the UK Singles Chart peak of Say It?",
+    "answers": [
+      "68",
+      "42",
+      "47",
+      "57"
+    ],
+    "correctAnswer": "42",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK singles chart",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26002",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the UK Singles Chart peak of Stranger Things?",
+    "answers": [
+      "57",
+      "42",
+      "47",
+      "93"
+    ],
+    "correctAnswer": "57",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK singles chart",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26003",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the UK Singles Chart peak of the single Skyscraping?",
+    "answers": [
+      "57",
+      "47",
+      "68",
+      "93"
+    ],
+    "correctAnswer": "93",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK singles chart",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26004",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the UK Albums Chart peak of Up?",
+    "answers": [
+      "12",
+      "50",
+      "58",
+      "28"
+    ],
+    "correctAnswer": "58",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK albums chart",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26005",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the UK Albums Chart peak of Abracadabra?",
+    "answers": [
+      "97",
+      "50",
+      "58",
+      "28"
+    ],
+    "correctAnswer": "50",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK albums chart",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26006",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the UK Albums Chart peak of Skyscraping?",
+    "answers": [
+      "97",
+      "58",
+      "50",
+      "69"
+    ],
+    "correctAnswer": "97",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK albums chart",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26007",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the UK Independent Albums Chart peak of Traffic in 2008?",
+    "answers": [
+      "5",
+      "12",
+      "39",
+      "23"
+    ],
+    "correctAnswer": "23",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK independent chart",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26008",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which ABC compilation reached number 62 on the main UK Albums Chart in October 2020?",
+    "answers": [
+      "The Remix Collection",
+      "Gold",
+      "The Essential",
+      "Absolutely"
+    ],
+    "correctAnswer": "The Essential",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Compilations",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26009",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the US Billboard Hot 100 peak of When Smokey Sings?",
+    "answers": [
+      "18",
+      "5",
+      "9",
+      "11"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "US charts",
+      "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26010",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the US Billboard Hot 100 peak of The Look of Love (Part One)?",
+    "answers": [
+      "18",
+      "4",
+      "9",
+      "25"
+    ],
+    "correctAnswer": "18",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "US charts",
+      "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26011",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the US Billboard Hot 100 peak of Poison Arrow?",
+    "answers": [
+      "6",
+      "18",
+      "20",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "US charts",
+      "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26012",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the US Billboard Hot 100 peak of (How to Be a) Millionaire?",
+    "answers": [
+      "25",
+      "18",
+      "20",
+      "49"
+    ],
+    "correctAnswer": "20",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "US charts",
+      "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26013",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which ABC single reached number 91 on the US Billboard Hot 100 in 1986?",
+    "answers": [
+      "King Without a Crown",
+      "Vanity Kills",
+      "Ocean Blue",
+      "S.O.S."
+    ],
+    "correctAnswer": "Vanity Kills",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "US charts",
+      "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26014",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "In which year was the 40th-anniversary box set of The Lexicon of Love released?",
+    "answers": [
+      "2023",
+      "2022",
+      "2020",
+      "2024"
+    ],
+    "correctAnswer": "2023",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Anniversary releases",
+      "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26015",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Who mastered the half-speed vinyl version of The Lexicon of Love for the 40th-anniversary edition?",
+    "answers": [
+      "Bob Ludwig",
+      "George Marino",
+      "Ted Jensen",
+      "Miles Showell"
+    ],
+    "correctAnswer": "Miles Showell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Anniversary releases",
+      "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26016",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which London recording studios were used for the half-speed remaster of The Lexicon of Love?",
+    "answers": [
+      "RAK",
+      "Trident",
+      "Abbey Road",
+      "AIR"
+    ],
+    "correctAnswer": "Abbey Road",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Anniversary releases",
+      "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26017",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which London venue hosted the 1982 concert featured in the 40th-anniversary box set of The Lexicon of Love?",
+    "answers": [
+      "The Roundhouse",
+      "Hammersmith Odeon",
+      "Royal Albert Hall",
+      "Royal Festival Hall"
+    ],
+    "correctAnswer": "Hammersmith Odeon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Anniversary releases",
+      "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26018",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Who photographed the original album cover of The Lexicon of Love?",
+    "answers": [
+      "Gered Mankowitz",
+      "Anton Corbijn",
+      "Pennie Smith",
+      "Mick Rock"
+    ],
+    "correctAnswer": "Gered Mankowitz",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Artwork",
+      "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26019",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "How long is ABC's film Mantrap, as listed for its 2023 Blu-ray release?",
+    "answers": [
+      "25 minutes",
+      "90 minutes",
+      "120 minutes",
+      "55 minutes"
+    ],
+    "correctAnswer": "55 minutes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Film",
+      "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26020",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which ABC song's digital EP was the first of the three issued ahead of the 2023 Lexicon of Love box set?",
+    "answers": [
+      "All of My Heart",
+      "Date Stamp",
+      "Poison Arrow",
+      "The Look of Love"
+    ],
+    "correctAnswer": "Poison Arrow",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Anniversary releases",
+      "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26021",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "On which M People album did Martin Fry contribute vocals to the track Life?",
+    "answers": [
+      "Fresco",
+      "Northern Soul",
+      "Elegant Slumming",
+      "Bizarre Fruit"
+    ],
+    "correctAnswer": "Northern Soul",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Guest recordings",
+      "Source: https://musicbase.net/northern-soul"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26022",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Whose 1988 solo single Get Real was produced by Martin Fry and Mark White?",
+    "answers": [
+      "Paul Rutherford",
+      "Holly Johnson",
+      "Glenn Gregory",
+      "Tony Hadley"
+    ],
+    "correctAnswer": "Paul Rutherford",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.chartsurfer.de/artist/paul-rutherford/get-real-song_hhcec.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26023",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "On which Paul Rutherford solo album was Martin Fry credited as a producer and composer?",
+    "answers": [
+      "Blast",
+      "Soulstream",
+      "Dreams That Money Can't Buy",
+      "Oh World"
+    ],
+    "correctAnswer": "Oh World",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.allmusic.com/artist/martin-fry-mn0000311211/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26024",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which Scottish city hosted ABC's performance at BBC Radio 2 in the Park in September 2026?",
+    "answers": [
+      "Glasgow",
+      "Perth",
+      "Stirling",
+      "Dundee"
+    ],
+    "correctAnswer": "Stirling",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Recent appearances",
+      "Source: https://brignews.com/2026/09/14/abcs-new-pop-legend-martin-fry-at-radio-2-in-the-park/"
     ],
     "dailyEligible": true
   }
