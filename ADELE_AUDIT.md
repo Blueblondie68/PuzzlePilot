@@ -63,3 +63,19 @@ Added 40 candidates (music_25293–music_25332); 97 staged, plus 38 previously i
 - a30 (https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/): 25269, 25270, 25271, 25272, 25273, 25274, 25275, 25276, 25277, 25309, 25310, 25311, 25312, 25313, 25314, 25315, 25316, 25317, 25318, 25319, 25320, 25321, 25322, 25323, 25324, 25325, 25326, 25428, 25429, 25456, 25457, 25513, 25514, 25515, 25516, 25522, 25534, 25535, 25536
 - live (https://www.radiox.co.uk/festivals/adele-bst-hyde-park-highlights-setlists/): 25486
 - music_25241: https://www.nme.com/features/adele-21-anniversary-10-years-tom-grennan-paul-epworth-2862957 and https://www.vogue.com/article/adele-feeling-groovy
+
+## Fourteenth pass — 9 December
+
+39 previously outstanding candidates individually corroborated in retrieved source tables or excerpts, plus six additional candidates music_25550–music_25555. 320 staged written candidates. Previous recorded review tally 145; newly checked 39 plus six source-supported additions bring the recorded checklist tally to 190/320. This is a cumulative recorded tally, not a fresh independent verification of previous passes. MusicBrainz Target release open failed; Target edition is corroborated by the retrieved 25 track table and indexed release record. Remaining individual checks, complete semantic duplicate and cross-branch ID reconciliation and JPEG still outstanding. Validated all 320 consecutive IDs, distinct normalised question wording and four distinct options with answer membership. No changes to master or deployment. Next candidate music_25556.
+
+- 25 track and personnel table (https://en.wikipedia.org/wiki/25_(Adele_album)): 25266, 25267, 25268, 25353, 25354, 25355, 25356, 25357, 25358, 25359, 25360, 25361, 25362, 25363
+- BRIT record (https://www.guinnessworldrecords.com/world-records/83807-most-brit-award-wins-by-a-female-artist): 25289, 25364, 25365, 25366, 25368, 25432
+- ITV BRIT winners (https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners): 25367
+- 2012 Ivors (https://www.rte.ie/entertainment/2012/0517/437462-novelloi/): 25369, 25460
+- Ivors Academy archive (https://ivorsacademy.com/awards-archive/?award-type=The+Ivors&date=2016): 25370
+- Royal Albert Hall film catalogue (https://catalog.freelibrary.org/Record/1883854): 25371, 25372
+- Royal Albert Hall release reporting (https://www.nme.com/news/music/adele-311-1282935): 25373
+- Official Charts 21 retrospective (https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/): 25378, 25379, 25380, 25505
+- Recording Academy interviews (https://www.grammy.com/news/adele-oral-history/): 25398, 25399, 25400
+- Television Academy award record (https://www.televisionacademy.com/shows/adele-one-night-only): 25278, 25496, 25497, 25498
+- Television Academy production interview (https://www.televisionacademy.com/features/news/mix/noah-mitz): 25499
