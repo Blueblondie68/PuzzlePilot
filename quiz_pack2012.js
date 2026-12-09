@@ -65,7 +65,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Frank",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.abbeyroad.com/news/amy-winehouses-debut-frank-half-speed-mastered-by-miles-showell-at-abbey-road-2788"
     ],
     "dailyEligible": true
   },
@@ -88,7 +88,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Frank",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.abbeyroad.com/news/amy-winehouses-debut-frank-half-speed-mastered-by-miles-showell-at-abbey-road-2788"
     ],
     "dailyEligible": true
   },
@@ -111,7 +111,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Frank",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.pauldunoyer.com/amy-winehouse-interview-2004/"
     ],
     "dailyEligible": true
   },
@@ -119,7 +119,7 @@ const questions = [
     "id": "music_25564",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Which youth orchestra featured Amy Winehouse as a vocalist in July 2000?",
+    "question": "Which youth orchestra featured Amy Winehouse as a vocalist before her recording career?",
     "answers": [
       "National Youth Orchestra of Great Britain",
       "National Youth Jazz Orchestra",
@@ -134,7 +134,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Early career",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.npg.org.uk/collections/search/person/mp88025/amy-jade-winehouse"
     ],
     "dailyEligible": true
   },
@@ -142,7 +142,7 @@ const questions = [
     "id": "music_25565",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Which singer sent Amy Winehouse's demo tape to an A&R executive?",
+    "question": "Which singer first told future manager Nick Shymansky about Amy Winehouse?",
     "answers": [
       "James Morrison",
       "Will Young",
@@ -157,7 +157,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Early career",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.theguardian.com/music/2015/jun/14/amy-winehouse-manager-nick-shymansky-interview"
     ],
     "dailyEligible": true
   },
@@ -165,7 +165,7 @@ const questions = [
     "id": "music_25566",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Whose management company, 19 Management, signed Amy Winehouse in 2002?",
+    "question": "Whose company, 19 Management, managed Amy Winehouse early in her career?",
     "answers": [
       "Simon Cowell",
       "Louis Walsh",
@@ -180,7 +180,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Early career",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.musicweek.com/interviews/read/beese-here-now-darcus-beese-the-music-week-interview/076172"
     ],
     "dailyEligible": true
   },
@@ -203,7 +203,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Early career",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.musicweek.com/interviews/read/beese-here-now-darcus-beese-the-music-week-interview/076172"
     ],
     "dailyEligible": true
   },
@@ -226,7 +226,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Frank",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.abbeyroad.com/news/amy-winehouses-debut-frank-half-speed-mastered-by-miles-showell-at-abbey-road-2788",
+      "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
   },
@@ -249,7 +250,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Frank",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.officialcharts.com/artist/812/amy-winehouse/"
     ],
     "dailyEligible": true
   },
@@ -272,7 +273,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Frank",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.officialcharts.com/artist/812/amy-winehouse/"
     ],
     "dailyEligible": true
   },
@@ -295,7 +296,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Frank",
-      "Source: https://en.wikipedia.org/wiki/Frank_(Amy_Winehouse_album)"
+      "Source: https://www.officialcharts.com/artist/812/amy-winehouse/"
     ],
     "dailyEligible": true
   },
@@ -1928,7 +1929,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides and covers",
-      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+      "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
   },
@@ -1951,7 +1952,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides and covers",
-      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+      "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
   },
@@ -1974,7 +1975,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides and covers",
-      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+      "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
   },
@@ -1997,7 +1998,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides and covers",
-      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+      "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
   },
@@ -2020,7 +2021,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides and covers",
-      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+      "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
   },
@@ -2089,7 +2090,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+      "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
   },
@@ -4046,7 +4047,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides",
-      "Source: https://us-store.amywinehouse.com/products/12x7-the-singles-collection-box-set"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4069,7 +4070,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides",
-      "Source: https://us-store.amywinehouse.com/products/12x7-the-singles-collection-box-set"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4092,7 +4093,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides",
-      "Source: https://us-store.amywinehouse.com/products/12x7-the-singles-collection-box-set"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4115,7 +4116,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides",
-      "Source: https://us-store.amywinehouse.com/products/12x7-the-singles-collection-box-set"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4161,7 +4162,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Albums",
-      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
   },
@@ -4690,7 +4691,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Legacy",
-      "Source: https://amywinehousefoundation.org/2014/08/22/statue/"
+      "Source: https://www.scott-eaton.com/2014/amy-winehouse-memorial-statue"
     ],
     "dailyEligible": true
   },
