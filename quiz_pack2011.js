@@ -6317,7 +6317,7 @@ const questions = [
     "id": "music_25507",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which British teen drama featured Hometown Glory shortly before the song entered the UK chart in April 2008?",
+    "question": "Which British teen drama featured Adele's Hometown Glory in April 2008, helping renew interest in the single?",
     "answers": [
       "Misfits",
       "Waterloo Road",
@@ -6332,7 +6332,9 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
-      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
+      "Source: https://www.virginradio.co.uk/music/80659/hometown-glory-revisiting-adeles-debut-single-15-years-on",
+      "Source: https://www.officialcharts.com/songs/adele-hometown-glory/"
     ],
     "dailyEligible": true
   },
@@ -6816,6 +6818,351 @@ const questions = [
       "UK music",
       "Q Awards",
       "Source: https://www.stylist.co.uk/people/adele-storms-q-awards/13665"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25529",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who photographed the cover of Adele's debut album 19?",
+    "answers": [
+      "Lauren Dukoff",
+      "Hege Saebjornsen",
+      "Alasdair McLellan",
+      "Annie Leibovitz"
+    ],
+    "correctAnswer": "Hege Saebjornsen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25530",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who shared art direction and design duties with Adele for the packaging of 19?",
+    "answers": [
+      "Tom Coyne",
+      "Paul Dugdale",
+      "Phil Lee",
+      "Jim Abbiss"
+    ],
+    "correctAnswer": "Phil Lee",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25531",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which instrument, besides singing, did Adele play on Best for Last?",
+    "answers": [
+      "Glockenspiel",
+      "Piano",
+      "Drums",
+      "Bass guitar"
+    ],
+    "correctAnswer": "Bass guitar",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25532",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who played drums on Adele's My Same?",
+    "answers": [
+      "Seb Rochford",
+      "Pete Biggins",
+      "Ash Soan",
+      "Chris Dave"
+    ],
+    "correctAnswer": "Seb Rochford",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25533",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who arranged and conducted the strings for Hometown Glory?",
+    "answers": [
+      "Chris Elliott",
+      "Wil Malone",
+      "Rosie Danvers",
+      "David Campbell"
+    ],
+    "correctAnswer": "Wil Malone",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25534",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who engineered the original recording of Strangers by Nature at Elbo Studios?",
+    "answers": [
+      "Julian Burg",
+      "John Hanes",
+      "Riley Mackin",
+      "Matt Scatchell"
+    ],
+    "correctAnswer": "Riley Mackin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25535",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which producer played steel guitar on My Little Love?",
+    "answers": [
+      "Inflo",
+      "Max Martin",
+      "Shellback",
+      "Greg Kurstin"
+    ],
+    "correctAnswer": "Greg Kurstin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25536",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which song on 30 is Adele credited with vocals and handclaps, alongside production by Inflo?",
+    "answers": [
+      "Love Is a Game",
+      "Woman Like Me",
+      "Hold On",
+      "To Be Loved"
+    ],
+    "correctAnswer": "Love Is a Game",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25537",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which theatre was An Audience with Adele filmed in November 2021?",
+    "answers": [
+      "Theatre Royal Drury Lane",
+      "London Palladium",
+      "Royal Albert Hall",
+      "London Coliseum"
+    ],
+    "correctAnswer": "London Palladium",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25538",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which actress arranged Adele's surprise reunion with her former teacher during An Audience with Adele?",
+    "answers": [
+      "Emma Watson",
+      "Jodie Comer",
+      "Emma Thompson",
+      "Dawn French"
+    ],
+    "correctAnswer": "Emma Thompson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25539",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which subject did Adele's former teacher Ms McDonald teach?",
+    "answers": [
+      "Music",
+      "History",
+      "Drama",
+      "English"
+    ],
+    "correctAnswer": "English",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25540",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which school in Balham did Adele attend before the BRIT School?",
+    "answers": [
+      "Chestnut Grove School",
+      "Graveney School",
+      "Burntwood School",
+      "Dunraven School"
+    ],
+    "correctAnswer": "Chestnut Grove School",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25541",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song did Adele restart after a mistake during An Audience with Adele in 2021?",
+    "answers": [
+      "Hello",
+      "Easy on Me",
+      "Hometown Glory",
+      "I Drink Wine"
+    ],
+    "correctAnswer": "Easy on Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25542",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Oscar-winning actor did Adele name as her preferred celebrity collaborator during An Audience with Adele?",
+    "answers": [
+      "Samuel L. Jackson",
+      "Gary Oldman",
+      "Daniel Kaluuya",
+      "Eddie Redmayne"
+    ],
+    "correctAnswer": "Daniel Kaluuya",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25543",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many nominations did Adele receive for the 2023 Grammy Awards?",
+    "answers": [
+      "3",
+      "5",
+      "9",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
     ],
     "dailyEligible": true
   }
