@@ -128,3 +128,30 @@ Added 40 candidates (music_25293–music_25332); 97 staged, plus 38 previously i
 - 2008 physical single listing (https://eil.com/shop/moreinfo.asp?catalogid=439126): 25436, 25437
 - 2008 release retailer listing (https://www.banquetrecords.com/adele/hometown-glory-%28re-release%29/XLS374CD): 25438
 - Hometown Glory video and mix history (secondary) (https://en.wikipedia.org/wiki/Hometown_Glory): 25506, 25508
+
+## Seventeenth pass — 9 December
+
+35 previously outstanding IDs corroborated against retrieved web excerpts and the opened Official Charts 19 anniversary retrospective. No additions. Recorded cumulative tally 305/320, carrying forward earlier audit claims without independently revalidating every one. The earlier 2021 retrospective attribution for music_25555 is replaced in the question by the directly inspected 19 tenth-anniversary retrospective, which explicitly confirms the 33-week figure. 14 supporting source tags added to the newly checked subset. Secondary sources are identified below; no claim of primary Billboard verification for the secondary US chart archive. All 320 sequential IDs, normalised exact question wording, distinct options and answer membership validated. Remaining factual checks: music_25279, music_25416, music_25417, music_25441, music_25443, music_25444, music_25449, music_25455, music_25465, music_25470, music_25471, music_25501, music_25502, music_25507, music_25509. Full semantic duplicate reconciliation, all-branch ID reconciliation and image preparation remain open. Next candidate music_25556. No master registration or deployment.
+
+- Sony Music Munich announcement (https://www.sonymusic.eu/adele-kicks-off-summer-shows-in-munich/): 25292
+- Screen supplier record (https://www.roevisual.com/en/roe-visual-press-releases/adeles-munich-spectacle-breaks-records-with-roe-visual): 25387
+- 19 track and video table (https://en.wikipedia.org/wiki/19_%28Adele_album%29): 25337, 25339, 25392
+- US secondary chart archive (https://chartiversary.com/songs/set-fire-to-the-rain--adele/): 25402
+- ABC Audio contemporary Billboard report (https://digital.abcaudio.com/news/adele-makes-it-look-easy-easy-me-tops-billboard-hot-100): 25406, 25511
+- Physical remix single catalogue (https://eil.com/shop/moreinfo.asp?catalogid=806177): 25439, 25440
+- Digital remix release (https://www.qobuz.com/gb-en/album/set-fire-to-the-rain-adele/0634904054168): 25442
+- EP track count (https://www.allmusic.com/album/itunes-festival-london-2011-mw0002193557): 25445
+- EP venue and date (https://musicbrainz.org/release/382fd749-87a0-432b-8953-f2655181c02a): 25446
+- Official Charts retrospective (https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/): 25447, 25448, 25450, 25451, 25452, 25453, 25454
+- 2015 US sales report (https://headlineplanet.com/home/2015/11/29/adeles-25-leads-billboard-200-with-3-48-million-units-3-38-million-came-from-sales/): 25503, 25504
+- Contemporary Hotpress interview (https://www.hotpress.com/music/happy-35th-birthday-adele-revisiting-a-classic-2008-interview-22966556): 25242
+- SNL episode archive (https://snl.jt.org/ep.php-i%3D200810180.html): 25391
+- Sony Music video release (https://www.sonymusic.ca/press_release/new-adele-video-out-now-oh-my-god): 25410
+- Film France filming record (https://www.filmfrance.net/en/once-upon-a-time/adele-someone-like-you-2/): 25523, 25524
+- Golden Globes awards archive (https://goldenglobes.com/film/skyfall/): 25525
+- ITV investiture report (https://www.itv.com/news/london/update/2013-12-19/adele-awarded-mbe-by-prince-charles-at-palace/): 25526
+- Official Charts dated US certification report (https://www.officialcharts.com/chart-news/adeles-25-certified-diamond-in-the-united-states__16479/): 25500
+- RTÉ BBC awards report (https://www.rte.ie/entertainment/2016/1212/838420-bbc-music-awards-adele/): 25462, 25463
+- Wembley event cancellation notice (https://www.wembleystadium.com/news/2017/jul/01/adele-cancels-remaining-wembley-nights): 25390
+- ITV contemporary teacher report (https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert): 25539
+- Contemporary syndicated Billboard report (https://radiox.cms.socastsrm.com/2021/11/29/adeles-easy-on-me-rebounds-for-fifth-week-atop-billboard-hot-100-oh-my-god-debuts-at-no-5/): 25512
