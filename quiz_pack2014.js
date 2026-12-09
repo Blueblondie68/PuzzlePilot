@@ -3012,6 +3012,535 @@ const questions = [
       "Source: https://brignews.com/2026/09/14/abcs-new-pop-legend-martin-fry-at-radio-2-in-the-park/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26025",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What album certification did The Lexicon of Love receive in Canada on 1 January 1983?",
+    "answers": [
+      "Platinum",
+      "Gold",
+      "Diamond",
+      "Silver"
+    ],
+    "correctAnswer": "Platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=ABC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26026",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which 1987 ABC album received a Canadian gold certification that November?",
+    "answers": [
+      "Beauty Stab",
+      "Up",
+      "Abracadabra",
+      "Alphabet City"
+    ],
+    "correctAnswer": "Alphabet City",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=ABC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26027",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which ABC physical single was certified gold in Canada on 1 December 1982?",
+    "answers": [
+      "Poison Arrow",
+      "Tears Are Not Enough",
+      "The Look of Love",
+      "All of My Heart"
+    ],
+    "correctAnswer": "The Look of Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=ABC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26028",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which ABC single topped Canada's RPM singles chart in 1982?",
+    "answers": [
+      "Tears Are Not Enough",
+      "The Look of Love",
+      "Poison Arrow",
+      "All of My Heart"
+    ],
+    "correctAnswer": "The Look of Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Canadian chart",
+      "Source: https://www.chart2000.com/music/k3ur0p.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26029",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which ABC album reached number one in New Zealand in 1982?",
+    "answers": [
+      "The Lexicon of Love",
+      "Beauty Stab",
+      "Alphabet City",
+      "Up"
+    ],
+    "correctAnswer": "The Lexicon of Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "New Zealand chart",
+      "Source: https://charts.nz/artist/abc-46"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26030",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Poison Arrow and The Look of Love both reached which position on the New Zealand singles chart in 1982?",
+    "answers": [
+      "1",
+      "9",
+      "21",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "New Zealand chart",
+      "Source: https://charts.nz/artist/abc-46"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26031",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the New Zealand singles chart peak of All of My Heart?",
+    "answers": [
+      "9",
+      "44",
+      "21",
+      "5"
+    ],
+    "correctAnswer": "21",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "New Zealand chart",
+      "Source: https://charts.nz/artist/abc-46"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26032",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the New Zealand singles chart peak of When Smokey Sings?",
+    "answers": [
+      "44",
+      "9",
+      "5",
+      "20"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "New Zealand chart",
+      "Source: https://charts.nz/artist/abc-46"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26033",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which ABC single reached number 20 in New Zealand in 1987?",
+    "answers": [
+      "The Night You Murdered Love",
+      "When Smokey Sings",
+      "King Without a Crown",
+      "One Better World"
+    ],
+    "correctAnswer": "The Night You Murdered Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "New Zealand chart",
+      "Source: https://charts.nz/artist/abc-46"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26034",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which ABC single reached number ten on the Dutch Top 40 in 1987?",
+    "answers": [
+      "When Smokey Sings",
+      "King Without a Crown",
+      "The Look of Love",
+      "The Night You Murdered Love"
+    ],
+    "correctAnswer": "The Night You Murdered Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Dutch chart",
+      "Source: https://www.top40.nl/top40-artiesten/ABC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26035",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which bass guitarist left ABC in 1981 before the recording of their debut album?",
+    "answers": [
+      "Nick Beggs",
+      "Mark White",
+      "Mark Lickley",
+      "David Palmer"
+    ],
+    "correctAnswer": "Mark Lickley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Early line-up",
+      "Source: https://www.top40.nl/top40-artiesten/ABC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26036",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Who was ABC's drummer immediately before David Palmer?",
+    "answers": [
+      "Mel Gaynor",
+      "David Robinson",
+      "Keith LeBlanc",
+      "Steve Jansen"
+    ],
+    "correctAnswer": "David Robinson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Early line-up",
+      "Source: https://www.top40.nl/top40-artiesten/ABC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26037",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which university awarded Martin Fry an honorary Doctor of Music degree in 2012?",
+    "answers": [
+      "University of Sheffield",
+      "University of Leeds",
+      "University of Manchester",
+      "University of Nottingham"
+    ],
+    "correctAnswer": "University of Sheffield",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Honours",
+      "Source: https://www.itv.com/news/calendar/update/2012-07-15/keep-it-in-the-family-abcs-martin-fry-and-daughter-graduate/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26038",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which orchestral arranger co-wrote The Love Inside the Love and Brighter Than the Sun for ABC's 2016 album?",
+    "answers": [
+      "Rachel Portman",
+      "Jocelyn Pook",
+      "Debbie Wiseman",
+      "Anne Dudley"
+    ],
+    "correctAnswer": "Anne Dudley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Songwriting",
+      "Source: https://www.universalmusic.ca/2016/04/13/abc-release-lexicon-love-ii-may-27/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26039",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which American producer associated with Lady Gaga co-wrote songs on The Lexicon of Love II?",
+    "answers": [
+      "Mark Ronson",
+      "Timbaland",
+      "Rob Fusari",
+      "RedOne"
+    ],
+    "correctAnswer": "Rob Fusari",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Songwriting",
+      "Source: https://www.universalmusic.ca/2016/04/13/abc-release-lexicon-love-ii-may-27/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26040",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which American drummer contributed to How to Be a Zillionaire?",
+    "answers": [
+      "Omar Hakim",
+      "Keith LeBlanc",
+      "Steve Gadd",
+      "Jeff Porcaro"
+    ],
+    "correctAnswer": "Keith LeBlanc",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26041",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which producer collaborated with Martin Fry and Glenn Gregory on writing Skyscraping?",
+    "answers": [
+      "Keith Lowndes",
+      "Steve Brown",
+      "Gary Langan",
+      "Stephen Hague"
+    ],
+    "correctAnswer": "Keith Lowndes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Songwriting",
+      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26042",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which VH1 television programme attempted to bring ABC's classic line-up back together?",
+    "answers": [
+      "Behind the Music",
+      "Pop-Up Video",
+      "Storytellers",
+      "Bands Reunited"
+    ],
+    "correctAnswer": "Bands Reunited",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Television",
+      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26043",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which orchestra accompanied ABC at the Royal Albert Hall in April 2009?",
+    "answers": [
+      "The Hallé",
+      "City of Birmingham Symphony Orchestra",
+      "BBC Concert Orchestra",
+      "London Philharmonic Orchestra"
+    ],
+    "correctAnswer": "BBC Concert Orchestra",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Live performances",
+      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26044",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which orchestra did Martin Fry announce would accompany ABC on their UK 40th-anniversary tour in 2022?",
+    "answers": [
+      "BBC Symphony Orchestra",
+      "Southbank Sinfonia",
+      "Royal Philharmonic Orchestra",
+      "The Hallé"
+    ],
+    "correctAnswer": "Southbank Sinfonia",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Live performances",
+      "Source: https://chaoscontrol.com/martin-fry-abc-interview/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26045",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which actor, who had appeared in a James Bond film, worked with ABC on Mantrap?",
+    "answers": [
+      "James Villiers",
+      "Charles Gray",
+      "Julian Glover",
+      "Michael Lonsdale"
+    ],
+    "correctAnswer": "James Villiers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Film",
+      "Source: https://chaoscontrol.com/martin-fry-abc-interview/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26046",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Who played drums on The Lexicon of Love II according to the label-supplied album credits?",
+    "answers": [
+      "David Palmer",
+      "Keith LeBlanc",
+      "Steve Jansen",
+      "Richard Brooks"
+    ],
+    "correctAnswer": "Richard Brooks",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/the-lexicon-of-love-ii-abc/0060254788212"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26047",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the UK Singles Chart peak of the 1990 mix of The Look of Love?",
+    "answers": [
+      "18",
+      "39",
+      "68",
+      "4"
+    ],
+    "correctAnswer": "68",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK singles chart",
+      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
