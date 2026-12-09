@@ -68,7 +68,8 @@ const questions = [
       "UK music",
       "Early career",
       "Source: https://www.brits.co.uk/news/2023/meet-our-2023-rising-stars/",
-      "Source: https://www.musicbusinessworldwide.com/artists/adele/"
+      "Source: https://www.musicbusinessworldwide.com/artists/adele/",
+      "Source: https://www.biography.com/musicians/adele"
     ],
     "dailyEligible": true
   },
@@ -115,7 +116,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
-      "Source: https://www.musicbusinessworldwide.com/artists/adele/"
+      "Source: https://www.musicbusinessworldwide.com/artists/adele/",
+      "Source: https://www.biography.com/musicians/adele"
     ],
     "dailyEligible": true
   },
@@ -377,7 +379,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://newikis.com/en/19_%28Adele_album%29"
     ],
     "dailyEligible": true
   },
@@ -1292,7 +1295,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://www.ticketmaster.com/Adele-ticket/artist/1159272"
+      "Source: https://www.ticketmaster.com/Adele-ticket/artist/1159272",
+      "Source: https://pitchfork.com/news/adele-sets-rescheduled-las-vegas-dates-for-the-fall/"
     ],
     "dailyEligible": true
   },
@@ -1315,7 +1319,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://www.ticketmaster.com/Adele-ticket/artist/1159272"
+      "Source: https://www.ticketmaster.com/Adele-ticket/artist/1159272",
+      "Source: https://pitchfork.com/news/adele-sets-rescheduled-las-vegas-dates-for-the-fall/"
     ],
     "dailyEligible": true
   },
@@ -2376,7 +2381,8 @@ const questions = [
       "UK music",
       "19",
       "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
-      "Source: https://en.wikipedia.org/wiki/Cold_Shoulder_(Adele_song)"
+      "Source: https://en.wikipedia.org/wiki/Cold_Shoulder_(Adele_song)",
+      "Source: https://newikis.com/en/19_%28Adele_album%29"
     ],
     "dailyEligible": true
   },
@@ -2646,7 +2652,7 @@ const questions = [
     "id": "music_25348",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which song is track 13 on the Japanese edition of 21, in a live acoustic version?",
+    "question": "On the Japanese CD edition of 21 with catalogue number BGJ-10107, which song is track 13 in a live acoustic version?",
     "answers": [
       "He Won't Go",
       "Turning Tables",
@@ -2662,7 +2668,8 @@ const questions = [
       "UK music",
       "21",
       "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
-      "Source: https://musicbrainz.org/release/768bc7f7-6b91-4b57-8a7b-1508636719e6"
+      "Source: https://musicbrainz.org/release/768bc7f7-6b91-4b57-8a7b-1508636719e6",
+      "Source: https://www.cdjapan.co.jp/product/BGJ-10107"
     ],
     "dailyEligible": true
   },
@@ -3553,7 +3560,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://www.muenchen.de/en/events/adele-munich-ten-concerts"
+      "Source: https://www.muenchen.de/en/events/adele-munich-ten-concerts",
+      "Source: https://www.latimes.com/entertainment-arts/music/story/2024-11-25/adele-final-show-las-vegas-residency-tearful-speech"
     ],
     "dailyEligible": true
   },
@@ -3599,7 +3607,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://www.stage-community.com/famous-stages-2/adele/2024"
+      "Source: https://www.stage-community.com/famous-stages-2/adele/2024",
+      "Source: https://pitchfork.com/news/adele-sets-rescheduled-las-vegas-dates-for-the-fall/"
     ],
     "dailyEligible": true
   },
@@ -3622,7 +3631,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://www.stage-community.com/famous-stages-2/adele/2024"
+      "Source: https://www.stage-community.com/famous-stages-2/adele/2024",
+      "Source: https://www.latimes.com/entertainment-arts/music/story/2024-11-25/adele-final-show-las-vegas-residency-tearful-speech"
     ],
     "dailyEligible": true
   },
@@ -3905,7 +3915,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://radiox.cms.socastsrm.com/2021/10/15/adeles-biggest-billboard-hot-100-hits-rolling-in-the-deep-hello-more/"
+      "Source: https://radiox.cms.socastsrm.com/2021/10/15/adeles-biggest-billboard-hot-100-hits-rolling-in-the-deep-hello-more/",
+      "Source: https://toptunetales.com/adele-on-the-billboard-hot-100/"
     ],
     "dailyEligible": true
   },
@@ -3951,7 +3962,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://radiox.cms.socastsrm.com/2021/10/25/adeles-easy-on-me-blasts-to-no-1-on-billboard-hot-100/"
+      "Source: https://radiox.cms.socastsrm.com/2021/10/25/adeles-easy-on-me-blasts-to-no-1-on-billboard-hot-100/",
+      "Source: https://toptunetales.com/adele-on-the-billboard-hot-100/"
     ],
     "dailyEligible": true
   },
@@ -3974,7 +3986,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://radiox.cms.socastsrm.com/2021/10/15/adeles-biggest-billboard-hot-100-hits-rolling-in-the-deep-hello-more/"
+      "Source: https://radiox.cms.socastsrm.com/2021/10/15/adeles-biggest-billboard-hot-100-hits-rolling-in-the-deep-hello-more/",
+      "Source: https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2011"
     ],
     "dailyEligible": true
   },
@@ -3997,7 +4010,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://radiox.cms.socastsrm.com/2021/10/25/adeles-easy-on-me-blasts-to-no-1-on-billboard-hot-100/"
+      "Source: https://radiox.cms.socastsrm.com/2021/10/25/adeles-easy-on-me-blasts-to-no-1-on-billboard-hot-100/",
+      "Source: https://en.wikipedia.org/wiki/Someone_like_You_(Adele_song)"
     ],
     "dailyEligible": true
   },
@@ -4043,7 +4057,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
-      "Source: https://www.sonymusic.ca/press_release/12417"
+      "Source: https://www.sonymusic.ca/press_release/12417",
+      "Source: https://www.the-independent.com/arts-entertainment/music/news/new-adele-song-easy-on-me-music-video-b1938788.html"
     ],
     "dailyEligible": true
   },
@@ -4066,7 +4081,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
-      "Source: https://www.sonymusic.ca/press_release/12417"
+      "Source: https://www.sonymusic.ca/press_release/12417",
+      "Source: https://www.the-independent.com/arts-entertainment/music/news/new-adele-song-easy-on-me-music-video-b1938788.html"
     ],
     "dailyEligible": true
   },
@@ -4089,7 +4105,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
-      "Source: https://www.sonymusic.ca/press_release/12417"
+      "Source: https://www.sonymusic.ca/press_release/12417",
+      "Source: https://www.the-independent.com/arts-entertainment/music/news/new-adele-song-easy-on-me-music-video-b1938788.html"
     ],
     "dailyEligible": true
   },
@@ -4135,7 +4152,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
-      "Source: https://britishcinematographer.co.uk/roman-vasyanov-asc-rgc-on-lensing-adeles-oh-my-god-music-video/"
+      "Source: https://britishcinematographer.co.uk/roman-vasyanov-asc-rgc-on-lensing-adeles-oh-my-god-music-video/",
+      "Source: https://www.youtube.com/watch?v=niG3YMU6jFk"
     ],
     "dailyEligible": true
   },
@@ -4299,7 +4317,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "International charts",
-      "Source: https://en.wikipedia.org/wiki/Adele_discography"
+      "Source: https://en.wikipedia.org/wiki/Adele_discography",
+      "Source: https://australian-charts.com/artist/adele-79259"
     ],
     "dailyEligible": true
   },
@@ -4322,7 +4341,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "International charts",
-      "Source: https://en.wikipedia.org/wiki/Adele_discography"
+      "Source: https://en.wikipedia.org/wiki/Adele_discography",
+      "Source: https://germancharts.de/bestenliste/4"
     ],
     "dailyEligible": true
   },
@@ -4345,7 +4365,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "International charts",
-      "Source: https://en.wikipedia.org/wiki/Adele_discography"
+      "Source: https://en.wikipedia.org/wiki/Adele_discography",
+      "Source: https://germancharts.de/song/adele/set-fire-to-the-rain-792463"
     ],
     "dailyEligible": true
   },
@@ -4645,7 +4666,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early singles",
-      "Source: https://originsarchive.com/artists/adele/"
+      "Source: https://originsarchive.com/artists/adele/",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=428333"
     ],
     "dailyEligible": true
   },
@@ -4668,7 +4690,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early singles",
-      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=428333"
     ],
     "dailyEligible": true
   },
@@ -4691,7 +4714,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early singles",
-      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
+      "Source: https://www.banquetrecords.com/adele/hometown-glory/adele"
     ],
     "dailyEligible": true
   },
@@ -5899,7 +5923,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
-      "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc"
+      "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc",
+      "Source: https://pitchfork.com/news/61868-adele-announces-nbc-bbc-concert-specials/"
     ],
     "dailyEligible": true
   },
@@ -6431,7 +6456,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://digital.abcaudio.com/news/adeles-easy-me-joins-hello-her-longest-running-number-one"
+      "Source: https://digital.abcaudio.com/news/adeles-easy-me-joins-hello-her-longest-running-number-one",
+      "Source: https://toptunetales.com/adele-on-the-billboard-hot-100/"
     ],
     "dailyEligible": true
   },
