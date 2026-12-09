@@ -829,52 +829,6 @@ const questions = [
     "dailyEligible": true
   },
   {
-    "id": "music_25826",
-    "category": "Music",
-    "topic": "Alexandra Burke",
-    "question": "Which DJ is the featured artist on Alexandra Burke's Elephant?",
-    "answers": [
-      "David Guetta",
-      "Calvin Harris",
-      "Tiësto",
-      "Erick Morillo"
-    ],
-    "correctAnswer": "Erick Morillo",
-    "difficulty": "Medium",
-    "tags": [
-      "Music",
-      "Alexandra Burke",
-      "Artist: Alexandra Burke",
-      "UK music",
-      "Collaborations",
-      "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
-    ],
-    "dailyEligible": true
-  },
-  {
-    "id": "music_25827",
-    "category": "Music",
-    "topic": "Alexandra Burke",
-    "question": "Which DJ is credited as the featured artist on Tonight, rather than as a remixer, in the Sony digital recording credits?",
-    "answers": [
-      "DJ Smash",
-      "DJ Fresh",
-      "DJ Snake",
-      "DJ Sammy"
-    ],
-    "correctAnswer": "DJ Smash",
-    "difficulty": "Medium",
-    "tags": [
-      "Music",
-      "Alexandra Burke",
-      "Artist: Alexandra Burke",
-      "UK music",
-      "Collaborations",
-      "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
-    ],
-    "dailyEligible": true
-  },
-  {
     "id": "music_25828",
     "category": "Music",
     "topic": "Alexandra Burke",
@@ -2059,29 +2013,6 @@ const questions = [
       "The Justice Collective"
     ],
     "correctAnswer": "The Peace Collective",
-    "difficulty": "Medium",
-    "tags": [
-      "Music",
-      "Alexandra Burke",
-      "Artist: Alexandra Burke",
-      "UK music",
-      "Charity singles",
-      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-guy-chambers-gorgon-city-and-engelbert-humperdinck-for-new-christmas-charity-single__6918/"
-    ],
-    "dailyEligible": true
-  },
-  {
-    "id": "music_25880",
-    "category": "Music",
-    "topic": "Alexandra Burke",
-    "question": "Which band originally recorded the song All Together Now that Alexandra Burke helped cover for charity in 2014?",
-    "answers": [
-      "Cast",
-      "The Clash",
-      "Madness",
-      "The Farm"
-    ],
-    "correctAnswer": "The Farm",
     "difficulty": "Medium",
     "tags": [
       "Music",
