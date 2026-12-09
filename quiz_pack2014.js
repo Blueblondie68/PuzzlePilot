@@ -226,7 +226,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Debut album",
-      "Source: https://www.classicpopmag.com/features/classic-album/abc-lexicon-love-classic-album/"
+      "Source: https://www.qobuz.com/es-es/album/the-lexicon-of-love-abc/0073145382502"
     ],
     "dailyEligible": true
   },
@@ -249,7 +249,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Debut album",
-      "Source: https://www.classicpopmag.com/features/classic-album/abc-lexicon-love-classic-album/"
+      "Source: https://www.allmusic.com/album/lexicon-of-love-mw0000649803"
     ],
     "dailyEligible": true
   },
@@ -272,7 +272,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Early singles",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://www.qobuz.com/es-es/album/the-lexicon-of-love-abc/0073145382502"
     ],
     "dailyEligible": true
   },
@@ -280,7 +280,7 @@ const questions = [
     "id": "music_25906",
     "category": "Music",
     "topic": "ABC",
-    "question": "Which singer provided the answering voice in Poison Arrow?",
+    "question": "Who provided the female speaking voice on ABC's recording of Poison Arrow?",
     "answers": [
       "Karen Clayton",
       "P. P. Arnold",
@@ -295,7 +295,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Early singles",
-      "Source: https://www.classicpopmag.com/features/classic-album/abc-lexicon-love-classic-album/"
+      "Source: https://www.qobuz.com/es-es/album/the-lexicon-of-love-abc/0073145382502"
     ],
     "dailyEligible": true
   },
@@ -433,7 +433,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
-      "Source: https://www.abcmartinfry.com/"
+      "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
   },
@@ -525,7 +525,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
-      "Source: https://www.abcmartinfry.com/"
+      "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
   },
@@ -709,7 +709,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
   },
@@ -801,7 +801,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
-      "Source: https://www.abcmartinfry.com/"
+      "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
   },
@@ -824,7 +824,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Line-up",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
   },
@@ -893,7 +893,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
-      "Source: https://www.abcmartinfry.com/"
+      "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
   },
@@ -939,7 +939,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
-      "Source: https://www.abcmartinfry.com/"
+      "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
   },
@@ -985,7 +985,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
-      "Source: https://www.abcmartinfry.com/"
+      "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
   },
@@ -1031,7 +1031,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://www.allmusic.com/album/mw0002938320"
     ],
     "dailyEligible": true
   },
@@ -1077,7 +1077,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Anniversary",
-      "Source: https://abcmartinfry.bandcamp.com/album/the-lexicon-of-love-live"
+      "Source: https://www.hellorayo.co.uk/absolute-radio/music/news/abc-the-lexicon-of-love-orchestral-tour"
     ],
     "dailyEligible": true
   },
@@ -1100,7 +1100,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Film",
-      "Source: https://www.classicpopmag.com/news/lexicon-of-love-40/"
+      "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
   },
@@ -1123,7 +1123,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Anniversary edition",
-      "Source: https://www.classicpopmag.com/news/lexicon-of-love-40/"
+      "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
   },
@@ -1146,7 +1146,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Autobiography",
-      "Source: https://www.hellorayo.co.uk/magic/entertainment/music/abc-martin-fry-tour"
+      "Source: https://www.awaywithmedia.com/buy-books/entertainment/martin-fry-book"
     ],
     "dailyEligible": true
   },
@@ -1192,7 +1192,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
-      "Source: https://www.classicpopmag.com/features/classic-album/abc-lexicon-love-classic-album/"
+      "Source: https://www.qobuz.com/es-es/album/the-lexicon-of-love-abc/0073145382502"
     ],
     "dailyEligible": true
   },
@@ -1223,7 +1223,7 @@ const questions = [
     "id": "music_25947",
     "category": "Music",
     "topic": "ABC",
-    "question": "Which future Real Housewives star appeared in ABC's Poison Arrow video?",
+    "question": "Which future Real Housewives star appeared in ABC's musical film Mantrap?",
     "answers": [
       "Toyah Willcox",
       "Lisa Vanderpump",
@@ -1238,7 +1238,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Music videos",
-      "Source: https://www.classicpopmag.com/features/classic-album/abc-lexicon-love-classic-album/"
+      "Source: https://illinoisentertainer.com/2022/07/hello-my-name-is-martin-fry-of-abc/"
     ],
     "dailyEligible": true
   },
@@ -1491,7 +1491,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
-      "Source: https://jazzrocksoul.com/artists/abc/"
+      "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
   },
@@ -2066,7 +2066,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
-      "Source: https://www.abcmartinfry.com/"
+      "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
   },
@@ -2089,7 +2089,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Live albums",
-      "Source: https://www.ukmusicreviews.co.uk/interviews/interview-martin-fry-3/"
+      "Source: https://www.hellorayo.co.uk/absolute-radio/music/news/abc-the-lexicon-of-love-orchestral-tour"
     ],
     "dailyEligible": true
   },
@@ -2112,7 +2112,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Tour announcements",
-      "Source: https://brightoncentre.co.uk/whats-on/2027/abc/"
+      "Source: https://www.hellorayo.co.uk/absolute-radio/music/news/abc-lexicon-of-love-tour-2027"
     ],
     "dailyEligible": true
   },
@@ -2457,7 +2457,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK singles chart",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
   },
@@ -2480,7 +2480,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK singles chart",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
   },
@@ -2503,7 +2503,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK singles chart",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
   },
@@ -2526,7 +2526,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK singles chart",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
   },
@@ -2549,7 +2549,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK albums chart",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
   },
@@ -2572,7 +2572,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK albums chart",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
   },
@@ -2595,7 +2595,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK albums chart",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
   },
@@ -2618,7 +2618,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK independent chart",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
   },
@@ -2641,7 +2641,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Compilations",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
   },
@@ -3331,7 +3331,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Songwriting",
-      "Source: https://www.universalmusic.ca/2016/04/13/abc-release-lexicon-love-ii-may-27/"
+      "Source: https://www.allmusic.com/album/mw0002938320"
     ],
     "dailyEligible": true
   },
@@ -3377,7 +3377,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
   },
@@ -3538,7 +3538,53 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK singles chart",
-      "Source: https://www.officialcharts.com/artist/19344/ABC/"
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26048",
+    "question": "Which part of The Look of Love appeared on the B-side of its original UK 7-inch single?",
+    "answers": [
+      "Part Three",
+      "Part Four",
+      "Part Two",
+      "Part Five"
+    ],
+    "correctAnswer": "Part Two",
+    "category": "Music",
+    "topic": "ABC",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "B-sides",
+      "Source: https://www.45cat.com/label/neutron"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26049",
+    "question": "At which venue did ABC record their 40th-anniversary concert on 21 June 2022?",
+    "answers": [
+      "Sheffield City Hall",
+      "Leeds Town Hall",
+      "Manchester Apollo",
+      "Nottingham Royal Concert Hall"
+    ],
+    "correctAnswer": "Sheffield City Hall",
+    "category": "Music",
+    "topic": "ABC",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Live recordings",
+      "Source: https://liveherenow.co.uk/products/abc-the-lexicon-of-love-live-at-sheffield-city-hall-2cd-deluxe"
     ],
     "dailyEligible": true
   }
