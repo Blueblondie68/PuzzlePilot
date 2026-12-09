@@ -3035,6 +3035,652 @@ const questions = [
       "Source: https://www.nickcave.com/releases/back-to-black/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25691",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which year saw the first vinyl release of Amy Winehouse's 2007 Glastonbury performance?",
+    "answers": [
+      "2022",
+      "2012",
+      "2017",
+      "2024"
+    ],
+    "correctAnswer": "2022",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Glastonbury",
+      "Source: https://www.prnewswire.com/news-releases/amy-winehouse---live-at-glastonbury-2007-301524672.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25692",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which stage was the Glastonbury 2007 set released on vinyl in 2022 recorded?",
+    "answers": [
+      "Other Stage",
+      "Pyramid Stage",
+      "John Peel Stage",
+      "Acoustic Stage"
+    ],
+    "correctAnswer": "Pyramid Stage",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Glastonbury",
+      "Source: https://www.prnewswire.com/news-releases/amy-winehouse---live-at-glastonbury-2007-301524672.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25693",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which other stage did Amy perform later on the same day as her Pyramid Stage set in 2007?",
+    "answers": [
+      "Other Stage",
+      "Avalon Stage",
+      "Jazz World Stage",
+      "Acoustic Stage"
+    ],
+    "correctAnswer": "Jazz World Stage",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Glastonbury",
+      "Source: https://www.prnewswire.com/news-releases/amy-winehouse---live-at-glastonbury-2007-301524672.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25694",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song opens the vinyl album Live at Glastonbury 2007?",
+    "answers": [
+      "Rehab",
+      "Back to Black",
+      "Valerie",
+      "Addicted"
+    ],
+    "correctAnswer": "Addicted",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Glastonbury",
+      "Source: https://www.prnewswire.com/news-releases/amy-winehouse---live-at-glastonbury-2007-301524672.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25695",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song closes the vinyl album Live at Glastonbury 2007?",
+    "answers": [
+      "Valerie",
+      "Rehab",
+      "Cherry",
+      "Just Friends"
+    ],
+    "correctAnswer": "Valerie",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Glastonbury",
+      "Source: https://www.prnewswire.com/news-releases/amy-winehouse---live-at-glastonbury-2007-301524672.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25696",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Glastonbury co-organiser contributed a recollection to the artwork of Live at Glastonbury 2007?",
+    "answers": [
+      "Michael Eavis",
+      "Emily Eavis",
+      "Melvin Benn",
+      "Harvey Goldsmith"
+    ],
+    "correctAnswer": "Emily Eavis",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Glastonbury",
+      "Source: https://www.prnewswire.com/news-releases/amy-winehouse---live-at-glastonbury-2007-301524672.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25697",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which former Jam frontman sang I Heard It Through the Grapevine with Amy at Jools Holland's 2006 Hootenanny?",
+    "answers": [
+      "Bruce Foxton",
+      "Rick Buckler",
+      "Paul Weller",
+      "Elvis Costello"
+    ],
+    "correctAnswer": "Paul Weller",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "BBC recordings",
+      "Source: https://musicbrainz.org/release/af2d77af-5998-47bf-9607-fbf61fb1fc03"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25698",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which jazz standard did Amy perform with Jools Holland on Later... on 3 November 2006?",
+    "answers": [
+      "Misty",
+      "Summertime",
+      "Blue Moon",
+      "Tenderly"
+    ],
+    "correctAnswer": "Tenderly",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "BBC recordings",
+      "Source: https://musicbrainz.org/release/af2d77af-5998-47bf-9607-fbf61fb1fc03"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25699",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "In which Irish town was the 3 December 2006 concert included in Amy Winehouse at the BBC recorded?",
+    "answers": [
+      "Dingle",
+      "Killarney",
+      "Galway",
+      "Cork"
+    ],
+    "correctAnswer": "Dingle",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live recordings",
+      "Source: https://musicbrainz.org/release/af2d77af-5998-47bf-9607-fbf61fb1fc03"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25700",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who interviewed Amy during the recording in St James' Church, Dingle, included in Amy Winehouse at the BBC?",
+    "answers": [
+      "Ryan Tubridy",
+      "John Kelly",
+      "Pat Kenny",
+      "Graham Norton"
+    ],
+    "correctAnswer": "John Kelly",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live recordings",
+      "Source: https://musicbrainz.org/release/af2d77af-5998-47bf-9607-fbf61fb1fc03"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25701",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who directed Amy Winehouse's concert film I Told You I Was Trouble: Live in London?",
+    "answers": [
+      "Paul Dugdale",
+      "Phil Griffin",
+      "Hamish Hamilton",
+      "Joe Kane"
+    ],
+    "correctAnswer": "Hamish Hamilton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Concert films",
+      "Source: https://catalog.freelibrary.org/Record/1809489"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25702",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who directed the accompanying documentary on I Told You I Was Trouble: Live in London?",
+    "answers": [
+      "Hamish Hamilton",
+      "Asif Kapadia",
+      "Jeremy Marre",
+      "Joe Kane"
+    ],
+    "correctAnswer": "Joe Kane",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Concert films",
+      "Source: https://catalog.freelibrary.org/Record/1809489"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25703",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "At which London venue was the concert for I Told You I Was Trouble filmed on 29 May 2007?",
+    "answers": [
+      "Shepherd's Bush Empire",
+      "Royal Albert Hall",
+      "Roundhouse",
+      "Brixton Academy"
+    ],
+    "correctAnswer": "Shepherd's Bush Empire",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Concert films",
+      "Source: https://musicbrainz.org/release/1b558779-a4b4-437c-a5bf-4bc1bd1b7496"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25704",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Whose 90th birthday did Amy help celebrate at the 46664 concert in Hyde Park in June 2008?",
+    "answers": [
+      "Desmond Tutu",
+      "Nelson Mandela",
+      "Harry Belafonte",
+      "Quincy Jones"
+    ],
+    "correctAnswer": "Nelson Mandela",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://www.nme.com/news/music/amy-winehouse-340-1324284"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25705",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who directed the music videos for Rehab, You Know I'm No Good and Back to Black?",
+    "answers": [
+      "David LaChapelle",
+      "Sam Brown",
+      "Phil Griffin",
+      "Jake Nava"
+    ],
+    "correctAnswer": "Phil Griffin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Music videos",
+      "Source: https://store.amywinehouse.com/pages/pause-videos/you-know-im-no-good",
+      "Source: https://www.youtube.com/watch?v=KUmZp8pR1uc",
+      "Source: https://www.youtube.com/watch?v=TJAfLE39ZZ8"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25706",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which photographer directed the original video for Tears Dry on Their Own?",
+    "answers": [
+      "Anton Corbijn",
+      "Herb Ritts",
+      "Nick Knight",
+      "David LaChapelle"
+    ],
+    "correctAnswer": "David LaChapelle",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Music videos",
+      "Source: https://www.thelineofbestfit.com/news/unseen-footage-of-amy-winehouse-shared-in-new-lyric-video-for-tears-dry-on-their-own"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25707",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "In which American city was the original Tears Dry on Their Own video filmed?",
+    "answers": [
+      "Los Angeles",
+      "Miami",
+      "New York",
+      "Chicago"
+    ],
+    "correctAnswer": "Los Angeles",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Music videos",
+      "Source: https://www.thelineofbestfit.com/news/unseen-footage-of-amy-winehouse-shared-in-new-lyric-video-for-tears-dry-on-their-own"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25708",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the peak of Back to Black on the Billboard 200 albums chart?",
+    "answers": [
+      "1",
+      "2",
+      "7",
+      "10"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "US charts",
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25709",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the peak of Frank on the Billboard 200?",
+    "answers": [
+      "13",
+      "23",
+      "33",
+      "43"
+    ],
+    "correctAnswer": "33",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "US charts",
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25710",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the peak of Lioness: Hidden Treasures on the Billboard 200?",
+    "answers": [
+      "1",
+      "3",
+      "9",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "US charts",
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25711",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the peak of Rehab on the Billboard Hot 100?",
+    "answers": [
+      "9",
+      "7",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "US charts",
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25712",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the Billboard Hot 100 peak of You Know I'm No Good?",
+    "answers": [
+      "37",
+      "77",
+      "57",
+      "87"
+    ],
+    "correctAnswer": "77",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "US charts",
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25713",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the Billboard Hot 100 peak of Body and Soul by Tony Bennett and Amy Winehouse?",
+    "answers": [
+      "17",
+      "47",
+      "87",
+      "67"
+    ],
+    "correctAnswer": "87",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "US charts",
+      "Source: https://musicchartsarchive.com/artists/amy-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25714",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the original UK Singles Chart peak of Back to Black in 2007, before its later top-ten run?",
+    "answers": [
+      "8",
+      "15",
+      "35",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25715",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Sugababes single kept Mark Ronson and Amy Winehouse's Valerie off the UK number-one spot?",
+    "answers": [
+      "About You Now",
+      "Push the Button",
+      "Hole in the Head",
+      "Round Round"
+    ],
+    "correctAnswer": "About You Now",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25716",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Billie Piper drama used You Know I'm No Good as its theme tune?",
+    "answers": [
+      "Doctor Who",
+      "Secret Diary of a Call Girl",
+      "Penny Dreadful",
+      "I Hate Suzie"
+    ],
+    "correctAnswer": "Secret Diary of a Call Girl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Television",
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25717",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which rapper appeared on an official remix of Rehab?",
+    "answers": [
+      "Nas",
+      "Common",
+      "Jay-Z",
+      "Kanye West"
+    ],
+    "correctAnswer": "Jay-Z",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Remixes",
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25718",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Approximately how many copies of Back to Black were sold in its first UK chart week, according to Official Charts' 2015 retrospective?",
+    "answers": [
+      "13,000",
+      "83,000",
+      "123,000",
+      "43,000"
+    ],
+    "correctAnswer": "43,000",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
