@@ -4594,6 +4594,582 @@ const questions = [
       "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25433",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which record label originally issued Hometown Glory on vinyl in October 2007?",
+    "answers": [
+      "XL Recordings",
+      "Pacemaker Recordings",
+      "Rough Trade Records",
+      "Domino"
+    ],
+    "correctAnswer": "Pacemaker Recordings",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early singles",
+      "Source: https://originsarchive.com/artists/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25434",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which singer-songwriter ran the label that issued Adele's original 2007 single Hometown Glory?",
+    "answers": [
+      "Jack Peñate",
+      "James Morrison",
+      "Jamie T",
+      "Paolo Nutini"
+    ],
+    "correctAnswer": "Jamie T",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early singles",
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25435",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many copies of the original limited-edition Hometown Glory seven-inch single were pressed?",
+    "answers": [
+      "100",
+      "1000",
+      "5000",
+      "500"
+    ],
+    "correctAnswer": "500",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early singles",
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25436",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Etta James cover was the B-side of the 2008 reissue of Hometown Glory?",
+    "answers": [
+      "Fool That I Am",
+      "At Last",
+      "Tell Mama",
+      "I'd Rather Go Blind"
+    ],
+    "correctAnswer": "Fool That I Am",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early singles",
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25437",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which English city was Adele's live B-side recording of Fool That I Am made?",
+    "answers": [
+      "Oxford",
+      "Cambridge",
+      "Brighton",
+      "Bristol"
+    ],
+    "correctAnswer": "Cambridge",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early singles",
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25438",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which drum and bass producer remixed Hometown Glory for its 2008 release?",
+    "answers": [
+      "Andy C",
+      "Goldie",
+      "High Contrast",
+      "Roni Size"
+    ],
+    "correctAnswer": "High Contrast",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Remixes",
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25439",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which British electronic duo supplied the Classic Remix and Dub versions of Cold Shoulder?",
+    "answers": [
+      "The Chemical Brothers",
+      "Orbital",
+      "Underworld",
+      "Basement Jaxx"
+    ],
+    "correctAnswer": "Basement Jaxx",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Remixes",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=806177"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25440",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which dubstep producer contributed a remix to the 2008 Cold Shoulder twelve-inch single?",
+    "answers": [
+      "Rusko",
+      "Skream",
+      "Benga",
+      "Burial"
+    ],
+    "correctAnswer": "Rusko",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Remixes",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=806177"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25441",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which member of the xx released a Shuffle remix of Rolling in the Deep?",
+    "answers": [
+      "Romy",
+      "Jamie xx",
+      "Oliver Sim",
+      "Baria Qureshi"
+    ],
+    "correctAnswer": "Jamie xx",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Remixes",
+      "Source: https://shop.xlrecordings.com/release/346640-adele-rolling-in-the-deep-jamie-xx-shuffle?lang=en_GB"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25442",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which German DJ and producer supplied an official remix of Set Fire to the Rain?",
+    "answers": [
+      "Paul van Dyk",
+      "ATB",
+      "Thomas Gold",
+      "Timo Maas"
+    ],
+    "correctAnswer": "Thomas Gold",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Remixes",
+      "Source: https://www.qobuz.com/gb-en/album/set-fire-to-the-rain-adele/0634904054168"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25443",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which radio programme supplied the live recording for the 2011 Record Store Day vinyl of Rolling in the Deep?",
+    "answers": [
+      "Live Lounge",
+      "Later... with Jools Holland",
+      "Desert Island Discs",
+      "World Cafe"
+    ],
+    "correctAnswer": "World Cafe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Live recordings",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Adele&page=3"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25444",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "On which song from Jack Peñate's debut album Matinée did Adele sing backing vocals?",
+    "answers": [
+      "My Yvonne",
+      "Torn on the Platform",
+      "Second, Minute or Hour",
+      "Spit at Stars"
+    ],
+    "correctAnswer": "My Yvonne",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Matin%C3%A9e_%28album%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25445",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many tracks appear on Adele's iTunes Festival: London 2011 EP?",
+    "answers": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Live recordings",
+      "Source: https://www.allmusic.com/album/itunes-festival-london-2011-mw0002193557"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25446",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which London venue did Adele perform at the iTunes Festival on 7 July 2011?",
+    "answers": [
+      "Brixton Academy",
+      "Royal Albert Hall",
+      "Roundhouse",
+      "The O2"
+    ],
+    "correctAnswer": "Roundhouse",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Live recordings",
+      "Source: https://www.setlist.fm/setlist/adele/2011/roundhouse-london-england-53d35fe9.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25447",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Basshunter single kept Chasing Pavements from reaching number one in the UK in January 2008?",
+    "answers": [
+      "All I Ever Wanted",
+      "Angel in the Night",
+      "Every Morning",
+      "Now You're Gone"
+    ],
+    "correctAnswer": "Now You're Gone",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25448",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which television talent show helped renew UK interest in Make You Feel My Love in 2010?",
+    "answers": [
+      "The X Factor",
+      "The Voice UK",
+      "Pop Idol",
+      "Britain's Got Talent"
+    ],
+    "correctAnswer": "The X Factor",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25449",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which album by Foo Fighters interrupted Adele's run at number one with 21 in April 2011?",
+    "answers": [
+      "Echoes, Silence, Patience & Grace",
+      "Wasting Light",
+      "Sonic Highways",
+      "Concrete and Gold"
+    ],
+    "correctAnswer": "Wasting Light",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/",
+      "Source: https://www.officialcharts.com/albums/foo-fighters-wasting-light/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25450",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Swedish House Mafia single featuring John Martin kept Skyfall from topping the UK Singles Chart in October 2012?",
+    "answers": [
+      "Save the World",
+      "One (Your Name)",
+      "Don't You Worry Child",
+      "Greyhound"
+    ],
+    "correctAnswer": "Don't You Worry Child",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25451",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which album by Oasis held the UK first-chart-week album sales record before Adele's 25 broke it in 2015?",
+    "answers": [
+      "Definitely Maybe",
+      "(What's the Story) Morning Glory?",
+      "Standing on the Shoulder of Giants",
+      "Be Here Now"
+    ],
+    "correctAnswer": "Be Here Now",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25452",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many days did Adele's 25 take to sell its first million copies in the UK, according to Official Charts?",
+    "answers": [
+      "10",
+      "5",
+      "20",
+      "30"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25453",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many days did Adele's 25 take to reach two million UK sales, according to Official Charts?",
+    "answers": [
+      "14",
+      "29",
+      "45",
+      "60"
+    ],
+    "correctAnswer": "29",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25454",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele album was Britain's biggest-selling album in both 2015 and 2016?",
+    "answers": [
+      "21",
+      "19",
+      "25",
+      "30"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25455",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many Grammy Awards did Adele win at the 2017 ceremony?",
+    "answers": [
+      "3",
+      "6",
+      "8",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/news/adele-turns-25-record/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25456",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which studio in Los Angeles was used to record Easy on Me?",
+    "answers": [
+      "No Expectations Studios",
+      "Henson Recording Studios",
+      "Capitol Studios",
+      "Sunset Sound"
+    ],
+    "correctAnswer": "No Expectations Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Recording credits",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25457",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which musician played trumpet and violin on Adele's All Night Parking?",
+    "answers": [
+      "Greg Kurstin",
+      "Joey Pecoraro",
+      "Chris Dave",
+      "Ludwig Göransson"
+    ],
+    "correctAnswer": "Joey Pecoraro",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Recording credits",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
