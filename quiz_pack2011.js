@@ -2230,6 +2230,949 @@ const questions = [
       "Source: https://www.grammy.com/artists/adele/528/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25333",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who shares a songwriting credit with Adele on Cold Shoulder?",
+    "answers": [
+      "Dan Wilson",
+      "Sacha Skarbek",
+      "Greg Kurstin",
+      "Ryan Tedder"
+    ],
+    "correctAnswer": "Sacha Skarbek",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25334",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced Adele's recording of Make You Feel My Love?",
+    "answers": [
+      "Mark Ronson",
+      "Rick Rubin",
+      "Jim Abbiss",
+      "Paul Epworth"
+    ],
+    "correctAnswer": "Jim Abbiss",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25335",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which songwriter co-wrote Tired and Melt My Heart to Stone with Adele?",
+    "answers": [
+      "Dan Wilson",
+      "Greg Wells",
+      "Sacha Skarbek",
+      "Eg White"
+    ],
+    "correctAnswer": "Eg White",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25336",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which bonus track on the Taiwanese special edition single of Cold Shoulder was written by Adele alone?",
+    "answers": [
+      "Now and Then",
+      "Right as Rain",
+      "Melt My Heart to Stone",
+      "Tired"
+    ],
+    "correctAnswer": "Now and Then",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25337",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who directed the music video for Chasing Pavements, included on the Taiwanese special edition of 19?",
+    "answers": [
+      "David Fincher",
+      "Mathew Cullen",
+      "Michel Gondry",
+      "Jake Nava"
+    ],
+    "correctAnswer": "Mathew Cullen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25338",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele song has songwriting credits for Leon Michels, Jeff Silverman, Nick Movshon and Clay Holley?",
+    "answers": [
+      "First Love",
+      "My Same",
+      "Right as Rain",
+      "Daydreamer"
+    ],
+    "correctAnswer": "Right as Rain",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25339",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song originally recorded by Sam Cooke appears on the Japanese and New Zealand edition of 19?",
+    "answers": [
+      "A Change Is Gonna Come",
+      "Wonderful World",
+      "Cupid",
+      "That's It, I Quit, I'm Moving On"
+    ],
+    "correctAnswer": "That's It, I Quit, I'm Moving On",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25340",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete the title of a track on 19: Best for ___.",
+    "answers": [
+      "Last",
+      "Love",
+      "Life",
+      "You"
+    ],
+    "correctAnswer": "Last",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Missing title words",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25341",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete the title of a track on 19: Crazy for ___.",
+    "answers": [
+      "Love",
+      "You",
+      "Life",
+      "More"
+    ],
+    "correctAnswer": "You",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Missing title words",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25342",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced Turning Tables for Adele's album 21?",
+    "answers": [
+      "Ryan Tedder",
+      "Rick Rubin",
+      "Jim Abbiss",
+      "Dan Wilson"
+    ],
+    "correctAnswer": "Jim Abbiss",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25343",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote Don't You Remember with Adele?",
+    "answers": [
+      "Paul Epworth",
+      "Greg Kurstin",
+      "Eg White",
+      "Dan Wilson"
+    ],
+    "correctAnswer": "Dan Wilson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25344",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced Don't You Remember and He Won't Go on 21?",
+    "answers": [
+      "Rick Rubin",
+      "Mark Ronson",
+      "Jim Abbiss",
+      "Ryan Tedder"
+    ],
+    "correctAnswer": "Rick Rubin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25345",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which songwriter worked with Adele on Take It All?",
+    "answers": [
+      "Bruno Mars",
+      "Eg White",
+      "Ryan Tedder",
+      "Paul Epworth"
+    ],
+    "correctAnswer": "Eg White",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25346",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote and produced I'll Be Waiting with Adele as the vocalist?",
+    "answers": [
+      "Greg Kurstin",
+      "Jim Abbiss",
+      "Paul Epworth",
+      "Dan Wilson"
+    ],
+    "correctAnswer": "Paul Epworth",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25347",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which musician shares a songwriting credit with Adele and Dan Wilson on One and Only?",
+    "answers": [
+      "Greg Kurstin",
+      "Mark Ronson",
+      "Sacha Skarbek",
+      "Greg Wells"
+    ],
+    "correctAnswer": "Greg Wells",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25348",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which of these tracks from 21 was written by members of The Cure rather than Adele?",
+    "answers": [
+      "Lovesong",
+      "Turning Tables",
+      "Take It All",
+      "Don't You Remember"
+    ],
+    "correctAnswer": "Lovesong",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25349",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced I Found a Boy, the iTunes bonus track on 21?",
+    "answers": [
+      "Jim Abbiss",
+      "Rick Rubin",
+      "Paul Epworth",
+      "Dan Wilson"
+    ],
+    "correctAnswer": "Rick Rubin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25350",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which musician co-wrote If It Hadn't Been for Love with Mike Henderson?",
+    "answers": [
+      "Brad Paisley",
+      "Keith Urban",
+      "Chris Stapleton",
+      "Blake Shelton"
+    ],
+    "correctAnswer": "Chris Stapleton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25351",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who wrote Hiding My Heart, covered by Adele as a bonus track on 21?",
+    "answers": [
+      "Phil Hanseroth",
+      "Brandi Carlile",
+      "Dan Wilson",
+      "Tim Hanseroth"
+    ],
+    "correctAnswer": "Tim Hanseroth",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25352",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced both If It Hadn't Been for Love and Hiding My Heart for Adele?",
+    "answers": [
+      "Rodaidh McDonald",
+      "Rick Rubin",
+      "Paul Epworth",
+      "Ryan Tedder"
+    ],
+    "correctAnswer": "Rodaidh McDonald",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25353",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced When We Were Young for Adele?",
+    "answers": [
+      "Greg Kurstin",
+      "Ariel Rechtshaid",
+      "Max Martin",
+      "Rick Rubin"
+    ],
+    "correctAnswer": "Ariel Rechtshaid",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25354",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which musician co-wrote and produced Remedy for Adele?",
+    "answers": [
+      "Paul Epworth",
+      "Greg Wells",
+      "Ryan Tedder",
+      "Mark Ronson"
+    ],
+    "correctAnswer": "Ryan Tedder",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25355",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote and produced Love in the Dark for Adele?",
+    "answers": [
+      "Dan Wilson",
+      "Greg Kurstin",
+      "Paul Epworth",
+      "Samuel Dixon"
+    ],
+    "correctAnswer": "Samuel Dixon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25356",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which American singer shares a songwriting credit on Adele's All I Ask with Philip Lawrence and Christopher Brody Brown?",
+    "answers": [
+      "Bruno Mars",
+      "John Legend",
+      "Justin Timberlake",
+      "Charlie Puth"
+    ],
+    "correctAnswer": "Bruno Mars",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25357",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which production team produced All I Ask for Adele?",
+    "answers": [
+      "Stargate",
+      "The Smeezingtons",
+      "The Neptunes",
+      "The Matrix"
+    ],
+    "correctAnswer": "The Smeezingtons",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25358",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote and produced both I Miss You and Sweetest Devotion on 25?",
+    "answers": [
+      "Dan Wilson",
+      "Greg Kurstin",
+      "Paul Epworth",
+      "Ryan Tedder"
+    ],
+    "correctAnswer": "Paul Epworth",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25359",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which former 4 Non Blondes singer co-wrote and produced the bonus track Can't Let Go?",
+    "answers": [
+      "Pink",
+      "Sheryl Crow",
+      "Gwen Stefani",
+      "Linda Perry"
+    ],
+    "correctAnswer": "Linda Perry",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://musicbrainz.org/release/b2dbd919-229f-41df-a6bf-eaa042c1a550"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25360",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced the bonus track Lay Me Down, with additional production by Lil Silva?",
+    "answers": [
+      "Mark Ronson",
+      "Max Martin",
+      "Greg Kurstin",
+      "Paul Epworth"
+    ],
+    "correctAnswer": "Mark Ronson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25361",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-wrote the bonus track Why Do You Love Me with Adele?",
+    "answers": [
+      "Dan Wilson",
+      "Rick Nowels",
+      "Ryan Tedder",
+      "Greg Kurstin"
+    ],
+    "correctAnswer": "Rick Nowels",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25362",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which US retailer issued an exclusive edition of 25 with three bonus tracks?",
+    "answers": [
+      "Costco",
+      "Best Buy",
+      "Target",
+      "Walmart"
+    ],
+    "correctAnswer": "Target",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://musicbrainz.org/release/b2dbd919-229f-41df-a6bf-eaa042c1a550"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25363",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete the title of a bonus track on 25: Lay Me ___.",
+    "answers": [
+      "Low",
+      "Here",
+      "Away",
+      "Down"
+    ],
+    "correctAnswer": "Down",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Missing title words",
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25364",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which two years did Adele receive the BRITs Global Success Award?",
+    "answers": [
+      "2016 and 2017",
+      "2012 and 2013",
+      "2015 and 2016",
+      "2021 and 2022"
+    ],
+    "correctAnswer": "2016 and 2017",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BRIT Awards",
+      "Source: https://www.guinnessworldrecords.com/news/2022/5/five-times-adele-broke-records-while-making-us-sob-702603"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25365",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At the 2016 BRIT Awards, Adele won British Female Solo Artist for the second time. In which year did she first win it?",
+    "answers": [
+      "2008",
+      "2012",
+      "2009",
+      "2014"
+    ],
+    "correctAnswer": "2012",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BRIT Awards",
+      "Source: https://www.brits.co.uk/news/2016/adele-wins-british-female-solo-artist/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25366",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which newly introduced BRIT Award did Adele win in 2022?",
+    "answers": [
+      "Producer of the Year",
+      "International Artist of the Year",
+      "Artist of the Year",
+      "Best Dance Act"
+    ],
+    "correctAnswer": "Artist of the Year",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BRIT Awards",
+      "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25367",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song did Adele perform live at the 2022 BRIT Awards?",
+    "answers": [
+      "Easy on Me",
+      "Oh My God",
+      "Hold On",
+      "I Drink Wine"
+    ],
+    "correctAnswer": "I Drink Wine",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BRIT Awards",
+      "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25368",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many BRIT Awards had Adele won in total by the end of the 2022 ceremony?",
+    "answers": [
+      "12",
+      "9",
+      "15",
+      "18"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BRIT Awards",
+      "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25369",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele song won the PRS for Music Most Performed Work award at the 2012 Ivors?",
+    "answers": [
+      "Someone Like You",
+      "Rolling in the Deep",
+      "Chasing Pavements",
+      "Set Fire to the Rain"
+    ],
+    "correctAnswer": "Rolling in the Deep",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Ivor Novello Awards",
+      "Source: https://www.bmi.com/news/adele_leads_bmi_wins_at_57th_annual_ivor_novellos"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25370",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Ivor Novello Award did Adele receive in 2016?",
+    "answers": [
+      "Outstanding Song Collection",
+      "Lifetime Achievement",
+      "Songwriter of the Year",
+      "Album Award"
+    ],
+    "correctAnswer": "Songwriter of the Year",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Ivor Novello Awards",
+      "Source: https://ivorsacademy.com/awards-archive/?award-type=The+Ivors&date=2016"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25371",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "On what date was Adele's Live at the Royal Albert Hall concert filmed?",
+    "answers": [
+      "22 October 2011",
+      "22 November 2011",
+      "22 September 2012",
+      "22 September 2011"
+    ],
+    "correctAnswer": "22 September 2011",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Live recordings",
+      "Source: https://catalog.freelibrary.org/Record/1883854"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25372",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who directed Adele's Live at the Royal Albert Hall concert film?",
+    "answers": [
+      "Paul Dugdale",
+      "Mathew Cullen",
+      "Jake Nava",
+      "Sam Wrench"
+    ],
+    "correctAnswer": "Paul Dugdale",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Live recordings",
+      "Source: https://catalog.freelibrary.org/Record/1883854"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25373",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song by The SteelDrivers did Adele cover at her recorded 2011 Royal Albert Hall concert?",
+    "answers": [
+      "Blue Side of the Mountain",
+      "If It Hadn't Been for Love",
+      "Where Rainbows Never Die",
+      "Midnight Train to Memphis"
+    ],
+    "correctAnswer": "If It Hadn't Been for Love",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Live recordings",
+      "Source: https://www.banquetrecords.com/adele/live-at-the-royal-albert-hall/XLDVD559"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
