@@ -1310,6 +1310,926 @@ const questions = [
       "Source: https://www.sonymusic.eu/adele-kicks-off-summer-shows-in-munich/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25293",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What position did Adele's Bond theme Skyfall reach on the UK Singles Chart?",
+    "answers": [
+      "1",
+      "2",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25294",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Adele's Hello spend at number one on the UK Singles Chart?",
+    "answers": [
+      "1",
+      "5",
+      "3",
+      "8"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25295",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of When We Were Young?",
+    "answers": [
+      "1",
+      "4",
+      "19",
+      "9"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25296",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Million Years Ago?",
+    "answers": [
+      "64",
+      "14",
+      "24",
+      "84"
+    ],
+    "correctAnswer": "64",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25297",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What position did All I Ask reach on the UK Singles Chart?",
+    "answers": [
+      "11",
+      "41",
+      "21",
+      "61"
+    ],
+    "correctAnswer": "41",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25298",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Send My Love (To Your New Lover)?",
+    "answers": [
+      "1",
+      "15",
+      "5",
+      "25"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25299",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How high did Water Under the Bridge climb on the UK Singles Chart?",
+    "answers": [
+      "9",
+      "19",
+      "29",
+      "39"
+    ],
+    "correctAnswer": "39",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25300",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Love in the Dark?",
+    "answers": [
+      "76",
+      "16",
+      "36",
+      "56"
+    ],
+    "correctAnswer": "76",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25301",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Easy on Me spend at number one on the UK Singles Chart?",
+    "answers": [
+      "3",
+      "8",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25302",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of I Drink Wine?",
+    "answers": [
+      "1",
+      "8",
+      "4",
+      "14"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25303",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Oh My God?",
+    "answers": [
+      "5",
+      "10",
+      "12",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25304",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How high did Adele's recording of I Can't Make You Love Me climb on the UK Singles Chart?",
+    "answers": [
+      "37",
+      "7",
+      "17",
+      "27"
+    ],
+    "correctAnswer": "37",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25305",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Adele's album 21 spend at number one on the UK Albums Chart?",
+    "answers": [
+      "13",
+      "23",
+      "18",
+      "33"
+    ],
+    "correctAnswer": "23",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25306",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Adele's album 25 spend at number one on the UK Albums Chart?",
+    "answers": [
+      "3",
+      "8",
+      "13",
+      "23"
+    ],
+    "correctAnswer": "13",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25307",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Adele's album 30 spend at number one on the UK Albums Chart?",
+    "answers": [
+      "2",
+      "10",
+      "15",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25308",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which live EP by Adele reached number 74 on the UK Albums Chart in July 2011?",
+    "answers": [
+      "iTunes Festival: London 2011",
+      "Live at the Royal Albert Hall",
+      "Live at the Hotel Café",
+      "Adele Live in New York City"
+    ],
+    "correctAnswer": "iTunes Festival: London 2011",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25309",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who plays drums on Adele's recording of My Little Love?",
+    "answers": [
+      "Steve Gadd",
+      "Chris Dave",
+      "Questlove",
+      "Matt Chamberlain"
+    ],
+    "correctAnswer": "Chris Dave",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25310",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which percussion instrument is Adele credited with playing on Oh My God?",
+    "answers": [
+      "Bongos",
+      "Triangle",
+      "Tambourine",
+      "Maracas"
+    ],
+    "correctAnswer": "Tambourine",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25311",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who mixed Adele's Oh My God at MixStar Studios?",
+    "answers": [
+      "Tom Elmhirst",
+      "Alan Moulder",
+      "Spike Stent",
+      "Serban Ghenea"
+    ],
+    "correctAnswer": "Serban Ghenea",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25312",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-produced Can I Get It alongside Max Martin?",
+    "answers": [
+      "Shellback",
+      "Inflo",
+      "Greg Kurstin",
+      "Rick Rubin"
+    ],
+    "correctAnswer": "Shellback",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25313",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which jazz pianist is credited in the title of All Night Parking?",
+    "answers": [
+      "Oscar Peterson",
+      "Erroll Garner",
+      "Bill Evans",
+      "Thelonious Monk"
+    ],
+    "correctAnswer": "Erroll Garner",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25314",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-produced All Night Parking with Greg Kurstin?",
+    "answers": [
+      "Ludwig Göransson",
+      "Shawn Everett",
+      "Joey Pecoraro",
+      "Dan Wilson"
+    ],
+    "correctAnswer": "Joey Pecoraro",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25315",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which producer, also known as Dean Josiah Cover, produced Woman Like Me?",
+    "answers": [
+      "Danger Mouse",
+      "Shellback",
+      "Mark Ronson",
+      "Inflo"
+    ],
+    "correctAnswer": "Inflo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25316",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who co-produced To Be Loved with Tobias Jesso Jr.?",
+    "answers": [
+      "Shawn Everett",
+      "Rick Rubin",
+      "Greg Wells",
+      "Paul Epworth"
+    ],
+    "correctAnswer": "Shawn Everett",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25317",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which London recording studio is named in the credits for Love Is a Game?",
+    "answers": [
+      "Abbey Road Studios",
+      "Metropolis Studios",
+      "AIR Studios",
+      "RAK Studios"
+    ],
+    "correctAnswer": "Metropolis Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25318",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who mastered Adele's 30 at Sterling Sound?",
+    "answers": [
+      "Bob Ludwig",
+      "Ted Jensen",
+      "Randy Merrill",
+      "Bernie Grundman"
+    ],
+    "correctAnswer": "Randy Merrill",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25319",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who arranged and conducted the strings on I Drink Wine?",
+    "answers": [
+      "Hans Zimmer",
+      "John Williams",
+      "Anne Dudley",
+      "David Campbell"
+    ],
+    "correctAnswer": "David Campbell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25320",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced the bonus song Wild Wild West?",
+    "answers": [
+      "Ludwig Göransson",
+      "Inflo",
+      "Dan Wilson",
+      "Mark Ronson"
+    ],
+    "correctAnswer": "Ludwig Göransson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25321",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who produced the bonus track Can't Be Together?",
+    "answers": [
+      "Max Martin",
+      "Greg Kurstin",
+      "Paul Epworth",
+      "Jim Abbiss"
+    ],
+    "correctAnswer": "Greg Kurstin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25322",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which engineer recorded Chris Stapleton's vocals for the duet version of Easy on Me?",
+    "answers": [
+      "Tom Elmhirst",
+      "Randy Merrill",
+      "Vance Powell",
+      "Steve Churchyard"
+    ],
+    "correctAnswer": "Vance Powell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25323",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete this Adele song title: Cry Your Heart ___.",
+    "answers": [
+      "Away",
+      "Open",
+      "Down",
+      "Out"
+    ],
+    "correctAnswer": "Out",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Missing title words",
+      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25324",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete this Adele song title: Love Is a ___.",
+    "answers": [
+      "Game",
+      "Dream",
+      "Lie",
+      "Song"
+    ],
+    "correctAnswer": "Game",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Missing title words",
+      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25325",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete this Adele song title: Strangers by ___.",
+    "answers": [
+      "Night",
+      "Nature",
+      "Chance",
+      "Choice"
+    ],
+    "correctAnswer": "Nature",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Missing title words",
+      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25326",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete this Adele bonus track title: Can't Be ___.",
+    "answers": [
+      "Alone",
+      "Here",
+      "Together",
+      "Free"
+    ],
+    "correctAnswer": "Together",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Missing title words",
+      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25327",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele song received a Best Female Pop Vocal Performance Grammy nomination in 2010?",
+    "answers": [
+      "Cold Shoulder",
+      "Daydreamer",
+      "First Love",
+      "Hometown Glory"
+    ],
+    "correctAnswer": "Hometown Glory",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25328",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song won Best Pop Solo Performance for Adele at the 2012 Grammys?",
+    "answers": [
+      "Someone Like You",
+      "Rolling in the Deep",
+      "Set Fire to the Rain",
+      "Turning Tables"
+    ],
+    "correctAnswer": "Someone Like You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25329",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele song won Best Short Form Music Video at the 2012 Grammys?",
+    "answers": [
+      "Someone Like You",
+      "Rolling in the Deep",
+      "Rumour Has It",
+      "One and Only"
+    ],
+    "correctAnswer": "Rolling in the Deep",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25330",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele concert special was nominated for Best Music Film at the 2023 Grammys?",
+    "answers": [
+      "Adele at the BBC",
+      "An Audience with Adele",
+      "Adele One Night Only",
+      "Live at the Royal Albert Hall"
+    ],
+    "correctAnswer": "Adele One Night Only",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25331",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele album was nominated for Album of the Year at the 2023 Grammys?",
+    "answers": [
+      "25",
+      "21",
+      "19",
+      "30"
+    ],
+    "correctAnswer": "30",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25332",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which charity did Adele ask complimentary ticket holders to donate to on her 2011 tour?",
+    "answers": [
+      "Sands",
+      "Shelter",
+      "Mind",
+      "Age UK"
+    ],
+    "correctAnswer": "Sands",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
