@@ -1724,6 +1724,696 @@ const questions = [
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25634",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which date was the 20th-anniversary three-CD edition of Back to Black released?",
+    "answers": [
+      "23 September 2026",
+      "23 November 2026",
+      "23 December 2026",
+      "23 October 2026"
+    ],
+    "correctAnswer": "23 October 2026",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "2026 anniversary",
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25635",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Amsterdam venue hosted the 2007 concert included in the 2026 anniversary edition?",
+    "answers": [
+      "Paradiso",
+      "Melkweg",
+      "AFAS Live",
+      "Royal Concertgebouw"
+    ],
+    "correctAnswer": "Paradiso",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "2026 anniversary",
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25636",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which date was the Paradiso concert included in the 20th-anniversary edition recorded?",
+    "answers": [
+      "8 March 2007",
+      "8 February 2007",
+      "8 April 2007",
+      "8 May 2007"
+    ],
+    "correctAnswer": "8 February 2007",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "2026 anniversary",
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25637",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song was originally demoed under the title I'm No Good?",
+    "answers": [
+      "Just Friends",
+      "Wake Up Alone",
+      "You Know I'm No Good",
+      "Some Unholy War"
+    ],
+    "correctAnswer": "You Know I'm No Good",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "2026 anniversary",
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25638",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "I've Been Drinkin' is an alternative recording of which song on Back to Black?",
+    "answers": [
+      "Rehab",
+      "Addicted",
+      "Wake Up Alone",
+      "Just Friends"
+    ],
+    "correctAnswer": "Just Friends",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "2026 anniversary",
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25639",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song opens the concert disc of the 20th-anniversary edition?",
+    "answers": [
+      "Addicted",
+      "Rehab",
+      "Valerie",
+      "Just Friends"
+    ],
+    "correctAnswer": "Addicted",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "2026 anniversary",
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25640",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which two producers contributed new liner notes to the 20th-anniversary edition?",
+    "answers": [
+      "Jimmy Hogarth and Paul O'Duffy",
+      "Mark Ronson and Salaam Remi",
+      "Greg Kurstin and Paul Epworth",
+      "Rick Rubin and Dan Wilson"
+    ],
+    "correctAnswer": "Mark Ronson and Salaam Remi",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "2026 anniversary",
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25641",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "In which month and year was the original two-CD deluxe edition of Back to Black released?",
+    "answers": [
+      "January 2007",
+      "July 2008",
+      "November 2007",
+      "November 2008"
+    ],
+    "correctAnswer": "November 2007",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Deluxe releases",
+      "Source: https://store.amywinehouse.com/products/back-to-black-deluxe-edition-half-speed-master-vinyl-2lp"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25642",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who wrote Cupid, which Amy covered on the deluxe edition of Back to Black?",
+    "answers": [
+      "Otis Redding",
+      "Marvin Gaye",
+      "Smokey Robinson",
+      "Sam Cooke"
+    ],
+    "correctAnswer": "Sam Cooke",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides and covers",
+      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25643",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which musician, also known as Toots Hibbert, wrote Monkey Man?",
+    "answers": [
+      "Frederick Hibbert",
+      "Prince Buster",
+      "Desmond Dekker",
+      "Jimmy Cliff"
+    ],
+    "correctAnswer": "Frederick Hibbert",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides and covers",
+      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25644",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who wrote Hey Little Rich Girl?",
+    "answers": [
+      "Terry Hall",
+      "Roddy Byers",
+      "Jerry Dammers",
+      "Neville Staple"
+    ],
+    "correctAnswer": "Roddy Byers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides and covers",
+      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25645",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who wrote To Know Him Is to Love Him, covered by Amy?",
+    "answers": [
+      "Carole King",
+      "Burt Bacharach",
+      "Phil Spector",
+      "Neil Sedaka"
+    ],
+    "correctAnswer": "Phil Spector",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides and covers",
+      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25646",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which live recording service hosted Amy's 2006 performance of To Know Him Is to Love Him on the deluxe edition?",
+    "answers": [
+      "MTV Unplugged",
+      "iTunes Festival",
+      "BBC Live Lounge",
+      "NapsterLive"
+    ],
+    "correctAnswer": "NapsterLive",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides and covers",
+      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25647",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who co-wrote Wake Up Alone with Amy Winehouse?",
+    "answers": [
+      "Paul O'Duffy",
+      "Jimmy Hogarth",
+      "Luke Smith",
+      "Matt Rowe"
+    ],
+    "correctAnswer": "Paul O'Duffy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25648",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who mixed Me & Mr Jones and Just Friends?",
+    "answers": [
+      "Tom Elmhirst",
+      "Gary Noble",
+      "Gabriel Roth",
+      "Dom Morley"
+    ],
+    "correctAnswer": "Gary Noble",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25649",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who was the musical director credited on the deluxe edition recordings of Cupid and Monkey Man?",
+    "answers": [
+      "Jim Hunt",
+      "Sam Beste",
+      "Dale Davis",
+      "Jon Moon"
+    ],
+    "correctAnswer": "Dale Davis",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060253756771"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25650",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which date in 2011 was Lioness: Hidden Treasures scheduled for UK release in the foundation's original announcement?",
+    "answers": [
+      "5 November",
+      "5 October",
+      "5 September",
+      "5 December"
+    ],
+    "correctAnswer": "5 December",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://amywinehousefoundation.org/2011/11/15/lioness-hidden-treasures/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25651",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song opens Lioness: Hidden Treasures?",
+    "answers": [
+      "Our Day Will Come",
+      "Between the Cheats",
+      "Half Time",
+      "Like Smoke"
+    ],
+    "correctAnswer": "Our Day Will Come",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25652",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Leon Russell composition closes Lioness: Hidden Treasures?",
+    "answers": [
+      "This Masquerade",
+      "A Song for You",
+      "Delta Lady",
+      "Hummingbird"
+    ],
+    "correctAnswer": "A Song for You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25653",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who produced the 2011 arrangement of Will You Still Love Me Tomorrow?",
+    "answers": [
+      "Paul O'Duffy",
+      "Jimmy Hogarth",
+      "Mark Ronson",
+      "Greg Kurstin"
+    ],
+    "correctAnswer": "Mark Ronson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25654",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which songwriting duo wrote Will You Still Love Me Tomorrow?",
+    "answers": [
+      "Barry Mann and Cynthia Weil",
+      "Burt Bacharach and Hal David",
+      "Jeff Barry and Ellie Greenwich",
+      "Gerry Goffin and Carole King"
+    ],
+    "correctAnswer": "Gerry Goffin and Carole King",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25655",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Brazilian composer shares a writing credit on The Girl from Ipanema?",
+    "answers": [
+      "Antônio Carlos Jobim",
+      "Sérgio Mendes",
+      "João Gilberto",
+      "Baden Powell"
+    ],
+    "correctAnswer": "Antônio Carlos Jobim",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25656",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who shares the songwriting credit on Half Time with Amy Winehouse?",
+    "answers": [
+      "Paul Simm",
+      "Fin Greenall",
+      "Luke Smith",
+      "Stefan Skarbek"
+    ],
+    "correctAnswer": "Fin Greenall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25657",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who produced the original recording of Wake Up Alone included on Lioness: Hidden Treasures?",
+    "answers": [
+      "Mark Ronson",
+      "Salaam Remi",
+      "Paul O'Duffy",
+      "Jimmy Hogarth"
+    ],
+    "correctAnswer": "Paul O'Duffy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25658",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which recording on Lioness: Hidden Treasures features a rap contribution by Nas?",
+    "answers": [
+      "Half Time",
+      "Between the Cheats",
+      "Best Friends, Right?",
+      "Like Smoke"
+    ],
+    "correctAnswer": "Like Smoke",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25659",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who mastered Lioness: Hidden Treasures?",
+    "answers": [
+      "Stuart Hawkes",
+      "Tom Coyne",
+      "Randy Merrill",
+      "Bob Ludwig"
+    ],
+    "correctAnswer": "Stuart Hawkes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Lioness",
+      "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25660",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song won Best Song Musically and Lyrically at the 2008 Ivor Novello Awards?",
+    "answers": [
+      "Rehab",
+      "Love Is a Losing Game",
+      "Back to Black",
+      "Stronger Than Me"
+    ],
+    "correctAnswer": "Love Is a Losing Game",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Ivor Novello Awards",
+      "Source: https://www.theguardian.com/music/2008/may/22/amywinehouse.awardsandprizes"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25661",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which other Amy Winehouse song was nominated in the same 2008 Ivor Novello category as Love Is a Losing Game?",
+    "answers": [
+      "Just Friends",
+      "Tears Dry on Their Own",
+      "You Know I'm No Good",
+      "Wake Up Alone"
+    ],
+    "correctAnswer": "You Know I'm No Good",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Ivor Novello Awards",
+      "Source: https://www.theguardian.com/music/2008/apr/21/news.amywinehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25662",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song won Amy the Best Contemporary Song Ivor Novello Award in 2007?",
+    "answers": [
+      "Back to Black",
+      "Valerie",
+      "Take the Box",
+      "Rehab"
+    ],
+    "correctAnswer": "Rehab",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Ivor Novello Awards",
+      "Source: https://www.theguardian.com/music/2008/apr/21/news.amywinehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25663",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "In which year did Amy Winehouse win British Female Solo Artist at the BRIT Awards?",
+    "answers": [
+      "2007",
+      "2004",
+      "2008",
+      "2016"
+    ],
+    "correctAnswer": "2007",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "BRIT Awards",
+      "Source: https://www.brits.co.uk/news/2016/british-female-solo-artist-nominations-announced/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
