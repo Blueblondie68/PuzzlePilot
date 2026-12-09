@@ -3587,6 +3587,52 @@ const questions = [
       "Source: https://liveherenow.co.uk/products/abc-the-lexicon-of-love-live-at-sheffield-city-hall-2cd-deluxe"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26050",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which group beat ABC to the Best British Group award at the 1983 BRIT Awards?",
+    "answers": [
+      "Yazoo",
+      "Dire Straits",
+      "Culture Club",
+      "Madness"
+    ],
+    "correctAnswer": "Dire Straits",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Awards",
+      "Source: https://web.archive.org/web/20121021165209/http://www.brits.co.uk/history/shows/1983"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26051",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which act won Best British Newcomer ahead of ABC at the 1983 BRIT Awards?",
+    "answers": [
+      "Musical Youth",
+      "Culture Club",
+      "Yazoo",
+      "Duran Duran"
+    ],
+    "correctAnswer": "Yazoo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Awards",
+      "Source: https://web.archive.org/web/20121021165209/http://www.brits.co.uk/history/shows/1983"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
