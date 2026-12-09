@@ -4259,7 +4259,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Collaborations",
-      "Source: https://www.wbur.org/onpoint/2010/11/10/quincy-jones-amy-winehouse"
+      "Source: https://www.huckmag.com/article/amy-winehouses-best-collaborations"
     ],
     "dailyEligible": true
   },
@@ -4305,7 +4305,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Collaborations",
-      "Source: https://www.udiscovermusic.com/news/amy-winehouse-and-nas-on-salaam-remi-song/"
+      "Source: https://pitchfork.com/news/amy-winehouse-and-nas-appear-on-salaam-remis-new-song-listen/"
     ],
     "dailyEligible": true
   },
@@ -4328,7 +4328,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.nme.com/news/music/the-specials-25-1317628"
+      "Source: https://www.officialcharts.com/chart-news/record-store-day-2019-the-full-list-of-545-exclusive-music-releases-revealed__25694/"
     ],
     "dailyEligible": true
   },
@@ -4351,7 +4351,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Release variants",
-      "Source: https://www.banquetrecords.com/the-specials/10-commandments-you%27re-wondering-now-%5Brsd19%5D/7730550"
+      "Source: https://www.officialcharts.com/chart-news/record-store-day-2019-the-full-list-of-545-exclusive-music-releases-revealed__25694/"
     ],
     "dailyEligible": true
   },
@@ -4374,7 +4374,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
-      "Source: https://www.independent.co.uk/arts-entertainment/music/news/shortlist-of-eccentrics-for-mercury-music-prize-553897.html"
+      "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
     ],
     "dailyEligible": true
   },
@@ -4397,7 +4397,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
-      "Source: https://www.theguardian.com/music/2007/jul/17/amywinehouse"
+      "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
     ],
     "dailyEligible": true
   },
@@ -4558,7 +4558,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
     ],
     "dailyEligible": true
   },
@@ -4581,7 +4581,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
     ],
     "dailyEligible": true
   },
@@ -4604,7 +4604,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
-      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
     ],
     "dailyEligible": true
   },
@@ -4627,7 +4627,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Missing title words",
-      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
     ],
     "dailyEligible": true
   },
@@ -4650,7 +4650,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Missing title words",
-      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
     ],
     "dailyEligible": true
   },
@@ -4673,7 +4673,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Missing title words",
-      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
     ],
     "dailyEligible": true
   },
@@ -4719,7 +4719,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Legacy",
-      "Source: https://amywinehousefoundation.org/2014/08/22/statue/"
+      "Source: https://www.scott-eaton.com/2014/amy-winehouse-memorial-statue"
     ],
     "dailyEligible": true
   },
@@ -4742,7 +4742,329 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Legacy",
-      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
+      "Source: https://amywinehousefoundation.org/2016/08/01/amys-place-new-recovery-house-women/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25765",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "In which year did the RIAA certify Amy Winehouse's single Back to Black gold in the United States?",
+    "answers": [
+      "2015",
+      "2007",
+      "2011",
+      "2020"
+    ],
+    "correctAnswer": "2015",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Certifications",
+      "Source: https://www.riaa.com/wp-content/uploads/2016/01/RIAAS-2015-GOLD-PLATINUM-AWARDS.pdf#page=25"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25766",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which category did Amy Winehouse win at the 2007 MOBO Awards?",
+    "answers": [
+      "Best Video",
+      "Best UK Female",
+      "Best Song",
+      "Best Album"
+    ],
+    "correctAnswer": "Best UK Female",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.mobo.com/history/2007"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25767",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Amy Winehouse recording won Best Female Pop Vocal Performance at the 2008 Grammys?",
+    "answers": [
+      "Back to Black",
+      "Love Is a Losing Game",
+      "Rehab",
+      "Tears Dry on Their Own"
+    ],
+    "correctAnswer": "Rehab",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/awards/categories/best-female-pop-vocal-performance/2008/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25768",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which band's self-titled debut album beat Frank to the 2004 Mercury Prize?",
+    "answers": [
+      "Keane",
+      "Snow Patrol",
+      "The Zutons",
+      "Franz Ferdinand"
+    ],
+    "correctAnswer": "Franz Ferdinand",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25769",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which band won the 2007 Mercury Prize with Myths of the Near Future, beating Back to Black?",
+    "answers": [
+      "Klaxons",
+      "Arctic Monkeys",
+      "The View",
+      "Maxïmo Park"
+    ],
+    "correctAnswer": "Klaxons",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25770",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which 1984 protest song did Amy Winehouse lead at the finale of the 2008 Hyde Park birthday tribute to Nelson Mandela?",
+    "answers": [
+      "Gimme Hope Jo'anna",
+      "Free Nelson Mandela",
+      "Biko",
+      "Sun City"
+    ],
+    "correctAnswer": "Free Nelson Mandela",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://www.theguardian.com/world/2008/jun/28/nelsonmandela.southafrica"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25771",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "In which year was At the BBC expanded into an audio-only three-CD and three-LP collection?",
+    "answers": [
+      "2017",
+      "2024",
+      "2021",
+      "2014"
+    ],
+    "correctAnswer": "2021",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live releases",
+      "Source: https://www.universalmusic.ca/2021/03/24/amy-winehouse-at-the-bbc-3lp-and-3cd-collections-announced-for-release-on-may-7/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25772",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Scottish music festival supplied the 2004 recordings of In My Bed and October Song on At the BBC?",
+    "answers": [
+      "Belladrum",
+      "Connect",
+      "TRNSMT",
+      "T in the Park"
+    ],
+    "correctAnswer": "T in the Park",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://www.universalmusic.ca/2021/03/24/amy-winehouse-at-the-bbc-3lp-and-3cd-collections-announced-for-release-on-may-7/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25773",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Leicester festival supplied the 2004 recordings of Know You Now and Best Friends, Right? on At the BBC?",
+    "answers": [
+      "Summer Sundae",
+      "Download",
+      "V Festival",
+      "Reading Festival"
+    ],
+    "correctAnswer": "Summer Sundae",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://www.universalmusic.ca/2021/03/24/amy-winehouse-at-the-bbc-3lp-and-3cd-collections-announced-for-release-on-may-7/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25774",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which radio presenter hosted the 2006 recordings of Rehab and To Know Him Is to Love Him on At the BBC?",
+    "answers": [
+      "Dermot O'Leary",
+      "Pete Mitchell",
+      "Steve Lamacq",
+      "Mark Radcliffe"
+    ],
+    "correctAnswer": "Pete Mitchell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://www.universalmusic.ca/2021/03/24/amy-winehouse-at-the-bbc-3lp-and-3cd-collections-announced-for-release-on-may-7/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25775",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which producer's Buggin' Mix of Take the Box appears on the 2020 The Collection box set?",
+    "answers": [
+      "Mylo",
+      "Mushtaq",
+      "Seiji",
+      "MJ Cole"
+    ],
+    "correctAnswer": "Seiji",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Remixes",
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25776",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song received an Alix Alvarez Sole Channel Mix included on the 2020 The Collection box set?",
+    "answers": [
+      "Rehab",
+      "In My Bed",
+      "Take the Box",
+      "Tears Dry on Their Own"
+    ],
+    "correctAnswer": "Tears Dry on Their Own",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Remixes",
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25777",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Amy Winehouse song was remixed by Harmonic 33 for the Remixes disc of The Collection?",
+    "answers": [
+      "Stronger Than Me",
+      "Back to Black",
+      "October Song",
+      "Wake Up Alone"
+    ],
+    "correctAnswer": "Stronger Than Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Remixes",
+      "Source: https://news.umgcatalog.com/amy-winehouse-2-new-boxsets-12x7-singles-collection-and-collection/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25778",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On what would have been which birthday of Amy Winehouse was her bronze Camden statue unveiled?",
+    "answers": [
+      "40th",
+      "31st",
+      "30th",
+      "35th"
+    ],
+    "correctAnswer": "31st",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Legacy",
+      "Source: https://www.scott-eaton.com/2014/amy-winehouse-memorial-statue"
     ],
     "dailyEligible": true
   }
