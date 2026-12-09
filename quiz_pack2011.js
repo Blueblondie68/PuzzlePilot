@@ -2580,7 +2580,7 @@ const questions = [
     "id": "music_25348",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which track on the Japanese edition of 21 is included as a live acoustic bonus recording alongside Don't You Remember?",
+    "question": "Which song is track 13 on the Japanese edition of 21, in a live acoustic version?",
     "answers": [
       "He Won't Go",
       "Turning Tables",
@@ -2595,7 +2595,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://musicbrainz.org/release/768bc7f7-6b91-4b57-8a7b-1508636719e6"
     ],
     "dailyEligible": true
   },
@@ -3171,6 +3172,627 @@ const questions = [
       "UK music",
       "Live recordings",
       "Source: https://www.banquetrecords.com/adele/live-at-the-royal-albert-hall/XLDVD559"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25374",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Adele's debut album 19 spend at number one on the Official Albums Chart?",
+    "answers": [
+      "3",
+      "5",
+      "1",
+      "7"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25375",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Adele's Turning Tables?",
+    "answers": [
+      "12",
+      "22",
+      "42",
+      "62"
+    ],
+    "correctAnswer": "62",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25376",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Adele's Rumour Has It?",
+    "answers": [
+      "85",
+      "5",
+      "25",
+      "45"
+    ],
+    "correctAnswer": "85",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25377",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the UK Singles Chart peak of Adele's One and Only?",
+    "answers": [
+      "19",
+      "99",
+      "39",
+      "59"
+    ],
+    "correctAnswer": "99",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25378",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many consecutive weeks did 21 spend at number one at the start of its UK chart run?",
+    "answers": [
+      "5",
+      "8",
+      "11",
+      "15"
+    ],
+    "correctAnswer": "11",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25379",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks after its release did 21 reach one million UK sales?",
+    "answers": [
+      "2",
+      "10",
+      "16",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25380",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks after its release did 21 reach two million UK sales?",
+    "answers": [
+      "13",
+      "7",
+      "20",
+      "30"
+    ],
+    "correctAnswer": "13",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25381",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many Grammy Awards had Adele won by the end of the 2023 ceremony?",
+    "answers": [
+      "12",
+      "16",
+      "20",
+      "25"
+    ],
+    "correctAnswer": "16",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25382",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many Grammy nominations had Adele received by the end of the 2023 ceremony?",
+    "answers": [
+      "16",
+      "20",
+      "25",
+      "30"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25383",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which video by Adele was nominated for Best Music Video at the 2023 Grammys?",
+    "answers": [
+      "Oh My God",
+      "I Drink Wine",
+      "Hello",
+      "Easy on Me"
+    ],
+    "correctAnswer": "Easy on Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25384",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele studio album was her first to reach number one in the United States?",
+    "answers": [
+      "21",
+      "19",
+      "25",
+      "30"
+    ],
+    "correctAnswer": "21",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "International charts",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25385",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele song was nominated for Song of the Year at the 2009 Grammy Awards?",
+    "answers": [
+      "Cold Shoulder",
+      "Chasing Pavements",
+      "Hometown Glory",
+      "First Love"
+    ],
+    "correctAnswer": "Chasing Pavements",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25386",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many concerts did Adele perform in Munich during August 2024?",
+    "answers": [
+      "4",
+      "8",
+      "10",
+      "15"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.muenchen.de/en/events/adele-munich-ten-concerts"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25387",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What type of stage technology earned a Guinness World Records title during Adele's Munich residency in 2024?",
+    "answers": [
+      "Rotating stage platform",
+      "Moving lighting rig",
+      "Suspended speaker system",
+      "Temporary continuous outdoor LED screen"
+    ],
+    "correctAnswer": "Temporary continuous outdoor LED screen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://solotech.com/en-uk/adeles-record-breaking-led-screen/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25388",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which Las Vegas venue did Adele perform her Weekends with Adele residency?",
+    "answers": [
+      "The Colosseum at Caesars Palace",
+      "Sphere",
+      "MGM Grand Garden Arena",
+      "T-Mobile Arena"
+    ],
+    "correctAnswer": "The Colosseum at Caesars Palace",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.stage-community.com/famous-stages-2/adele/2024"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25389",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many performances made up the completed Weekends with Adele residency?",
+    "answers": [
+      "50",
+      "100",
+      "75",
+      "125"
+    ],
+    "correctAnswer": "100",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.stage-community.com/famous-stages-2/adele/2024"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25390",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which London stadium were Adele's final concerts of her 2016–2017 tour scheduled?",
+    "answers": [
+      "London Stadium",
+      "Twickenham Stadium",
+      "Wembley Stadium",
+      "Emirates Stadium"
+    ],
+    "correctAnswer": "Wembley Stadium",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://en.wikipedia.org/wiki/Adele_Live_2016%E2%80%932017"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25391",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which two songs did Adele perform as musical guest on Saturday Night Live on 18 October 2008?",
+    "answers": [
+      "Daydreamer and My Same",
+      "Tired and First Love",
+      "Hometown Glory and Right as Rain",
+      "Chasing Pavements and Cold Shoulder"
+    ],
+    "correctAnswer": "Chasing Pavements and Cold Shoulder",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early career",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25392",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which band collaborated with Adele on Many Shades of Black?",
+    "answers": [
+      "The Raconteurs",
+      "The White Stripes",
+      "The Black Keys",
+      "The Dead Weather"
+    ],
+    "correctAnswer": "The Raconteurs",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25393",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which keyboard instrument is Adele credited with playing on First Love?",
+    "answers": [
+      "Harpsichord",
+      "Celesta",
+      "Accordion",
+      "Hammond organ"
+    ],
+    "correctAnswer": "Celesta",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25394",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which percussion instrument is Adele credited with playing on Right as Rain?",
+    "answers": [
+      "Triangle",
+      "Castanets",
+      "Cowbell",
+      "Maracas"
+    ],
+    "correctAnswer": "Cowbell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25395",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which country singer performed Need You Now with Adele at the CMT Artists of the Year Awards?",
+    "answers": [
+      "Keith Urban",
+      "Blake Shelton",
+      "Tim McGraw",
+      "Darius Rucker"
+    ],
+    "correctAnswer": "Darius Rucker",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25396",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who mastered the original album 21?",
+    "answers": [
+      "Tom Coyne",
+      "Randy Merrill",
+      "Bob Ludwig",
+      "Bernie Grundman"
+    ],
+    "correctAnswer": "Tom Coyne",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25397",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who took the photographs credited on Adele's album 21?",
+    "answers": [
+      "Annie Leibovitz",
+      "Lauren Dukoff",
+      "Anton Corbijn",
+      "Rankin"
+    ],
+    "correctAnswer": "Lauren Dukoff",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25398",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who photographed the cover of Adele's album 25?",
+    "answers": [
+      "Lauren Dukoff",
+      "David LaChapelle",
+      "Alasdair McLellan",
+      "Mario Testino"
+    ],
+    "correctAnswer": "Alasdair McLellan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://www.grammy.com/news/adele-oral-history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25399",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which European city were the orchestral strings for Love in the Dark recorded?",
+    "answers": [
+      "Vienna",
+      "Berlin",
+      "Paris",
+      "Prague"
+    ],
+    "correctAnswer": "Prague",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://www.grammy.com/news/adele-oral-history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25400",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who conducted the string orchestra for Love in the Dark?",
+    "answers": [
+      "Adam Klemens",
+      "Anne Dudley",
+      "David Campbell",
+      "Hans Zimmer"
+    ],
+    "correctAnswer": "Adam Klemens",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "25",
+      "Source: https://www.grammy.com/news/adele-oral-history/"
     ],
     "dailyEligible": true
   }
