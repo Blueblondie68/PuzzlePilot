@@ -123,14 +123,14 @@ const questions = [
     "id": "music_25241",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which boss of XL Recordings contacted Adele after her early songs appeared on MySpace, according to Music Business Worldwide?",
+    "question": "Which XL Recordings A&R scout contacted Adele after hearing her demos on MySpace?",
     "answers": [
       "Alan McGee",
-      "Richard Russell",
+      "Nick Huggett",
       "Geoff Travis",
       "Daniel Miller"
     ],
-    "correctAnswer": "Richard Russell",
+    "correctAnswer": "Nick Huggett",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -138,7 +138,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
-      "Source: https://www.musicbusinessworldwide.com/artists/adele/"
+      "Source: https://www.nme.com/features/adele-21-anniversary-10-years-tom-grennan-paul-epworth-2862957",
+      "Source: https://www.vogue.com/article/adele-feeling-groovy"
     ],
     "dailyEligible": true
   },
@@ -208,7 +209,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -303,7 +305,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -397,7 +400,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -420,7 +424,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -443,7 +448,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -466,7 +472,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -489,7 +496,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -512,7 +520,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -535,7 +544,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -3251,7 +3261,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -3274,7 +3285,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -3297,7 +3309,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -3320,7 +3333,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/artist/3710/Adele/"
     ],
     "dailyEligible": true
   },
@@ -5777,7 +5791,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://shop.xlrecordings.com/release/347006-adele-19?lang=en_US"
+      "Source: https://shop.xlrecordings.com/release/347006-adele-19?lang=en_US",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -7163,6 +7178,144 @@ const questions = [
       "UK music",
       "Grammy Awards",
       "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25544",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who became Adele's manager after XL Recordings A&R scout Nick Huggett recommended her?",
+    "answers": [
+      "Jonathan Dickins",
+      "Simon Fuller",
+      "Louis Walsh",
+      "Peter Mensch"
+    ],
+    "correctAnswer": "Jonathan Dickins",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early career",
+      "Source: https://www.musicbusinessworldwide.com/jonathan-dickins-on-adele-working-with-labels-and-what-makes-a-great-manager/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25545",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "According to her manager Jonathan Dickins, which three songs were on Adele's early MySpace player?",
+    "answers": [
+      "Cold Shoulder, First Love and Tired",
+      "Hometown Glory, Daydreamer and My Same",
+      "Chasing Pavements, Right as Rain and Best for Last",
+      "Crazy for You, First Love and Melt My Heart to Stone"
+    ],
+    "correctAnswer": "Hometown Glory, Daydreamer and My Same",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early career",
+      "Source: https://www.musicbusinessworldwide.com/jonathan-dickins-on-adele-working-with-labels-and-what-makes-a-great-manager/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25546",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which studio in West Hollywood was used to record Someone Like You?",
+    "answers": [
+      "Shangri-La Studios",
+      "Sunset Sound",
+      "Harmony Studios",
+      "Capitol Studios"
+    ],
+    "correctAnswer": "Harmony Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25547",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who played banjo and accordion on several Rick Rubin-produced tracks on 21?",
+    "answers": [
+      "Ry Cooder",
+      "Ben Thomas",
+      "Nils Lofgren",
+      "David Hidalgo"
+    ],
+    "correctAnswer": "David Hidalgo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25548",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete the title of a track on 21: Turning ___.",
+    "answers": [
+      "Tables",
+      "Pages",
+      "Corners",
+      "Tides"
+    ],
+    "correctAnswer": "Tables",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Missing title words",
+      "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25549",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete the title of a track on 21: Take It ___.",
+    "answers": [
+      "Back",
+      "All",
+      "Away",
+      "Slow"
+    ],
+    "correctAnswer": "All",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Missing title words",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   }
