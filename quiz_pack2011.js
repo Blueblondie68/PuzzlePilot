@@ -7533,6 +7533,75 @@ const questions = [
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25556",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "On which date was Adele's second studio album 21 released in the UK?",
+    "answers": [
+      "24 January 2011",
+      "24 February 2011",
+      "24 March 2011",
+      "24 April 2011"
+    ],
+    "correctAnswer": "24 January 2011",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Albums",
+      "Source: https://www.officialcharts.com/albums/adele-21/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25557",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In February 2011, Adele became the first living act since which band to have two UK top-five singles and two UK top-five albums simultaneously?",
+    "answers": [
+      "Queen",
+      "The Beatles",
+      "The Rolling Stones",
+      "ABBA"
+    ],
+    "correctAnswer": "The Beatles",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.theguardian.com/music/2011/feb/22/adele-matches-beatles-chart-success"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25558",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele album was the UK's biggest-selling album of the 2010s, according to Official Charts' decade-end ranking?",
+    "answers": [
+      "19",
+      "25",
+      "21",
+      "30"
+    ],
+    "correctAnswer": "21",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Chart records",
+      "Source: https://www.officialcharts.com/chart-news/the-uks-official-top-100-biggest-albums-of-the-decade-2010-2019__27937/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
