@@ -3633,6 +3633,144 @@ const questions = [
       "Source: https://web.archive.org/web/20121021165209/http://www.brits.co.uk/history/shows/1983"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26052",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "In which year did Vice Versa evolve into ABC?",
+    "answers": [
+      "1978",
+      "1980",
+      "1982",
+      "1984"
+    ],
+    "correctAnswer": "1980",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Origins",
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26053",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "How many UK number-one singles had ABC achieved by December 2026?",
+    "answers": [
+      "One",
+      "Two",
+      "None",
+      "Three"
+    ],
+    "correctAnswer": "None",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "UK singles chart",
+      "Source: https://www.officialcharts.com/artist/19344/abc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26054",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "What was the US Billboard 200 peak of The Lexicon of Love?",
+    "answers": [
+      "24",
+      "12",
+      "48",
+      "7"
+    ],
+    "correctAnswer": "24",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "US charts",
+      "Source: https://www.chartvault.fm/album/10646/the-lexicon-of-love-abc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26055",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "In which month of 1982 was The Lexicon of Love originally released in the UK?",
+    "answers": [
+      "April",
+      "June",
+      "September",
+      "November"
+    ],
+    "correctAnswer": "June",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Release dates",
+      "Source: https://www.qobuz.com/gb-en/interpreter/abc/62454"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26056",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Which theatre was used as a filming location for both the Poison Arrow and Viva Love music videos?",
+    "answers": [
+      "Theatre Royal Stratford East",
+      "London Palladium",
+      "Theatre Royal Drury Lane",
+      "Royal Court Theatre"
+    ],
+    "correctAnswer": "Theatre Royal Stratford East",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Music videos",
+      "Source: https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/review-audio-chat-abcs-martin-fry-back-to-gold-lamac-best-with-lexicon-of-love-ii-and-uk-tour-62193"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26057",
+    "category": "Music",
+    "topic": "ABC",
+    "question": "Who directed ABC's 2016 Viva Love music video?",
+    "answers": [
+      "David Mallet",
+      "Russell Mulcahy",
+      "Julien Temple",
+      "Kevin Godley"
+    ],
+    "correctAnswer": "Julien Temple",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "ABC",
+      "Artist: ABC",
+      "UK music",
+      "Music videos",
+      "Source: https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/review-audio-chat-abcs-martin-fry-back-to-gold-lamac-best-with-lexicon-of-love-ii-and-uk-tour-62193"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
