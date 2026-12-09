@@ -5170,6 +5170,650 @@ const questions = [
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25458",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many MTV Video Music Awards did Rolling in the Deep win at the 2011 ceremony?",
+    "answers": [
+      "1",
+      "5",
+      "3",
+      "7"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "MTV awards",
+      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25459",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which three categories did Adele's Rolling in the Deep win at the 2011 MTV Video Music Awards?",
+    "answers": [
+      "Direction, Choreography and Editing",
+      "Video of the Year, Direction and Visual Effects",
+      "Pop Video, Choreography and Visual Effects",
+      "Art Direction, Cinematography and Editing"
+    ],
+    "correctAnswer": "Art Direction, Cinematography and Editing",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "MTV awards",
+      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25460",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which year did Adele first win Songwriter of the Year at the Ivor Novello Awards?",
+    "answers": [
+      "2012",
+      "2008",
+      "2010",
+      "2014"
+    ],
+    "correctAnswer": "2012",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Ivor Novello Awards",
+      "Source: https://www.rte.ie/entertainment/2012/0517/437462-novelloi/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25461",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele television programme won Live Performance of the Year at the 2015 BBC Music Awards?",
+    "answers": [
+      "Adele One Night Only",
+      "Adele at the BBC",
+      "An Audience with Adele",
+      "Adele Live in New York City"
+    ],
+    "correctAnswer": "Adele at the BBC",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BBC Music Awards",
+      "Source: https://www.rte.ie/entertainment/2016/1212/838420-bbc-music-awards-adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25462",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele album won the BBC Radio 2 Album of the Year award in 2016?",
+    "answers": [
+      "19",
+      "21",
+      "25",
+      "30"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BBC Music Awards",
+      "Source: https://www.rte.ie/entertainment/2016/1212/838420-bbc-music-awards-adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25463",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele single won Song of the Year at the BBC Music Awards in December 2016?",
+    "answers": [
+      "When We Were Young",
+      "Send My Love (To Your New Lover)",
+      "Water Under the Bridge",
+      "Hello"
+    ],
+    "correctAnswer": "Hello",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BBC Music Awards",
+      "Source: https://www.rte.ie/entertainment/2016/1212/838420-bbc-music-awards-adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25464",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the title of Adele's debut concert tour in 2008–2009?",
+    "answers": [
+      "An Evening with Adele",
+      "Adele Live",
+      "Weekends with Adele",
+      "Adele in Munich"
+    ],
+    "correctAnswer": "An Evening with Adele",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25465",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Irish band supported Adele on selected North American dates in early 2009?",
+    "answers": [
+      "Snow Patrol",
+      "The Script",
+      "The Corrs",
+      "The Cranberries"
+    ],
+    "correctAnswer": "The Script",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25466",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Australian singer supported Adele on UK dates in mid-2008?",
+    "answers": [
+      "Guy Sebastian",
+      "Darren Hayes",
+      "Sam Sparro",
+      "Daniel Merriweather"
+    ],
+    "correctAnswer": "Sam Sparro",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25467",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which singer replaced Etta James at Adele's Hollywood Bowl concert in 2009?",
+    "answers": [
+      "Diana Ross",
+      "Patti LaBelle",
+      "Gladys Knight",
+      "Chaka Khan"
+    ],
+    "correctAnswer": "Chaka Khan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25468",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which festival in Rotterdam did Adele's debut tour conclude in July 2009?",
+    "answers": [
+      "North Sea Jazz Festival",
+      "Lowlands",
+      "Pinkpop",
+      "Down the Rabbit Hole"
+    ],
+    "correctAnswer": "North Sea Jazz Festival",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25469",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which American duo supported Adele on selected dates of her 2011 tour?",
+    "answers": [
+      "The Black Keys",
+      "The Civil Wars",
+      "The White Stripes",
+      "The Carpenters"
+    ],
+    "correctAnswer": "The Civil Wars",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://en.wikipedia.org/wiki/Adele_Live"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25470",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which British soul singer supported Adele during the second UK leg of her 2011 tour?",
+    "answers": [
+      "Lemar",
+      "Sam Smith",
+      "Michael Kiwanuka",
+      "John Newman"
+    ],
+    "correctAnswer": "Michael Kiwanuka",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://en.wikipedia.org/wiki/Adele_Live"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25471",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which rockabilly singer supported Adele on selected North American dates in 2011?",
+    "answers": [
+      "Brenda Lee",
+      "Connie Francis",
+      "Peggy Lee",
+      "Wanda Jackson"
+    ],
+    "correctAnswer": "Wanda Jackson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://en.wikipedia.org/wiki/Adele_Live"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25472",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which city did Adele begin her 2016 world tour on 29 February?",
+    "answers": [
+      "Belfast",
+      "Dublin",
+      "Cardiff",
+      "Glasgow"
+    ],
+    "correctAnswer": "Belfast",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.nme.com/news/music/adele-65-1193069"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25473",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song opened the first show of Adele's 2016 world tour?",
+    "answers": [
+      "Skyfall",
+      "Hello",
+      "Hometown Glory",
+      "Rolling in the Deep"
+    ],
+    "correctAnswer": "Hello",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.nme.com/news/music/adele-65-1193069"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25474",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song closed Adele's opening concert of her 2016 world tour in Belfast?",
+    "answers": [
+      "Hello",
+      "Hometown Glory",
+      "Rolling in the Deep",
+      "Skyfall"
+    ],
+    "correctAnswer": "Rolling in the Deep",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Touring",
+      "Source: https://www.nme.com/news/music/adele-65-1193069"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25475",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "On which day of the 2016 Glastonbury Festival did Adele headline the Pyramid Stage?",
+    "answers": [
+      "Friday",
+      "Sunday",
+      "Thursday",
+      "Saturday"
+    ],
+    "correctAnswer": "Saturday",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Festivals",
+      "Source: https://www.glastonburyfestivals.co.uk/news/adele-to-headline-saturday-night-at-glastonbury-2016/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25476",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song closed Adele's headline set at Glastonbury on 25 June 2016?",
+    "answers": [
+      "Someone Like You",
+      "Hello",
+      "Skyfall",
+      "Chasing Pavements"
+    ],
+    "correctAnswer": "Someone Like You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Festivals",
+      "Source: https://www.nme.com/news/music/adele-13-1195998"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25477",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which London park did Adele headline two British Summer Time concerts in July 2022?",
+    "answers": [
+      "Finsbury Park",
+      "Hyde Park",
+      "Victoria Park",
+      "Regent's Park"
+    ],
+    "correctAnswer": "Hyde Park",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Festivals",
+      "Source: https://www.officialcharts.com/chart-news/adeles-bst-at-hyde-park-setlist-in-full-what-songs-did-the-superstar-perform-live-in-london__36736/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25478",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which two singers were the main support acts at Adele's 2022 British Summer Time concerts?",
+    "answers": [
+      "Duffy and Dolly Parton",
+      "Jessie Ware and Shania Twain",
+      "Gabrielle and Kacey Musgraves",
+      "Paloma Faith and Carrie Underwood"
+    ],
+    "correctAnswer": "Gabrielle and Kacey Musgraves",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Festivals",
+      "Source: https://www.officialcharts.com/chart-news/adeles-bst-at-hyde-park-setlist-in-full-what-songs-did-the-superstar-perform-live-in-london__36736/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25479",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who directed the NBC concert special Adele Live in New York City in 2015?",
+    "answers": [
+      "Paul Dugdale",
+      "Sam Wrench",
+      "Hamish Hamilton",
+      "Beth McCarthy-Miller"
+    ],
+    "correctAnswer": "Beth McCarthy-Miller",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25480",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Saturday Night Live creator was an executive producer of Adele Live in New York City?",
+    "answers": [
+      "Lorne Michaels",
+      "Dick Ebersol",
+      "Conan O'Brien",
+      "Tina Fey"
+    ],
+    "correctAnswer": "Lorne Michaels",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25481",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who presented Adele at the BBC in November 2015?",
+    "answers": [
+      "Jonathan Ross",
+      "Graham Norton",
+      "Alan Carr",
+      "Claudia Winkleman"
+    ],
+    "correctAnswer": "Graham Norton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://en.wikipedia.org/wiki/Adele_at_the_BBC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25482",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What name did Adele use when she disguised herself as an impersonator of herself in Adele at the BBC?",
+    "answers": [
+      "Penny",
+      "Julie",
+      "Jenny",
+      "Lucy"
+    ],
+    "correctAnswer": "Jenny",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://en.wikipedia.org/wiki/Adele_at_the_BBC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25483",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which song is track two on the standard edition of Adele's album 19?",
+    "answers": [
+      "Cold Shoulder",
+      "First Love",
+      "Tired",
+      "Best for Last"
+    ],
+    "correctAnswer": "Best for Last",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://shop.xlrecordings.com/release/347006-adele-19?lang=en_US"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25484",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele song won Best Track at the 2011 Q Awards?",
+    "answers": [
+      "Rolling in the Deep",
+      "Someone Like You",
+      "Set Fire to the Rain",
+      "Turning Tables"
+    ],
+    "correctAnswer": "Rolling in the Deep",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Q Awards",
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Adele"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25485",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which category was Adele nominated at the 2016 BET Awards?",
+    "answers": [
+      "Best New Artist",
+      "Best Female R&B/Pop Artist",
+      "Best International Act: UK",
+      "Video Director of the Year"
+    ],
+    "correctAnswer": "Best Female R&B/Pop Artist",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BET Awards",
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Adele"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
