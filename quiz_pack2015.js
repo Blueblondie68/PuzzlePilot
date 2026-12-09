@@ -1862,6 +1862,489 @@ const questions = [
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26139",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the New Zealand singles chart peak of I Ran in 1982?",
+    "answers": [
+      "7",
+      "9",
+      "1",
+      "43"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "New Zealand charts",
+      "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26140",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the New Zealand singles chart peak of Space Age Love Song?",
+    "answers": [
+      "34",
+      "30",
+      "43",
+      "31"
+    ],
+    "correctAnswer": "31",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "New Zealand charts",
+      "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26141",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which single reached number 33 in New Zealand in 1983?",
+    "answers": [
+      "Transfer Affection",
+      "Telecommunication",
+      "Wishing (If I Had a Photograph of You)",
+      "Nightmares"
+    ],
+    "correctAnswer": "Wishing (If I Had a Photograph of You)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "New Zealand charts",
+      "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26142",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which 1984 single reached number 32 in New Zealand in 1985?",
+    "answers": [
+      "Heartbeat Like a Drum",
+      "The More You Live, the More You Love",
+      "Never Again (The Dancer)",
+      "Who's That Girl (She's Got It)"
+    ],
+    "correctAnswer": "The More You Live, the More You Love",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "New Zealand charts",
+      "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26143",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which studio album reached number five in New Zealand in 1983?",
+    "answers": [
+      "Listen",
+      "The Story of a Young Heart",
+      "Dream Come True",
+      "Some Dreams"
+    ],
+    "correctAnswer": "Listen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "New Zealand charts",
+      "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26144",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the New Zealand albums chart peak of the band's debut album?",
+    "answers": [
+      "10",
+      "16",
+      "32",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "New Zealand charts",
+      "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26145",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which Canadian album certification did the band's self-titled debut receive on 1 September 1982?",
+    "answers": [
+      "Diamond",
+      "Double platinum",
+      "Gold",
+      "Platinum"
+    ],
+    "correctAnswer": "Gold",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=flock+of+seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26146",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What Canadian certification did the debut album achieve on 1 February 1984?",
+    "answers": [
+      "Triple platinum",
+      "Platinum",
+      "Silver",
+      "Diamond"
+    ],
+    "correctAnswer": "Platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=flock+of+seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26147",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which second studio album was certified gold in Canada in February 1984?",
+    "answers": [
+      "Listen",
+      "Dream Come True",
+      "Some Dreams",
+      "The Story of a Young Heart"
+    ],
+    "correctAnswer": "Listen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=flock+of+seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26148",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which track opens the standard digital edition of Ascension?",
+    "answers": [
+      "Nightmares (Orchestral Version)",
+      "Electrics (Orchestral Version)",
+      "Man Made (Orchestral Version)",
+      "I Ran (Orchestral Version)"
+    ],
+    "correctAnswer": "I Ran (Orchestral Version)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Orchestral recordings",
+      "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26149",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Who supervised the Prague Philharmonic Orchestra for the recording of Ascension?",
+    "answers": [
+      "John Barry",
+      "Simon Rattle",
+      "James Fitzpatrick",
+      "John Williams"
+    ],
+    "correctAnswer": "James Fitzpatrick",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26150",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Who is credited with the artwork for the 2018 album Ascension?",
+    "answers": [
+      "Storm Thorgerson",
+      "Peter Reynolds",
+      "Roger Dean",
+      "Peter Saville"
+    ],
+    "correctAnswer": "Peter Reynolds",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Artwork",
+      "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26151",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "In which month of 2018 was Ascension released?",
+    "answers": [
+      "July",
+      "May",
+      "September",
+      "November"
+    ],
+    "correctAnswer": "July",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Release dates",
+      "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26152",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which orchestra is credited with performing the orchestral parts on String Theory?",
+    "answers": [
+      "BBC Concert Orchestra",
+      "London Symphony Orchestra",
+      "Royal Philharmonic Orchestra",
+      "Slovenian Symphonic Film Orchestra"
+    ],
+    "correctAnswer": "Slovenian Symphonic Film Orchestra",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Orchestral recordings",
+      "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26153",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which two producers are credited on both Ascension and String Theory?",
+    "answers": [
+      "Trevor Horn and Gary Langan",
+      "Martin Rushent and Stephen Hague",
+      "John Bryan and Sare Havlicek",
+      "Mike Howlett and Bill Nelson"
+    ],
+    "correctAnswer": "John Bryan and Sare Havlicek",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26154",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which song closes the standard digital edition of String Theory?",
+    "answers": [
+      "Messages",
+      "Rainfall",
+      "Hearts on Fire",
+      "Living in Heaven"
+    ],
+    "correctAnswer": "Rainfall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Orchestral recordings",
+      "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26155",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which short instrumental opens String Theory?",
+    "answers": [
+      "Loves Overture",
+      "Ascension",
+      "Intro",
+      "Factory Music"
+    ],
+    "correctAnswer": "Loves Overture",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Orchestral recordings",
+      "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26156",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which label is credited with the 2021 release of String Theory?",
+    "answers": [
+      "Cocteau Records",
+      "Factory Records",
+      "Stiff Records",
+      "August Day Recordings"
+    ],
+    "correctAnswer": "August Day Recordings",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Record labels",
+      "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26157",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "How many CDs were advertised in the String Theory limited-edition album box set on Bandcamp?",
+    "answers": [
+      "Six",
+      "Eight",
+      "Four",
+      "Two"
+    ],
+    "correctAnswer": "Four",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Special editions",
+      "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26158",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which band won the Best Video, Short Form Grammy in 1984, ahead of A Flock of Seagulls?",
+    "answers": [
+      "Eurythmics",
+      "Duran Duran",
+      "The Police",
+      "Culture Club"
+    ],
+    "correctAnswer": "Duran Duran",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Awards",
+      "Source: https://www.grammy.com/awards/categories/best-video-short-form/1984/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26159",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "In which month of 2004 did the classic line-up reunite for a brief US tour?",
+    "answers": [
+      "September",
+      "February",
+      "April",
+      "December"
+    ],
+    "correctAnswer": "September",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Reunions",
+      "Source: https://www.aflockofseagulls.org/ADAY035.html"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
