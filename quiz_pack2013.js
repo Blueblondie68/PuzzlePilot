@@ -19,7 +19,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Early career",
-      "Source: https://www.theguardian.com/media/2008/dec/14/x-factor-alexandra-burke"
+      "Source: https://www.itv.com/news/anglia/2016-05-26/10-facts-you-didnt-know-about-x-factor-sensation-alexandra-burke"
     ],
     "dailyEligible": true
   },
@@ -42,7 +42,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "The X Factor",
-      "Source: https://alexandraburkeofficial.com/about-alex/"
+      "Source: https://www.allmusic.com/artist/alexandra-burke-mn0002113491/biography"
     ],
     "dailyEligible": true
   },
@@ -88,7 +88,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "The X Factor",
-      "Source: https://www.theguardian.com/media/2008/dec/14/x-factor-alexandra-burke"
+      "Source: https://www.allmusic.com/artist/alexandra-burke-mn0002113491/biography"
     ],
     "dailyEligible": true
   },
@@ -111,7 +111,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "The X Factor",
-      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-signs-new-record-deal-and-announces-new-album-the-truth-is__21340/"
+      "Source: https://www.itv.com/news/anglia/2016-05-26/10-facts-you-didnt-know-about-x-factor-sensation-alexandra-burke"
     ],
     "dailyEligible": true
   },
@@ -134,7 +134,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "The X Factor",
-      "Source: https://www.theguardian.com/media/2008/dec/14/x-factor-alexandra-burke"
+      "Source: https://www.youtube.com/watch?v=3jeJe5cga80"
     ],
     "dailyEligible": true
   },
@@ -456,7 +456,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Albums",
-      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-signs-new-record-deal-and-announces-new-album-the-truth-is__21340/"
+      "Source: https://shop.decca.com/products/the-truth-is-1"
     ],
     "dailyEligible": true
   },
@@ -1744,7 +1744,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/alexandra-burkes-official-top-10-biggest-hits-revealed__22315/"
+      "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
   },
@@ -2020,7 +2020,7 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Collaborations",
-      "Source: https://music.apple.com/us/song/1528318377"
+      "Source: https://alexandraburkeofficial.com/music/"
     ],
     "dailyEligible": true
   },
@@ -2159,6 +2159,144 @@ const questions = [
       "UK music",
       "Awards",
       "Source: https://www.brits.co.uk/news/2010/brit-awards-2010-nominations-playlist-with-spotify/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25884",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "On which date did Decca release Alexandra Burke's third studio album, The Truth Is?",
+    "answers": [
+      "16 March 2018",
+      "9 March 2018",
+      "16 April 2018",
+      "16 February 2018"
+    ],
+    "correctAnswer": "16 March 2018",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Albums",
+      "Source: https://shop.decca.com/products/the-truth-is-1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25885",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which record label issued the world premiere cast recording of The Bodyguard featuring Alexandra Burke?",
+    "answers": [
+      "Really Useful Records",
+      "First Night Records",
+      "Decca Records",
+      "Syco Music"
+    ],
+    "correctAnswer": "First Night Records",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Cast recordings",
+      "Source: https://www.prestomusic.com/classical/products/9772779--the-bodyguard-the-musical-world-premiere-cast-recording"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25886",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which singer shares the vocal credit with Alexandra Burke on Run to You on The Bodyguard cast recording?",
+    "answers": [
+      "Beverley Knight",
+      "Cynthia Erivo",
+      "Melissa James",
+      "Deborah Cox"
+    ],
+    "correctAnswer": "Melissa James",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Cast recordings",
+      "Source: https://www.prestomusic.com/classical/products/9772779--the-bodyguard-the-musical-world-premiere-cast-recording"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25887",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which song is listed at the end of Act One on The Bodyguard cast recording featuring Alexandra Burke?",
+    "answers": [
+      "Queen of the Night",
+      "One Moment in Time",
+      "How Will I Know",
+      "I Have Nothing"
+    ],
+    "correctAnswer": "I Have Nothing",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Cast recordings",
+      "Source: https://www.prestomusic.com/classical/products/9772779--the-bodyguard-the-musical-world-premiere-cast-recording"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25888",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which group won the 2009 BRIT Award for British Single, for which Alexandra Burke's Hallelujah was nominated?",
+    "answers": [
+      "Girls Aloud",
+      "Coldplay",
+      "Scouting for Girls",
+      "Take That"
+    ],
+    "correctAnswer": "Girls Aloud",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Awards",
+      "Source: https://www.nme.com/news/music/brit-awards-2009-27-1307860"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25889",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "How many tracks were announced for Alexandra Burke's #NewRules EP in August 2013?",
+    "answers": [
+      "8",
+      "6",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "EPs",
+      "Source: https://completemusicupdate.com/alexandra-burke-to-premiere-new-ep-via-mail-online/"
     ],
     "dailyEligible": true
   }
