@@ -19,7 +19,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Biography",
-      "Source: https://www.grammy.com/artists/adele/528/"
+      "Source: https://www.grammy.com/artists/adele/528/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -42,7 +43,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Biography",
-      "Source: https://www.grammy.com/artists/adele/528/"
+      "Source: https://www.grammy.com/artists/adele/528/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -65,7 +67,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
-      "Source: https://www.brits.co.uk/news/2023/meet-our-2023-rising-stars/"
+      "Source: https://www.brits.co.uk/news/2023/meet-our-2023-rising-stars/",
+      "Source: https://www.musicbusinessworldwide.com/artists/adele/"
     ],
     "dailyEligible": true
   },
@@ -88,7 +91,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
-      "Source: https://www.allmusic.com/artist/adele-mn0000503460/biography"
+      "Source: https://www.allmusic.com/artist/adele-mn0000503460/biography",
+      "Source: https://www.musicbusinessworldwide.com/artists/adele/"
     ],
     "dailyEligible": true
   },
@@ -119,7 +123,7 @@ const questions = [
     "id": "music_25241",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which music executive at XL Recordings contacted Adele after hearing her early songs online?",
+    "question": "Which boss of XL Recordings contacted Adele after her early songs appeared on MySpace, according to Music Business Worldwide?",
     "answers": [
       "Alan McGee",
       "Richard Russell",
@@ -180,7 +184,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -226,7 +231,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -249,7 +255,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -272,7 +279,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -318,7 +326,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -326,7 +335,7 @@ const questions = [
     "id": "music_25250",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which bonus song appears alongside Now and Then on the Japanese and New Zealand edition of 19?",
+    "question": "Which bonus song appears alongside Now and Then on the Japanese edition of 19?",
     "answers": [
       "I Found a Boy",
       "Can't Let Go",
@@ -341,7 +350,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://www.cdjapan.co.jp/product/WPCB-10049"
     ],
     "dailyEligible": true
   },
@@ -548,7 +558,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -571,7 +582,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -594,7 +606,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -617,7 +630,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -640,7 +654,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -663,7 +678,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -1330,7 +1346,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1353,7 +1370,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1376,7 +1394,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1399,7 +1418,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1422,7 +1442,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1445,7 +1466,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1468,7 +1490,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1491,7 +1514,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1514,7 +1538,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1537,7 +1562,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1560,7 +1586,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1583,7 +1610,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/songs/adele-i-cant-make-you-love-me/"
     ],
     "dailyEligible": true
   },
@@ -1606,7 +1634,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1629,7 +1658,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1652,7 +1682,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -1675,7 +1706,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/3710/Adele/"
+      "Source: https://www.officialcharts.com/artist/3710/Adele/",
+      "Source: https://www.officialcharts.com/artist/3710/adele/"
     ],
     "dailyEligible": true
   },
@@ -2020,7 +2052,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Missing title words",
-      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/"
+      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
   },
@@ -2043,7 +2076,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Missing title words",
-      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/"
+      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
   },
@@ -2066,7 +2100,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Missing title words",
-      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/"
+      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
   },
@@ -2089,7 +2124,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Missing title words",
-      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/"
+      "Source: https://pitchfork.com/news/adele-reveals-tracklist-for-new-album-30/",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
   },
@@ -2250,7 +2286,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -2273,7 +2310,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -2296,7 +2334,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -2304,7 +2343,7 @@ const questions = [
     "id": "music_25336",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which bonus track on the Taiwanese special edition single of Cold Shoulder was written by Adele alone?",
+    "question": "Which song was the B-side of Adele's Cold Shoulder single?",
     "answers": [
       "Now and Then",
       "Right as Rain",
@@ -2319,7 +2358,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://en.wikipedia.org/wiki/Cold_Shoulder_(Adele_song)"
     ],
     "dailyEligible": true
   },
@@ -2365,7 +2405,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -2411,7 +2452,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Missing title words",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -2434,7 +2476,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Missing title words",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -2457,7 +2500,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -2480,7 +2524,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -2503,7 +2548,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -2526,7 +2572,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -2549,7 +2596,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -2572,7 +2620,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -2757,7 +2806,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "25",
-      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/25_(Adele_album)",
+      "Source: https://www.grammy.com/news/adele-oral-history/"
     ],
     "dailyEligible": true
   },
@@ -2964,7 +3014,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BRIT Awards",
-      "Source: https://www.guinnessworldrecords.com/news/2022/5/five-times-adele-broke-records-while-making-us-sob-702603"
+      "Source: https://www.guinnessworldrecords.com/news/2022/5/five-times-adele-broke-records-while-making-us-sob-702603",
+      "Source: https://www.guinnessworldrecords.com/world-records/83807-most-brit-award-wins-by-a-female-artist"
     ],
     "dailyEligible": true
   },
@@ -3010,7 +3061,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BRIT Awards",
-      "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners"
+      "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners",
+      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners"
     ],
     "dailyEligible": true
   },
@@ -3033,7 +3085,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BRIT Awards",
-      "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners"
+      "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners",
+      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners"
     ],
     "dailyEligible": true
   },
@@ -3056,7 +3109,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BRIT Awards",
-      "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners"
+      "Source: https://www.itv.com/presscentre/presscentre/presscentre/media-releases/brit-awards-2022-winners",
+      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners"
     ],
     "dailyEligible": true
   },
@@ -3585,7 +3639,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://ew.com/bill-hader-recalls-everyone-stopping-work-at-snl-when-adele-rehearsed-8784324"
     ],
     "dailyEligible": true
   },
@@ -3631,7 +3686,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -3654,7 +3710,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "19",
-      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/19_(Adele_album)",
+      "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
   },
@@ -3677,7 +3734,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://musicrow.com/2010/12/cmt-salutes-artists-of-the-year/"
     ],
     "dailyEligible": true
   },
@@ -3700,7 +3758,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -3723,7 +3782,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "21",
-      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)"
+      "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
+      "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
   },
@@ -4114,7 +4174,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
-      "Source: https://en.wikipedia.org/wiki/Send_My_Love_%28To_Your_New_Lover%29"
+      "Source: https://en.wikipedia.org/wiki/Send_My_Love_%28To_Your_New_Lover%29",
+      "Source: https://www.officialcharts.com/chart-news/adele-premieres-send-my-love-to-your-new-lover-music-video-watch__15127/"
     ],
     "dailyEligible": true
   },
@@ -4137,7 +4198,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
-      "Source: https://en.wikipedia.org/wiki/Send_My_Love_%28To_Your_New_Lover%29"
+      "Source: https://en.wikipedia.org/wiki/Send_My_Love_%28To_Your_New_Lover%29",
+      "Source: https://www.officialcharts.com/chart-news/adele-premieres-send-my-love-to-your-new-lover-music-video-watch__15127/"
     ],
     "dailyEligible": true
   },
@@ -4183,7 +4245,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music video chart",
-      "Source: https://www.officialcharts.com/artist/3710/ADELE/"
+      "Source: https://www.officialcharts.com/artist/3710/ADELE/",
+      "Source: https://www.officialcharts.com/videos/adele-live-at-the-royal-albert-hall/"
     ],
     "dailyEligible": true
   },
@@ -4253,6 +4316,282 @@ const questions = [
       "UK music",
       "International charts",
       "Source: https://en.wikipedia.org/wiki/Adele_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25421",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which former Jamiroquai bassist played on Adele's Cold Shoulder?",
+    "answers": [
+      "Pino Palladino",
+      "Stuart Zender",
+      "John Taylor",
+      "Guy Pratt"
+    ],
+    "correctAnswer": "Stuart Zender",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25422",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which singer provided backing vocals on Best for Last alongside the Life Gospel Choir?",
+    "answers": [
+      "Jamie T",
+      "James Morrison",
+      "Jack Peñate",
+      "Paolo Nutini"
+    ],
+    "correctAnswer": "Jack Peñate",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25423",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which London studio hosted the original recording session for Daydreamer in May 2007?",
+    "answers": [
+      "Abbey Road Studios",
+      "AIR Studios",
+      "Angel Studios",
+      "RAK Studios"
+    ],
+    "correctAnswer": "RAK Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "19",
+      "Source: https://albumlinernotes.com/19.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25424",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which London studio was used to record Rolling in the Deep?",
+    "answers": [
+      "Eastcote Studios",
+      "Abbey Road Studios",
+      "RAK Studios",
+      "Konk Studios"
+    ],
+    "correctAnswer": "Eastcote Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25425",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who played drums on Set Fire to the Rain?",
+    "answers": [
+      "Steve Gadd",
+      "Ash Soan",
+      "Ringo Starr",
+      "Phil Collins"
+    ],
+    "correctAnswer": "Ash Soan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25426",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who played piano on Someone Like You and shared its production credit with Adele?",
+    "answers": [
+      "Neil Cowley",
+      "Greg Kurstin",
+      "Dan Wilson",
+      "Ryan Tedder"
+    ],
+    "correctAnswer": "Dan Wilson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25427",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which bassist is credited on Don't You Remember, He Won't Go and One and Only?",
+    "answers": [
+      "Stuart Zender",
+      "John Deacon",
+      "Guy Pratt",
+      "Pino Palladino"
+    ],
+    "correctAnswer": "Pino Palladino",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "21",
+      "Source: https://albumlinernotes.com/21.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25428",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which producer is credited with the whistling on Can I Get It?",
+    "answers": [
+      "Shellback",
+      "Max Martin",
+      "Inflo",
+      "Greg Kurstin"
+    ],
+    "correctAnswer": "Shellback",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25429",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who arranged the strings for Strangers by Nature?",
+    "answers": [
+      "David Campbell",
+      "Serena Göransson",
+      "Anne Dudley",
+      "Rosie Danvers"
+    ],
+    "correctAnswer": "Serena Göransson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25430",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How much were complimentary ticket holders asked to donate to Sands during Adele's 2011 tour, according to the Recording Academy?",
+    "answers": [
+      "5 US dollars",
+      "50 US dollars",
+      "20 US dollars",
+      "100 US dollars"
+    ],
+    "correctAnswer": "20 US dollars",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25431",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which awards ceremony did the video for Send My Love (To Your New Lover) premiere in May 2016?",
+    "answers": [
+      "BRIT Awards",
+      "MTV Europe Music Awards",
+      "American Music Awards",
+      "Billboard Music Awards"
+    ],
+    "correctAnswer": "Billboard Music Awards",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://www.officialcharts.com/chart-news/adele-premieres-send-my-love-to-your-new-lover-music-video-watch__15127/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25432",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "By winning Album of the Year for 30 in 2022, how many times had Adele won that BRIT Award?",
+    "answers": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "BRIT Awards",
+      "Source: https://www.itv.com/presscentre/media-releases/brit-awards-2022-winners"
     ],
     "dailyEligible": true
   }
