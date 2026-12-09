@@ -1537,7 +1537,8 @@ const questions = [
       "UK music",
       "UK charts",
       "Source: https://www.officialcharts.com/artist/3710/Adele/",
-      "Source: https://www.officialcharts.com/artist/3710/adele/"
+      "Source: https://www.officialcharts.com/artist/3710/adele/",
+      "Source: https://www.officialcharts.com/songs/adele-love-in-the-dark/"
     ],
     "dailyEligible": true
   },
@@ -2673,7 +2674,8 @@ const questions = [
       "21",
       "Source: https://en.wikipedia.org/wiki/21_(Adele_album)",
       "Source: https://musicbrainz.org/release/768bc7f7-6b91-4b57-8a7b-1508636719e6",
-      "Source: https://www.cdjapan.co.jp/product/BGJ-10107"
+      "Source: https://www.cdjapan.co.jp/product/BGJ-10107",
+      "Source: https://www.billboard-japan.com/goods/detail/554788"
     ],
     "dailyEligible": true
   },
@@ -5971,7 +5973,8 @@ const questions = [
       "UK music",
       "Television",
       "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752/",
-      "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752"
+      "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752",
+      "Source: https://wfuv.org/content/adele-radio-city-music-hall-2015-review"
     ],
     "dailyEligible": true
   },
