@@ -5410,7 +5410,7 @@ const questions = [
     "id": "music_25465",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which Irish band supported Adele on selected North American dates in early 2009?",
+    "question": "Which Dublin-based band opened for Adele at Cleveland's House of Blues on 21 March 2009?",
     "answers": [
       "Snow Patrol",
       "The Script",
@@ -5425,7 +5425,9 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
+      "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele",
+      "Source: https://www.clevescene.com/music/concert-review-adele-at-house-of-blues-321-1536997/",
+      "Source: https://top40-charts.com/news.php?nid=46118"
     ],
     "dailyEligible": true
   },
