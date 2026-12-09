@@ -663,7 +663,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Albums",
-      "Source: https://www.aflockofseagulls.org/biography.php"
+      "Source: https://www.cherryred.co.uk/genres/pop/listen"
     ],
     "dailyEligible": true
   },
@@ -686,7 +686,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Albums",
-      "Source: https://www.aflockofseagulls.org/biography.php"
+      "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
     ],
     "dailyEligible": true
   },
@@ -732,7 +732,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Albums",
-      "Source: https://www.aflockofseagulls.org/biography.php"
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
   },
@@ -755,7 +755,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reunions",
-      "Source: https://www.aflockofseagulls.org/biography.php"
+      "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
   },
@@ -778,7 +778,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Orchestral releases",
-      "Source: https://www.aflockofseagulls.org/biography.php"
+      "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
   },
@@ -893,7 +893,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Solo career",
-      "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
+      "Source: https://www.allmusic.com/artist/a-flock-of-seagulls-mn0000567862/biography"
     ],
     "dailyEligible": true
   },
@@ -901,7 +901,7 @@ const questions = [
     "id": "music_26097",
     "category": "Music",
     "topic": "A Flock of Seagulls",
-    "question": "Which member of the Canadian band Spoons joined Mike Score on lead guitar for the 2019 UK shows?",
+    "question": "Which frontman of the Canadian band Spoons has also played lead guitar for A Flock of Seagulls?",
     "answers": [
       "Kevin Rankin",
       "Gordon Deppe",
@@ -916,7 +916,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Later line-up",
-      "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
+      "Source: https://shows.acast.com/get-to-know-them/episodes/get-to-know-them-gordon-deppe"
     ],
     "dailyEligible": true
   },
@@ -962,7 +962,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Cover versions",
-      "Source: https://www.allmusic.com/artist/a-flock-of-seagulls-mn0000567862"
+      "Source: https://www.qobuz.com/us-en/album/virgin-voices-a-tribute-to-madonna-volume-two-various-artists/ekr3frzzx229a"
     ],
     "dailyEligible": true
   },
@@ -1008,7 +1008,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
-      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+      "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
   },
@@ -1031,7 +1031,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
-      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+      "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
   },
@@ -1054,7 +1054,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Missing title words",
-      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+      "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
   },
@@ -1077,7 +1077,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "B-sides",
-      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+      "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
   },
@@ -1100,7 +1100,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "B-sides",
-      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+      "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
   },
@@ -1123,7 +1123,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "B-sides",
-      "Source: https://www.cherryred.co.uk/label/cherry-pop/a-flock-of-seagulls"
+      "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
   },
@@ -1468,7 +1468,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
-      "Source: https://www.allmusic.com/album/dream-come-true-mw0000360650"
+      "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
     ],
     "dailyEligible": true
   },
@@ -2189,7 +2189,7 @@ const questions = [
     "id": "music_26153",
     "category": "Music",
     "topic": "A Flock of Seagulls",
-    "question": "Which two producers are credited on both Ascension and String Theory?",
+    "question": "Which production duo worked on both of the orchestral albums Ascension and String Theory?",
     "answers": [
       "Trevor Horn and Gary Langan",
       "Martin Rushent and Stephen Hague",
@@ -2342,7 +2342,191 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reunions",
-      "Source: https://www.aflockofseagulls.org/ADAY035.html"
+      "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26160",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the US Billboard 200 peak of Listen?",
+    "answers": [
+      "16",
+      "10",
+      "32",
+      "66"
+    ],
+    "correctAnswer": "16",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "US charts",
+      "Source: https://www.chartvault.fm/artist/167/a-flock-of-seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26161",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Who played guitar on The Light at the End of the World?",
+    "answers": [
+      "Paul Reynolds",
+      "Gordon Deppe",
+      "Slava Voroshnin",
+      "Ed Berner"
+    ],
+    "correctAnswer": "Ed Berner",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26162",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Who played bass on The Light at the End of the World?",
+    "answers": [
+      "Denis Susin",
+      "Patrick Villalpando",
+      "Dean Pichette",
+      "Frank Maudsley"
+    ],
+    "correctAnswer": "Dean Pichette",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26163",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Who played drums on The Light at the End of the World?",
+    "answers": [
+      "Kevin Rankin",
+      "A. J. Mazzetti",
+      "Ali Score",
+      "Charlie Pine"
+    ],
+    "correctAnswer": "A. J. Mazzetti",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26164",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Who mastered The Light at the End of the World at Sterling Sound?",
+    "answers": [
+      "George Marino",
+      "Bob Ludwig",
+      "Miles Showell",
+      "Yuri Dent"
+    ],
+    "correctAnswer": "George Marino",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26165",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Who mastered the 2018 orchestral album Ascension?",
+    "answers": [
+      "George Marino",
+      "Bob Ludwig",
+      "Steve Hoffman",
+      "Yuri Dent"
+    ],
+    "correctAnswer": "Yuri Dent",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26166",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which drummer contributed to String Theory alongside Ali Score?",
+    "answers": [
+      "Steve Gadd",
+      "Keith LeBlanc",
+      "Charlie Pine",
+      "A. J. Mazzetti"
+    ],
+    "correctAnswer": "Charlie Pine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Recording credits",
+      "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26167",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the title of the band's 2019 collection of extended recordings?",
+    "answers": [
+      "Ascension",
+      "Inflight",
+      "Rare Birds",
+      "Some Dreams"
+    ],
+    "correctAnswer": "Inflight",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Compilations",
+      "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
   }
