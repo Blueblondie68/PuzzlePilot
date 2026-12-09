@@ -666,6 +666,558 @@ const questions = [
       "Source: https://www.londontheatre.co.uk/stars-on-stage/alexandra-burke"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25819",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which production team is credited on Alexandra Burke's Bad Boys?",
+    "answers": [
+      "The Phantom Boyz",
+      "Stargate",
+      "The Smeezingtons",
+      "Red Triangle"
+    ],
+    "correctAnswer": "The Phantom Boyz",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/se-en/album/overcome-alexandra-burke/cowd5q0accv3b"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25820",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which producer worked on The Silence, Broken Heels and Dumb?",
+    "answers": [
+      "Fred Falke",
+      "RedOne",
+      "Steve Mac",
+      "Brian Kennedy"
+    ],
+    "correctAnswer": "RedOne",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/se-en/album/overcome-alexandra-burke/cowd5q0accv3b"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25821",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which British pop singer co-wrote You Broke My Heart for Alexandra Burke?",
+    "answers": [
+      "Jessie J",
+      "Lily Allen",
+      "Pixie Lott",
+      "Ellie Goulding"
+    ],
+    "correctAnswer": "Pixie Lott",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Songwriting",
+      "Source: https://www.qobuz.com/se-en/album/overcome-alexandra-burke/cowd5q0accv3b"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25822",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which British electronic duo co-produced Nothing but the Girl?",
+    "answers": [
+      "Basement Jaxx",
+      "Disclosure",
+      "Groove Armada",
+      "Chase & Status"
+    ],
+    "correctAnswer": "Chase & Status",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/se-en/album/overcome-alexandra-burke/cowd5q0accv3b"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25823",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which American singer co-wrote Perfect, a track recorded by Alexandra Burke in 2010?",
+    "answers": [
+      "Bruno Mars",
+      "John Legend",
+      "Jason Mraz",
+      "Adam Levine"
+    ],
+    "correctAnswer": "Bruno Mars",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25824",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Who produced and co-wrote Before the Rain with Ina Wroldsen?",
+    "answers": [
+      "David Gamson",
+      "Steve Mac",
+      "RedOne",
+      "Steve Booker"
+    ],
+    "correctAnswer": "Steve Mac",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25825",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which producer and songwriter is credited on the title track of Heartbreak on Hold alongside James Reynolds?",
+    "answers": [
+      "Fred Falke",
+      "Josh Wilkinson",
+      "David Gamson",
+      "Michael Woods"
+    ],
+    "correctAnswer": "David Gamson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25826",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which DJ is the featured artist on Alexandra Burke's Elephant?",
+    "answers": [
+      "David Guetta",
+      "Calvin Harris",
+      "Tiësto",
+      "Erick Morillo"
+    ],
+    "correctAnswer": "Erick Morillo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Collaborations",
+      "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25827",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which DJ is featured on Tonight on Heartbreak on Hold?",
+    "answers": [
+      "DJ Smash",
+      "DJ Fresh",
+      "DJ Snake",
+      "DJ Sammy"
+    ],
+    "correctAnswer": "DJ Smash",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Collaborations",
+      "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25828",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which French producer played all the instruments on Love You That Much?",
+    "answers": [
+      "David Guetta",
+      "Fred Falke",
+      "Bob Sinclar",
+      "Martin Solveig"
+    ],
+    "correctAnswer": "Fred Falke",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25829",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which producer co-wrote and co-produced Daylight Robbery?",
+    "answers": [
+      "RedOne",
+      "Jim Jonsin",
+      "Michael Woods",
+      "Steve Mac"
+    ],
+    "correctAnswer": "Michael Woods",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25830",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which Crystal Waters hit is interpolated in Alexandra Burke's Oh La La?",
+    "answers": [
+      "100% Pure Love",
+      "Destination Calabria",
+      "Say... If You Feel Alright",
+      "Gypsy Woman (She's Homeless)"
+    ],
+    "correctAnswer": "Gypsy Woman (She's Homeless)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Songwriting",
+      "Source: https://www.allmusic.com/album/heartbreak-on-hold-mw0002355993"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25831",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which member of A1 played piano on What Money Can't Buy?",
+    "answers": [
+      "Mark Read",
+      "Christian Ingebrigtsen",
+      "Paul Marazzi",
+      "Ben Adams"
+    ],
+    "correctAnswer": "Mark Read",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musicians",
+      "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25832",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which member of A1 co-wrote and produced What Money Can't Buy?",
+    "answers": [
+      "Christian Ingebrigtsen",
+      "Ben Adams",
+      "Mark Read",
+      "Paul Marazzi"
+    ],
+    "correctAnswer": "Ben Adams",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25833",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "On which date was Heartbreak on Hold released, according to AllMusic's album record?",
+    "answers": [
+      "4 May 2012",
+      "4 August 2012",
+      "4 June 2012",
+      "4 July 2012"
+    ],
+    "correctAnswer": "4 June 2012",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Albums",
+      "Source: https://www.allmusic.com/album/heartbreak-on-hold-mw0002355993"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25834",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Complete the title of the Heartbreak on Hold track: Daylight ___.",
+    "answers": [
+      "Dreaming",
+      "Running",
+      "Fever",
+      "Robbery"
+    ],
+    "correctAnswer": "Robbery",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Missing title words",
+      "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25835",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Complete this Heartbreak on Hold track title: Between the ___.",
+    "answers": [
+      "Sheets",
+      "Stars",
+      "Lines",
+      "Lights"
+    ],
+    "correctAnswer": "Sheets",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Missing title words",
+      "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25836",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which song opens the 2018 album The Truth Is?",
+    "answers": [
+      "All I Need",
+      "All the Things You Are",
+      "Shadow",
+      "In the Rain"
+    ],
+    "correctAnswer": "All the Things You Are",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Albums",
+      "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25837",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which song was the lead single from The Truth Is?",
+    "answers": [
+      "In the Rain",
+      "The Truth Is",
+      "Shadow",
+      "All I Need"
+    ],
+    "correctAnswer": "Shadow",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Singles",
+      "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25838",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which French electronic duo originally recorded All I Need, covered by Alexandra Burke?",
+    "answers": [
+      "Daft Punk",
+      "Justice",
+      "Cassius",
+      "Air"
+    ],
+    "correctAnswer": "Air",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Covers",
+      "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25839",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Who was the principal producer of Alexandra Burke's album The Truth Is?",
+    "answers": [
+      "Gordon Mills Jr",
+      "Steve Mac",
+      "Brian Kennedy",
+      "David Gamson"
+    ],
+    "correctAnswer": "Gordon Mills Jr",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25840",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which producer worked with Paul Meehan on the recording of Shadow?",
+    "answers": [
+      "RedOne",
+      "Brian Rawling",
+      "Mark Ronson",
+      "Trevor Horn"
+    ],
+    "correctAnswer": "Brian Rawling",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Production",
+      "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25841",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which musician played bass guitar on both All the Things You Are and All I Need on The Truth Is?",
+    "answers": [
+      "Fred Falke",
+      "Dan Pursey",
+      "Tim Slade",
+      "Mark Read"
+    ],
+    "correctAnswer": "Tim Slade",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Musicians",
+      "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25842",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "On which date was the free-to-download Renegade EP released in the UK?",
+    "answers": [
+      "27 March 2015",
+      "27 May 2015",
+      "27 June 2015",
+      "27 April 2015"
+    ],
+    "correctAnswer": "27 April 2015",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "EPs",
+      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-debuts-new-single-renegade__8767/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
