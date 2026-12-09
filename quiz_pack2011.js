@@ -1042,7 +1042,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
-      "Source: https://www.televisionacademy.com/bios/adele"
+      "Source: https://www.televisionacademy.com/bios/adele",
+      "Source: https://www.televisionacademy.com/awards/nominees-winners/2016/outstanding-variety-music-or-comedy-special"
     ],
     "dailyEligible": true
   },
@@ -4896,7 +4897,7 @@ const questions = [
     "id": "music_25443",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which radio programme supplied the live recording for the 2011 Record Store Day vinyl of Rolling in the Deep?",
+    "question": "Which radio programme supplied the live recording on the 2011 US ten-inch vinyl release of Rolling in the Deep?",
     "answers": [
       "Live Lounge",
       "Later... with Jools Holland",
@@ -4911,7 +4912,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Live recordings",
-      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Adele&page=3"
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Adele&page=3",
+      "Source: https://www.phonicarecords.com/product/adele-rolling-in-the-deep-jamie-xx-remix-10-inch-us-xl-recordings/105577"
     ],
     "dailyEligible": true
   },
@@ -4934,7 +4936,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Collaborations",
-      "Source: https://en.wikipedia.org/wiki/Matin%C3%A9e_%28album%29"
+      "Source: https://en.wikipedia.org/wiki/Matin%C3%A9e_%28album%29",
+      "Source: https://www.musicomh.com/reviews/albums/jack-peate-matine"
     ],
     "dailyEligible": true
   },
@@ -5051,7 +5054,8 @@ const questions = [
       "UK music",
       "Chart records",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/",
-      "Source: https://www.officialcharts.com/albums/foo-fighters-wasting-light/"
+      "Source: https://www.officialcharts.com/albums/foo-fighters-wasting-light/",
+      "Source: https://www.officialcharts.com/charts/albums-chart/20110417/7502/"
     ],
     "dailyEligible": true
   },
@@ -5189,7 +5193,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Grammy Awards",
-      "Source: https://www.grammy.com/news/adele-turns-25-record/"
+      "Source: https://www.grammy.com/news/adele-turns-25-record/",
+      "Source: https://www.grammy.com/awards/59th-annual-grammy-awards/"
     ],
     "dailyEligible": true
   },
@@ -5521,7 +5526,7 @@ const questions = [
     "id": "music_25470",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which British soul singer supported Adele during the second UK leg of her 2011 tour?",
+    "question": "Which British soul singer supported Adele at Dublin's Olympia Theatre in April 2011?",
     "answers": [
       "Lemar",
       "Sam Smith",
@@ -5536,7 +5541,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://en.wikipedia.org/wiki/Adele_Live"
+      "Source: https://en.wikipedia.org/wiki/Adele_Live",
+      "Source: https://www.rte.ie/entertainment/2012/0530/437776-kiwanukam/"
     ],
     "dailyEligible": true
   },
@@ -5559,7 +5565,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://en.wikipedia.org/wiki/Adele_Live"
+      "Source: https://en.wikipedia.org/wiki/Adele_Live",
+      "Source: https://www.nonesuch.com/journal/wanda-jackson-tour-north-america-spring-summer-opening-adele-2011-04-21"
     ],
     "dailyEligible": true
   },
@@ -6264,7 +6271,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://musicnow.iprorecords.com/?p=2461"
+      "Source: https://musicnow.iprorecords.com/?p=2461",
+      "Source: https://ca.billboard.com/music/chart-beat/taylor-swift-tortured-poets-department-number-one-anthology-target-billboard-200-1235847986/"
     ],
     "dailyEligible": true
   },
@@ -6287,7 +6295,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
-      "Source: https://musicnow.iprorecords.com/?p=2461"
+      "Source: https://musicnow.iprorecords.com/?p=2461",
+      "Source: https://pitchfork.com/news/szas-sos-spends-most-weeks-at-no-1-among-albums-by-women-in-7-years"
     ],
     "dailyEligible": true
   },
@@ -6453,7 +6462,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
-      "Source: https://en.wikipedia.org/wiki/Adele"
+      "Source: https://en.wikipedia.org/wiki/Adele",
+      "Source: https://www.irishtimes.com/culture/music/rock-pop/voice-of-experience-1.1277701"
     ],
     "dailyEligible": true
   },
