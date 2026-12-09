@@ -2534,7 +2534,7 @@ const questions = [
     "id": "music_25346",
     "category": "Music",
     "topic": "Adele",
-    "question": "Who co-wrote and produced I'll Be Waiting with Adele as the vocalist?",
+    "question": "Who shares the songwriting credit with Adele on I'll Be Waiting and also produced the recording?",
     "answers": [
       "Greg Kurstin",
       "Jim Abbiss",
@@ -2580,14 +2580,14 @@ const questions = [
     "id": "music_25348",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which of these tracks from 21 was written by members of The Cure rather than Adele?",
+    "question": "Which track on the Japanese edition of 21 is included as a live acoustic bonus recording alongside Don't You Remember?",
     "answers": [
-      "Lovesong",
+      "He Won't Go",
       "Turning Tables",
       "Take It All",
-      "Don't You Remember"
+      "One and Only"
     ],
-    "correctAnswer": "Lovesong",
+    "correctAnswer": "Turning Tables",
     "difficulty": "Medium",
     "tags": [
       "Music",
