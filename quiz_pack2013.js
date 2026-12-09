@@ -1724,6 +1724,443 @@ const questions = [
       "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25865",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "How many weeks did Bad Boys spend at number one on the UK Singles Chart?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/alexandra-burkes-official-top-10-biggest-hits-revealed__22315/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25866",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "According to Official Charts, approximately how many combined UK sales had Broken Heels achieved by March 2018?",
+    "answers": [
+      "745,000",
+      "345,000",
+      "145,000",
+      "545,000"
+    ],
+    "correctAnswer": "345,000",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/alexandra-burkes-official-top-10-biggest-hits-revealed__22315/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25867",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which Alexandra Burke single became the first UK million-selling single by a British female artist, according to Official Charts?",
+    "answers": [
+      "Broken Heels",
+      "Elephant",
+      "Hallelujah",
+      "Bad Boys"
+    ],
+    "correctAnswer": "Hallelujah",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Chart achievements",
+      "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25868",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which Alexandra Burke track featuring Ne-Yo appeared ninth in Official Charts' March 2018 ranking of her biggest tracks despite not having a chart peak?",
+    "answers": [
+      "Overcome",
+      "Gotta Go",
+      "Dumb",
+      "Good Night Good Morning"
+    ],
+    "correctAnswer": "Good Night Good Morning",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/chart-news/alexandra-burkes-official-top-10-biggest-hits-revealed__22315/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25869",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "What position did Overcome reach on the Irish Albums Chart?",
+    "answers": [
+      "2",
+      "1",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "International charts",
+      "Source: https://acharts.co/album/51318"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25870",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "What was the peak of Overcome on the Swiss Albums Chart?",
+    "answers": [
+      "34",
+      "54",
+      "14",
+      "24"
+    ],
+    "correctAnswer": "54",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "International charts",
+      "Source: https://acharts.co/album/51318"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25871",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "What position did Overcome reach on the Dutch Albums Chart?",
+    "answers": [
+      "41",
+      "81",
+      "61",
+      "21"
+    ],
+    "correctAnswer": "61",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "International charts",
+      "Source: https://acharts.co/album/51318"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25872",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "What was the title of Alexandra Burke's 2013 EP, styled with a hashtag?",
+    "answers": [
+      "#Renegade",
+      "#Freedom",
+      "#Overcome",
+      "#NewRules"
+    ],
+    "correctAnswer": "#NewRules",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "EPs",
+      "Source: https://alexandraburkeofficial.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25873",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which British rapper made a guest appearance on Alexandra Burke's 2013 EP #NewRules?",
+    "answers": [
+      "Wretch 32",
+      "Tinie Tempah",
+      "Professor Green",
+      "Chipmunk"
+    ],
+    "correctAnswer": "Wretch 32",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "EPs",
+      "Source: https://completemusicupdate.com/alexandra-burke-to-premiere-new-ep-via-mail-online/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25874",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Through which newspaper's website was the #NewRules EP initially made available for free?",
+    "answers": [
+      "Daily Express",
+      "Daily Mail",
+      "Daily Mirror",
+      "The Sun"
+    ],
+    "correctAnswer": "Daily Mail",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "EPs",
+      "Source: https://completemusicupdate.com/alexandra-burke-to-premiere-new-ep-via-mail-online/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25875",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "What was the title of Alexandra Burke's Christmas EP released in 2012?",
+    "answers": [
+      "Christmas Memories",
+      "Christmas With You",
+      "Christmas Gift",
+      "Christmas Wishes"
+    ],
+    "correctAnswer": "Christmas Gift",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "EPs",
+      "Source: https://alexandraburkeofficial.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25876",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which traditional carol was included on Alexandra Burke's Christmas Gift EP?",
+    "answers": [
+      "O Holy Night",
+      "Away in a Manger",
+      "The First Noel",
+      "Silent Night"
+    ],
+    "correctAnswer": "Silent Night",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Christmas recordings",
+      "Source: https://www.classicrockhistory.com/complete-list-of-alexandra-burke-albums-and-discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25877",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which 2020 Alexandra Burke single featured the Jamaican dancehall performer Beenie Man?",
+    "answers": [
+      "Naturally",
+      "Shadow",
+      "Renegade",
+      "Where Do Hearts Go"
+    ],
+    "correctAnswer": "Naturally",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Collaborations",
+      "Source: https://music.apple.com/us/song/1528318377"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25878",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which Neneh Cherry song did Alexandra Burke list on her official discography as a live cover in 2017?",
+    "answers": [
+      "7 Seconds",
+      "Woman",
+      "Buffalo Stance",
+      "Manchild"
+    ],
+    "correctAnswer": "Woman",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Covers",
+      "Source: https://alexandraburkeofficial.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25879",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "What was the name of the collective that included Alexandra Burke on the 2014 charity recording of All Together Now?",
+    "answers": [
+      "Helping Haiti",
+      "Band Aid 30",
+      "The Peace Collective",
+      "The Justice Collective"
+    ],
+    "correctAnswer": "The Peace Collective",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Charity singles",
+      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-guy-chambers-gorgon-city-and-engelbert-humperdinck-for-new-christmas-charity-single__6918/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25880",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which band originally recorded the song All Together Now that Alexandra Burke helped cover for charity in 2014?",
+    "answers": [
+      "Cast",
+      "The Clash",
+      "Madness",
+      "The Farm"
+    ],
+    "correctAnswer": "The Farm",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Charity singles",
+      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-guy-chambers-gorgon-city-and-engelbert-humperdinck-for-new-christmas-charity-single__6918/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25881",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Who produced the Peace Collective recording of All Together Now featuring Alexandra Burke?",
+    "answers": [
+      "Simon Britton",
+      "Steve Mac",
+      "Guy Chambers",
+      "RedOne"
+    ],
+    "correctAnswer": "Simon Britton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Charity singles",
+      "Source: https://www.officialcharts.com/chart-news/alexandra-burke-guy-chambers-gorgon-city-and-engelbert-humperdinck-for-new-christmas-charity-single__6918/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25882",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which Alexandra Burke single featuring Pitbull was nominated for British Single at the 2011 BRIT Awards?",
+    "answers": [
+      "Start Without You",
+      "All Night Long",
+      "Bad Boys",
+      "Broken Heels"
+    ],
+    "correctAnswer": "All Night Long",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Awards",
+      "Source: https://www.brits.co.uk/news/2011/2011-nominees-revealed/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25883",
+    "category": "Music",
+    "topic": "Alexandra Burke",
+    "question": "Which Alexandra Burke single featuring Flo Rida was nominated at the 2010 BRIT Awards?",
+    "answers": [
+      "All Night Long",
+      "Elephant",
+      "Bad Boys",
+      "Hallelujah"
+    ],
+    "correctAnswer": "Bad Boys",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Alexandra Burke",
+      "Artist: Alexandra Burke",
+      "UK music",
+      "Awards",
+      "Source: https://www.brits.co.uk/news/2010/brit-awards-2010-nominations-playlist-with-spotify/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
