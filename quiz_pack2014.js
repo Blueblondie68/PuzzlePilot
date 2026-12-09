@@ -617,7 +617,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "US chart",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
   },
@@ -640,7 +640,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "US chart",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
   },
@@ -686,7 +686,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Song inspiration",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://abcmartinfry.jimdofree.com/a/the-story/"
     ],
     "dailyEligible": true
   },
@@ -732,7 +732,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album inspiration",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://abcmartinfry.jimdofree.com/a/the-story/"
     ],
     "dailyEligible": true
   },
@@ -847,7 +847,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Musical style",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://windycitytimes.com/2009/06/24/nunn-on-one-music-abcs-martin-fry-letter-perfect/"
     ],
     "dailyEligible": true
   },
@@ -962,7 +962,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Later career",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://abcmartinfry.jimdofree.com/b/abc/traffic/"
     ],
     "dailyEligible": true
   },
@@ -1215,7 +1215,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
-      "Source: https://www.classicpopmag.com/features/classic-album/abc-lexicon-love-classic-album/"
+      "Source: https://www.soundandvision.com/content/martin-fry-deep-affection-he-has-dolby-atmos-mix-abc-s-lexicon-love"
     ],
     "dailyEligible": true
   },
@@ -2940,7 +2940,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Guest recordings",
-      "Source: https://musicbase.net/northern-soul"
+      "Source: https://www.chilfest.co.uk/abc"
     ],
     "dailyEligible": true
   },
@@ -2963,7 +2963,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Collaborations",
-      "Source: https://www.chartsurfer.de/artist/paul-rutherford/get-real-song_hhcec.html"
+      "Source: https://www.allmusic.com/album/oh-world-mw0000838405"
     ],
     "dailyEligible": true
   },
@@ -2986,7 +2986,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Collaborations",
-      "Source: https://www.allmusic.com/artist/martin-fry-mn0000311211/credits"
+      "Source: https://www.allmusic.com/album/oh-world-mw0000838405"
     ],
     "dailyEligible": true
   },
@@ -3009,7 +3009,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recent appearances",
-      "Source: https://brignews.com/2026/09/14/abcs-new-pop-legend-martin-fry-at-radio-2-in-the-park/"
+      "Source: https://www.youtube.com/watch?v=-BEpMDubY94"
     ],
     "dailyEligible": true
   },
@@ -3247,7 +3247,7 @@ const questions = [
     "id": "music_26035",
     "category": "Music",
     "topic": "ABC",
-    "question": "Which bass guitarist left ABC in 1981 before the recording of their debut album?",
+    "question": "Which early ABC bassist is credited on Poison Arrow and The Look of Love on The Lexicon of Love?",
     "answers": [
       "Nick Beggs",
       "Mark White",
@@ -3262,7 +3262,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Early line-up",
-      "Source: https://www.top40.nl/top40-artiesten/ABC"
+      "Source: https://musicbrainz.org/release/e21bb831-c4af-3b45-a7b1-3ce2018de7ad"
     ],
     "dailyEligible": true
   },
@@ -3423,7 +3423,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Television",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://epguides.com/BandsReunited/"
     ],
     "dailyEligible": true
   },
@@ -3446,7 +3446,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Live performances",
-      "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
+      "Source: https://www.the-independent.com/arts-entertainment/music/reviews/abc-royal-albert-hall-london-1667707.html"
     ],
     "dailyEligible": true
   },
@@ -3477,7 +3477,7 @@ const questions = [
     "id": "music_26045",
     "category": "Music",
     "topic": "ABC",
-    "question": "Which actor, who had appeared in a James Bond film, worked with ABC on Mantrap?",
+    "question": "Who played Tony Walmsley in ABC's 1983 film Mantrap?",
     "answers": [
       "James Villiers",
       "Charles Gray",
@@ -3492,7 +3492,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Film",
-      "Source: https://chaoscontrol.com/martin-fry-abc-interview/"
+      "Source: https://watch.plex.tv/en-GB/movie/abc-mantrap/credits"
     ],
     "dailyEligible": true
   },
@@ -3500,14 +3500,14 @@ const questions = [
     "id": "music_26046",
     "category": "Music",
     "topic": "ABC",
-    "question": "Who played drums on The Lexicon of Love II according to the label-supplied album credits?",
+    "question": "Which drummer played on ABC's 2016 album The Lexicon of Love II?",
     "answers": [
       "David Palmer",
       "Keith LeBlanc",
       "Steve Jansen",
-      "Richard Brooks"
+      "Richard Brook"
     ],
-    "correctAnswer": "Richard Brooks",
+    "correctAnswer": "Richard Brook",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -3515,7 +3515,7 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/the-lexicon-of-love-ii-abc/0060254788212"
+      "Source: https://www.drumdepot.co.uk/not-so-local-legend-richard-brook-2/"
     ],
     "dailyEligible": true
   },
