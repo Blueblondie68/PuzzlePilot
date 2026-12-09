@@ -648,7 +648,7 @@ const questions = [
     "id": "music_25587",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "What position did At the BBC reach on the UK Albums Chart?",
+    "question": "What position did the original 2012 release of At the BBC reach on the main UK Albums Chart?",
     "answers": [
       "33",
       "13",
@@ -1131,7 +1131,7 @@ const questions = [
     "id": "music_25608",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "Who is credited with the cover photograph of Back to Black in the published liner notes?",
+    "question": "Who is credited with the cover photograph in the Back to Black liner-note transcription that includes the bonus track You Know I'm No Good featuring Ghostface Killah?",
     "answers": [
       "Harry Benson",
       "Phil Griffin",
@@ -1139,6 +1139,581 @@ const questions = [
       "Alex Hutchinson"
     ],
     "correctAnswer": "Phil Griffin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Back to Black",
+      "Source: https://albumlinernotes.com/Back_To_Black.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25609",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who co-wrote Take the Box with Amy Winehouse?",
+    "answers": [
+      "Stefan Skarbek",
+      "Matt Rowe",
+      "Luke Smith",
+      "Paul O'Duffy"
+    ],
+    "correctAnswer": "Luke Smith",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25610",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who is credited with additional production on Take the Box?",
+    "answers": [
+      "Mark Ronson",
+      "Jimmy Hogarth",
+      "Matt Rowe",
+      "Jony Rockstar"
+    ],
+    "correctAnswer": "Jony Rockstar",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25611",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which pianist played on Amy Winehouse's recording of (There Is) No Greater Love?",
+    "answers": [
+      "Lenny Underwood",
+      "Victor Axelrod",
+      "Jason Rebello",
+      "John Adams"
+    ],
+    "correctAnswer": "Lenny Underwood",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25612",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who co-wrote the standard (There Is) No Greater Love with lyricist Marty Symes?",
+    "answers": [
+      "Cole Porter",
+      "Isham Jones",
+      "George Gershwin",
+      "Duke Ellington"
+    ],
+    "correctAnswer": "Isham Jones",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25613",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who produced October Song on Frank?",
+    "answers": [
+      "Mark Ronson",
+      "Jimmy Hogarth",
+      "Commissioner Gordon",
+      "Jony Rockstar"
+    ],
+    "correctAnswer": "Commissioner Gordon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25614",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Jamaican guitarist played on October Song and What Is It About Men?",
+    "answers": [
+      "Ernest Ranglin",
+      "Lynn Taitt",
+      "Al Anderson",
+      "Earl 'Chinna' Smith"
+    ],
+    "correctAnswer": "Earl 'Chinna' Smith",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25615",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who mixed In My Bed and Take the Box?",
+    "answers": [
+      "Tom Elmhirst",
+      "Gabriel Roth",
+      "Franklin Socorro",
+      "Paul Simm"
+    ],
+    "correctAnswer": "Tom Elmhirst",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25616",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Gershwin standard is included as a demo on the bonus disc of the deluxe edition of Frank?",
+    "answers": [
+      "Summertime",
+      "Someone to Watch Over Me",
+      "I've Got a Crush on You",
+      "They Can't Take That Away from Me"
+    ],
+    "correctAnswer": "Someone to Watch Over Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank deluxe edition",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25617",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who played piano on Amy Winehouse's demo of Someone to Watch Over Me?",
+    "answers": [
+      "Jools Holland",
+      "Lenny Underwood",
+      "Jason Rebello",
+      "Victor Axelrod"
+    ],
+    "correctAnswer": "Jason Rebello",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank deluxe edition",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25618",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song on the deluxe bonus disc was recorded at Jools Holland's Hootenanny in 2004?",
+    "answers": [
+      "Take the Box",
+      "In My Bed",
+      "Fool's Gold",
+      "Teach Me Tonight"
+    ],
+    "correctAnswer": "Teach Me Tonight",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank deluxe edition",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25619",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which musician played piano on the Hootenanny version of Teach Me Tonight?",
+    "answers": [
+      "Jools Holland",
+      "Jason Rebello",
+      "Jamie Cullum",
+      "Paul Simm"
+    ],
+    "correctAnswer": "Jools Holland",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank deluxe edition",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25620",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who composed the jazz standard 'Round Midnight with Cootie Williams credited on Amy's recording?",
+    "answers": [
+      "Miles Davis",
+      "Thelonious Monk",
+      "Dizzy Gillespie",
+      "Charlie Parker"
+    ],
+    "correctAnswer": "Thelonious Monk",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank deluxe edition",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25621",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which city hosted the Concorde live recordings of Take the Box and In My Bed on the Frank deluxe edition?",
+    "answers": [
+      "Bristol",
+      "Birmingham",
+      "Brighton",
+      "Leeds"
+    ],
+    "correctAnswer": "Brighton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank deluxe edition",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25622",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who was credited with bass on those Concorde recordings of Take the Box and In My Bed?",
+    "answers": [
+      "Nick Movshon",
+      "Pete Cochrane",
+      "Salaam Remi",
+      "Dale Davis"
+    ],
+    "correctAnswer": "Dale Davis",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank deluxe edition",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25623",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which BBC radio presenter hosted the session versions of Mr Magic and (There Is) No Greater Love on the deluxe edition?",
+    "answers": [
+      "Janice Long",
+      "Jo Whiley",
+      "Annie Mac",
+      "Zoe Ball"
+    ],
+    "correctAnswer": "Janice Long",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank deluxe edition",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25624",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who played drums on the BBC Hootenanny recording of Teach Me Tonight included on the Frank deluxe edition?",
+    "answers": [
+      "Stuart Anning",
+      "Gilson Lavis",
+      "Nathan Allen",
+      "Homer Steinweiss"
+    ],
+    "correctAnswer": "Gilson Lavis",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Frank deluxe edition",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25625",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Complete the title of a track on Frank: I Heard Love Is ___.",
+    "answers": [
+      "Gone",
+      "True",
+      "Blind",
+      "Lost"
+    ],
+    "correctAnswer": "Blind",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25626",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Complete this Amy Winehouse song title: You Sent Me ___.",
+    "answers": [
+      "Running",
+      "Dreaming",
+      "Home",
+      "Flying"
+    ],
+    "correctAnswer": "Flying",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Missing title words",
+      "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25627",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the UK Singles Chart peak of Amy Winehouse's Will You Still Love Me Tomorrow in 2011?",
+    "answers": [
+      "62",
+      "12",
+      "32",
+      "42"
+    ],
+    "correctAnswer": "62",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25628",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "By December 2026, how many weeks had Back to Black spent at number one on the main UK Albums Chart?",
+    "answers": [
+      "2",
+      "6",
+      "4",
+      "8"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25629",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What was the UK Albums Chart peak of Frank – The Super Deluxe Edition in 2008?",
+    "answers": [
+      "19",
+      "49",
+      "99",
+      "79"
+    ],
+    "correctAnswer": "99",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25630",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "How many Grammy nominations did Amy Winehouse receive in total, including posthumous nominations?",
+    "answers": [
+      "5",
+      "10",
+      "12",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25631",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which album was nominated for Album of the Year at the 2008 Grammys but did not win?",
+    "answers": [
+      "Back to Black",
+      "Frank",
+      "Lioness: Hidden Treasures",
+      "At the BBC"
+    ],
+    "correctAnswer": "Back to Black",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25632",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who played piano on the title track Back to Black?",
+    "answers": [
+      "John Adams",
+      "Victor Axelrod",
+      "Lenny Underwood",
+      "Jools Holland"
+    ],
+    "correctAnswer": "Victor Axelrod",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Back to Black",
+      "Source: https://albumlinernotes.com/Back_To_Black.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25633",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who arranged and conducted the orchestra on Love Is a Losing Game?",
+    "answers": [
+      "Steve Sidwell",
+      "Isobel Griffiths",
+      "Chris Elliott",
+      "Mark Ronson"
+    ],
+    "correctAnswer": "Chris Elliott",
     "difficulty": "Medium",
     "tags": [
       "Music",
