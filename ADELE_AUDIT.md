@@ -106,3 +106,25 @@ Added 40 candidates (music_25293–music_25332); 97 staged, plus 38 previously i
 - Original retailer listing (https://www.banquetrecords.com/adele/hometown-glory/adele): 25435
 - BBC special details (https://en.wikipedia.org/wiki/Adele_at_the_BBC): 25481, 25482, 25489
 - NBC special announcement (https://pitchfork.com/news/61868-adele-announces-nbc-bbc-concert-specials/): 25487
+
+## Sixteenth pass — 9 December
+
+37 previously outstanding candidates checked against the retrieved web search excerpts listed below. Cumulative recorded tally 270/320, remaining 50, based on prior recorded tally (not a fresh review of every preceding claim). No additional candidates. Repaired incorrect source tag for music_25555 using Official Charts' 2021 retrospective (33 weeks); clarified music_25538 to ask about Emma Thompson's documented question, not claim she arranged the reunion. Removed superseded original MTV press-release tag from music_25458/25459, retaining the corrected release. Added 10 supporting source tags. Some early tour and Hometown Glory facts rely on secondary coverage; seek stronger sources when available. All 320 IDs, consecutive allocation, normalised exact wording, distinct options and correct-answer membership checked. Full semantic and branch ID reconciliation, picture and remaining factual review open. Next candidate music_25556. Nothing connected or deployed.
+
+- 2011 MTV corrected release (https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv): 25458, 25459
+- 2015 BBC awards report (https://www.officialcharts.com/chart-news/adele-wins-best-british-artist-at-the-bbc-music-awards-2015__13144/): 25461
+- Debut tour secondary summary (https://en.wikipedia.org/wiki/An_Evening_with_Adele): 25464, 25466, 25467, 25468
+- Civil Wars tour contemporary reporting (https://www.theguardian.com/music/2011/jun/03/new-band-civil-wars): 25469
+- Belfast concert report (https://www.nme.com/news/music/adele-65-1193069): 25472, 25473, 25474
+- Glastonbury report (https://www.nme.com/news/music/adele-13-1195998): 25475, 25476
+- Hyde Park report (https://www.officialcharts.com/chart-news/adeles-bst-at-hyde-park-setlist-in-full-what-songs-did-the-superstar-perform-live-in-london__36736/): 25477, 25478
+- NBC press release (https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc): 25479, 25480
+- NBC special listing (https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752): 25479, 25480, 25488
+- Q awards contemporary report (https://www.stylist.co.uk/people/adele-storms-q-awards/13665): 25484, 25490, 25528
+- BET official nominations (https://ir.paramount.com/news-releases/news-release-details/bet-networks-announces-official-nominees-2016-bet-awards): 25485
+- Official Charts historical sales (https://www.officialcharts.com/chart-news/adeles-record-breaking-week-with-25-explained__12437/): 25491, 25492, 25493
+- Official Charts 30 release report (https://www.officialcharts.com/chart-news/adele-scores-official-charts-double-as-30-makes-record-breaking-number-1-debut__34552/): 25494, 25495
+- ITV contemporary report (https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert): 25537, 25538, 25540, 25541, 25542
+- 2008 physical single listing (https://eil.com/shop/moreinfo.asp?catalogid=439126): 25436, 25437
+- 2008 release retailer listing (https://www.banquetrecords.com/adele/hometown-glory-%28re-release%29/XLS374CD): 25438
+- Hometown Glory video and mix history (secondary) (https://en.wikipedia.org/wiki/Hometown_Glory): 25506, 25508
