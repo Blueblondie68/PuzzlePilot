@@ -4239,6 +4239,512 @@ const questions = [
       "Source: https://australian-charts.com/album/amy-winehouse/back-to-black-45534"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25743",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Lesley Gore hit did Amy Winehouse cover for Quincy Jones's 2010 tribute album?",
+    "answers": [
+      "It's My Party",
+      "You Don't Own Me",
+      "Judy's Turn to Cry",
+      "Maybe I Know"
+    ],
+    "correctAnswer": "It's My Party",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.wbur.org/onpoint/2010/11/10/quincy-jones-amy-winehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25744",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "On which Tyler James album did his duet Best for Me with Amy Winehouse appear?",
+    "answers": [
+      "The Definition",
+      "The Unlikely Lad",
+      "A Place I Go",
+      "In My Own Words"
+    ],
+    "correctAnswer": "The Unlikely Lad",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://music.apple.com/us/song/1442429810"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25745",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What is the title of the 2019 Salaam Remi track featuring both Nas and Amy Winehouse?",
+    "answers": [
+      "Cherry Wine",
+      "Half Time",
+      "Find My Love",
+      "Like Smoke"
+    ],
+    "correctAnswer": "Find My Love",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.udiscovermusic.com/news/amy-winehouse-and-nas-on-salaam-remi-song/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25746",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which ska band did Amy Winehouse join for a surprise performance at V Festival in 2009?",
+    "answers": [
+      "Madness",
+      "The Selecter",
+      "Bad Manners",
+      "The Specials"
+    ],
+    "correctAnswer": "The Specials",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://www.nme.com/news/music/the-specials-25-1317628"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25747",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song from Amy Winehouse's 2009 V Festival appearance with The Specials was released on their 2019 Record Store Day single?",
+    "answers": [
+      "You're Wondering Now",
+      "Ghost Town",
+      "A Message to You Rudy",
+      "Too Much Too Young"
+    ],
+    "correctAnswer": "You're Wondering Now",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Release variants",
+      "Source: https://www.banquetrecords.com/the-specials/10-commandments-you%27re-wondering-now-%5Brsd19%5D/7730550"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25748",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which of Amy Winehouse's albums was shortlisted for the 2004 Mercury Prize?",
+    "answers": [
+      "At the BBC",
+      "Frank",
+      "Back to Black",
+      "Lioness: Hidden Treasures"
+    ],
+    "correctAnswer": "Frank",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.independent.co.uk/arts-entertainment/music/news/shortlist-of-eccentrics-for-mercury-music-prize-553897.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25749",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Amy Winehouse album was shortlisted for the 2007 Mercury Prize?",
+    "answers": [
+      "Lioness: Hidden Treasures",
+      "At the BBC",
+      "Back to Black",
+      "Frank"
+    ],
+    "correctAnswer": "Back to Black",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.theguardian.com/music/2007/jul/17/amywinehouse"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25750",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Including her posthumous 2016 nomination, how many times had Amy Winehouse been nominated for the BRIT British Female Solo Artist award?",
+    "answers": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.brits.co.uk/news/2016/british-female-solo-artist-nominations-announced/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25751",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "In addition to her awards for recordings at the 2008 Grammys, which artist category did Amy Winehouse win?",
+    "answers": [
+      "Best New Artist",
+      "Best Contemporary Artist",
+      "Best International Artist",
+      "Best Breakthrough Performer"
+    ],
+    "correctAnswer": "Best New Artist",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25752",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song did Amy Winehouse sing on her first appearance on Later... with Jools Holland in 2003, as featured on At the BBC?",
+    "answers": [
+      "Know You Now",
+      "Stronger Than Me",
+      "Take the Box",
+      "In My Bed"
+    ],
+    "correctAnswer": "Stronger Than Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25753",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song did Amy Winehouse perform at the 2004 Mercury Prize ceremony, as featured on At the BBC?",
+    "answers": [
+      "In My Bed",
+      "Stronger Than Me",
+      "Take the Box",
+      "October Song"
+    ],
+    "correctAnswer": "Take the Box",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25754",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Apart from I Heard It Through the Grapevine, which song did Amy Winehouse perform with Paul Weller and Jools Holland at the 2006 Hootenanny?",
+    "answers": [
+      "Teach Me Tonight",
+      "Tenderly",
+      "I Should Care",
+      "Don't Go to Strangers"
+    ],
+    "correctAnswer": "Don't Go to Strangers",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25755",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which BBC concert venue is featured on the third disc of the audio-only At the BBC three-CD set?",
+    "answers": [
+      "Porchester Hall",
+      "Royal Albert Hall",
+      "Union Chapel",
+      "Shepherd's Bush Empire"
+    ],
+    "correctAnswer": "Porchester Hall",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Live performances",
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25756",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which UK garage producer remixed Fuck Me Pumps on the Remixes disc of Amy Winehouse's 2020 The Collection box set?",
+    "answers": [
+      "Todd Edwards",
+      "MJ Cole",
+      "Artful Dodger",
+      "Wookie"
+    ],
+    "correctAnswer": "MJ Cole",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Remixes",
+      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25757",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which producer is credited with the vocal remix of Back to Black on the Remixes disc of the 2020 The Collection box set?",
+    "answers": [
+      "Al Usher",
+      "Seiji",
+      "Mushtaq",
+      "MJ Cole"
+    ],
+    "correctAnswer": "Mushtaq",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Remixes",
+      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25758",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which remix team supplied a version of Love Is a Losing Game on the 2020 The Collection box set, alongside the Truth & Soul mix?",
+    "answers": [
+      "Freemasons",
+      "Soul Seekerz",
+      "Moto Blanco",
+      "Kardinal Beats"
+    ],
+    "correctAnswer": "Kardinal Beats",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Remixes",
+      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25759",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Complete the title of the Back to Black album track: Some Unholy ___.",
+    "answers": [
+      "War",
+      "Love",
+      "Night",
+      "Dream"
+    ],
+    "correctAnswer": "War",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Missing title words",
+      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25760",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Complete the title of the Lioness: Hidden Treasures track: Between the ___.",
+    "answers": [
+      "Years",
+      "Cheats",
+      "Lines",
+      "Sheets"
+    ],
+    "correctAnswer": "Cheats",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Missing title words",
+      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25761",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Complete the title of the Frank album track: What Is It About ___?",
+    "answers": [
+      "Life",
+      "You",
+      "Men",
+      "Love"
+    ],
+    "correctAnswer": "Men",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Missing title words",
+      "Source: https://us-store.amywinehouse.com/products/the-collection-5cd-box-set"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25762",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Who sculpted the bronze statue of Amy Winehouse unveiled in Camden in 2014?",
+    "answers": [
+      "Antony Gormley",
+      "Marc Quinn",
+      "David Mach",
+      "Scott Eaton"
+    ],
+    "correctAnswer": "Scott Eaton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Legacy",
+      "Source: https://amywinehousefoundation.org/2014/08/22/statue/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25763",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "At which Camden market was the permanent bronze statue of Amy Winehouse unveiled in 2014?",
+    "answers": [
+      "Stables Market",
+      "Inverness Street Market",
+      "Buck Street Market",
+      "Camden Lock Village"
+    ],
+    "correctAnswer": "Stables Market",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Legacy",
+      "Source: https://amywinehousefoundation.org/2014/08/22/statue/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25764",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "What is the name of the East London accommodation project for women in recovery opened in 2016 with the support of the Amy Winehouse Foundation?",
+    "answers": [
+      "Amy's Home",
+      "Amy's Place",
+      "Amy's House",
+      "Amy's Haven"
+    ],
+    "correctAnswer": "Amy's Place",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Legacy",
+      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
