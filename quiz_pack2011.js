@@ -4738,7 +4738,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early singles",
-      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=439126"
     ],
     "dailyEligible": true
   },
@@ -4761,7 +4762,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early singles",
-      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=439126"
     ],
     "dailyEligible": true
   },
@@ -4784,7 +4786,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Remixes",
-      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
+      "Source: https://www.banquetrecords.com/adele/hometown-glory-%28re-release%29/XLS374CD"
     ],
     "dailyEligible": true
   },
@@ -5245,8 +5248,7 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "MTV awards",
-      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv",
-      "Source: https://ir.paramount.com/news-releases/news-release-details/katy-perry-and-adele-are-musics-leading-ladies-2011-mtv-video"
+      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv"
     ],
     "dailyEligible": true
   },
@@ -5269,8 +5271,7 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "MTV awards",
-      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv",
-      "Source: https://ir.paramount.com/news-releases/news-release-details/katy-perry-and-adele-are-musics-leading-ladies-2011-mtv-video"
+      "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv"
     ],
     "dailyEligible": true
   },
@@ -5501,7 +5502,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
-      "Source: https://en.wikipedia.org/wiki/Adele_Live"
+      "Source: https://en.wikipedia.org/wiki/Adele_Live",
+      "Source: https://www.theguardian.com/music/2011/jun/03/new-band-civil-wars"
     ],
     "dailyEligible": true
   },
@@ -5735,7 +5737,8 @@ const questions = [
       "UK music",
       "Television",
       "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc",
-      "Source: https://www.televisionacademy.com/shows/adele-live-new-york-city"
+      "Source: https://www.televisionacademy.com/shows/adele-live-new-york-city",
+      "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752"
     ],
     "dailyEligible": true
   },
@@ -5759,7 +5762,8 @@ const questions = [
       "UK music",
       "Television",
       "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc",
-      "Source: https://www.televisionacademy.com/shows/adele-live-new-york-city"
+      "Source: https://www.televisionacademy.com/shows/adele-live-new-york-city",
+      "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752"
     ],
     "dailyEligible": true
   },
@@ -5947,7 +5951,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
-      "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752/"
+      "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752/",
+      "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752"
     ],
     "dailyEligible": true
   },
@@ -5993,7 +5998,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Q Awards",
-      "Source: https://news.sky.com/story/adele-leads-awards-shortlist-10485889"
+      "Source: https://news.sky.com/story/adele-leads-awards-shortlist-10485889",
+      "Source: https://www.stylist.co.uk/people/adele-storms-q-awards/13665"
     ],
     "dailyEligible": true
   },
@@ -6016,7 +6022,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Sales records",
-      "Source: https://www.officialcharts.com/chart-news/adele-s-25-is-officially-the-uk-s-biggest-selling-number-1-album-ever__12416/"
+      "Source: https://www.officialcharts.com/chart-news/adele-s-25-is-officially-the-uk-s-biggest-selling-number-1-album-ever__12416/",
+      "Source: https://www.officialcharts.com/chart-news/adeles-record-breaking-week-with-25-explained__12437/"
     ],
     "dailyEligible": true
   },
@@ -6062,7 +6069,8 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Sales records",
-      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
+      "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/",
+      "Source: https://www.officialcharts.com/chart-news/adeles-record-breaking-week-with-25-explained__12437/"
     ],
     "dailyEligible": true
   },
@@ -7086,7 +7094,7 @@ const questions = [
     "id": "music_25538",
     "category": "Music",
     "topic": "Adele",
-    "question": "Which actress arranged Adele's surprise reunion with her former teacher during An Audience with Adele?",
+    "question": "Which actress asked Adele about her inspirations before the surprise reunion with her former teacher during An Audience with Adele?",
     "answers": [
       "Emma Watson",
       "Jodie Comer",
@@ -7492,7 +7500,7 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
-      "Source: https://www.televisionacademy.com/features/news/mix/noah-mitz"
+      "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/"
     ],
     "dailyEligible": true
   }
