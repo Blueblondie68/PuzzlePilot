@@ -1591,7 +1591,7 @@ const questions = [
     "id": "music_25628",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "How many weeks had the original edition of Back to Black spent at number one on the main UK Albums Chart by December 2026, excluding the separately charted deluxe edition?",
+    "question": "According to Official Charts' 2015 retrospective, how many weeks had the original edition of Back to Black spent at number one on the UK Albums Chart, excluding the deluxe edition?",
     "answers": [
       "2",
       "6",
@@ -1606,7 +1606,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
+      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
     ],
     "dailyEligible": true
   },
@@ -1744,7 +1744,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1767,7 +1767,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1790,7 +1790,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1813,7 +1813,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1836,7 +1836,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1859,7 +1859,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1882,7 +1882,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -4466,7 +4466,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
     ],
     "dailyEligible": true
   },
@@ -4489,7 +4489,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
     ],
     "dailyEligible": true
   },
@@ -4512,7 +4512,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
     ],
     "dailyEligible": true
   },
@@ -4535,7 +4535,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
     ],
     "dailyEligible": true
   },
@@ -4926,7 +4926,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
     ],
     "dailyEligible": true
   },
@@ -4949,7 +4949,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
     ],
     "dailyEligible": true
   },
@@ -4972,7 +4972,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
-      "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
+      "Source: https://us-store.amywinehouse.com/products/amy-winehouse-at-the-bbc-3cd"
     ],
     "dailyEligible": true
   },
@@ -5065,6 +5065,259 @@ const questions = [
       "UK music",
       "Legacy",
       "Source: https://www.scott-eaton.com/2014/amy-winehouse-memorial-statue"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25779",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Camden venue hosted the Back to Black 20th-anniversary tribute concert on 21 October 2026?",
+    "answers": [
+      "Roundhouse",
+      "Electric Ballroom",
+      "KOKO",
+      "Jazz Cafe"
+    ],
+    "correctAnswer": "Roundhouse",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary concerts",
+      "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25780",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which singer performed the title song Back to Black at the October 2026 anniversary concert?",
+    "answers": [
+      "Terri Walker",
+      "Corinne Bailey Rae",
+      "Jorja Smith",
+      "Lianne La Havas"
+    ],
+    "correctAnswer": "Corinne Bailey Rae",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary concerts",
+      "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25781",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Canadian singer performed Rehab at the 2026 Roundhouse tribute concert?",
+    "answers": [
+      "Tate McRae",
+      "Nelly Furtado",
+      "Jessie Reyez",
+      "Alessia Cara"
+    ],
+    "correctAnswer": "Jessie Reyez",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary concerts",
+      "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25782",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which British girl group performed He Can Only Hold Her at the 2026 Back to Black tribute concert?",
+    "answers": [
+      "Little Mix",
+      "Sugababes",
+      "All Saints",
+      "FLO"
+    ],
+    "correctAnswer": "FLO",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary concerts",
+      "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25783",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song brought all the guest vocalists together at the finale of the October 2026 Roundhouse tribute?",
+    "answers": [
+      "Valerie",
+      "Rehab",
+      "Back to Black",
+      "Our Day Will Come"
+    ],
+    "correctAnswer": "Valerie",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary concerts",
+      "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25784",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which radio presenter was scheduled to broadcast performances from the 2026 Back to Black tribute concert on BBC Radio 2 on 26 October?",
+    "answers": [
+      "Trevor Nelson",
+      "Jo Whiley",
+      "Sara Cox",
+      "Zoe Ball"
+    ],
+    "correctAnswer": "Jo Whiley",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary concerts",
+      "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25785",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "How many previously unreleased demos were advertised for the 2026 Back to Black deluxe three-CD edition?",
+    "answers": [
+      "6",
+      "8",
+      "4",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary editions",
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25786",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which song on Back to Black was originally demoed under the title Fuckery, as revealed on the 2026 anniversary edition?",
+    "answers": [
+      "Some Unholy War",
+      "Just Friends",
+      "Addicted",
+      "Me & Mr Jones"
+    ],
+    "correctAnswer": "Me & Mr Jones",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary editions",
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25787",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which two original album photographers supplied previously unseen photographs for the 2026 anniversary edition of Back to Black?",
+    "answers": [
+      "Mischa Richter and Alex Lake",
+      "Phil Griffin and Harry Benson",
+      "Rankin and Annie Leibovitz",
+      "David LaChapelle and Terry O'Neill"
+    ],
+    "correctAnswer": "Mischa Richter and Alex Lake",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Anniversary editions",
+      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25788",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "Which Christmas song appears on the twelfth single in Amy Winehouse's 2020 12×7 singles box set?",
+    "answers": [
+      "Have Yourself a Merry Little Christmas",
+      "I Saw Mommy Kissing Santa Claus",
+      "Santa Baby",
+      "Winter Wonderland"
+    ],
+    "correctAnswer": "I Saw Mommy Kissing Santa Claus",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "B-sides",
+      "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25789",
+    "category": "Music",
+    "topic": "Amy Winehouse",
+    "question": "According to the BRIT Awards' 2016 nominations announcement, how many total BRIT nominations had Amy Winehouse received by that year?",
+    "answers": [
+      "6",
+      "10",
+      "8",
+      "5"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Amy Winehouse",
+      "Artist: Amy Winehouse",
+      "UK music",
+      "Awards",
+      "Source: https://www.brits.co.uk/news/2016/british-female-solo-artist-nominations-announced/"
     ],
     "dailyEligible": true
   }
