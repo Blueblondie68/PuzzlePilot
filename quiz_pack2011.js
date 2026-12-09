@@ -6288,6 +6288,283 @@ const questions = [
       "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25506",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Swedish House Mafia member produced a club mix of Adele's Hometown Glory?",
+    "answers": [
+      "Sebastian Ingrosso",
+      "Steve Angello",
+      "Axwell",
+      "Eric Prydz"
+    ],
+    "correctAnswer": "Axwell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Remixes",
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
+      "Source: https://www.chartsurfer.de/artist/adele/hometown-glory-song_uegnh.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25507",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which British teen drama featured Hometown Glory shortly before the song entered the UK chart in April 2008?",
+    "answers": [
+      "Misfits",
+      "Waterloo Road",
+      "The Inbetweeners",
+      "Skins"
+    ],
+    "correctAnswer": "Skins",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Television",
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25508",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who directed the live video issued for the 2008 re-release of Hometown Glory?",
+    "answers": [
+      "Paul Dugdale",
+      "Xavier Dolan",
+      "Sam Brown",
+      "Joe Talbot"
+    ],
+    "correctAnswer": "Paul Dugdale",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25509",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How old was Adele when she wrote Hometown Glory?",
+    "answers": [
+      "12",
+      "16",
+      "19",
+      "21"
+    ],
+    "correctAnswer": "16",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Early career",
+      "Source: https://en.wikipedia.org/wiki/Adele"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25510",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which 2021 Adele single matched Hello's ten-week spell at number one on the Billboard Hot 100?",
+    "answers": [
+      "Oh My God",
+      "I Drink Wine",
+      "Easy on Me",
+      "Can I Get It"
+    ],
+    "correctAnswer": "Easy on Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://digital.abcaudio.com/news/adeles-easy-me-joins-hello-her-longest-running-number-one"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25511",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was Adele's fifth number-one single on the Billboard Hot 100?",
+    "answers": [
+      "Hello",
+      "Skyfall",
+      "Set Fire to the Rain",
+      "Easy on Me"
+    ],
+    "correctAnswer": "Easy on Me",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://digital.abcaudio.com/news/adele-makes-it-look-easy-easy-me-tops-billboard-hot-100"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25512",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "At which position did Oh My God debut on the Billboard Hot 100 in November 2021?",
+    "answers": [
+      "5",
+      "1",
+      "10",
+      "15"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://radiox.cms.socastsrm.com/2021/11/29/adeles-easy-on-me-rebounds-for-fifth-week-atop-billboard-hot-100-oh-my-god-debuts-at-no-5/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25513",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which producer worked on both Hold On and Love Is a Game for Adele's fourth studio album?",
+    "answers": [
+      "Greg Kurstin",
+      "Inflo",
+      "Max Martin",
+      "Rick Rubin"
+    ],
+    "correctAnswer": "Inflo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25514",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which percussionist played bongos and vibraslap on Cry Your Heart Out?",
+    "answers": [
+      "Ash Soan",
+      "Questlove",
+      "Chris Dave",
+      "Steve Gadd"
+    ],
+    "correctAnswer": "Chris Dave",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25515",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who played piano on To Be Loved?",
+    "answers": [
+      "Dan Wilson",
+      "Greg Kurstin",
+      "Ludwig Göransson",
+      "Tobias Jesso Jr."
+    ],
+    "correctAnswer": "Tobias Jesso Jr.",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25516",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which recording studio in Stockholm is named among the recording locations for Can I Get It?",
+    "answers": [
+      "Källbacken Studios",
+      "Polar Studios",
+      "Atlantis Studio",
+      "Benny Anderssons Studio"
+    ],
+    "correctAnswer": "Källbacken Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "30",
+      "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25517",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many Best Pop Solo Performance Grammys had Adele won by the end of the 2023 ceremony?",
+    "answers": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Grammy Awards",
+      "Source: https://www.grammy.com/artists/adele/528/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
