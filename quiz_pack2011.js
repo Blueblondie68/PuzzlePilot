@@ -3795,6 +3795,466 @@ const questions = [
       "Source: https://www.grammy.com/news/adele-oral-history/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_25401",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Rolling in the Deep spend at number one on the US Billboard Hot 100?",
+    "answers": [
+      "3",
+      "7",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://radiox.cms.socastsrm.com/2021/10/15/adeles-biggest-billboard-hot-100-hits-rolling-in-the-deep-hello-more/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25402",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Set Fire to the Rain spend at number one on the US Billboard Hot 100?",
+    "answers": [
+      "4",
+      "6",
+      "2",
+      "8"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://radiox.cms.socastsrm.com/2021/10/15/adeles-biggest-billboard-hot-100-hits-rolling-in-the-deep-hello-more/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25403",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the US Billboard Hot 100 peak of Chasing Pavements?",
+    "answers": [
+      "2",
+      "12",
+      "31",
+      "21"
+    ],
+    "correctAnswer": "21",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://radiox.cms.socastsrm.com/2021/10/25/adeles-easy-on-me-blasts-to-no-1-on-billboard-hot-100/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25404",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele song topped Billboard's year-end Hot 100 for 2011?",
+    "answers": [
+      "Rolling in the Deep",
+      "Someone Like You",
+      "Set Fire to the Rain",
+      "Rumour Has It"
+    ],
+    "correctAnswer": "Rolling in the Deep",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://radiox.cms.socastsrm.com/2021/10/15/adeles-biggest-billboard-hot-100-hits-rolling-in-the-deep-hello-more/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25405",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Adele recording was the first song consisting solely of piano and vocals to top the Billboard Hot 100?",
+    "answers": [
+      "Hello",
+      "Someone Like You",
+      "Easy on Me",
+      "Turning Tables"
+    ],
+    "correctAnswer": "Someone Like You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://radiox.cms.socastsrm.com/2021/10/25/adeles-easy-on-me-blasts-to-no-1-on-billboard-hot-100/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25406",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "How many weeks did Hello spend at number one on the US Billboard Hot 100?",
+    "answers": [
+      "3",
+      "7",
+      "10",
+      "12"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "US charts",
+      "Source: https://chartiversary.com/artists/adele/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25407",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which Canadian filmmaker directed both Hello and Easy on Me for Adele?",
+    "answers": [
+      "Denis Villeneuve",
+      "David Cronenberg",
+      "Jean-Marc Vallée",
+      "Xavier Dolan"
+    ],
+    "correctAnswer": "Xavier Dolan",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://www.sonymusic.ca/press_release/12417"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25408",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which Canadian province was the music video for Easy on Me filmed?",
+    "answers": [
+      "Quebec",
+      "Ontario",
+      "Alberta",
+      "British Columbia"
+    ],
+    "correctAnswer": "Quebec",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://www.sonymusic.ca/press_release/12417"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25409",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "The opening of Adele's Easy on Me video revisits a house used in the video for which earlier single?",
+    "answers": [
+      "Rolling in the Deep",
+      "Hello",
+      "Someone Like You",
+      "Chasing Pavements"
+    ],
+    "correctAnswer": "Hello",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://www.sonymusic.ca/press_release/12417"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25410",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which director worked on both Rolling in the Deep and Oh My God for Adele?",
+    "answers": [
+      "Jake Nava",
+      "Patrick Daughters",
+      "Sam Brown",
+      "Phil Griffin"
+    ],
+    "correctAnswer": "Sam Brown",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://www.sonymusic.ca/press_release/new-adele-video-out-now-oh-my-god"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25411",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who was the cinematographer for Adele's black-and-white music video Oh My God?",
+    "answers": [
+      "Roger Deakins",
+      "Emmanuel Lubezki",
+      "Hoyte van Hoytema",
+      "Roman Vasyanov"
+    ],
+    "correctAnswer": "Roman Vasyanov",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://britishcinematographer.co.uk/roman-vasyanov-asc-rgc-on-lensing-adeles-oh-my-god-music-video/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25412",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which director of The Last Black Man in San Francisco made Adele's I Drink Wine video?",
+    "answers": [
+      "Joe Talbot",
+      "Barry Jenkins",
+      "Jordan Peele",
+      "Ryan Coogler"
+    ],
+    "correctAnswer": "Joe Talbot",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://www.sfchronicle.com/entertainment/music/article/how-adele-tapped-a-san-francisco-director-for-21185073.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25413",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Which fashion house designed Adele's sequinned gown in the I Drink Wine video?",
+    "answers": [
+      "Chanel",
+      "Valentino",
+      "Givenchy",
+      "Dior"
+    ],
+    "correctAnswer": "Valentino",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://www.sfchronicle.com/entertainment/music/article/how-adele-tapped-a-san-francisco-director-for-21185073.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25414",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Who directed the video for Send My Love (To Your New Lover)?",
+    "answers": [
+      "Sam Brown",
+      "Xavier Dolan",
+      "Patrick Daughters",
+      "Joe Talbot"
+    ],
+    "correctAnswer": "Patrick Daughters",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Send_My_Love_%28To_Your_New_Lover%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25415",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "In which city was the music video for Send My Love (To Your New Lover) filmed?",
+    "answers": [
+      "Paris",
+      "Los Angeles",
+      "Toronto",
+      "London"
+    ],
+    "correctAnswer": "London",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Send_My_Love_%28To_Your_New_Lover%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25416",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "Complete the title of Daniel Merriweather's duet with Adele: Water and a ___.",
+    "answers": [
+      "Flame",
+      "Fire",
+      "Dream",
+      "Rose"
+    ],
+    "correctAnswer": "Flame",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.officialcharts.com/songs/daniel-merriweather-ft-adele-water-and-a-flame/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25417",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the peak of Live at the Royal Albert Hall on the Official UK Music Video Chart?",
+    "answers": [
+      "1",
+      "2",
+      "5",
+      "10"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "Music video chart",
+      "Source: https://www.officialcharts.com/artist/3710/ADELE/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25418",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the peak of Rolling in the Deep on the Australian singles chart?",
+    "answers": [
+      "1",
+      "5",
+      "3",
+      "9"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/Adele_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25419",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the peak of Someone Like You on the German singles chart?",
+    "answers": [
+      "1",
+      "8",
+      "12",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/Adele_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_25420",
+    "category": "Music",
+    "topic": "Adele",
+    "question": "What was the peak of Set Fire to the Rain on the German singles chart?",
+    "answers": [
+      "6",
+      "1",
+      "11",
+      "16"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adele",
+      "Artist: Adele",
+      "UK music",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/Adele_discography"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
