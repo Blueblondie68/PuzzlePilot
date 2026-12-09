@@ -19,7 +19,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
+      "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
   },
@@ -42,7 +42,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
+      "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
   },
@@ -65,7 +65,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
+      "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
   },
@@ -88,7 +88,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
+      "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
   },
@@ -111,7 +111,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
+      "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
   },
@@ -134,7 +134,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
+      "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
   },
@@ -157,7 +157,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Record labels",
-      "Source: https://www.officialcharts.com/songs/adam-rickitt-i-breathe-again/"
+      "Source: https://en.wikipedia.org/wiki/I_Breathe_Again"
     ],
     "dailyEligible": true
   },
@@ -180,7 +180,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Album tracks",
-      "Source: https://music.amazon.com/albums/B07GBNNDTZ"
+      "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
   },
@@ -203,7 +203,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Missing title words",
-      "Source: https://music.amazon.com/albums/B07GBNNDTZ"
+      "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
   },
@@ -226,7 +226,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Missing title words",
-      "Source: https://music.amazon.com/albums/B07GBNNDTZ"
+      "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
   },
@@ -249,7 +249,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Missing title words",
-      "Source: https://music.amazon.com/albums/B07GBNNDTZ"
+      "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
   },
@@ -272,7 +272,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Album tracks",
-      "Source: https://music.amazon.com/albums/B07GBNNDTZ"
+      "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
   },
@@ -525,7 +525,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Remixes",
-      "Source: https://lostinthecharts.substack.com/p/adam-rickitt-i-breathe-again"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=371401"
     ],
     "dailyEligible": true
   },
@@ -548,7 +548,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Single editions",
-      "Source: https://lostinthecharts.substack.com/p/adam-rickitt-i-breathe-again"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=417355"
     ],
     "dailyEligible": true
   },
@@ -625,7 +625,7 @@ const questions = [
     "id": "music_26203",
     "category": "Music",
     "topic": "Adam Rickitt",
-    "question": "Which duo supplied a 12-inch mix of The Best Thing for its second UK CD single?",
+    "question": "Which duo supplied a 12-inch mix of Best Thing, included on a UK CD single in 2000?",
     "answers": [
       "The Shamen",
       "Phats & Small",
@@ -709,7 +709,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music television",
-      "Source: https://www.itv.com/news/2013-12-27/the-big-reunion-2014-line-up-revealed"
+      "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
     ],
     "dailyEligible": true
   },
@@ -732,7 +732,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music television",
-      "Source: https://www.digitalspy.com/tv/reality-tv/a541872/gareth-gates-dane-bowers-big-reunions-5th-story-in-first-picture/"
+      "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
     ],
     "dailyEligible": true
   },
@@ -755,7 +755,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music television",
-      "Source: https://www.digitalspy.com/tv/reality-tv/a541872/gareth-gates-dane-bowers-big-reunions-5th-story-in-first-picture/"
+      "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
     ],
     "dailyEligible": true
   },
@@ -778,7 +778,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music television",
-      "Source: https://www.digitalspy.com/tv/reality-tv/a541872/gareth-gates-dane-bowers-big-reunions-5th-story-in-first-picture/"
+      "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
     ],
     "dailyEligible": true
   },
@@ -801,7 +801,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Live performances",
-      "Source: https://www.itv.com/lorraine/articles/5th-story-big-reunion-boy-band-tour"
+      "Source: https://www.femalefirst.co.uk/tv/news/5th-story-perform-first-time-big-reunion-gig-425495.html"
     ],
     "dailyEligible": true
   },
@@ -824,7 +824,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Musical theatre",
-      "Source: https://www.whatsonstage.com/news/rent_18391/"
+      "Source: https://wgmtalent.com/actors/adam-rickitt"
     ],
     "dailyEligible": true
   },
@@ -893,7 +893,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recent releases",
-      "Source: https://music.amazon.com/tracks/B0HGSTTWFM"
+      "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
     ],
     "dailyEligible": true
   },
@@ -1108,7 +1108,7 @@ const questions = [
     "id": "music_26224",
     "category": "Music",
     "topic": "Adam Rickitt",
-    "question": "Who is credited with playing all the instruments on Take You High?",
+    "question": "Who is credited with playing all the instruments on the original album version of Take You High?",
     "answers": [
       "Tim Lever",
       "Tim Laws",
@@ -1169,7 +1169,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "B-sides",
-      "Source: https://lostinthecharts.substack.com/p/adam-rickitt-i-breathe-again"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=417355"
     ],
     "dailyEligible": true
   },
@@ -1238,7 +1238,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Singles",
-      "Source: https://pop-smith.com/adam-rickitt/"
+      "Source: https://pop-smith.com/adam-rickitt/?_wpnonce=2982a1f545&like_comment=5"
     ],
     "dailyEligible": true
   },
@@ -1284,7 +1284,7 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Irish charts",
-      "Source: https://justapedia.org/I_Breathe_Again"
+      "Source: https://en.wikipedia.org/wiki/I_Breathe_Again"
     ],
     "dailyEligible": true
   },
@@ -1377,6 +1377,121 @@ const questions = [
       "UK music",
       "Early career",
       "Source: https://www.qobuz.com/us-en/interpreter/adam-rickitt/71407"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26236",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Who co-wrote Everything My Heart Desires with Delgado and Johnny Jam?",
+    "answers": [
+      "Michael Jay",
+      "Michael Holmberg",
+      "Chris Braide",
+      "Paul Gendler"
+    ],
+    "correctAnswer": "Michael Jay",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Songwriting",
+      "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26237",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "At which London venue did 5th Story perform their first Big Reunion concert in February 2014?",
+    "answers": [
+      "Royal Albert Hall",
+      "Wembley Stadium",
+      "London Palladium",
+      "Hammersmith Apollo"
+    ],
+    "correctAnswer": "Hammersmith Apollo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Live performances",
+      "Source: https://www.femalefirst.co.uk/tv/news/5th-story-perform-first-time-big-reunion-gig-425495.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26238",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Which guitarist played on Adam Rickitt's 2026 acoustic recording of I Breathe Again?",
+    "answers": [
+      "Paul Gendler",
+      "Michael Holmberg",
+      "Daniel Wheeler",
+      "James Nisbett"
+    ],
+    "correctAnswer": "Daniel Wheeler",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26239",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "Who is credited with mixing and mastering the 2026 acoustic version of I Breathe Again?",
+    "answers": [
+      "Walter Turbitt",
+      "Jay Reynolds",
+      "Les Sharma",
+      "Dean Murphy"
+    ],
+    "correctAnswer": "Jay Reynolds",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26240",
+    "category": "Music",
+    "topic": "Adam Rickitt",
+    "question": "What was the Hungarian singles chart peak of I Breathe Again in 1999?",
+    "answers": [
+      "9",
+      "16",
+      "22",
+      "5"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adam Rickitt",
+      "Artist: Adam Rickitt",
+      "UK music",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/I_Breathe_Again"
     ],
     "dailyEligible": true
   }
