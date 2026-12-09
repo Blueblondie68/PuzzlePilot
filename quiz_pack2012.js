@@ -1591,7 +1591,7 @@ const questions = [
     "id": "music_25628",
     "category": "Music",
     "topic": "Amy Winehouse",
-    "question": "According to Official Charts' 2015 retrospective, how many weeks had the original edition of Back to Black spent at number one on the UK Albums Chart, excluding the deluxe edition?",
+    "question": "As of December 2026, how many weeks had Back to Black spent at number one on the main UK Albums Chart, excluding the separately listed deluxe edition?",
     "answers": [
       "2",
       "6",
@@ -1606,7 +1606,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
-      "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
+      "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
   },
@@ -1744,7 +1744,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1767,7 +1767,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1790,7 +1790,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1813,7 +1813,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1836,7 +1836,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1859,7 +1859,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -1882,7 +1882,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "2026 anniversary",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://www.universalmusic.ca/2026/08/25/amy-winehouse-celebrating-20th-anniversary-of-seminal-back-to-black-album-brand-new-3lp-3cd-digital-deluxe-reissue-with-alternative-artwork-plus-limited-edition-studio-album-variants/"
     ],
     "dailyEligible": true
   },
@@ -3448,8 +3448,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "US charts",
-      "Source: https://musicchartsarchive.com/artists/amy-winehouse",
-      "Source: https://www.chartvault.fm/artist/3944/amy-winehouse"
+      "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
   },
@@ -5225,7 +5224,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Anniversary editions",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -5248,7 +5247,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Anniversary editions",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
   },
@@ -5271,7 +5270,7 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Anniversary editions",
-      "Source: https://store.amywinehouse.com/collections/back-to-black/products/back-to-black-20-deluxe-3cd"
+      "Source: https://www.universalmusic.ca/2026/08/25/amy-winehouse-celebrating-20th-anniversary-of-seminal-back-to-black-album-brand-new-3lp-3cd-digital-deluxe-reissue-with-alternative-artwork-plus-limited-edition-studio-album-variants/"
     ],
     "dailyEligible": true
   },
