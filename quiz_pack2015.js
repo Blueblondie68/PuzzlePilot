@@ -1146,7 +1146,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Early releases",
-      "Source: https://www.worthlesstrash.co.uk/discography/A.html"
+      "Source: https://portuguesecharts.com/showitem.asp?cat=s&interpret=A+Flock+Of+Seagulls&titel=%28It%27s+Not+Me%29+Talking"
     ],
     "dailyEligible": true
   },
@@ -1721,7 +1721,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Archival recordings",
-      "Source: https://www.noise11.com/news/a-flock-of-seagulls-debut-expanded-to-3disc-set-20230218"
+      "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
   },
@@ -1744,7 +1744,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Archival recordings",
-      "Source: https://www.noise11.com/news/a-flock-of-seagulls-debut-expanded-to-3disc-set-20230218"
+      "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
   },
@@ -1767,7 +1767,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reissues",
-      "Source: https://www.noise11.com/news/a-flock-of-seagulls-debut-expanded-to-3disc-set-20230218"
+      "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
   },
@@ -1790,7 +1790,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Compilations",
-      "Source: https://townsendmusic.store/product/the-best-of-a-flock-of-seagulls-3cd"
+      "Source: https://www.roanrecords.co.uk/product/the-best-of-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
   },
@@ -1813,7 +1813,7 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Compilations",
-      "Source: https://townsendmusic.store/product/the-best-of-a-flock-of-seagulls-3cd"
+      "Source: https://www.roanrecords.co.uk/product/the-best-of-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
   },
@@ -2527,6 +2527,190 @@ const questions = [
       "UK music",
       "Compilations",
       "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26168",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which band's song Toiler on the Sea helped inspire the name A Flock of Seagulls, according to Mike Score?",
+    "answers": [
+      "The Stranglers",
+      "The Clash",
+      "The Damned",
+      "The Jam"
+    ],
+    "correctAnswer": "The Stranglers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Origins",
+      "Source: https://www.cavernclub.com/latest-news/cavern-spotlight-mike-score-from-a-flock-of-seagulls/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26169",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "In which country did I Ran (So Far Away) reach number one in 1982?",
+    "answers": [
+      "United Kingdom",
+      "New Zealand",
+      "United States",
+      "Australia"
+    ],
+    "correctAnswer": "Australia",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Australian charts",
+      "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26170",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "In which category did the band win its 1983 Grammy for D.N.A.?",
+    "answers": [
+      "Best New Artist",
+      "Best Pop Instrumental Performance",
+      "Best Rock Instrumental Performance",
+      "Best Rock Vocal Performance by a Duo or Group"
+    ],
+    "correctAnswer": "Best Rock Instrumental Performance",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Awards",
+      "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26171",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the UK Singles Chart peak of Who's That Girl (She's Got It)?",
+    "answers": [
+      "53",
+      "66",
+      "26",
+      "38"
+    ],
+    "correctAnswer": "66",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/a-flock-of-seagulls-whos-that-girl-shes-got-it/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26172",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the New Zealand singles chart peak of Transfer Affection?",
+    "answers": [
+      "43",
+      "32",
+      "7",
+      "33"
+    ],
+    "correctAnswer": "43",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "New Zealand charts",
+      "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26173",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "What was the New Zealand albums chart peak of The Story of a Young Heart?",
+    "answers": [
+      "6",
+      "5",
+      "30",
+      "36"
+    ],
+    "correctAnswer": "36",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "New Zealand charts",
+      "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26174",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "How many tracks are included on the three-CD Best Of collection released in November 2026?",
+    "answers": [
+      "52",
+      "60",
+      "43",
+      "30"
+    ],
+    "correctAnswer": "43",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Compilations",
+      "Source: https://www.roughtrade.com/product/a-flock-of-seagulls/the-best-of-a-flock-of-seagulls"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26175",
+    "category": "Music",
+    "topic": "A Flock of Seagulls",
+    "question": "Which BBC broadcaster's session opens the BBC session section of disc two of the 2023 debut album deluxe edition?",
+    "answers": [
+      "Janice Long",
+      "John Peel",
+      "Richard Skinner",
+      "Kid Jensen"
+    ],
+    "correctAnswer": "John Peel",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Flock of Seagulls",
+      "Artist: A Flock of Seagulls",
+      "UK music",
+      "Archival recordings",
+      "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
   }
