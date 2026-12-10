@@ -10319,6 +10319,406 @@ const questions = [
       "Source: https://www.officialcharts.com/songs/aerosmith-amazing/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27206",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which archive release features Aerosmith rehearsal recordings made in 1971?",
+    "answers": [
+      "1971: The Road Starts Hear",
+      "Live! Bootleg",
+      "Classics Live!",
+      "Rockin' the Joint"
+    ],
+    "correctAnswer": "1971: The Road Starts Hear",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Releases",
+      "Source: https://www.universalmusic.ca/2022/04/08/aerosmiths-earliest-known-rehearsal-recording/",
+      "Source: https://www.aerosmith.com/news/-------movin---------out---------from-the-upcoming--------aerosmith--the-road-starts-hear--------"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27207",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year was Aerosmith's '1971: The Road Starts Hear' first released for Record Store Day?",
+    "answers": [
+      "2019",
+      "2021",
+      "2020",
+      "2022"
+    ],
+    "correctAnswer": "2021",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Releases",
+      "Source: https://www.universalmusic.ca/2022/04/08/aerosmiths-earliest-known-rehearsal-recording/",
+      "Source: https://www.aerosmith.com/news/-------movin---------out---------from-the-upcoming--------aerosmith--the-road-starts-hear--------"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27208",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who made the original 1971 tape recording released as Aerosmith's 'The Road Starts Hear'?",
+    "answers": [
+      "Jack Douglas",
+      "Adrian Barber",
+      "Mark Lehman",
+      "Ray Colcord"
+    ],
+    "correctAnswer": "Mark Lehman",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording",
+      "Source: https://www.universalmusic.ca/2022/04/08/aerosmiths-earliest-known-rehearsal-recording/",
+      "Source: https://www.aerosmith.com/news/-------movin---------out---------from-the-upcoming--------aerosmith--the-road-starts-hear--------"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27209",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which manufacturer made Joe Perry's reel-to-reel tape machine used for the 1971 recordings on 'The Road Starts Hear'?",
+    "answers": [
+      "Revox",
+      "Sony",
+      "Akai",
+      "Wollensak"
+    ],
+    "correctAnswer": "Wollensak",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording",
+      "Source: https://www.universalmusic.ca/2022/04/08/aerosmiths-earliest-known-rehearsal-recording/",
+      "Source: https://www.aerosmith.com/news/-------movin---------out---------from-the-upcoming--------aerosmith--the-road-starts-hear--------"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27210",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Rolling Stone journalist wrote the liner notes for Aerosmith's '1971: The Road Starts Hear'?",
+    "answers": [
+      "David Fricke",
+      "David Wild",
+      "Cameron Crowe",
+      "Greil Marcus"
+    ],
+    "correctAnswer": "David Fricke",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Releases",
+      "Source: https://www.universalmusic.ca/2022/04/08/aerosmiths-earliest-known-rehearsal-recording/",
+      "Source: https://www.aerosmith.com/news/-------movin---------out---------from-the-upcoming--------aerosmith--the-road-starts-hear--------"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27211",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song from Aerosmith's 1971 archive recording was later recorded for 'Night in the Ruts'?",
+    "answers": [
+      "Mama Kin",
+      "Reefer Head Woman",
+      "Movin' Out",
+      "Somebody"
+    ],
+    "correctAnswer": "Reefer Head Woman",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Album tracks",
+      "Source: https://www.universalmusic.ca/2022/04/08/aerosmiths-earliest-known-rehearsal-recording/",
+      "Source: https://www.aerosmith.com/news/-------movin---------out---------from-the-upcoming--------aerosmith--the-road-starts-hear--------"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27212",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "How many tracks are on the expanded 2023 edition of Aerosmith's 'Greatest Hits'?",
+    "answers": [
+      "36",
+      "40",
+      "44",
+      "50"
+    ],
+    "correctAnswer": "44",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.universalmusic.ca/2023/06/20/aerosmith-unveil-career-spanning-compilation-greatest-hits-on-official-aerosmith-store-available-for-pre-order-now/",
+      "Source: https://www.aerosmith.com/news/announcing-aerosmith-s-ultimate-greatest-hits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27213",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song opens the standard 18-track CD of Aerosmith's 2023 'Greatest Hits'?",
+    "answers": [
+      "Dream On",
+      "Sweet Emotion",
+      "Walk This Way",
+      "Mama Kin"
+    ],
+    "correctAnswer": "Mama Kin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.universalmusic.ca/2023/06/20/aerosmith-unveil-career-spanning-compilation-greatest-hits-on-official-aerosmith-store-available-for-pre-order-now/",
+      "Source: https://www.aerosmith.com/news/announcing-aerosmith-s-ultimate-greatest-hits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27214",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song appears in a live version on the standard CD of Aerosmith's 2023 'Greatest Hits'?",
+    "answers": [
+      "Rag Doll",
+      "Pink",
+      "Dream On",
+      "Cryin'"
+    ],
+    "correctAnswer": "Rag Doll",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.universalmusic.ca/2023/06/20/aerosmith-unveil-career-spanning-compilation-greatest-hits-on-official-aerosmith-store-available-for-pre-order-now/",
+      "Source: https://www.aerosmith.com/news/announcing-aerosmith-s-ultimate-greatest-hits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27215",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Foo Fighters musician played drums during Aerosmith's return to the Hollywood Bowl on 29 October 2026?",
+    "answers": [
+      "Taylor Hawkins",
+      "Dave Grohl",
+      "Josh Freese",
+      "Pat Smear"
+    ],
+    "correctAnswer": "Dave Grohl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.jambase.com/article/aerosmith-hollywood-bowl-california-dream-on-video-setlist",
+      "Source: https://backstageaxxess.com/2026/11/aerosmith-friends-celebrate-two-sold-out-nights-at-the-hollywood-bowl-recap/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27216",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Aerosmith song did Joey Kramer return to perform at the Hollywood Bowl on 29 October 2026?",
+    "answers": [
+      "Dream On",
+      "Sweet Emotion",
+      "Walk This Way",
+      "Back in the Saddle"
+    ],
+    "correctAnswer": "Walk This Way",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.jambase.com/article/aerosmith-hollywood-bowl-california-dream-on-video-setlist",
+      "Source: https://backstageaxxess.com/2026/11/aerosmith-friends-celebrate-two-sold-out-nights-at-the-hollywood-bowl-recap/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27217",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which comedian hosted the opening night of 'California, Dream On: Aerosmith & Friends' on 29 October 2026?",
+    "answers": [
+      "Chris Rock",
+      "Jimmy Fallon",
+      "Conan O'Brien",
+      "Bill Burr"
+    ],
+    "correctAnswer": "Bill Burr",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.jambase.com/article/aerosmith-hollywood-bowl-california-dream-on-video-setlist",
+      "Source: https://backstageaxxess.com/2026/11/aerosmith-friends-celebrate-two-sold-out-nights-at-the-hollywood-bowl-recap/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27218",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who served as musical director for the opening night of Aerosmith's 2026 Hollywood Bowl celebration?",
+    "answers": [
+      "Don Was",
+      "Bob Rock",
+      "Rick Rubin",
+      "Jack Douglas"
+    ],
+    "correctAnswer": "Don Was",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.jambase.com/article/aerosmith-hollywood-bowl-california-dream-on-video-setlist",
+      "Source: https://backstageaxxess.com/2026/11/aerosmith-friends-celebrate-two-sold-out-nights-at-the-hollywood-bowl-recap/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27219",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which actor joined Aerosmith on guitar for 'Train Kept A-Rollin'' at the Hollywood Bowl on 29 October 2026?",
+    "answers": [
+      "Kevin Bacon",
+      "Johnny Depp",
+      "Jack Black",
+      "Keanu Reeves"
+    ],
+    "correctAnswer": "Johnny Depp",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.jambase.com/article/aerosmith-hollywood-bowl-california-dream-on-video-setlist",
+      "Source: https://backstageaxxess.com/2026/11/aerosmith-friends-celebrate-two-sold-out-nights-at-the-hollywood-bowl-recap/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27220",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which rock band performed 'Nobody's Fault', 'Last Child' and 'Seasons of Wither' at Aerosmith's Hollywood Bowl tribute on 29 October 2026?",
+    "answers": [
+      "Heart",
+      "The Black Crowes",
+      "Guns N' Roses",
+      "Kiss"
+    ],
+    "correctAnswer": "Guns N' Roses",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.jambase.com/article/aerosmith-hollywood-bowl-california-dream-on-video-setlist",
+      "Source: https://backstageaxxess.com/2026/11/aerosmith-friends-celebrate-two-sold-out-nights-at-the-hollywood-bowl-recap/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27221",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which rock band featuring Ann and Nancy Wilson performed 'Janie's Got a Gun' at Aerosmith's Hollywood Bowl tribute on 29 October 2026?",
+    "answers": [
+      "Fleetwood Mac",
+      "The Pretenders",
+      "Blondie",
+      "Heart"
+    ],
+    "correctAnswer": "Heart",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.jambase.com/article/aerosmith-hollywood-bowl-california-dream-on-video-setlist",
+      "Source: https://backstageaxxess.com/2026/11/aerosmith-friends-celebrate-two-sold-out-nights-at-the-hollywood-bowl-recap/"
+    ],
+    "dailyEligible": true
   }
 ];
 
