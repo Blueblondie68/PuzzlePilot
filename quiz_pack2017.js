@@ -525,7 +525,7 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Career",
-      "Source: https://www.classicpopmag.com/features/adamski-interview-killer/"
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
   },
@@ -1200,7 +1200,7 @@ const questions = [
     "id": "music_26293",
     "category": "Music",
     "topic": "Adamski",
-    "question": "Which track appeared on the B-side of Adamski's debut single N-R-G?",
+    "question": "Which track appeared on the B-side of the original UK 7-inch single N-R-G?",
     "answers": [
       "M25",
       "I Love Teknology",
@@ -1215,7 +1215,7 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Singles",
-      "Source: https://en.wikipedia.org/wiki/N-R-G"
+      "Source: https://uk.rarevinyl.com/products/adamski-n-r-g-uk-7-inch-vinyl-single-mca1386-301970"
     ],
     "dailyEligible": true
   },
@@ -1591,7 +1591,7 @@ const questions = [
     "id": "music_26310",
     "category": "Music",
     "topic": "Adamski",
-    "question": "Which nickname did Adamski originally intend as the title of the track released as Squiggy Groove?",
+    "question": "What title had Adamski intended for the track released as Squiggy Groove, before the label misspelled it?",
     "answers": [
       "Squidgy Groove",
       "Squeaky Groove",
@@ -2480,7 +2480,8 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Live performances",
-      "Source: https://en.wikipedia.org/wiki/Brit_Awards_1991"
+      "Source: https://en.wikipedia.org/wiki/Brit_Awards_1991",
+      "Source: https://www.brits.co.uk/news/2010/the-brits-hit-30"
     ],
     "dailyEligible": true
   },
@@ -2511,7 +2512,7 @@ const questions = [
     "id": "music_26350",
     "category": "Music",
     "topic": "Adamski",
-    "question": "Complete the title of the other track on Adamski's Black Star Acid EP: Baby Let's Play ___.",
+    "question": "Complete the title of the third track listed on the label's Black Star Acid EP release page: Baby Let's Play ___.",
     "answers": [
       "Disco",
       "Techno",
@@ -2757,6 +2758,52 @@ const questions = [
       "UK music",
       "Charity",
       "Source: https://linktr.ee/officialadamski"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26361",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which Elvis Presley hit did Adamski rework as The Space Jungle?",
+    "answers": [
+      "Hound Dog",
+      "Blue Suede Shoes",
+      "All Shook Up",
+      "Jailhouse Rock"
+    ],
+    "correctAnswer": "All Shook Up",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Cover versions",
+      "Source: https://jameshamiltonsdiscopage.com/1990/09/08/september-8-1990-maestro-fresh-wes-adamski-seduction-lost-entity-n-w-a/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26362",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "What title was given to the instrumental version on the original UK single of The Space Jungle?",
+    "answers": [
+      "Space Trip",
+      "All Shook Down",
+      "All Shook Out",
+      "Earthquake Dub"
+    ],
+    "correctAnswer": "All Shook Down",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Singles",
+      "Source: https://www.energyflash.co.uk/catalogue/title.phtml?product_id=220926"
     ],
     "dailyEligible": true
   }
