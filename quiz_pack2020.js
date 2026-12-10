@@ -2590,7 +2590,7 @@ const questions = [
     "id": "music_26901",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who suggested that Run-DMC record a version of 'Walk This Way' with the original rock musicians?",
+    "question": "Which producer proposed that Run-DMC remake Aerosmith's 'Walk This Way' in 1986?",
     "answers": [
       "Rick Rubin",
       "Quincy Jones",
@@ -2607,7 +2607,9 @@ const questions = [
       "Rock",
       "Collaborations",
       "Source: https://www.theguardian.com/music/musicblog/2016/jul/04/walk-this-way-run-dmc-aerosmith",
-      "Source: https://www.musicradar.com/artists/bands/he-played-a-solo-that-i-thought-was-not-great-i-said-i-feel-like-you-could-do-better-what-rick-rubin-told-legendary-guitarist-joe-perry-during-the-recording-of-run-dmc-and-aerosmiths-mega-hit-collaboration-walk-this-way"
+      "Source: https://www.musicradar.com/artists/bands/he-played-a-solo-that-i-thought-was-not-great-i-said-i-feel-like-you-could-do-better-what-rick-rubin-told-legendary-guitarist-joe-perry-during-the-recording-of-run-dmc-and-aerosmiths-mega-hit-collaboration-walk-this-way",
+      "Source: https://blogs.loc.gov/now-see-hear/2021/03/on-the-recording-registry-raisin-hell-by-run-dmc-1986/",
+      "Source: https://www.washingtonpost.com/graphics/lifestyle/walk-this-way/"
     ],
     "dailyEligible": true
   },
@@ -2632,7 +2634,8 @@ const questions = [
       "Rock",
       "Collaborations",
       "Source: https://www.independent.co.uk/arts-entertainment/music/changing-the-way-we-walk-how-aerosmith-and-rundmc-made-walk-this-way-a7049886.html",
-      "Source: https://www.musicradar.com/artists/bands/he-played-a-solo-that-i-thought-was-not-great-i-said-i-feel-like-you-could-do-better-what-rick-rubin-told-legendary-guitarist-joe-perry-during-the-recording-of-run-dmc-and-aerosmiths-mega-hit-collaboration-walk-this-way"
+      "Source: https://www.musicradar.com/artists/bands/he-played-a-solo-that-i-thought-was-not-great-i-said-i-feel-like-you-could-do-better-what-rick-rubin-told-legendary-guitarist-joe-perry-during-the-recording-of-run-dmc-and-aerosmiths-mega-hit-collaboration-walk-this-way",
+      "Source: https://blogs.loc.gov/now-see-hear/2021/03/on-the-recording-registry-raisin-hell-by-run-dmc-1986/"
     ],
     "dailyEligible": true
   },
@@ -2656,7 +2659,8 @@ const questions = [
       "American music",
       "Rock",
       "Music videos",
-      "Source: https://www.independent.co.uk/arts-entertainment/music/changing-the-way-we-walk-how-aerosmith-and-rundmc-made-walk-this-way-a7049886.html"
+      "Source: https://www.independent.co.uk/arts-entertainment/music/changing-the-way-we-walk-how-aerosmith-and-rundmc-made-walk-this-way-a7049886.html",
+      "Source: https://www.washingtonpost.com/graphics/lifestyle/walk-this-way/"
     ],
     "dailyEligible": true
   },
@@ -2664,7 +2668,7 @@ const questions = [
     "id": "music_26904",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the UK Singles Chart peak of the 1986 Run-DMC and Aerosmith collaboration?",
+    "question": "What was the UK Singles Chart peak of Run-DMC and Aerosmith's 1986 version of 'Walk This Way'?",
     "answers": [
       "12",
       "8",
@@ -2704,7 +2708,8 @@ const questions = [
       "American music",
       "Rock",
       "Charts",
-      "Source: https://en.wikipedia.org/wiki/Walk_This_Way"
+      "Source: https://en.wikipedia.org/wiki/Walk_This_Way",
+      "Source: https://blogs.loc.gov/now-see-hear/2021/03/on-the-recording-registry-raisin-hell-by-run-dmc-1986/"
     ],
     "dailyEligible": true
   },
@@ -2736,7 +2741,7 @@ const questions = [
     "id": "music_26907",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which 1987 studio album marked the band's major commercial comeback?",
+    "question": "Which 1987 Aerosmith studio album marked their major commercial comeback?",
     "answers": [
       "Get a Grip",
       "Done with Mirrors",
@@ -2753,7 +2758,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
-      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits"
+      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits",
+      "Source: https://www.allmusic.com/album/permanent-vacation-r180/credits"
     ],
     "dailyEligible": true
   },
@@ -2778,7 +2784,8 @@ const questions = [
       "Rock",
       "Recording credits",
       "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
-      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits"
+      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits",
+      "Source: https://www.qobuz.com/us-en/album/permanent-vacation-aerosmith/0060694930962"
     ],
     "dailyEligible": true
   },
@@ -2811,7 +2818,7 @@ const questions = [
     "id": "music_26910",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which musician engineered 'Permanent Vacation' before later producing albums for Metallica?",
+    "question": "Which engineer on Aerosmith's 'Permanent Vacation' later produced albums for Metallica?",
     "answers": [
       "Mike Fraser",
       "George Marino",
@@ -2827,7 +2834,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html"
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
+      "Source: https://www.qobuz.com/us-en/album/permanent-vacation-aerosmith/0060694930962"
     ],
     "dailyEligible": true
   },
@@ -2859,7 +2867,7 @@ const questions = [
     "id": "music_26912",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which outside songwriter co-wrote 'Angel' with Steven Tyler?",
+    "question": "Which outside songwriter co-wrote Aerosmith's 'Angel' with Steven Tyler?",
     "answers": [
       "Diane Warren",
       "Desmond Child",
@@ -2876,7 +2884,9 @@ const questions = [
       "Rock",
       "Songwriting",
       "Source: https://www.musicradar.com/artists/steven-started-singing-cruisin-for-the-ladies-i-said-thats-really-bad-i-dont-think-van-halen-would-put-that-on-the-b-side-of-their-worst-record-when-aerosmith-got-schooled-by-hit-songwriter-desmond-child",
-      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits"
+      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits",
+      "Source: https://desmondchild.com/discography/1980s/",
+      "Source: https://www.qobuz.com/us-en/album/permanent-vacation-aerosmith/0060694930962"
     ],
     "dailyEligible": true
   },
@@ -2884,7 +2894,7 @@ const questions = [
     "id": "music_26913",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which female songwriter shares a credit on 'Rag Doll'?",
+    "question": "Which songwriter shares a writing credit on Aerosmith's 'Rag Doll' alongside Tyler, Perry and Vallance?",
     "answers": [
       "Holly Knight",
       "Diane Warren",
@@ -2902,7 +2912,9 @@ const questions = [
       "Songwriting",
       "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits",
       "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
-      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29"
+      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29",
+      "Source: https://www.allmusic.com/album/permanent-vacation-r180/credits",
+      "Source: https://www.qobuz.com/us-en/album/permanent-vacation-aerosmith/0060694930962"
     ],
     "dailyEligible": true
   },
@@ -2910,7 +2922,7 @@ const questions = [
     "id": "music_26914",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which musician co-wrote 'Hangman Jury', 'Magic Touch', 'Rag Doll' and 'Simoriah'?",
+    "question": "Which musician co-wrote Aerosmith's 'Hangman Jury', 'Magic Touch', 'Rag Doll' and 'Simoriah'?",
     "answers": [
       "Desmond Child",
       "Rick Rubin",
@@ -2926,7 +2938,8 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html"
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
+      "Source: https://aerosmithsetlists.com/album/13/permanent-vacation"
     ],
     "dailyEligible": true
   },
@@ -2934,7 +2947,7 @@ const questions = [
     "id": "music_26915",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1987 track 'Heart's Done ___'.",
+    "question": "Complete the title of Aerosmith's 1987 track 'Heart's Done ___'.",
     "answers": [
       "Good",
       "Enough",
@@ -2951,7 +2964,9 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.musicradar.com/artists/steven-started-singing-cruisin-for-the-ladies-i-said-thats-really-bad-i-dont-think-van-halen-would-put-that-on-the-b-side-of-their-worst-record-when-aerosmith-got-schooled-by-hit-songwriter-desmond-child",
-      "Source: https://www.aerosmithsetlists.com/album.php?album=13"
+      "Source: https://www.aerosmithsetlists.com/album.php?album=13",
+      "Source: https://www.qobuz.com/us-en/album/permanent-vacation-aerosmith/0060694930962",
+      "Source: https://aerosmithsetlists.com/album/13/permanent-vacation"
     ],
     "dailyEligible": true
   },
@@ -2959,7 +2974,7 @@ const questions = [
     "id": "music_26916",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1987 track 'Hangman ___'.",
+    "question": "Complete the title of Aerosmith's 1987 track 'Hangman ___'.",
     "answers": [
       "Song",
       "Jury",
@@ -2976,7 +2991,9 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
-      "Source: https://www.aerosmithsetlists.com/album.php?album=13"
+      "Source: https://www.aerosmithsetlists.com/album.php?album=13",
+      "Source: https://www.qobuz.com/us-en/album/permanent-vacation-aerosmith/0060694930962",
+      "Source: https://aerosmithsetlists.com/album/13/permanent-vacation"
     ],
     "dailyEligible": true
   },
@@ -2984,7 +3001,7 @@ const questions = [
     "id": "music_26917",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1987 track 'Magic ___'.",
+    "question": "Complete the title of Aerosmith's 1987 track 'Magic ___'.",
     "answers": [
       "Touch",
       "Night",
@@ -3001,7 +3018,9 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
-      "Source: https://www.aerosmithsetlists.com/album.php?album=13"
+      "Source: https://www.aerosmithsetlists.com/album.php?album=13",
+      "Source: https://www.qobuz.com/us-en/album/permanent-vacation-aerosmith/0060694930962",
+      "Source: https://aerosmithsetlists.com/album/13/permanent-vacation"
     ],
     "dailyEligible": true
   },
@@ -3051,7 +3070,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
-      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29"
+      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -3076,7 +3096,9 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.pro-quo.com/aerosmith/discography.html",
-      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography"
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://www.chartvault.fm/song/1735/dude-looks-like-a-lady-aerosmith"
     ],
     "dailyEligible": true
   },
@@ -3101,7 +3123,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.pro-quo.com/aerosmith/discography.html",
-      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography"
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -3126,7 +3149,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.pro-quo.com/aerosmith/discography.html",
-      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography"
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -3134,7 +3158,7 @@ const questions = [
     "id": "music_26923",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song appeared on the B-side of the single 'Angel'?",
+    "question": "Which song appeared on the B-side of Aerosmith's 1988 US seven-inch single of 'Angel' (Geffen 7-28249)?",
     "answers": [
       "Simoriah",
       "Hangman Jury",
@@ -3150,7 +3174,9 @@ const questions = [
       "American music",
       "Rock",
       "B-sides",
-      "Source: https://en.wikipedia.org/wiki/Angel_%28Aerosmith_song%29"
+      "Source: https://en.wikipedia.org/wiki/Angel_%28Aerosmith_song%29",
+      "Source: https://www.classic45s.com/products/angel-girl-keeps-coming-apart-3",
+      "Source: https://www.austriancharts.at/showitem.asp?cat=s&interpret=Aerosmith&titel=Angel"
     ],
     "dailyEligible": true
   },
@@ -3158,7 +3184,7 @@ const questions = [
     "id": "music_26924",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which band supported the group on part of their 1988 Permanent Vacation Tour?",
+    "question": "Which band supported Aerosmith on part of their 1988 Permanent Vacation Tour?",
     "answers": [
       "Soundgarden",
       "Guns N' Roses",
@@ -3174,7 +3200,8 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_Tour"
+      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_Tour",
+      "Source: https://www.loudersound.com/features/guns-n-roses-appetite-for-destruction-story-behind-album"
     ],
     "dailyEligible": true
   },
@@ -3198,7 +3225,9 @@ const questions = [
       "American music",
       "Rock",
       "Video releases",
-      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29"
+      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29",
+      "Source: https://www.rockthisway.net/store/aerosmithstore.htm",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
     ],
     "dailyEligible": true
   },
