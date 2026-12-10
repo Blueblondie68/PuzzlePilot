@@ -5745,7 +5745,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Band history",
-      "Source: https://bonscottofficial.com/history/"
+      "Source: https://bonscottofficial.com/history/",
+      "Source: https://www.officialcharts.com/artist/16970/ac-dc/"
     ],
     "dailyEligible": true
   },
@@ -5877,7 +5878,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Band history",
-      "Source: https://bonscottofficial.com/history/"
+      "Source: https://bonscottofficial.com/history/",
+      "Source: https://www.abc.net.au/listen/programs/adelaide-breakfast/recorder/104474418"
     ],
     "dailyEligible": true
   },
@@ -6075,7 +6077,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Band history",
-      "Source: https://www.radiox.co.uk/classic-rock/ac-dc-why-angus-young-wears-a-school-boy-uniform/"
+      "Source: https://www.radiox.co.uk/classic-rock/ac-dc-why-angus-young-wears-a-school-boy-uniform/",
+      "Source: https://www.nfsa.gov.au/collection/item/schoolboy-cap-worn-angus-young-acdc"
     ],
     "dailyEligible": true
   },
@@ -6097,7 +6100,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Band history",
-      "Source: https://www.radiox.co.uk/classic-rock/ac-dc-why-angus-young-wears-a-school-boy-uniform/"
+      "Source: https://www.radiox.co.uk/classic-rock/ac-dc-why-angus-young-wears-a-school-boy-uniform/",
+      "Source: https://www.nme.com/features/celebrating-35-years-of-back-in-black-the-abcd-of-acdc-757284"
     ],
     "dailyEligible": true
   },
@@ -6119,7 +6123,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Band history",
-      "Source: https://www.radiox.co.uk/classic-rock/ac-dc-why-angus-young-wears-a-school-boy-uniform/"
+      "Source: https://www.radiox.co.uk/classic-rock/ac-dc-why-angus-young-wears-a-school-boy-uniform/",
+      "Source: https://www.loudersound.com/features/it-could-have-been-a-gorilla-suit-how-angus-young-became-rocks-most-iconic-schoolboy"
     ],
     "dailyEligible": true
   },
@@ -6141,7 +6146,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Certifications",
-      "Source: https://blabbermouth.net/news/ac-dcs-back-in-black-certified-26-times-platinum-in-u-s"
+      "Source: https://blabbermouth.net/news/ac-dcs-back-in-black-certified-26-times-platinum-in-u-s",
+      "Source: https://www.theprp.com/2024/07/08/news/ac-dcs-catalog-lands-new-diamond-multi-platinum-certifications-in-the-united-states/"
     ],
     "dailyEligible": true
   },
@@ -6163,7 +6169,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Certifications",
-      "Source: https://au.rollingstone.com/music/music-news/acdc-eagles-us-record-riaa-66192/"
+      "Source: https://au.rollingstone.com/music/music-news/acdc-eagles-us-record-riaa-66192/",
+      "Source: https://www.noise11.com/news/ac-dc-back-in-back-awarded-27th-platinum-award-20240823"
     ],
     "dailyEligible": true
   },
@@ -6251,7 +6258,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Certifications",
-      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Back+in+Black"
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Back+in+Black",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Back+in+Black+AC%2FDC"
     ],
     "dailyEligible": true
   },
@@ -6273,7 +6281,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "B-sides",
-      "Source: https://www.acdc.com/on-this-day-1990-3/"
+      "Source: https://www.acdc.com/on-this-day-1990-3/",
+      "Source: https://www.highwaytoacdc.com/index.php?zone=singles%2Findex"
     ],
     "dailyEligible": true
   },
@@ -6317,7 +6326,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "B-sides",
-      "Source: https://highwaytoacdc.com/index.php?rubrique=singles"
+      "Source: https://highwaytoacdc.com/index.php?rubrique=singles",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=AC%2FDC&page=39"
     ],
     "dailyEligible": true
   },
@@ -6325,7 +6335,7 @@ const questions = [
     "id": "music_26781",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Which song appeared on the B-side of the UK 7-inch edition of Are You Ready?",
+    "question": "Which song was paired with Are You Ready on the UK Atco B8830 7-inch single?",
     "answers": [
       "Moneytalks",
       "Fire Your Guns",
@@ -6339,7 +6349,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "B-sides",
-      "Source: https://highwaytoacdc.com/index.php?rubrique=singles"
+      "Source: https://highwaytoacdc.com/index.php?rubrique=singles",
+      "Source: https://www.highwaytoacdc.com/index.php?zone=singles%2Findex"
     ],
     "dailyEligible": true
   },
@@ -6361,7 +6372,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Music videos",
-      "Source: https://www.officialcharts.com/songs/acdc-thunderstruck/"
+      "Source: https://www.officialcharts.com/songs/acdc-thunderstruck/",
+      "Source: https://blabbermouth.net/news/ac-dcs-thunderstruck-video-surpasses-one-billion-views-on-youtube"
     ],
     "dailyEligible": true
   },
@@ -6383,7 +6395,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Music videos",
-      "Source: https://www.officialcharts.com/songs/acdc-thunderstruck/"
+      "Source: https://www.officialcharts.com/songs/acdc-thunderstruck/",
+      "Source: https://blabbermouth.net/news/ac-dcs-thunderstruck-video-surpasses-one-billion-views-on-youtube"
     ],
     "dailyEligible": true
   },
@@ -6471,7 +6484,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Soundtracks",
-      "Source: https://musicbrainz.org/release/6a69316c-c0f8-3398-b97e-92c88d8cc2c6"
+      "Source: https://musicbrainz.org/release/6a69316c-c0f8-3398-b97e-92c88d8cc2c6",
+      "Source: https://www.allmusic.com/album/who-made-who-mw0000649806"
     ],
     "dailyEligible": true
   },
@@ -6493,7 +6507,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "DVD releases",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=232"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=232",
+      "Source: https://www.allmusic.com/album/the-family-jewels-mw0001419092"
     ],
     "dailyEligible": true
   },
@@ -6501,7 +6516,7 @@ const questions = [
     "id": "music_26789",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Who produced the original Family Jewels DVD collection?",
+    "question": "Who is credited as producer of the original 2005 Family Jewels video collection?",
     "answers": [
       "David Mallet",
       "Mike Fraser",
@@ -6515,7 +6530,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "DVD credits",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=232"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=232",
+      "Source: https://www.allmusic.com/album/the-family-jewels-mw0001419092"
     ],
     "dailyEligible": true
   },
@@ -6537,7 +6553,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "DVD releases",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=232"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=232",
+      "Source: https://recordtribe.com/albums/ac-dc-family-jewels/"
     ],
     "dailyEligible": true
   },
@@ -6559,7 +6576,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "DVD releases",
-      "Source: https://www.acdc.com/on-this-day-2007/"
+      "Source: https://www.acdc.com/on-this-day-2007/",
+      "Source: https://www.allmusic.com/album/plug-me-in-mw0001166347"
     ],
     "dailyEligible": true
   },
@@ -6647,7 +6665,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Missing words",
-      "Source: https://www.acdc.com/music/"
+      "Source: https://www.acdc.com/music/",
+      "Source: https://shop.acdc.com/products/ac-dc-ballbreaker-gold-vinyl"
     ],
     "dailyEligible": true
   },
@@ -6669,7 +6688,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Band history",
-      "Source: https://www.bluepierecords.com/news/dave-evans-ignites-the-ac-dc-legacy-from-the-raw-energy-of-1973-to-the-timeless-thunder-of-rock-n-roll/"
+      "Source: https://www.bluepierecords.com/news/dave-evans-ignites-the-ac-dc-legacy-from-the-raw-energy-of-1973-to-the-timeless-thunder-of-rock-n-roll/",
+      "Source: https://daveevansrocks.net/about/"
     ],
     "dailyEligible": true
   },
@@ -6691,7 +6711,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Band history",
-      "Source: https://daveevansrocks.net/about/"
+      "Source: https://daveevansrocks.net/about/",
+      "Source: https://en.wikipedia.org/wiki/Dave_Evans_(singer)"
     ],
     "dailyEligible": true
   },
@@ -6721,7 +6742,7 @@ const questions = [
     "id": "music_26799",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Which Canadian certification did You Shook Me All Night Long receive on 2 April 2024, exceeding its nine-times-platinum award on the same date?",
+    "question": "What was the highest Canadian single certification awarded to You Shook Me All Night Long on 2 April 2024?",
     "answers": [
       "Gold",
       "Triple platinum",
