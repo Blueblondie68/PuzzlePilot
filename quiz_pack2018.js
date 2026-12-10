@@ -2419,6 +2419,292 @@ const questions = [
       "Source: https://puscifer.com/products/cinquanta-a-50th-birthday-celebration-for-maynard-james-keenan"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26473",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "At which Los Angeles venue did A Perfect Circle make their live debut in August 1999?",
+    "answers": [
+      "Troubadour",
+      "Key Club",
+      "Roxy Theatre",
+      "Viper Room"
+    ],
+    "correctAnswer": "Viper Room",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Live performances",
+      "Source: https://www.allmusic.com/artist/a-perfect-circle-mn0000479149/awards"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26474",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which band did A Perfect Circle support on the Fragility 2.0 tour in 2000?",
+    "answers": [
+      "Deftones",
+      "Queens of the Stone Age",
+      "Nine Inch Nails",
+      "Tool"
+    ],
+    "correctAnswer": "Nine Inch Nails",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Tours",
+      "Source: https://news.pollstar.com/2000/07/14/a-perfect-circle-goes-tooling-around-america/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26475",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "In which US city did the original Sessanta tour open in April 2024?",
+    "answers": [
+      "Denver",
+      "Boston",
+      "Chicago",
+      "Los Angeles"
+    ],
+    "correctAnswer": "Boston",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Tours",
+      "Source: https://artsfuse.org/290157/concert-review-the-sessanta-tour-three-of-alt-rocks-top-tier-bands-triumphant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26476",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which birthday of Maynard James Keenan was celebrated by the original Sessanta tour?",
+    "answers": [
+      "60th",
+      "40th",
+      "50th",
+      "65th"
+    ],
+    "correctAnswer": "60th",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Tours",
+      "Source: https://www.vanandelarena.com/press_release.aspx?p=303"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26477",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Canadian certification did A Perfect Circle's aMOTION DVD receive on 6 December 2004?",
+    "answers": [
+      "Platinum",
+      "Double platinum",
+      "Diamond",
+      "Gold"
+    ],
+    "correctAnswer": "Gold",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=+A+Perfect+Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26478",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Canadian album certification did eMOTIVe receive on 6 December 2004?",
+    "answers": [
+      "Double platinum",
+      "Diamond",
+      "Gold",
+      "Platinum"
+    ],
+    "correctAnswer": "Gold",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=+A+Perfect+Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26479",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which A Perfect Circle album returned to the Official Record Store Chart in April 2026, reaching number 24?",
+    "answers": [
+      "Eat the Elephant",
+      "Mer de Noms",
+      "Thirteenth Step",
+      "eMOTIVe"
+    ],
+    "correctAnswer": "Mer de Noms",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26480",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the peak position of Three Sixty on the UK Rock & Metal Albums Chart in 2013?",
+    "answers": [
+      "32",
+      "12",
+      "22",
+      "42"
+    ],
+    "correctAnswer": "32",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26481",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the UK Official Music Video Chart peak of aMOTION in 2004?",
+    "answers": [
+      "11",
+      "21",
+      "31",
+      "41"
+    ],
+    "correctAnswer": "41",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26482",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the Official Irish Albums Chart peak of Eat the Elephant in 2018?",
+    "answers": [
+      "24",
+      "34",
+      "14",
+      "4"
+    ],
+    "correctAnswer": "14",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "International charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26483",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the title of A Perfect Circle's digital EP released by Virgin in April 2009?",
+    "answers": [
+      "Stone and Echo",
+      "Deep Cuts",
+      "Sessanta E.P.P.P.",
+      "Trifecta"
+    ],
+    "correctAnswer": "Deep Cuts",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "EPs",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26484",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "On which type of instrument did Billy Howerdel initially compose most of the music for Eat the Elephant?",
+    "answers": [
+      "Keyboards",
+      "Bass guitar",
+      "Acoustic guitar",
+      "Drums"
+    ],
+    "correctAnswer": "Keyboards",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Eat_the_Elephant"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26485",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "For which band was Billy Howerdel working as a studio engineer before leaving his job in 1999 to focus on A Perfect Circle?",
+    "answers": [
+      "Metallica",
+      "Pearl Jam",
+      "Alice in Chains",
+      "Guns N' Roses"
+    ],
+    "correctAnswer": "Guns N' Roses",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Early career",
+      "Source: https://www.loudersound.com/bands-artists/a-perfect-circle-every-album-in-their-own-words"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
