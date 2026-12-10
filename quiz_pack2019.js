@@ -3516,7 +3516,8 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/flick-of-the-switch/"
+      "Source: https://www.acdc.com/music/flick-of-the-switch/",
+      "Source: https://www.acdc.com/music/"
     ],
     "dailyEligible": true
   },
@@ -3539,7 +3540,8 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/flick-of-the-switch/"
+      "Source: https://www.acdc.com/music/flick-of-the-switch/",
+      "Source: https://www.acdc.com/music/"
     ],
     "dailyEligible": true
   },
@@ -3562,7 +3564,8 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/the-razors-edge/"
+      "Source: https://www.acdc.com/music/the-razors-edge/",
+      "Source: https://www.acdc.com/music/"
     ],
     "dailyEligible": true
   },
@@ -3585,7 +3588,8 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/the-razors-edge/"
+      "Source: https://www.acdc.com/music/the-razors-edge/",
+      "Source: https://www.acdc.com/music/"
     ],
     "dailyEligible": true
   },
@@ -3608,7 +3612,8 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/the-razors-edge/"
+      "Source: https://www.acdc.com/music/the-razors-edge/",
+      "Source: https://www.acdc.com/music/"
     ],
     "dailyEligible": true
   },
@@ -3631,7 +3636,8 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/the-razors-edge/"
+      "Source: https://www.acdc.com/music/the-razors-edge/",
+      "Source: https://www.acdc.com/music/"
     ],
     "dailyEligible": true
   },
@@ -3700,7 +3706,8 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/"
+      "Source: https://www.acdc.com/music/",
+      "Source: https://shop.acdc.com/products/stiff-upper-lip-lp"
     ],
     "dailyEligible": true
   },
@@ -3723,7 +3730,8 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/"
+      "Source: https://www.acdc.com/music/",
+      "Source: https://shop.acdc.com/products/stiff-upper-lip-lp"
     ],
     "dailyEligible": true
   },
@@ -3869,7 +3877,7 @@ const questions = [
     "id": "music_26672",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Complete the AC/DC song title: Rock N Roll ___.",
+    "question": "Complete the title of AC/DC's 2008 lead single: Rock N Roll ___.",
     "answers": [
       "Highway",
       "Train",
@@ -3884,7 +3892,8 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/black-ice"
+      "Source: https://www.acdc.com/music/black-ice",
+      "Source: https://www.nme.com/news/music/acdc-134-1336244"
     ],
     "dailyEligible": true
   },
@@ -3929,7 +3938,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://www.acdc.com/on-this-day-1999/"
+      "Source: https://www.acdc.com/on-this-day-1999/",
+      "Source: https://www.acdc.com/otd-2000-stiff-upper-lip-released-in-europe-australia/"
     ],
     "dailyEligible": true
   },
@@ -3995,7 +4005,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://www.acdc.com/on-this-day-2001-4/"
+      "Source: https://www.acdc.com/on-this-day-2001-4/",
+      "Source: https://www.acdc.com/ac-dc-in-munich-2001/"
     ],
     "dailyEligible": true
   },
@@ -4019,7 +4030,8 @@ const questions = [
       "2000–2012",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/"
+      "Source: https://www.acdc.com/music/",
+      "Source: https://shop.acdc.com/products/stiff-upper-lip-lp"
     ],
     "dailyEligible": true
   },
@@ -4043,7 +4055,8 @@ const questions = [
       "2000–2012",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/"
+      "Source: https://www.acdc.com/music/",
+      "Source: https://shop.acdc.com/products/stiff-upper-lip-lp"
     ],
     "dailyEligible": true
   },
@@ -4131,7 +4144,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://www.grammy.com/songs/war-machine/"
+      "Source: https://www.grammy.com/songs/war-machine/",
+      "Source: https://www.grammy.com/awards/categories/best-hard-rock-performance/2010/"
     ],
     "dailyEligible": true
   },
@@ -4153,7 +4167,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://www.grammy.com/albums/black-ice/"
+      "Source: https://www.grammy.com/albums/black-ice/",
+      "Source: https://www.grammy.com/awards/categories/best-rock-album/2010/"
     ],
     "dailyEligible": true
   },
@@ -4197,7 +4212,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://sony.mediaroom.com/2009-09-29-Columbia-Records-and-Albert-Productions-Unleash-Backtracks-the-Ultimate-AC-DC-Experience-Available-in-Two-Special-Boxed-Editions-on-Tuesday-November-10"
+      "Source: https://sony.mediaroom.com/2009-09-29-Columbia-Records-and-Albert-Productions-Unleash-Backtracks-the-Ultimate-AC-DC-Experience-Available-in-Two-Special-Boxed-Editions-on-Tuesday-November-10",
+      "Source: https://musicbrainz.org/release-group/1e481f99-f1c7-4624-a28c-ea88929d2f19"
     ],
     "dailyEligible": true
   },
@@ -4249,7 +4265,7 @@ const questions = [
     "id": "music_26689",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "How many pages were in the hardback book included in the deluxe Backtracks box set?",
+    "question": "How many pages were in the coffee-table book included in the deluxe Backtracks box set?",
     "answers": [
       "64",
       "124",
@@ -4263,7 +4279,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://www.wired.com/2009/10/acdc-amplifier-box-set/"
+      "Source: https://www.wired.com/2009/10/acdc-amplifier-box-set/",
+      "Source: https://sony.mediaroom.com/2009-09-29-Columbia-Records-and-Albert-Productions-Unleash-Backtracks-the-Ultimate-AC-DC-Experience-Available-in-Two-Special-Boxed-Editions-on-Tuesday-November-10"
     ],
     "dailyEligible": true
   },
@@ -4329,7 +4346,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://www.acdc.com/music/iron-man-2/"
+      "Source: https://www.acdc.com/music/iron-man-2/",
+      "Source: https://shop.acdc.com/products/iron-man-2-soundtrack-vinyl"
     ],
     "dailyEligible": true
   },
@@ -4351,7 +4369,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://www.acdc.com/music/iron-man-2/"
+      "Source: https://www.acdc.com/music/iron-man-2/",
+      "Source: https://www.acdc.com/music/iron-man-2"
     ],
     "dailyEligible": true
   },
@@ -4417,7 +4436,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://shop.acdc.com/products/ac-slash-dc-live-at-river-plate-vinyl"
+      "Source: https://shop.acdc.com/products/ac-slash-dc-live-at-river-plate-vinyl",
+      "Source: https://uk.rarevinyl.com/collections/ac-dc/products/ac-dc-live-at-river-plate-red-vinyl-uk-3-lp-vinyl-album-record-triple-88765411751-888422"
     ],
     "dailyEligible": true
   },
@@ -4439,7 +4459,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2000–2012",
-      "Source: https://shop.acdc.com/products/ac-slash-dc-live-at-river-plate-vinyl"
+      "Source: https://shop.acdc.com/products/ac-slash-dc-live-at-river-plate-vinyl",
+      "Source: https://uk.rarevinyl.com/collections/ac-dc/products/ac-dc-live-at-river-plate-red-vinyl-uk-3-lp-vinyl-album-record-triple-88765411751-888422"
     ],
     "dailyEligible": true
   },
@@ -4447,7 +4468,7 @@ const questions = [
     "id": "music_26698",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Complete the Black Ice song title: Rock N Roll ___.",
+    "question": "Complete the title of the penultimate track on Black Ice: Rock N Roll ___.",
     "answers": [
       "Party",
       "Road",
@@ -4463,7 +4484,8 @@ const questions = [
       "2000–2012",
       "Missing words",
       "Song titles",
-      "Source: https://www.acdc.com/music/black-ice"
+      "Source: https://www.acdc.com/music/black-ice",
+      "Source: https://www.nme.com/news/music/acdc-134-1336244"
     ],
     "dailyEligible": true
   },
