@@ -5768,6 +5768,599 @@ const questions = [
       "Source: https://disneyparksblog.com/wdw/rock-n-roller-coaster-starring-aerosmith-turns-15-at-walt-disney-world-resort/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27035",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year was the band inducted into the Rock & Roll Hall of Fame?",
+    "answers": [
+      "2001",
+      "1997",
+      "1999",
+      "2003"
+    ],
+    "correctAnswer": "2001",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://rockhall.com/inductees/aerosmith/?edition=2001"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27036",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which performer inducted the band into the Rock & Roll Hall of Fame?",
+    "answers": [
+      "Lenny Kravitz",
+      "Alice Cooper",
+      "Jon Bon Jovi",
+      "Kid Rock"
+    ],
+    "correctAnswer": "Kid Rock",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://rockhall.com/inductees/aerosmith/?edition=2001",
+      "Source: https://www.rockthisway.net/news/news_march01.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27037",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song did Kid Rock perform with the group at their Rock & Roll Hall of Fame induction?",
+    "answers": [
+      "Mama Kin",
+      "Jaded",
+      "Sweet Emotion",
+      "Dream On"
+    ],
+    "correctAnswer": "Sweet Emotion",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live collaborations",
+      "Source: https://www.youtube.com/watch?v=Bl-OEMjvp_0",
+      "Source: https://www.rockthisway.net/news/news_march01.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27038",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which pop group co-headlined the 2001 Super Bowl halftime show with the band?",
+    "answers": [
+      "Boyz II Men",
+      "NSYNC",
+      "Backstreet Boys",
+      "98 Degrees"
+    ],
+    "correctAnswer": "NSYNC",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Television",
+      "Source: https://people.com/best-super-bowl-halftime-shows-11901099",
+      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27039",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which Florida city did the band perform at the 2001 Super Bowl halftime show?",
+    "answers": [
+      "Tampa",
+      "Miami",
+      "Orlando",
+      "Jacksonville"
+    ],
+    "correctAnswer": "Tampa",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://people.com/best-super-bowl-halftime-shows-11901099",
+      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27040",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which rapper joined the group and NSYNC for the finale of the 2001 Super Bowl halftime show?",
+    "answers": [
+      "Eminem",
+      "Jay-Z",
+      "Ludacris",
+      "Nelly"
+    ],
+    "correctAnswer": "Nelly",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live collaborations",
+      "Source: https://people.com/best-super-bowl-halftime-shows-11901099",
+      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27041",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song concluded the 2001 Super Bowl halftime show, featuring the band and several guests?",
+    "answers": [
+      "Dream On",
+      "Jaded",
+      "Walk This Way",
+      "Sweet Emotion"
+    ],
+    "correctAnswer": "Walk This Way",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://people.com/best-super-bowl-halftime-shows-11901099",
+      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27042",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of the band's thirteenth studio album?",
+    "answers": [
+      "Get a Grip",
+      "Just Push Play",
+      "Nine Lives",
+      "Honkin' on Bobo"
+    ],
+    "correctAnswer": "Just Push Play",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.aerosmith.com/news/aerohistory--just-push-play"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27043",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track opens the standard edition of 'Just Push Play'?",
+    "answers": [
+      "Beyond Beautiful",
+      "Jaded",
+      "Sunshine",
+      "Trip Hoppin'"
+    ],
+    "correctAnswer": "Beyond Beautiful",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27044",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which songwriting collaborator co-wrote 'Jaded' with Steven Tyler?",
+    "answers": [
+      "Desmond Child",
+      "Mark Hudson",
+      "Jim Vallance",
+      "Marti Frederiksen"
+    ],
+    "correctAnswer": "Marti Frederiksen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
+      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27045",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who co-wrote the title track of 'Just Push Play' with Steven Tyler and Mark Hudson?",
+    "answers": [
+      "Richie Supa",
+      "Jim Vallance",
+      "Steve Dudas",
+      "Todd Chapman"
+    ],
+    "correctAnswer": "Steve Dudas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27046",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who co-wrote 'Fly Away from Here' with Marti Frederiksen?",
+    "answers": [
+      "Diane Warren",
+      "Todd Chapman",
+      "Joe Perry",
+      "Steve Dudas"
+    ],
+    "correctAnswer": "Todd Chapman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
+      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27047",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "On which 'Just Push Play' track did Joe Perry sing lead vocals?",
+    "answers": [
+      "Drop Dead Gorgeous",
+      "Avant Garden",
+      "Sunshine",
+      "Light Inside"
+    ],
+    "correctAnswer": "Drop Dead Gorgeous",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
+      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27048",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who is credited as mastering engineer on 'Just Push Play'?",
+    "answers": [
+      "Bob Ludwig",
+      "Leon Zervos",
+      "Doug Sax",
+      "George Marino"
+    ],
+    "correctAnswer": "George Marino",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27049",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Japanese artist designed the robot-inspired cover of 'Just Push Play'?",
+    "answers": [
+      "Yoshitaka Amano",
+      "Yayoi Kusama",
+      "Hajime Sorayama",
+      "Takashi Murakami"
+    ],
+    "correctAnswer": "Hajime Sorayama",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Album artwork",
+      "Source: https://en.wikipedia.org/wiki/Just_Push_Play"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27050",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 2001 track 'Beyond ___'.",
+    "answers": [
+      "Tomorrow",
+      "Beautiful",
+      "Belief",
+      "Reason"
+    ],
+    "correctAnswer": "Beautiful",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27051",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 2001 track 'Under My ___'.",
+    "answers": [
+      "Skin",
+      "Spell",
+      "Feet",
+      "Wing"
+    ],
+    "correctAnswer": "Skin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27052",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 2001 track 'Avant ___'.",
+    "answers": [
+      "Garde",
+      "Dream",
+      "World",
+      "Garden"
+    ],
+    "correctAnswer": "Garden",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27053",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did 'Just Push Play' reach on the official UK Albums Chart?",
+    "answers": [
+      "12",
+      "17",
+      "7",
+      "2"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/albums/aerosmith-just-push-play/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27054",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard 200 peak of 'Just Push Play'?",
+    "answers": [
+      "8",
+      "2",
+      "1",
+      "5"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://en.wikipedia.org/wiki/Just_Push_Play",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/just-push-play"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27055",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the official UK Singles Chart peak of 'Jaded'?",
+    "answers": [
+      "13",
+      "3",
+      "23",
+      "33"
+    ],
+    "correctAnswer": "13",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/songs/aerosmith-jaded/",
+      "Source: https://www.musicvf.com/album.php?album=Just+Push+Play&artist=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27056",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of the band's single 'Jaded'?",
+    "answers": [
+      "1",
+      "13",
+      "17",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.musicvf.com/album.php?album=Just+Push+Play&artist=Aerosmith",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/just-push-play"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27057",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which actress appeared in the 2001 music video for 'Jaded'?",
+    "answers": [
+      "Liv Tyler",
+      "Sarah Michelle Gellar",
+      "Mila Kunis",
+      "Alicia Silverstone"
+    ],
+    "correctAnswer": "Mila Kunis",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Jaded_%28Aerosmith_song%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27058",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song received Grammy nominations for both Best Rock Song and Best Rock Performance by a Duo or Group with Vocal in 2002?",
+    "answers": [
+      "Fly Away from Here",
+      "Jaded",
+      "Sunshine",
+      "Beyond Beautiful"
+    ],
+    "correctAnswer": "Jaded",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/songs/jaded/"
+    ],
+    "dailyEligible": true
   }
 ];
 
