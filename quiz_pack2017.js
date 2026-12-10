@@ -1770,6 +1770,650 @@ const questions = [
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26318",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which record label released the 1998 album Adamski's Thing?",
+    "answers": [
+      "Kitsuné",
+      "Mute",
+      "ZTT",
+      "MCA"
+    ],
+    "correctAnswer": "ZTT",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Albums",
+      "Source: https://www.musicmagpie.co.uk/store/products/adamski-s-thing/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26319",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which track opens the original UK CD of Adamski's Thing?",
+    "answers": [
+      "Climbing Up",
+      "Memories of the Future",
+      "Sparklin'",
+      "Antibody"
+    ],
+    "correctAnswer": "Memories of the Future",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Albums",
+      "Source: https://www.musicmagpie.co.uk/store/products/adamski-s-thing/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26320",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Complete the title of the track from Adamski's Thing: Champagne or Real ___?",
+    "answers": [
+      "Pain",
+      "Love",
+      "Life",
+      "Gold"
+    ],
+    "correctAnswer": "Pain",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Missing words",
+      "Source: https://www.musicmagpie.co.uk/store/products/adamski-s-thing/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26321",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which London landmark lends its name to a track on the 1998 album Adamski's Thing?",
+    "answers": [
+      "Marble Arch",
+      "Trafalgar Square",
+      "Tower Bridge",
+      "Piccadilly Circus"
+    ],
+    "correctAnswer": "Piccadilly Circus",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Albums",
+      "Source: https://www.musicmagpie.co.uk/store/products/adamski-s-thing/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26322",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which singer is credited on One of the People by Adamski's Thing?",
+    "answers": [
+      "Danny Williams",
+      "Jimi Polo",
+      "Gerideau",
+      "Seal"
+    ],
+    "correctAnswer": "Gerideau",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording credits",
+      "Source: https://koramusic.app/release/adamski-s-thing/adamski-s-thing"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26323",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Who shares a remix credit with Marc Lane on One of the People?",
+    "answers": [
+      "Mark Tinley",
+      "Dan Bierton",
+      "Alan Adiri",
+      "Adrian Sherwood"
+    ],
+    "correctAnswer": "Dan Bierton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording credits",
+      "Source: https://koramusic.app/release/adamski-s-thing/adamski-s-thing"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26324",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Under his Adam Sky alias, which French label issued Adamski's 2006 single Ape-X?",
+    "answers": [
+      "Kitsuné",
+      "Ed Banger",
+      "F Communications",
+      "Because Music"
+    ],
+    "correctAnswer": "Kitsuné",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Later releases",
+      "Source: https://music.apple.com/us/album/ape-x-single/210710321"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26325",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which singer collaborated with Adam Sky on The Imperious Urge in 2009?",
+    "answers": [
+      "David McAlmont",
+      "Geno Washington",
+      "Lee Perry",
+      "Danny Williams"
+    ],
+    "correctAnswer": "Danny Williams",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://exploited.bandcamp.com/album/the-imperious-urge"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26326",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "On which label was Adam Sky's collaboration The Imperious Urge issued?",
+    "answers": [
+      "ZTT",
+      "MCA",
+      "Exploited",
+      "Kitsuné"
+    ],
+    "correctAnswer": "Exploited",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Later releases",
+      "Source: https://exploited.bandcamp.com/album/the-imperious-urge"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26327",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which remix team associated with Jerry Bouthier contributed to the 2009 release The Imperious Urge?",
+    "answers": [
+      "The Glimmers",
+      "JBAG",
+      "Soulwax",
+      "Digitalism"
+    ],
+    "correctAnswer": "JBAG",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Remixes",
+      "Source: https://exploited.bandcamp.com/album/the-imperious-urge"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26328",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "What name did Adam Sky give the instrumental version of his own Skinpop mix of The Imperious Urge?",
+    "answers": [
+      "Skinpop Instr",
+      "Skindeep Dub",
+      "Ape-X Dub",
+      "Futurewaltz Instrumental"
+    ],
+    "correctAnswer": "Skinpop Instr",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Remixes",
+      "Source: https://exploited.bandcamp.com/album/the-imperious-urge"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26329",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "What material was used for the bespoke limited-edition box containing Adamski's Revolt vinyl collection?",
+    "answers": [
+      "Aluminium",
+      "Leather",
+      "Acrylic",
+      "Wood"
+    ],
+    "correctAnswer": "Wood",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Albums",
+      "Source: https://adamskiofficial.bandcamp.com/album/revolt"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26330",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "What record size was used for the ten vinyl discs in the original Revolt box set?",
+    "answers": [
+      "12-inch",
+      "8-inch",
+      "10-inch",
+      "7-inch"
+    ],
+    "correctAnswer": "10-inch",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Albums",
+      "Source: https://adamskiofficial.bandcamp.com/album/revolt"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26331",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which singer joined Adamski on the opening track of Revolt, The Last Waltz?",
+    "answers": [
+      "Danny Williams",
+      "David McAlmont",
+      "Boy George",
+      "Seal"
+    ],
+    "correctAnswer": "David McAlmont",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://adamskiofficial.bandcamp.com/album/revolt"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26332",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which actress and filmmaker collaborated with Adamski on Oom Dada?",
+    "answers": [
+      "Asia Argento",
+      "Milla Jovovich",
+      "Juliette Lewis",
+      "Charlotte Gainsbourg"
+    ],
+    "correctAnswer": "Asia Argento",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://adamskiofficial.bandcamp.com/album/revolt"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26333",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which reggae producer worked with Adamski on Boo Pope?",
+    "answers": [
+      "Mad Professor",
+      "Adrian Sherwood",
+      "Dennis Bovell",
+      "Lee 'Scratch' Perry"
+    ],
+    "correctAnswer": "Lee 'Scratch' Perry",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://adamskiofficial.bandcamp.com/album/revolt"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26334",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which artist collaborated with Adamski on London Dungeon?",
+    "answers": [
+      "Roni Size",
+      "General Levy",
+      "Congo Natty",
+      "Goldie"
+    ],
+    "correctAnswer": "Congo Natty",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://adamskiofficial.bandcamp.com/album/revolt"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26335",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which act associated with Leigh Bowery appears on the 3step version of Useless Man on Revolt?",
+    "answers": [
+      "The KLF",
+      "Minty",
+      "Kinky Gerlinky",
+      "Fischerspooner"
+    ],
+    "correctAnswer": "Minty",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://adamskiofficial.bandcamp.com/album/revolt"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26336",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which artist appears on the Revolt track Leaving U?",
+    "answers": [
+      "Bishi",
+      "Sirena",
+      "Eloise X",
+      "Shanki"
+    ],
+    "correctAnswer": "Bishi",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://adamskiofficial.bandcamp.com/album/revolt"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26337",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which vocalist is credited on the closing track of Revolt, Golden Brown?",
+    "answers": [
+      "Betty Adewole",
+      "Eloise X",
+      "MC Wildflower",
+      "Shanki"
+    ],
+    "correctAnswer": "Shanki",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://adamskiofficial.bandcamp.com/album/revolt"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26338",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which vocalist joined Adamski on the first track of the nine-track CD edition of Free to Kill Again?",
+    "answers": [
+      "Nina Hagen",
+      "Boy George",
+      "Hannah Jane",
+      "Chi Chi O"
+    ],
+    "correctAnswer": "Hannah Jane",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.adamskiofficial.com/shop"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26339",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Complete the title of a track from Free to Kill Again: Killer ___.",
+    "answers": [
+      "Sound",
+      "Instinct",
+      "Queen",
+      "Machine"
+    ],
+    "correctAnswer": "Instinct",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Missing words",
+      "Source: https://www.adamskiofficial.com/shop"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26340",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "In which of these territories did Adamski's original Killer reach number one in 1990?",
+    "answers": [
+      "Belgium (Flanders)",
+      "Germany",
+      "Sweden",
+      "Austria"
+    ],
+    "correctAnswer": "Belgium (Flanders)",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "International charts",
+      "Source: https://swedishcharts.com/song/adamski/killer-2146"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26341",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "What was the peak position of the original Adamski recording of Killer on the German singles chart?",
+    "answers": [
+      "5",
+      "11",
+      "15",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "International charts",
+      "Source: https://swedishcharts.com/song/adamski/killer-2146"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26342",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "What was the Swedish singles chart peak of Adamski's Killer in 1990?",
+    "answers": [
+      "11",
+      "15",
+      "5",
+      "2"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "International charts",
+      "Source: https://swedishcharts.com/song/adamski/killer-2146"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26343",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "What was the New Zealand singles chart peak of Adamski's Killer?",
+    "answers": [
+      "5",
+      "29",
+      "15",
+      "11"
+    ],
+    "correctAnswer": "29",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "International charts",
+      "Source: https://swedishcharts.com/song/adamski/killer-2146"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26344",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Under which alias did Adamski release The Ghost of Xmas Future?",
+    "answers": [
+      "Sonny E.",
+      "Adam Sky",
+      "Diskord Datkord",
+      "Adamski's Thing"
+    ],
+    "correctAnswer": "Sonny E.",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Later releases",
+      "Source: https://adamskiofficial.bandcamp.com/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26345",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "How many weeks did the original Adamski recording of Killer spend on the UK Singles Chart in 1990?",
+    "answers": [
+      "6",
+      "8",
+      "12",
+      "18"
+    ],
+    "correctAnswer": "18",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/25893/adamski/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
