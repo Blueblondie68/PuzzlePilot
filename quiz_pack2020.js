@@ -984,6 +984,745 @@ const questions = [
       "Source: https://www.amoeba.com/aerosmith/artist/142747/bio"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26840",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did 'Dream On' initially reach on the US Billboard Hot 100 in 1973?",
+    "answers": [
+      "19",
+      "36",
+      "79",
+      "59"
+    ],
+    "correctAnswer": "59",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://en.wikipedia.org/wiki/Dream_On_%28Aerosmith_song%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26841",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of the 1976 reissue of 'Dream On'?",
+    "answers": [
+      "11",
+      "16",
+      "6",
+      "2"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://hitstory.app/artist/aerosmith",
+      "Source: https://en.wikipedia.org/wiki/Dream_On_%28Aerosmith_song%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26842",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1975 single became the band's first US Billboard Hot 100 top 40 hit?",
+    "answers": [
+      "You See Me Crying",
+      "Sweet Emotion",
+      "Walk This Way",
+      "Dream On"
+    ],
+    "correctAnswer": "Sweet Emotion",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://hitstory.app/artist/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26843",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track was the B-side of the original US Columbia single of 'Dream On' (4-45894)?",
+    "answers": [
+      "Somebody",
+      "Make It",
+      "Mama Kin",
+      "Movin' Out"
+    ],
+    "correctAnswer": "Somebody",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "B-sides",
+      "Source: https://www.siddalls.com/aerosmith_45s_in_order.htm",
+      "Source: https://umdmusic.com/default.asp?Lang=English&Umd=A370"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26844",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song accompanied the original 1975 US single of 'Walk This Way' on its B-side?",
+    "answers": [
+      "Uncle Salty",
+      "Adam's Apple",
+      "No More No More",
+      "Round and Round"
+    ],
+    "correctAnswer": "Round and Round",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "B-sides",
+      "Source: https://www.siddalls.com/aerosmith_45s_in_order.htm",
+      "Source: https://umdmusic.com/default.asp?Lang=English&Umd=A370"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26845",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track was the B-side of the 1976 US single 'Last Child' (Columbia 3-10359)?",
+    "answers": [
+      "Sick as a Dog",
+      "Nobody's Fault",
+      "Combination",
+      "Home Tonight"
+    ],
+    "correctAnswer": "Combination",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "B-sides",
+      "Source: https://www.siddalls.com/aerosmith_45s_in_order.htm",
+      "Source: https://umdmusic.com/default.asp?Lang=English&Umd=A370"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26846",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track was the B-side of the US 1975 single 'You See Me Crying'?",
+    "answers": [
+      "Walk This Way",
+      "Toys in the Attic",
+      "Sweet Emotion",
+      "Round and Round"
+    ],
+    "correctAnswer": "Toys in the Attic",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "B-sides",
+      "Source: https://www.siddalls.com/aerosmith_45s_in_order.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26847",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which member co-wrote 'Sweet Emotion' with Steven Tyler?",
+    "answers": [
+      "Tom Hamilton",
+      "Brad Whitford",
+      "Joe Perry",
+      "Joey Kramer"
+    ],
+    "correctAnswer": "Tom Hamilton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Greatest_Hits_%28Aerosmith_album%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26848",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which guitarist co-wrote 'Last Child' with Steven Tyler?",
+    "answers": [
+      "Joe Perry",
+      "Jimmy Crespo",
+      "Ray Tabano",
+      "Brad Whitford"
+    ],
+    "correctAnswer": "Brad Whitford",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Greatest_Hits_%28Aerosmith_album%29",
+      "Source: https://musicbrainz.org/release/5f7c8e9c-5a5c-34be-a621-f2e6d3f384e8"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26849",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What instrument did guest musician Paul Prestopino contribute to 'Last Child'?",
+    "answers": [
+      "Saxophone",
+      "Accordion",
+      "Banjo",
+      "Mandolin"
+    ],
+    "correctAnswer": "Banjo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/5f7c8e9c-5a5c-34be-a621-f2e6d3f384e8",
+      "Source: https://www.allmusic.com/album/rocks-mw0000649813/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26850",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did 'Last Child' reach on the US Billboard Hot 100?",
+    "answers": [
+      "51",
+      "21",
+      "12",
+      "36"
+    ],
+    "correctAnswer": "21",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://hitstory.app/artist/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26851",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'Home Tonight'?",
+    "answers": [
+      "71",
+      "17",
+      "38",
+      "57"
+    ],
+    "correctAnswer": "71",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://hitstory.app/artist/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26852",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year did 'Back in the Saddle' enter the US Billboard Hot 100?",
+    "answers": [
+      "1975",
+      "1976",
+      "1978",
+      "1977"
+    ],
+    "correctAnswer": "1977",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://hitstory.app/artist/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26853",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which London venue hosted the group on 17 October 1976 during the Rocks Tour?",
+    "answers": [
+      "Royal Albert Hall",
+      "Earls Court",
+      "Hammersmith Odeon",
+      "Rainbow Theatre"
+    ],
+    "correctAnswer": "Hammersmith Odeon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.liveaerosmith.com/lista/",
+      "Source: https://www.aerosmithsetlists.com/tour/4/rocks-tour"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26854",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which city did the band perform at the Nippon Budokan on 31 January 1977?",
+    "answers": [
+      "Kyoto",
+      "Tokyo",
+      "Osaka",
+      "Nagoya"
+    ],
+    "correctAnswer": "Tokyo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.liveaerosmith.com/lista/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26855",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which US city hosted the 1978 Texxas Jam at which the group performed?",
+    "answers": [
+      "Dallas",
+      "Houston",
+      "Austin",
+      "San Antonio"
+    ],
+    "correctAnswer": "Dallas",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.liveaerosmith.com/lista/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26856",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1978 festival did the band play at Ontario Motor Speedway in California?",
+    "answers": [
+      "US Festival",
+      "Monsters of Rock",
+      "Summer Jam at Watkins Glen",
+      "California Jam II"
+    ],
+    "correctAnswer": "California Jam II",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.liveaerosmith.com/lista/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26857",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the band's fifth studio album?",
+    "answers": [
+      "Rocks",
+      "Rock in a Hard Place",
+      "Draw the Line",
+      "Night in the Ruts"
+    ],
+    "correctAnswer": "Draw the Line",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.allmusic.com/artist/mn0000604852",
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26858",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which New York town was the Cenacle recording site used for 'Draw the Line'?",
+    "answers": [
+      "Yonkers",
+      "Armonk",
+      "Woodstock",
+      "Albany"
+    ],
+    "correctAnswer": "Armonk",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.allmusic.com/album/draw-the-line-mw0000189016/credits",
+      "Source: https://musicbrainz.org/release/8581ad1d-fbf1-4f08-a656-837a48996037"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26859",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which musician made his first lead vocal appearance on an album by the band with 'Bright Light Fright'?",
+    "answers": [
+      "Joe Perry",
+      "Brad Whitford",
+      "Tom Hamilton",
+      "Joey Kramer"
+    ],
+    "correctAnswer": "Joe Perry",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.qobuz.com/ca-en/album/draw-the-line-aerosmith/o77vi7eogthyc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26860",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which New York Dolls singer received a co-writing credit on 'Sight for Sore Eyes'?",
+    "answers": [
+      "Johnny Thunders",
+      "Sylvain Sylvain",
+      "Arthur Kane",
+      "David Johansen"
+    ],
+    "correctAnswer": "David Johansen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.allmusic.com/album/draw-the-line-mw0000189016/credits",
+      "Source: https://www.qobuz.com/ca-en/album/draw-the-line-aerosmith/o77vi7eogthyc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26861",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1977 song 'The Hand That ___'.",
+    "answers": [
+      "Heals",
+      "Holds",
+      "Feeds",
+      "Bleeds"
+    ],
+    "correctAnswer": "Feeds",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.allmusic.com/album/draw-the-line-mw0000189016/credits",
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26862",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1977 track 'Kings and ___'.",
+    "answers": [
+      "Crowns",
+      "Queens",
+      "Knights",
+      "Princes"
+    ],
+    "correctAnswer": "Queens",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.allmusic.com/album/draw-the-line-mw0000189016/credits",
+      "Source: https://musicbrainz.org/release/8581ad1d-fbf1-4f08-a656-837a48996037"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26863",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of the band's first live double album, released in 1978?",
+    "answers": [
+      "Live! Bootleg",
+      "Classics Live!",
+      "A Little South of Sanity",
+      "Rockin' the Joint"
+    ],
+    "correctAnswer": "Live! Bootleg",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live albums",
+      "Source: https://www.qobuz.com/gb-en/album/live-bootleg-aerosmith/kh7244fybfhrc",
+      "Source: https://www.allmusic.com/artist/mn0000604852"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26864",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song was included on 'Live! Bootleg' without appearing as a separate title in the original track listing?",
+    "answers": [
+      "Sweet Emotion",
+      "Dream On",
+      "Last Child",
+      "Draw the Line"
+    ],
+    "correctAnswer": "Draw the Line",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live albums",
+      "Source: https://www.qobuz.com/gb-en/album/live-bootleg-aerosmith/kh7244fybfhrc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26865",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song was performed as a medley with 'Train Kept a Rollin'' on the 1978 live album?",
+    "answers": [
+      "My Way",
+      "New York, New York",
+      "Strangers in the Night",
+      "Blue Moon"
+    ],
+    "correctAnswer": "Strangers in the Night",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live albums",
+      "Source: https://www.qobuz.com/gb-en/album/live-bootleg-aerosmith/kh7244fybfhrc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26866",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which fictional group did the band portray in the 1978 film 'Sgt. Pepper's Lonely Hearts Club Band'?",
+    "answers": [
+      "Electric Mayhem",
+      "Future Villain Band",
+      "Heartland Boys",
+      "Lonely Hearts Orchestra"
+    ],
+    "correctAnswer": "Future Villain Band",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Film",
+      "Source: https://www.aerosmith.com/news?n_id=2490"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26867",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of the studio album issued in 1979 after Joe Perry's departure?",
+    "answers": [
+      "Night in the Ruts",
+      "Rock in a Hard Place",
+      "Done with Mirrors",
+      "Draw the Line"
+    ],
+    "correctAnswer": "Night in the Ruts",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26868",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which guitarist contributed to 'Night in the Ruts' as Joe Perry's replacement?",
+    "answers": [
+      "Rick Dufay",
+      "Ray Tabano",
+      "Derek St. Holmes",
+      "Jimmy Crespo"
+    ],
+    "correctAnswer": "Jimmy Crespo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Line-up",
+      "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26869",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the name of Joe Perry's new group formed after his departure in 1979?",
+    "answers": [
+      "The Hollywood Vampires",
+      "The Blue Army",
+      "The Joe Perry Project",
+      "Whitford/St. Holmes"
+    ],
+    "correctAnswer": "The Joe Perry Project",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga"
+    ],
+    "dailyEligible": true
   }
 ];
 
