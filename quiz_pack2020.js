@@ -11342,7 +11342,9 @@ const questions = [
       "American music",
       "Rock",
       "Certifications",
-      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith",
+      "Source: https://www.officialcharts.com/videos/aerosmith-big-ones-you-can-look-at/",
+      "Source: https://www.allmusic.com/album/release/big-ones-you-can-look-at-video--mr0000384989"
     ],
     "dailyEligible": true
   },
@@ -11367,6 +11369,106 @@ const questions = [
       "Rock",
       "Certifications",
       "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27248",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Official Music Video Chart peak of Aerosmith's 1994 compilation 'Big Ones You Can Look At'?",
+    "answers": [
+      "3",
+      "7",
+      "12",
+      "19"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/videos/aerosmith-big-ones-you-can-look-at/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27249",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year did Aerosmith launch their streaming concert series '50 Years Live!: From the Aerosmith Vaults'?",
+    "answers": [
+      "2018",
+      "2020",
+      "2022",
+      "2024"
+    ],
+    "correctAnswer": "2022",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Archive releases",
+      "Source: https://www.aerosmith.com/news/announcing--50-years-live--from-the-aerosmith-vaults",
+      "Source: https://www.universalmusic.ca/2022/07/22/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27250",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "How many archival concert films were announced for Aerosmith's 2022 series '50 Years Live!: From the Aerosmith Vaults'?",
+    "answers": [
+      "Three",
+      "Five",
+      "Seven",
+      "Ten"
+    ],
+    "correctAnswer": "Five",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Archive releases",
+      "Source: https://www.aerosmith.com/news/announcing--50-years-live--from-the-aerosmith-vaults",
+      "Source: https://www.universalmusic.ca/2022/07/22/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27251",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Texas city hosted the 1977 concerts that opened Aerosmith's 2022 archival streaming series?",
+    "answers": [
+      "Dallas",
+      "Austin",
+      "Houston",
+      "San Antonio"
+    ],
+    "correctAnswer": "Houston",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Archive releases",
+      "Source: https://www.aerosmith.com/news/announcing--50-years-live--from-the-aerosmith-vaults",
+      "Source: https://www.universalmusic.ca/2022/07/22/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives/",
+      "Source: https://www.udiscovermusic.com/news/aerosmith-50-years-live-vaults-youtube/"
     ],
     "dailyEligible": true
   }
