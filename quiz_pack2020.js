@@ -8200,7 +8200,8 @@ const questions = [
       "Rock",
       "Tours",
       "Source: https://blabbermouth.net/news/aerosmith-and-m-tley-cr-e-to-team-up-for-route-of-all-evil-tour",
-      "Source: https://aerosmithsetlists.com/tourdates.php?tour=21"
+      "Source: https://aerosmithsetlists.com/tourdates.php?tour=21",
+      "Source: https://www.antimusic.com/news/06/june/2110.shtml"
     ],
     "dailyEligible": true
   },
@@ -8208,7 +8209,7 @@ const questions = [
     "id": "music_27121",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which Texas rock band supported Aerosmith on most dates of their 2009 North American tour?",
+    "question": "Which Texas rock band shared headline billing with Aerosmith on their 2009 North American tour?",
     "answers": [
       "The Black Crowes",
       "Lynyrd Skynyrd",
@@ -8249,7 +8250,8 @@ const questions = [
       "Rock",
       "Tours",
       "Missing title",
-      "Source: https://en.wikipedia.org/wiki/Cocked%2C_Locked%2C_Ready_to_Rock_Tour"
+      "Source: https://en.wikipedia.org/wiki/Cocked%2C_Locked%2C_Ready_to_Rock_Tour",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-back-on-the-road-with-cocked-locked-ready-to-rock-tour-86645377.html"
     ],
     "dailyEligible": true
   },
@@ -8369,7 +8371,8 @@ const questions = [
       "American music",
       "Rock",
       "Live releases",
-      "Source: https://www.aerosmith.com/news/---aerosmith-rocks-donington-2014----set-to-kick-off----classic-music-series----in-movie-theaters-on-february-26"
+      "Source: https://www.aerosmith.com/news/---aerosmith-rocks-donington-2014----set-to-kick-off----classic-music-series----in-movie-theaters-on-february-26",
+      "Source: https://musicbrainz.org/release/9fb32e34-39ed-4733-8970-5228bcd4e744"
     ],
     "dailyEligible": true
   },
@@ -8393,7 +8396,8 @@ const questions = [
       "American music",
       "Rock",
       "Live releases",
-      "Source: https://www.officialcharts.com/videos/aerosmith-rocks-donington-2014/"
+      "Source: https://www.officialcharts.com/videos/aerosmith-rocks-donington-2014/",
+      "Source: https://musicbrainz.org/release/9fb32e34-39ed-4733-8970-5228bcd4e744"
     ],
     "dailyEligible": true
   },
@@ -8401,7 +8405,7 @@ const questions = [
     "id": "music_27129",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which actor formed the Hollywood Vampires supergroup with Joe Perry and Alice Cooper?",
+    "question": "Which actor joined Alice Cooper and Joe Perry in the Hollywood Vampires supergroup?",
     "answers": [
       "Keanu Reeves",
       "Jared Leto",
@@ -8418,7 +8422,8 @@ const questions = [
       "Rock",
       "Side projects",
       "Source: https://www.loudersound.com/bands-artists/hollywood-vampires-alice-cooper-joe-perry-tour-interview",
-      "Source: https://alicecooper.com/new-hollywood-vampires-album-rise-out-now/"
+      "Source: https://alicecooper.com/new-hollywood-vampires-album-rise-out-now/",
+      "Source: https://alicecooper.com/press-release-legendary-hollywood-vampires-rise/"
     ],
     "dailyEligible": true
   },
@@ -8443,7 +8448,8 @@ const questions = [
       "Rock",
       "Side projects",
       "Source: https://www.loudersound.com/bands-artists/hollywood-vampires-alice-cooper-joe-perry-tour-interview",
-      "Source: https://alicecooper.com/new-hollywood-vampires-album-rise-out-now/"
+      "Source: https://alicecooper.com/new-hollywood-vampires-album-rise-out-now/",
+      "Source: https://alicecooper.com/press-release-legendary-hollywood-vampires-rise/"
     ],
     "dailyEligible": true
   },
@@ -8542,7 +8548,8 @@ const questions = [
       "American music",
       "Rock",
       "Residencies",
-      "Source: https://www.prnewswire.com/news-releases/aerosmith-launches-new-las-vegas-residency-aerosmith-deuces-are-wild-rock-n-roll-meets-high-tech-for-a-sold-out-crowd-at-park-theater-at-park-mgm-saturday-april-6-300825800.html"
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-launches-new-las-vegas-residency-aerosmith-deuces-are-wild-rock-n-roll-meets-high-tech-for-a-sold-out-crowd-at-park-theater-at-park-mgm-saturday-april-6-300825800.html",
+      "Source: https://www.grammy.com/news/aerosmith-announce-deuces-are-wild-2019-las-vegas-residency/"
     ],
     "dailyEligible": true
   },
@@ -8566,7 +8573,8 @@ const questions = [
       "American music",
       "Rock",
       "Residencies",
-      "Source: https://www.prnewswire.com/news-releases/aerosmith-launches-new-las-vegas-residency-aerosmith-deuces-are-wild-rock-n-roll-meets-high-tech-for-a-sold-out-crowd-at-park-theater-at-park-mgm-saturday-april-6-300825800.html"
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-launches-new-las-vegas-residency-aerosmith-deuces-are-wild-rock-n-roll-meets-high-tech-for-a-sold-out-crowd-at-park-theater-at-park-mgm-saturday-april-6-300825800.html",
+      "Source: https://www.grammy.com/news/aerosmith-announce-deuces-are-wild-2019-las-vegas-residency/"
     ],
     "dailyEligible": true
   },
@@ -8590,7 +8598,8 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.grammy.com/news/four-time-grammy-winning-band-aerosmith-be-honored-2020-musicares-person-year/"
+      "Source: https://www.grammy.com/news/four-time-grammy-winning-band-aerosmith-be-honored-2020-musicares-person-year/",
+      "Source: https://www.grammy.com/news/sing-years-look-back-aerosmiths-decades-long-rock-legacy/"
     ],
     "dailyEligible": true
   },
@@ -8598,7 +8607,7 @@ const questions = [
     "id": "music_27137",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which British comedian was announced as host of Aerosmith's MusiCares tribute gala in 2020?",
+    "question": "Which British comedian was announced as the host of the 2020 MusiCares tribute gala honouring Aerosmith?",
     "answers": [
       "Ricky Gervais",
       "James Corden",
@@ -8638,7 +8647,9 @@ const questions = [
       "American music",
       "Rock",
       "Live performances",
-      "Source: https://www.grammy.com/news/10-best-unforgettable-moments-2020-62nd-grammy-awards/"
+      "Source: https://www.grammy.com/news/10-best-unforgettable-moments-2020-62nd-grammy-awards/",
+      "Source: https://au.rollingstone.com/music/music-news/grammys-2020-aerosmith-run-dmc-6586/",
+      "Source: https://www.etonline.com/2020-grammy-awards-et-live-red-carpet-backstage-coverage-2020-01-26-live-updates"
     ],
     "dailyEligible": true
   },
@@ -8662,7 +8673,9 @@ const questions = [
       "American music",
       "Rock",
       "Live performances",
-      "Source: https://www.grammy.com/news/10-best-unforgettable-moments-2020-62nd-grammy-awards/"
+      "Source: https://www.grammy.com/news/10-best-unforgettable-moments-2020-62nd-grammy-awards/",
+      "Source: https://au.rollingstone.com/music/music-news/grammys-2020-aerosmith-run-dmc-6586/",
+      "Source: https://www.etonline.com/2020-grammy-awards-et-live-red-carpet-backstage-coverage-2020-01-26-live-updates"
     ],
     "dailyEligible": true
   },
@@ -8687,7 +8700,8 @@ const questions = [
       "Rock",
       "Awards",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Aerosmith",
-      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography",
+      "Source: https://www.nme.com/news/music/nme-2295-1386143"
     ],
     "dailyEligible": true
   },
@@ -8759,7 +8773,8 @@ const questions = [
       "American music",
       "Rock",
       "Certifications",
-      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Permanent+Vacation+Aerosmith"
     ],
     "dailyEligible": true
   },
@@ -8791,7 +8806,7 @@ const questions = [
     "id": "music_27145",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which level of Canadian certification did 'Big Ones' reach on 19 March 2001?",
+    "question": "What was the highest Canadian album certification recorded for 'Big Ones' on 19 March 2001?",
     "answers": [
       "Eight times platinum",
       "Four times platinum",
@@ -8839,7 +8854,7 @@ const questions = [
     "id": "music_27147",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which year did the band's self-titled debut album receive its Canadian platinum certification?",
+    "question": "In which year did Aerosmith's self-titled debut album receive its Canadian platinum certification?",
     "answers": [
       "1976",
       "1982",
