@@ -2150,7 +2150,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13",
+      "Source: https://www.acdc.com/for-those-about-to-rock/"
     ],
     "dailyEligible": true
   },
@@ -2172,7 +2173,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13",
+      "Source: https://www.allmusic.com/album/for-those-about-to-rock-we-salute-you-mw0000188895"
     ],
     "dailyEligible": true
   },
@@ -2246,7 +2248,7 @@ const questions = [
     "id": "music_26600",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Who mastered the original US LP of For Those About to Rock We Salute You?",
+    "question": "Who mastered the first US vinyl pressing of For Those About to Rock We Salute You?",
     "answers": [
       "Bob Ludwig",
       "Ted Jensen",
@@ -2282,7 +2284,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13",
+      "Source: https://musicbrainz.org/release/5c49a431-c07d-4ed3-9519-bcc5442f9062"
     ],
     "dailyEligible": true
   },
@@ -2304,7 +2307,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13",
+      "Source: https://musicbrainz.org/release/5c49a431-c07d-4ed3-9519-bcc5442f9062"
     ],
     "dailyEligible": true
   },
@@ -2334,7 +2338,7 @@ const questions = [
     "id": "music_26604",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "What was the UK Singles Chart peak of the original For Those About to Rock (We Salute You) single?",
+    "question": "What was the UK Singles Chart peak of For Those About to Rock (We Salute You) on its original chart run?",
     "answers": [
       "15",
       "5",
@@ -2466,7 +2470,7 @@ const questions = [
     "id": "music_26610",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Which Swiss town was the location of the studio where Fly on the Wall was recorded?",
+    "question": "In which Swiss town were the Mountain Studios used to record Fly on the Wall located?",
     "answers": [
       "Zurich",
       "Geneva",
@@ -2480,7 +2484,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f",
+      "Source: https://www.allmusic.com/album/r88"
     ],
     "dailyEligible": true
   },
@@ -2502,7 +2507,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f",
+      "Source: https://www.qobuz.com/us-en/album/fly-on-the-wall-ac-dc/0886444889742"
     ],
     "dailyEligible": true
   },
@@ -2524,7 +2530,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f",
+      "Source: https://www.qobuz.com/us-en/album/fly-on-the-wall-ac-dc/0886444889742"
     ],
     "dailyEligible": true
   },
@@ -2546,7 +2553,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f",
+      "Source: https://www.qobuz.com/us-en/album/fly-on-the-wall-ac-dc/0886444889742"
     ],
     "dailyEligible": true
   },
@@ -2568,7 +2576,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f",
+      "Source: https://www.qobuz.com/us-en/album/fly-on-the-wall-ac-dc/0886444889742"
     ],
     "dailyEligible": true
   },
@@ -2634,7 +2643,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://www.acdc.com/on-this-day-1986/"
+      "Source: https://www.acdc.com/on-this-day-1986/",
+      "Source: https://www.officialcharts.com/songs/acdc-who-made-who/"
     ],
     "dailyEligible": true
   },
@@ -2678,7 +2688,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://musicbrainz.org/release/eba30418-c5dc-422c-91d7-51d33725e96d"
+      "Source: https://musicbrainz.org/release/eba30418-c5dc-422c-91d7-51d33725e96d",
+      "Source: https://musicbrainz.org/release/5021e4ba-90ba-39f6-b2c1-e8dc536a75d4"
     ],
     "dailyEligible": true
   },
@@ -2700,7 +2711,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://musicbrainz.org/release/eba30418-c5dc-422c-91d7-51d33725e96d"
+      "Source: https://musicbrainz.org/release/eba30418-c5dc-422c-91d7-51d33725e96d",
+      "Source: https://musicbrainz.org/release/5021e4ba-90ba-39f6-b2c1-e8dc536a75d4"
     ],
     "dailyEligible": true
   },
