@@ -1,0 +1,9 @@
+# Adamski — Pack 2017 (provisional)
+
+10 December 2026. Staging only. First 49 written candidates, music_26241–music_26289. Pack commit 853efcd254708bd74f4f499ff62e909f0bfb3cd1. Next candidate music_26290.
+
+## Reconciliation
+Master ZIP (7): evaluated 105,011 rows with zero pack evaluation errors. Candidate ID window 26241–26350 did not collide with archive IDs. Verified three existing written identification questions (Pack 25 music_0657 Killer; Pack 29 music_1027 N-R-G; Pack 92 music_7284 Space Jungle), plus picture musicpic_00057 in Pack 848. Preserve all. Targeted search of related Seal and Killer questions informed initial coverage. Checked IDs and direct Adamski references in 18 individually staged music packs (850 and 2000–2016); no collisions in the candidate window. Current allocation remains provisional as reported by Dot; older local allocation register does not list Adamski. Other staging branches and full semantic comparison remain outstanding. Structural validation: unique IDs and normalized question stems, four distinct choices, answer membership.
+
+## Evidence and next pass
+Official Charts artist table, official biography and shop, Guardian first-person interview, Classic Pop interview, Electricity Club interview and album track/personnel tables supplied first-pass facts. Secondary album credits need original liner-note corroboration where available. Continue with Liveandirect track listings and singles/B-sides, Doctor Adamski's Musical Pharmacy and Naughty credits, Adamski's Thing, Adam Sky releases, Futurewaltz/Revolt collaborators and track listings, re:NRGize, Free to Kill Again detailed credits, Sonny Eriksson, awards, certifications, international charts, remix discography and more recent releases. Check existing Seal, Boy George, Nina Hagen and other related artist questions semantically. No new picture required unless additional distinct coverage justified. No master registration, live sync or Render deployment.
