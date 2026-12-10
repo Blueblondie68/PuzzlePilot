@@ -8355,6 +8355,542 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27141",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Aerosmith album received a diamond certification in Canada on 8 June 1995?",
+    "answers": [
+      "Get a Grip",
+      "Pump",
+      "Permanent Vacation",
+      "Nine Lives"
+    ],
+    "correctAnswer": "Get a Grip",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27142",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What level of Canadian album certification did 'Pump' receive on 18 November 1994?",
+    "answers": [
+      "Triple platinum",
+      "Five times platinum",
+      "Diamond",
+      "Seven times platinum"
+    ],
+    "correctAnswer": "Seven times platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Pump+Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27143",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What level of Canadian album certification did 'Permanent Vacation' receive on 18 November 1994?",
+    "answers": [
+      "Six times platinum",
+      "Eight times platinum",
+      "Five times platinum",
+      "Double platinum"
+    ],
+    "correctAnswer": "Five times platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27144",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What level of Canadian certification did 'Nine Lives' receive on 30 October 1998?",
+    "answers": [
+      "Diamond",
+      "Triple platinum",
+      "Gold",
+      "Five times platinum"
+    ],
+    "correctAnswer": "Triple platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27145",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which level of Canadian certification did 'Big Ones' reach on 19 March 2001?",
+    "answers": [
+      "Eight times platinum",
+      "Four times platinum",
+      "Nine times platinum",
+      "Diamond"
+    ],
+    "correctAnswer": "Eight times platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27146",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What certification did 'Music from Another Dimension!' receive in Canada on 22 November 2012?",
+    "answers": [
+      "Platinum",
+      "Double platinum",
+      "Diamond",
+      "Gold"
+    ],
+    "correctAnswer": "Gold",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27147",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year did the band's self-titled debut album receive its Canadian platinum certification?",
+    "answers": [
+      "1976",
+      "1982",
+      "1979",
+      "1973"
+    ],
+    "correctAnswer": "1979",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27148",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which album's recording sessions produced the 1979 outtake 'Let It Slide', later released on 'Pandora's Box'?",
+    "answers": [
+      "Rock in a Hard Place",
+      "Night in the Ruts",
+      "Draw the Line",
+      "Rocks"
+    ],
+    "correctAnswer": "Night in the Ruts",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Rarities",
+      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm",
+      "Source: https://music.amazon.co.uk/albums/B0BPJZGYZ6"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27149",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which city hosted the July 1977 performance of 'Adam's Apple' included on 'Pandora's Box'?",
+    "answers": [
+      "Indianapolis",
+      "Chicago",
+      "Boston",
+      "Dallas"
+    ],
+    "correctAnswer": "Indianapolis",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live recordings",
+      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm",
+      "Source: https://music.amazon.co.uk/albums/B0BPJZGYZ6"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27150",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which blues guitarist wrote 'All Your Love', a previously unreleased cover included on 'Pandora's Box'?",
+    "answers": [
+      "Buddy Guy",
+      "Albert King",
+      "Freddie King",
+      "Otis Rush"
+    ],
+    "correctAnswer": "Otis Rush",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Cover versions",
+      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm",
+      "Source: https://music.apple.com/us/album/pandoras-box/1660109803?uo=4"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27151",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Fleetwood Mac songwriter wrote 'Rattlesnake Shake', covered live on 'Pandora's Box'?",
+    "answers": [
+      "Christine McVie",
+      "John McVie",
+      "Peter Green",
+      "Mick Fleetwood"
+    ],
+    "correctAnswer": "Peter Green",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Cover versions",
+      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27152",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1987 film soundtrack featured the band's recording of 'Rocking Pneumonia and the Boogie Woogie Flu'?",
+    "answers": [
+      "Beverly Hills Cop II",
+      "Less Than Zero",
+      "Lethal Weapon",
+      "The Lost Boys"
+    ],
+    "correctAnswer": "Less Than Zero",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Film",
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27153",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track was included on the 1987 twelve-inch single of 'Dude (Looks Like a Lady)' and later on the 2026 Japanese 'Permanent Vacation' reissue?",
+    "answers": [
+      "Once Is Enough",
+      "Ain't Enough",
+      "Don't Stop",
+      "Head First"
+    ],
+    "correctAnswer": "Once Is Enough",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "B-sides",
+      "Source: https://theseconddisc.wordpress.com/2011/10/20/reissue-theory-aerosmith-box-of-fire-ii-the-geffen-years/",
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27154",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which bonus track appeared on the original 1989 Japanese edition of 'Pump'?",
+    "answers": [
+      "Once Is Enough",
+      "Don't Stop",
+      "Can't Stop Messin'",
+      "Ain't Enough"
+    ],
+    "correctAnswer": "Ain't Enough",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Album editions",
+      "Source: https://theseconddisc.wordpress.com/2011/10/20/reissue-theory-aerosmith-box-of-fire-ii-the-geffen-years/",
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27155",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1993 non-album track appeared on the 'Livin' on the Edge' single and the 2026 Japanese 'Get a Grip' reissue?",
+    "answers": [
+      "Walk on Water",
+      "Blind Man",
+      "Don't Stop",
+      "Head First"
+    ],
+    "correctAnswer": "Don't Stop",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "B-sides",
+      "Source: https://theseconddisc.wordpress.com/2011/10/20/reissue-theory-aerosmith-box-of-fire-ii-the-geffen-years/",
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27156",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which band's song 'Love Me Two Times' did Aerosmith cover for the 1990 film 'Air America'?",
+    "answers": [
+      "The Who",
+      "The Doors",
+      "The Byrds",
+      "The Rolling Stones"
+    ],
+    "correctAnswer": "The Doors",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Film",
+      "Source: https://theseconddisc.wordpress.com/2011/10/20/reissue-theory-aerosmith-box-of-fire-ii-the-geffen-years/",
+      "Source: https://aerosmithsetlists.com/album/23/young-lust"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27157",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 2001 double-CD compilation gathered Geffen-era hits, B-sides and rarities including 'Ain't Enough'?",
+    "answers": [
+      "Young Lust: The Aerosmith Anthology",
+      "Pandora's Box",
+      "O, Yeah! Ultimate Aerosmith Hits",
+      "Box of Fire"
+    ],
+    "correctAnswer": "Young Lust: The Aerosmith Anthology",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.allmusic.com/album/young-lust-the-aerosmith-anthology-mw0000016627",
+      "Source: https://aerosmithsetlists.com/album/23/young-lust"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27158",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1973 album track 'One Way ___'.",
+    "answers": [
+      "Road",
+      "Ticket",
+      "Train",
+      "Street"
+    ],
+    "correctAnswer": "Street",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27159",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1975 song 'Round and ___'.",
+    "answers": [
+      "Down",
+      "Back",
+      "Round",
+      "Roundabout"
+    ],
+    "correctAnswer": "Round",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27160",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1977 track 'Critical ___'.",
+    "answers": [
+      "Condition",
+      "Mass",
+      "Point",
+      "Time"
+    ],
+    "correctAnswer": "Mass",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27161",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1976 track 'Lick and a ___'.",
+    "answers": [
+      "Promise",
+      "Prayer",
+      "Wish",
+      "Smile"
+    ],
+    "correctAnswer": "Promise",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27162",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1987 track 'Girl Keeps Coming ___'.",
+    "answers": [
+      "Back",
+      "Home",
+      "Around",
+      "Apart"
+    ],
+    "correctAnswer": "Apart",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+    ],
+    "dailyEligible": true
   }
 ];
 
