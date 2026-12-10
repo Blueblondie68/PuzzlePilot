@@ -767,7 +767,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Touring",
-      "Source: https://www.ac-dc.net/archive/acdc_tour_history_concerts.php?date_id=546"
+      "Source: https://www.ac-dc.net/archive/acdc_tour_history_concerts.php?date_id=546",
+      "Source: https://www.ac-dc.net/archive/acdc_tour_history.php?subcategory_tour_id=4"
     ],
     "dailyEligible": true
   },
@@ -789,7 +790,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Touring",
-      "Source: https://www.ac-dc.net/archive/acdc_tour_history_concerts.php?date_id=676"
+      "Source: https://www.ac-dc.net/archive/acdc_tour_history_concerts.php?date_id=676",
+      "Source: https://www.concertarchives.org/venues/hammersmith-odeon?year=1976"
     ],
     "dailyEligible": true
   },
@@ -841,7 +843,7 @@ const questions = [
     "id": "music_26537",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Which song on the international Dirty Deeds Done Dirt Cheap was originally available separately as a single in Australia?",
+    "question": "Which track on the international edition of Dirty Deeds Done Dirt Cheap was released as an Australian single in January 1977 rather than appearing on the original Australian album?",
     "answers": [
       "Ride On",
       "Love at First Feel",
@@ -855,7 +857,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "International editions",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5",
+      "Source: https://iconsofpopculture.com/lots/love-at-first-feel-7-inch-single-acdc-229"
     ],
     "dailyEligible": true
   },
@@ -943,7 +946,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "International editions",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5",
+      "Source: https://www.theacdcfamily.com/albums.html"
     ],
     "dailyEligible": true
   },
@@ -1127,7 +1131,7 @@ const questions = [
     "id": "music_26550",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "At which venue did AC/DC perform for the Festival of Sydney during the recording of Let There Be Rock?",
+    "question": "In which area of Sydney did AC/DC perform for the Festival of Sydney during the recording of Let There Be Rock?",
     "answers": [
       "Haymarket",
       "Chequers",
@@ -1413,7 +1417,7 @@ const questions = [
     "id": "music_26563",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "At which Scottish venue were the recordings for AC/DC's 1978 live album made?",
+    "question": "At which Scottish venue were tracks for AC/DC's 1978 live album recorded?",
     "answers": [
       "Edinburgh Playhouse",
       "Barrowland Ballroom",
@@ -1427,7 +1431,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Live albums",
-      "Source: https://shop.acdc.com/products/ac-dc-if-you-want-blood-youve-got-it-vinyl"
+      "Source: https://shop.acdc.com/products/ac-dc-if-you-want-blood-youve-got-it-vinyl",
+      "Source: https://musicbrainz.org/release/bee93af4-229f-3c27-963b-b4f4e64535d7"
     ],
     "dailyEligible": true
   },
@@ -1449,7 +1454,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Live albums",
-      "Source: https://shop.acdc.com/products/ac-dc-if-you-want-blood-youve-got-it-vinyl"
+      "Source: https://shop.acdc.com/products/ac-dc-if-you-want-blood-youve-got-it-vinyl",
+      "Source: https://www.acdc.com/music/if-you-want-blood-youve-got-it/"
     ],
     "dailyEligible": true
   },
