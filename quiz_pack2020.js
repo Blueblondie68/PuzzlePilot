@@ -3235,7 +3235,7 @@ const questions = [
     "id": "music_26926",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which studio album did the band release in September 1989?",
+    "question": "Which studio album did Aerosmith release in September 1989?",
     "answers": [
       "Pump",
       "Get a Grip",
@@ -3252,7 +3252,9 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-02-pump.html",
-      "Source: https://www.aerosmithsetlists.com/album/15/pump"
+      "Source: https://www.aerosmithsetlists.com/album/15/pump",
+      "Source: https://www.officialcharts.com/albums/aerosmith-pump/",
+      "Source: https://musicbrainz.org/release/e7d96645-1325-4f1f-91f5-3dffa9458ecf"
     ],
     "dailyEligible": true
   },
@@ -3277,7 +3279,9 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.aerosmithsetlists.com/album/15/pump",
-      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d",
+      "Source: https://musicbrainz.org/release/e7d96645-1325-4f1f-91f5-3dffa9458ecf",
+      "Source: https://www.allmusic.com/album/pump-mw0000201320/credits"
     ],
     "dailyEligible": true
   },
@@ -3303,7 +3307,8 @@ const questions = [
       "Songwriting",
       "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-02-pump.html",
       "Source: https://www.qobuz.com/us-en/album/pump-aerosmith/n036pyf136b6a",
-      "Source: https://www.jimvallance.com/01-music-folder/songs-folder-may-27/pg-song-aaero-young-l.html"
+      "Source: https://www.jimvallance.com/01-music-folder/songs-folder-may-27/pg-song-aaero-young-l.html",
+      "Source: https://musicbrainz.org/release/799f8dd4-756d-4f46-8462-11fd2f2ef0c5"
     ],
     "dailyEligible": true
   },
@@ -3327,7 +3332,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/pump-aerosmith/n036pyf136b6a"
+      "Source: https://www.qobuz.com/us-en/album/pump-aerosmith/n036pyf136b6a",
+      "Source: https://www.allmusic.com/album/pump-mw0000201320/credits"
     ],
     "dailyEligible": true
   },
@@ -3335,7 +3341,7 @@ const questions = [
     "id": "music_26930",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which instrumental introduction precedes 'Love in an Elevator' on the album?",
+    "question": "Which introductory segment precedes 'Love in an Elevator' on Aerosmith's 'Pump'?",
     "answers": [
       "Going Down",
       "Water Song",
@@ -3352,7 +3358,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.aerosmithsetlists.com/album/15/pump",
-      "Source: https://en.wikipedia.org/wiki/Pump_(album)"
+      "Source: https://en.wikipedia.org/wiki/Pump_(album)",
+      "Source: https://musicbrainz.org/release/e7d96645-1325-4f1f-91f5-3dffa9458ecf"
     ],
     "dailyEligible": true
   },
@@ -3377,7 +3384,9 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.aerosmithsetlists.com/album/15/pump",
-      "Source: https://en.wikipedia.org/wiki/Pump_(album)"
+      "Source: https://en.wikipedia.org/wiki/Pump_(album)",
+      "Source: https://musicbrainz.org/release/e7d96645-1325-4f1f-91f5-3dffa9458ecf",
+      "Source: https://www.qobuz.com/us-en/album/pump-aerosmith/n036pyf136b6a"
     ],
     "dailyEligible": true
   },
@@ -3385,7 +3394,7 @@ const questions = [
     "id": "music_26932",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which songwriter team was added to the credits for 'The Other Side' following a dispute over its melody?",
+    "question": "Which Motown songwriting team shares the songwriting credit for Aerosmith's 'The Other Side' following a dispute over melodic similarities?",
     "answers": [
       "Leiber and Stoller",
       "Bacharach and David",
@@ -3401,7 +3410,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Pump_(album)"
+      "Source: https://en.wikipedia.org/wiki/Pump_(album)",
+      "Source: https://www.allmusic.com/album/pump-mw0000201320/credits",
+      "Source: https://en.wikipedia.org/wiki/The_Other_Side_%28Aerosmith_song%29"
     ],
     "dailyEligible": true
   },
@@ -3409,7 +3420,7 @@ const questions = [
     "id": "music_26933",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1989 album track 'Monkey on My ___'.",
+    "question": "Complete the title of Aerosmith's 1989 album track 'Monkey on My ___'.",
     "answers": [
       "Head",
       "Back",
@@ -3426,7 +3437,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.aerosmithsetlists.com/album/15/pump",
-      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d",
+      "Source: https://musicbrainz.org/release/e7d96645-1325-4f1f-91f5-3dffa9458ecf"
     ],
     "dailyEligible": true
   },
@@ -3451,7 +3463,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.aerosmithsetlists.com/album/15/pump",
-      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d",
+      "Source: https://musicbrainz.org/release/e7d96645-1325-4f1f-91f5-3dffa9458ecf"
     ],
     "dailyEligible": true
   },
@@ -3459,7 +3472,7 @@ const questions = [
     "id": "music_26935",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1989 track 'Don't Get Mad, Get ___'.",
+    "question": "Complete the title of Aerosmith's 1989 track 'Don't Get Mad, Get ___'.",
     "answers": [
       "Lost",
       "Wild",
@@ -3476,7 +3489,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.aerosmithsetlists.com/album/15/pump",
-      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d",
+      "Source: https://musicbrainz.org/release/e7d96645-1325-4f1f-91f5-3dffa9458ecf"
     ],
     "dailyEligible": true
   },
@@ -3501,7 +3515,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-02-pump.html",
-      "Source: https://www.officialcharts.com/artist/24519/aerosmith/"
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/",
+      "Source: https://www.officialcharts.com/albums/aerosmith-pump/"
     ],
     "dailyEligible": true
   },
@@ -3552,7 +3567,8 @@ const questions = [
       "Charts",
       "Source: https://www.officialcharts.com/artist/24519/aerosmith/",
       "Source: https://en.wikipedia.org/wiki/Love_in_an_Elevator",
-      "Source: https://rockvf.com/album.php?album=Pump&artist=Aerosmith"
+      "Source: https://rockvf.com/album.php?album=Pump&artist=Aerosmith",
+      "Source: https://www.officialcharts.com/songs/aerosmith-love-in-an-elevator/"
     ],
     "dailyEligible": true
   },
@@ -3602,7 +3618,8 @@ const questions = [
       "American music",
       "Rock",
       "B-sides",
-      "Source: https://www.jimvallance.com/01-music-folder/songs-folder-may-27/pg-song-aaero-young-l.html"
+      "Source: https://www.jimvallance.com/01-music-folder/songs-folder-may-27/pg-song-aaero-young-l.html",
+      "Source: https://lescharts.com/showitem.asp?cat=s&interpret=Aerosmith&titel=Love+In+An+Elevator"
     ],
     "dailyEligible": true
   },
@@ -3660,7 +3677,7 @@ const questions = [
     "id": "music_26943",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "For which single did the group receive their first Grammy nomination in 1990?",
+    "question": "For which single did Aerosmith receive their first Grammy nomination, at the 1990 ceremony?",
     "answers": [
       "Angel",
       "Rag Doll",
@@ -3676,7 +3693,8 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.grammy.com/artists/aerosmith/16289/"
+      "Source: https://www.grammy.com/artists/aerosmith/16289/",
+      "Source: https://www.grammy.com/songs/love-in-an-elevator-single/"
     ],
     "dailyEligible": true
   },
@@ -3684,7 +3702,7 @@ const questions = [
     "id": "music_26944",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song earned the band their first Grammy Award, presented in 1991?",
+    "question": "Which song earned Aerosmith their first Grammy Award, presented in 1991?",
     "answers": [
       "What It Takes",
       "The Other Side",
@@ -3701,7 +3719,8 @@ const questions = [
       "Rock",
       "Awards",
       "Source: https://www.grammy.com/artists/aerosmith/16289/",
-      "Source: https://www.grammy.com/news/grammy-rewind-watch-aerosmith-win-best-rock-performance-janies-got-a-gun-1991/"
+      "Source: https://www.grammy.com/news/grammy-rewind-watch-aerosmith-win-best-rock-performance-janies-got-a-gun-1991/",
+      "Source: https://www.grammy.com/awards/categories/best-rock-performance-by-a-duo-or-group-with-vocal/1991/"
     ],
     "dailyEligible": true
   },
@@ -3709,7 +3728,7 @@ const questions = [
     "id": "music_26945",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which Beatles song did the band perform at their Grammy stage debut in 1991?",
+    "question": "Which Beatles song did Aerosmith perform at their Grammy stage debut in 1991?",
     "answers": [
       "Something",
       "Come Together",
@@ -3725,7 +3744,8 @@ const questions = [
       "American music",
       "Rock",
       "Television",
-      "Source: https://www.grammy.com/artists/aerosmith/16289/"
+      "Source: https://www.grammy.com/artists/aerosmith/16289/",
+      "Source: https://www.grammy.com/news/sing-years-look-back-aerosmiths-decades-long-rock-legacy/"
     ],
     "dailyEligible": true
   },
@@ -3750,7 +3770,8 @@ const questions = [
       "Rock",
       "Music videos",
       "Source: https://www.latimes.com/archives/la-xpm-1990-09-02-ca-2000-story.html",
-      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography",
+      "Source: https://directorslibrary.com/1989/latest/music-videos/janies-got-a-gun-aerosmith/"
     ],
     "dailyEligible": true
   },
@@ -3758,7 +3779,7 @@ const questions = [
     "id": "music_26947",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which music video won the Viewer's Choice award at the 1990 MTV Video Music Awards?",
+    "question": "Which Aerosmith music video won the US Viewer's Choice award at the 1990 MTV Video Music Awards?",
     "answers": [
       "Vogue",
       "Nothing Compares 2 U",
@@ -3775,7 +3796,8 @@ const questions = [
       "Rock",
       "Awards",
       "Source: https://en.wikipedia.org/wiki/1990_MTV_Video_Music_Awards",
-      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography",
+      "Source: https://www.awardsandshows.com/features/mtv-vmas-1990-483.html"
     ],
     "dailyEligible": true
   },
@@ -3783,7 +3805,7 @@ const questions = [
     "id": "music_26948",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "At which British festival did Jimmy Page join the band on stage in August 1990?",
+    "question": "At which British festival did Jimmy Page join Aerosmith on stage in August 1990?",
     "answers": [
       "Glastonbury Festival",
       "Cambridge Folk Festival",
@@ -3800,7 +3822,8 @@ const questions = [
       "Rock",
       "Tours",
       "Source: https://www.guitarworld.com/news/video-jimmy-page-and-aerosmith-1990-backstage-banter-and-train-kept-rollin",
-      "Source: https://www.loudersound.com/news/this-priceless-footage-of-jimmy-page-in-aerosmiths-dressing-room-at-monsters-of-rock-1990-could-be-a-spinal-tap-out-take"
+      "Source: https://www.loudersound.com/news/this-priceless-footage-of-jimmy-page-in-aerosmiths-dressing-room-at-monsters-of-rock-1990-could-be-a-spinal-tap-out-take",
+      "Source: https://www.guitarworld.com/news/watch-aerosmith-rip-through-a-five-song-mini-set-with-jimmy-page-at-a-1990-club-gig"
     ],
     "dailyEligible": true
   },
@@ -3808,7 +3831,7 @@ const questions = [
     "id": "music_26949",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song did Jimmy Page perform with the band at Donington in August 1990?",
+    "question": "Which song did Jimmy Page perform with Aerosmith at Donington in August 1990?",
     "answers": [
       "Last Child",
       "Train Kept A-Rollin'",
@@ -3825,7 +3848,8 @@ const questions = [
       "Rock",
       "Tours",
       "Source: https://www.guitarworld.com/news/video-jimmy-page-and-aerosmith-1990-backstage-banter-and-train-kept-rollin",
-      "Source: https://www.loudersound.com/news/this-priceless-footage-of-jimmy-page-in-aerosmiths-dressing-room-at-monsters-of-rock-1990-could-be-a-spinal-tap-out-take"
+      "Source: https://www.loudersound.com/news/this-priceless-footage-of-jimmy-page-in-aerosmiths-dressing-room-at-monsters-of-rock-1990-could-be-a-spinal-tap-out-take",
+      "Source: https://www.loudersound.com/reviews/aerosmith-live-at-the-marquee-club-in-1990"
     ],
     "dailyEligible": true
   },
@@ -3833,7 +3857,7 @@ const questions = [
     "id": "music_26950",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which London club hosted a secret show by the band with Jimmy Page on 20 August 1990?",
+    "question": "Which London club hosted Aerosmith's show with Jimmy Page on 20 August 1990?",
     "answers": [
       "The Marquee",
       "The 100 Club",
@@ -3850,7 +3874,9 @@ const questions = [
       "Rock",
       "Tours",
       "Source: https://www.loudersound.com/news/this-priceless-footage-of-jimmy-page-in-aerosmiths-dressing-room-at-monsters-of-rock-1990-could-be-a-spinal-tap-out-take",
-      "Source: https://www.aerosmithsetlists.com/setlist/199008200/1990-08-20-london"
+      "Source: https://www.aerosmithsetlists.com/setlist/199008200/1990-08-20-london",
+      "Source: https://www.guitarworld.com/news/watch-aerosmith-rip-through-a-five-song-mini-set-with-jimmy-page-at-a-1990-club-gig",
+      "Source: https://www.loudersound.com/reviews/aerosmith-live-at-the-marquee-club-in-1990"
     ],
     "dailyEligible": true
   },
@@ -3858,7 +3884,7 @@ const questions = [
     "id": "music_26951",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which Led Zeppelin song did the band play with Jimmy Page at the Marquee in August 1990?",
+    "question": "Which Led Zeppelin song did Aerosmith play with Jimmy Page at the Marquee in August 1990?",
     "answers": [
       "Whole Lotta Love",
       "Black Dog",
@@ -3874,7 +3900,9 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.aerosmithsetlists.com/setlist/199008200/1990-08-20-london"
+      "Source: https://www.aerosmithsetlists.com/setlist/199008200/1990-08-20-london",
+      "Source: https://www.guitarworld.com/news/watch-aerosmith-rip-through-a-five-song-mini-set-with-jimmy-page-at-a-1990-club-gig",
+      "Source: https://www.loudersound.com/reviews/aerosmith-live-at-the-marquee-club-in-1990"
     ],
     "dailyEligible": true
   },
@@ -3882,7 +3910,7 @@ const questions = [
     "id": "music_26952",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which documentary about the recording of the band's 1989 album was released on DVD in 1997?",
+    "question": "Which documentary about the recording of Aerosmith's 1989 album was issued on DVD in 1997, according to AllMusic's release catalogue?",
     "answers": [
       "Big Ones You Can Look At",
       "Video Scrapbook",
@@ -3899,7 +3927,8 @@ const questions = [
       "Rock",
       "Video releases",
       "Source: https://en.wikipedia.org/wiki/Pump_(album)",
-      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography",
+      "Source: https://www.allmusic.com/album/the-making-of-pump-mw0000267765"
     ],
     "dailyEligible": true
   },
@@ -3923,7 +3952,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d",
+      "Source: https://musicbrainz.org/release/799f8dd4-756d-4f46-8462-11fd2f2ef0c5"
     ],
     "dailyEligible": true
   },
