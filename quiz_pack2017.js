@@ -1126,6 +1126,650 @@ const questions = [
       "Source: https://www.electricityclub.co.uk/the-adamski-interview/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26290",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "In which area of southern England did Adamski live when he formed The Stupid Babies?",
+    "answers": [
+      "New Forest",
+      "South Downs",
+      "Dartmoor",
+      "Isle of Purbeck"
+    ],
+    "correctAnswer": "New Forest",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Early career",
+      "Source: https://www.adamskiofficial.com/about"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26291",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "In which year did Diskord Datkord release their cover of Identity?",
+    "answers": [
+      "1984",
+      "1986",
+      "1990",
+      "1988"
+    ],
+    "correctAnswer": "1988",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Early career",
+      "Source: https://www.adamskiofficial.com/about"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26292",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which house musician taught Adamski the basics of using a music sequencer?",
+    "answers": [
+      "Larry Heard",
+      "Steve Hurley",
+      "Jimi Polo",
+      "Frankie Knuckles"
+    ],
+    "correctAnswer": "Jimi Polo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Early career",
+      "Source: https://en.wikipedia.org/wiki/Liveandirect"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26293",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which track appeared on the B-side of Adamski's debut single N-R-G?",
+    "answers": [
+      "M25",
+      "I Love Teknology",
+      "Into Orbit",
+      "Magik Piano"
+    ],
+    "correctAnswer": "I Love Teknology",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/N-R-G"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26294",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "The original N-R-G single artwork parodied a bottle of which drink?",
+    "answers": [
+      "Lucozade",
+      "Tizer",
+      "Ribena",
+      "Vimto"
+    ],
+    "correctAnswer": "Lucozade",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Artwork",
+      "Source: https://en.wikipedia.org/wiki/N-R-G"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26295",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which pair of tracks accompanied Killer on its original UK three-track 12-inch single?",
+    "answers": [
+      "M25 and In Your Face",
+      "Into Orbit and Magik Piano",
+      "Tekno Krisna and Love and Live",
+      "Bass Line Changed My Life and I Dream of You"
+    ],
+    "correctAnswer": "Bass Line Changed My Life and I Dream of You",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Singles",
+      "Source: https://uk.rarevinyl.com/products/adamski-killer-uk-12-inch-vinyl-single-maxi-mcat1400-65502"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26296",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which track opens the original 13-track Liveandirect album?",
+    "answers": [
+      "Magik Piano",
+      "M25",
+      "N-R-G (Part 1 & 2)",
+      "Tekno Krisna"
+    ],
+    "correctAnswer": "N-R-G (Part 1 & 2)",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Albums",
+      "Source: https://en.wikipedia.org/wiki/Liveandirect"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26297",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Complete the title of a track from Liveandirect: The Bassline Changed My ___.",
+    "answers": [
+      "Heart",
+      "Life",
+      "Mind",
+      "World"
+    ],
+    "correctAnswer": "Life",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Missing words",
+      "Source: https://en.wikipedia.org/wiki/Liveandirect"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26298",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Who designed the artwork for Liveandirect?",
+    "answers": [
+      "The Thunder Jockeys",
+      "The Designers Republic",
+      "Hipgnosis",
+      "Me Company"
+    ],
+    "correctAnswer": "The Thunder Jockeys",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Artwork",
+      "Source: https://en.wikipedia.org/wiki/Liveandirect"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26299",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which London venue hosted the Adamski performance on 31 December 1989 filmed for Dancing into the Nineties (Part 2)?",
+    "answers": [
+      "Hammersmith Odeon",
+      "London Astoria",
+      "Town and Country Club",
+      "Brixton Academy"
+    ],
+    "correctAnswer": "Brixton Academy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Television",
+      "Source: https://en.wikipedia.org/wiki/Liveandirect"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26300",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which song was added to the American edition of Liveandirect in 1990?",
+    "answers": [
+      "Flashback Jack",
+      "Back to Front",
+      "Killer",
+      "Space Jungle"
+    ],
+    "correctAnswer": "Killer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Albums",
+      "Source: https://en.wikipedia.org/wiki/Liveandirect"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26301",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which Chicago house producer remixed Flashback Jack, according to Adamski's 2020 MusicRadar interview?",
+    "answers": [
+      "Steve Hurley",
+      "Larry Heard",
+      "Marshall Jefferson",
+      "Farley Jackmaster Funk"
+    ],
+    "correctAnswer": "Larry Heard",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Remixes",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26302",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which cleaning product's television advertisement inspired part of Flashback Jack?",
+    "answers": [
+      "Shake n' Vac",
+      "Mr Muscle",
+      "Flash",
+      "Cillit Bang"
+    ],
+    "correctAnswer": "Shake n' Vac",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording history",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26303",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which Doors song inspired Adamski's Soul Kitsch Inc?",
+    "answers": [
+      "Love Me Two Times",
+      "Moonlight Drive",
+      "Break On Through",
+      "Soul Kitchen"
+    ],
+    "correctAnswer": "Soul Kitchen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Cover versions",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26304",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "At which Hollywood studio did Adamski record Soul Kitsch Inc, according to his 2020 MusicRadar interview?",
+    "answers": [
+      "Gold Star Studios",
+      "United Western Recorders",
+      "Sunset Sound Recorders",
+      "Sound City Studios"
+    ],
+    "correctAnswer": "Sunset Sound Recorders",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording history",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26305",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which David Lynch film inspired the chorus of Everything Is Fine?",
+    "answers": [
+      "Dune",
+      "Eraserhead",
+      "Blue Velvet",
+      "Wild at Heart"
+    ],
+    "correctAnswer": "Eraserhead",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Film links",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26306",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Who sang the chorus of Everything Is Fine on Doctor Adamski's Musical Pharmacy?",
+    "answers": [
+      "Natalie Williams",
+      "Nina Hagen",
+      "Betty Adewole",
+      "Hannah Jane"
+    ],
+    "correctAnswer": "Natalie Williams",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26307",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which Seal song did he originally perform live over the music that became Adamski's Everything Is Fine?",
+    "answers": [
+      "Crazy",
+      "The Beginning",
+      "Prayer for the Dying",
+      "Future Love Paradise"
+    ],
+    "correctAnswer": "Future Love Paradise",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26308",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which American rapper contributed vocals to I Want You Back on Doctor Adamski's Musical Pharmacy?",
+    "answers": [
+      "Kool Moe Dee",
+      "Spoonie Gee",
+      "Kurtis Blow",
+      "Grandmaster Melle Mel"
+    ],
+    "correctAnswer": "Kurtis Blow",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording credits",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26309",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which dance rhythm did Adamski sample from a toy keyboard for the extended version of Future Freak?",
+    "answers": [
+      "Cha-cha-cha",
+      "Bossa nova",
+      "Samba",
+      "Mambo"
+    ],
+    "correctAnswer": "Bossa nova",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording history",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26310",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which nickname did Adamski originally intend as the title of the track released as Squiggy Groove?",
+    "answers": [
+      "Squidgy Groove",
+      "Squeaky Groove",
+      "Squiggly Groove",
+      "Squashy Groove"
+    ],
+    "correctAnswer": "Squidgy Groove",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording history",
+      "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26311",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which track on Naughty incorporates parts of Future Freak from the previous album?",
+    "answers": [
+      "Back to Front",
+      "Newsflash",
+      "Time Capsule",
+      "Never Goin' Down!"
+    ],
+    "correctAnswer": "Never Goin' Down!",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Albums",
+      "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26312",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Who supplied chorus vocals on Take the Money 'N' Run from Naughty?",
+    "answers": [
+      "Ricardo",
+      "Mark Tinley",
+      "Jonny Slut",
+      "Jimi Polo"
+    ],
+    "correctAnswer": "Jonny Slut",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording credits",
+      "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26313",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which engineer mixed Naughty alongside Adamski?",
+    "answers": [
+      "Trevor Horn",
+      "Mike 'Spike' Drake",
+      "Dan Bates",
+      "Eugene Romain"
+    ],
+    "correctAnswer": "Mike 'Spike' Drake",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording credits",
+      "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26314",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Complete the title of a track on Naughty: Time ___.",
+    "answers": [
+      "Capsule",
+      "Machine",
+      "Zone",
+      "Warp"
+    ],
+    "correctAnswer": "Capsule",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Missing words",
+      "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26315",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Who engineered Pipe Groover on Doctor Adamski's Musical Pharmacy?",
+    "answers": [
+      "Dan Bates",
+      "Mike 'Spike' Drake",
+      "Danny Hyde",
+      "Eugene Romain"
+    ],
+    "correctAnswer": "Eugene Romain",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording credits",
+      "Source: https://en.wikipedia.org/wiki/Doctor_Adamski%27s_Musical_Pharmacy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26316",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "How many weeks did Liveandirect spend on the UK Albums Chart in total?",
+    "answers": [
+      "8",
+      "18",
+      "12",
+      "5"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/25893/adamski/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26317",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "How many weeks did Doctor Adamski's Musical Pharmacy spend on the UK Albums Chart in total?",
+    "answers": [
+      "18",
+      "5",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/25893/adamski/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
