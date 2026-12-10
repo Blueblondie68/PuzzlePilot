@@ -1918,7 +1918,7 @@ const questions = [
     "id": "music_26587",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "On which date was Back in Black released in the UK and US?",
+    "question": "On which date was Back in Black released in the United States?",
     "answers": [
       "25 July 1980",
       "25 May 1980",
@@ -1932,7 +1932,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://www.acdc.com/on-this-day-1980-5/"
+      "Source: https://www.acdc.com/on-this-day-1980-5/",
+      "Source: https://blabbermouth.net/news/ac-dcs-back-in-black-certified-26-times-platinum-in-u-s"
     ],
     "dailyEligible": true
   },
@@ -5597,6 +5598,556 @@ const questions = [
       "Artist: AC/DC",
       "B-sides",
       "Source: https://www.acdc.com/on-this-day-1982-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26753",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was Bon Scott's full birth name?",
+    "answers": [
+      "Robert Bernard Scott",
+      "Ronald Belford Scott",
+      "Ronald Bruce Scott",
+      "Richard Benjamin Scott"
+    ],
+    "correctAnswer": "Ronald Belford Scott",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26754",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Scottish town was Bon Scott born?",
+    "answers": [
+      "Forfar",
+      "Dundee",
+      "Aberdeen",
+      "Glasgow"
+    ],
+    "correctAnswer": "Forfar",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26755",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which year did Bon Scott's family move to Australia?",
+    "answers": [
+      "1948",
+      "1956",
+      "1960",
+      "1952"
+    ],
+    "correctAnswer": "1952",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26756",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Western Australian port did Bon Scott's family settle in 1956?",
+    "answers": [
+      "Albany",
+      "Bunbury",
+      "Fremantle",
+      "Geraldton"
+    ],
+    "correctAnswer": "Fremantle",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26757",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which band was Bon Scott's earliest rock group?",
+    "answers": [
+      "Fraternity",
+      "The Spektors",
+      "The Valentines",
+      "The Easybeats"
+    ],
+    "correctAnswer": "The Spektors",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26758",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which former bandmate helped introduce Bon Scott to AC/DC?",
+    "answers": [
+      "Vince Lovegrove",
+      "Bruce Howe",
+      "Mick Jurd",
+      "John Bisset"
+    ],
+    "correctAnswer": "Vince Lovegrove",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26759",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which band did Bon Scott join when the Valentines split in 1970?",
+    "answers": [
+      "The Angels",
+      "The Masters Apprentices",
+      "Rose Tattoo",
+      "Fraternity"
+    ],
+    "correctAnswer": "Fraternity",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/fraternity/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26760",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which instrument did Bon Scott play on Fraternity's Seasons of Change?",
+    "answers": [
+      "Trumpet",
+      "Saxophone",
+      "Recorder",
+      "Banjo"
+    ],
+    "correctAnswer": "Recorder",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/history/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26761",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the title of Fraternity's 1971 debut album featuring Bon Scott?",
+    "answers": [
+      "Flaming Galah",
+      "Livestock",
+      "Volts",
+      "Powerage"
+    ],
+    "correctAnswer": "Livestock",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/fraternity/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26762",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which music competition did Fraternity win in 1971?",
+    "answers": [
+      "Hoadley's Battle of the Sounds",
+      "Countdown Rock Awards",
+      "ARIA Music Awards",
+      "Star Search"
+    ],
+    "correctAnswer": "Hoadley's Battle of the Sounds",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/fraternity/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26763",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Under what name did Fraternity briefly tour in the UK in the early 1970s?",
+    "answers": [
+      "Fury",
+      "Flame",
+      "Fever",
+      "Fang"
+    ],
+    "correctAnswer": "Fang",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/fraternity/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26764",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which classical ensemble performed Love 200 with Fraternity in 1972?",
+    "answers": [
+      "Sydney Symphony Orchestra",
+      "Adelaide Symphony Orchestra",
+      "Melbourne Symphony Orchestra",
+      "Queensland Symphony Orchestra"
+    ],
+    "correctAnswer": "Melbourne Symphony Orchestra",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://bonscottofficial.com/fraternity/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26765",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Tyne and Wear town did Brian Johnson grow up?",
+    "answers": [
+      "Jarrow",
+      "Dunston",
+      "Wallsend",
+      "Whitley Bay"
+    ],
+    "correctAnswer": "Dunston",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://www.penguin.co.uk/books/317537/the-lives-of-brian-by-johnson-brian/9781405945592"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26766",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What is the title of Brian Johnson's autobiography first published in 2022?",
+    "answers": [
+      "The Lives of Brian",
+      "Life in the Fast Lane",
+      "Born to Rock",
+      "Rock and Roll Dreams"
+    ],
+    "correctAnswer": "The Lives of Brian",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://www.penguin.co.uk/books/317537/the-lives-of-brian-by-johnson-brian/9781405945592"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26767",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which American singer's BBC television appearance inspired Brian Johnson as a youngster, according to his autobiography's publisher?",
+    "answers": [
+      "Jerry Lee Lewis",
+      "Elvis Presley",
+      "Fats Domino",
+      "Little Richard"
+    ],
+    "correctAnswer": "Little Richard",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://www.penguin.co.uk/books/317537/the-lives-of-brian-by-johnson-brian/9781405945592"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26768",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which band was Brian Johnson a member of before joining AC/DC?",
+    "answers": [
+      "Slade",
+      "Sweet",
+      "Geordie",
+      "Nazareth"
+    ],
+    "correctAnswer": "Geordie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://blabbermouth.net/news/ac-dcs-back-in-black-certified-26-times-platinum-in-u-s"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26769",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which household appliance inspired the name AC/DC?",
+    "answers": [
+      "Vacuum cleaner",
+      "Sewing machine",
+      "Toaster",
+      "Washing machine"
+    ],
+    "correctAnswer": "Sewing machine",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://www.radiox.co.uk/classic-rock/ac-dc-why-angus-young-wears-a-school-boy-uniform/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26770",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which of Angus Young's siblings suggested his school uniform stage costume?",
+    "answers": [
+      "Margaret",
+      "George",
+      "Malcolm",
+      "Alex"
+    ],
+    "correctAnswer": "Margaret",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://www.radiox.co.uk/classic-rock/ac-dc-why-angus-young-wears-a-school-boy-uniform/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26771",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What superhero-inspired stage persona did Angus Young try before settling on his schoolboy look?",
+    "answers": [
+      "Captain Thunder",
+      "Rockman",
+      "The Flash",
+      "Super-Ang"
+    ],
+    "correctAnswer": "Super-Ang",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://www.radiox.co.uk/classic-rock/ac-dc-why-angus-young-wears-a-school-boy-uniform/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26772",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC single was certified diamond by the RIAA on 8 July 2024?",
+    "answers": [
+      "Hells Bells",
+      "T.N.T.",
+      "Thunderstruck",
+      "Shoot to Thrill"
+    ],
+    "correctAnswer": "Thunderstruck",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Certifications",
+      "Source: https://blabbermouth.net/news/ac-dcs-back-in-black-certified-26-times-platinum-in-u-s"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26773",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What US album certification did Back in Black receive in August 2024?",
+    "answers": [
+      "17 times platinum",
+      "27 times platinum",
+      "21 times platinum",
+      "31 times platinum"
+    ],
+    "correctAnswer": "27 times platinum",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Certifications",
+      "Source: https://au.rollingstone.com/music/music-news/acdc-eagles-us-record-riaa-66192/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26774",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the highest Music Canada album certification listed for High Voltage on 11 April 2024?",
+    "answers": [
+      "Double platinum",
+      "Gold",
+      "Triple platinum",
+      "Diamond"
+    ],
+    "correctAnswer": "Double platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=High+Voltage+AC%2FDC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26775",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the highest Music Canada single certification listed for Who Made Who on 2 April 2024?",
+    "answers": [
+      "Gold",
+      "Triple platinum",
+      "Diamond",
+      "Double platinum"
+    ],
+    "correctAnswer": "Double platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Who+Made+Who+AC%2FDC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26776",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Canadian certification was awarded to Shot in the Dark on 2 April 2024?",
+    "answers": [
+      "Platinum single",
+      "Double platinum single",
+      "Gold single",
+      "Diamond single"
+    ],
+    "correctAnswer": "Gold single",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Shot+in+the+Dark+AC%2FDC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26777",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the highest Music Canada single certification listed for Back in Black on 2 April 2024?",
+    "answers": [
+      "Five times platinum",
+      "Nine times platinum",
+      "Seven times platinum",
+      "Diamond"
+    ],
+    "correctAnswer": "Nine times platinum",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Back+in+Black"
     ],
     "dailyEligible": true
   }
