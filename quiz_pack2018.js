@@ -2705,6 +2705,182 @@ const questions = [
       "Source: https://www.loudersound.com/bands-artists/a-perfect-circle-every-album-in-their-own-words"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26486",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which AC/DC song did A Perfect Circle cover for their 2018 Record Store Day Black Friday single?",
+    "answers": [
+      "Dog Eat Dog",
+      "Riff Raff",
+      "Sin City",
+      "Whole Lotta Rosie"
+    ],
+    "correctAnswer": "Dog Eat Dog",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "B-sides",
+      "Source: https://recordstoreday.com/SpecialRelease/10401"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26487",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who directed A Perfect Circle's music video for Disillusioned?",
+    "answers": [
+      "Kyle Cogan",
+      "Alex Howard",
+      "Paul Hunter",
+      "David Fincher"
+    ],
+    "correctAnswer": "Alex Howard",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Music videos",
+      "Source: https://www.spinmagazine.com/2018/03/a-perfect-circle-disillusioned-video/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26488",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who directed the 2018 music video for So Long, and Thanks for All the Fish?",
+    "answers": [
+      "Alex Howard",
+      "Jose Perez",
+      "Kyle Cogan",
+      "Paul Hunter"
+    ],
+    "correctAnswer": "Kyle Cogan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Music videos",
+      "Source: https://www.antimusic.com/news/18/November/09A_Perfect_Circle_Reveal_New_Video%2C_Covering_AC-DC.shtml"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26489",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Complete the A Perfect Circle song title: So Long, and Thanks for All the ___.",
+    "answers": [
+      "Stars",
+      "Dreams",
+      "Rain",
+      "Fish"
+    ],
+    "correctAnswer": "Fish",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Missing words",
+      "Source: https://store.aperfectcircle.com/products/eat-the-elephant-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26490",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Complete the A Perfect Circle song title: Get the ___ Out.",
+    "answers": [
+      "Lead",
+      "Word",
+      "Light",
+      "Fire"
+    ],
+    "correctAnswer": "Lead",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Missing words",
+      "Source: https://store.aperfectcircle.com/products/eat-the-elephant-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26491",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which author's work is referenced by the title So Long, and Thanks for All the Fish?",
+    "answers": [
+      "Terry Pratchett",
+      "Douglas Adams",
+      "Arthur C. Clarke",
+      "Neil Gaiman"
+    ],
+    "correctAnswer": "Douglas Adams",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Literary links",
+      "Source: https://www.eonmusic.co.uk/a-perfect-circle-maynard-james-keenan-eonmusic-interview-june-2018.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26492",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "In which month of 2018 was Eat the Elephant released?",
+    "answers": [
+      "January",
+      "July",
+      "April",
+      "October"
+    ],
+    "correctAnswer": "April",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Albums",
+      "Source: https://music.apple.com/us/album/eat-the-elephant/1471554984"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26493",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which other track was paired with Disillusioned on a limited-edition 10-inch single in March 2018?",
+    "answers": [
+      "TalkTalk",
+      "Feathers",
+      "Delicious",
+      "The Doomed"
+    ],
+    "correctAnswer": "The Doomed",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Singles",
+      "Source: https://www.kerrang.com/a-perfect-circle-release-video-for-disillusioned"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
