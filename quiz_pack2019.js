@@ -2089,6 +2089,644 @@ const questions = [
       "Source: https://www.officialcharts.com/songs/acdc-rock-n-roll-aint-noise-pollution/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26595",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which French city did AC/DC record For Those About to Rock We Salute You?",
+    "answers": [
+      "Lyon",
+      "Paris",
+      "Marseille",
+      "Nice"
+    ],
+    "correctAnswer": "Paris",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26596",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who mixed For Those About to Rock We Salute You?",
+    "answers": [
+      "Dave Thoener",
+      "Tony Platt",
+      "Mark Opitz",
+      "Bob Clearmountain"
+    ],
+    "correctAnswer": "Dave Thoener",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26597",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which London studio was For Those About to Rock We Salute You mixed?",
+    "answers": [
+      "AIR Studios",
+      "Olympic Studios",
+      "Trident Studios",
+      "Battery Studios"
+    ],
+    "correctAnswer": "Battery Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26598",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who designed the cover artwork for For Those About to Rock We Salute You?",
+    "answers": [
+      "Roger Dean",
+      "Storm Thorgerson",
+      "Bob Defrin",
+      "Peter Saville"
+    ],
+    "correctAnswer": "Bob Defrin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26599",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who took the photograph inside the original gatefold sleeve of For Those About to Rock We Salute You?",
+    "answers": [
+      "Jim Houghton",
+      "Robert Ellis",
+      "Michael Putland",
+      "Fin Costello"
+    ],
+    "correctAnswer": "Robert Ellis",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26600",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who mastered the original US LP of For Those About to Rock We Salute You?",
+    "answers": [
+      "Bob Ludwig",
+      "Ted Jensen",
+      "George Marino",
+      "Barry Diament"
+    ],
+    "correctAnswer": "Bob Ludwig",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26601",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track closes For Those About to Rock We Salute You?",
+    "answers": [
+      "Snowballed",
+      "Evil Walks",
+      "Breaking the Rules",
+      "Spellbound"
+    ],
+    "correctAnswer": "Spellbound",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26602",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Night of the Long ___.",
+    "answers": [
+      "Roads",
+      "Shadows",
+      "Knives",
+      "Days"
+    ],
+    "correctAnswer": "Knives",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26603",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of For Those About to Rock We Salute You?",
+    "answers": [
+      "1",
+      "3",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.officialcharts.com/albums/acdc-for-those-about-to-rock/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26604",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Singles Chart peak of the original For Those About to Rock (We Salute You) single?",
+    "answers": [
+      "15",
+      "5",
+      "25",
+      "35"
+    ],
+    "correctAnswer": "15",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.officialcharts.com/songs/acdc-for-those-about-to-rock-we-salute-you/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26605",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which British rock festival did AC/DC headline at Castle Donington in 1981?",
+    "answers": [
+      "Download",
+      "Reading",
+      "Knebworth",
+      "Monsters of Rock"
+    ],
+    "correctAnswer": "Monsters of Rock",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.acdc.com/on-this-day-1981/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26606",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Spanish city did AC/DC give their first concert in Spain in 1981?",
+    "answers": [
+      "Madrid",
+      "Valencia",
+      "Barcelona",
+      "Seville"
+    ],
+    "correctAnswer": "Barcelona",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.acdc.com/on-this-day-1981-9/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26607",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which 1983 AC/DC album was self-produced rather than produced by Mutt Lange?",
+    "answers": [
+      "Powerage",
+      "Flick of the Switch",
+      "Highway to Hell",
+      "Back in Black"
+    ],
+    "correctAnswer": "Flick of the Switch",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.acdc.com/music/flick-of-the-switch/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26608",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Flick of the Switch?",
+    "answers": [
+      "4",
+      "14",
+      "24",
+      "34"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.officialcharts.com/albums/acdc-flick-of-the-switch/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26609",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Canadian city did Simon Wright give his first concert with AC/DC in 1983?",
+    "answers": [
+      "Toronto",
+      "Montreal",
+      "Calgary",
+      "Vancouver"
+    ],
+    "correctAnswer": "Vancouver",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.acdc.com/on-this-day-1983-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26610",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Swiss town was the location of the studio where Fly on the Wall was recorded?",
+    "answers": [
+      "Zurich",
+      "Geneva",
+      "Montreux",
+      "Basel"
+    ],
+    "correctAnswer": "Montreux",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26611",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who played drums on AC/DC's 1985 album Fly on the Wall?",
+    "answers": [
+      "Phil Rudd",
+      "Simon Wright",
+      "Chris Slade",
+      "Colin Burgess"
+    ],
+    "correctAnswer": "Simon Wright",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26612",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which two members of AC/DC produced Fly on the Wall?",
+    "answers": [
+      "Angus and Malcolm Young",
+      "Brian Johnson and Cliff Williams",
+      "Angus Young and Simon Wright",
+      "Malcolm Young and Brian Johnson"
+    ],
+    "correctAnswer": "Angus and Malcolm Young",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26613",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track closes Fly on the Wall?",
+    "answers": [
+      "Back in Business",
+      "Stand Up",
+      "Danger",
+      "Send for the Man"
+    ],
+    "correctAnswer": "Send for the Man",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26614",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Fly on the Wall track title: Sink the ___.",
+    "answers": [
+      "Ship",
+      "Boat",
+      "Pink",
+      "Blues"
+    ],
+    "correctAnswer": "Pink",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://musicbrainz.org/release/c72f511f-f6e7-3efd-a19a-6b5083ca8d3f"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26615",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Fly on the Wall?",
+    "answers": [
+      "17",
+      "7",
+      "27",
+      "37"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.officialcharts.com/albums/acdc-fly-on-the-wall/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26616",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Bon Scott-era song was included on the 1986 Who Made Who album?",
+    "answers": [
+      "Ride On",
+      "Jailbreak",
+      "Rocker",
+      "Riff Raff"
+    ],
+    "correctAnswer": "Ride On",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.acdc.com/music/who-made-who/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26617",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Singles Chart peak of Who Made Who in 1986?",
+    "answers": [
+      "6",
+      "26",
+      "36",
+      "16"
+    ],
+    "correctAnswer": "16",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.acdc.com/on-this-day-1986/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26618",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which novelty vinyl format was issued alongside the standard 7-inch and 12-inch UK singles of Who Made Who?",
+    "answers": [
+      "Square flexi disc",
+      "Laser-etched single-sided LP",
+      "Shaped picture disc",
+      "10-inch shellac disc"
+    ],
+    "correctAnswer": "Shaped picture disc",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.acdc.com/on-this-day-1986/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26619",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which French recording studio was used for Blow Up Your Video?",
+    "answers": [
+      "Studio Davout",
+      "Studio Miraval",
+      "Studio Ferber",
+      "Studio des Dames"
+    ],
+    "correctAnswer": "Studio Miraval",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://musicbrainz.org/release/eba30418-c5dc-422c-91d7-51d33725e96d"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26620",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who was the recording engineer on Blow Up Your Video?",
+    "answers": [
+      "Tom Swift",
+      "Tony Platt",
+      "Mark Dearnley",
+      "Andy Wallace"
+    ],
+    "correctAnswer": "Tom Swift",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://musicbrainz.org/release/eba30418-c5dc-422c-91d7-51d33725e96d"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26621",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track closes Blow Up Your Video?",
+    "answers": [
+      "Two's Up",
+      "Ruff Stuff",
+      "Nick of Time",
+      "This Means War"
+    ],
+    "correctAnswer": "This Means War",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://musicbrainz.org/release/eba30418-c5dc-422c-91d7-51d33725e96d"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26622",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Blow Up Your Video track title: Nick of ___.",
+    "answers": [
+      "Luck",
+      "Fate",
+      "Time",
+      "Night"
+    ],
+    "correctAnswer": "Time",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://musicbrainz.org/release/eba30418-c5dc-422c-91d7-51d33725e96d"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26623",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Blow Up Your Video?",
+    "answers": [
+      "12",
+      "2",
+      "22",
+      "32"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1981–1988",
+      "Source: https://www.officialcharts.com/albums/acdc-blow-up-your-video/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
