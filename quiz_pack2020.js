@@ -10766,7 +10766,8 @@ const questions = [
       "Rock",
       "History",
       "Source: https://www.goldminemag.com/news/books/exclusive-book-excerpt-aerosmith-on-tour-1973-85",
-      "Source: https://www.bostonglobe.com/2020/11/05/arts/50-years-ago-high-school-gym-this-no-name-band-became-aerosmith/"
+      "Source: https://www.bostonglobe.com/2020/11/05/arts/50-years-ago-high-school-gym-this-no-name-band-became-aerosmith/",
+      "Source: https://bestclassicbands.com/aerosmith-tour-book-excerpt-1-1-22/"
     ],
     "dailyEligible": true
   },
@@ -10824,7 +10825,7 @@ const questions = [
     "id": "music_27226",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What position did Aerosmith's original version of 'Walk This Way' reach on the US Billboard Hot 100 in 1977?",
+    "question": "What position did the 1976 reissue of Aerosmith's own recording of 'Walk This Way' reach on the US Billboard Hot 100 in 1977?",
     "answers": [
       "10",
       "4",
@@ -10841,7 +10842,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.chartvault.fm/artist/583/aerosmith",
-      "Source: https://musicchartsarchive.com/artists/aerosmith"
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://hitstory.app/artist/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -10866,7 +10868,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.chartvault.fm/artist/583/aerosmith",
-      "Source: https://musicchartsarchive.com/artists/aerosmith"
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://hitstory.app/artist/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -10891,7 +10894,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.chartvault.fm/artist/583/aerosmith",
-      "Source: https://musicchartsarchive.com/artists/aerosmith"
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://hitstory.app/artist/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -10916,7 +10920,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.chartvault.fm/artist/583/aerosmith",
-      "Source: https://musicchartsarchive.com/artists/aerosmith"
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://hitstory.app/artist/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -10941,7 +10946,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.chartvault.fm/artist/583/aerosmith",
-      "Source: https://musicchartsarchive.com/artists/aerosmith"
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://hitstory.app/artist/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -10966,7 +10972,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.chartvault.fm/artist/583/aerosmith",
-      "Source: https://musicchartsarchive.com/artists/aerosmith"
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://hitstory.app/artist/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -10991,7 +10998,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.chartvault.fm/artist/583/aerosmith",
-      "Source: https://musicchartsarchive.com/artists/aerosmith"
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://hitstory.app/artist/aerosmith"
     ],
     "dailyEligible": true
   },
