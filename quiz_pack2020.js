@@ -7196,7 +7196,7 @@ const questions = [
     "id": "music_27081",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which US city was the live album 'Rockin' the Joint' recorded?",
+    "question": "In which US city was Aerosmith's live album 'Rockin' the Joint' recorded?",
     "answers": [
       "Las Vegas",
       "Boston",
@@ -7212,7 +7212,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://www.aerosmith.com/news/aerohistory--rockin--the-joint"
+      "Source: https://www.aerosmith.com/news/aerohistory--rockin--the-joint",
+      "Source: https://www.allmusic.com/album/r801352"
     ],
     "dailyEligible": true
   },
@@ -7236,7 +7237,9 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://musicbrainz.org/release/0eed7964-7dbd-4630-a15a-7611f7951dce"
+      "Source: https://musicbrainz.org/release/0eed7964-7dbd-4630-a15a-7611f7951dce",
+      "Source: https://www.aerosmith.com/news/aerohistory--rockin--the-joint",
+      "Source: https://www.allmusic.com/album/r801352"
     ],
     "dailyEligible": true
   },
@@ -7244,7 +7247,7 @@ const questions = [
     "id": "music_27083",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which live album did the band release in October 2005?",
+    "question": "Which live album did Aerosmith release in October 2005?",
     "answers": [
       "Live! Bootleg",
       "A Little South of Sanity",
@@ -7260,7 +7263,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://www.aerosmith.com/news/aerohistory--rockin--the-joint"
+      "Source: https://www.aerosmith.com/news/aerohistory--rockin--the-joint",
+      "Source: https://www.allmusic.com/album/r801352"
     ],
     "dailyEligible": true
   },
@@ -7268,7 +7272,7 @@ const questions = [
     "id": "music_27084",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which artist joined the band for their 2005 US tour supporting 'Rockin' the Joint'?",
+    "question": "Which artist joined Aerosmith on their 2005 US tour supporting 'Rockin' the Joint'?",
     "answers": [
       "Alice Cooper",
       "Lenny Kravitz",
@@ -7284,7 +7288,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://blabbermouth.net/news/aerosmith-to-team-up-with-lenny-kravitz-for-u-s-tour"
+      "Source: https://blabbermouth.net/news/aerosmith-to-team-up-with-lenny-kravitz-for-u-s-tour",
+      "Source: https://news.pollstar.com/2005/12/01/the-joint-keeps-rockin/"
     ],
     "dailyEligible": true
   },
@@ -7308,7 +7313,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://investor.activision.com/news-releases/news-release-details/fans-experience-sweet-emotion-activisions-guitar-heror"
+      "Source: https://investor.activision.com/news-releases/news-release-details/fans-experience-sweet-emotion-activisions-guitar-heror",
+      "Source: https://www.psu.com/news/guitar-hero-aerosmith-track-list-revealed/"
     ],
     "dailyEligible": true
   },
@@ -7332,7 +7338,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://investor.activision.com/news-releases/news-release-details/world-renowned-recording-group-aerosmith-rocks-way-guitar-heror"
+      "Source: https://investor.activision.com/news-releases/news-release-details/world-renowned-recording-group-aerosmith-rocks-way-guitar-heror",
+      "Source: https://www.psu.com/news/guitar-hero-aerosmith-track-list-revealed/"
     ],
     "dailyEligible": true
   },
@@ -7356,7 +7363,9 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://www.mobygames.com/game/35214/guitar-hero-aerosmith/credits/xbox360/"
+      "Source: https://www.mobygames.com/game/35214/guitar-hero-aerosmith/credits/xbox360/",
+      "Source: https://www.psu.com/news/guitar-hero-aerosmith-track-list-revealed/",
+      "Source: https://www.grammy.com/artists/joe-perry/15164/"
     ],
     "dailyEligible": true
   },
@@ -7364,7 +7373,7 @@ const questions = [
     "id": "music_27088",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which studio album did the band release in November 2012?",
+    "question": "Which studio album did Aerosmith release in November 2012?",
     "answers": [
       "Honkin' on Bobo",
       "Music from Another Dimension!",
@@ -7380,7 +7389,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html",
+      "Source: https://blabbermouth.net/news/aerosmith-s-music-from-another-dimension-cracks-u-s-top"
     ],
     "dailyEligible": true
   },
@@ -7388,7 +7398,7 @@ const questions = [
     "id": "music_27089",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which country singer duetted with Steven Tyler on 'Can't Stop Lovin' You'?",
+    "question": "Which country singer duetted with Steven Tyler on Aerosmith's 'Can't Stop Lovin' You'?",
     "answers": [
       "Carrie Underwood",
       "Miranda Lambert",
@@ -7404,7 +7414,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html",
+      "Source: https://swedishcharts.com/showitem.asp?cat=a&interpret=Aerosmith&titel=Music+From+Another+Dimension%21"
     ],
     "dailyEligible": true
   },
@@ -7428,7 +7439,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html",
+      "Source: https://musicbrainz.org/release/c8bf4b1c-10c8-4964-93a3-4e9e6e228f09"
     ],
     "dailyEligible": true
   },
@@ -7452,7 +7464,10 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://www.grammy.com/news/in-another-dimension-with-aerosmith/"
+      "Source: https://www.grammy.com/news/in-another-dimension-with-aerosmith/",
+      "Source: https://julianlennon.com/collaborations/",
+      "Source: https://rockcellarmagazine.com/julian-lennon-interview-everything-changes/",
+      "Source: https://rollingstoneindia.com/aerosmiths-steven-tyler-and-tom-hamilton-on-luv-xxx/"
     ],
     "dailyEligible": true
   },
@@ -7460,7 +7475,7 @@ const questions = [
     "id": "music_27092",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the 2012 track title: 'Street ___'.",
+    "question": "Complete the title of Aerosmith's 2012 track 'Street ___'.",
     "answers": [
       "Life",
       "Jesus",
@@ -7476,7 +7491,8 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html",
+      "Source: https://blabbermouth.net/news/aerosmith-s-music-from-another-dimension-cracks-u-s-top"
     ],
     "dailyEligible": true
   },
@@ -7484,7 +7500,7 @@ const questions = [
     "id": "music_27093",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the 2012 track title: 'Out Go the ___'.",
+    "question": "Complete the title of Aerosmith's 2012 track 'Out Go the ___'.",
     "answers": [
       "Lights",
       "Stars",
@@ -7500,7 +7516,8 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html",
+      "Source: https://blabbermouth.net/news/aerosmith-s-music-from-another-dimension-cracks-u-s-top"
     ],
     "dailyEligible": true
   },
@@ -7524,7 +7541,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html",
+      "Source: https://musicbrainz.org/release/c8bf4b1c-10c8-4964-93a3-4e9e6e228f09"
     ],
     "dailyEligible": true
   },
@@ -7548,7 +7566,8 @@ const questions = [
       "American music",
       "Rock",
       "Career history",
-      "Source: https://www.grammy.com/news/in-another-dimension-with-aerosmith/"
+      "Source: https://www.grammy.com/news/in-another-dimension-with-aerosmith/",
+      "Source: https://blabbermouth.net/news/aerosmith-s-music-from-another-dimension-cracks-u-s-top"
     ],
     "dailyEligible": true
   },
