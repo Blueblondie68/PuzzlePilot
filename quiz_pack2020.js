@@ -3167,7 +3167,10 @@ const questions = [
       "boston",
       "brad whitford",
       "derek st. holmes",
-      "ted nugent"
+      "ted nugent",
+      "1980s",
+      "1980s music",
+      "whitford/st. holmes"
     ],
     "dailyEligible": true
   },
@@ -4338,7 +4341,6 @@ const questions = [
       "missing words",
       "missing title words",
       "song titles",
-      "heart",
       "1980s",
       "1980s music",
       "permanent vacation album",
@@ -5550,7 +5552,8 @@ const questions = [
       "1990s music",
       "1990",
       "mtv",
-      "music videos"
+      "music videos",
+      "mtv video music awards"
     ],
     "dailyEligible": true
   },
@@ -6872,7 +6875,8 @@ const questions = [
       "1990s",
       "1990s music",
       "1994",
-      "mtv"
+      "mtv",
+      "mtv video music awards"
     ],
     "dailyEligible": true
   },
@@ -6907,7 +6911,8 @@ const questions = [
       "1990s",
       "1990s music",
       "1994",
-      "mtv"
+      "mtv",
+      "mtv video music awards"
     ],
     "dailyEligible": true
   },
@@ -8723,7 +8728,10 @@ const questions = [
       "boston",
       "1990s",
       "1990s music",
-      "1999"
+      "1999",
+      "rock 'n' roller coaster",
+      "disney",
+      "theme parks"
     ],
     "dailyEligible": true
   },
@@ -8757,7 +8765,10 @@ const questions = [
       "1990s",
       "1990s music",
       "illeana douglas",
-      "film"
+      "film",
+      "rock 'n' roller coaster",
+      "disney",
+      "theme parks"
     ],
     "dailyEligible": true
   },
@@ -8790,7 +8801,10 @@ const questions = [
       "boston",
       "1990s",
       "1990s music",
-      "live music"
+      "live music",
+      "rock 'n' roller coaster",
+      "disney",
+      "theme parks"
     ],
     "dailyEligible": true
   },
@@ -12094,12 +12108,11 @@ const questions = [
       "touring",
       "live music",
       "missing words",
-      "missing title words",
-      "song titles",
       "2010s",
       "2010s music",
       "2010",
-      "cocked, locked, ready to rock"
+      "cocked, locked, ready to rock",
+      "tour names"
     ],
     "dailyEligible": true
   },
@@ -12745,7 +12758,8 @@ const questions = [
       "1990s",
       "1990s music",
       "1998",
-      "mtv"
+      "mtv",
+      "mtv video music awards"
     ],
     "dailyEligible": true
   },
@@ -12815,7 +12829,8 @@ const questions = [
       "1990s",
       "1990s music",
       "1994",
-      "pump"
+      "pump",
+      "canadian certifications"
     ],
     "dailyEligible": true
   },
@@ -12923,7 +12938,8 @@ const questions = [
       "2000s",
       "2000s music",
       "2001",
-      "big ones"
+      "big ones",
+      "canadian certifications"
     ],
     "dailyEligible": true
   },
@@ -12993,7 +13009,8 @@ const questions = [
       "music certifications",
       "1970s",
       "1970s music",
-      "1979"
+      "1979",
+      "canadian certifications"
     ],
     "dailyEligible": true
   },
@@ -14342,7 +14359,8 @@ const questions = [
       "2020s music",
       "one more time ep",
       "2025",
-      "one more time"
+      "one more time",
+      "uk charts"
     ],
     "dailyEligible": true
   },
@@ -15746,7 +15764,9 @@ const questions = [
       "2020s",
       "2020s music",
       "2026",
-      "janie's got a gun"
+      "janie's got a gun",
+      "ann wilson",
+      "nancy wilson"
     ],
     "dailyEligible": true
   },
@@ -15778,7 +15798,10 @@ const questions = [
       "bands",
       "boston",
       "band history",
-      "joey kramer"
+      "joey kramer",
+      "1970s",
+      "1970s music",
+      "band formation"
     ],
     "dailyEligible": true
   },
@@ -15847,7 +15870,10 @@ const questions = [
       "band history",
       "joe perry",
       "tom hamilton",
-      "the jam band"
+      "the jam band",
+      "1960s",
+      "1960s music",
+      "band formation"
     ],
     "dailyEligible": true
   },
@@ -15880,7 +15906,11 @@ const questions = [
       "boston",
       "band history",
       "steven tyler",
-      "chain reaction"
+      "chain reaction",
+      "1960s",
+      "1960s music",
+      "the strangeurs",
+      "band formation"
     ],
     "dailyEligible": true
   },
@@ -16547,7 +16577,8 @@ const questions = [
       "2010s music",
       "2018",
       "walk this way",
-      "jimmy fallon"
+      "jimmy fallon",
+      "the tonight show"
     ],
     "dailyEligible": true
   },
@@ -16585,7 +16616,8 @@ const questions = [
       "2010s",
       "2010s music",
       "2018",
-      "mtv"
+      "mtv",
+      "mtv video music awards"
     ],
     "dailyEligible": true
   },
@@ -16620,7 +16652,8 @@ const questions = [
       "1990s",
       "1990s music",
       "1998",
-      "a little south of sanity"
+      "a little south of sanity",
+      "canadian certifications"
     ],
     "dailyEligible": true
   },
@@ -16657,7 +16690,8 @@ const questions = [
       "1990s",
       "1990s music",
       "1994",
-      "compilation albums"
+      "compilation albums",
+      "canadian certifications"
     ],
     "dailyEligible": true
   },
@@ -16693,7 +16727,8 @@ const questions = [
       "1990s music",
       "1997",
       "greatest hits",
-      "compilation albums"
+      "compilation albums",
+      "canadian certifications"
     ],
     "dailyEligible": true
   },
