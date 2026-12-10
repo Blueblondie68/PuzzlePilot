@@ -8408,7 +8408,7 @@ const questions = [
     "id": "music_27143",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What level of Canadian album certification did 'Permanent Vacation' receive on 18 November 1994?",
+    "question": "What was the highest Canadian certification awarded to 'Permanent Vacation' on 18 November 1994?",
     "answers": [
       "Six times platinum",
       "Eight times platinum",
