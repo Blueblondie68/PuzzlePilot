@@ -3108,6 +3108,702 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26926",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which studio album did the band release in September 1989?",
+    "answers": [
+      "Pump",
+      "Get a Grip",
+      "Nine Lives",
+      "Permanent Vacation"
+    ],
+    "correctAnswer": "Pump",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-02-pump.html",
+      "Source: https://www.aerosmithsetlists.com/album/15/pump"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26927",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song opens the original 1989 album 'Pump'?",
+    "answers": [
+      "F.I.N.E.",
+      "Monkey on My Back",
+      "My Girl",
+      "Young Lust"
+    ],
+    "correctAnswer": "Young Lust",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.aerosmithsetlists.com/album/15/pump",
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26928",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who co-wrote the opening track of 'Pump' with Steven Tyler and Joe Perry?",
+    "answers": [
+      "Richie Supa",
+      "Diane Warren",
+      "Jim Vallance",
+      "Holly Knight"
+    ],
+    "correctAnswer": "Jim Vallance",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-02-pump.html",
+      "Source: https://www.qobuz.com/us-en/album/pump-aerosmith/n036pyf136b6a",
+      "Source: https://www.jimvallance.com/01-music-folder/songs-folder-may-27/pg-song-aaero-young-l.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26929",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which engineer mixed and recorded 'Pump' according to the label-supplied credits?",
+    "answers": [
+      "Ted Templeman",
+      "Mike Fraser",
+      "Bob Rock",
+      "George Marino"
+    ],
+    "correctAnswer": "Mike Fraser",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/pump-aerosmith/n036pyf136b6a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26930",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which instrumental introduction precedes 'Love in an Elevator' on the album?",
+    "answers": [
+      "Going Down",
+      "Water Song",
+      "Hoodoo",
+      "Dulcimer Stomp"
+    ],
+    "correctAnswer": "Going Down",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.aerosmithsetlists.com/album/15/pump",
+      "Source: https://en.wikipedia.org/wiki/Pump_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26931",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which instrumental introduction precedes 'The Other Side' on 'Pump'?",
+    "answers": [
+      "Going Down",
+      "Water Song",
+      "Hoodoo",
+      "Dulcimer Stomp"
+    ],
+    "correctAnswer": "Dulcimer Stomp",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.aerosmithsetlists.com/album/15/pump",
+      "Source: https://en.wikipedia.org/wiki/Pump_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26932",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which songwriter team was added to the credits for 'The Other Side' following a dispute over its melody?",
+    "answers": [
+      "Leiber and Stoller",
+      "Bacharach and David",
+      "Holland–Dozier–Holland",
+      "Goffin and King"
+    ],
+    "correctAnswer": "Holland–Dozier–Holland",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Pump_(album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26933",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1989 album track 'Monkey on My ___'.",
+    "answers": [
+      "Head",
+      "Back",
+      "Shoulder",
+      "Mind"
+    ],
+    "correctAnswer": "Back",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmithsetlists.com/album/15/pump",
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26934",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the track 'Voodoo Medicine ___' from 'Pump'.",
+    "answers": [
+      "Man",
+      "Woman",
+      "Show",
+      "Song"
+    ],
+    "correctAnswer": "Man",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmithsetlists.com/album/15/pump",
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26935",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1989 track 'Don't Get Mad, Get ___'.",
+    "answers": [
+      "Lost",
+      "Wild",
+      "Ready",
+      "Even"
+    ],
+    "correctAnswer": "Even",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmithsetlists.com/album/15/pump",
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26936",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Albums Chart peak of 'Pump'?",
+    "answers": [
+      "5",
+      "13",
+      "3",
+      "1"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-02-pump.html",
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26937",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard 200 peak of 'Pump'?",
+    "answers": [
+      "11",
+      "5",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-02-pump.html",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26938",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Singles Chart peak of 'Love in an Elevator'?",
+    "answers": [
+      "13",
+      "5",
+      "8",
+      "23"
+    ],
+    "correctAnswer": "13",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/",
+      "Source: https://en.wikipedia.org/wiki/Love_in_an_Elevator",
+      "Source: https://rockvf.com/album.php?album=Pump&artist=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26939",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'Love in an Elevator'?",
+    "answers": [
+      "1",
+      "9",
+      "13",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://en.wikipedia.org/wiki/Love_in_an_Elevator",
+      "Source: https://rockvf.com/album.php?album=Pump&artist=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26940",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track appeared on the B-side of the original US seven-inch single of 'Love in an Elevator'?",
+    "answers": [
+      "F.I.N.E.",
+      "Monkey on My Back",
+      "Young Lust",
+      "My Girl"
+    ],
+    "correctAnswer": "Young Lust",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "B-sides",
+      "Source: https://www.jimvallance.com/01-music-folder/songs-folder-may-27/pg-song-aaero-young-l.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26941",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'What It Takes'?",
+    "answers": [
+      "22",
+      "9",
+      "4",
+      "12"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://rockvf.com/album.php?album=Pump&artist=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26942",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'The Other Side'?",
+    "answers": [
+      "22",
+      "7",
+      "12",
+      "32"
+    ],
+    "correctAnswer": "22",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://musicchartsarchive.com/artists/aerosmith",
+      "Source: https://rockvf.com/album.php?album=Pump&artist=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26943",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "For which single did the group receive their first Grammy nomination in 1990?",
+    "answers": [
+      "Angel",
+      "Rag Doll",
+      "Janie's Got a Gun",
+      "Love in an Elevator"
+    ],
+    "correctAnswer": "Love in an Elevator",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/artists/aerosmith/16289/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26944",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song earned the band their first Grammy Award, presented in 1991?",
+    "answers": [
+      "What It Takes",
+      "The Other Side",
+      "Janie's Got a Gun",
+      "Love in an Elevator"
+    ],
+    "correctAnswer": "Janie's Got a Gun",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/artists/aerosmith/16289/",
+      "Source: https://www.grammy.com/news/grammy-rewind-watch-aerosmith-win-best-rock-performance-janies-got-a-gun-1991/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26945",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Beatles song did the band perform at their Grammy stage debut in 1991?",
+    "answers": [
+      "Something",
+      "Come Together",
+      "Help!",
+      "Get Back"
+    ],
+    "correctAnswer": "Come Together",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Television",
+      "Source: https://www.grammy.com/artists/aerosmith/16289/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26946",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who directed the music video for 'Janie's Got a Gun'?",
+    "answers": [
+      "David Fincher",
+      "Marty Callner",
+      "Jon Small",
+      "Wayne Isham"
+    ],
+    "correctAnswer": "David Fincher",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Music videos",
+      "Source: https://www.latimes.com/archives/la-xpm-1990-09-02-ca-2000-story.html",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26947",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which music video won the Viewer's Choice award at the 1990 MTV Video Music Awards?",
+    "answers": [
+      "Vogue",
+      "Nothing Compares 2 U",
+      "The End of the Innocence",
+      "Janie's Got a Gun"
+    ],
+    "correctAnswer": "Janie's Got a Gun",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/1990_MTV_Video_Music_Awards",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26948",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "At which British festival did Jimmy Page join the band on stage in August 1990?",
+    "answers": [
+      "Glastonbury Festival",
+      "Cambridge Folk Festival",
+      "Monsters of Rock",
+      "Reading Festival"
+    ],
+    "correctAnswer": "Monsters of Rock",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.guitarworld.com/news/video-jimmy-page-and-aerosmith-1990-backstage-banter-and-train-kept-rollin",
+      "Source: https://www.loudersound.com/news/this-priceless-footage-of-jimmy-page-in-aerosmiths-dressing-room-at-monsters-of-rock-1990-could-be-a-spinal-tap-out-take"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26949",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song did Jimmy Page perform with the band at Donington in August 1990?",
+    "answers": [
+      "Last Child",
+      "Train Kept A-Rollin'",
+      "Sweet Emotion",
+      "Dream On"
+    ],
+    "correctAnswer": "Train Kept A-Rollin'",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.guitarworld.com/news/video-jimmy-page-and-aerosmith-1990-backstage-banter-and-train-kept-rollin",
+      "Source: https://www.loudersound.com/news/this-priceless-footage-of-jimmy-page-in-aerosmiths-dressing-room-at-monsters-of-rock-1990-could-be-a-spinal-tap-out-take"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26950",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which London club hosted a secret show by the band with Jimmy Page on 20 August 1990?",
+    "answers": [
+      "The Marquee",
+      "The 100 Club",
+      "The Mean Fiddler",
+      "The Borderline"
+    ],
+    "correctAnswer": "The Marquee",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.loudersound.com/news/this-priceless-footage-of-jimmy-page-in-aerosmiths-dressing-room-at-monsters-of-rock-1990-could-be-a-spinal-tap-out-take",
+      "Source: https://www.aerosmithsetlists.com/setlist/199008200/1990-08-20-london"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26951",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Led Zeppelin song did the band play with Jimmy Page at the Marquee in August 1990?",
+    "answers": [
+      "Whole Lotta Love",
+      "Black Dog",
+      "Rock and Roll",
+      "Immigrant Song"
+    ],
+    "correctAnswer": "Immigrant Song",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.aerosmithsetlists.com/setlist/199008200/1990-08-20-london"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26952",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which documentary about the recording of the band's 1989 album was released on DVD in 1997?",
+    "answers": [
+      "Big Ones You Can Look At",
+      "Video Scrapbook",
+      "The Making of Pump",
+      "The Making of Rocks"
+    ],
+    "correctAnswer": "The Making of Pump",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Video releases",
+      "Source: https://en.wikipedia.org/wiki/Pump_(album)",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26953",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which keyboard player is credited on 'Pump'?",
+    "answers": [
+      "David Paich",
+      "John Webster",
+      "Gregg Rolie",
+      "Jonathan Cain"
+    ],
+    "correctAnswer": "John Webster",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
+    ],
+    "dailyEligible": true
   }
 ];
 
