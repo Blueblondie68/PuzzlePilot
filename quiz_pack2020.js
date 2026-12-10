@@ -3804,6 +3804,689 @@ const questions = [
       "Source: https://musicbrainz.org/release/2a2f5d3a-42a7-4f9e-8388-8b21403bd60d"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26954",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which episode of 'The Simpsons' did the band make a guest appearance in 1991?",
+    "answers": [
+      "Flaming Moe's",
+      "Homerpalooza",
+      "Bart Gets Famous",
+      "The Otto Show"
+    ],
+    "correctAnswer": "Flaming Moe's",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Television",
+      "Source: https://www.aerosmith.com/news/aerohistory--the-simpsons-1991"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26955",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which season of 'The Simpsons' featured the band's 1991 guest appearance?",
+    "answers": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Television",
+      "Source: https://www.aerosmith.com/news/aerohistory--the-simpsons-1991"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26956",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of the band's career-spanning box set released in 1991?",
+    "answers": [
+      "Big Ones",
+      "Young Lust",
+      "Pandora's Box",
+      "Box of Fire"
+    ],
+    "correctAnswer": "Pandora's Box",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.allmusic.com/album/r183",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=338705"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26957",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "How many CDs were in the original 1991 'Pandora's Box' set?",
+    "answers": [
+      "5",
+      "3",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.allmusic.com/album/r183",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=338705"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26958",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who received the compilation producer credit on 'Pandora's Box'?",
+    "answers": [
+      "Don DeVito",
+      "Bruce Fairbairn",
+      "Jack Douglas",
+      "John Kalodner"
+    ],
+    "correctAnswer": "Don DeVito",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://alvabass1967.recordtribe.com/albums/aerosmith-pandora-s-box/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26959",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who wrote the liner notes for the original long-box edition of 'Pandora's Box'?",
+    "answers": [
+      "Cameron Crowe",
+      "Mick Wall",
+      "Greil Marcus",
+      "David Wild"
+    ],
+    "correctAnswer": "David Wild",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://alvabass1967.recordtribe.com/albums/aerosmith-pandora-s-box/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26960",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which studio album became the band's first US Billboard 200 number one in 1993?",
+    "answers": [
+      "Nine Lives",
+      "Permanent Vacation",
+      "Get a Grip",
+      "Pump"
+    ],
+    "correctAnswer": "Get a Grip",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.aerosmith.com/news/aerohistory---get-a-grip--30-years-later-",
+      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26961",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who mixed the 1993 album 'Get a Grip' according to the label-supplied track credits?",
+    "answers": [
+      "George Marino",
+      "Brendan O'Brien",
+      "Mike Fraser",
+      "Bob Rock"
+    ],
+    "correctAnswer": "Brendan O'Brien",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26962",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which musician co-wrote 'Eat the Rich' with Steven Tyler and Joe Perry?",
+    "answers": [
+      "Jim Vallance",
+      "Mark Hudson",
+      "Desmond Child",
+      "Richie Supa"
+    ],
+    "correctAnswer": "Jim Vallance",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26963",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who shares the writing credit with Steven Tyler and Joe Perry on 'Livin' on the Edge'?",
+    "answers": [
+      "Taylor Rhodes",
+      "Holly Knight",
+      "Richie Supa",
+      "Mark Hudson"
+    ],
+    "correctAnswer": "Mark Hudson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26964",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which member wrote the 'Get a Grip' track 'Walk on Down' alone?",
+    "answers": [
+      "Brad Whitford",
+      "Tom Hamilton",
+      "Joe Perry",
+      "Steven Tyler"
+    ],
+    "correctAnswer": "Joe Perry",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26965",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which two members of Damn Yankees share songwriting credits on 'Shut Up and Dance'?",
+    "answers": [
+      "Tommy Shaw and Michael Cartellone",
+      "Jack Blades and Tommy Shaw",
+      "Ted Nugent and Michael Cartellone",
+      "Jack Blades and Ted Nugent"
+    ],
+    "correctAnswer": "Jack Blades and Tommy Shaw",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://catalog.afi.com/Film/59702-WAYNES-WORLD2"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26966",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who co-wrote 'Cryin'' with Steven Tyler and Joe Perry?",
+    "answers": [
+      "Taylor Rhodes",
+      "Desmond Child",
+      "Jim Vallance",
+      "Mark Hudson"
+    ],
+    "correctAnswer": "Taylor Rhodes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26967",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which musician co-wrote 'Line Up' with Steven Tyler and Joe Perry?",
+    "answers": [
+      "Slash",
+      "Jon Bon Jovi",
+      "Bryan Adams",
+      "Lenny Kravitz"
+    ],
+    "correctAnswer": "Lenny Kravitz",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26968",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who shares the songwriting credit with Steven Tyler on 'Amazing'?",
+    "answers": [
+      "Mark Hudson",
+      "Holly Knight",
+      "Richie Supa",
+      "Diane Warren"
+    ],
+    "correctAnswer": "Richie Supa",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26969",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What is the title of the closing instrumental on the standard edition of 'Get a Grip'?",
+    "answers": [
+      "Line Up",
+      "Boogie Man",
+      "Fever",
+      "Flesh"
+    ],
+    "correctAnswer": "Boogie Man",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26970",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1993 album track 'Gotta ___ It'.",
+    "answers": [
+      "Love",
+      "Feel",
+      "Play",
+      "Try"
+    ],
+    "correctAnswer": "Love",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26971",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Albums Chart peak of 'Get a Grip'?",
+    "answers": [
+      "1",
+      "4",
+      "7",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/albums/aerosmith-get-a-grip/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26972",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Singles Chart peak of 'Livin' on the Edge'?",
+    "answers": [
+      "15",
+      "29",
+      "19",
+      "9"
+    ],
+    "correctAnswer": "19",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/",
+      "Source: https://hitslist.fyi/song/aerosmith-livin-on-the-edge-m07486kaggcy"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26973",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'Livin' on the Edge'?",
+    "answers": [
+      "28",
+      "18",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "18",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://hitslist.fyi/song/aerosmith-livin-on-the-edge-m07486kaggcy",
+      "Source: https://davesmusicdatabase.blogspot.com/1980/11/aerosmith-released-their-first-greatest.html?m=0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26974",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Singles Chart peak of 'Cryin''?",
+    "answers": [
+      "17",
+      "7",
+      "12",
+      "27"
+    ],
+    "correctAnswer": "17",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/songs/aerosmith-cryin/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26975",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song won the group the 1994 Grammy for Best Rock Performance by a Duo or Group with Vocal?",
+    "answers": [
+      "Cryin'",
+      "Amazing",
+      "Eat the Rich",
+      "Livin' on the Edge"
+    ],
+    "correctAnswer": "Livin' on the Edge",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/artists/aerosmith/16289/",
+      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26976",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song won the group the 1995 Grammy for Best Rock Performance by a Duo or Group with Vocal?",
+    "answers": [
+      "Cryin'",
+      "Blind Man",
+      "Crazy",
+      "Amazing"
+    ],
+    "correctAnswer": "Crazy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/artists/aerosmith/16289/",
+      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26977",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which actor from the television series 'Lost' appears in the music video for 'Cryin''?",
+    "answers": [
+      "Daniel Dae Kim",
+      "Josh Holloway",
+      "Matthew Fox",
+      "Jorge Garcia"
+    ],
+    "correctAnswer": "Josh Holloway",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Music videos",
+      "Source: https://www.aerosmith.com/news/aerohistory--june-20--1993-cryin-"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26978",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which actress starred in the band's video for 'Cryin'' alongside Stephen Dorff?",
+    "answers": [
+      "Alicia Silverstone",
+      "Winona Ryder",
+      "Drew Barrymore",
+      "Neve Campbell"
+    ],
+    "correctAnswer": "Alicia Silverstone",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Music videos",
+      "Source: https://www.aerosmith.com/news/aerohistory--june-20--1993-cryin-"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26979",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which Massachusetts city was the church performance footage for the 'Cryin'' video filmed?",
+    "answers": [
+      "Boston",
+      "Salem",
+      "Lowell",
+      "Fall River"
+    ],
+    "correctAnswer": "Fall River",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Music videos",
+      "Source: https://www.youtube.com/watch?v=qfNmyxV2Ncw"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26980",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1993 comedy sequel features live versions of 'Dude (Looks Like a Lady)' and 'Shut Up and Dance'?",
+    "answers": [
+      "Hot Shots! Part Deux",
+      "Sister Act 2",
+      "Wayne's World 2",
+      "Addams Family Values"
+    ],
+    "correctAnswer": "Wayne's World 2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Film",
+      "Source: https://catalog.afi.com/Film/59702-WAYNES-WORLD2",
+      "Source: https://filmmusic.com/album/waynes-world-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26981",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which daughter of Steven Tyler appeared with Alicia Silverstone in the video for 'Crazy'?",
+    "answers": [
+      "Taj Tyler",
+      "Liv Tyler",
+      "Mia Tyler",
+      "Chelsea Tyler"
+    ],
+    "correctAnswer": "Liv Tyler",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith"
+    ],
+    "dailyEligible": true
   }
 ];
 
