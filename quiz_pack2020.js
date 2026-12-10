@@ -10719,6 +10719,474 @@ const questions = [
       "Source: https://backstageaxxess.com/2026/11/aerosmith-friends-celebrate-two-sold-out-nights-at-the-hollywood-bowl-recap/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27222",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which founding member suggested the name Aerosmith?",
+    "answers": [
+      "Joey Kramer",
+      "Steven Tyler",
+      "Joe Perry",
+      "Tom Hamilton"
+    ],
+    "correctAnswer": "Joey Kramer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "History",
+      "Source: https://www.goldminemag.com/news/books/exclusive-book-excerpt-aerosmith-on-tour-1973-85",
+      "Source: https://www.bostonglobe.com/2020/11/05/arts/50-years-ago-high-school-gym-this-no-name-band-became-aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27223",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "At which Massachusetts school did Aerosmith play their first paying gig in November 1970?",
+    "answers": [
+      "Boston Latin School",
+      "Nipmuc Regional High School",
+      "Hopedale High School",
+      "Worcester Academy"
+    ],
+    "correctAnswer": "Nipmuc Regional High School",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "History",
+      "Source: https://www.goldminemag.com/news/books/exclusive-book-excerpt-aerosmith-on-tour-1973-85",
+      "Source: https://www.bostonglobe.com/2020/11/05/arts/50-years-ago-high-school-gym-this-no-name-band-became-aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27224",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which group featured Joe Perry and Tom Hamilton before Aerosmith was formed?",
+    "answers": [
+      "The Cars",
+      "The J. Geils Band",
+      "The Jam Band",
+      "The Modern Lovers"
+    ],
+    "correctAnswer": "The Jam Band",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "History",
+      "Source: https://www.goldminemag.com/news/books/exclusive-book-excerpt-aerosmith-on-tour-1973-85",
+      "Source: https://www.bostonglobe.com/2020/11/05/arts/50-years-ago-high-school-gym-this-no-name-band-became-aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27225",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the name of Steven Tyler's pre-Aerosmith group, formerly known as the Strangeurs?",
+    "answers": [
+      "The Left Banke",
+      "The Standells",
+      "The Sonics",
+      "Chain Reaction"
+    ],
+    "correctAnswer": "Chain Reaction",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "History",
+      "Source: https://www.goldminemag.com/news/books/exclusive-book-excerpt-aerosmith-on-tour-1973-85",
+      "Source: https://www.bostonglobe.com/2020/11/05/arts/50-years-ago-high-school-gym-this-no-name-band-became-aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27226",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did Aerosmith's original version of 'Walk This Way' reach on the US Billboard Hot 100 in 1977?",
+    "answers": [
+      "10",
+      "4",
+      "8",
+      "20"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.chartvault.fm/artist/583/aerosmith",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27227",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of Aerosmith's 'Sweet Emotion' in 1975?",
+    "answers": [
+      "16",
+      "36",
+      "26",
+      "46"
+    ],
+    "correctAnswer": "36",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.chartvault.fm/artist/583/aerosmith",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27228",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of Aerosmith's 'Draw the Line' in 1977?",
+    "answers": [
+      "12",
+      "22",
+      "42",
+      "32"
+    ],
+    "correctAnswer": "42",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.chartvault.fm/artist/583/aerosmith",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27229",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did Aerosmith's 'Come Together' reach on the US Billboard Hot 100 in 1978?",
+    "answers": [
+      "13",
+      "33",
+      "43",
+      "23"
+    ],
+    "correctAnswer": "23",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.chartvault.fm/artist/583/aerosmith",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27230",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of Aerosmith's 'Janie's Got a Gun'?",
+    "answers": [
+      "4",
+      "14",
+      "24",
+      "34"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.chartvault.fm/artist/583/aerosmith",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27231",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of Aerosmith's 'Cryin'' in 1993?",
+    "answers": [
+      "2",
+      "12",
+      "22",
+      "32"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.chartvault.fm/artist/583/aerosmith",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27232",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of Aerosmith's 'Crazy' in 1994?",
+    "answers": [
+      "7",
+      "27",
+      "17",
+      "37"
+    ],
+    "correctAnswer": "17",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.chartvault.fm/artist/583/aerosmith",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27233",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard 200 peak of Aerosmith's 1978 live album 'Live! Bootleg'?",
+    "answers": [
+      "3",
+      "23",
+      "33",
+      "13"
+    ],
+    "correctAnswer": "13",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.chartvault.fm/artist/583/aerosmith",
+      "Source: https://musicchartsarchive.com/artists/aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27234",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did Aerosmith's original 1987 release of 'Dude (Looks Like a Lady)' reach on the UK Singles Chart?",
+    "answers": [
+      "45",
+      "15",
+      "25",
+      "35"
+    ],
+    "correctAnswer": "45",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27235",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did the 1990 UK reissue of Aerosmith's 'Dude (Looks Like a Lady)' reach on the UK Singles Chart?",
+    "answers": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ],
+    "correctAnswer": "20",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27236",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Singles Chart peak of Aerosmith's 'Rag Doll' in 1990?",
+    "answers": [
+      "12",
+      "22",
+      "42",
+      "32"
+    ],
+    "correctAnswer": "42",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27237",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Singles Chart peak of Aerosmith's 'Eat the Rich' in 1993?",
+    "answers": [
+      "14",
+      "24",
+      "44",
+      "34"
+    ],
+    "correctAnswer": "34",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27238",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Singles Chart peak of Aerosmith's 'Shut Up and Dance' in 1994?",
+    "answers": [
+      "24",
+      "14",
+      "34",
+      "44"
+    ],
+    "correctAnswer": "24",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27239",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did the 1999 UK reissue of Aerosmith's 'Pink' reach on the UK Singles Chart?",
+    "answers": [
+      "3",
+      "13",
+      "23",
+      "33"
+    ],
+    "correctAnswer": "13",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/artist/24519/aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27240",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Official Albums Chart peak of Aerosmith's 2023 'Greatest Hits' collection?",
+    "answers": [
+      "19",
+      "29",
+      "49",
+      "39"
+    ],
+    "correctAnswer": "49",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/albums/aerosmith-greatest-hits/"
+    ],
+    "dailyEligible": true
   }
 ];
 
