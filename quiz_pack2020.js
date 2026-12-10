@@ -9921,6 +9921,404 @@ const questions = [
       "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27190",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who shares the songwriting credit with Steven Tyler on Aerosmith's 'Woman of the World'?",
+    "answers": [
+      "Don Solomon",
+      "Jack Douglas",
+      "Richie Supa",
+      "Ray Colcord"
+    ],
+    "correctAnswer": "Don Solomon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmith.com/news/aerohistory--get-your-wings",
+      "Source: https://www.aerosmithsetlists.com/album/2/get-your-wings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27191",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of Aerosmith's 1974 track 'Lord of the ___'.",
+    "answers": [
+      "Night",
+      "Thighs",
+      "World",
+      "Rings"
+    ],
+    "correctAnswer": "Thighs",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing words",
+      "Source: https://www.aerosmith.com/news/aerohistory--get-your-wings",
+      "Source: https://www.aerosmithsetlists.com/album/2/get-your-wings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27192",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What words appear in brackets in the title of Aerosmith's 1974 song 'S.O.S.'?",
+    "answers": [
+      "Too Late",
+      "Too Soon",
+      "Too Bad",
+      "Too Much"
+    ],
+    "correctAnswer": "Too Bad",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing words",
+      "Source: https://www.aerosmith.com/news/aerohistory--get-your-wings",
+      "Source: https://www.aerosmithsetlists.com/album/2/get-your-wings"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27193",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which member of Aerosmith is credited as sole songwriter of 'Combination' on the album 'Rocks'?",
+    "answers": [
+      "Tom Hamilton",
+      "Brad Whitford",
+      "Steven Tyler",
+      "Joe Perry"
+    ],
+    "correctAnswer": "Joe Perry",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmith.com/news/aerohistory-rocks-",
+      "Source: https://www.aerosmithsetlists.com/album/4/rocks"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27194",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Aerosmith member co-wrote 'Sick as a Dog' with Steven Tyler?",
+    "answers": [
+      "Tom Hamilton",
+      "Joe Perry",
+      "Joey Kramer",
+      "Brad Whitford"
+    ],
+    "correctAnswer": "Tom Hamilton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmith.com/news/aerohistory-rocks-",
+      "Source: https://www.aerosmithsetlists.com/album/4/rocks"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27195",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Aerosmith guitarist co-wrote 'Nobody's Fault' with Steven Tyler?",
+    "answers": [
+      "Joe Perry",
+      "Brad Whitford",
+      "Jimmy Crespo",
+      "Rick Dufay"
+    ],
+    "correctAnswer": "Brad Whitford",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmith.com/news/aerohistory-rocks-",
+      "Source: https://www.aerosmithsetlists.com/album/4/rocks"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27196",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of Aerosmith's 1976 track 'Get the Lead ___'.",
+    "answers": [
+      "In",
+      "Back",
+      "Out",
+      "Down"
+    ],
+    "correctAnswer": "Out",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing words",
+      "Source: https://www.aerosmith.com/news/aerohistory-rocks-",
+      "Source: https://www.aerosmithsetlists.com/album/4/rocks"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27197",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who co-wrote Aerosmith's 'The Reason a Dog' with Steven Tyler?",
+    "answers": [
+      "Joe Perry",
+      "Brad Whitford",
+      "Joey Kramer",
+      "Tom Hamilton"
+    ],
+    "correctAnswer": "Tom Hamilton",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmith.com/description?albumId=12",
+      "Source: https://www.aerosmithsetlists.com/album/10/done-with-mirrors"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27198",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which guitarist shares the writing credit with Steven Tyler on Aerosmith's 1985 single 'Shela'?",
+    "answers": [
+      "Brad Whitford",
+      "Joe Perry",
+      "Rick Dufay",
+      "Jimmy Crespo"
+    ],
+    "correctAnswer": "Brad Whitford",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmith.com/description?albumId=12",
+      "Source: https://www.aerosmithsetlists.com/album/10/done-with-mirrors"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27199",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of Aerosmith's 1985 album track 'Gypsy ___'.",
+    "answers": [
+      "Road",
+      "Boots",
+      "Rose",
+      "Soul"
+    ],
+    "correctAnswer": "Boots",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing words",
+      "Source: https://www.aerosmith.com/description?albumId=12",
+      "Source: https://www.aerosmithsetlists.com/album/10/done-with-mirrors"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27200",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which member of Aerosmith is credited as sole songwriter of 'Shame on You' from 'Done with Mirrors'?",
+    "answers": [
+      "Joe Perry",
+      "Tom Hamilton",
+      "Steven Tyler",
+      "Brad Whitford"
+    ],
+    "correctAnswer": "Steven Tyler",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmith.com/description?albumId=12",
+      "Source: https://www.aerosmithsetlists.com/album/10/done-with-mirrors"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27201",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which outside songwriter co-wrote Aerosmith's 'Taste of India' with Steven Tyler and Joe Perry?",
+    "answers": [
+      "Desmond Child",
+      "Taylor Rhodes",
+      "Jim Vallance",
+      "Glen Ballard"
+    ],
+    "correctAnswer": "Glen Ballard",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmith.com/news/aerohistory--nine-lives",
+      "Source: https://www.aerosmithsetlists.com/album/20/nine-lives"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27202",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who shares the songwriting credit with Steven Tyler on Aerosmith's 'Full Circle'?",
+    "answers": [
+      "Taylor Rhodes",
+      "Mark Hudson",
+      "Glen Ballard",
+      "Marti Frederiksen"
+    ],
+    "correctAnswer": "Taylor Rhodes",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmith.com/news/aerohistory--nine-lives",
+      "Source: https://www.aerosmithsetlists.com/album/20/nine-lives"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27203",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of Aerosmith's 1997 album track 'Something's Gotta ___'.",
+    "answers": [
+      "Change",
+      "Give",
+      "Go",
+      "Stay"
+    ],
+    "correctAnswer": "Give",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing words",
+      "Source: https://www.aerosmith.com/news/aerohistory--nine-lives",
+      "Source: https://www.aerosmithsetlists.com/album/20/nine-lives"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27204",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Official Singles Chart peak of Aerosmith's 'Janie's Got a Gun' in 1989?",
+    "answers": [
+      "16",
+      "36",
+      "76",
+      "56"
+    ],
+    "correctAnswer": "76",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/songs/aerosmith-janies-got-a-gun/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27205",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did Aerosmith's 'Amazing' reach on the UK Official Singles Chart in 1993?",
+    "answers": [
+      "17",
+      "27",
+      "37",
+      "57"
+    ],
+    "correctAnswer": "57",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/songs/aerosmith-amazing/"
+    ],
+    "dailyEligible": true
   }
 ];
 
