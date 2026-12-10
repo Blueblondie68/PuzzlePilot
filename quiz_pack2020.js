@@ -1802,7 +1802,8 @@ const questions = [
       "Rock",
       "Cover versions",
       "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944",
-      "Source: https://www.loudersound.com/features/aerosmith-draw-the-line-album-story"
+      "Source: https://www.loudersound.com/features/aerosmith-draw-the-line-album-story",
+      "Source: https://music.apple.com/us/album/night-in-the-ruts/1658650077"
     ],
     "dailyEligible": true
   },
@@ -1852,7 +1853,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944",
-      "Source: https://musicbrainz.org/release/513a43b9-83aa-4cee-941b-0cf0b0ad4532"
+      "Source: https://musicbrainz.org/release/513a43b9-83aa-4cee-941b-0cf0b0ad4532",
+      "Source: https://music.apple.com/us/album/night-in-the-ruts/1658650077"
     ],
     "dailyEligible": true
   },
@@ -1877,7 +1879,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944",
-      "Source: https://musicbrainz.org/release/513a43b9-83aa-4cee-941b-0cf0b0ad4532"
+      "Source: https://musicbrainz.org/release/513a43b9-83aa-4cee-941b-0cf0b0ad4532",
+      "Source: https://music.apple.com/us/album/night-in-the-ruts/1658650077"
     ],
     "dailyEligible": true
   },
@@ -1885,7 +1888,7 @@ const questions = [
     "id": "music_26874",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What position did the cover of 'Remember (Walking in the Sand)' reach on the US Billboard Hot 100?",
+    "question": "What position did Aerosmith's cover of 'Remember (Walking in the Sand)' reach on the US Billboard Hot 100 in 1980?",
     "answers": [
       "47",
       "87",
@@ -1901,7 +1904,8 @@ const questions = [
       "American music",
       "Rock",
       "Charts",
-      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944"
+      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944",
+      "Source: https://www.chartvault.fm/song/18166/remember-aerosmith"
     ],
     "dailyEligible": true
   },
@@ -1926,7 +1930,9 @@ const questions = [
       "Rock",
       "Side projects",
       "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663",
-      "Source: https://www.rockthisway.net/discography/jpp.htm"
+      "Source: https://www.rockthisway.net/discography/jpp.htm",
+      "Source: https://www.allmusic.com/album/let-the-music-do-the-talking-mw0000200980",
+      "Source: https://www.allmusic.com/artist/joe-perry-project-mn0000211062/biography"
     ],
     "dailyEligible": true
   },
@@ -1951,7 +1957,9 @@ const questions = [
       "Rock",
       "Side projects",
       "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663",
-      "Source: https://www.rockthisway.net/discography/jpp.htm"
+      "Source: https://www.rockthisway.net/discography/jpp.htm",
+      "Source: https://www.allmusic.com/album/let-the-music-do-the-talking-mw0000200980",
+      "Source: https://www.allmusic.com/artist/joe-perry-project-mn0000211062/biography"
     ],
     "dailyEligible": true
   },
@@ -1959,7 +1967,7 @@ const questions = [
     "id": "music_26877",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who replaced Ralph Morman as singer for the Joe Perry Project's second album?",
+    "question": "Who was the lead singer on the Joe Perry Project's second studio album, replacing Ralph Morman in the recording line-up?",
     "answers": [
       "Cowboy Mach Bell",
       "David Hull",
@@ -1976,7 +1984,8 @@ const questions = [
       "Rock",
       "Side projects",
       "Source: https://www.allmusic.com/album/r46522",
-      "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663"
+      "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663",
+      "Source: https://www.allmusic.com/artist/joe-perry-project-mn0000211062/biography"
     ],
     "dailyEligible": true
   },
@@ -2000,7 +2009,8 @@ const questions = [
       "American music",
       "Rock",
       "Side projects",
-      "Source: https://www.rockthisway.net/discography/jpp.htm"
+      "Source: https://www.rockthisway.net/discography/jpp.htm",
+      "Source: https://www.allmusic.com/album/let-the-music-do-the-talking-mw0000200980"
     ],
     "dailyEligible": true
   },
@@ -2025,7 +2035,9 @@ const questions = [
       "Rock",
       "Side projects",
       "Source: https://www.rockthisway.net/discography/jpp.htm",
-      "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663"
+      "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663",
+      "Source: https://www.allmusic.com/album/let-the-music-do-the-talking-mw0000200980",
+      "Source: https://musicbrainz.org/release/7cb9c9e2-e3b4-488d-bcb8-4a5a81b8e64b"
     ],
     "dailyEligible": true
   },
@@ -2049,7 +2061,9 @@ const questions = [
       "American music",
       "Rock",
       "Side projects",
-      "Source: https://www.rockthisway.net/discography/jpp.htm"
+      "Source: https://www.rockthisway.net/discography/jpp.htm",
+      "Source: https://www.allmusic.com/artist/joe-perry-project-mn0000211062/biography",
+      "Source: https://musicbrainz.org/release/7cb9c9e2-e3b4-488d-bcb8-4a5a81b8e64b"
     ],
     "dailyEligible": true
   },
@@ -2073,7 +2087,8 @@ const questions = [
       "American music",
       "Rock",
       "Side projects",
-      "Source: https://www.allmusic.com/album/once-a-rocker-always-a-rocker-mw0000112764"
+      "Source: https://www.allmusic.com/album/once-a-rocker-always-a-rocker-mw0000112764",
+      "Source: https://www.allmusic.com/artist/joe-perry-project-mn0000211062/biography"
     ],
     "dailyEligible": true
   },
@@ -2081,7 +2096,7 @@ const questions = [
     "id": "music_26882",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which drummer joined the Joe Perry Project for 'Once a Rocker, Always a Rocker'?",
+    "question": "Which drummer played on the Joe Perry Project album 'Once a Rocker, Always a Rocker'?",
     "answers": [
       "Joey Kramer",
       "Jason Bonham",
@@ -2097,7 +2112,8 @@ const questions = [
       "American music",
       "Rock",
       "Side projects",
-      "Source: https://www.allmusic.com/album/once-a-rocker-always-a-rocker-mw0000112764"
+      "Source: https://www.allmusic.com/album/once-a-rocker-always-a-rocker-mw0000112764",
+      "Source: https://www.allmusic.com/artist/joe-perry-project-mn0000211062/biography"
     ],
     "dailyEligible": true
   },
@@ -2122,7 +2138,9 @@ const questions = [
       "Rock",
       "Side projects",
       "Source: https://rockcellarmagazine.com/brad-whitford-derek-st-holmes-interview-aerosmith-ted-nugent-reunion-whitford-st-holmes/",
-      "Source: https://www.allmusic.com/album/whitford-st-holmes-mw0000125862"
+      "Source: https://www.allmusic.com/album/whitford-st-holmes-mw0000125862",
+      "Source: https://www.guitarworld.com/artists/brad-whitford-and-derek-st-holmes-discuss-their-reunion",
+      "Source: https://music.apple.com/us/artist/whitford-st-holmes/104511959"
     ],
     "dailyEligible": true
   },
@@ -2147,7 +2165,9 @@ const questions = [
       "Rock",
       "Side projects",
       "Source: https://rockcellarmagazine.com/brad-whitford-derek-st-holmes-interview-aerosmith-ted-nugent-reunion-whitford-st-holmes/",
-      "Source: https://www.allmusic.com/album/whitford-st-holmes-mw0000125862"
+      "Source: https://www.allmusic.com/album/whitford-st-holmes-mw0000125862",
+      "Source: https://www.guitarworld.com/artists/brad-whitford-and-derek-st-holmes-discuss-their-reunion",
+      "Source: https://music.apple.com/us/artist/whitford-st-holmes/104511959"
     ],
     "dailyEligible": true
   },
@@ -2171,7 +2191,9 @@ const questions = [
       "American music",
       "Rock",
       "Side projects",
-      "Source: https://rockcellarmagazine.com/brad-whitford-derek-st-holmes-interview-aerosmith-ted-nugent-reunion-whitford-st-holmes/"
+      "Source: https://rockcellarmagazine.com/brad-whitford-derek-st-holmes-interview-aerosmith-ted-nugent-reunion-whitford-st-holmes/",
+      "Source: https://www.guitarworld.com/artists/brad-whitford-and-derek-st-holmes-discuss-their-reunion",
+      "Source: https://music.apple.com/us/artist/whitford-st-holmes/104511959"
     ],
     "dailyEligible": true
   },
@@ -2179,7 +2201,7 @@ const questions = [
     "id": "music_26886",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which guitarist replaced Brad Whitford in the band in the early 1980s?",
+    "question": "Which guitarist replaced Brad Whitford in Aerosmith in the early 1980s?",
     "answers": [
       "Ray Tabano",
       "Derek St. Holmes",
@@ -2196,7 +2218,8 @@ const questions = [
       "Rock",
       "Line-up",
       "Source: https://www.guitarworld.com/features/joe-perry-50-years-of-aerosmith",
-      "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa"
+      "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa",
+      "Source: https://people.com/all-about-minka-kelly-parents-12023491"
     ],
     "dailyEligible": true
   },
@@ -2221,7 +2244,9 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa",
-      "Source: https://www.aerosmithsetlists.com/album/9/rock-in-a-hard-place"
+      "Source: https://www.aerosmithsetlists.com/album/9/rock-in-a-hard-place",
+      "Source: https://aerosmithsetlists.com/album.php?album=09",
+      "Source: https://aerosmithsetlists.com/album/9/rock-in-a-hard-place"
     ],
     "dailyEligible": true
   },
@@ -2246,7 +2271,8 @@ const questions = [
       "Rock",
       "Recording credits",
       "Source: https://musicbrainz.org/release/e47dbb61-2282-4543-936d-762cb082d636",
-      "Source: https://www.aerosmithsetlists.com/album/9/rock-in-a-hard-place"
+      "Source: https://www.aerosmithsetlists.com/album/9/rock-in-a-hard-place",
+      "Source: https://aerosmithsetlists.com/album.php?album=09"
     ],
     "dailyEligible": true
   },
@@ -2254,7 +2280,7 @@ const questions = [
     "id": "music_26889",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who wrote the 1982 track 'Lightning Strikes'?",
+    "question": "Who is credited as songwriter of Aerosmith's 1982 track 'Lightning Strikes'?",
     "answers": [
       "Desmond Child",
       "Jim Vallance",
@@ -2271,7 +2297,8 @@ const questions = [
       "Rock",
       "Songwriting",
       "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa",
-      "Source: https://www.aerosmithsetlists.com/album/9/rock-in-a-hard-place"
+      "Source: https://www.aerosmithsetlists.com/album/9/rock-in-a-hard-place",
+      "Source: https://music.apple.com/us/song/1658646270"
     ],
     "dailyEligible": true
   },
@@ -2296,7 +2323,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa",
-      "Source: https://musicbrainz.org/release/e47dbb61-2282-4543-936d-762cb082d636"
+      "Source: https://musicbrainz.org/release/e47dbb61-2282-4543-936d-762cb082d636",
+      "Source: https://aerosmithsetlists.com/album.php?album=09"
     ],
     "dailyEligible": true
   },
@@ -2320,7 +2348,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/e47dbb61-2282-4543-936d-762cb082d636"
+      "Source: https://musicbrainz.org/release/e47dbb61-2282-4543-936d-762cb082d636",
+      "Source: https://aerosmithsetlists.com/album/9/rock-in-a-hard-place"
     ],
     "dailyEligible": true
   },
@@ -2328,7 +2357,7 @@ const questions = [
     "id": "music_26892",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who is credited with mastering the 1982 album 'Rock in a Hard Place'?",
+    "question": "Who is credited as mastering engineer on the original 1982 US LP of 'Rock in a Hard Place'?",
     "answers": [
       "George Marino",
       "Bob Ludwig",
@@ -2344,7 +2373,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa"
+      "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa",
+      "Source: https://www.shugarecords.com/products/aerosmith-rockinahardplace-vglprecord1982usaoriginalvinyl-rock"
     ],
     "dailyEligible": true
   },
@@ -2352,7 +2382,7 @@ const questions = [
     "id": "music_26893",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the name of the band's 1984 reunion tour?",
+    "question": "What was the name of Aerosmith's 1984 reunion tour?",
     "answers": [
       "Rocks Tour",
       "Pump Tour",
@@ -2369,7 +2399,8 @@ const questions = [
       "Rock",
       "Tours",
       "Source: https://www.guitarworld.com/features/joe-perry-50-years-of-aerosmith",
-      "Source: https://en.wikipedia.org/wiki/List_of_Aerosmith_concert_tours"
+      "Source: https://en.wikipedia.org/wiki/List_of_Aerosmith_concert_tours",
+      "Source: https://www.allmusic.com/artist/p3508"
     ],
     "dailyEligible": true
   },
@@ -2421,7 +2452,8 @@ const questions = [
       "Recording credits",
       "Source: https://www.guitarworld.com/features/joe-perry-50-years-of-aerosmith",
       "Source: https://www.loudersound.com/features/aerosmith-done-with-mirrors-story-behind-album",
-      "Source: https://www.qobuz.com/co-es/album/done-with-mirrors-aerosmith/prggs6nqatmra"
+      "Source: https://www.qobuz.com/co-es/album/done-with-mirrors-aerosmith/prggs6nqatmra",
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200014628"
     ],
     "dailyEligible": true
   },
@@ -2429,7 +2461,7 @@ const questions = [
     "id": "music_26896",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which Geffen executive helped bring the reunited band to the label?",
+    "question": "Which Geffen A&R executive signed the reunited Aerosmith?",
     "answers": [
       "John Kalodner",
       "Clive Davis",
@@ -2446,7 +2478,8 @@ const questions = [
       "Rock",
       "Industry",
       "Source: https://www.loudersound.com/features/aerosmith-done-with-mirrors-story-behind-album",
-      "Source: https://www.washingtonpost.com/graphics/lifestyle/walk-this-way/"
+      "Source: https://www.washingtonpost.com/graphics/lifestyle/walk-this-way/",
+      "Source: https://www.pbs.org/wnet/americanmasters/archive/interview/john-kalodner/"
     ],
     "dailyEligible": true
   },
@@ -2496,7 +2529,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663",
-      "Source: https://www.loudersound.com/features/aerosmith-done-with-mirrors-story-behind-album"
+      "Source: https://www.loudersound.com/features/aerosmith-done-with-mirrors-story-behind-album",
+      "Source: https://www.guitarworld.com/artists/bands/joe-perry-on-aerosmith-done-with-mirrors"
     ],
     "dailyEligible": true
   },
@@ -2504,7 +2538,7 @@ const questions = [
     "id": "music_26899",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which track was included on the original cassette edition of 'Done with Mirrors' but omitted from the eight-track vinyl LP?",
+    "question": "Which bonus track appeared on the original cassette of 'Done with Mirrors' but was absent from the standard eight-track vinyl LP?",
     "answers": [
       "The Hop",
       "Darkness",
@@ -2522,7 +2556,8 @@ const questions = [
       "Album editions",
       "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200014628",
       "Source: https://mion.music/en/records/artists/aerosmith/albums/aerosmith-done-with-mirrors",
-      "Source: https://www.theaudiodb.com/album/2110041-Aerosmith-Done-With-Mirrors"
+      "Source: https://www.theaudiodb.com/album/2110041-Aerosmith-Done-With-Mirrors",
+      "Source: https://www.justapedia.org/Done_with_Mirrors"
     ],
     "dailyEligible": true
   },
@@ -2546,7 +2581,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://mion.music/en/records/artists/aerosmith/albums/aerosmith-done-with-mirrors"
+      "Source: https://mion.music/en/records/artists/aerosmith/albums/aerosmith-done-with-mirrors",
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200014628"
     ],
     "dailyEligible": true
   },
