@@ -21,7 +21,8 @@ const questions = [
       "Rock",
       "Early history",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://music.apple.com/id/artist/aerosmith/115386?l=en-GB"
+      "Source: https://music.apple.com/id/artist/aerosmith/115386?l=en-GB",
+      "Source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -46,7 +47,9 @@ const questions = [
       "Rock",
       "Early history",
       "Source: https://www.amoeba.com/aerosmith/artist/142747/bio",
-      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
+      "Source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/aerosmith",
+      "Source: https://www.goldminemag.com/interviews/interview-with-original-aerosmith-guitarist-ray-tabano"
     ],
     "dailyEligible": true
   },
@@ -54,7 +57,7 @@ const questions = [
     "id": "music_26802",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which musician played rhythm guitar in the band's early 1970 line-up before Brad Whitford?",
+    "question": "Which musician played rhythm guitar in Aerosmith's early 1970 line-up before Brad Whitford?",
     "answers": [
       "Rick Dufay",
       "Derek St. Holmes",
@@ -72,7 +75,8 @@ const questions = [
       "Early history",
       "Source: https://www.amoeba.com/aerosmith/artist/142747/bio",
       "Source: https://www.aerosmith.com/news/aerohistory--50-years-ago-today-",
-      "Source: https://www.goldminemag.com/interviews/interview-with-original-aerosmith-guitarist-ray-tabano"
+      "Source: https://www.goldminemag.com/interviews/interview-with-original-aerosmith-guitarist-ray-tabano",
+      "Source: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/aerosmith"
     ],
     "dailyEligible": true
   },
@@ -80,7 +84,7 @@ const questions = [
     "id": "music_26803",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which instrument is Tom Hamilton credited with playing on the band's debut album?",
+    "question": "Which instrument is Tom Hamilton credited with playing on Aerosmith's debut album?",
     "answers": [
       "Lead guitar",
       "Bass guitar",
@@ -105,7 +109,7 @@ const questions = [
     "id": "music_26804",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which musician sang lead vocals on the band's debut album?",
+    "question": "Which musician sang lead vocals on Aerosmith's debut album?",
     "answers": [
       "Steven Tyler",
       "Joe Perry",
@@ -154,7 +158,7 @@ const questions = [
     "id": "music_26806",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which record company executive saw the band at Max's Kansas City in 1972 and signed them?",
+    "question": "Which record company executive saw Aerosmith at Max's Kansas City in 1972 and signed them?",
     "answers": [
       "David Geffen",
       "Jac Holzman",
@@ -171,7 +175,8 @@ const questions = [
       "Rock",
       "Early history",
       "Source: https://www.amoeba.com/aerosmith/artist/142747/bio",
-      "Source: https://www.pro-quo.com/aerosmith/history.html"
+      "Source: https://www.pro-quo.com/aerosmith/history.html",
+      "Source: https://www.goldminemag.com/news/books/exclusive-book-excerpt-aerosmith-on-tour-1973-85"
     ],
     "dailyEligible": true
   },
@@ -196,7 +201,8 @@ const questions = [
       "Rock",
       "Early history",
       "Source: https://www.amoeba.com/aerosmith/artist/142747/bio",
-      "Source: https://www.pro-quo.com/aerosmith/history.html"
+      "Source: https://www.pro-quo.com/aerosmith/history.html",
+      "Source: https://www.goldminemag.com/news/books/exclusive-book-excerpt-aerosmith-on-tour-1973-85"
     ],
     "dailyEligible": true
   },
@@ -204,7 +210,7 @@ const questions = [
     "id": "music_26808",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which record label originally released the group's debut album?",
+    "question": "Which record label originally released Aerosmith's debut album?",
     "answers": [
       "Columbia",
       "Geffen",
@@ -221,7 +227,8 @@ const questions = [
       "Rock",
       "Debut album",
       "Source: https://www.amoeba.com/aerosmith/artist/142747/bio",
-      "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc"
+      "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc",
+      "Source: https://store.aerosmith.com/products/aerosmith-lp"
     ],
     "dailyEligible": true
   },
@@ -229,7 +236,7 @@ const questions = [
     "id": "music_26809",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which year did the group's self-titled debut studio album appear?",
+    "question": "In which year did Aerosmith's self-titled debut studio album appear?",
     "answers": [
       "1971",
       "1974",
@@ -246,7 +253,8 @@ const questions = [
       "Rock",
       "Debut album",
       "Source: https://www.aerosmith.com/news/aerohistory--aerosmith-releases-debut-album-in-1973",
-      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
+      "Source: https://store.aerosmith.com/products/aerosmith-lp"
     ],
     "dailyEligible": true
   },
@@ -254,7 +262,7 @@ const questions = [
     "id": "music_26810",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who produced the band's self-titled debut studio album?",
+    "question": "Who produced Aerosmith's self-titled debut studio album?",
     "answers": [
       "Bob Ezrin",
       "Ted Templeman",
@@ -278,7 +286,7 @@ const questions = [
     "id": "music_26811",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "At which Boston studio was the band's debut studio album recorded?",
+    "question": "At which Boston studio was Aerosmith's debut studio album recorded?",
     "answers": [
       "Criteria Studios",
       "Intermedia Studios",
@@ -303,7 +311,7 @@ const questions = [
     "id": "music_26812",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which track opens the group's 1973 debut album?",
+    "question": "Which track opens Aerosmith's 1973 debut album?",
     "answers": [
       "Make It",
       "Somebody",
@@ -320,7 +328,8 @@ const questions = [
       "Rock",
       "Debut album",
       "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc",
-      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
+      "Source: https://store.aerosmith.com/products/aerosmith-lp"
     ],
     "dailyEligible": true
   },
@@ -345,7 +354,8 @@ const questions = [
       "Rock",
       "Debut album",
       "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc",
-      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
+      "Source: https://store.aerosmith.com/products/aerosmith-lp"
     ],
     "dailyEligible": true
   },
@@ -377,7 +387,7 @@ const questions = [
     "id": "music_26815",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who shares the writing credit with Steven Tyler on the debut album track 'Somebody'?",
+    "question": "Who shares the writing credit with Steven Tyler on 'Somebody', according to the original debut album credits?",
     "answers": [
       "Ray Colcord",
       "Steven Emspack",
@@ -393,7 +403,8 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc"
+      "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc",
+      "Source: https://progrography.com/aerosmith/review-aerosmith-1973/"
     ],
     "dailyEligible": true
   },
@@ -417,7 +428,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc"
+      "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc",
+      "Source: https://progrography.com/aerosmith/review-aerosmith-1973/"
     ],
     "dailyEligible": true
   },
@@ -441,7 +453,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc"
+      "Source: https://musicbrainz.org/release/5858daf4-8170-4769-ab86-a764c29481cc",
+      "Source: https://progrography.com/aerosmith/review-aerosmith-1973/"
     ],
     "dailyEligible": true
   },
@@ -449,7 +462,7 @@ const questions = [
     "id": "music_26818",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the band's second studio album called?",
+    "question": "What was Aerosmith's second studio album called?",
     "answers": [
       "Rocks",
       "Draw the Line",
@@ -466,7 +479,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb"
+      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb",
+      "Source: https://store.aerosmith.com/products/aerosmith-get-your-wings-lp"
     ],
     "dailyEligible": true
   },
@@ -491,7 +505,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb"
+      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb",
+      "Source: https://store.aerosmith.com/products/aerosmith-get-your-wings-lp"
     ],
     "dailyEligible": true
   },
@@ -564,7 +579,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb"
+      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb",
+      "Source: https://store.aerosmith.com/products/aerosmith-get-your-wings-lp"
     ],
     "dailyEligible": true
   },
@@ -589,7 +605,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb"
+      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb",
+      "Source: https://store.aerosmith.com/products/aerosmith-get-your-wings-lp"
     ],
     "dailyEligible": true
   },
@@ -614,7 +631,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb"
+      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb",
+      "Source: https://store.aerosmith.com/products/aerosmith-get-your-wings-lp"
     ],
     "dailyEligible": true
   },
@@ -639,7 +657,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb"
+      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb",
+      "Source: https://store.aerosmith.com/products/aerosmith-get-your-wings-lp"
     ],
     "dailyEligible": true
   },
@@ -664,7 +683,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb"
+      "Source: https://www.qobuz.com/us-en/album/get-your-wings-aerosmith/rm8xnu30b5itb",
+      "Source: https://store.aerosmith.com/products/aerosmith-get-your-wings-lp"
     ],
     "dailyEligible": true
   },
@@ -689,7 +709,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970"
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970",
+      "Source: https://store.aerosmith.com/products/aerosmith-toys-in-the-attic-lp"
     ],
     "dailyEligible": true
   },
@@ -714,7 +735,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970"
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970",
+      "Source: https://store.aerosmith.com/products/aerosmith-toys-in-the-attic-lp"
     ],
     "dailyEligible": true
   },
@@ -738,7 +760,8 @@ const questions = [
       "American music",
       "Rock",
       "Cover versions",
-      "Source: https://musicbrainz.org/release/e6aa436e-49a2-46a9-b660-c80a7909d347"
+      "Source: https://musicbrainz.org/release/e6aa436e-49a2-46a9-b660-c80a7909d347",
+      "Source: https://www.goldminemag.com/articles/tyler-covered-big-ten-inch-record-bull-moose-jackson-first"
     ],
     "dailyEligible": true
   },
@@ -746,7 +769,7 @@ const questions = [
     "id": "music_26830",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who wrote 'Big Ten Inch Record'?",
+    "question": "Who is credited as the songwriter of 'Big Ten Inch Record' on Aerosmith's 'Toys in the Attic' album?",
     "answers": [
       "Willie Dixon",
       "Chuck Berry",
@@ -762,7 +785,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://musicbrainz.org/release/e6aa436e-49a2-46a9-b660-c80a7909d347"
+      "Source: https://musicbrainz.org/release/e6aa436e-49a2-46a9-b660-c80a7909d347",
+      "Source: https://www.allmusic.com/album/mw0000189017",
+      "Source: https://www.goldminemag.com/articles/tyler-covered-big-ten-inch-record-bull-moose-jackson-first"
     ],
     "dailyEligible": true
   },
@@ -787,7 +812,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970"
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970",
+      "Source: https://store.aerosmith.com/products/aerosmith-toys-in-the-attic-lp"
     ],
     "dailyEligible": true
   },
@@ -812,7 +838,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970"
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970",
+      "Source: https://store.aerosmith.com/products/aerosmith-toys-in-the-attic-lp"
     ],
     "dailyEligible": true
   },
@@ -837,7 +864,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
-      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970"
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200002970",
+      "Source: https://store.aerosmith.com/products/aerosmith-toys-in-the-attic-lp"
     ],
     "dailyEligible": true
   },
@@ -861,7 +889,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://www.qobuz.com/fi-en/album/toys-in-the-attic-aerosmith/tl5b6j817p75a"
+      "Source: https://www.qobuz.com/fi-en/album/toys-in-the-attic-aerosmith/tl5b6j817p75a",
+      "Source: https://www.allmusic.com/album/mw0000189017"
     ],
     "dailyEligible": true
   },
@@ -885,7 +914,8 @@ const questions = [
       "American music",
       "Rock",
       "Albums",
-      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
+      "Source: https://store.aerosmith.com/products/aerosmith-rocks-lp"
     ],
     "dailyEligible": true
   },
@@ -909,7 +939,8 @@ const questions = [
       "American music",
       "Rock",
       "Albums",
-      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
+      "Source: https://store.aerosmith.com/products/aerosmith-rocks-lp"
     ],
     "dailyEligible": true
   },
@@ -933,7 +964,8 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
+      "Source: https://store.aerosmith.com/products/aerosmith-rocks-lp"
     ],
     "dailyEligible": true
   },
@@ -957,7 +989,8 @@ const questions = [
       "American music",
       "Rock",
       "Albums",
-      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
+      "Source: https://store.aerosmith.com/products/aerosmith-rocks-lp"
     ],
     "dailyEligible": true
   },
@@ -965,7 +998,7 @@ const questions = [
     "id": "music_26839",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which illustrator drew the band's caricatures for the cover of 'Draw the Line'?",
+    "question": "Which illustrator drew Aerosmith's caricatures for the cover of 'Draw the Line'?",
     "answers": [
       "Peter Max",
       "Al Hirschfeld",
@@ -981,7 +1014,8 @@ const questions = [
       "American music",
       "Rock",
       "Album artwork",
-      "Source: https://www.amoeba.com/aerosmith/artist/142747/bio"
+      "Source: https://www.amoeba.com/aerosmith/artist/142747/bio",
+      "Source: https://www.alhirschfeldfoundation.org/piece/aerosmith-2"
     ],
     "dailyEligible": true
   },
