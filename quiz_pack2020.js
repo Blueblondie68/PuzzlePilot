@@ -8891,6 +8891,371 @@ const questions = [
       "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27163",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "According to the band's March 2026 reissue announcement, what US RIAA certification had their 1973 debut album achieved?",
+    "answers": [
+      "Double platinum",
+      "Gold",
+      "Five times platinum",
+      "Diamond"
+    ],
+    "correctAnswer": "Double platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27164",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year was 'Dream On' inducted into the Grammy Hall of Fame, according to the band's official 2026 retrospective?",
+    "answers": [
+      "2001",
+      "2013",
+      "2020",
+      "2018"
+    ],
+    "correctAnswer": "2018",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27165",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which engineer worked with Steven Tyler, Joe Perry and Steve Berkowitz on the new mix of the debut album released in 2026?",
+    "answers": [
+      "Kevin Shirley",
+      "Brendan O'Brien",
+      "Zakk Cervini",
+      "Mike Fraser"
+    ],
+    "correctAnswer": "Zakk Cervini",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27166",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which photographer supplied the creative direction and photographs for the 2026 Legendary Collector's Edition box set?",
+    "answers": [
+      "Mick Rock",
+      "Ross Halfin",
+      "Danny Clinch",
+      "Anton Corbijn"
+    ],
+    "correctAnswer": "Ross Halfin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Album artwork",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27167",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who wrote the new liner notes for the 2026 Legendary Collector's Edition?",
+    "answers": [
+      "Rick Florino",
+      "David Wild",
+      "Cameron Crowe",
+      "Mick Wall"
+    ],
+    "correctAnswer": "Rick Florino",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Reissues",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27168",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of the previously unheard instrumental jam on the 2026 debut album reissue which previews a riff from 'Sweet Emotion'?",
+    "answers": [
+      "Harmonica Bass Jam Jelly",
+      "Boogie Man",
+      "The Movie",
+      "Joined at the Hip"
+    ],
+    "correctAnswer": "Joined at the Hip",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Rarities",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27169",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which immersive audio format was used for the first time on the band's debut album in its 2026 reissue?",
+    "answers": [
+      "Ambisonics",
+      "Auro-3D",
+      "Dolby Atmos",
+      "DTS:X"
+    ],
+    "correctAnswer": "Dolby Atmos",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Reissues",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27170",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did the collaborative EP 'One More Time' reach on the US Billboard 200 in 2025?",
+    "answers": [
+      "19",
+      "9",
+      "1",
+      "5"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27171",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which previously unreleased studio track was included on the 1986 album 'Classics Live!'?",
+    "answers": [
+      "Major Barbra",
+      "Head First",
+      "Sedona Sunrise",
+      "Ain't Enough"
+    ],
+    "correctAnswer": "Major Barbra",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Rarities",
+      "Source: https://www.aerosmith.com/description?albumId=13",
+      "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Aerosmith&page=6"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27172",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which Massachusetts city was the 1986 performance of 'Let the Music Do the Talking' on 'Classics Live! II' recorded?",
+    "answers": [
+      "Boston",
+      "Springfield",
+      "Lowell",
+      "Worcester"
+    ],
+    "correctAnswer": "Worcester",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live recordings",
+      "Source: https://www.aerosmithsetlists.com/album/12/classics-live-ii",
+      "Source: https://musicbrainz.org/release/4baa90f2-0020-34f7-a641-605f1b720cbf"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27173",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1988 compilation concentrated on heavier album tracks rather than repeating the original greatest hits collection?",
+    "answers": [
+      "Box of Fire",
+      "Pandora's Box",
+      "Gems",
+      "Big Ones"
+    ],
+    "correctAnswer": "Gems",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.aerosmith.com/description?albumId=16",
+      "Source: https://www.allmusic.com/album/release/gems-mr0000260070"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27174",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track on 'Gems' had appeared in live form on 'Live! Bootleg' but was included in its studio version on the compilation?",
+    "answers": [
+      "Dream On",
+      "Chip Away the Stone",
+      "Come Together",
+      "Train Kept A-Rollin'"
+    ],
+    "correctAnswer": "Chip Away the Stone",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Rarities",
+      "Source: https://www.allmusic.com/album/release/gems-mr0000260070"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27175",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the band's 2006 compilation: 'Devil's Got a New ___'.",
+    "answers": [
+      "Disguise",
+      "Angel",
+      "Life",
+      "Name"
+    ],
+    "correctAnswer": "Disguise",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmith.com/description?albumId=28",
+      "Source: https://blabbermouth.net/news/aerosmith-new-audio-interview-with-joe-perry-posted-online"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27176",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which previously unreleased song appeared alongside the title track on 'Devil's Got a New Disguise' in 2006?",
+    "answers": [
+      "Head First",
+      "Deuces Are Wild",
+      "Walk on Water",
+      "Sedona Sunrise"
+    ],
+    "correctAnswer": "Sedona Sunrise",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.aerosmith.com/description?albumId=28",
+      "Source: https://blabbermouth.net/news/aerosmith-new-audio-interview-with-joe-perry-posted-online"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27177",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year was the band's original 'Greatest Hits' compilation released?",
+    "answers": [
+      "1982",
+      "1986",
+      "1980",
+      "1978"
+    ],
+    "correctAnswer": "1980",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.aerosmith.com/description?albumId=10"
+    ],
+    "dailyEligible": true
   }
 ];
 
