@@ -1485,7 +1485,7 @@ const questions = [
     "id": "music_26566",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Who first produced an AC/DC studio album with Highway to Hell?",
+    "question": "Who produced Highway to Hell, his first studio album with AC/DC?",
     "answers": [
       "Bruce Fairbairn",
       "Robert John 'Mutt' Lange",
@@ -1499,7 +1499,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10",
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
     ],
     "dailyEligible": true
   },
@@ -1543,7 +1544,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10",
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
     ],
     "dailyEligible": true
   },
@@ -1565,7 +1567,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10",
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
     ],
     "dailyEligible": true
   },
@@ -1609,7 +1612,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1",
+      "Source: https://www.youtube.com/watch?v=ikFFVfObwss"
     ],
     "dailyEligible": true
   },
@@ -1631,7 +1635,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10"
     ],
     "dailyEligible": true
   },
@@ -1653,7 +1658,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10"
     ],
     "dailyEligible": true
   },
@@ -1763,7 +1769,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://www.acdc.com/music/bonfire/"
+      "Source: https://www.acdc.com/music/bonfire/",
+      "Source: https://bonscottofficial.com/the-valentines/"
     ],
     "dailyEligible": true
   },
@@ -1829,7 +1836,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://shop.acdc.com/collections/back-in-black-anniversary-collection"
+      "Source: https://shop.acdc.com/collections/back-in-black-anniversary-collection",
+      "Source: https://www.acdc.com/april-1980-back-in-black-begins/"
     ],
     "dailyEligible": true
   },
@@ -1873,7 +1881,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051"
+      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051",
+      "Source: https://musicbrainz.org/release/a5985d9e-d38f-4625-9639-d6790d98a0d4/disc/1"
     ],
     "dailyEligible": true
   },
@@ -1903,7 +1912,7 @@ const questions = [
     "id": "music_26585",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "How many warm-up concerts with Brian Johnson were scheduled at the start of the Back in Black world tour?",
+    "question": "How many warm-up concerts with Brian Johnson formed the opening part of the Back in Black world tour?",
     "answers": [
       "3",
       "9",
@@ -1992,7 +2001,7 @@ const questions = [
     "id": "music_26589",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "In which US city did Brian Johnson first perform with AC/DC in America?",
+    "question": "In which US city did Brian Johnson give his first AC/DC concert in the United States?",
     "answers": [
       "Detroit, Michigan",
       "Boston, Massachusetts",
@@ -2028,7 +2037,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051"
+      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051",
+      "Source: https://www.acdc.com/music/back-in-black/"
     ],
     "dailyEligible": true
   },
@@ -2050,7 +2060,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051"
+      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051",
+      "Source: https://www.acdc.com/music/back-in-black/"
     ],
     "dailyEligible": true
   },
@@ -2072,7 +2083,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1979–1980",
-      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051"
+      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051",
+      "Source: https://www.acdc.com/music/back-in-black/"
     ],
     "dailyEligible": true
   },
