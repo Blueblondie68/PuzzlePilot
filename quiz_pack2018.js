@@ -2724,7 +2724,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "B-sides",
-      "Source: https://recordstoreday.com/SpecialRelease/10401"
+      "Source: https://www.kerrang.com/listen-to-a-perfect-circles-ac-dc-cover"
     ],
     "dailyEligible": true
   },
@@ -2746,7 +2746,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Music videos",
-      "Source: https://www.spinmagazine.com/2018/03/a-perfect-circle-disillusioned-video/"
+      "Source: https://www.kerrang.com/a-perfect-circle-release-video-for-disillusioned"
     ],
     "dailyEligible": true
   },
@@ -2768,7 +2768,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Music videos",
-      "Source: https://www.antimusic.com/news/18/November/09A_Perfect_Circle_Reveal_New_Video%2C_Covering_AC-DC.shtml"
+      "Source: https://www.kerrang.com/a-perfect-circle-post-apocalyptic-video-for-so-long-and-thanks-for-all-the-fish"
     ],
     "dailyEligible": true
   },
@@ -2790,7 +2790,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Missing words",
-      "Source: https://store.aperfectcircle.com/products/eat-the-elephant-cd"
+      "Source: https://www.aperfectcircle.com/"
     ],
     "dailyEligible": true
   },
@@ -2812,7 +2812,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Missing words",
-      "Source: https://store.aperfectcircle.com/products/eat-the-elephant-cd"
+      "Source: https://www.aperfectcircle.com/"
     ],
     "dailyEligible": true
   },
@@ -2834,7 +2834,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Literary links",
-      "Source: https://www.eonmusic.co.uk/a-perfect-circle-maynard-james-keenan-eonmusic-interview-june-2018.html"
+      "Source: https://www.loudersound.com/features/a-perfect-circle-eat-the-elephant-interview-2018"
     ],
     "dailyEligible": true
   },
@@ -2856,7 +2856,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Albums",
-      "Source: https://music.apple.com/us/album/eat-the-elephant/1471554984"
+      "Source: https://www.kerrang.com/a-perfect-circle-release-video-for-disillusioned"
     ],
     "dailyEligible": true
   },
@@ -2879,6 +2879,94 @@ const questions = [
       "Artist: A Perfect Circle",
       "Singles",
       "Source: https://www.kerrang.com/a-perfect-circle-release-video-for-disillusioned"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26494",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "On which US late-night television show did A Perfect Circle perform TalkTalk in April 2018?",
+    "answers": [
+      "The Tonight Show Starring Jimmy Fallon",
+      "The Late Show with Stephen Colbert",
+      "Jimmy Kimmel Live!",
+      "Conan"
+    ],
+    "correctAnswer": "Jimmy Kimmel Live!",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Television",
+      "Source: https://loudwire.com/a-perfect-circle-talktalk-so-long-jimmy-kimmel-live/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26495",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What colour was the independent record shop exclusive vinyl edition of Eat the Elephant announced in 2018?",
+    "answers": [
+      "Blue",
+      "Red",
+      "Green",
+      "White"
+    ],
+    "correctAnswer": "White",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Vinyl editions",
+      "Source: https://www.kerrang.com/a-perfect-circle-release-video-for-disillusioned"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26496",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What size was A Perfect Circle's 2018 Record Store Day Black Friday vinyl single featuring Dog Eat Dog?",
+    "answers": [
+      "7-inch",
+      "10-inch",
+      "12-inch",
+      "5-inch"
+    ],
+    "correctAnswer": "7-inch",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Vinyl editions",
+      "Source: https://www.kerrang.com/a-perfect-circle-post-apocalyptic-video-for-so-long-and-thanks-for-all-the-fish"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26497",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which track on Eat the Elephant follows The Doomed in the album's running order?",
+    "answers": [
+      "TalkTalk",
+      "So Long, and Thanks for All the Fish",
+      "Feathers",
+      "Delicious"
+    ],
+    "correctAnswer": "So Long, and Thanks for All the Fish",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Album tracks",
+      "Source: https://www.aperfectcircle.com/"
     ],
     "dailyEligible": true
   }
