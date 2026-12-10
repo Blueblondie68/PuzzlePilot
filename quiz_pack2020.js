@@ -8895,7 +8895,8 @@ const questions = [
       "Rock",
       "Rarities",
       "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm",
-      "Source: https://music.amazon.co.uk/albums/B0BPJZGYZ6"
+      "Source: https://music.amazon.co.uk/albums/B0BPJZGYZ6",
+      "Source: https://www.aerosmith.com/description?albumId=18"
     ],
     "dailyEligible": true
   },
@@ -8969,7 +8970,8 @@ const questions = [
       "American music",
       "Rock",
       "Cover versions",
-      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm"
+      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm",
+      "Source: https://www.aerosmith.com/description?albumId=18"
     ],
     "dailyEligible": true
   },
@@ -8977,7 +8979,7 @@ const questions = [
     "id": "music_27152",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which 1987 film soundtrack featured the band's recording of 'Rocking Pneumonia and the Boogie Woogie Flu'?",
+    "question": "Which 1987 film soundtrack featured Aerosmith's recording of 'Rocking Pneumonia and the Boogie Woogie Flu'?",
     "answers": [
       "Beverly Hills Cop II",
       "Less Than Zero",
@@ -8993,7 +8995,9 @@ const questions = [
       "American music",
       "Rock",
       "Film",
-      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php",
+      "Source: https://catalog.afi.com/Film/57697-LESS-THAN-ZERO",
+      "Source: https://www.universal-music.co.jp/aerosmith/news/2026-04-17/"
     ],
     "dailyEligible": true
   },
@@ -9018,7 +9022,8 @@ const questions = [
       "Rock",
       "B-sides",
       "Source: https://theseconddisc.wordpress.com/2011/10/20/reissue-theory-aerosmith-box-of-fire-ii-the-geffen-years/",
-      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php",
+      "Source: https://www.universal-music.co.jp/aerosmith/news/2026-04-17/"
     ],
     "dailyEligible": true
   },
@@ -9043,7 +9048,9 @@ const questions = [
       "Rock",
       "Album editions",
       "Source: https://theseconddisc.wordpress.com/2011/10/20/reissue-theory-aerosmith-box-of-fire-ii-the-geffen-years/",
-      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php",
+      "Source: https://www.universal-music.co.jp/aerosmith/products/uicy-16434/",
+      "Source: https://www.universal-music.co.jp/aerosmith/news/2026-04-17/"
     ],
     "dailyEligible": true
   },
@@ -9068,7 +9075,8 @@ const questions = [
       "Rock",
       "B-sides",
       "Source: https://theseconddisc.wordpress.com/2011/10/20/reissue-theory-aerosmith-box-of-fire-ii-the-geffen-years/",
-      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php",
+      "Source: https://www.universal-music.co.jp/aerosmith/news/2026-04-17/"
     ],
     "dailyEligible": true
   },
@@ -9093,7 +9101,8 @@ const questions = [
       "Rock",
       "Film",
       "Source: https://theseconddisc.wordpress.com/2011/10/20/reissue-theory-aerosmith-box-of-fire-ii-the-geffen-years/",
-      "Source: https://aerosmithsetlists.com/album/23/young-lust"
+      "Source: https://aerosmithsetlists.com/album/23/young-lust",
+      "Source: https://catalog.afi.com/Film/67256-AIR-AMERICA?cp=1&cxt=Filmography2&pos=4&sid=d21b05c9-4a38-4ca5-8d3e-a68c29c8f1a1&sr=10.390611"
     ],
     "dailyEligible": true
   },
@@ -9118,7 +9127,8 @@ const questions = [
       "Rock",
       "Compilations",
       "Source: https://www.allmusic.com/album/young-lust-the-aerosmith-anthology-mw0000016627",
-      "Source: https://aerosmithsetlists.com/album/23/young-lust"
+      "Source: https://aerosmithsetlists.com/album/23/young-lust",
+      "Source: https://www.rockthisway.net/news/news_october01.htm"
     ],
     "dailyEligible": true
   },
@@ -9126,7 +9136,7 @@ const questions = [
     "id": "music_27158",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1973 album track 'One Way ___'.",
+    "question": "Complete the title of Aerosmith's 1973 album track 'One Way ___'.",
     "answers": [
       "Road",
       "Ticket",
@@ -9142,7 +9152,8 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php",
+      "Source: https://www.rockthisway.net/discography/disc_16_pandorasbox.htm"
     ],
     "dailyEligible": true
   },
@@ -9150,7 +9161,7 @@ const questions = [
     "id": "music_27159",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1975 song 'Round and ___'.",
+    "question": "Complete the title of Aerosmith's 1975 song 'Round and ___'.",
     "answers": [
       "Down",
       "Back",
@@ -9174,7 +9185,7 @@ const questions = [
     "id": "music_27160",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1977 track 'Critical ___'.",
+    "question": "Complete the title of Aerosmith's 1977 track 'Critical ___'.",
     "answers": [
       "Condition",
       "Mass",
@@ -9198,7 +9209,7 @@ const questions = [
     "id": "music_27161",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1976 track 'Lick and a ___'.",
+    "question": "Complete the title of Aerosmith's 1976 track 'Lick and a ___'.",
     "answers": [
       "Promise",
       "Prayer",
@@ -9222,7 +9233,7 @@ const questions = [
     "id": "music_27162",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1987 track 'Girl Keeps Coming ___'.",
+    "question": "Complete the title of Aerosmith's 1987 track 'Girl Keeps Coming ___'.",
     "answers": [
       "Back",
       "Home",
@@ -9238,7 +9249,8 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php"
+      "Source: https://en.gekirock.com/news/2026/04/aerosmith_jewel_case_reissue.php",
+      "Source: https://www.universal-music.co.jp/aerosmith/news/2026-04-17/"
     ],
     "dailyEligible": true
   },
@@ -9246,7 +9258,7 @@ const questions = [
     "id": "music_27163",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "According to the band's March 2026 reissue announcement, what US RIAA certification had their 1973 debut album achieved?",
+    "question": "According to Aerosmith's March 2026 reissue announcement, what US RIAA certification had their 1973 debut album achieved?",
     "answers": [
       "Double platinum",
       "Gold",
@@ -9262,7 +9274,8 @@ const questions = [
       "American music",
       "Rock",
       "Certifications",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://www.universalmusic.ca/2026/01/27/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-march-20-2026/"
     ],
     "dailyEligible": true
   },
@@ -9270,7 +9283,7 @@ const questions = [
     "id": "music_27164",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which year was 'Dream On' inducted into the Grammy Hall of Fame, according to the band's official 2026 retrospective?",
+    "question": "In which year was Aerosmith's original recording of 'Dream On' inducted into the Grammy Hall of Fame?",
     "answers": [
       "2001",
       "2013",
@@ -9286,7 +9299,8 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://www.grammy.com/awards/hall-of-fame-award/"
     ],
     "dailyEligible": true
   },
@@ -9310,7 +9324,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://www.universalmusic.ca/2026/01/27/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-march-20-2026/"
     ],
     "dailyEligible": true
   },
@@ -9318,7 +9333,7 @@ const questions = [
     "id": "music_27166",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which photographer supplied the creative direction and photographs for the 2026 Legendary Collector's Edition box set?",
+    "question": "Which photographer supplied the creative direction and photographs for Aerosmith's 2026 Legendary Collector's Edition box set?",
     "answers": [
       "Mick Rock",
       "Ross Halfin",
@@ -9334,7 +9349,8 @@ const questions = [
       "American music",
       "Rock",
       "Album artwork",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://www.universalmusic.ca/2026/01/27/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-march-20-2026/"
     ],
     "dailyEligible": true
   },
@@ -9342,7 +9358,7 @@ const questions = [
     "id": "music_27167",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who wrote the new liner notes for the 2026 Legendary Collector's Edition?",
+    "question": "Who wrote the new liner notes for Aerosmith's 2026 Legendary Collector's Edition?",
     "answers": [
       "Rick Florino",
       "David Wild",
@@ -9358,7 +9374,8 @@ const questions = [
       "American music",
       "Rock",
       "Reissues",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://www.universalmusic.ca/2026/01/27/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-march-20-2026/"
     ],
     "dailyEligible": true
   },
@@ -9382,7 +9399,8 @@ const questions = [
       "American music",
       "Rock",
       "Rarities",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://www.universalmusic.ca/2026/01/27/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-march-20-2026/"
     ],
     "dailyEligible": true
   },
@@ -9390,7 +9408,7 @@ const questions = [
     "id": "music_27169",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which immersive audio format was used for the first time on the band's debut album in its 2026 reissue?",
+    "question": "Which immersive audio format was used for the first time on Aerosmith's debut album in its 2026 reissue?",
     "answers": [
       "Ambisonics",
       "Auro-3D",
@@ -9406,7 +9424,8 @@ const questions = [
       "American music",
       "Rock",
       "Reissues",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://www.universalmusic.ca/2026/01/27/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-march-20-2026/"
     ],
     "dailyEligible": true
   },
@@ -9430,7 +9449,8 @@ const questions = [
       "American music",
       "Rock",
       "Charts",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://www.bmg.com/news/aerosmith-achieves-top-10-billboard-200-album-for-sixth-decade"
     ],
     "dailyEligible": true
   },
@@ -9480,7 +9500,8 @@ const questions = [
       "Rock",
       "Live recordings",
       "Source: https://www.aerosmithsetlists.com/album/12/classics-live-ii",
-      "Source: https://musicbrainz.org/release/4baa90f2-0020-34f7-a641-605f1b720cbf"
+      "Source: https://musicbrainz.org/release/4baa90f2-0020-34f7-a641-605f1b720cbf",
+      "Source: https://musicbrainz.org/release/83126bb7-1ef5-42ef-9088-fd14b0469e3a"
     ],
     "dailyEligible": true
   },
@@ -9505,7 +9526,8 @@ const questions = [
       "Rock",
       "Compilations",
       "Source: https://www.aerosmith.com/description?albumId=16",
-      "Source: https://www.allmusic.com/album/release/gems-mr0000260070"
+      "Source: https://www.allmusic.com/album/release/gems-mr0000260070",
+      "Source: https://music.apple.com/us/album/gems/1658655693"
     ],
     "dailyEligible": true
   },
@@ -9513,12 +9535,12 @@ const questions = [
     "id": "music_27174",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which track on 'Gems' had appeared in live form on 'Live! Bootleg' but was included in its studio version on the compilation?",
+    "question": "Which 1978 Richie Supa composition appeared live on 'Live! Bootleg' and in its studio version on Aerosmith's 1988 compilation 'Gems'?",
     "answers": [
       "Dream On",
       "Chip Away the Stone",
       "Come Together",
-      "Train Kept A-Rollin'"
+      "Seasons of Wither"
     ],
     "correctAnswer": "Chip Away the Stone",
     "difficulty": "Hard",
@@ -9537,7 +9559,7 @@ const questions = [
     "id": "music_27175",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the band's 2006 compilation: 'Devil's Got a New ___'.",
+    "question": "Complete the title of Aerosmith's 2006 compilation: 'Devil's Got a New ___'.",
     "answers": [
       "Disguise",
       "Angel",
@@ -9554,7 +9576,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.aerosmith.com/description?albumId=28",
-      "Source: https://blabbermouth.net/news/aerosmith-new-audio-interview-with-joe-perry-posted-online"
+      "Source: https://blabbermouth.net/news/aerosmith-new-audio-interview-with-joe-perry-posted-online",
+      "Source: https://blabbermouth.net/news/aerosmith-devil-s-got-a-new-disguise-collection-to-include-two-new-songs"
     ],
     "dailyEligible": true
   },
@@ -9579,7 +9602,8 @@ const questions = [
       "Rock",
       "Compilations",
       "Source: https://www.aerosmith.com/description?albumId=28",
-      "Source: https://blabbermouth.net/news/aerosmith-new-audio-interview-with-joe-perry-posted-online"
+      "Source: https://blabbermouth.net/news/aerosmith-new-audio-interview-with-joe-perry-posted-online",
+      "Source: https://blabbermouth.net/news/aerosmith-devil-s-got-a-new-disguise-collection-to-include-two-new-songs"
     ],
     "dailyEligible": true
   },
@@ -9587,7 +9611,7 @@ const questions = [
     "id": "music_27177",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which year was the band's original 'Greatest Hits' compilation released?",
+    "question": "In which year was Aerosmith's original 'Greatest Hits' compilation released?",
     "answers": [
       "1982",
       "1986",
@@ -9603,7 +9627,8 @@ const questions = [
       "American music",
       "Rock",
       "Compilations",
-      "Source: https://www.aerosmith.com/description?albumId=10"
+      "Source: https://www.aerosmith.com/description?albumId=10",
+      "Source: https://www.aerosmith.com/news/aerohistory--greatest-hits"
     ],
     "dailyEligible": true
   }
