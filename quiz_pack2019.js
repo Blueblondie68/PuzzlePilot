@@ -6150,6 +6150,402 @@ const questions = [
       "Source: https://musiccanada.com/gold-platinum/?_gp_search=Back+in+Black"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26778",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the B-side of AC/DC's original 1990 UK Thunderstruck single?",
+    "answers": [
+      "Moneytalks",
+      "Fire Your Guns",
+      "Are You Ready",
+      "If You Dare"
+    ],
+    "correctAnswer": "Fire Your Guns",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1990-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26779",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the B-side of AC/DC's 1988 UK Heatseeker single?",
+    "answers": [
+      "Go Zone",
+      "Two's Up",
+      "Ruff Stuff",
+      "Nick of Time"
+    ],
+    "correctAnswer": "Go Zone",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1988-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26780",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which song appeared on the B-side of the UK 7-inch edition of Moneytalks?",
+    "answers": [
+      "Fire Your Guns",
+      "Are You Ready",
+      "If You Dare",
+      "Mistress for Christmas"
+    ],
+    "correctAnswer": "Mistress for Christmas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://highwaytoacdc.com/index.php?rubrique=singles"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26781",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which song appeared on the B-side of the UK 7-inch edition of Are You Ready?",
+    "answers": [
+      "Moneytalks",
+      "Fire Your Guns",
+      "Got You by the Balls",
+      "Shot of Love"
+    ],
+    "correctAnswer": "Got You by the Balls",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://highwaytoacdc.com/index.php?rubrique=singles"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26782",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which London venue was used to film the Thunderstruck music video in August 1990?",
+    "answers": [
+      "Hammersmith Odeon",
+      "Brixton Academy",
+      "The Marquee",
+      "Royal Albert Hall"
+    ],
+    "correctAnswer": "Brixton Academy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Music videos",
+      "Source: https://www.officialcharts.com/songs/acdc-thunderstruck/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26783",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who directed AC/DC's Thunderstruck music video?",
+    "answers": [
+      "David Mallet",
+      "Andy Morahan",
+      "Russell Mulcahy",
+      "Wayne Isham"
+    ],
+    "correctAnswer": "David Mallet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Music videos",
+      "Source: https://www.officialcharts.com/songs/acdc-thunderstruck/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26784",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which two Stiff Upper Lip videos did Andy Morahan direct in Los Angeles in 2000?",
+    "answers": [
+      "Stiff Upper Lip and Satellite Blues",
+      "Satellite Blues and Give It Up",
+      "Safe in New York City and Meltdown",
+      "Safe in New York City and Satellite Blues"
+    ],
+    "correctAnswer": "Safe in New York City and Satellite Blues",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Music videos",
+      "Source: https://www.acdc.com/on-this-day-2000/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26785",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which US city hosted Stevie Young's first concert with AC/DC in May 1988?",
+    "answers": [
+      "Seattle, Washington",
+      "Boston, Massachusetts",
+      "Portland, Maine",
+      "Detroit, Michigan"
+    ],
+    "correctAnswer": "Portland, Maine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Touring",
+      "Source: https://www.acdc.com/on-this-day-1988-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26786",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which horror novelist directed the film for which AC/DC recorded Who Made Who?",
+    "answers": [
+      "Clive Barker",
+      "Stephen King",
+      "Dean Koontz",
+      "James Herbert"
+    ],
+    "correctAnswer": "Stephen King",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Film links",
+      "Source: https://www.acdc.com/music/who-made-who/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26787",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which pair of instrumental tracks were newly recorded for the Who Made Who soundtrack?",
+    "answers": [
+      "D.T. and Chase the Ace",
+      "Ride On and D.T.",
+      "Chase the Ace and Sink the Pink",
+      "D.T. and Shake Your Foundations"
+    ],
+    "correctAnswer": "D.T. and Chase the Ace",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Soundtracks",
+      "Source: https://musicbrainz.org/release/6a69316c-c0f8-3398-b97e-92c88d8cc2c6"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26788",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which year was AC/DC's original two-disc Family Jewels DVD released?",
+    "answers": [
+      "1999",
+      "2001",
+      "2009",
+      "2005"
+    ],
+    "correctAnswer": "2005",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "DVD releases",
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=232"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26789",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who produced the original Family Jewels DVD collection?",
+    "answers": [
+      "David Mallet",
+      "Mike Fraser",
+      "John Jackson",
+      "George Marino"
+    ],
+    "correctAnswer": "John Jackson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "DVD credits",
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=232"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26790",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC singer's performances are featured on the first disc of the original Family Jewels DVD?",
+    "answers": [
+      "Brian Johnson",
+      "Bon Scott",
+      "Dave Evans",
+      "Axl Rose"
+    ],
+    "correctAnswer": "Bon Scott",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "DVD releases",
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=232"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26791",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC DVD box set released in 2007 features concerts spanning 1975 to 2003?",
+    "answers": [
+      "Plug Me In",
+      "Family Jewels",
+      "Backtracks",
+      "Bonfire"
+    ],
+    "correctAnswer": "Plug Me In",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "DVD releases",
+      "Source: https://www.acdc.com/on-this-day-2007/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26792",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many DVDs were included in the larger original edition of Plug Me In?",
+    "answers": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "DVD releases",
+      "Source: https://www.acdc.com/on-this-day-2007/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26793",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Goodbye and Good Riddance to Bad ___.",
+    "answers": [
+      "Times",
+      "News",
+      "Luck",
+      "Dreams"
+    ],
+    "correctAnswer": "Luck",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Source: https://www.acdc.com/music/the-razors-edge/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26794",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Chase the ___.",
+    "answers": [
+      "King",
+      "Ace",
+      "Jack",
+      "Queen"
+    ],
+    "correctAnswer": "Ace",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Source: https://www.acdc.com/music/who-made-who/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26795",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Cover You in ___.",
+    "answers": [
+      "Oil",
+      "Gold",
+      "Dust",
+      "Paint"
+    ],
+    "correctAnswer": "Oil",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
