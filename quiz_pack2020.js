@@ -6635,7 +6635,7 @@ const questions = [
     "id": "music_27059",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which music video from 'Just Push Play' received a 2002 Grammy nomination for Best Short Form Music Video?",
+    "question": "Which Aerosmith music video from 'Just Push Play' received a 2002 Grammy nomination for Best Short Form Music Video?",
     "answers": [
       "Fly Away from Here",
       "Jaded",
@@ -6651,7 +6651,8 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.grammy.com/artists/aerosmith/16289/"
+      "Source: https://www.grammy.com/artists/aerosmith/16289/",
+      "Source: https://www.grammy.com/songs/fly-away-from-here/"
     ],
     "dailyEligible": true
   },
@@ -6676,7 +6677,9 @@ const questions = [
       "Rock",
       "Compilations",
       "Source: https://www.aerosmith.com/news/aerohistory--july-2nd-2002-o--yeah--released",
-      "Source: https://www.aerosmithsetlists.com/album/24/o-yeah-ultimate-aerosmith-hits"
+      "Source: https://www.aerosmithsetlists.com/album/24/o-yeah-ultimate-aerosmith-hits",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/o-yeah-ultimate-aerosmith-hits",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-08-hits.html"
     ],
     "dailyEligible": true
   },
@@ -6700,7 +6703,8 @@ const questions = [
       "American music",
       "Rock",
       "Charts",
-      "Source: https://www.officialcharts.com/albums/aerosmith-o-yeah-ultimate-hits/"
+      "Source: https://www.officialcharts.com/albums/aerosmith-o-yeah-ultimate-hits/",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-08-hits.html"
     ],
     "dailyEligible": true
   },
@@ -6724,7 +6728,9 @@ const questions = [
       "American music",
       "Rock",
       "Charts",
-      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-08-hits.html"
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-08-hits.html",
+      "Source: https://www.chartvault.fm/album/20762/o-yeah-ultimate-aerosmith-hits-aerosmith",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/o-yeah-ultimate-aerosmith-hits"
     ],
     "dailyEligible": true
   },
@@ -6732,7 +6738,7 @@ const questions = [
     "id": "music_27063",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song by the band was nominated for Best Rock Performance by a Duo or Group with Vocal at the 2003 Grammy Awards?",
+    "question": "Which Aerosmith song was nominated for Best Rock Performance by a Duo or Group with Vocal at the 2003 Grammy Awards?",
     "answers": [
       "Girls of Summer",
       "Lay It Down",
@@ -6757,7 +6763,7 @@ const questions = [
     "id": "music_27064",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which British band won the 2003 Grammy for Best Rock Performance by a Duo or Group with Vocal, beating 'Girls of Summer'?",
+    "question": "Which British band won the 2003 Grammy for Best Rock Performance by a Duo or Group with Vocal, for 'In My Place', ahead of Aerosmith's 'Girls of Summer'?",
     "answers": [
       "U2",
       "Radiohead",
@@ -6781,7 +6787,7 @@ const questions = [
     "id": "music_27065",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which 2002 superhero film's soundtrack included the band's recording of the character's television theme?",
+    "question": "Which 2002 superhero film's soundtrack included Aerosmith's recording of the character's television theme?",
     "answers": [
       "Daredevil",
       "Hulk",
@@ -6805,7 +6811,7 @@ const questions = [
     "id": "music_27066",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which band's members shared headline billing with Aerosmith on the 2003 Rocksimus Maximus Tour?",
+    "question": "Which rock band co-headlined the 2003 Rocksimus Maximus Tour with Aerosmith?",
     "answers": [
       "Van Halen",
       "Kiss",
@@ -6822,7 +6828,8 @@ const questions = [
       "Rock",
       "Tours",
       "Source: https://blabbermouth.net/news/aerosmith-kiss-more-dates-announced",
-      "Source: https://www.liveaerosmith.com/lista/"
+      "Source: https://www.liveaerosmith.com/lista/",
+      "Source: https://www.loudersound.com/features/aerosmith-honkin-on-bobo"
     ],
     "dailyEligible": true
   },
@@ -6830,7 +6837,7 @@ const questions = [
     "id": "music_27067",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which year did the band release the blues-influenced studio album 'Honkin' on Bobo'?",
+    "question": "In which year did Aerosmith release the blues-influenced studio album 'Honkin' on Bobo'?",
     "answers": [
       "2004",
       "2002",
@@ -6846,7 +6853,8 @@ const questions = [
       "American music",
       "Rock",
       "Albums",
-      "Source: https://store.aerosmith.com/products/aerosmith-honkin-on-bobo-cd"
+      "Source: https://store.aerosmith.com/products/aerosmith-honkin-on-bobo-cd",
+      "Source: https://www.aerosmith.com/news/aerohistory--honkin--on-bobo"
     ],
     "dailyEligible": true
   },
@@ -6871,7 +6879,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://store.aerosmith.com/products/aerosmith-honkin-on-bobo-cd",
-      "Source: https://music.apple.com/us/album/honkin-on-bobo/1658643878"
+      "Source: https://music.apple.com/us/album/honkin-on-bobo/1658643878",
+      "Source: https://www.allmusic.com/album/honkin-on-bobo-mw0000334649/awards"
     ],
     "dailyEligible": true
   },
@@ -6879,7 +6888,7 @@ const questions = [
     "id": "music_27069",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which long-time producer from the band's 1970s recordings returned to work on 'Honkin' on Bobo'?",
+    "question": "Which producer from Aerosmith's 1970s recordings returned to co-produce 'Honkin' on Bobo'?",
     "answers": [
       "Bruce Fairbairn",
       "Ted Templeman",
@@ -6896,7 +6905,9 @@ const questions = [
       "Rock",
       "Recording credits",
       "Source: https://music.apple.com/us/album/honkin-on-bobo/1658643878",
-      "Source: https://en.wikipedia.org/wiki/Honkin%27_on_Bobo"
+      "Source: https://en.wikipedia.org/wiki/Honkin%27_on_Bobo",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e",
+      "Source: https://www.musicradar.com/news/guitars/classic-guitar-interview-joe-perry-june-2004-532637"
     ],
     "dailyEligible": true
   },
@@ -6904,7 +6915,7 @@ const questions = [
     "id": "music_27070",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "At whose ranch was 'Honkin' on Bobo' recorded?",
+    "question": "At whose home recording studio were many of the tracks for 'Honkin' on Bobo' recorded?",
     "answers": [
       "Brad Whitford's",
       "Joe Perry's",
@@ -6921,7 +6932,9 @@ const questions = [
       "Rock",
       "Recording credits",
       "Source: https://music.apple.com/us/album/honkin-on-bobo/1658643878",
-      "Source: https://en.wikipedia.org/wiki/Honkin%27_on_Bobo"
+      "Source: https://en.wikipedia.org/wiki/Honkin%27_on_Bobo",
+      "Source: https://blabbermouth.net/news/inside-aerosmith-s-recording-studio-with-joe-perry",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e"
     ],
     "dailyEligible": true
   },
@@ -6929,7 +6942,7 @@ const questions = [
     "id": "music_27071",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which blues guitarist, also known as Bo Diddley, wrote the opening track 'Road Runner' on 'Honkin' on Bobo'?",
+    "question": "What was the name used in the songwriting credit for Bo Diddley on 'Road Runner', the opening track of Aerosmith's 'Honkin' on Bobo'?",
     "answers": [
       "Ellas McDaniel",
       "Willie Dixon",
@@ -6945,7 +6958,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e",
+      "Source: https://aerosmithsetlists.com/album.php?album=25"
     ],
     "dailyEligible": true
   },
@@ -6969,7 +6984,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e",
+      "Source: https://aerosmithsetlists.com/album.php?album=25"
     ],
     "dailyEligible": true
   },
@@ -6977,7 +6994,7 @@ const questions = [
     "id": "music_27073",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which songwriter wrote 'I'm Ready', covered on the band's 2004 blues album?",
+    "question": "Who wrote 'I'm Ready', covered on Aerosmith's 2004 blues album?",
     "answers": [
       "Elmore James",
       "Robert Johnson",
@@ -6993,7 +7010,8 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e"
     ],
     "dailyEligible": true
   },
@@ -7017,7 +7035,8 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e"
     ],
     "dailyEligible": true
   },
@@ -7041,7 +7060,8 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e"
     ],
     "dailyEligible": true
   },
@@ -7065,7 +7085,8 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e"
     ],
     "dailyEligible": true
   },
@@ -7089,7 +7110,8 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e"
     ],
     "dailyEligible": true
   },
@@ -7097,7 +7119,7 @@ const questions = [
     "id": "music_27078",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which singer supplied guest vocals on 'Back Back Train' and 'Jesus Is on the Main Line'?",
+    "question": "Which guest singer is credited with additional vocals on both 'Back Back Train' and 'Jesus Is on the Main Line' on 'Honkin' on Bobo'?",
     "answers": [
       "Joan Osborne",
       "Tracy Bonham",
@@ -7113,7 +7135,10 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://en.wikipedia.org/wiki/Honkin%27_on_Bobo"
+      "Source: https://en.wikipedia.org/wiki/Honkin%27_on_Bobo",
+      "Source: https://musicbrainz.org/release/bcdc4e8d-943c-4ac8-b1e7-ececfa89857e",
+      "Source: https://aerosmithsetlists.com/album.php?album=25",
+      "Source: https://www.allmusic.com/album/honkin-on-bobo-mw0000334649/awards"
     ],
     "dailyEligible": true
   },
@@ -7162,7 +7187,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.musicchartsarchive.com/albums/aerosmith/honkin-on-bobo",
-      "Source: https://blabbermouth.net/news/aerosmith-sell-more-than-160k-copies-of-bobo-land-at-no"
+      "Source: https://blabbermouth.net/news/aerosmith-sell-more-than-160k-copies-of-bobo-land-at-no",
+      "Source: https://www.chartvault.fm/album/22113/honkin-on-bobo-aerosmith"
     ],
     "dailyEligible": true
   },
