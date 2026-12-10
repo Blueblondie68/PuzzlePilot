@@ -7843,6 +7843,518 @@ const questions = [
       "Source: https://www.ticketmaster.com/aerosmith-tickets/artist/734396?tt_scene=anchor_view"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27120",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which band co-headlined the 2006 Route of All Evil Tour with Aerosmith?",
+    "answers": [
+      "Mötley Crüe",
+      "Kiss",
+      "Def Leppard",
+      "Poison"
+    ],
+    "correctAnswer": "Mötley Crüe",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://blabbermouth.net/news/aerosmith-and-m-tley-cr-e-to-team-up-for-route-of-all-evil-tour",
+      "Source: https://aerosmithsetlists.com/tourdates.php?tour=21"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27121",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Texas rock band supported Aerosmith on most dates of their 2009 North American tour?",
+    "answers": [
+      "The Black Crowes",
+      "Lynyrd Skynyrd",
+      "Cheap Trick",
+      "ZZ Top"
+    ],
+    "correctAnswer": "ZZ Top",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith/ZZ_Top_Tour"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27122",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the name of Aerosmith's 2010 tour: 'Cocked, Locked, Ready to ___'.",
+    "answers": [
+      "Go",
+      "Play",
+      "Rock",
+      "Roll"
+    ],
+    "correctAnswer": "Rock",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Missing title",
+      "Source: https://en.wikipedia.org/wiki/Cocked%2C_Locked%2C_Ready_to_Rock_Tour"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27123",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "During which numbered season of 'American Idol' did Steven Tyler first join the judging panel?",
+    "answers": [
+      "12th",
+      "10th",
+      "8th",
+      "9th"
+    ],
+    "correctAnswer": "10th",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Television",
+      "Source: https://news.pollstar.com/2012/07/12/steven-tyler-quits-american-idol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27124",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which female singer served alongside Steven Tyler and Randy Jackson on 'American Idol'?",
+    "answers": [
+      "Jennifer Lopez",
+      "Mariah Carey",
+      "Katy Perry",
+      "Paula Abdul"
+    ],
+    "correctAnswer": "Jennifer Lopez",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Television",
+      "Source: https://news.pollstar.com/2012/07/12/steven-tyler-quits-american-idol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27125",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year did Steven Tyler announce his departure from the 'American Idol' judging panel?",
+    "answers": [
+      "2010",
+      "2013",
+      "2015",
+      "2012"
+    ],
+    "correctAnswer": "2012",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Television",
+      "Source: https://news.pollstar.com/2012/07/12/steven-tyler-quits-american-idol/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27126",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year were Steven Tyler and Joe Perry inducted into the Songwriters Hall of Fame?",
+    "answers": [
+      "2008",
+      "2018",
+      "2013",
+      "2001"
+    ],
+    "correctAnswer": "2013",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.songhall.org/shof-gala/2013-induction-and-award-ceremony"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27127",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which British festival supplied the concert footage for 'Aerosmith Rocks Donington 2014'?",
+    "answers": [
+      "Isle of Wight Festival",
+      "Download Festival",
+      "Glastonbury Festival",
+      "Reading Festival"
+    ],
+    "correctAnswer": "Download Festival",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live releases",
+      "Source: https://www.aerosmith.com/news/---aerosmith-rocks-donington-2014----set-to-kick-off----classic-music-series----in-movie-theaters-on-february-26"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27128",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which label issued the UK concert video 'Aerosmith Rocks Donington 2014'?",
+    "answers": [
+      "Eagle Vision",
+      "Columbia",
+      "Geffen",
+      "Capitol"
+    ],
+    "correctAnswer": "Eagle Vision",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live releases",
+      "Source: https://www.officialcharts.com/videos/aerosmith-rocks-donington-2014/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27129",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which actor formed the Hollywood Vampires supergroup with Joe Perry and Alice Cooper?",
+    "answers": [
+      "Keanu Reeves",
+      "Jared Leto",
+      "Kevin Bacon",
+      "Johnny Depp"
+    ],
+    "correctAnswer": "Johnny Depp",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://www.loudersound.com/bands-artists/hollywood-vampires-alice-cooper-joe-perry-tour-interview",
+      "Source: https://alicecooper.com/new-hollywood-vampires-album-rise-out-now/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27130",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year did Hollywood Vampires release their self-titled debut album?",
+    "answers": [
+      "2017",
+      "2019",
+      "2015",
+      "2012"
+    ],
+    "correctAnswer": "2015",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://www.loudersound.com/bands-artists/hollywood-vampires-alice-cooper-joe-perry-tour-interview",
+      "Source: https://alicecooper.com/new-hollywood-vampires-album-rise-out-now/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27131",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of Hollywood Vampires' second studio album, released in 2019?",
+    "answers": [
+      "Resurrection",
+      "Rise",
+      "Reborn",
+      "Revolution"
+    ],
+    "correctAnswer": "Rise",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://alicecooper.com/new-hollywood-vampires-album-rise-out-now/",
+      "Source: https://music.apple.com/us/album/rise/1459328488"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27132",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Johnny Thunders song did Joe Perry sing on the Hollywood Vampires album 'Rise'?",
+    "answers": [
+      "You Can't Put Your Arms Around a Memory",
+      "Born to Lose",
+      "Chinese Rocks",
+      "Too Much Junkie Business"
+    ],
+    "correctAnswer": "You Can't Put Your Arms Around a Memory",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://alicecooper.com/new-hollywood-vampires-album-rise-out-now/",
+      "Source: https://music.apple.com/us/album/rise/1459328488"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27133",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which David Bowie song did Johnny Depp sing on the 2019 Hollywood Vampires album 'Rise'?",
+    "answers": [
+      "Starman",
+      "Changes",
+      "Rebel Rebel",
+      "Heroes"
+    ],
+    "correctAnswer": "Heroes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://alicecooper.com/new-hollywood-vampires-album-rise-out-now/",
+      "Source: https://music.apple.com/us/album/rise/1459328488"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27134",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the name of Aerosmith's Las Vegas residency launched in 2019?",
+    "answers": [
+      "Dream On Vegas",
+      "Back in the Saddle",
+      "Deuces Are Wild",
+      "Sin City Rocks"
+    ],
+    "correctAnswer": "Deuces Are Wild",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Residencies",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-launches-new-las-vegas-residency-aerosmith-deuces-are-wild-rock-n-roll-meets-high-tech-for-a-sold-out-crowd-at-park-theater-at-park-mgm-saturday-april-6-300825800.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27135",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Las Vegas resort hosted the opening night of the Deuces Are Wild residency?",
+    "answers": [
+      "Wynn Las Vegas",
+      "Park MGM",
+      "Caesars Palace",
+      "The Venetian"
+    ],
+    "correctAnswer": "Park MGM",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Residencies",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-launches-new-las-vegas-residency-aerosmith-deuces-are-wild-rock-n-roll-meets-high-tech-for-a-sold-out-crowd-at-park-theater-at-park-mgm-saturday-april-6-300825800.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27136",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year was Aerosmith honoured as MusiCares Person of the Year?",
+    "answers": [
+      "2020",
+      "2016",
+      "2018",
+      "2022"
+    ],
+    "correctAnswer": "2020",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/news/four-time-grammy-winning-band-aerosmith-be-honored-2020-musicares-person-year/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27137",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which British comedian was announced as host of Aerosmith's MusiCares tribute gala in 2020?",
+    "answers": [
+      "Ricky Gervais",
+      "James Corden",
+      "Jonathan Ross",
+      "Russell Brand"
+    ],
+    "correctAnswer": "Russell Brand",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/news/aerosmith-perform-live-2020-musicares-person-year-russell-brand-host/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27138",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1993 hit opened Aerosmith's performance at the 2020 Grammy Awards?",
+    "answers": [
+      "Amazing",
+      "Crazy",
+      "Livin' on the Edge",
+      "Cryin'"
+    ],
+    "correctAnswer": "Livin' on the Edge",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.grammy.com/news/10-best-unforgettable-moments-2020-62nd-grammy-awards/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27139",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which singer did Steven Tyler approach in the audience during Aerosmith's 2020 Grammy performance of 'Livin' on the Edge'?",
+    "answers": [
+      "Dua Lipa",
+      "Lizzo",
+      "Billie Eilish",
+      "Ariana Grande"
+    ],
+    "correctAnswer": "Lizzo",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.grammy.com/news/10-best-unforgettable-moments-2020-62nd-grammy-awards/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27140",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Aerosmith song won Best Rock Video at the 1998 MTV Video Music Awards?",
+    "answers": [
+      "Pink",
+      "Hole in My Soul",
+      "Falling in Love (Is Hard on the Knees)",
+      "I Don't Want to Miss a Thing"
+    ],
+    "correctAnswer": "Pink",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Aerosmith",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_videography"
+    ],
+    "dailyEligible": true
   }
 ];
 
