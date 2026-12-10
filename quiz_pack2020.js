@@ -5502,7 +5502,9 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.grammy.com/awards/categories/best-rock-performance-by-a-duo-or-group-with-vocal/1999/"
+      "Source: https://www.grammy.com/awards/categories/best-rock-performance-by-a-duo-or-group-with-vocal/1999/",
+      "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+      "Source: https://www.grammy.com/artists/aerosmith/16289/"
     ],
     "dailyEligible": true
   },
@@ -5526,7 +5528,8 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.grammy.com/songs/pink-video/"
+      "Source: https://www.grammy.com/songs/pink-video/",
+      "Source: https://www.grammy.com/artists/aerosmith/16289/"
     ],
     "dailyEligible": true
   },
@@ -5534,7 +5537,7 @@ const questions = [
     "id": "music_27016",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song did the band perform at the 1999 Grammy Awards ceremony?",
+    "question": "Which song did Aerosmith perform at the 1999 Grammy Awards ceremony?",
     "answers": [
       "Hole in My Soul",
       "I Don't Want to Miss a Thing",
@@ -5558,7 +5561,7 @@ const questions = [
     "id": "music_27017",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which single became the band's first US Billboard Hot 100 number one?",
+    "question": "Which single became Aerosmith's first US Billboard Hot 100 number one?",
     "answers": [
       "I Don't Want to Miss a Thing",
       "Dream On",
@@ -5575,7 +5578,9 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.aerosmith.com/news/aerohistory--i-don-t-want-to-miss-a-thing",
-      "Source: https://www.chartlinehits.com/song/i-dont-want-to-miss-a-thing-aerosmith"
+      "Source: https://www.chartlinehits.com/song/i-dont-want-to-miss-a-thing-aerosmith",
+      "Source: https://www.aerosmith.com/news/aerohistory--17-years-ago-today-",
+      "Source: https://www.chartreign.com/song/78970?chart=billboard-hot-100"
     ],
     "dailyEligible": true
   },
@@ -5600,7 +5605,9 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.aerosmith.com/news/aerohistory--i-don-t-want-to-miss-a-thing",
-      "Source: https://www.chartlinehits.com/song/i-dont-want-to-miss-a-thing-aerosmith"
+      "Source: https://www.chartlinehits.com/song/i-dont-want-to-miss-a-thing-aerosmith",
+      "Source: https://www.aerosmith.com/news/aerohistory--17-years-ago-today-",
+      "Source: https://www.chartreign.com/song/78970?chart=billboard-hot-100"
     ],
     "dailyEligible": true
   },
@@ -5632,7 +5639,7 @@ const questions = [
     "id": "music_27020",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Where did 'I Don't Want to Miss a Thing' rank in the UK's best-selling singles of 1998, according to Official Charts?",
+    "question": "Where did Aerosmith's 'I Don't Want to Miss a Thing' rank in the UK's best-selling singles of 1998, according to Official Charts?",
     "answers": [
       "37th",
       "17th",
@@ -5672,7 +5679,8 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.oscars.org/oscars/ceremonies/1999"
+      "Source: https://www.oscars.org/oscars/ceremonies/1999",
+      "Source: https://www.oscars.org/oscars/ceremonies/embed/1999"
     ],
     "dailyEligible": true
   },
@@ -5696,7 +5704,8 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.oscars.org/oscars/ceremonies/1999"
+      "Source: https://www.oscars.org/oscars/ceremonies/1999",
+      "Source: https://www.oscars.org/oscars/ceremonies/embed/1999"
     ],
     "dailyEligible": true
   },
@@ -5704,7 +5713,7 @@ const questions = [
     "id": "music_27023",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the band's track on the 'Armageddon' soundtrack: 'What Kind of Love Are You ___'?",
+    "question": "Complete the title of Aerosmith's track on the 'Armageddon' soundtrack: 'What Kind of Love Are You ___'?",
     "answers": [
       "After",
       "Missing",
@@ -5720,7 +5729,9 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://hans-zimmer.com/product/armageddon/"
+      "Source: https://hans-zimmer.com/product/armageddon/",
+      "Source: https://www.qobuz.com/dk-en/album/armageddon-the-album-armageddon-motion-picture-soundtrack/7509949138421",
+      "Source: https://www.allmusic.com/album/armageddon-mw0000038887"
     ],
     "dailyEligible": true
   },
@@ -5728,7 +5739,7 @@ const questions = [
     "id": "music_27024",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which Beatles cover by the band appears alongside 'Sweet Emotion' on the 1998 'Armageddon' soundtrack?",
+    "question": "Which Beatles cover by Aerosmith appears alongside 'Sweet Emotion' on the 1998 'Armageddon' soundtrack?",
     "answers": [
       "Day Tripper",
       "Come Together",
@@ -5744,7 +5755,9 @@ const questions = [
       "American music",
       "Rock",
       "Film",
-      "Source: https://hans-zimmer.com/product/armageddon/"
+      "Source: https://hans-zimmer.com/product/armageddon/",
+      "Source: https://www.qobuz.com/dk-en/album/armageddon-the-album-armageddon-motion-picture-soundtrack/7509949138421",
+      "Source: https://www.allmusic.com/album/armageddon-mw0000038887"
     ],
     "dailyEligible": true
   },
@@ -5768,7 +5781,9 @@ const questions = [
       "American music",
       "Rock",
       "Film",
-      "Source: https://hans-zimmer.com/product/armageddon/"
+      "Source: https://hans-zimmer.com/product/armageddon/",
+      "Source: https://www.qobuz.com/dk-en/album/armageddon-the-album-armageddon-motion-picture-soundtrack/7509949138421",
+      "Source: https://musicbrainz.org/release/11f8bf31-be90-467e-9369-447ccdf83a36"
     ],
     "dailyEligible": true
   },
@@ -5776,7 +5791,7 @@ const questions = [
     "id": "music_27026",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who produced and arranged the 'Armageddon' soundtrack track 'Animal Crackers', featuring Steven Tyler's vocals?",
+    "question": "Who is credited as producer of the 'Armageddon' soundtrack track 'Animal Crackers', featuring Steven Tyler's vocals?",
     "answers": [
       "Kevin Shirley",
       "Trevor Rabin",
@@ -5792,7 +5807,9 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://hans-zimmer.com/product/armageddon/"
+      "Source: https://hans-zimmer.com/product/armageddon/",
+      "Source: https://www.qobuz.com/dk-en/album/armageddon-the-album-armageddon-motion-picture-soundtrack/7509949138421",
+      "Source: https://musicbrainz.org/release/11f8bf31-be90-467e-9369-447ccdf83a36"
     ],
     "dailyEligible": true
   },
@@ -5800,7 +5817,7 @@ const questions = [
     "id": "music_27027",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the title of the band's double live album released in October 1998?",
+    "question": "What was the title of Aerosmith's double live album released in October 1998?",
     "answers": [
       "Classics Live!",
       "Live! Bootleg",
@@ -5865,7 +5882,8 @@ const questions = [
       "American music",
       "Rock",
       "Live albums",
-      "Source: https://music.apple.com/us/album/a-little-south-of-sanity-live/1452860951"
+      "Source: https://music.apple.com/us/album/a-little-south-of-sanity-live/1452860951",
+      "Source: https://www.aerosmith.com/news/aerohistory--a-little-south-of-sanity"
     ],
     "dailyEligible": true
   },
@@ -5873,14 +5891,14 @@ const questions = [
     "id": "music_27030",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which Italian city was the live version of 'Cryin'' on 'A Little South of Sanity' recorded?",
+    "question": "In which Japanese city was the live version of 'Angel' on 'A Little South of Sanity' recorded on 8 March 1998?",
     "answers": [
-      "Rome",
-      "Turin",
-      "Florence",
+      "Osaka",
+      "Nagoya",
+      "Tokyo",
       "Milan"
     ],
-    "correctAnswer": "Milan",
+    "correctAnswer": "Tokyo",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -5889,7 +5907,7 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.aerosmithsetlists.com/album/21/a-little-south-of-sanity"
+      "Source: https://www.aerosmith.com/news/aerohistory--a-little-south-of-sanity"
     ],
     "dailyEligible": true
   },
@@ -5913,7 +5931,9 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.aerosmithsetlists.com/album/21/a-little-south-of-sanity"
+      "Source: https://www.aerosmithsetlists.com/album/21/a-little-south-of-sanity",
+      "Source: https://www.aerosmith.com/news/aerohistory--a-little-south-of-sanity",
+      "Source: https://musicbrainz.org/release/1e9a1a81-bb5f-3953-afae-3418de771e1a"
     ],
     "dailyEligible": true
   },
@@ -5921,7 +5941,7 @@ const questions = [
     "id": "music_27032",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which year was the original Disney Rock 'n' Roller Coaster starring the band dedicated?",
+    "question": "In which year was Disney's original Rock 'n' Roller Coaster starring Aerosmith dedicated?",
     "answers": [
       "2001",
       "1999",
@@ -5946,7 +5966,7 @@ const questions = [
     "id": "music_27033",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which actress played the band's manager in the original Disney Rock 'n' Roller Coaster preshow film?",
+    "question": "Which actress played Aerosmith's manager in the original Disney Rock 'n' Roller Coaster preshow film?",
     "answers": [
       "Illeana Douglas",
       "Alicia Silverstone",
@@ -5962,7 +5982,8 @@ const questions = [
       "American music",
       "Rock",
       "Attractions",
-      "Source: https://disneyparksblog.com/wdw/rock-n-roller-coaster-starring-aerosmith-turns-15-at-walt-disney-world-resort/"
+      "Source: https://disneyparksblog.com/wdw/rock-n-roller-coaster-starring-aerosmith-turns-15-at-walt-disney-world-resort/",
+      "Source: https://www.coaster101.com/2019/05/23/19-for-99-rock-n-roller-coaster-at-disneys-hollywood-studios/"
     ],
     "dailyEligible": true
   },
@@ -5986,7 +6007,8 @@ const questions = [
       "American music",
       "Rock",
       "Attractions",
-      "Source: https://disneyparksblog.com/wdw/rock-n-roller-coaster-starring-aerosmith-turns-15-at-walt-disney-world-resort/"
+      "Source: https://disneyparksblog.com/wdw/rock-n-roller-coaster-starring-aerosmith-turns-15-at-walt-disney-world-resort/",
+      "Source: https://www.coaster101.com/2019/05/23/19-for-99-rock-n-roller-coaster-at-disneys-hollywood-studios/"
     ],
     "dailyEligible": true
   },
