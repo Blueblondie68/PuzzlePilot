@@ -703,6 +703,754 @@ const questions = [
       "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26532",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which London pub did AC/DC play their first concert outside Australia?",
+    "answers": [
+      "Dublin Castle",
+      "Hope and Anchor",
+      "Red Cow",
+      "The Half Moon"
+    ],
+    "correctAnswer": "Red Cow",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Touring",
+      "Source: https://www.acdc.com/on-this-day-1976-12/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26533",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which month of 1976 did AC/DC first perform at London's Marquee club?",
+    "answers": [
+      "February",
+      "May",
+      "August",
+      "November"
+    ],
+    "correctAnswer": "May",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Touring",
+      "Source: https://www.ac-dc.net/archive/acdc_tour_history_concerts.php?date_id=546"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26534",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which month of 1976 did AC/DC first perform at the Hammersmith Odeon?",
+    "answers": [
+      "November",
+      "March",
+      "June",
+      "September"
+    ],
+    "correctAnswer": "November",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Touring",
+      "Source: https://www.ac-dc.net/archive/acdc_tour_history_concerts.php?date_id=676"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26535",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which month of 1976 was Dirty Deeds Done Dirt Cheap first released in Australia?",
+    "answers": [
+      "March",
+      "June",
+      "December",
+      "September"
+    ],
+    "correctAnswer": "September",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Albums",
+      "Source: https://www.acdc.com/on-this-day-1976-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26536",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which two songs appeared on the Australian Dirty Deeds Done Dirt Cheap but not its original international edition?",
+    "answers": [
+      "Rocker and Ride On",
+      "Big Balls and Squealer",
+      "R.I.P. (Rock in Peace) and Jailbreak",
+      "Problem Child and Love at First Feel"
+    ],
+    "correctAnswer": "R.I.P. (Rock in Peace) and Jailbreak",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Australian editions",
+      "Source: https://www.acdc.com/on-this-day-1976-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26537",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which song on the international Dirty Deeds Done Dirt Cheap was originally available separately as a single in Australia?",
+    "answers": [
+      "Ride On",
+      "Love at First Feel",
+      "Big Balls",
+      "Squealer"
+    ],
+    "correctAnswer": "Love at First Feel",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "International editions",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26538",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which London studio was Love at First Feel recorded in September 1976?",
+    "answers": [
+      "Vineyard Studios",
+      "Trident Studios",
+      "Olympic Studios",
+      "Abbey Road Studios"
+    ],
+    "correctAnswer": "Vineyard Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Recording",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26539",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which design group created the international Dirty Deeds Done Dirt Cheap cover?",
+    "answers": [
+      "The Designers Republic",
+      "Kettle Art Productions",
+      "Big Active",
+      "Hipgnosis"
+    ],
+    "correctAnswer": "Hipgnosis",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Artwork",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26540",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who took the insert photographs for the international Dirty Deeds Done Dirt Cheap album?",
+    "answers": [
+      "Jim Houghton",
+      "Michael Putland",
+      "Paul Canty",
+      "Fin Costello"
+    ],
+    "correctAnswer": "Paul Canty",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Photography",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26541",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which year was Dirty Deeds Done Dirt Cheap first released in the United States?",
+    "answers": [
+      "1976",
+      "1981",
+      "1978",
+      "1983"
+    ],
+    "correctAnswer": "1981",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "International editions",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26542",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who mastered the 1981 US vinyl edition of Dirty Deeds Done Dirt Cheap?",
+    "answers": [
+      "George Piros",
+      "George Peckham",
+      "Ted Jensen",
+      "Mark Opitz"
+    ],
+    "correctAnswer": "George Piros",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Production",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26543",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track closes the international Dirty Deeds Done Dirt Cheap album?",
+    "answers": [
+      "Ride On",
+      "Rocker",
+      "Jailbreak",
+      "Squealer"
+    ],
+    "correctAnswer": "Squealer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Album tracks",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26544",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the song title: Ain't No Fun (Waiting 'Round to Be a ___).",
+    "answers": [
+      "Superstar",
+      "Rock Star",
+      "Millionaire",
+      "Champion"
+    ],
+    "correctAnswer": "Millionaire",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26545",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which record label first released Let There Be Rock in the United States?",
+    "answers": [
+      "Columbia",
+      "Atco",
+      "Epic",
+      "Capitol"
+    ],
+    "correctAnswer": "Atco",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "International editions",
+      "Source: https://www.acdc.com/on-this-day-1977-9/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26546",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track opens the standard international edition of Let There Be Rock?",
+    "answers": [
+      "Go Down",
+      "Overdose",
+      "Bad Boy Boogie",
+      "Whole Lotta Rosie"
+    ],
+    "correctAnswer": "Go Down",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Album tracks",
+      "Source: https://www.acdc.com/music/let-there-be-rock/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26547",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which song closes the standard international edition of Let There Be Rock?",
+    "answers": [
+      "Go Down",
+      "Problem Child",
+      "Overdose",
+      "Whole Lotta Rosie"
+    ],
+    "correctAnswer": "Whole Lotta Rosie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Album tracks",
+      "Source: https://www.acdc.com/music/let-there-be-rock/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26548",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the B-side of the 1977 UK Let There Be Rock single?",
+    "answers": [
+      "High Voltage",
+      "Riff Raff",
+      "Problem Child",
+      "Live Wire"
+    ],
+    "correctAnswer": "Problem Child",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1977-10/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26549",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Sydney suburb was the promotional video for Let There Be Rock filmed?",
+    "answers": [
+      "Bondi",
+      "Woollahra",
+      "Newtown",
+      "Manly"
+    ],
+    "correctAnswer": "Woollahra",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Music videos",
+      "Source: https://www.acdc.com/malcolm-angus-on-let-there-be-rock/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26550",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which venue did AC/DC perform for the Festival of Sydney during the recording of Let There Be Rock?",
+    "answers": [
+      "Haymarket",
+      "Chequers",
+      "Hordern Pavilion",
+      "Sydney Opera House"
+    ],
+    "correctAnswer": "Haymarket",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Live performances",
+      "Source: https://www.acdc.com/otd-1977-ac-dc-perform-at-haymarket-sydney/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26551",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Let There Be Rock in 1977?",
+    "answers": [
+      "7",
+      "27",
+      "37",
+      "17"
+    ],
+    "correctAnswer": "17",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/acdc-let-there-be-rock/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26552",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which month of 1977 did Cliff Williams join AC/DC?",
+    "answers": [
+      "January",
+      "August",
+      "May",
+      "December"
+    ],
+    "correctAnswer": "May",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Line-up",
+      "Source: https://www.acdc.com/may-1977-cliff-williams-joins-ac-dc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26553",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which area of London did Cliff Williams audition for AC/DC?",
+    "answers": [
+      "Camden",
+      "Victoria",
+      "Soho",
+      "Brixton"
+    ],
+    "correctAnswer": "Victoria",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Line-up",
+      "Source: https://www.acdc.com/may-1977-cliff-williams-joins-ac-dc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26554",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which two AC/DC songs did Cliff Williams recall playing at his audition?",
+    "answers": [
+      "Live Wire and Problem Child",
+      "High Voltage and T.N.T.",
+      "Riff Raff and Sin City",
+      "Jailbreak and Rocker"
+    ],
+    "correctAnswer": "Live Wire and Problem Child",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Line-up",
+      "Source: https://www.acdc.com/may-1977-cliff-williams-joins-ac-dc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26555",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which song appeared on original European Powerage LPs but was omitted from the standard worldwide edition?",
+    "answers": [
+      "Down Payment Blues",
+      "Gone Shootin'",
+      "Sin City",
+      "Cold Hearted Man"
+    ],
+    "correctAnswer": "Cold Hearted Man",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "International editions",
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=261"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26556",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who engineered the main 1978 Sydney recording sessions for Powerage?",
+    "answers": [
+      "George Piros",
+      "Ted Jensen",
+      "Mark Opitz",
+      "Tony Platt"
+    ],
+    "correctAnswer": "Mark Opitz",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Production",
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=8"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26557",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who took the photograph used on the Powerage album cover?",
+    "answers": [
+      "Paul Canty",
+      "Jim Houghton",
+      "Michael Putland",
+      "Anton Corbijn"
+    ],
+    "correctAnswer": "Jim Houghton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Artwork",
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=8"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26558",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which song closes the standard worldwide edition of Powerage?",
+    "answers": [
+      "Kicked in the Teeth",
+      "Riff Raff",
+      "Gimme a Bullet",
+      "Sin City"
+    ],
+    "correctAnswer": "Kicked in the Teeth",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Album tracks",
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=8"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26559",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Powerage in 1978?",
+    "answers": [
+      "16",
+      "36",
+      "46",
+      "26"
+    ],
+    "correctAnswer": "26",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/acdc-powerage/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26560",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Singles Chart peak of Rock 'n' Roll Damnation in 1978?",
+    "answers": [
+      "14",
+      "34",
+      "24",
+      "44"
+    ],
+    "correctAnswer": "24",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/acdc-rock-and-roll-damnation/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26561",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many weeks did Rock 'n' Roll Damnation spend in the UK Top 40 in 1978?",
+    "answers": [
+      "3",
+      "7",
+      "5",
+      "12"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "UK charts",
+      "Source: https://www.officialcharts.com/songs/acdc-rock-and-roll-damnation/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26562",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the title of AC/DC's first live album, released in 1978?",
+    "answers": [
+      "If You Want Blood You've Got It",
+      "Live at River Plate",
+      "Live at Donington",
+      "Live from the Atlantic Studios"
+    ],
+    "correctAnswer": "If You Want Blood You've Got It",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Live albums",
+      "Source: https://shop.acdc.com/products/ac-dc-if-you-want-blood-youve-got-it-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26563",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which Scottish venue were the recordings for AC/DC's 1978 live album made?",
+    "answers": [
+      "Edinburgh Playhouse",
+      "Barrowland Ballroom",
+      "Dundee Caird Hall",
+      "Glasgow Apollo"
+    ],
+    "correctAnswer": "Glasgow Apollo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Live albums",
+      "Source: https://shop.acdc.com/products/ac-dc-if-you-want-blood-youve-got-it-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26564",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track opens If You Want Blood You've Got It?",
+    "answers": [
+      "Whole Lotta Rosie",
+      "High Voltage",
+      "Riff Raff",
+      "Rocker"
+    ],
+    "correctAnswer": "Riff Raff",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Live albums",
+      "Source: https://shop.acdc.com/products/ac-dc-if-you-want-blood-youve-got-it-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26565",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What colour is the 50th-anniversary vinyl edition of If You Want Blood You've Got It?",
+    "answers": [
+      "Silver",
+      "Gold",
+      "Red",
+      "Blue"
+    ],
+    "correctAnswer": "Gold",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Reissues",
+      "Source: https://shop.acdc.com/products/ac-dc-if-you-want-blood-youve-got-it-vinyl"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
