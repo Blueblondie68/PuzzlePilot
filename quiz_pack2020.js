@@ -5140,6 +5140,634 @@ const questions = [
       "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27009",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did 'Nine Lives' reach on the Official UK Albums Chart?",
+    "answers": [
+      "4",
+      "1",
+      "7",
+      "14"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/albums/aerosmith-nine-lives/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27010",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Singles Chart peak of the original December 1997 release of 'Pink'?",
+    "answers": [
+      "13",
+      "18",
+      "28",
+      "38"
+    ],
+    "correctAnswer": "38",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/songs/aerosmith-pink/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27011",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did 'Falling in Love (Is Hard on the Knees)' reach on the Official UK Singles Chart?",
+    "answers": [
+      "32",
+      "42",
+      "22",
+      "12"
+    ],
+    "correctAnswer": "22",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/songs/aerosmith-falling-in-love-is-hard-on-the-knees/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27012",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'Hole in My Soul'?",
+    "answers": [
+      "41",
+      "51",
+      "21",
+      "31"
+    ],
+    "correctAnswer": "51",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://marcgindin.com/musiccharts/randr/artist.asp?chart=H100&id=583&wk=2001-05-05&yr=2001"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27013",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'Pink' in 1998?",
+    "answers": [
+      "27",
+      "7",
+      "17",
+      "37"
+    ],
+    "correctAnswer": "27",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://marcgindin.com/musiccharts/randr/artist.asp?chart=H100&id=583&wk=2001-05-05&yr=2001"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27014",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song from 'Nine Lives' won a Grammy for Best Rock Performance by a Duo or Group with Vocal in 1999?",
+    "answers": [
+      "Hole in My Soul",
+      "Full Circle",
+      "Taste of India",
+      "Pink"
+    ],
+    "correctAnswer": "Pink",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/awards/categories/best-rock-performance-by-a-duo-or-group-with-vocal/1999/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27015",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "For which other Grammy category was the video for 'Pink' nominated in 1999?",
+    "answers": [
+      "Best Hard Rock Performance",
+      "Best Pop Collaboration with Vocals",
+      "Best Short Form Music Video",
+      "Best Rock Album"
+    ],
+    "correctAnswer": "Best Short Form Music Video",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/songs/pink-video/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27016",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song did the band perform at the 1999 Grammy Awards ceremony?",
+    "answers": [
+      "Hole in My Soul",
+      "I Don't Want to Miss a Thing",
+      "Pink",
+      "Falling in Love (Is Hard on the Knees)"
+    ],
+    "correctAnswer": "I Don't Want to Miss a Thing",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Television",
+      "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27017",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which single became the band's first US Billboard Hot 100 number one?",
+    "answers": [
+      "I Don't Want to Miss a Thing",
+      "Dream On",
+      "Angel",
+      "Janie's Got a Gun"
+    ],
+    "correctAnswer": "I Don't Want to Miss a Thing",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.aerosmith.com/news/aerohistory--i-don-t-want-to-miss-a-thing",
+      "Source: https://www.chartlinehits.com/song/i-dont-want-to-miss-a-thing-aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27018",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "How many consecutive weeks did 'I Don't Want to Miss a Thing' spend at number one on the US Billboard Hot 100 in 1998?",
+    "answers": [
+      "2",
+      "6",
+      "9",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.aerosmith.com/news/aerohistory--i-don-t-want-to-miss-a-thing",
+      "Source: https://www.chartlinehits.com/song/i-dont-want-to-miss-a-thing-aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27019",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Singles Chart peak of 'I Don't Want to Miss a Thing'?",
+    "answers": [
+      "7",
+      "10",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/songs/aerosmith-i-dont-want-to-miss-a-thing/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27020",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Where did 'I Don't Want to Miss a Thing' rank in the UK's best-selling singles of 1998, according to Official Charts?",
+    "answers": [
+      "37th",
+      "17th",
+      "7th",
+      "27th"
+    ],
+    "correctAnswer": "17th",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-singles-of-1998__33595/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27021",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who received the Academy Award nomination for writing 'I Don't Want to Miss a Thing'?",
+    "answers": [
+      "Diane Warren",
+      "Desmond Child",
+      "Steven Tyler",
+      "Matt Serletic"
+    ],
+    "correctAnswer": "Diane Warren",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.oscars.org/oscars/ceremonies/1999"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27022",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year was 'I Don't Want to Miss a Thing' nominated for the Academy Award for Original Song?",
+    "answers": [
+      "1997",
+      "1998",
+      "2000",
+      "1999"
+    ],
+    "correctAnswer": "1999",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.oscars.org/oscars/ceremonies/1999"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27023",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the band's track on the 'Armageddon' soundtrack: 'What Kind of Love Are You ___'?",
+    "answers": [
+      "After",
+      "Missing",
+      "On",
+      "In"
+    ],
+    "correctAnswer": "On",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://hans-zimmer.com/product/armageddon/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27024",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Beatles cover by the band appears alongside 'Sweet Emotion' on the 1998 'Armageddon' soundtrack?",
+    "answers": [
+      "Day Tripper",
+      "Come Together",
+      "Helter Skelter",
+      "Get Back"
+    ],
+    "correctAnswer": "Come Together",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Film",
+      "Source: https://hans-zimmer.com/product/armageddon/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27025",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which actor's spoken dialogue is heard alongside Liv Tyler's on the 'Armageddon' soundtrack track 'Animal Crackers'?",
+    "answers": [
+      "Ben Affleck",
+      "Bruce Willis",
+      "Billy Bob Thornton",
+      "Steve Buscemi"
+    ],
+    "correctAnswer": "Ben Affleck",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Film",
+      "Source: https://hans-zimmer.com/product/armageddon/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27026",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who produced and arranged the 'Armageddon' soundtrack track 'Animal Crackers', featuring Steven Tyler's vocals?",
+    "answers": [
+      "Kevin Shirley",
+      "Trevor Rabin",
+      "Bruce Fairbairn",
+      "Matt Serletic"
+    ],
+    "correctAnswer": "Matt Serletic",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://hans-zimmer.com/product/armageddon/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27027",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of the band's double live album released in October 1998?",
+    "answers": [
+      "Classics Live!",
+      "Live! Bootleg",
+      "A Little South of Sanity",
+      "Rockin' the Joint"
+    ],
+    "correctAnswer": "A Little South of Sanity",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live albums",
+      "Source: https://www.aerosmith.com/news/aerohistory--a-little-south-of-sanity"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27028",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which two album tours supplied recordings for 'A Little South of Sanity'?",
+    "answers": [
+      "Nine Lives and Just Push Play",
+      "Get a Grip and Nine Lives",
+      "Pump and Get a Grip",
+      "Permanent Vacation and Pump"
+    ],
+    "correctAnswer": "Get a Grip and Nine Lives",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live albums",
+      "Source: https://www.aerosmith.com/news/aerohistory--a-little-south-of-sanity",
+      "Source: https://music.apple.com/us/album/a-little-south-of-sanity-live/1452860951"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27029",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "How many songs appear on the standard double live album 'A Little South of Sanity'?",
+    "answers": [
+      "23",
+      "15",
+      "18",
+      "29"
+    ],
+    "correctAnswer": "23",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live albums",
+      "Source: https://music.apple.com/us/album/a-little-south-of-sanity-live/1452860951"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27030",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which Italian city was the live version of 'Cryin'' on 'A Little South of Sanity' recorded?",
+    "answers": [
+      "Rome",
+      "Turin",
+      "Florence",
+      "Milan"
+    ],
+    "correctAnswer": "Milan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.aerosmithsetlists.com/album/21/a-little-south-of-sanity"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27031",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which Japanese city was the version of 'Last Child' on 'A Little South of Sanity' recorded in March 1998?",
+    "answers": [
+      "Osaka",
+      "Nagoya",
+      "Yokohama",
+      "Tokyo"
+    ],
+    "correctAnswer": "Yokohama",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.aerosmithsetlists.com/album/21/a-little-south-of-sanity"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27032",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year was the original Disney Rock 'n' Roller Coaster starring the band dedicated?",
+    "answers": [
+      "2001",
+      "1999",
+      "1995",
+      "1997"
+    ],
+    "correctAnswer": "1999",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Attractions",
+      "Source: https://disneyparksblog.com/wdw/rock-n-roller-coaster-starring-aerosmith-turns-15-at-walt-disney-world-resort/",
+      "Source: https://d23.com/a-to-z/rock-n-roller-coaster-starring-aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27033",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which actress played the band's manager in the original Disney Rock 'n' Roller Coaster preshow film?",
+    "answers": [
+      "Illeana Douglas",
+      "Alicia Silverstone",
+      "Liv Tyler",
+      "Jennifer Tilly"
+    ],
+    "correctAnswer": "Illeana Douglas",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Attractions",
+      "Source: https://disneyparksblog.com/wdw/rock-n-roller-coaster-starring-aerosmith-turns-15-at-walt-disney-world-resort/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27034",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which classic rock DJ supplied the original concert broadcast voice for the Disney Rock 'n' Roller Coaster attraction?",
+    "answers": [
+      "Casey Kasem",
+      "Rick Dees",
+      "Wolfman Jack",
+      "Uncle Joe Benson"
+    ],
+    "correctAnswer": "Uncle Joe Benson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Attractions",
+      "Source: https://disneyparksblog.com/wdw/rock-n-roller-coaster-starring-aerosmith-turns-15-at-walt-disney-world-resort/"
+    ],
+    "dailyEligible": true
   }
 ];
 
