@@ -2414,6 +2414,351 @@ const questions = [
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26346",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "In which category did Adamski and Seal win an Ivor Novello Award for Killer in 1991?",
+    "answers": [
+      "Best Song Musically and Lyrically",
+      "PRS Most Performed Work",
+      "International Hit of the Year",
+      "Best Contemporary Song"
+    ],
+    "correctAnswer": "Best Contemporary Song",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1990s%E2%80%932000s)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26347",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "In which category was Adamski's original Killer nominated at the 1991 BRIT Awards?",
+    "answers": [
+      "British Producer of the Year",
+      "British Breakthrough Act",
+      "British Video of the Year",
+      "British Album of the Year"
+    ],
+    "correctAnswer": "British Video of the Year",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Awards",
+      "Source: https://en.wikipedia.org/wiki/Brit_Awards_1991"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26348",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "At which London theatre did Adamski and Seal perform Killer at the 1991 BRIT Awards?",
+    "answers": [
+      "Theatre Royal Drury Lane",
+      "Dominion Theatre",
+      "London Palladium",
+      "Royal Albert Hall"
+    ],
+    "correctAnswer": "Dominion Theatre",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Live performances",
+      "Source: https://en.wikipedia.org/wiki/Brit_Awards_1991"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26349",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which record label issued Adamski's Black Star Acid EP in September 2022?",
+    "answers": [
+      "Boysnoize Records",
+      "Exploited",
+      "Kitsuné",
+      "ZTT"
+    ],
+    "correctAnswer": "Boysnoize Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Later releases",
+      "Source: https://boysnoizerecords.com/releases/boys-noize-records/adamski-black-star-acid/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26350",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Complete the title of the other track on Adamski's Black Star Acid EP: Baby Let's Play ___.",
+    "answers": [
+      "Disco",
+      "Techno",
+      "Rock and Roll",
+      "Acid House"
+    ],
+    "correctAnswer": "Acid House",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Missing words",
+      "Source: https://boysnoizerecords.com/releases/boys-noize-records/adamski-black-star-acid/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26351",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which German electronic music producer covered Killer in 2018, before releasing Adamski's Black Star Acid EP on his label?",
+    "answers": [
+      "Sven Väth",
+      "ATB",
+      "Boys Noize",
+      "Paul van Dyk"
+    ],
+    "correctAnswer": "Boys Noize",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Cover versions",
+      "Source: https://boysnoizerecords.com/releases/boys-noize-records/adamski-black-star-acid/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26352",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Who is credited as the featured artist on Detonate My Luv from This Is 3-Step?",
+    "answers": [
+      "Eloise X",
+      "Harmony",
+      "Shanki",
+      "Bishi"
+    ],
+    "correctAnswer": "Harmony",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://adamskiofficial.bandcamp.com/album/this-is-3-step-ep"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26353",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Complete the title of the closing track on Adamski's This Is 3-Step EP: Cuckoo ___.",
+    "answers": [
+      "Blood",
+      "Clock",
+      "Song",
+      "Nest"
+    ],
+    "correctAnswer": "Blood",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Missing words",
+      "Source: https://adamskiofficial.bandcamp.com/album/this-is-3-step-ep"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26354",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which track did Adamski describe on his official Bandcamp page as his first acid house recording?",
+    "answers": [
+      "Hippie",
+      "Tekno Krisna",
+      "Magik Piano",
+      "Alien Breed"
+    ],
+    "correctAnswer": "Alien Breed",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Early recordings",
+      "Source: https://adamskiofficial.bandcamp.com/track/alien-breed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26355",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which record label originally released Alien Breed in 1988, according to Adamski's official Bandcamp notes?",
+    "answers": [
+      "ZTT",
+      "MCA",
+      "AVM Records",
+      "Fast Product"
+    ],
+    "correctAnswer": "AVM Records",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Record labels",
+      "Source: https://adamskiofficial.bandcamp.com/track/alien-breed"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26356",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which former Siouxsie and the Banshees guitarist features on Adamski's 2024 track Hippie?",
+    "answers": [
+      "Marco Pirroni",
+      "Jon Klein",
+      "John McGeoch",
+      "Martin McCarrick"
+    ],
+    "correctAnswer": "Jon Klein",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Later releases",
+      "Source: https://adamskiofficial.bandcamp.com/track/hippie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26357",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Who provided backing vocals on Adamski's 2024 release Hippie?",
+    "answers": [
+      "Louise Prey",
+      "Hannah Jane",
+      "Bishi",
+      "Nina Hagen"
+    ],
+    "correctAnswer": "Louise Prey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Recording credits",
+      "Source: https://adamskiofficial.bandcamp.com/track/hippie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26358",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Who created the artwork for Adamski's April 2024 release Hippie?",
+    "answers": [
+      "Simon Fowler",
+      "Anton Corbijn",
+      "Kevin Cummins",
+      "Rey Zorro"
+    ],
+    "correctAnswer": "Rey Zorro",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Artwork",
+      "Source: https://adamskiofficial.bandcamp.com/track/hippie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26359",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which house vocalist joined Adamski on Black Butterfly in 2022?",
+    "answers": [
+      "Seal",
+      "Jimi Polo",
+      "Robert Owens",
+      "Gerideau"
+    ],
+    "correctAnswer": "Robert Owens",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Collaborations",
+      "Source: https://linktr.ee/officialadamski"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26360",
+    "category": "Music",
+    "topic": "Adamski",
+    "question": "Which campaign was supported by Adamski's collaboration Black Butterfly with Robert Owens?",
+    "answers": [
+      "Music for Relief",
+      "Million Women Rise",
+      "Rock Against Racism",
+      "War Child"
+    ],
+    "correctAnswer": "Million Women Rise",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Adamski",
+      "Artist: Adamski",
+      "UK music",
+      "Charity",
+      "Source: https://linktr.ee/officialadamski"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
