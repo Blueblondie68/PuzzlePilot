@@ -11471,6 +11471,131 @@ const questions = [
       "Source: https://www.udiscovermusic.com/news/aerosmith-50-years-live-vaults-youtube/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27252",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Maryland venue supplied the 1989 footage released in Aerosmith's 2022 archival concert series?",
+    "answers": [
+      "Capital Centre",
+      "Merriweather Post Pavilion",
+      "Baltimore Arena",
+      "Cole Field House"
+    ],
+    "correctAnswer": "Capital Centre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Archive releases",
+      "Source: https://www.universalmusic.ca/2022/07/22/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives/",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives-301591666.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27253",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Pennsylvania amphitheatre supplied the July 1993 concert featured in Aerosmith's 2022 archival film series?",
+    "answers": [
+      "The Mann Center",
+      "Star Lake Amphitheatre",
+      "Hersheypark Stadium",
+      "The Pavilion at Montage Mountain"
+    ],
+    "correctAnswer": "Star Lake Amphitheatre",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Archive releases",
+      "Source: https://www.universalmusic.ca/2022/07/22/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives/",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives-301591666.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27254",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Detroit baseball stadium hosted the September 2003 Aerosmith concert featured in their 2022 archival series?",
+    "answers": [
+      "Tiger Stadium",
+      "Comerica Park",
+      "Ford Field",
+      "Pontiac Silverdome"
+    ],
+    "correctAnswer": "Comerica Park",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Archive releases",
+      "Source: https://www.universalmusic.ca/2022/07/22/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives/",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives-301591666.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27255",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which country was the 2016 concert featured in the final instalment of Aerosmith's 2022 archive series filmed?",
+    "answers": [
+      "Brazil",
+      "Argentina",
+      "Chile",
+      "Mexico"
+    ],
+    "correctAnswer": "Mexico",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Archive releases",
+      "Source: https://www.universalmusic.ca/2022/07/22/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives/",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives-301591666.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27256",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did Aerosmith's archival release '1971: The Road Starts Hear' reach on Billboard's Top Hard Rock Albums chart, according to Universal Music's July 2022 announcement?",
+    "answers": [
+      "2",
+      "5",
+      "8",
+      "12"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.universalmusic.ca/2022/07/22/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives/",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-announce-50-years-live-from-the-aerosmith-vaults-rare-and-unreleased-archival-concert-films-from-the-bands-legendary-archives-301591666.html"
+    ],
+    "dailyEligible": true
   }
 ];
 
