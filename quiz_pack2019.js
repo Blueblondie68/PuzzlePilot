@@ -4,7 +4,7 @@ const questions = [
     "id": "music_26500",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "In which Australian city did AC/DC play their first concert?",
+    "question": "In which Australian city did AC/DC play their first official concert under that name?",
     "answers": [
       "Melbourne",
       "Sydney",
@@ -18,7 +18,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Early history",
-      "Source: https://www.loudersound.com/features/ac-dc-chequers-sydney-1973"
+      "Source: https://www.loudersound.com/features/ac-dc-chequers-sydney-1973",
+      "Source: https://ac-dc.net/archive/acdc_tour_history_concerts.php?date_id=21"
     ],
     "dailyEligible": true
   },
@@ -26,7 +27,7 @@ const questions = [
     "id": "music_26501",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Which occasion marked AC/DC's first public performance in 1973?",
+    "question": "Which occasion marked AC/DC's first official concert under that name in 1973?",
     "answers": [
       "New Year's Eve",
       "Christmas Eve",
@@ -40,7 +41,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Early history",
-      "Source: https://www.loudersound.com/features/ac-dc-chequers-sydney-1973"
+      "Source: https://www.loudersound.com/features/ac-dc-chequers-sydney-1973",
+      "Source: https://daveevansrocks.net/about/"
     ],
     "dailyEligible": true
   },
@@ -48,7 +50,7 @@ const questions = [
     "id": "music_26502",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "What was the name of the Sydney club where AC/DC made their live debut?",
+    "question": "What was the name of the Sydney club where AC/DC made their official live debut under that name?",
     "answers": [
       "Bondi Lifesavers",
       "The Metro",
@@ -62,7 +64,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Early history",
-      "Source: https://www.loudersound.com/features/ac-dc-chequers-sydney-1973"
+      "Source: https://www.loudersound.com/features/ac-dc-chequers-sydney-1973",
+      "Source: https://ac-dc.net/archive/acdc_tour_history_concerts.php?date_id=21"
     ],
     "dailyEligible": true
   },
@@ -150,7 +153,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Early history",
-      "Source: https://www.loudersound.com/features/ac-dc-chequers-sydney-1973"
+      "Source: https://www.loudersound.com/features/ac-dc-chequers-sydney-1973",
+      "Source: https://www.abc.net.au/news/2023-12-17/original-acdc-drummer-colin-burgess-dies-aged-77/103238828"
     ],
     "dailyEligible": true
   },
@@ -238,7 +242,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Singles",
-      "Source: https://www.vwmusicrocks.com/an-interview-with-dave-evans-of-ac%CF%9Fdc/"
+      "Source: https://www.vwmusicrocks.com/an-interview-with-dave-evans-of-ac%CF%9Fdc/",
+      "Source: https://www.acdc.com/on-this-day-1974-2/"
     ],
     "dailyEligible": true
   },
@@ -260,7 +265,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "B-sides",
-      "Source: https://www.vwmusicrocks.com/an-interview-with-dave-evans-of-ac%CF%9Fdc/"
+      "Source: https://www.vwmusicrocks.com/an-interview-with-dave-evans-of-ac%CF%9Fdc/",
+      "Source: https://www.acdc.com/on-this-day-1974-2/"
     ],
     "dailyEligible": true
   },
@@ -282,7 +288,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Albums",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1",
+      "Source: https://en.wikipedia.org/wiki/High_Voltage_(1975_album)"
     ],
     "dailyEligible": true
   },
@@ -304,7 +311,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Recording",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1",
+      "Source: https://musicbrainz.org/release/ddee5911-8a13-41e6-88db-6534a5f4fc46"
     ],
     "dailyEligible": true
   },
@@ -326,7 +334,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Albums",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1",
+      "Source: https://www.allmusic.com/album/high-voltage-australia-mw0000453412"
     ],
     "dailyEligible": true
   },
@@ -348,7 +357,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Album tracks",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1",
+      "Source: https://www.acdc.com/music/high-voltage-1975/"
     ],
     "dailyEligible": true
   },
@@ -356,21 +366,22 @@ const questions = [
     "id": "music_26516",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Which blues musician wrote Baby Please Don't Go, as covered on AC/DC's first Australian album?",
+    "question": "Which blues musician is generally credited with the original 1935 recording of Baby, Please Don't Go, later covered by AC/DC?",
     "answers": [
       "Muddy Waters",
-      "Joe Williams",
+      "Big Joe Williams",
       "Howlin' Wolf",
       "John Lee Hooker"
     ],
-    "correctAnswer": "Joe Williams",
+    "correctAnswer": "Big Joe Williams",
     "difficulty": "Hard",
     "tags": [
       "Music",
       "AC/DC",
       "Artist: AC/DC",
       "Cover versions",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1",
+      "Source: https://en.wikipedia.org/wiki/High_Voltage_(1975_album)"
     ],
     "dailyEligible": true
   },
@@ -392,7 +403,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Album tracks",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1",
+      "Source: https://www.acdc.com/music/high-voltage-1975/"
     ],
     "dailyEligible": true
   },
@@ -414,7 +426,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Missing words",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1",
+      "Source: https://www.acdc.com/music/high-voltage-1975/"
     ],
     "dailyEligible": true
   },
@@ -436,7 +449,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Songwriting",
-      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps"
+      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps",
+      "Source: https://en.wikipedia.org/wiki/High_Voltage_(1975_album)"
     ],
     "dailyEligible": true
   },
@@ -458,7 +472,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Production",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=1",
+      "Source: https://musicbrainz.org/release/ddee5911-8a13-41e6-88db-6534a5f4fc46"
     ],
     "dailyEligible": true
   },
@@ -480,7 +495,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Albums",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2",
+      "Source: https://en.wikipedia.org/wiki/T.N.T._(album)"
     ],
     "dailyEligible": true
   },
@@ -502,7 +518,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Album tracks",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2",
+      "Source: https://www.acdc.com/music/t-n-t/"
     ],
     "dailyEligible": true
   },
@@ -524,7 +541,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Cover versions",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2",
+      "Source: https://en.wikipedia.org/wiki/T.N.T._(album)"
     ],
     "dailyEligible": true
   },
@@ -546,7 +564,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Music videos",
-      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps"
+      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps",
+      "Source: https://www.abc.net.au/news/2025-11-12/world-bagpipe-record-melbourne/106002186"
     ],
     "dailyEligible": true
   },
@@ -568,7 +587,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Music videos",
-      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps"
+      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps",
+      "Source: https://www.abc.net.au/news/2025-11-12/world-bagpipe-record-melbourne/106002186"
     ],
     "dailyEligible": true
   },
@@ -590,7 +610,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Television",
-      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps"
+      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps",
+      "Source: https://highwaytoacdc.com/index.php?articleid=1764"
     ],
     "dailyEligible": true
   },
@@ -612,7 +633,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Early history",
-      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps"
+      "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps",
+      "Source: https://www.allmusic.com/artist/rudd-mn0000287379"
     ],
     "dailyEligible": true
   },
@@ -700,7 +722,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Missing words",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2",
+      "Source: https://www.acdc.com/music/t-n-t/"
     ],
     "dailyEligible": true
   },
@@ -708,7 +731,7 @@ const questions = [
     "id": "music_26532",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "At which London pub did AC/DC play their first concert outside Australia?",
+    "question": "Which London pub does AC/DC's official website identify as the venue for their first concert outside Australia?",
     "answers": [
       "Dublin Castle",
       "Hope and Anchor",
@@ -6544,6 +6567,94 @@ const questions = [
       "Artist: AC/DC",
       "Missing words",
       "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26796",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Welsh town was AC/DC's original vocalist Dave Evans born?",
+    "answers": [
+      "Carmarthen",
+      "Swansea",
+      "Wrexham",
+      "Llanelli"
+    ],
+    "correctAnswer": "Carmarthen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://www.bluepierecords.com/news/dave-evans-ignites-the-ac-dc-legacy-from-the-raw-energy-of-1973-to-the-timeless-thunder-of-rock-n-roll/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26797",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Australian band did Dave Evans join after leaving AC/DC?",
+    "answers": [
+      "Rose Tattoo",
+      "Rabbit",
+      "The Angels",
+      "The Saints"
+    ],
+    "correctAnswer": "Rabbit",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Band history",
+      "Source: https://daveevansrocks.net/about/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26798",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the highest Canadian single certification awarded to Hells Bells on 2 April 2024?",
+    "answers": [
+      "Double platinum",
+      "Six times platinum",
+      "Four times platinum",
+      "Diamond"
+    ],
+    "correctAnswer": "Four times platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Hells+Bells+AC%2FDC"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26799",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Canadian certification did You Shook Me All Night Long receive on 2 April 2024, exceeding its nine-times-platinum award on the same date?",
+    "answers": [
+      "Gold",
+      "Triple platinum",
+      "Quadruple platinum",
+      "Diamond"
+    ],
+    "correctAnswer": "Diamond",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=You+Shook+Me+All+Night+Long+AC%2FDC"
     ],
     "dailyEligible": true
   }
