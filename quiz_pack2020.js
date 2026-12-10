@@ -4487,6 +4487,659 @@ const questions = [
       "Source: https://en.wikipedia.org/wiki/Aerosmith"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26982",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which of the band's videos won Video of the Year at the 1994 MTV Video Music Awards?",
+    "answers": [
+      "Cryin'",
+      "Crazy",
+      "Amazing",
+      "Livin' on the Edge"
+    ],
+    "correctAnswer": "Cryin'",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.latimes.com/archives/la-xpm-1994-09-09-mn-36432-story.html",
+      "Source: https://www.upi.com/Archives/1994/09/09/MTV-video-music-award-winners/3600779083200/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26983",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "How many MTV Video Music Awards did the band win at the 1994 ceremony?",
+    "answers": [
+      "1",
+      "2",
+      "5",
+      "3"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.latimes.com/archives/la-xpm-1994-09-09-mn-36432-story.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26984",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which New York town did the band appear at Woodstock '94?",
+    "answers": [
+      "Woodstock",
+      "Albany",
+      "Saugerties",
+      "Bethel"
+    ],
+    "correctAnswer": "Saugerties",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.woodstock.com/aerosmith-at-woodstock-94/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26985",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song opened their set at Woodstock '94?",
+    "answers": [
+      "Cryin'",
+      "Eat the Rich",
+      "Mama Kin",
+      "Rag Doll"
+    ],
+    "correctAnswer": "Eat the Rich",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.woodstock.com/aerosmith-at-woodstock-94/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26986",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1994 compilation contained hits from 'Permanent Vacation', 'Pump' and 'Get a Grip'?",
+    "answers": [
+      "Big Ones",
+      "Pandora's Box",
+      "O, Yeah!",
+      "Devil's Got a New Disguise"
+    ],
+    "correctAnswer": "Big Ones",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26987",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which previously unreleased song opened the 1994 compilation 'Big Ones'?",
+    "answers": [
+      "Blind Man",
+      "Deuces Are Wild",
+      "Head First",
+      "Walk on Water"
+    ],
+    "correctAnswer": "Walk on Water",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones",
+      "Source: https://aerosmithsetlists.com/album/19/big-ones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26988",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which other newly recorded song, alongside 'Walk on Water', appeared on 'Big Ones'?",
+    "answers": [
+      "Fever",
+      "Full Circle",
+      "Blind Man",
+      "Pink"
+    ],
+    "correctAnswer": "Blind Man",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26989",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1993 television-related compilation first featured 'Deuces Are Wild'?",
+    "answers": [
+      "Chef Aid: The South Park Album",
+      "The Beavis and Butt-Head Experience",
+      "The Simpsons Sing the Blues",
+      "Songs in the Key of Springfield"
+    ],
+    "correctAnswer": "The Beavis and Butt-Head Experience",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26990",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the song title: 'Deuces Are ___'.",
+    "answers": [
+      "Wild",
+      "High",
+      "Low",
+      "Free"
+    ],
+    "correctAnswer": "Wild",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones",
+      "Source: https://aerosmithsetlists.com/album/19/big-ones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26991",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Albums Chart peak of 'Big Ones'?",
+    "answers": [
+      "3",
+      "12",
+      "17",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/albums/aerosmith-big-ones/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26992",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard 200 peak of 'Big Ones'?",
+    "answers": [
+      "11",
+      "16",
+      "6",
+      "1"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26993",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did the double A-side 'Crazy/Blind Man' reach in the UK Singles Chart?",
+    "answers": [
+      "43",
+      "23",
+      "13",
+      "33"
+    ],
+    "correctAnswer": "23",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/songs/aerosmith-crazyblind-man/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26994",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which previously unreleased track did the band make available as a digital download in June 1994?",
+    "answers": [
+      "Head First",
+      "Blind Man",
+      "Walk on Water",
+      "Fever"
+    ],
+    "correctAnswer": "Head First",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Digital releases",
+      "Source: https://www.loudersound.com/bands-artists/aerosmith-head-first-download"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26995",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which online service distributed the band's 'Head First' download in 1994?",
+    "answers": [
+      "Prodigy",
+      "America Online",
+      "The Microsoft Network",
+      "CompuServe"
+    ],
+    "correctAnswer": "CompuServe",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Digital releases",
+      "Source: https://www.loudersound.com/bands-artists/aerosmith-head-first-download"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26996",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which audio file format was the original 1994 'Head First' download distributed?",
+    "answers": [
+      "AAC",
+      "FLAC",
+      "WAV",
+      "MP3"
+    ],
+    "correctAnswer": "WAV",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Digital releases",
+      "Source: https://www.loudersound.com/bands-artists/aerosmith-head-first-download"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26997",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1994 arcade video game featured all five members of the band?",
+    "answers": [
+      "Guitar Freaks",
+      "Revolution X",
+      "Rock n' Roll Racing",
+      "Road Rash"
+    ],
+    "correctAnswer": "Revolution X",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Video games",
+      "Source: https://www.arcade-history.com/game/2214"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26998",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which company manufactured the original 'Revolution X' arcade game?",
+    "answers": [
+      "Midway",
+      "Sega",
+      "Namco",
+      "Capcom"
+    ],
+    "correctAnswer": "Midway",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Video games",
+      "Source: https://www.arcade-history.com/game/2214"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26999",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which studio album was released by the band on 18 March 1997?",
+    "answers": [
+      "Just Push Play",
+      "Get a Grip",
+      "Honkin' on Bobo",
+      "Nine Lives"
+    ],
+    "correctAnswer": "Nine Lives",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://store.aerosmith.com/products/aerosmith-nine-lives-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27000",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which producer worked with the band on the released version of 'Nine Lives'?",
+    "answers": [
+      "Ted Templeman",
+      "Jack Douglas",
+      "Kevin Shirley",
+      "Bruce Fairbairn"
+    ],
+    "correctAnswer": "Kevin Shirley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.allmusic.com/album/nine-lives-mw0000180801/credits",
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27001",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which label released 'Nine Lives', their first studio album on that label since 1982?",
+    "answers": [
+      "Capitol",
+      "Columbia",
+      "Geffen",
+      "Atlantic"
+    ],
+    "correctAnswer": "Columbia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.officialcharts.com/albums/aerosmith-nine-lives/",
+      "Source: https://en.wikipedia.org/wiki/Nine_Lives_%28Aerosmith_album%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27002",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which engineer is credited with mastering 'Nine Lives'?",
+    "answers": [
+      "Leon Zervos",
+      "Bob Ludwig",
+      "George Marino",
+      "Doug Sax"
+    ],
+    "correctAnswer": "Leon Zervos",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27003",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which photographer received an album photo credit on 'Nine Lives'?",
+    "answers": [
+      "Ross Halfin",
+      "Anton Corbijn",
+      "Mick Rock",
+      "Danny Clinch"
+    ],
+    "correctAnswer": "Danny Clinch",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Album artwork",
+      "Source: https://rockers.de/en/record/aerosmith-nine-lives-lp-vinyl/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27004",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which songwriter shares a credit with Steven Tyler and Joe Perry on 'Fallen Angels'?",
+    "answers": [
+      "Holly Knight",
+      "Diane Warren",
+      "Richie Supa",
+      "Jim Vallance"
+    ],
+    "correctAnswer": "Richie Supa",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27005",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which songwriter shares a credit with Steven Tyler and Joe Perry on 'Ain't That a Bitch'?",
+    "answers": [
+      "Jim Vallance",
+      "Desmond Child",
+      "Marti Frederiksen",
+      "Mark Hudson"
+    ],
+    "correctAnswer": "Desmond Child",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27006",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the 1997 album track title: 'Kiss Your Past ___'.",
+    "answers": [
+      "Good-bye",
+      "Hello",
+      "Away",
+      "Goodnight"
+    ],
+    "correctAnswer": "Good-bye",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27007",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the 1997 song title: 'Fallen ___'.",
+    "answers": [
+      "Stars",
+      "Leaves",
+      "Heroes",
+      "Angels"
+    ],
+    "correctAnswer": "Angels",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27008",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song closes the standard thirteen-track edition of 'Nine Lives'?",
+    "answers": [
+      "Crash",
+      "The Farm",
+      "Fallen Angels",
+      "Pink"
+    ],
+    "correctAnswer": "Fallen Angels",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+    ],
+    "dailyEligible": true
   }
 ];
 
