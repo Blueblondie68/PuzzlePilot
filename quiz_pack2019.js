@@ -5130,7 +5130,7 @@ const questions = [
     "id": "music_26727",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Which Aerosmith singer inducted AC/DC into the Rock & Roll Hall of Fame?",
+    "question": "Which Aerosmith frontman inducted AC/DC into the Rock & Roll Hall of Fame in 2003?",
     "answers": [
       "Steven Tyler",
       "Joe Perry",
@@ -5188,7 +5188,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Awards",
-      "Source: https://www.aria.com.au/hall-of-fame/"
+      "Source: https://www.aria.com.au/hall-of-fame/",
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_AC/DC"
     ],
     "dailyEligible": true
   },
@@ -5232,7 +5233,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Awards",
-      "Source: https://www.grammy.com/artists/acdc/7121/"
+      "Source: https://www.grammy.com/artists/acdc/7121/",
+      "Source: https://www.grammy.com/songs/moneytalks-track/"
     ],
     "dailyEligible": true
   },
@@ -5240,7 +5242,7 @@ const questions = [
     "id": "music_26732",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Which AC/DC song was nominated for Best Hard Rock Performance with Vocal at the 1994 Grammy Awards?",
+    "question": "Which AC/DC song earned a Grammy nomination in 1994 for Best Hard Rock Performance with Vocal, years after its original studio release?",
     "answers": [
       "Moneytalks",
       "Big Gun",
@@ -5254,7 +5256,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Awards",
-      "Source: https://www.grammy.com/artists/acdc/7121/"
+      "Source: https://www.grammy.com/artists/acdc/7121/",
+      "Source: https://www.grammy.com/songs/highway-to-hell-single/"
     ],
     "dailyEligible": true
   },
@@ -5320,7 +5323,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Awards",
-      "Source: https://www.grammy.com/artists/acdc/7121/"
+      "Source: https://www.grammy.com/artists/acdc/7121/",
+      "Source: https://www.grammy.com/news/for-the-record-how-acdc-power-up-continues-electrifying-legacy/"
     ],
     "dailyEligible": true
   },
@@ -5408,7 +5412,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Australian charts",
-      "Source: https://www.aria.com.au/charts/news/ac/dc-return-to-claim-six-australian-1-album-with-pwr/up"
+      "Source: https://www.aria.com.au/charts/news/ac/dc-return-to-claim-six-australian-1-album-with-pwr/up",
+      "Source: https://www.aria.com.au/charts/news/all-the-aria-albums-chart-1s"
     ],
     "dailyEligible": true
   },
@@ -5496,7 +5501,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "B-sides",
-      "Source: https://www.acdc.com/on-this-day-1976-8/"
+      "Source: https://www.acdc.com/on-this-day-1976-8/",
+      "Source: https://www.acdc.com/otd-1976-jailbreak-uk-single-released/"
     ],
     "dailyEligible": true
   },
@@ -5518,7 +5524,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Rarities",
-      "Source: https://www.acdc.com/on-this-day-1976-8/"
+      "Source: https://www.acdc.com/on-this-day-1976-8/",
+      "Source: https://www.acdc.com/music/backtracks/"
     ],
     "dailyEligible": true
   },
