@@ -4401,6 +4401,610 @@ const questions = [
       "Source: https://www.acdc.com/music/black-ice"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26699",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which nephew of Angus and Malcolm Young first appeared on an AC/DC studio album on Rock or Bust?",
+    "answers": [
+      "George Young",
+      "Stevie Young",
+      "Alex Young",
+      "Mark Young"
+    ],
+    "correctAnswer": "Stevie Young",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/music/rock-or-bust/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26700",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Rock or Bust?",
+    "answers": [
+      "3",
+      "1",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.officialcharts.com/albums/acdc-rock-or-bust/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26701",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Rock or Bust song title: Dogs of ___.",
+    "answers": [
+      "Rock",
+      "Night",
+      "Thunder",
+      "War"
+    ],
+    "correctAnswer": "War",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/rock-or-bust/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26702",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Rock or Bust song title: Miss ___.",
+    "answers": [
+      "Fortune",
+      "America",
+      "Adventure",
+      "You"
+    ],
+    "correctAnswer": "Adventure",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/rock-or-bust/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26703",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which singer deputised for Brian Johnson during the 2016 Rock or Bust tour?",
+    "answers": [
+      "Steven Tyler",
+      "Axl Rose",
+      "Joe Elliott",
+      "David Coverdale"
+    ],
+    "correctAnswer": "Axl Rose",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26704",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What health issue forced Brian Johnson to stop touring with AC/DC in 2016?",
+    "answers": [
+      "Risk of total hearing loss",
+      "Vocal cord paralysis",
+      "A broken wrist",
+      "A knee injury"
+    ],
+    "correctAnswer": "Risk of total hearing loss",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26705",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many rescheduled US concerts were announced for the final leg of the Rock or Bust tour in 2016?",
+    "answers": [
+      "5",
+      "15",
+      "20",
+      "10"
+    ],
+    "correctAnswer": "10",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26706",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which drummer was in the AC/DC touring line-up for the final US leg in 2016?",
+    "answers": [
+      "Phil Rudd",
+      "Simon Wright",
+      "Chris Slade",
+      "Matt Laug"
+    ],
+    "correctAnswer": "Chris Slade",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26707",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Power Up in 2020?",
+    "answers": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.officialcharts.com/albums/acdc-power-up/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26708",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who received a posthumous songwriting credit on all tracks of Power Up alongside Angus Young?",
+    "answers": [
+      "Malcolm Young",
+      "George Young",
+      "Bon Scott",
+      "Harry Vanda"
+    ],
+    "correctAnswer": "Malcolm Young",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.qobuz.com/us-en/album/power-up-ac-dc/lf4lekh9s5v1a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26709",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who mastered Power Up?",
+    "answers": [
+      "Ted Jensen",
+      "Bob Ludwig",
+      "George Marino",
+      "Ryan Smith"
+    ],
+    "correctAnswer": "Ryan Smith",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.qobuz.com/us-en/album/power-up-ac-dc/lf4lekh9s5v1a"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26710",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track opens Power Up?",
+    "answers": [
+      "Rejection",
+      "Systems Down",
+      "Realize",
+      "Code Red"
+    ],
+    "correctAnswer": "Realize",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/music/power-up/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26711",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track closes Power Up?",
+    "answers": [
+      "Money Shot",
+      "Code Red",
+      "No Man's Land",
+      "Realize"
+    ],
+    "correctAnswer": "Code Red",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/music/power-up/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26712",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Power Up song title: Through the Mists of ___.",
+    "answers": [
+      "Time",
+      "Fire",
+      "Night",
+      "Rain"
+    ],
+    "correctAnswer": "Time",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/power-up/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26713",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Power Up song title: Wild ___.",
+    "answers": [
+      "Heart",
+      "Spirit",
+      "Dreams",
+      "Reputation"
+    ],
+    "correctAnswer": "Reputation",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/power-up/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26714",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Power Up song title: Witch's ___.",
+    "answers": [
+      "Brew",
+      "Hat",
+      "Spell",
+      "Curse"
+    ],
+    "correctAnswer": "Spell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/power-up/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26715",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which festival did AC/DC perform on 7 October 2023?",
+    "answers": [
+      "Download",
+      "Power Trip",
+      "Coachella",
+      "Hellfest"
+    ],
+    "correctAnswer": "Power Trip",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/pwr-trip/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26716",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which drummer was announced for AC/DC's 2023 Power Trip festival performance?",
+    "answers": [
+      "Matt Laug",
+      "Simon Wright",
+      "Chris Slade",
+      "Phil Rudd"
+    ],
+    "correctAnswer": "Matt Laug",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/pwr-up-for-power-trip/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26717",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which bassist joined AC/DC for their 2024 European Power Up tour in place of Cliff Williams?",
+    "answers": [
+      "Jason Newsted",
+      "Duff McKagan",
+      "Billy Sheehan",
+      "Chris Chaney"
+    ],
+    "correctAnswer": "Chris Chaney",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-power-up-tour-europe-2024/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26718",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which German city was selected to open AC/DC's 2024 European Power Up tour?",
+    "answers": [
+      "Munich",
+      "Berlin",
+      "Gelsenkirchen",
+      "Hamburg"
+    ],
+    "correctAnswer": "Gelsenkirchen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-power-up-tour-europe-2024/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26719",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many album titles were included in the first wave of AC/DC's 50th-anniversary vinyl reissues in March 2024?",
+    "answers": [
+      "5",
+      "9",
+      "12",
+      "17"
+    ],
+    "correctAnswer": "9",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-50th-anniversary-gold-vinyl-out-now/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26720",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Baltic country was included for AC/DC's first-ever concert there on the 2025 European tour announcement?",
+    "answers": [
+      "Estonia",
+      "Latvia",
+      "Lithuania",
+      "Finland"
+    ],
+    "correctAnswer": "Estonia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/the-ac-dc-power-up-tour-returns-to-europe-this-summer-2025/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26721",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Australian rock band was announced as the special guest for AC/DC's 2025 Australian tour?",
+    "answers": [
+      "The Chats",
+      "Jet",
+      "Wolfmother",
+      "Amyl and the Sniffers"
+    ],
+    "correctAnswer": "Amyl and the Sniffers",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-announce-australian-tour/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26722",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which venue was selected to open AC/DC's 2025 Australian tour?",
+    "answers": [
+      "Accor Stadium",
+      "Suncorp Stadium",
+      "Melbourne Cricket Ground",
+      "Adelaide Oval"
+    ],
+    "correctAnswer": "Melbourne Cricket Ground",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-announce-australian-tour/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26723",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "According to AC/DC's November 2025 tour announcement, Power Up reached number one in how many countries?",
+    "answers": [
+      "11",
+      "21",
+      "16",
+      "31"
+    ],
+    "correctAnswer": "21",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.acdc.com/ac-dc-power-up-tour-continues/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26724",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which US stadium hosted the final concert of AC/DC's Power Up tour on 2 October 2026?",
+    "answers": [
+      "MetLife Stadium",
+      "Rose Bowl",
+      "Allegiant Stadium",
+      "Levi's Stadium"
+    ],
+    "correctAnswer": "MetLife Stadium",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.nme.com/news/music/watch-dave-grohl-join-ac-dc-highway-to-hell-power-up-3972071"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26725",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Foo Fighters member performed Highway to Hell with AC/DC at their October 2026 New Jersey concert?",
+    "answers": [
+      "Pat Smear",
+      "Nate Mendel",
+      "Chris Shiflett",
+      "Dave Grohl"
+    ],
+    "correctAnswer": "Dave Grohl",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2014–2026",
+      "Source: https://www.nme.com/news/music/watch-dave-grohl-join-ac-dc-highway-to-hell-power-up-3972071"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
