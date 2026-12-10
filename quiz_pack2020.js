@@ -7591,7 +7591,8 @@ const questions = [
       "American music",
       "Rock",
       "Solo projects",
-      "Source: https://joeperry.com/bio/"
+      "Source: https://joeperry.com/bio/",
+      "Source: https://sony.mediaroom.com/2005-04-14-Joe-Perry-Eagerly-Awaited-Solo-Album-From-Legendary-Aerosmith-Guitarist-to-be-Released-Exclusively-as-DualDisc-Featuring-UmixIt-Tracks"
     ],
     "dailyEligible": true
   },
@@ -7639,7 +7640,8 @@ const questions = [
       "American music",
       "Rock",
       "Solo projects",
-      "Source: https://joeperry.com/bio/"
+      "Source: https://joeperry.com/bio/",
+      "Source: https://joeperry.com/music/have-guitar-will-travel/"
     ],
     "dailyEligible": true
   },
@@ -7736,7 +7738,9 @@ const questions = [
       "Rock",
       "Solo projects",
       "Source: https://www.officialcharts.com/albums/steven-tyler-were-all-somebody-from-somewhere/",
-      "Source: https://en.wikipedia.org/wiki/We%27re_All_Somebody_from_Somewhere"
+      "Source: https://en.wikipedia.org/wiki/We%27re_All_Somebody_from_Somewhere",
+      "Source: https://www.aerosmith.com/news/steven-tyler-unveils-first-solo-album--new-tour",
+      "Source: https://music.apple.com/us/album/were-all-somebody-from-somewhere/1440846426"
     ],
     "dailyEligible": true
   },
@@ -7761,7 +7765,9 @@ const questions = [
       "Rock",
       "Solo projects",
       "Source: https://www.officialcharts.com/albums/steven-tyler-were-all-somebody-from-somewhere/",
-      "Source: https://en.wikipedia.org/wiki/We%27re_All_Somebody_from_Somewhere"
+      "Source: https://en.wikipedia.org/wiki/We%27re_All_Somebody_from_Somewhere",
+      "Source: https://music.apple.com/us/album/were-all-somebody-from-somewhere/1440846426",
+      "Source: https://www.aerosmith.com/news/steven-tyler-unveils-first-solo-album--new-tour"
     ],
     "dailyEligible": true
   },
@@ -7769,7 +7775,7 @@ const questions = [
     "id": "music_27104",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which producer from their 1970s albums returned to co-produce most of 'Music from Another Dimension!'?",
+    "question": "Which producer from Aerosmith's 1970s recordings returned to co-produce most of 'Music from Another Dimension!'?",
     "answers": [
       "Jack Douglas",
       "Bruce Fairbairn",
@@ -7786,7 +7792,8 @@ const questions = [
       "Rock",
       "Recording credits",
       "Source: https://joeperry.com/bio/",
-      "Source: https://www.qobuz.com/us-en/album/music-from-another-dimension-aerosmith/pgshluguyzvja"
+      "Source: https://www.qobuz.com/us-en/album/music-from-another-dimension-aerosmith/pgshluguyzvja",
+      "Source: https://www.nme.com/news/music/aerosmith-35-1284420"
     ],
     "dailyEligible": true
   },
@@ -7810,7 +7817,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording history",
-      "Source: https://blabbermouth.net/news/aerosmith-new-album-title-revealed-first-single-available-for-streaming"
+      "Source: https://blabbermouth.net/news/aerosmith-new-album-title-revealed-first-single-available-for-streaming",
+      "Source: https://www.nme.com/news/music/aerosmith-35-1284420"
     ],
     "dailyEligible": true
   },
@@ -7818,7 +7826,7 @@ const questions = [
     "id": "music_27106",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the name of the band's 2012 tour on which 'Oh Yeah' and 'Legendary Child' were performed?",
+    "question": "What was the name of Aerosmith's 2012 tour on which 'Oh Yeah' and 'Legendary Child' were performed?",
     "answers": [
       "Blue Army Tour",
       "Peace Out Tour",
@@ -7834,7 +7842,8 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html",
+      "Source: https://www.nme.com/news/music/aerosmith-35-1284420"
     ],
     "dailyEligible": true
   },
@@ -7842,7 +7851,7 @@ const questions = [
     "id": "music_27107",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which city hosted the opening show of the band's 2023 Peace Out farewell tour?",
+    "question": "Which city hosted the opening show of Aerosmith's 2023 Peace Out farewell tour?",
     "answers": [
       "Seattle",
       "Philadelphia",
@@ -7858,7 +7867,9 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.aerosmith.com/news/tickets-on-sale-today--peace-out---let--------s-go-crazy-one-last-time"
+      "Source: https://www.aerosmith.com/news/tickets-on-sale-today--peace-out---let--------s-go-crazy-one-last-time",
+      "Source: https://www.aerosmithsetlists.com/tour/32/peace-out-farewell-tour",
+      "Source: https://www.wbur.org/news/2024/08/05/boston-aerosmith-tour-retirement"
     ],
     "dailyEligible": true
   },
@@ -7866,7 +7877,7 @@ const questions = [
     "id": "music_27108",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which year did the band announce its retirement from touring following Steven Tyler's vocal injury?",
+    "question": "In which year did Aerosmith announce their retirement from touring following Steven Tyler's vocal injury?",
     "answers": [
       "2024",
       "2022",
@@ -7882,7 +7893,8 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.aerosmith.com/news/important-touring-announcement"
+      "Source: https://www.aerosmith.com/news/important-touring-announcement",
+      "Source: https://www.wbur.org/news/2024/08/05/boston-aerosmith-tour-retirement"
     ],
     "dailyEligible": true
   },
@@ -7907,7 +7919,8 @@ const questions = [
       "Rock",
       "Collaborations",
       "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records",
-      "Source: https://www.officialcharts.com/albums/aerosmithyungblud-one-more-time/"
+      "Source: https://www.officialcharts.com/albums/aerosmithyungblud-one-more-time/",
+      "Source: https://www.officialcharts.com/chart-news/aerosmith-yungblud-one-more-time-number-1-album-0/"
     ],
     "dailyEligible": true
   },
@@ -7915,7 +7928,7 @@ const questions = [
     "id": "music_27110",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "How many tracks were included on the original edition of 'One More Time'?",
+    "question": "How many tracks were included on the original 2025 edition of Aerosmith and Yungblud's 'One More Time'?",
     "answers": [
       "6",
       "8",
@@ -7964,7 +7977,7 @@ const questions = [
     "id": "music_27112",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which record label released the 2025 EP 'One More Time'?",
+    "question": "Which record label released Aerosmith and Yungblud's 2025 EP 'One More Time'?",
     "answers": [
       "Capitol",
       "Columbia",
@@ -8014,7 +8027,7 @@ const questions = [
     "id": "music_27114",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the lead single from the 2025 EP: 'My Only ___'.",
+    "question": "Complete the title of the lead single from Aerosmith and Yungblud's 2025 EP: 'My Only ___'.",
     "answers": [
       "Love",
       "Dream",
@@ -8039,7 +8052,7 @@ const questions = [
     "id": "music_27115",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "How many bonus tracks were added to the one-year anniversary vinyl edition of 'One More Time'?",
+    "question": "How many bonus tracks were included on the one-year anniversary vinyl edition of Aerosmith and Yungblud's 'One More Time'?",
     "answers": [
       "4",
       "2",
@@ -8063,7 +8076,7 @@ const questions = [
     "id": "music_27116",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which of the band's studio albums received a 'Legendary Edition' reissue in March 2026?",
+    "question": "Which Aerosmith studio album received a 'Legendary Edition' reissue in March 2026?",
     "answers": [
       "Aerosmith",
       "Get Your Wings",
@@ -8079,7 +8092,9 @@ const questions = [
       "American music",
       "Rock",
       "Reissues",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://storeuk.aerosmith.com/products/aerosmith-legendary-expanded-edition-3cd",
+      "Source: https://www.universalmusic.ca/2026/01/27/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-march-20-2026/"
     ],
     "dailyEligible": true
   },
@@ -8087,7 +8102,7 @@ const questions = [
     "id": "music_27117",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which venue supplied the vintage live recordings included in the 2026 deluxe edition of the band's debut album?",
+    "question": "Which venue supplied the 1973 live recordings included in the 2026 deluxe edition of Aerosmith's debut album?",
     "answers": [
       "Max's Kansas City",
       "The Marquee",
@@ -8103,7 +8118,9 @@ const questions = [
       "American music",
       "Rock",
       "Reissues",
-      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now",
+      "Source: https://storeuk.aerosmith.com/products/aerosmith-legendary-expanded-edition-3cd",
+      "Source: https://www.universalmusic.ca/2026/01/27/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-march-20-2026/"
     ],
     "dailyEligible": true
   },
@@ -8129,7 +8146,9 @@ const questions = [
       "Tours",
       "Source: https://www.aerosmith.com/news/california-dream-on-aerosmith-friends",
       "Source: https://www.ticketmaster.com/aerosmith-tickets/artist/734396?tt_scene=anchor_view",
-      "Source: https://www.latimes.com/entertainment-arts/music/story/2026-10-30/aerosmith-hollywood-bowl-california-dream-on-steven-tyler"
+      "Source: https://www.latimes.com/entertainment-arts/music/story/2026-10-30/aerosmith-hollywood-bowl-california-dream-on-steven-tyler",
+      "Source: https://concerts.consequence.net/articles/aerosmith-hollywood-bowl-night-two-review-setlist",
+      "Source: https://www.guitarworld.com/artists/concerts-gigs-tours/aerosmith-and-friends-california-dream-on-night-two"
     ],
     "dailyEligible": true
   },
@@ -8154,7 +8173,9 @@ const questions = [
       "Rock",
       "Tours",
       "Source: https://www.aerosmith.com/news/california-dream-on-aerosmith-friends",
-      "Source: https://www.ticketmaster.com/aerosmith-tickets/artist/734396?tt_scene=anchor_view"
+      "Source: https://www.ticketmaster.com/aerosmith-tickets/artist/734396?tt_scene=anchor_view",
+      "Source: https://concerts.consequence.net/articles/aerosmith-hollywood-bowl-night-two-review-setlist",
+      "Source: https://www.guitarworld.com/artists/concerts-gigs-tours/aerosmith-and-friends-california-dream-on-night-two"
     ],
     "dailyEligible": true
   },
