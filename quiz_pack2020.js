@@ -1723,6 +1723,775 @@ const questions = [
       "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26870",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1960s girl group originally had a hit with 'Remember (Walking in the Sand)', covered by Aerosmith in 1979?",
+    "answers": [
+      "The Ronettes",
+      "The Marvelettes",
+      "The Shangri-Las",
+      "The Shirelles"
+    ],
+    "correctAnswer": "The Shangri-Las",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Cover versions",
+      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944",
+      "Source: https://www.loudersound.com/features/aerosmith-draw-the-line-album-story"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26871",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which British band originally recorded 'Think About It', covered on 'Night in the Ruts'?",
+    "answers": [
+      "The Who",
+      "The Yardbirds",
+      "The Kinks",
+      "The Animals"
+    ],
+    "correctAnswer": "The Yardbirds",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Cover versions",
+      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944",
+      "Source: https://www.loudersound.com/features/aerosmith-draw-the-line-album-story"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26872",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song opens the 1979 album 'Night in the Ruts'?",
+    "answers": [
+      "No Surprize",
+      "Chiquita",
+      "Three Mile Smile",
+      "Cheese Cake"
+    ],
+    "correctAnswer": "No Surprize",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944",
+      "Source: https://musicbrainz.org/release/513a43b9-83aa-4cee-941b-0cf0b0ad4532"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26873",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1979 track 'Three Mile ___'.",
+    "answers": [
+      "Road",
+      "Run",
+      "Drive",
+      "Smile"
+    ],
+    "correctAnswer": "Smile",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944",
+      "Source: https://musicbrainz.org/release/513a43b9-83aa-4cee-941b-0cf0b0ad4532"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26874",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did the cover of 'Remember (Walking in the Sand)' reach on the US Billboard Hot 100?",
+    "answers": [
+      "47",
+      "87",
+      "67",
+      "27"
+    ],
+    "correctAnswer": "67",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26875",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1980 album was the first studio release by the Joe Perry Project?",
+    "answers": [
+      "Have Guitar, Will Travel",
+      "Let the Music Do the Talking",
+      "I've Got the Rock 'n' Rolls Again",
+      "Once a Rocker, Always a Rocker"
+    ],
+    "correctAnswer": "Let the Music Do the Talking",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663",
+      "Source: https://www.rockthisway.net/discography/jpp.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26876",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who was the original lead singer of the Joe Perry Project?",
+    "answers": [
+      "Ralph Morman",
+      "Charlie Farren",
+      "Cowboy Mach Bell",
+      "Derek St. Holmes"
+    ],
+    "correctAnswer": "Ralph Morman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663",
+      "Source: https://www.rockthisway.net/discography/jpp.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26877",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who replaced Ralph Morman as singer for the Joe Perry Project's second album?",
+    "answers": [
+      "Cowboy Mach Bell",
+      "David Hull",
+      "Ronnie Stewart",
+      "Charlie Farren"
+    ],
+    "correctAnswer": "Charlie Farren",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://www.allmusic.com/album/r46522",
+      "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26878",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which bassist was part of the Joe Perry Project's original line-up?",
+    "answers": [
+      "Tom Hamilton",
+      "Brad Whitford",
+      "David Hull",
+      "Danny Hargrove"
+    ],
+    "correctAnswer": "David Hull",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://www.rockthisway.net/discography/jpp.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26879",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which former Aerosmith producer worked with Joe Perry on the Project's debut album?",
+    "answers": [
+      "Bruce Fairbairn",
+      "Jack Douglas",
+      "Ted Templeman",
+      "Adrian Barber"
+    ],
+    "correctAnswer": "Jack Douglas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://www.rockthisway.net/discography/jpp.htm",
+      "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26880",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which record label issued the Joe Perry Project's first album in 1980?",
+    "answers": [
+      "Columbia",
+      "MCA",
+      "Geffen",
+      "Atlantic"
+    ],
+    "correctAnswer": "Columbia",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://www.rockthisway.net/discography/jpp.htm"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26881",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who sang on the Joe Perry Project album 'Once a Rocker, Always a Rocker'?",
+    "answers": [
+      "Ralph Morman",
+      "Charlie Farren",
+      "Derek St. Holmes",
+      "Cowboy Mach Bell"
+    ],
+    "correctAnswer": "Cowboy Mach Bell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://www.allmusic.com/album/once-a-rocker-always-a-rocker-mw0000112764"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26882",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which drummer joined the Joe Perry Project for 'Once a Rocker, Always a Rocker'?",
+    "answers": [
+      "Joey Kramer",
+      "Jason Bonham",
+      "Joe Pet",
+      "Ronnie Stewart"
+    ],
+    "correctAnswer": "Joe Pet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://www.allmusic.com/album/once-a-rocker-always-a-rocker-mw0000112764"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26883",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year did Brad Whitford and Derek St. Holmes issue their first album together?",
+    "answers": [
+      "1985",
+      "1981",
+      "1978",
+      "1983"
+    ],
+    "correctAnswer": "1981",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://rockcellarmagazine.com/brad-whitford-derek-st-holmes-interview-aerosmith-ted-nugent-reunion-whitford-st-holmes/",
+      "Source: https://www.allmusic.com/album/whitford-st-holmes-mw0000125862"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26884",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Before collaborating with Brad Whitford, Derek St. Holmes was known for his work with which musician?",
+    "answers": [
+      "Ted Nugent",
+      "Alice Cooper",
+      "David Lee Roth",
+      "Sammy Hagar"
+    ],
+    "correctAnswer": "Ted Nugent",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://rockcellarmagazine.com/brad-whitford-derek-st-holmes-interview-aerosmith-ted-nugent-reunion-whitford-st-holmes/",
+      "Source: https://www.allmusic.com/album/whitford-st-holmes-mw0000125862"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26885",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of the second Whitford/St. Holmes studio album, released in 2016?",
+    "answers": [
+      "Renegade",
+      "Revival",
+      "Rebirth",
+      "Reunion"
+    ],
+    "correctAnswer": "Reunion",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Side projects",
+      "Source: https://rockcellarmagazine.com/brad-whitford-derek-st-holmes-interview-aerosmith-ted-nugent-reunion-whitford-st-holmes/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26886",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which guitarist replaced Brad Whitford in the band in the early 1980s?",
+    "answers": [
+      "Ray Tabano",
+      "Derek St. Holmes",
+      "Rick Dufay",
+      "Jimmy Crespo"
+    ],
+    "correctAnswer": "Rick Dufay",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Line-up",
+      "Source: https://www.guitarworld.com/features/joe-perry-50-years-of-aerosmith",
+      "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26887",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1982 studio album was made during Joe Perry's absence?",
+    "answers": [
+      "Permanent Vacation",
+      "Rock in a Hard Place",
+      "Done with Mirrors",
+      "Night in the Ruts"
+    ],
+    "correctAnswer": "Rock in a Hard Place",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa",
+      "Source: https://www.aerosmithsetlists.com/album/9/rock-in-a-hard-place"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26888",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "On which track from 'Rock in a Hard Place' is Brad Whitford credited with rhythm guitar?",
+    "answers": [
+      "Lightning Strikes",
+      "Jailbait",
+      "Bitch's Brew",
+      "Bolivian Ragamuffin"
+    ],
+    "correctAnswer": "Lightning Strikes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/e47dbb61-2282-4543-936d-762cb082d636",
+      "Source: https://www.aerosmithsetlists.com/album/9/rock-in-a-hard-place"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26889",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who wrote the 1982 track 'Lightning Strikes'?",
+    "answers": [
+      "Desmond Child",
+      "Jim Vallance",
+      "Holly Knight",
+      "Richie Supa"
+    ],
+    "correctAnswer": "Richie Supa",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa",
+      "Source: https://www.aerosmithsetlists.com/album/9/rock-in-a-hard-place"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26890",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1982 track 'Joanie's ___'.",
+    "answers": [
+      "Song",
+      "Lullaby",
+      "Butterfly",
+      "Dream"
+    ],
+    "correctAnswer": "Butterfly",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa",
+      "Source: https://musicbrainz.org/release/e47dbb61-2282-4543-936d-762cb082d636"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26891",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which recording studio in Miami was used for 'Rock in a Hard Place'?",
+    "answers": [
+      "Cherokee Studios",
+      "Criteria Studios",
+      "Sunset Sound",
+      "Electric Lady Studios"
+    ],
+    "correctAnswer": "Criteria Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/e47dbb61-2282-4543-936d-762cb082d636"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26892",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who is credited with mastering the 1982 album 'Rock in a Hard Place'?",
+    "answers": [
+      "George Marino",
+      "Bob Ludwig",
+      "Doug Sax",
+      "Howie Weinberg"
+    ],
+    "correctAnswer": "George Marino",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.qobuz.com/us-en/album/rock-in-a-hard-place-aerosmith/htzcvdcyp1baa"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26893",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the name of the band's 1984 reunion tour?",
+    "answers": [
+      "Rocks Tour",
+      "Pump Tour",
+      "Get a Grip Tour",
+      "Back in the Saddle Tour"
+    ],
+    "correctAnswer": "Back in the Saddle Tour",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.guitarworld.com/features/joe-perry-50-years-of-aerosmith",
+      "Source: https://en.wikipedia.org/wiki/List_of_Aerosmith_concert_tours"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26894",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which record label released 'Done with Mirrors' in 1985?",
+    "answers": [
+      "MCA",
+      "Atlantic",
+      "Geffen",
+      "Columbia"
+    ],
+    "correctAnswer": "Geffen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://www.loudersound.com/features/aerosmith-done-with-mirrors-story-behind-album",
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200014628",
+      "Source: https://www.washingtonpost.com/graphics/lifestyle/walk-this-way/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26895",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who produced the 1985 reunion album 'Done with Mirrors'?",
+    "answers": [
+      "Bob Rock",
+      "Ted Templeman",
+      "Jack Douglas",
+      "Bruce Fairbairn"
+    ],
+    "correctAnswer": "Ted Templeman",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://www.guitarworld.com/features/joe-perry-50-years-of-aerosmith",
+      "Source: https://www.loudersound.com/features/aerosmith-done-with-mirrors-story-behind-album",
+      "Source: https://www.qobuz.com/co-es/album/done-with-mirrors-aerosmith/prggs6nqatmra"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26896",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Geffen executive helped bring the reunited band to the label?",
+    "answers": [
+      "John Kalodner",
+      "Clive Davis",
+      "Ahmet Ertegun",
+      "David Foster"
+    ],
+    "correctAnswer": "John Kalodner",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Industry",
+      "Source: https://www.loudersound.com/features/aerosmith-done-with-mirrors-story-behind-album",
+      "Source: https://www.washingtonpost.com/graphics/lifestyle/walk-this-way/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26897",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was unusual about the lettering on the original 'Done with Mirrors' sleeve?",
+    "answers": [
+      "It was embossed in Braille",
+      "It was printed in invisible ink",
+      "It was written in Morse code",
+      "It was printed in reverse"
+    ],
+    "correctAnswer": "It was printed in reverse",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Album artwork",
+      "Source: https://www.loudersound.com/features/aerosmith-done-with-mirrors-story-behind-album",
+      "Source: https://mion.music/en/records/artists/aerosmith/albums/aerosmith-done-with-mirrors"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26898",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track from the Joe Perry Project's debut album was re-recorded for 'Done with Mirrors'?",
+    "answers": [
+      "Life at a Glance",
+      "Rockin' Train",
+      "Let the Music Do the Talking",
+      "Conflict of Interest"
+    ],
+    "correctAnswer": "Let the Music Do the Talking",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://music.apple.com/us/album/let-the-music-do-the-talking/251057663",
+      "Source: https://www.loudersound.com/features/aerosmith-done-with-mirrors-story-behind-album"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26899",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track was included on the original cassette edition of 'Done with Mirrors' but omitted from the eight-track vinyl LP?",
+    "answers": [
+      "The Hop",
+      "Darkness",
+      "Shela",
+      "My Fist Your Face"
+    ],
+    "correctAnswer": "Darkness",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Album editions",
+      "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200014628",
+      "Source: https://mion.music/en/records/artists/aerosmith/albums/aerosmith-done-with-mirrors",
+      "Source: https://www.theaudiodb.com/album/2110041-Aerosmith-Done-With-Mirrors"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26900",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which California city was Fantasy Recording, used for 'Done with Mirrors'?",
+    "answers": [
+      "Berkeley",
+      "Sacramento",
+      "San Diego",
+      "Long Beach"
+    ],
+    "correctAnswer": "Berkeley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://mion.music/en/records/artists/aerosmith/albums/aerosmith-done-with-mirrors"
+    ],
+    "dailyEligible": true
   }
 ];
 
