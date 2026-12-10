@@ -4468,7 +4468,7 @@ const questions = [
     "id": "music_26698",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Complete the title of the penultimate track on Black Ice: Rock N Roll ___.",
+    "question": "Complete the title of the thirteenth track on Black Ice: Rock N Roll ___.",
     "answers": [
       "Party",
       "Road",
