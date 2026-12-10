@@ -4678,7 +4678,7 @@ const questions = [
     "id": "music_26982",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which of the band's videos won Video of the Year at the 1994 MTV Video Music Awards?",
+    "question": "Which Aerosmith video won Video of the Year at the 1994 MTV Video Music Awards?",
     "answers": [
       "Cryin'",
       "Crazy",
@@ -4695,7 +4695,8 @@ const questions = [
       "Rock",
       "Awards",
       "Source: https://www.latimes.com/archives/la-xpm-1994-09-09-mn-36432-story.html",
-      "Source: https://www.upi.com/Archives/1994/09/09/MTV-video-music-award-winners/3600779083200/"
+      "Source: https://www.upi.com/Archives/1994/09/09/MTV-video-music-award-winners/3600779083200/",
+      "Source: https://www.upi.com/amp/Archives/1994/09/09/Aerosmith-REM-dominate-MTV-awards/2394779083200/"
     ],
     "dailyEligible": true
   },
@@ -4703,7 +4704,7 @@ const questions = [
     "id": "music_26983",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "How many MTV Video Music Awards did the band win at the 1994 ceremony?",
+    "question": "How many MTV Video Music Awards did Aerosmith win at the 1994 ceremony?",
     "answers": [
       "1",
       "2",
@@ -4719,7 +4720,8 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.latimes.com/archives/la-xpm-1994-09-09-mn-36432-story.html"
+      "Source: https://www.latimes.com/archives/la-xpm-1994-09-09-mn-36432-story.html",
+      "Source: https://www.upi.com/amp/Archives/1994/09/09/Aerosmith-REM-dominate-MTV-awards/2394779083200/"
     ],
     "dailyEligible": true
   },
@@ -4727,7 +4729,7 @@ const questions = [
     "id": "music_26984",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which New York town did the band appear at Woodstock '94?",
+    "question": "In which New York town did Aerosmith appear at Woodstock '94?",
     "answers": [
       "Woodstock",
       "Albany",
@@ -4743,7 +4745,8 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.woodstock.com/aerosmith-at-woodstock-94/"
+      "Source: https://www.woodstock.com/aerosmith-at-woodstock-94/",
+      "Source: https://www.setlist.fm/setlist/aerosmith/1994/winston-farm-north-stage-saugerties-ny-63d65263.html"
     ],
     "dailyEligible": true
   },
@@ -4751,7 +4754,7 @@ const questions = [
     "id": "music_26985",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song opened their set at Woodstock '94?",
+    "question": "Which song opened Aerosmith's set at Woodstock '94?",
     "answers": [
       "Cryin'",
       "Eat the Rich",
@@ -4767,7 +4770,8 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.woodstock.com/aerosmith-at-woodstock-94/"
+      "Source: https://www.woodstock.com/aerosmith-at-woodstock-94/",
+      "Source: https://www.setlist.fm/setlist/aerosmith/1994/winston-farm-north-stage-saugerties-ny-63d65263.html"
     ],
     "dailyEligible": true
   },
@@ -4791,7 +4795,8 @@ const questions = [
       "American music",
       "Rock",
       "Compilations",
-      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones"
+      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-05-big.html"
     ],
     "dailyEligible": true
   },
@@ -4799,7 +4804,7 @@ const questions = [
     "id": "music_26987",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which previously unreleased song opened the 1994 compilation 'Big Ones'?",
+    "question": "Which of the newly recorded songs opens Aerosmith's 1994 compilation 'Big Ones'?",
     "answers": [
       "Blind Man",
       "Deuces Are Wild",
@@ -4816,7 +4821,8 @@ const questions = [
       "Rock",
       "Compilations",
       "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones",
-      "Source: https://aerosmithsetlists.com/album/19/big-ones"
+      "Source: https://aerosmithsetlists.com/album/19/big-ones",
+      "Source: https://swedishcharts.com/showitem.asp?cat=a&interpret=Aerosmith&titel=Big+Ones"
     ],
     "dailyEligible": true
   },
@@ -4824,7 +4830,7 @@ const questions = [
     "id": "music_26988",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which other newly recorded song, alongside 'Walk on Water', appeared on 'Big Ones'?",
+    "question": "Which newly recorded song, alongside 'Walk on Water', appeared on Aerosmith's 'Big Ones'?",
     "answers": [
       "Fever",
       "Full Circle",
@@ -4840,7 +4846,8 @@ const questions = [
       "American music",
       "Rock",
       "Compilations",
-      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones"
+      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-05-big.html"
     ],
     "dailyEligible": true
   },
@@ -4872,7 +4879,7 @@ const questions = [
     "id": "music_26990",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the song title: 'Deuces Are ___'.",
+    "question": "Complete the Aerosmith song title: 'Deuces Are ___'.",
     "answers": [
       "Wild",
       "High",
@@ -4937,7 +4944,9 @@ const questions = [
       "American music",
       "Rock",
       "Charts",
-      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones"
+      "Source: https://musicchartsarchive.com/albums/aerosmith/big-ones",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-05-big.html",
+      "Source: https://www.chartvault.fm/album/16117/big-ones-aerosmith"
     ],
     "dailyEligible": true
   },
@@ -4961,7 +4970,8 @@ const questions = [
       "American music",
       "Rock",
       "Charts",
-      "Source: https://www.officialcharts.com/songs/aerosmith-crazyblind-man/"
+      "Source: https://www.officialcharts.com/songs/aerosmith-crazyblind-man/",
+      "Source: https://www.officialcharts.com/charts/singles-chart/19941113/7501/"
     ],
     "dailyEligible": true
   },
@@ -4969,7 +4979,7 @@ const questions = [
     "id": "music_26994",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which previously unreleased track did the band make available as a digital download in June 1994?",
+    "question": "Which Aerosmith track was made available as a pioneering digital download through CompuServe in June 1994?",
     "answers": [
       "Head First",
       "Blind Man",
@@ -4985,7 +4995,10 @@ const questions = [
       "American music",
       "Rock",
       "Digital releases",
-      "Source: https://www.loudersound.com/bands-artists/aerosmith-head-first-download"
+      "Source: https://www.loudersound.com/bands-artists/aerosmith-head-first-download",
+      "Source: https://www.upi.com/Archives/1994/06/15/Aerosmith-Head-First-onto-CompuServe/5575771652800/",
+      "Source: https://www.vice.com/en/article/go-aerosmith-how-head-first-became-the-first-song-available-for-digital-download-20-years-ago-today/",
+      "Source: https://parade.com/entertainment/aerosmith-helped-change-music-forever-with-one-download-32-years-ago-today"
     ],
     "dailyEligible": true
   },
@@ -5009,7 +5022,9 @@ const questions = [
       "American music",
       "Rock",
       "Digital releases",
-      "Source: https://www.loudersound.com/bands-artists/aerosmith-head-first-download"
+      "Source: https://www.loudersound.com/bands-artists/aerosmith-head-first-download",
+      "Source: https://www.upi.com/Archives/1994/06/15/Aerosmith-Head-First-onto-CompuServe/5575771652800/",
+      "Source: https://www.vice.com/en/article/go-aerosmith-how-head-first-became-the-first-song-available-for-digital-download-20-years-ago-today/"
     ],
     "dailyEligible": true
   },
@@ -5033,7 +5048,9 @@ const questions = [
       "American music",
       "Rock",
       "Digital releases",
-      "Source: https://www.loudersound.com/bands-artists/aerosmith-head-first-download"
+      "Source: https://www.loudersound.com/bands-artists/aerosmith-head-first-download",
+      "Source: https://www.vice.com/en/article/go-aerosmith-how-head-first-became-the-first-song-available-for-digital-download-20-years-ago-today/",
+      "Source: https://parade.com/entertainment/aerosmith-helped-change-music-forever-with-one-download-32-years-ago-today"
     ],
     "dailyEligible": true
   },
@@ -5041,7 +5058,7 @@ const questions = [
     "id": "music_26997",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which 1994 arcade video game featured all five members of the band?",
+    "question": "Which 1994 arcade video game featured all five members of Aerosmith?",
     "answers": [
       "Guitar Freaks",
       "Revolution X",
@@ -5057,7 +5074,9 @@ const questions = [
       "American music",
       "Rock",
       "Video games",
-      "Source: https://www.arcade-history.com/game/2214"
+      "Source: https://www.arcade-history.com/game/2214",
+      "Source: https://www.mobygames.com/game/6765/revolution-x/credits/arcade/",
+      "Source: https://flyers.arcade-museum.com/videogames/show/845"
     ],
     "dailyEligible": true
   },
@@ -5081,7 +5100,9 @@ const questions = [
       "American music",
       "Rock",
       "Video games",
-      "Source: https://www.arcade-history.com/game/2214"
+      "Source: https://www.arcade-history.com/game/2214",
+      "Source: https://flyers.arcade-museum.com/videogames/show/845",
+      "Source: https://www.mobygames.com/game/6765/revolution-x/credits/arcade/"
     ],
     "dailyEligible": true
   },
@@ -5089,7 +5110,7 @@ const questions = [
     "id": "music_26999",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which studio album was released by the band on 18 March 1997?",
+    "question": "Which Aerosmith studio album was released on 18 March 1997?",
     "answers": [
       "Just Push Play",
       "Get a Grip",
@@ -5105,7 +5126,8 @@ const questions = [
       "American music",
       "Rock",
       "Albums",
-      "Source: https://store.aerosmith.com/products/aerosmith-nine-lives-cd"
+      "Source: https://store.aerosmith.com/products/aerosmith-nine-lives-cd",
+      "Source: https://www.aerosmith.com/news/aerohistory--nine-lives"
     ],
     "dailyEligible": true
   },
@@ -5155,7 +5177,9 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.officialcharts.com/albums/aerosmith-nine-lives/",
-      "Source: https://en.wikipedia.org/wiki/Nine_Lives_%28Aerosmith_album%29"
+      "Source: https://en.wikipedia.org/wiki/Nine_Lives_%28Aerosmith_album%29",
+      "Source: https://www.aerosmith.com/news/aerohistory--nine-lives",
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
     ],
     "dailyEligible": true
   },
@@ -5179,7 +5203,9 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a",
+      "Source: https://www.allmusic.com/album/nine-lives-mw0000180801/credits",
+      "Source: https://rockers.de/en/record/aerosmith-nine-lives-lp-vinyl/"
     ],
     "dailyEligible": true
   },
@@ -5187,7 +5213,7 @@ const questions = [
     "id": "music_27003",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which photographer received an album photo credit on 'Nine Lives'?",
+    "question": "Which photographer is named in the album photo credit on the 2019 European double-LP reissue of 'Nine Lives' (Columbia 19075851171)?",
     "answers": [
       "Ross Halfin",
       "Anton Corbijn",
@@ -5227,7 +5253,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a",
+      "Source: https://musicbrainz.org/release/6d47e6cf-7317-45c4-9298-e267c7ed5b65",
+      "Source: https://www.aerosmithsetlists.com/album/20/nine-lives"
     ],
     "dailyEligible": true
   },
@@ -5251,7 +5279,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a",
+      "Source: https://musicbrainz.org/release/6d47e6cf-7317-45c4-9298-e267c7ed5b65",
+      "Source: https://www.aerosmithsetlists.com/album/20/nine-lives"
     ],
     "dailyEligible": true
   },
@@ -5259,7 +5289,7 @@ const questions = [
     "id": "music_27006",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the 1997 album track title: 'Kiss Your Past ___'.",
+    "question": "Complete the title of Aerosmith's 1997 album track 'Kiss Your Past ___'.",
     "answers": [
       "Good-bye",
       "Hello",
@@ -5275,7 +5305,9 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a",
+      "Source: https://rockers.de/en/record/aerosmith-nine-lives-lp-vinyl/",
+      "Source: https://www.aerosmithsetlists.com/album/20/nine-lives"
     ],
     "dailyEligible": true
   },
@@ -5283,7 +5315,7 @@ const questions = [
     "id": "music_27007",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the 1997 song title: 'Fallen ___'.",
+    "question": "Complete the title of Aerosmith's 1997 song 'Fallen ___'.",
     "answers": [
       "Stars",
       "Leaves",
@@ -5299,7 +5331,9 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a",
+      "Source: https://musicbrainz.org/release/6d47e6cf-7317-45c4-9298-e267c7ed5b65",
+      "Source: https://www.aerosmithsetlists.com/album/20/nine-lives"
     ],
     "dailyEligible": true
   },
@@ -5323,7 +5357,8 @@ const questions = [
       "American music",
       "Rock",
       "Albums",
-      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a"
+      "Source: https://www.qobuz.com/us-en/album/nine-lives-aerosmith/kxxgb8a1t8d1a",
+      "Source: https://www.aerosmithsetlists.com/album/20/nine-lives"
     ],
     "dailyEligible": true
   },
