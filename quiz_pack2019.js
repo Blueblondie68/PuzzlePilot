@@ -3431,6 +3431,420 @@ const questions = [
       "Source: https://www.acdc.com/ac-dc-bonfire-released-in-november-1997/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26656",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Bedlam in ___.",
+    "answers": [
+      "Britain",
+      "Belgium",
+      "Boston",
+      "Berlin"
+    ],
+    "correctAnswer": "Belgium",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/flick-of-the-switch/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26657",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Guns for ___.",
+    "answers": [
+      "Hire",
+      "Sale",
+      "Show",
+      "Fun"
+    ],
+    "correctAnswer": "Hire",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/flick-of-the-switch/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26658",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Mistress for ___.",
+    "answers": [
+      "Life",
+      "Tonight",
+      "Summer",
+      "Christmas"
+    ],
+    "correctAnswer": "Christmas",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/the-razors-edge/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26659",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Rock Your ___ Out.",
+    "answers": [
+      "Soul",
+      "Mind",
+      "Heart",
+      "Voice"
+    ],
+    "correctAnswer": "Heart",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/the-razors-edge/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26660",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Fire Your ___.",
+    "answers": [
+      "Engine",
+      "Guns",
+      "Rocket",
+      "Cannons"
+    ],
+    "correctAnswer": "Guns",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/the-razors-edge/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26661",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Shot of ___.",
+    "answers": [
+      "Love",
+      "Whiskey",
+      "Fire",
+      "Thunder"
+    ],
+    "correctAnswer": "Love",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/the-razors-edge/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26662",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Shake Your ___.",
+    "answers": [
+      "Bones",
+      "Chains",
+      "Troubles",
+      "Foundations"
+    ],
+    "correctAnswer": "Foundations",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26663",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Whiskey on the ___.",
+    "answers": [
+      "Road",
+      "House",
+      "Rocks",
+      "Table"
+    ],
+    "correctAnswer": "Rocks",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26664",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Satellite ___.",
+    "answers": [
+      "Dreams",
+      "Blues",
+      "Radio",
+      "Lights"
+    ],
+    "correctAnswer": "Blues",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26665",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Safe in New York ___.",
+    "answers": [
+      "City",
+      "State",
+      "Harbour",
+      "Town"
+    ],
+    "correctAnswer": "City",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26666",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Stormy May ___.",
+    "answers": [
+      "Night",
+      "Morning",
+      "Evening",
+      "Day"
+    ],
+    "correctAnswer": "Day",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/black-ice"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26667",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Skies on ___.",
+    "answers": [
+      "High",
+      "Earth",
+      "Fire",
+      "Ice"
+    ],
+    "correctAnswer": "Fire",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/black-ice"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26668",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Baptism by ___.",
+    "answers": [
+      "Water",
+      "Fire",
+      "Thunder",
+      "Rain"
+    ],
+    "correctAnswer": "Fire",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26669",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Demon ___.",
+    "answers": [
+      "Fire",
+      "Night",
+      "Heart",
+      "Dance"
+    ],
+    "correctAnswer": "Fire",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26670",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Down Payment ___.",
+    "answers": [
+      "Boogie",
+      "Rock",
+      "Trouble",
+      "Blues"
+    ],
+    "correctAnswer": "Blues",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26671",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Bad Boy ___.",
+    "answers": [
+      "Blues",
+      "Rock",
+      "Boogie",
+      "Shuffle"
+    ],
+    "correctAnswer": "Boogie",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26672",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Rock N Roll ___.",
+    "answers": [
+      "Highway",
+      "Train",
+      "Dream",
+      "Party"
+    ],
+    "correctAnswer": "Train",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/black-ice"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26673",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the AC/DC song title: Rock the ___ Away.",
+    "answers": [
+      "Blues",
+      "Night",
+      "World",
+      "Pain"
+    ],
+    "correctAnswer": "Blues",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
