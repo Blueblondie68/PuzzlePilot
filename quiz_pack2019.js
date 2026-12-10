@@ -1451,6 +1451,644 @@ const questions = [
       "Source: https://shop.acdc.com/products/ac-dc-if-you-want-blood-youve-got-it-vinyl"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26566",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who first produced an AC/DC studio album with Highway to Hell?",
+    "answers": [
+      "Bruce Fairbairn",
+      "Robert John 'Mutt' Lange",
+      "Rick Rubin",
+      "Brendan O'Brien"
+    ],
+    "correctAnswer": "Robert John 'Mutt' Lange",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26567",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which London studio was Highway to Hell recorded in 1979?",
+    "answers": [
+      "Roundhouse Studios",
+      "Abbey Road Studios",
+      "Trident Studios",
+      "AIR Studios"
+    ],
+    "correctAnswer": "Roundhouse Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26568",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who was the recording engineer on Highway to Hell?",
+    "answers": [
+      "Mark Opitz",
+      "Tony Visconti",
+      "Mike Fraser",
+      "Mark Dearnley"
+    ],
+    "correctAnswer": "Mark Dearnley",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26569",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who mixed Highway to Hell?",
+    "answers": [
+      "Andy Wallace",
+      "Bob Clearmountain",
+      "Tony Platt",
+      "Chris Lord-Alge"
+    ],
+    "correctAnswer": "Tony Platt",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26570",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which London studio was Highway to Hell mixed?",
+    "answers": [
+      "Wessex Studios",
+      "Basing Street Studios",
+      "Morgan Studios",
+      "Trident Studios"
+    ],
+    "correctAnswer": "Basing Street Studios",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26571",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who received an assistant engineering credit on Highway to Hell?",
+    "answers": [
+      "Kevin Dallimore",
+      "Mark Opitz",
+      "George Marino",
+      "Bob Ludwig"
+    ],
+    "correctAnswer": "Kevin Dallimore",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26572",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track closes Highway to Hell?",
+    "answers": [
+      "Shot Down in Flames",
+      "Touch Too Much",
+      "Love Hungry Man",
+      "Night Prowler"
+    ],
+    "correctAnswer": "Night Prowler",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26573",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Highway to Hell track title: Beating Around the ___.",
+    "answers": [
+      "Clock",
+      "Town",
+      "Bush",
+      "World"
+    ],
+    "correctAnswer": "Bush",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://musicbrainz.org/release/8866e226-7cd6-414e-b7d2-6ae0b0df6715/disc/1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26574",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the original 1979 UK Singles Chart peak of Highway to Hell?",
+    "answers": [
+      "16",
+      "56",
+      "26",
+      "36"
+    ],
+    "correctAnswer": "56",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.officialcharts.com/songs/acdc-highway-to-hell/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26575",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Paris venue hosted AC/DC's December 1979 concerts featured in Let There Be Rock?",
+    "answers": [
+      "Pavillon de Paris",
+      "Olympia",
+      "Palais des Sports",
+      "Le Bataclan"
+    ],
+    "correctAnswer": "Pavillon de Paris",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/on-this-day-1979-4/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26576",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Newcastle venue hosted the opening concert of the Highway to Hell UK tour?",
+    "answers": [
+      "City Hall",
+      "Riverside",
+      "O2 Academy",
+      "Mayfair"
+    ],
+    "correctAnswer": "Mayfair",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/on-this-day-1979-12/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26577",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which Southampton venue did Bon Scott give his final performance with AC/DC?",
+    "answers": [
+      "Guildhall",
+      "Mayflower Park",
+      "Gaumont",
+      "The Brook"
+    ],
+    "correctAnswer": "Gaumont",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/on-this-day-1980-7/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26578",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which band had Bon Scott sung with before AC/DC, known for its pop material?",
+    "answers": [
+      "The Angels",
+      "The Valentines",
+      "The Easybeats",
+      "The Saints"
+    ],
+    "correctAnswer": "The Valentines",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/music/bonfire/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26579",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which London studio did Brian Johnson audition for AC/DC in March 1980?",
+    "answers": [
+      "Vanilla Studios",
+      "Trident Studios",
+      "Olympic Studios",
+      "Abbey Road Studios"
+    ],
+    "correctAnswer": "Vanilla Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/brian-johnson-interview-in-1983/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26580",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which London studio hosted the pre-production rehearsals for Back in Black with Brian Johnson?",
+    "answers": [
+      "Vanilla Studios",
+      "AIR Studios",
+      "Morgan Studios",
+      "E-Zee Hire Studios"
+    ],
+    "correctAnswer": "E-Zee Hire Studios",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/ac-dc-back-in-black-pre-production-44-years-ago/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26581",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which country was Back in Black recorded?",
+    "answers": [
+      "Jamaica",
+      "Australia",
+      "The Bahamas",
+      "Canada"
+    ],
+    "correctAnswer": "The Bahamas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://shop.acdc.com/collections/back-in-black-anniversary-collection"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26582",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which month of 1980 did recording of Back in Black begin?",
+    "answers": [
+      "January",
+      "April",
+      "July",
+      "October"
+    ],
+    "correctAnswer": "April",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/april-1980-back-in-black-begins/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26583",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who engineered Back in Black?",
+    "answers": [
+      "Tony Platt",
+      "Mark Dearnley",
+      "Mark Opitz",
+      "Mike Fraser"
+    ],
+    "correctAnswer": "Tony Platt",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26584",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Belgian city did Brian Johnson give his first concert with AC/DC?",
+    "answers": [
+      "Brussels",
+      "Ghent",
+      "Antwerp",
+      "Namur"
+    ],
+    "correctAnswer": "Namur",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/on-this-day-1980-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26585",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many warm-up concerts with Brian Johnson were scheduled at the start of the Back in Black world tour?",
+    "answers": [
+      "3",
+      "9",
+      "6",
+      "12"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/on-this-day-1980-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26586",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Dutch city hosted filming of six promotional clips for Back in Black in July 1980?",
+    "answers": [
+      "Amsterdam",
+      "Breda",
+      "Rotterdam",
+      "Utrecht"
+    ],
+    "correctAnswer": "Breda",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/on-this-day-1980-5/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26587",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "On which date was Back in Black released in the UK and US?",
+    "answers": [
+      "25 July 1980",
+      "25 May 1980",
+      "25 September 1980",
+      "25 November 1980"
+    ],
+    "correctAnswer": "25 July 1980",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/on-this-day-1980-5/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26588",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which Bristol venue did Brian Johnson first perform with AC/DC in England?",
+    "answers": [
+      "Bristol Hippodrome",
+      "The Fleece",
+      "Victoria Rooms",
+      "Colston Hall"
+    ],
+    "correctAnswer": "Colston Hall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/on-this-day-1980-6/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26589",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which US city did Brian Johnson first perform with AC/DC in America?",
+    "answers": [
+      "Detroit, Michigan",
+      "Boston, Massachusetts",
+      "Erie, Pennsylvania",
+      "Buffalo, New York"
+    ],
+    "correctAnswer": "Erie, Pennsylvania",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.acdc.com/on-this-day-1980-12/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26590",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track opens Back in Black?",
+    "answers": [
+      "Shoot to Thrill",
+      "Hells Bells",
+      "Back in Black",
+      "Have a Drink on Me"
+    ],
+    "correctAnswer": "Hells Bells",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26591",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which track closes Back in Black?",
+    "answers": [
+      "Rock and Roll Ain't Noise Pollution",
+      "Shake a Leg",
+      "Hells Bells",
+      "Shoot to Thrill"
+    ],
+    "correctAnswer": "Rock and Roll Ain't Noise Pollution",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26592",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Back in Black track title: Let Me Put My Love Into ___.",
+    "answers": [
+      "Music",
+      "Action",
+      "Life",
+      "You"
+    ],
+    "correctAnswer": "You",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://musicbrainz.org/release/44438f32-87c3-47fd-960d-4a24173ed051"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26593",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Back in Black?",
+    "answers": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.officialcharts.com/albums/acdc-back-in-black/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26594",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the original UK Singles Chart peak of Rock 'n' Roll Ain't Noise Pollution?",
+    "answers": [
+      "5",
+      "15",
+      "25",
+      "35"
+    ],
+    "correctAnswer": "15",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1979–1980",
+      "Source: https://www.officialcharts.com/songs/acdc-rock-n-roll-aint-noise-pollution/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
