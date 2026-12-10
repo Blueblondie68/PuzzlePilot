@@ -2727,6 +2727,710 @@ const questions = [
       "Source: https://www.officialcharts.com/albums/acdc-blow-up-your-video/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26624",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which band did Simon Wright leave AC/DC to work with before The Razors Edge was recorded?",
+    "answers": [
+      "Saxon",
+      "Accept",
+      "Dio",
+      "Whitesnake"
+    ],
+    "correctAnswer": "Dio",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/music/the-razors-edge/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26625",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who played drums on The Razors Edge?",
+    "answers": [
+      "Simon Wright",
+      "Chris Slade",
+      "Phil Rudd",
+      "Colin Burgess"
+    ],
+    "correctAnswer": "Chris Slade",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26626",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which two members took over all songwriting duties on The Razors Edge?",
+    "answers": [
+      "Angus and Malcolm Young",
+      "Malcolm Young and Brian Johnson",
+      "Angus Young and Cliff Williams",
+      "Brian Johnson and Chris Slade"
+    ],
+    "correctAnswer": "Angus and Malcolm Young",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/music/the-razors-edge/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26627",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who produced The Razors Edge?",
+    "answers": [
+      "Rick Rubin",
+      "Harry Vanda",
+      "Mutt Lange",
+      "Bruce Fairbairn"
+    ],
+    "correctAnswer": "Bruce Fairbairn",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26628",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who engineered and mixed The Razors Edge?",
+    "answers": [
+      "Tony Platt",
+      "Mark Opitz",
+      "Mike Fraser",
+      "Mark Dearnley"
+    ],
+    "correctAnswer": "Mike Fraser",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26629",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Canadian city was the main studio used to record The Razors Edge located?",
+    "answers": [
+      "Toronto",
+      "Vancouver",
+      "Montreal",
+      "Ottawa"
+    ],
+    "correctAnswer": "Vancouver",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://en.wikipedia.org/wiki/The_Razors_Edge_(AC/DC_album)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26630",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which two engineers received additional recording credits on The Razors Edge?",
+    "answers": [
+      "Ken Lomas and Ian Taylor",
+      "Tony Platt and Mark Opitz",
+      "Mark Dearnley and Tom Swift",
+      "Bob Ludwig and George Marino"
+    ],
+    "correctAnswer": "Ken Lomas and Ian Taylor",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26631",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who remastered The Razors Edge at Sterling Sound for the 2003 reissue?",
+    "answers": [
+      "Bob Ludwig",
+      "Ted Jensen",
+      "Barry Diament",
+      "George Marino"
+    ],
+    "correctAnswer": "George Marino",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://albumlinernotes.com/The_Razors_Edge.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26632",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of The Razors Edge in 1990?",
+    "answers": [
+      "14",
+      "24",
+      "4",
+      "34"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.officialcharts.com/albums/acdc-the-razors-edge/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26633",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the original UK Singles Chart peak of Thunderstruck in 1990?",
+    "answers": [
+      "3",
+      "13",
+      "23",
+      "33"
+    ],
+    "correctAnswer": "13",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.officialcharts.com/songs/acdc-thunderstruck/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26634",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Singles Chart peak of Moneytalks in 1990?",
+    "answers": [
+      "36",
+      "6",
+      "16",
+      "26"
+    ],
+    "correctAnswer": "36",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.officialcharts.com/songs/acdc-money-talks/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26635",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which US venue hosted Chris Slade's first concert with AC/DC in 1990?",
+    "answers": [
+      "Madison Square Garden",
+      "Boston Garden",
+      "The Spectrum",
+      "Worcester Centrum"
+    ],
+    "correctAnswer": "Worcester Centrum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/on-this-day-1990-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26636",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many cameras were used to film AC/DC's 1991 Live at Donington concert, according to the official Blu-ray description?",
+    "answers": [
+      "12",
+      "18",
+      "26",
+      "34"
+    ],
+    "correctAnswer": "26",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://store.acdc.com/products/acdc-live-at-donington-bluray"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26637",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of AC/DC's 1992 Live album?",
+    "answers": [
+      "15",
+      "5",
+      "25",
+      "35"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.officialcharts.com/albums/acdc-live/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26638",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which two years supplied the concert recordings for AC/DC's 1992 Live album?",
+    "answers": [
+      "1990 and 1991",
+      "1988 and 1989",
+      "1991 and 1992",
+      "1986 and 1987"
+    ],
+    "correctAnswer": "1990 and 1991",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/music/ac-dc-live/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26639",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which year was Live at Donington reissued on Blu-ray, according to the official 2007 Blu-ray product description?",
+    "answers": [
+      "2001",
+      "2005",
+      "2011",
+      "2007"
+    ],
+    "correctAnswer": "2007",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://store.acdc.com/products/acdc-live-at-donington-bluray"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26640",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which US city did AC/DC record Big Gun in March 1993?",
+    "answers": [
+      "New York",
+      "Chicago",
+      "Los Angeles",
+      "Seattle"
+    ],
+    "correctAnswer": "Los Angeles",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/ac-dc-recorded-big-gun-in-1993/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26641",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which actor appears in the music video for Big Gun?",
+    "answers": [
+      "Sylvester Stallone",
+      "Arnold Schwarzenegger",
+      "Bruce Willis",
+      "Jean-Claude Van Damme"
+    ],
+    "correctAnswer": "Arnold Schwarzenegger",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/on-this-day-1993-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26642",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which producer worked with AC/DC on Big Gun before returning for Ballbreaker?",
+    "answers": [
+      "Rick Rubin",
+      "Bruce Fairbairn",
+      "Brendan O'Brien",
+      "George Young"
+    ],
+    "correctAnswer": "Rick Rubin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://shop.acdc.com/products/ac-dc-ballbreaker-gold-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26643",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which drummer returned to AC/DC for the 1995 album Ballbreaker?",
+    "answers": [
+      "Chris Slade",
+      "Simon Wright",
+      "Colin Burgess",
+      "Phil Rudd"
+    ],
+    "correctAnswer": "Phil Rudd",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.qobuz.com/ca-en/album/ballbreaker-ac-dc/0886444890175"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26644",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which company supplied the comic artwork credited on Ballbreaker?",
+    "answers": [
+      "DC Comics",
+      "Dark Horse Comics",
+      "Marvel Entertainment",
+      "Image Comics"
+    ],
+    "correctAnswer": "Marvel Entertainment",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://recordtribe.com/albums/ac-dc-ballbreaker/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26645",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who received the mastering credit on Ballbreaker?",
+    "answers": [
+      "Ted Jensen",
+      "George Marino",
+      "Bob Ludwig",
+      "Barry Diament"
+    ],
+    "correctAnswer": "George Marino",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://recordtribe.com/albums/ac-dc-ballbreaker/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26646",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Ballbreaker track title: The Honey ___.",
+    "answers": [
+      "Roll",
+      "Pot",
+      "Bee",
+      "Comb"
+    ],
+    "correctAnswer": "Roll",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://shop.acdc.com/products/ac-dc-ballbreaker-gold-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26647",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Ballbreaker in 1995?",
+    "answers": [
+      "16",
+      "26",
+      "36",
+      "6"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.officialcharts.com/albums/acdc-ballbreaker/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26648",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which US city did the Ballbreaker world tour begin in 1996?",
+    "answers": [
+      "Atlanta, Georgia",
+      "Orlando, Florida",
+      "Greensboro, North Carolina",
+      "Richmond, Virginia"
+    ],
+    "correctAnswer": "Greensboro, North Carolina",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/on-this-day-1996-4/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26649",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Scottish venue hosted the opening date of the Ballbreaker UK tour?",
+    "answers": [
+      "Glasgow Apollo",
+      "Scottish Exhibition and Conference Centre",
+      "Barrowland Ballroom",
+      "Edinburgh Playhouse"
+    ],
+    "correctAnswer": "Scottish Exhibition and Conference Centre",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/on-this-day-1996-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26650",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which New Zealand city did the Ballbreaker world tour finish?",
+    "answers": [
+      "Christchurch",
+      "Auckland",
+      "Wellington",
+      "Dunedin"
+    ],
+    "correctAnswer": "Christchurch",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/on-this-day-1996-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26651",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many CDs were included in the original Bonfire box set?",
+    "answers": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/ac-dc-bonfire-released-in-november-1997/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26652",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the title of the Bon Scott-era rarities disc in Bonfire?",
+    "answers": [
+      "Amps",
+      "Watts",
+      "Volts",
+      "Sparks"
+    ],
+    "correctAnswer": "Volts",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/ac-dc-bonfire-released-in-november-1997/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26653",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC song evolved from the earlier version titled Dirty Eyes?",
+    "answers": [
+      "The Jack",
+      "Whole Lotta Rosie",
+      "Bad Boy Boogie",
+      "Problem Child"
+    ],
+    "correctAnswer": "Whole Lotta Rosie",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/music/bonfire/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26654",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which city was Live from the Atlantic Studios, included in Bonfire, recorded in 1977?",
+    "answers": [
+      "New York",
+      "Boston",
+      "Los Angeles",
+      "Chicago"
+    ],
+    "correctAnswer": "New York",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/music/bonfire/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26655",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Brian Johnson-era studio album was included in the Bonfire box set?",
+    "answers": [
+      "For Those About to Rock",
+      "Flick of the Switch",
+      "Fly on the Wall",
+      "Back in Black"
+    ],
+    "correctAnswer": "Back in Black",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "1990–1997",
+      "Source: https://www.acdc.com/ac-dc-bonfire-released-in-november-1997/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
