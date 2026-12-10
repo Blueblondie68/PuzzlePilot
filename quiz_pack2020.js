@@ -6016,7 +6016,7 @@ const questions = [
     "id": "music_27035",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which year was the band inducted into the Rock & Roll Hall of Fame?",
+    "question": "In which year was Aerosmith inducted into the Rock & Roll Hall of Fame?",
     "answers": [
       "2001",
       "1997",
@@ -6040,7 +6040,7 @@ const questions = [
     "id": "music_27036",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which performer inducted the band into the Rock & Roll Hall of Fame?",
+    "question": "Which performer inducted Aerosmith into the Rock & Roll Hall of Fame in 2001?",
     "answers": [
       "Lenny Kravitz",
       "Alice Cooper",
@@ -6065,7 +6065,7 @@ const questions = [
     "id": "music_27037",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song did Kid Rock perform with the group at their Rock & Roll Hall of Fame induction?",
+    "question": "Which song did Kid Rock perform with Aerosmith at their 2001 Rock & Roll Hall of Fame induction?",
     "answers": [
       "Mama Kin",
       "Jaded",
@@ -6082,7 +6082,8 @@ const questions = [
       "Rock",
       "Live collaborations",
       "Source: https://www.youtube.com/watch?v=Bl-OEMjvp_0",
-      "Source: https://www.rockthisway.net/news/news_march01.htm"
+      "Source: https://www.rockthisway.net/news/news_march01.htm",
+      "Source: https://axiell.rockhall.com/rrhof-ais/Details/fullCatalogue/200020606"
     ],
     "dailyEligible": true
   },
@@ -6090,7 +6091,7 @@ const questions = [
     "id": "music_27038",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which pop group co-headlined the 2001 Super Bowl halftime show with the band?",
+    "question": "Which pop group co-headlined the 2001 Super Bowl halftime show with Aerosmith?",
     "answers": [
       "Boyz II Men",
       "NSYNC",
@@ -6107,7 +6108,8 @@ const questions = [
       "Rock",
       "Television",
       "Source: https://people.com/best-super-bowl-halftime-shows-11901099",
-      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show"
+      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show",
+      "Source: https://nflmediaarchive.nfl.net/nflmedia/News/2000news/aerosmith_and_.htm"
     ],
     "dailyEligible": true
   },
@@ -6115,7 +6117,7 @@ const questions = [
     "id": "music_27039",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which Florida city did the band perform at the 2001 Super Bowl halftime show?",
+    "question": "In which Florida city did Aerosmith perform at the 2001 Super Bowl halftime show?",
     "answers": [
       "Tampa",
       "Miami",
@@ -6132,7 +6134,8 @@ const questions = [
       "Rock",
       "Live performances",
       "Source: https://people.com/best-super-bowl-halftime-shows-11901099",
-      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show"
+      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show",
+      "Source: https://nflmediaarchive.nfl.net/nflmedia/News/2000news/aerosmith_and_.htm"
     ],
     "dailyEligible": true
   },
@@ -6140,7 +6143,7 @@ const questions = [
     "id": "music_27040",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which rapper joined the group and NSYNC for the finale of the 2001 Super Bowl halftime show?",
+    "question": "Which rapper joined Aerosmith and NSYNC for the finale of the 2001 Super Bowl halftime show?",
     "answers": [
       "Eminem",
       "Jay-Z",
@@ -6157,7 +6160,9 @@ const questions = [
       "Rock",
       "Live collaborations",
       "Source: https://people.com/best-super-bowl-halftime-shows-11901099",
-      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show"
+      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show",
+      "Source: https://www.nfl.com/photos/super-bowl-xxxv-09000d5d801b68ec",
+      "Source: https://www.eonline.com/photos/32160/super-bowl-2001-relive-the-halftime-show"
     ],
     "dailyEligible": true
   },
@@ -6165,7 +6170,7 @@ const questions = [
     "id": "music_27041",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song concluded the 2001 Super Bowl halftime show, featuring the band and several guests?",
+    "question": "Which Aerosmith song concluded the 2001 Super Bowl halftime show?",
     "answers": [
       "Dream On",
       "Jaded",
@@ -6182,7 +6187,9 @@ const questions = [
       "Rock",
       "Live performances",
       "Source: https://people.com/best-super-bowl-halftime-shows-11901099",
-      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show"
+      "Source: https://en.wikipedia.org/wiki/Super_Bowl_XXXV_halftime_show",
+      "Source: https://www.eonline.com/photos/32160/super-bowl-2001-relive-the-halftime-show",
+      "Source: https://www.setlist.fm/setlist/aerosmith/2001/raymond-james-stadium-tampa-fl-43d7035b.html"
     ],
     "dailyEligible": true
   },
@@ -6190,7 +6197,7 @@ const questions = [
     "id": "music_27042",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the title of the band's thirteenth studio album?",
+    "question": "What was the title of Aerosmith's thirteenth studio album?",
     "answers": [
       "Get a Grip",
       "Just Push Play",
@@ -6231,7 +6238,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
-      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c",
+      "Source: https://www.aerosmith.com/news/aerohistory--just-push-play"
     ],
     "dailyEligible": true
   },
@@ -6256,7 +6264,8 @@ const questions = [
       "Rock",
       "Songwriting",
       "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
-      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb"
+      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb",
+      "Source: https://www.grammy.com/albums/just-push-play/"
     ],
     "dailyEligible": true
   },
@@ -6281,7 +6290,9 @@ const questions = [
       "Rock",
       "Songwriting",
       "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
-      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c",
+      "Source: https://musicbrainz.org/release/08c600d6-02c6-33e4-af70-31d1e6b53139",
+      "Source: https://www.allmusic.com/album/just-push-play-mw0000115632"
     ],
     "dailyEligible": true
   },
@@ -6306,7 +6317,9 @@ const questions = [
       "Rock",
       "Songwriting",
       "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
-      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb"
+      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb",
+      "Source: https://musicbrainz.org/release/08c600d6-02c6-33e4-af70-31d1e6b53139",
+      "Source: https://www.allmusic.com/album/just-push-play-mw0000115632"
     ],
     "dailyEligible": true
   },
@@ -6355,7 +6368,9 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb"
+      "Source: https://www.qobuz.com/us-en/album/just-push-play-aerosmith/q63e0i3btbjcb",
+      "Source: https://www.allmusic.com/album/just-push-play-mw0000115632",
+      "Source: https://musicbrainz.org/release/08c600d6-02c6-33e4-af70-31d1e6b53139"
     ],
     "dailyEligible": true
   },
@@ -6363,7 +6378,7 @@ const questions = [
     "id": "music_27049",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which Japanese artist designed the robot-inspired cover of 'Just Push Play'?",
+    "question": "Which Japanese artist created the robot illustration adapted for the cover of 'Just Push Play'?",
     "answers": [
       "Yoshitaka Amano",
       "Yayoi Kusama",
@@ -6379,7 +6394,9 @@ const questions = [
       "American music",
       "Rock",
       "Album artwork",
-      "Source: https://en.wikipedia.org/wiki/Just_Push_Play"
+      "Source: https://en.wikipedia.org/wiki/Just_Push_Play",
+      "Source: https://www.rockthisway.net/discography/disc_22_justpushplay.htm",
+      "Source: https://musicbrainz.org/release/08c600d6-02c6-33e4-af70-31d1e6b53139"
     ],
     "dailyEligible": true
   },
@@ -6387,7 +6404,7 @@ const questions = [
     "id": "music_27050",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 2001 track 'Beyond ___'.",
+    "question": "Complete the title of Aerosmith's 2001 track 'Beyond ___'.",
     "answers": [
       "Tomorrow",
       "Beautiful",
@@ -6404,7 +6421,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
-      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c",
+      "Source: https://www.aerosmith.com/news/aerohistory--just-push-play"
     ],
     "dailyEligible": true
   },
@@ -6412,7 +6430,7 @@ const questions = [
     "id": "music_27051",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 2001 track 'Under My ___'.",
+    "question": "Complete the title of Aerosmith's 2001 track 'Under My ___'.",
     "answers": [
       "Skin",
       "Spell",
@@ -6429,7 +6447,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
-      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c",
+      "Source: https://www.aerosmith.com/news/aerohistory--just-push-play"
     ],
     "dailyEligible": true
   },
@@ -6437,7 +6456,7 @@ const questions = [
     "id": "music_27052",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 2001 track 'Avant ___'.",
+    "question": "Complete the title of Aerosmith's 2001 track 'Avant ___'.",
     "answers": [
       "Garde",
       "Dream",
@@ -6454,7 +6473,8 @@ const questions = [
       "Rock",
       "Missing title",
       "Source: https://www.aerosmithsetlists.com/album/22/just-push-play",
-      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c"
+      "Source: https://musicbrainz.org/release/ff2ca15e-fd06-42ff-a962-3cf03752944c",
+      "Source: https://www.aerosmith.com/news/aerohistory--just-push-play"
     ],
     "dailyEligible": true
   },
@@ -6503,7 +6523,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://en.wikipedia.org/wiki/Just_Push_Play",
-      "Source: https://musicchartsarchive.com/albums/aerosmith/just-push-play"
+      "Source: https://musicchartsarchive.com/albums/aerosmith/just-push-play",
+      "Source: https://billboard.com.co/just-push-play-el-album-de-aerosmith-que-alcanzo-las-primeras-posiciones-del-billboard-200/"
     ],
     "dailyEligible": true
   },
@@ -6528,7 +6549,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.officialcharts.com/songs/aerosmith-jaded/",
-      "Source: https://www.musicvf.com/album.php?album=Just+Push+Play&artist=Aerosmith"
+      "Source: https://www.musicvf.com/album.php?album=Just+Push+Play&artist=Aerosmith",
+      "Source: https://www.chartreign.com/song/79759?chart=billboard-hot-100"
     ],
     "dailyEligible": true
   },
@@ -6536,7 +6558,7 @@ const questions = [
     "id": "music_27056",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the US Billboard Hot 100 peak of the band's single 'Jaded'?",
+    "question": "What was the US Billboard Hot 100 peak of Aerosmith's single 'Jaded'?",
     "answers": [
       "1",
       "13",
@@ -6553,7 +6575,9 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.musicvf.com/album.php?album=Just+Push+Play&artist=Aerosmith",
-      "Source: https://musicchartsarchive.com/albums/aerosmith/just-push-play"
+      "Source: https://musicchartsarchive.com/albums/aerosmith/just-push-play",
+      "Source: https://www.chartreign.com/song/79759?chart=billboard-hot-100",
+      "Source: https://billboard.com.co/just-push-play-el-album-de-aerosmith-que-alcanzo-las-primeras-posiciones-del-billboard-200/"
     ],
     "dailyEligible": true
   },
@@ -6561,7 +6585,7 @@ const questions = [
     "id": "music_27057",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which actress appeared in the 2001 music video for 'Jaded'?",
+    "question": "Which actress appeared in Aerosmith's 2001 music video for 'Jaded'?",
     "answers": [
       "Liv Tyler",
       "Sarah Michelle Gellar",
@@ -6577,7 +6601,8 @@ const questions = [
       "American music",
       "Rock",
       "Music videos",
-      "Source: https://en.wikipedia.org/wiki/Jaded_%28Aerosmith_song%29"
+      "Source: https://en.wikipedia.org/wiki/Jaded_%28Aerosmith_song%29",
+      "Source: https://www.youtube.com/watch?v=qbexOeoH5hg"
     ],
     "dailyEligible": true
   },
@@ -6585,7 +6610,7 @@ const questions = [
     "id": "music_27058",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song received Grammy nominations for both Best Rock Song and Best Rock Performance by a Duo or Group with Vocal in 2002?",
+    "question": "Which Aerosmith song received Grammy nominations for both Best Rock Song and Best Rock Performance by a Duo or Group with Vocal in 2002?",
     "answers": [
       "Fly Away from Here",
       "Jaded",
@@ -6601,7 +6626,8 @@ const questions = [
       "American music",
       "Rock",
       "Awards",
-      "Source: https://www.grammy.com/songs/jaded/"
+      "Source: https://www.grammy.com/songs/jaded/",
+      "Source: https://www.grammy.com/albums/just-push-play/"
     ],
     "dailyEligible": true
   },
