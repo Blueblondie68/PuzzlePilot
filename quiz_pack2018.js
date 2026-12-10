@@ -1297,6 +1297,622 @@ const questions = [
       "Source: https://stereogum.com/2513011/a-perfect-circle-to-whom-it-may-concern/music"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26422",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "At what position did A Perfect Circle's debut album Mer de Noms enter the US Billboard 200?",
+    "answers": [
+      "8",
+      "12",
+      "4",
+      "2"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "US charts",
+      "Source: https://www.universal-music.de/a-perfect-circle/news/biografie-emotiveamotion-engl-220489"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26423",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the US Billboard 200 debut position of Thirteenth Step?",
+    "answers": [
+      "11",
+      "2",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "US charts",
+      "Source: https://www.universal-music.de/a-perfect-circle/news/biografie-emotiveamotion-engl-220489"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26424",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the Billboard Hot 100 peak of Weak and Powerless?",
+    "answers": [
+      "61",
+      "41",
+      "51",
+      "71"
+    ],
+    "correctAnswer": "61",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "US charts",
+      "Source: https://www.musicchartsarchive.cheneyweb.com/artists/a-perfect-circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26425",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the US Billboard Mainstream Rock Tracks peak of Judith?",
+    "answers": [
+      "2",
+      "6",
+      "8",
+      "4"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "US charts",
+      "Source: https://blabbermouth.net/news/a-perfect-circle-to-release-new-single-in-early-august"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26426",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who received the executive producer credit on A Perfect Circle's 2004 album eMOTIVe?",
+    "answers": [
+      "Alan Moulder",
+      "James Iha",
+      "Maynard James Keenan",
+      "Danny Lohner"
+    ],
+    "correctAnswer": "Maynard James Keenan",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://www.universal-music.de/a-perfect-circle/news/biografie-emotiveamotion-engl-220489"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26427",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which founding member returned to contribute string arrangements to eMOTIVe?",
+    "answers": [
+      "Josh Freese",
+      "Paz Lenchantin",
+      "Troy Van Leeuwen",
+      "Tim Alexander"
+    ],
+    "correctAnswer": "Paz Lenchantin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://www.universal-music.de/a-perfect-circle/news/biografie-emotiveamotion-engl-220489"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26428",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which John Lennon song was the second track on the original eMOTIVe album?",
+    "answers": [
+      "Imagine",
+      "Mind Games",
+      "Give Peace a Chance",
+      "Instant Karma!"
+    ],
+    "correctAnswer": "Imagine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Cover versions",
+      "Source: https://www.universal-music.de/a-perfect-circle/news/biografie-emotiveamotion-engl-220489"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26429",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Nine Inch Nails frontman shares a writing credit on A Perfect Circle's Passive?",
+    "answers": [
+      "Richard Patrick",
+      "Chris Vrenna",
+      "Charlie Clouser",
+      "Trent Reznor"
+    ],
+    "correctAnswer": "Trent Reznor",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Songwriting",
+      "Source: https://www.qobuz.com/us-en/album/emotive-a-perfect-circle/0724386668752"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26430",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the earlier title of the song developed into A Perfect Circle's Passive?",
+    "answers": [
+      "Empty",
+      "Hollow",
+      "Vacant",
+      "Absent"
+    ],
+    "correctAnswer": "Vacant",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Songwriting",
+      "Source: https://en.wikipedia.org/wiki/Passive_(song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26431",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which unreleased side project was the origin of A Perfect Circle's Passive?",
+    "answers": [
+      "Pigface",
+      "Tapeworm",
+      "How to Destroy Angels",
+      "Ashes Divide"
+    ],
+    "correctAnswer": "Tapeworm",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Collaborations",
+      "Source: https://en.wikipedia.org/wiki/Passive_(song)"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26432",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which 2005 film starring Keanu Reeves features A Perfect Circle's Passive?",
+    "answers": [
+      "Constantine",
+      "The Matrix Reloaded",
+      "A Scanner Darkly",
+      "The Lake House"
+    ],
+    "correctAnswer": "Constantine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Film links",
+      "Source: https://www.imdb.com/title/tt0360486/soundtrack/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26433",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which 2003 film's soundtrack features remixes of both Judith and Weak and Powerless?",
+    "answers": [
+      "The Crow: Wicked Prayer",
+      "Resident Evil",
+      "Blade II",
+      "Underworld"
+    ],
+    "correctAnswer": "Underworld",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Film links",
+      "Source: https://www.soundtrackcollector.com/title/56397/Underworld"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26434",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who directed A Perfect Circle's music video for 3 Libras?",
+    "answers": [
+      "Dean Karr",
+      "Mark Romanek",
+      "Paul Hunter",
+      "David Fincher"
+    ],
+    "correctAnswer": "Paul Hunter",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Music videos",
+      "Source: https://musicbrainz.org/release/eeff0891-3c7c-4bf2-b98a-911f48a96296"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26435",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Devo member directed A Perfect Circle's video for Imagine?",
+    "answers": [
+      "Alan Myers",
+      "Jerry Casale",
+      "Mark Mothersbaugh",
+      "Bob Mothersbaugh"
+    ],
+    "correctAnswer": "Jerry Casale",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Music videos",
+      "Source: https://musicbrainz.org/release/eeff0891-3c7c-4bf2-b98a-911f48a96296"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26436",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which track received a Frosted Yogurt mix by James Iha and Geoff Sanoff on aMOTION?",
+    "answers": [
+      "The Outsider",
+      "Judith",
+      "3 Libras",
+      "The Hollow"
+    ],
+    "correctAnswer": "The Outsider",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Remixes",
+      "Source: https://musicbrainz.org/release/eeff0891-3c7c-4bf2-b98a-911f48a96296"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26437",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which cult film series was represented by three trailers on the aMOTION DVD?",
+    "answers": [
+      "Jackass",
+      "The Hire",
+      "The Animatrix",
+      "Bikini Bandits"
+    ],
+    "correctAnswer": "Bikini Bandits",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Video releases",
+      "Source: https://www.universal-music.de/a-perfect-circle/news/biografie-emotiveamotion-engl-220489"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26438",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "In which US state is the amphitheatre featured in A Perfect Circle's Stone and Echo concert film?",
+    "answers": [
+      "California",
+      "Nevada",
+      "Colorado",
+      "Arizona"
+    ],
+    "correctAnswer": "Colorado",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Live releases",
+      "Source: https://blabbermouth.net/news/a-perfect-circle-live-featuring-stone-and-echo-box-set-due-in-november/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26439",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What title was given to the multi-disc collection of the band's first three studio albums performed live in the 2013 box set?",
+    "answers": [
+      "The Collection",
+      "Trifecta",
+      "Three Sixty",
+      "aMOTION"
+    ],
+    "correctAnswer": "Trifecta",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Live releases",
+      "Source: https://blabbermouth.net/news/a-perfect-circle-live-featuring-stone-and-echo-box-set-due-in-november/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26440",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which city in Nevada hosted one of A Perfect Circle's three-night full-album runs in 2010?",
+    "answers": [
+      "Las Vegas",
+      "Reno",
+      "Carson City",
+      "Henderson"
+    ],
+    "correctAnswer": "Las Vegas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Live releases",
+      "Source: https://blabbermouth.net/news/a-perfect-circle-live-featuring-stone-and-echo-box-set-due-in-november/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26441",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which member designed the exclusive guitar pick in the original Stone and Echo box set?",
+    "answers": [
+      "James Iha",
+      "Matt McJunkins",
+      "Maynard James Keenan",
+      "Billy Howerdel"
+    ],
+    "correctAnswer": "Billy Howerdel",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Special editions",
+      "Source: https://blabbermouth.net/news/a-perfect-circle-live-featuring-stone-and-echo-box-set-due-in-november/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26442",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which long-serving drummer announced his departure from A Perfect Circle in October 2012?",
+    "answers": [
+      "Tim Alexander",
+      "Matt Chamberlain",
+      "Josh Freese",
+      "Jeff Friedl"
+    ],
+    "correctAnswer": "Josh Freese",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Line-up",
+      "Source: https://blabbermouth.net/news/a-perfect-circle-live-featuring-stone-and-echo-box-set-due-in-november/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26443",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which track closes the standard edition of Eat the Elephant?",
+    "answers": [
+      "Delicious",
+      "Get the Lead Out",
+      "Feathers",
+      "Hourglass"
+    ],
+    "correctAnswer": "Get the Lead Out",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Albums",
+      "Source: https://recordtribe.com/albums/a-perfect-circle-eat-the-elephant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26444",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Complete the title of the seventh track on Eat the Elephant: By and Down the ___.",
+    "answers": [
+      "River",
+      "Road",
+      "Hill",
+      "Valley"
+    ],
+    "correctAnswer": "River",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Missing words",
+      "Source: https://recordtribe.com/albums/a-perfect-circle-eat-the-elephant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26445",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which turntablist supplied vinyl scratches on Eat the Elephant?",
+    "answers": [
+      "DJ Shadow",
+      "Mix Master Mike",
+      "Cut Chemist",
+      "UZ"
+    ],
+    "correctAnswer": "UZ",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://recordtribe.com/albums/a-perfect-circle-eat-the-elephant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26446",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who engineered the vocals on Eat the Elephant?",
+    "answers": [
+      "Cameron Barton",
+      "Justin McGrath",
+      "Mat Mitchell",
+      "Jim Monti"
+    ],
+    "correctAnswer": "Mat Mitchell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://recordtribe.com/albums/a-perfect-circle-eat-the-elephant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26447",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who mastered Eat the Elephant?",
+    "answers": [
+      "Bernie Grundman",
+      "Stephen Marcussen",
+      "Bob Ludwig",
+      "Ted Jensen"
+    ],
+    "correctAnswer": "Stephen Marcussen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://recordtribe.com/albums/a-perfect-circle-eat-the-elephant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26448",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who is credited with package design and layout on Eat the Elephant?",
+    "answers": [
+      "Randall Leddy",
+      "Meats Meier",
+      "Steven Sebring",
+      "Steven R. Gilmore"
+    ],
+    "correctAnswer": "Randall Leddy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Artwork",
+      "Source: https://recordtribe.com/albums/a-perfect-circle-eat-the-elephant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26449",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which of these drummers is credited in the APC Drum Orchestra on Eat the Elephant?",
+    "answers": [
+      "Danny Carey",
+      "Tim Alexander",
+      "Josh Freese",
+      "Isaac Carpenter"
+    ],
+    "correctAnswer": "Isaac Carpenter",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://recordtribe.com/albums/a-perfect-circle-eat-the-elephant/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
