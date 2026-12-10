@@ -6896,6 +6896,366 @@ const questions = [
       "Source: https://blabbermouth.net/news/aerosmith-sell-more-than-160k-copies-of-bobo-land-at-no"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27081",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which US city was the live album 'Rockin' the Joint' recorded?",
+    "answers": [
+      "Las Vegas",
+      "Boston",
+      "Detroit",
+      "Los Angeles"
+    ],
+    "correctAnswer": "Las Vegas",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://www.aerosmith.com/news/aerohistory--rockin--the-joint"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27082",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year were the performances on 'Rockin' the Joint' recorded?",
+    "answers": [
+      "1998",
+      "2004",
+      "2005",
+      "2002"
+    ],
+    "correctAnswer": "2002",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://musicbrainz.org/release/0eed7964-7dbd-4630-a15a-7611f7951dce"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27083",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which live album did the band release in October 2005?",
+    "answers": [
+      "Live! Bootleg",
+      "A Little South of Sanity",
+      "Rockin' the Joint",
+      "Classics Live!"
+    ],
+    "correctAnswer": "Rockin' the Joint",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://www.aerosmith.com/news/aerohistory--rockin--the-joint"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27084",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which artist joined the band for their 2005 US tour supporting 'Rockin' the Joint'?",
+    "answers": [
+      "Alice Cooper",
+      "Lenny Kravitz",
+      "Bryan Adams",
+      "Billy Idol"
+    ],
+    "correctAnswer": "Lenny Kravitz",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://blabbermouth.net/news/aerosmith-to-team-up-with-lenny-kravitz-for-u-s-tour"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27085",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year was 'Guitar Hero: Aerosmith' released?",
+    "answers": [
+      "2008",
+      "2006",
+      "2010",
+      "2012"
+    ],
+    "correctAnswer": "2008",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://investor.activision.com/news-releases/news-release-details/fans-experience-sweet-emotion-activisions-guitar-heror"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27086",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which company published 'Guitar Hero: Aerosmith'?",
+    "answers": [
+      "Electronic Arts",
+      "Ubisoft",
+      "Capcom",
+      "Activision"
+    ],
+    "correctAnswer": "Activision",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://investor.activision.com/news-releases/news-release-details/world-renowned-recording-group-aerosmith-rocks-way-guitar-heror"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27087",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Joe Perry solo instrumental appears in 'Guitar Hero: Aerosmith'?",
+    "answers": [
+      "Talk Talkin'",
+      "Push Comes to Shove",
+      "Mercy",
+      "Shakin' My Cage"
+    ],
+    "correctAnswer": "Mercy",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://www.mobygames.com/game/35214/guitar-hero-aerosmith/credits/xbox360/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27088",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which studio album did the band release in November 2012?",
+    "answers": [
+      "Honkin' on Bobo",
+      "Music from Another Dimension!",
+      "Just Push Play",
+      "Nine Lives"
+    ],
+    "correctAnswer": "Music from Another Dimension!",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27089",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which country singer duetted with Steven Tyler on 'Can't Stop Lovin' You'?",
+    "answers": [
+      "Carrie Underwood",
+      "Miranda Lambert",
+      "Faith Hill",
+      "Shania Twain"
+    ],
+    "correctAnswer": "Carrie Underwood",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27090",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which actor provided backing vocals on the 2012 track 'Freedom Fighter'?",
+    "answers": [
+      "Brad Pitt",
+      "Tom Cruise",
+      "Keanu Reeves",
+      "Johnny Depp"
+    ],
+    "correctAnswer": "Johnny Depp",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27091",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which son of a Beatle provided harmony vocals on 'Luv XXX'?",
+    "answers": [
+      "Dhani Harrison",
+      "James McCartney",
+      "Julian Lennon",
+      "Sean Lennon"
+    ],
+    "correctAnswer": "Julian Lennon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://www.grammy.com/news/in-another-dimension-with-aerosmith/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27092",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the 2012 track title: 'Street ___'.",
+    "answers": [
+      "Life",
+      "Jesus",
+      "Angel",
+      "Dreams"
+    ],
+    "correctAnswer": "Jesus",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27093",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the 2012 track title: 'Out Go the ___'.",
+    "answers": [
+      "Lights",
+      "Stars",
+      "Flames",
+      "Dreams"
+    ],
+    "correctAnswer": "Lights",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27094",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which record label issued 'Music from Another Dimension!'?",
+    "answers": [
+      "Geffen",
+      "Atlantic",
+      "Capitol",
+      "Columbia"
+    ],
+    "correctAnswer": "Columbia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27095",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did 'Music from Another Dimension!' debut at on the US Billboard 200?",
+    "answers": [
+      "9",
+      "15",
+      "5",
+      "1"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Career history",
+      "Source: https://www.grammy.com/news/in-another-dimension-with-aerosmith/"
+    ],
+    "dailyEligible": true
   }
 ];
 
