@@ -3961,7 +3961,7 @@ const questions = [
     "id": "music_26954",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which episode of 'The Simpsons' did the band make a guest appearance in 1991?",
+    "question": "In which episode of 'The Simpsons' did Aerosmith make a guest appearance in 1991?",
     "answers": [
       "Flaming Moe's",
       "Homerpalooza",
@@ -3985,7 +3985,7 @@ const questions = [
     "id": "music_26955",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which season of 'The Simpsons' featured the band's 1991 guest appearance?",
+    "question": "Which season of 'The Simpsons' featured Aerosmith's 1991 guest appearance?",
     "answers": [
       "2",
       "4",
@@ -4009,7 +4009,7 @@ const questions = [
     "id": "music_26956",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the title of the band's career-spanning box set released in 1991?",
+    "question": "What was the title of Aerosmith's 1991 Columbia-era box set?",
     "answers": [
       "Big Ones",
       "Young Lust",
@@ -4051,7 +4051,8 @@ const questions = [
       "Rock",
       "Compilations",
       "Source: https://www.allmusic.com/album/r183",
-      "Source: https://eil.com/shop/moreinfo.asp?catalogid=338705"
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=338705",
+      "Source: https://recordtribe.com/albums/aerosmith-pandora-s-box/"
     ],
     "dailyEligible": true
   },
@@ -4075,7 +4076,9 @@ const questions = [
       "American music",
       "Rock",
       "Compilations",
-      "Source: https://alvabass1967.recordtribe.com/albums/aerosmith-pandora-s-box/"
+      "Source: https://alvabass1967.recordtribe.com/albums/aerosmith-pandora-s-box/",
+      "Source: https://www.amoeba.com/ajax/album_credits.php?id=1018861",
+      "Source: https://recordtribe.com/albums/aerosmith-pandora-s-box/"
     ],
     "dailyEligible": true
   },
@@ -4083,7 +4086,7 @@ const questions = [
     "id": "music_26959",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who wrote the liner notes for the original long-box edition of 'Pandora's Box'?",
+    "question": "Which music journalist received a liner-notes credit on the original long-box edition of 'Pandora's Box'?",
     "answers": [
       "Cameron Crowe",
       "Mick Wall",
@@ -4099,7 +4102,9 @@ const questions = [
       "American music",
       "Rock",
       "Compilations",
-      "Source: https://alvabass1967.recordtribe.com/albums/aerosmith-pandora-s-box/"
+      "Source: https://alvabass1967.recordtribe.com/albums/aerosmith-pandora-s-box/",
+      "Source: https://www.amoeba.com/ajax/album_credits.php?id=1018861",
+      "Source: https://recordtribe.com/albums/aerosmith-pandora-s-box/"
     ],
     "dailyEligible": true
   },
@@ -4107,7 +4112,7 @@ const questions = [
     "id": "music_26960",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which studio album became the band's first US Billboard 200 number one in 1993?",
+    "question": "Which studio album became Aerosmith's first US Billboard 200 number one in 1993?",
     "answers": [
       "Nine Lives",
       "Permanent Vacation",
@@ -4125,7 +4130,9 @@ const questions = [
       "Charts",
       "Source: https://www.aerosmith.com/news/aerohistory---get-a-grip--30-years-later-",
       "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/",
-      "Source: https://en.wikipedia.org/wiki/Aerosmith"
+      "Source: https://en.wikipedia.org/wiki/Aerosmith",
+      "Source: https://musicchartsarchive.com/albums/aerosmith/get-a-grip",
+      "Source: https://aerosmithbackburner.com/2026/06/16/the-two-makings-of-aerosmiths-get-a-grip/"
     ],
     "dailyEligible": true
   },
@@ -4133,7 +4140,7 @@ const questions = [
     "id": "music_26961",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Who mixed the 1993 album 'Get a Grip' according to the label-supplied track credits?",
+    "question": "Who is credited as mixing engineer on 'Eat the Rich' and 'Cryin'' from Aerosmith's 1993 album 'Get a Grip'?",
     "answers": [
       "George Marino",
       "Brendan O'Brien",
@@ -4149,7 +4156,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://www.allmusic.com/album/get-a-grip-mw0000618230"
     ],
     "dailyEligible": true
   },
@@ -4173,7 +4181,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://aerosmithsetlists.com/album/17/get-a-grip",
+      "Source: https://www.allmusic.com/album/get-a-grip-mw0000618230"
     ],
     "dailyEligible": true
   },
@@ -4197,7 +4207,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://aerosmithsetlists.com/album/17/get-a-grip",
+      "Source: https://www.allmusic.com/album/get-a-grip-mw0000618230"
     ],
     "dailyEligible": true
   },
@@ -4205,7 +4217,7 @@ const questions = [
     "id": "music_26964",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which member wrote the 'Get a Grip' track 'Walk on Down' alone?",
+    "question": "Which Aerosmith member is credited as sole songwriter of 'Walk on Down'?",
     "answers": [
       "Brad Whitford",
       "Tom Hamilton",
@@ -4221,7 +4233,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://aerosmithsetlists.com/album/17/get-a-grip",
+      "Source: https://www.allmusic.com/album/get-a-grip-mw0000618230"
     ],
     "dailyEligible": true
   },
@@ -4246,7 +4260,9 @@ const questions = [
       "Rock",
       "Songwriting",
       "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
-      "Source: https://catalog.afi.com/Film/59702-WAYNES-WORLD2"
+      "Source: https://catalog.afi.com/Film/59702-WAYNES-WORLD2",
+      "Source: https://catalog.afi.com/Film/59702-WAYNES-WORLD2?cp=1&cxt=Filmography1&pos=5&sid=01558588-80ff-451f-a60e-e1328ae0b650&sr=0.17576163",
+      "Source: https://aerosmithsetlists.com/album/17/get-a-grip"
     ],
     "dailyEligible": true
   },
@@ -4270,7 +4286,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://aerosmithsetlists.com/album/17/get-a-grip",
+      "Source: https://www.allmusic.com/album/get-a-grip-mw0000618230"
     ],
     "dailyEligible": true
   },
@@ -4294,7 +4312,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://aerosmithsetlists.com/album/17/get-a-grip",
+      "Source: https://www.allmusic.com/album/get-a-grip-mw0000618230"
     ],
     "dailyEligible": true
   },
@@ -4318,7 +4338,9 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://aerosmithsetlists.com/album/17/get-a-grip",
+      "Source: https://www.allmusic.com/album/get-a-grip-mw0000618230"
     ],
     "dailyEligible": true
   },
@@ -4326,7 +4348,7 @@ const questions = [
     "id": "music_26969",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What is the title of the closing instrumental on the standard edition of 'Get a Grip'?",
+    "question": "What is the title of the final track on the standard 14-track edition of 'Get a Grip'?",
     "answers": [
       "Line Up",
       "Boogie Man",
@@ -4343,7 +4365,9 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
-      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/"
+      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/",
+      "Source: https://aerosmithsetlists.com/album/17/get-a-grip",
+      "Source: https://www.allmusic.com/album/get-a-grip-mw0000618230"
     ],
     "dailyEligible": true
   },
@@ -4351,7 +4375,7 @@ const questions = [
     "id": "music_26970",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Complete the title of the 1993 album track 'Gotta ___ It'.",
+    "question": "Complete the title of Aerosmith's 1993 album track 'Gotta ___ It'.",
     "answers": [
       "Love",
       "Feel",
@@ -4367,7 +4391,8 @@ const questions = [
       "American music",
       "Rock",
       "Missing title",
-      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba"
+      "Source: https://www.qobuz.com/gb-en/album/get-a-grip-aerosmith/muezsdiy9efba",
+      "Source: https://aerosmithsetlists.com/album/17/get-a-grip"
     ],
     "dailyEligible": true
   },
@@ -4416,7 +4441,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://www.officialcharts.com/artist/24519/aerosmith/",
-      "Source: https://hitslist.fyi/song/aerosmith-livin-on-the-edge-m07486kaggcy"
+      "Source: https://hitslist.fyi/song/aerosmith-livin-on-the-edge-m07486kaggcy",
+      "Source: https://www.officialcharts.com/songs/aerosmith-livin-on-the-edge/"
     ],
     "dailyEligible": true
   },
@@ -4441,7 +4467,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://hitslist.fyi/song/aerosmith-livin-on-the-edge-m07486kaggcy",
-      "Source: https://davesmusicdatabase.blogspot.com/1980/11/aerosmith-released-their-first-greatest.html?m=0"
+      "Source: https://davesmusicdatabase.blogspot.com/1980/11/aerosmith-released-their-first-greatest.html?m=0",
+      "Source: https://www.musicchartsarchive.com/singles/aerosmith/livin-on-the-edge"
     ],
     "dailyEligible": true
   },
@@ -4473,7 +4500,7 @@ const questions = [
     "id": "music_26975",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song won the group the 1994 Grammy for Best Rock Performance by a Duo or Group with Vocal?",
+    "question": "Which song won Aerosmith the 1994 Grammy for Best Rock Performance by a Duo or Group with Vocal?",
     "answers": [
       "Cryin'",
       "Amazing",
@@ -4490,7 +4517,8 @@ const questions = [
       "Rock",
       "Awards",
       "Source: https://www.grammy.com/artists/aerosmith/16289/",
-      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/"
+      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/",
+      "Source: https://www.grammy.com/songs/livin-on-the-edge/"
     ],
     "dailyEligible": true
   },
@@ -4498,7 +4526,7 @@ const questions = [
     "id": "music_26976",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song won the group the 1995 Grammy for Best Rock Performance by a Duo or Group with Vocal?",
+    "question": "Which song won Aerosmith the 1995 Grammy for Best Rock Performance by a Duo or Group with Vocal?",
     "answers": [
       "Cryin'",
       "Blind Man",
@@ -4515,7 +4543,8 @@ const questions = [
       "Rock",
       "Awards",
       "Source: https://www.grammy.com/artists/aerosmith/16289/",
-      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/"
+      "Source: https://www.grammy.com/news/why-aerosmith-get-a-grip-most-iconic-album-30th-anniversary-cryin-crazy/",
+      "Source: https://www.grammy.com/songs/crazy/"
     ],
     "dailyEligible": true
   },
@@ -4539,7 +4568,8 @@ const questions = [
       "American music",
       "Rock",
       "Music videos",
-      "Source: https://www.aerosmith.com/news/aerohistory--june-20--1993-cryin-"
+      "Source: https://www.aerosmith.com/news/aerohistory--june-20--1993-cryin-",
+      "Source: https://parade.com/entertainment/1993-rock-hit-with-an-iconic-aerosmith-video-launched-a-16-year-old-actress-into-teen-idol-stardom"
     ],
     "dailyEligible": true
   },
@@ -4547,7 +4577,7 @@ const questions = [
     "id": "music_26978",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which actress starred in the band's video for 'Cryin'' alongside Stephen Dorff?",
+    "question": "Which actress starred in Aerosmith's video for 'Cryin'' alongside Stephen Dorff?",
     "answers": [
       "Alicia Silverstone",
       "Winona Ryder",
@@ -4563,7 +4593,8 @@ const questions = [
       "American music",
       "Rock",
       "Music videos",
-      "Source: https://www.aerosmith.com/news/aerohistory--june-20--1993-cryin-"
+      "Source: https://www.aerosmith.com/news/aerohistory--june-20--1993-cryin-",
+      "Source: https://parade.com/entertainment/1993-rock-hit-with-an-iconic-aerosmith-video-launched-a-16-year-old-actress-into-teen-idol-stardom"
     ],
     "dailyEligible": true
   },
@@ -4587,7 +4618,8 @@ const questions = [
       "American music",
       "Rock",
       "Music videos",
-      "Source: https://www.youtube.com/watch?v=qfNmyxV2Ncw"
+      "Source: https://www.youtube.com/watch?v=qfNmyxV2Ncw",
+      "Source: https://parade.com/entertainment/1993-rock-hit-with-an-iconic-aerosmith-video-launched-a-16-year-old-actress-into-teen-idol-stardom"
     ],
     "dailyEligible": true
   },
@@ -4595,7 +4627,7 @@ const questions = [
     "id": "music_26980",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which 1993 comedy sequel features live versions of 'Dude (Looks Like a Lady)' and 'Shut Up and Dance'?",
+    "question": "Which 1993 comedy sequel features Aerosmith's live versions of 'Dude (Looks Like a Lady)' and 'Shut Up and Dance'?",
     "answers": [
       "Hot Shots! Part Deux",
       "Sister Act 2",
@@ -4612,7 +4644,8 @@ const questions = [
       "Rock",
       "Film",
       "Source: https://catalog.afi.com/Film/59702-WAYNES-WORLD2",
-      "Source: https://filmmusic.com/album/waynes-world-2/"
+      "Source: https://filmmusic.com/album/waynes-world-2/",
+      "Source: https://catalog.afi.com/Film/59702-WAYNES-WORLD2?cp=1&cxt=Filmography1&pos=5&sid=01558588-80ff-451f-a60e-e1328ae0b650&sr=0.17576163"
     ],
     "dailyEligible": true
   },
@@ -4636,7 +4669,8 @@ const questions = [
       "American music",
       "Rock",
       "Music videos",
-      "Source: https://en.wikipedia.org/wiki/Aerosmith"
+      "Source: https://en.wikipedia.org/wiki/Aerosmith",
+      "Source: https://parade.com/news/alicia-silverstone-has-fans-going-crazy-with-liv-tyler-throwback-pic"
     ],
     "dailyEligible": true
   },
