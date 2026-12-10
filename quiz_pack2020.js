@@ -8052,7 +8052,7 @@ const questions = [
     "id": "music_27115",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "How many bonus tracks were included on the one-year anniversary vinyl edition of Aerosmith and Yungblud's 'One More Time'?",
+    "question": "How many bonus tracks are listed for the announced anniversary vinyl edition of Aerosmith and Yungblud's 'One More Time', scheduled for release in February 2027?",
     "answers": [
       "4",
       "2",
@@ -9629,6 +9629,296 @@ const questions = [
       "Compilations",
       "Source: https://www.aerosmith.com/description?albumId=10",
       "Source: https://www.aerosmith.com/news/aerohistory--greatest-hits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27178",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who produced Aerosmith and Yungblud's 2025 EP 'One More Time'?",
+    "answers": [
+      "Matt Schwartz",
+      "Andrew Watt",
+      "Jack Douglas",
+      "Kevin Shirley"
+    ],
+    "correctAnswer": "Matt Schwartz",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Production",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27179",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which comedian and musician plays banjo on the Desert Road Version of Aerosmith and Yungblud's 'My Only Angel'?",
+    "answers": [
+      "Billy Connolly",
+      "Steve Martin",
+      "Jack Black",
+      "Hugh Laurie"
+    ],
+    "correctAnswer": "Steve Martin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Collaborations",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-and-steve-martin-collaborate-on-my-only-angel-desert-road-version-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27180",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Grammy category was 'My Only Angel' nominated for at the 2027 ceremony, as announced in November 2026?",
+    "answers": [
+      "Best Rock Album",
+      "Best Rock Performance",
+      "Best Rock Song",
+      "Best Alternative Music Performance"
+    ],
+    "correctAnswer": "Best Rock Song",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/songs/my-only-angel/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27181",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which US Billboard chart did 'My Only Angel' debut at number one on in 2025?",
+    "answers": [
+      "Hot 100",
+      "Hot Rock Songs",
+      "Hot Alternative Songs",
+      "Hot Hard Rock Songs"
+    ],
+    "correctAnswer": "Hot Hard Rock Songs",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-and-steve-martin-collaborate-on-my-only-angel-desert-road-version-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27182",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which artist designed the artwork for Aerosmith and Yungblud's 2025 EP 'One More Time'?",
+    "answers": [
+      "Joe Foti",
+      "Ross Halfin",
+      "Roger Dean",
+      "Hajime Sorayama"
+    ],
+    "correctAnswer": "Joe Foti",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Artwork",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records",
+      "Source: https://storeuk.aerosmith.com/products/aerosmith-yungblud-one-more-time-1-year-anniversary-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27183",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which UK chart measuring sales through independent record shops did 'One More Time' top in November 2025?",
+    "answers": [
+      "Official Streaming Chart",
+      "Official Record Store Chart",
+      "Official Download Chart",
+      "Official Rock & Metal Singles Chart"
+    ],
+    "correctAnswer": "Official Record Store Chart",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/chart-news/aerosmith-yungblud-one-more-time-number-1-album-0/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27184",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which country singer joined Aerosmith and Yungblud on a new version of 'Wild Woman' in December 2025?",
+    "answers": [
+      "Carrie Underwood",
+      "Kacey Musgraves",
+      "Lainey Wilson",
+      "Miranda Lambert"
+    ],
+    "correctAnswer": "Lainey Wilson",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Collaborations",
+      "Source: https://www.universalmusic.ca/2025/12/05/aerosmith-yungblud-lainey-wilson-share-wild-woman-lainey-wilson-version-an-electric-new-version-of-wild-woman/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27185",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Aerosmith song did Steven Tyler and Lainey Wilson perform together at the sixth Jam for Janie benefit in February 2025?",
+    "answers": [
+      "Sweet Emotion",
+      "Crazy",
+      "Amazing",
+      "Dream On"
+    ],
+    "correctAnswer": "Dream On",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.universalmusic.ca/2025/12/05/aerosmith-yungblud-lainey-wilson-share-wild-woman-lainey-wilson-version-an-electric-new-version-of-wild-woman/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27186",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the Aerosmith and Yungblud track 'A Thousand ___' from their 2025 EP.",
+    "answers": [
+      "Days",
+      "Nights",
+      "Years",
+      "Miles"
+    ],
+    "correctAnswer": "Days",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing words",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27187",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the Aerosmith and Yungblud track 'Wild ___' from their 2025 EP.",
+    "answers": [
+      "Heart",
+      "Woman",
+      "Child",
+      "Fire"
+    ],
+    "correctAnswer": "Woman",
+    "difficulty": "Easy",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing words",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27188",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which physical format of Aerosmith and Yungblud's original 'One More Time' EP included instrumental versions of all five tracks?",
+    "answers": [
+      "Standard CD",
+      "Standard black vinyl",
+      "Cassette",
+      "Standard red vinyl"
+    ],
+    "correctAnswer": "Cassette",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Releases",
+      "Source: https://storeuk.aerosmith.com/collections/aerosmith-yungblud-one-more-time-music/products/aerosmith-yungblud-one-more-time-cassette"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27189",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which month of 2025 was Aerosmith and Yungblud's 'My Only Angel' first released?",
+    "answers": [
+      "July",
+      "August",
+      "November",
+      "September"
+    ],
+    "correctAnswer": "September",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Releases",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records"
     ],
     "dailyEligible": true
   }
