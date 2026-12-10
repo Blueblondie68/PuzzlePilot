@@ -1,0 +1,1302 @@
+// A Perfect Circle — staged candidates; provisional allocation
+const questions = [
+  {
+    "id": "music_26363",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "In which US city was A Perfect Circle formed in 1999?",
+    "answers": [
+      "Seattle",
+      "Chicago",
+      "Boston",
+      "Los Angeles"
+    ],
+    "correctAnswer": "Los Angeles",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "History",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26364",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which guitarist co-founded A Perfect Circle with Maynard James Keenan?",
+    "answers": [
+      "Billy Howerdel",
+      "Troy Van Leeuwen",
+      "James Iha",
+      "Adam Jones"
+    ],
+    "correctAnswer": "Billy Howerdel",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "History",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26365",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who was the original bassist in A Perfect Circle's 1999 line-up?",
+    "answers": [
+      "Justin Chancellor",
+      "Paz Lenchantin",
+      "Jeordie White",
+      "Matt McJunkins"
+    ],
+    "correctAnswer": "Paz Lenchantin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Line-up",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26366",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Primus drummer was in A Perfect Circle's original line-up?",
+    "answers": [
+      "Jay Lane",
+      "Bryan Mantia",
+      "Tim Alexander",
+      "Josh Freese"
+    ],
+    "correctAnswer": "Tim Alexander",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Line-up",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26367",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which guitarist was in A Perfect Circle's original line-up alongside Billy Howerdel?",
+    "answers": [
+      "James Iha",
+      "Danny Lohner",
+      "Robin Finck",
+      "Troy Van Leeuwen"
+    ],
+    "correctAnswer": "Troy Van Leeuwen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Line-up",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26368",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the title of A Perfect Circle's debut album, released in 2000?",
+    "answers": [
+      "Mer de Noms",
+      "Thirteenth Step",
+      "eMOTIVe",
+      "Eat the Elephant"
+    ],
+    "correctAnswer": "Mer de Noms",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Albums",
+      "Source: https://www.allmusic.com/artist/a-perfect-circle-mn0000479149/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26369",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What is the English translation of the French album title Mer de Noms?",
+    "answers": [
+      "Book of Names",
+      "Sea of Names",
+      "Sea of Dreams",
+      "Land of Shadows"
+    ],
+    "correctAnswer": "Sea of Names",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Albums",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26370",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the UK Albums Chart peak of Mer de Noms?",
+    "answers": [
+      "80",
+      "12",
+      "55",
+      "37"
+    ],
+    "correctAnswer": "55",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26371",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the UK Albums Chart peak of Thirteenth Step?",
+    "answers": [
+      "17",
+      "55",
+      "67",
+      "37"
+    ],
+    "correctAnswer": "37",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26372",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the UK Albums Chart peak of eMOTIVe?",
+    "answers": [
+      "80",
+      "20",
+      "40",
+      "60"
+    ],
+    "correctAnswer": "80",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26373",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the UK Albums Chart peak of Eat the Elephant?",
+    "answers": [
+      "32",
+      "12",
+      "2",
+      "22"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26374",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the UK Singles Chart peak of The Hollow?",
+    "answers": [
+      "49",
+      "52",
+      "72",
+      "32"
+    ],
+    "correctAnswer": "72",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26375",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the UK Singles Chart peak of 3 Libras in January 2001?",
+    "answers": [
+      "29",
+      "59",
+      "79",
+      "49"
+    ],
+    "correctAnswer": "49",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26376",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which A Perfect Circle album topped the Official Progressive Albums Chart in July 2018?",
+    "answers": [
+      "Eat the Elephant",
+      "Mer de Noms",
+      "Thirteenth Step",
+      "eMOTIVe"
+    ],
+    "correctAnswer": "Eat the Elephant",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26377",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the UK Rock & Metal Singles Chart peak of Judith in 2000?",
+    "answers": [
+      "15",
+      "7",
+      "3",
+      "11"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26378",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "How many weeks did The Hollow spend on the UK Rock & Metal Singles Chart?",
+    "answers": [
+      "21",
+      "41",
+      "31",
+      "11"
+    ],
+    "correctAnswer": "31",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26379",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the UK Vinyl Singles Chart peak of The Doomed in March 2018?",
+    "answers": [
+      "8",
+      "12",
+      "18",
+      "2"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "UK charts",
+      "Source: https://www.officialcharts.com/artist/9182/a-perfect-circle/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26380",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which track opens Mer de Noms?",
+    "answers": [
+      "The Hollow",
+      "Magdalena",
+      "Rose",
+      "Orestes"
+    ],
+    "correctAnswer": "The Hollow",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Albums",
+      "Source: https://musicbrainz.org/release/eebc0a34-9240-4b7c-a6c9-3ffa7ace73b1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26381",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which track closes the original 12-track edition of Mer de Noms?",
+    "answers": [
+      "Thinking of You",
+      "Over",
+      "Breña",
+      "Sleeping Beauty"
+    ],
+    "correctAnswer": "Over",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Albums",
+      "Source: https://musicbrainz.org/release/eebc0a34-9240-4b7c-a6c9-3ffa7ace73b1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26382",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who played drums on the studio recording of The Hollow?",
+    "answers": [
+      "Jeff Friedl",
+      "Danny Carey",
+      "Tim Alexander",
+      "Josh Freese"
+    ],
+    "correctAnswer": "Tim Alexander",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/eebc0a34-9240-4b7c-a6c9-3ffa7ace73b1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26383",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who shared the mixing credit with Billy Howerdel on Mer de Noms?",
+    "answers": [
+      "Andy Wallace",
+      "Dave Sardy",
+      "Rich Costey",
+      "Alan Moulder"
+    ],
+    "correctAnswer": "Alan Moulder",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/eebc0a34-9240-4b7c-a6c9-3ffa7ace73b1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26384",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which member of the Lenchantin family played guest viola on 3 Libras?",
+    "answers": [
+      "Luciano Lenchantin",
+      "Paz Lenchantin",
+      "Troy Van Leeuwen",
+      "Matt McJunkins"
+    ],
+    "correctAnswer": "Luciano Lenchantin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/eebc0a34-9240-4b7c-a6c9-3ffa7ace73b1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26385",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which instrument did Paz Lenchantin play on 3 Libras?",
+    "answers": [
+      "Flute",
+      "Violin",
+      "Cello",
+      "Trumpet"
+    ],
+    "correctAnswer": "Violin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/eebc0a34-9240-4b7c-a6c9-3ffa7ace73b1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26386",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which guitarist played alongside Billy Howerdel on Sleeping Beauty?",
+    "answers": [
+      "Danny Lohner",
+      "Adam Jones",
+      "Troy Van Leeuwen",
+      "James Iha"
+    ],
+    "correctAnswer": "Troy Van Leeuwen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/eebc0a34-9240-4b7c-a6c9-3ffa7ace73b1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26387",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who played piano on the closing track Over?",
+    "answers": [
+      "Josh Freese",
+      "Alan Moulder",
+      "Troy Van Leeuwen",
+      "Billy Howerdel"
+    ],
+    "correctAnswer": "Billy Howerdel",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/eebc0a34-9240-4b7c-a6c9-3ffa7ace73b1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26388",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which track opens A Perfect Circle's Thirteenth Step?",
+    "answers": [
+      "The Package",
+      "Weak and Powerless",
+      "The Noose",
+      "Gravity"
+    ],
+    "correctAnswer": "The Package",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Albums",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26389",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which song closes the original 12-track edition of Thirteenth Step?",
+    "answers": [
+      "Crimes",
+      "Gravity",
+      "Pet",
+      "Lullaby"
+    ],
+    "correctAnswer": "Gravity",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Albums",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26390",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who mixed Thirteenth Step at The Enterprise in Burbank?",
+    "answers": [
+      "Dave Sardy",
+      "Joe Barresi",
+      "Andy Wallace",
+      "Alan Moulder"
+    ],
+    "correctAnswer": "Andy Wallace",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26391",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who is credited with digital engineering assistance on Thirteenth Step?",
+    "answers": [
+      "Frank Gryner",
+      "Dean Karr",
+      "Steven Gilmore",
+      "Steve Duda"
+    ],
+    "correctAnswer": "Steve Duda",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26392",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which musician received an additional production credit on The Noose?",
+    "answers": [
+      "Danny Lohner",
+      "James Iha",
+      "Troy Van Leeuwen",
+      "Jeordie White"
+    ],
+    "correctAnswer": "Danny Lohner",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26393",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which quartet performed strings on A Stranger?",
+    "answers": [
+      "Brodsky Quartet",
+      "The Section Quartet",
+      "Kronos Quartet",
+      "Vitamin String Quartet"
+    ],
+    "correctAnswer": "The Section Quartet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26394",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which guest vocalist appears on Lullaby from Thirteenth Step?",
+    "answers": [
+      "Tori Amos",
+      "Lisa Gerrard",
+      "Jarboe",
+      "Elizabeth Fraser"
+    ],
+    "correctAnswer": "Jarboe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26395",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which former bassist shared a songwriting credit on Gravity?",
+    "answers": [
+      "Matt McJunkins",
+      "Justin Chancellor",
+      "Billy Gould",
+      "Paz Lenchantin"
+    ],
+    "correctAnswer": "Paz Lenchantin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Songwriting",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26396",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who designed the Thirteenth Step album cover?",
+    "answers": [
+      "Steven R. Gilmore",
+      "Storm Thorgerson",
+      "Roger Dean",
+      "Anton Corbijn"
+    ],
+    "correctAnswer": "Steven R. Gilmore",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Artwork",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26397",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who is credited as photographer on Thirteenth Step?",
+    "answers": [
+      "Ross Halfin",
+      "Dean Karr",
+      "Steven Sebring",
+      "Travis Shinn"
+    ],
+    "correctAnswer": "Dean Karr",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Artwork",
+      "Source: https://musicbrainz.org/release/b1187aad-4a75-3fa3-9859-73acdc9f9cd0"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26398",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who was A Perfect Circle's bassist in the line-up promoted for eMOTIVe in 2004?",
+    "answers": [
+      "Matt McJunkins",
+      "Justin Chancellor",
+      "Jeordie White",
+      "Paz Lenchantin"
+    ],
+    "correctAnswer": "Jeordie White",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Line-up",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26399",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Smashing Pumpkins guitarist was in A Perfect Circle's 2004 line-up?",
+    "answers": [
+      "Billy Corgan",
+      "Jeff Schroeder",
+      "D'arcy Wretzky",
+      "James Iha"
+    ],
+    "correctAnswer": "James Iha",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Line-up",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26400",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which punk band originally recorded Annihilation, covered on eMOTIVe?",
+    "answers": [
+      "Crucifix",
+      "Fear",
+      "Black Flag",
+      "Bad Religion"
+    ],
+    "correctAnswer": "Crucifix",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Cover versions",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26401",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who wrote (What's So Funny 'Bout) Peace, Love and Understanding, covered on eMOTIVe?",
+    "answers": [
+      "Paul Weller",
+      "Nick Lowe",
+      "Elvis Costello",
+      "Joe Strummer"
+    ],
+    "correctAnswer": "Nick Lowe",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Cover versions",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26402",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Motown artist originally released What's Going On, later covered on eMOTIVe?",
+    "answers": [
+      "Smokey Robinson",
+      "Edwin Starr",
+      "Marvin Gaye",
+      "Stevie Wonder"
+    ],
+    "correctAnswer": "Marvin Gaye",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Cover versions",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26403",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which band originally released Freedom of Choice, covered on eMOTIVe?",
+    "answers": [
+      "Talking Heads",
+      "The Cars",
+      "The B-52's",
+      "Devo"
+    ],
+    "correctAnswer": "Devo",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Cover versions",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26404",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who wrote People Are People, as covered by A Perfect Circle on eMOTIVe?",
+    "answers": [
+      "Martin Gore",
+      "Vince Clarke",
+      "Dave Gahan",
+      "Alan Wilder"
+    ],
+    "correctAnswer": "Martin Gore",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Cover versions",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26405",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which punk band originally recorded Gimmie Gimmie Gimmie, covered on eMOTIVe?",
+    "answers": [
+      "Crucifix",
+      "Black Flag",
+      "Dead Kennedys",
+      "Fear"
+    ],
+    "correctAnswer": "Black Flag",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Cover versions",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26406",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which band originally recorded Let's Have a War, covered on eMOTIVe?",
+    "answers": [
+      "Crucifix",
+      "Minor Threat",
+      "Fear",
+      "Black Flag"
+    ],
+    "correctAnswer": "Fear",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Cover versions",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26407",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which singer-songwriter wrote Fiddle and the Drum, the closing track of eMOTIVe?",
+    "answers": [
+      "Joan Baez",
+      "Carole King",
+      "Carly Simon",
+      "Joni Mitchell"
+    ],
+    "correctAnswer": "Joni Mitchell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Cover versions",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26408",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the title of the 2004 CD and DVD companion release to eMOTIVe?",
+    "answers": [
+      "aMOTION",
+      "Three Sixty",
+      "Stone and Echo",
+      "The Package"
+    ],
+    "correctAnswer": "aMOTION",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Video releases",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26409",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which film director directed the music video for Judith?",
+    "answers": [
+      "Michel Gondry",
+      "David Fincher",
+      "David Lynch",
+      "Spike Jonze"
+    ],
+    "correctAnswer": "David Fincher",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Music videos",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26410",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who won the online contest to direct the official music video for Blue?",
+    "answers": [
+      "Steven Sebring",
+      "David Fincher",
+      "Jose Perez",
+      "Dean Karr"
+    ],
+    "correctAnswer": "Jose Perez",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Music videos",
+      "Source: https://www.universal-music.de/a-perfect-circle/biografie"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26411",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which 2013 greatest-hits compilation introduced the new song By and Down?",
+    "answers": [
+      "aMOTION",
+      "Stone and Echo",
+      "Thirteenth Step",
+      "Three Sixty"
+    ],
+    "correctAnswer": "Three Sixty",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Compilations",
+      "Source: https://www.allmusic.com/artist/a-perfect-circle-mn0000479149/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26412",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who was the outside producer recruited for Eat the Elephant?",
+    "answers": [
+      "Dave Sardy",
+      "Alan Moulder",
+      "Andy Wallace",
+      "Danny Lohner"
+    ],
+    "correctAnswer": "Dave Sardy",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Recording credits",
+      "Source: https://www.allmusic.com/artist/a-perfect-circle-mn0000479149/biography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26413",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which filmmaker created the holographic film for the deluxe edition of Eat the Elephant?",
+    "answers": [
+      "Spike Jonze",
+      "Steven Sebring",
+      "David Fincher",
+      "Dean Karr"
+    ],
+    "correctAnswer": "Steven Sebring",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Special editions",
+      "Source: https://www.grammy.com/news/exclusive-video-premiere-perfect-circle-eat-elephant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26414",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "How long was the full-album holographic film made for Eat the Elephant, according to the Recording Academy?",
+    "answers": [
+      "48 minutes",
+      "78 minutes",
+      "58 minutes",
+      "38 minutes"
+    ],
+    "correctAnswer": "58 minutes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Special editions",
+      "Source: https://www.grammy.com/news/exclusive-video-premiere-perfect-circle-eat-elephant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26415",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the title of A Perfect Circle's contribution to the 2024 Sessanta E.P.P.P.?",
+    "answers": [
+      "Starless",
+      "The Doomed",
+      "By and Down",
+      "Kindred"
+    ],
+    "correctAnswer": "Kindred",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Later releases",
+      "Source: https://www.nme.com/news/music/a-perfect-circle-working-towards-something-with-new-music-3951169"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26416",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which two other bands contributed tracks to the 2024 Sessanta E.P.P.P.?",
+    "answers": [
+      "Primus and Puscifer",
+      "Tool and Primus",
+      "Tool and Puscifer",
+      "Failure and Puscifer"
+    ],
+    "correctAnswer": "Primus and Puscifer",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Collaborations",
+      "Source: https://www.nme.com/news/music/a-perfect-circle-working-towards-something-with-new-music-3951169"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26417",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the title of A Perfect Circle's first standalone single released in 2026?",
+    "answers": [
+      "The Doomed",
+      "Starless",
+      "Kindred",
+      "To Whom It May Concern"
+    ],
+    "correctAnswer": "Starless",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Later releases",
+      "Source: https://bassmagazine.com/a-perfect-circle-releases-first-song-in-8-years-with-starless/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26418",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which London venue hosted A Perfect Circle's first UK shows in eight years in June 2026?",
+    "answers": [
+      "Eventim Apollo",
+      "O2 Forum Kentish Town",
+      "O2 Academy Brixton",
+      "Roundhouse"
+    ],
+    "correctAnswer": "O2 Academy Brixton",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Live performances",
+      "Source: https://www.nme.com/news/music/watch-a-perfect-circle-play-their-first-uk-shows-in-eight-years-setlist-footage-3949312"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26419",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which single did A Perfect Circle release on 29 September 2026?",
+    "answers": [
+      "Starless",
+      "Kindred",
+      "TalkTalk",
+      "To Whom It May Concern"
+    ],
+    "correctAnswer": "To Whom It May Concern",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Later releases",
+      "Source: https://stereogum.com/2513011/a-perfect-circle-to-whom-it-may-concern/music"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26420",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who directed the visualiser for the September 2026 single To Whom It May Concern?",
+    "answers": [
+      "RIZZ",
+      "Steven Sebring",
+      "David Fincher",
+      "Dean Karr"
+    ],
+    "correctAnswer": "RIZZ",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Music videos",
+      "Source: https://stereogum.com/2513011/a-perfect-circle-to-whom-it-may-concern/music"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26421",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which label released To Whom It May Concern in September 2026?",
+    "answers": [
+      "Atlantic",
+      "BMG",
+      "Virgin",
+      "Island"
+    ],
+    "correctAnswer": "BMG",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Record labels",
+      "Source: https://stereogum.com/2513011/a-perfect-circle-to-whom-it-may-concern/music"
+    ],
+    "dailyEligible": true
+  }
+];
+module.exports = questions;
