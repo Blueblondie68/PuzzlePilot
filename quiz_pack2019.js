@@ -3845,6 +3845,562 @@ const questions = [
       "Source: https://www.acdc.com/music/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26674",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which member of the Young family produced Stiff Upper Lip?",
+    "answers": [
+      "Angus Young",
+      "Malcolm Young",
+      "George Young",
+      "Stevie Young"
+    ],
+    "correctAnswer": "George Young",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.acdc.com/on-this-day-1999/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26675",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "At which recording studio did AC/DC begin sessions for Stiff Upper Lip in 1999?",
+    "answers": [
+      "Little Mountain Sound Studios",
+      "The Warehouse Studio",
+      "Compass Point Studios",
+      "Albert Studios"
+    ],
+    "correctAnswer": "The Warehouse Studio",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.acdc.com/on-this-day-1999/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26676",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Stiff Upper Lip?",
+    "answers": [
+      "12",
+      "2",
+      "22",
+      "32"
+    ],
+    "correctAnswer": "12",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.officialcharts.com/albums/acdc-stiff-upper-lip/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26677",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which German city was the concert for Stiff Upper Lip Live filmed?",
+    "answers": [
+      "Berlin",
+      "Hamburg",
+      "Frankfurt",
+      "Munich"
+    ],
+    "correctAnswer": "Munich",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.acdc.com/on-this-day-2001-4/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26678",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Stiff Upper Lip song title: Give It ___.",
+    "answers": [
+      "Away",
+      "Back",
+      "Up",
+      "All"
+    ],
+    "correctAnswer": "Up",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26679",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Stiff Upper Lip song title: Can't Stand ___.",
+    "answers": [
+      "Alone",
+      "Still",
+      "Tall",
+      "Aside"
+    ],
+    "correctAnswer": "Still",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26680",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who produced AC/DC's 2008 album Black Ice?",
+    "answers": [
+      "Brendan O'Brien",
+      "Rick Rubin",
+      "George Young",
+      "Mutt Lange"
+    ],
+    "correctAnswer": "Brendan O'Brien",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.nme.com/news/music/acdc-134-1336244"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26681",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many years separated the release of Stiff Upper Lip and Black Ice?",
+    "answers": [
+      "4",
+      "6",
+      "10",
+      "8"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.nme.com/news/music/acdc-134-1336244"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26682",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Canadian city was home to the studio where Black Ice was recorded?",
+    "answers": [
+      "Toronto",
+      "Montreal",
+      "Vancouver",
+      "Ottawa"
+    ],
+    "correctAnswer": "Vancouver",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.nme.com/news/music/acdc-134-1336244"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26683",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC song won Best Hard Rock Performance at the 2010 Grammy Awards?",
+    "answers": [
+      "Big Jack",
+      "War Machine",
+      "Anything Goes",
+      "Money Made"
+    ],
+    "correctAnswer": "War Machine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.grammy.com/songs/war-machine/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26684",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which Grammy category was Black Ice nominated in 2010?",
+    "answers": [
+      "Best Rock Album",
+      "Best Alternative Music Album",
+      "Best Pop Vocal Album",
+      "Best Metal Performance"
+    ],
+    "correctAnswer": "Best Rock Album",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.grammy.com/albums/black-ice/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26685",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which year was the Backtracks rarities box set released?",
+    "answers": [
+      "2003",
+      "2006",
+      "2012",
+      "2009"
+    ],
+    "correctAnswer": "2009",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://sony.mediaroom.com/2009-09-29-Columbia-Records-and-Albert-Productions-Unleash-Backtracks-the-Ultimate-AC-DC-Experience-Available-in-Two-Special-Boxed-Editions-on-Tuesday-November-10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26686",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What working piece of musical equipment housed the deluxe edition of Backtracks?",
+    "answers": [
+      "Metronome",
+      "Effects pedal",
+      "Guitar amplifier",
+      "Drum machine"
+    ],
+    "correctAnswer": "Guitar amplifier",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://sony.mediaroom.com/2009-09-29-Columbia-Records-and-Albert-Productions-Unleash-Backtracks-the-Ultimate-AC-DC-Experience-Available-in-Two-Special-Boxed-Editions-on-Tuesday-November-10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26687",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many copies of the deluxe Backtracks box set were originally announced?",
+    "answers": [
+      "5,000",
+      "50,000",
+      "15,000",
+      "100,000"
+    ],
+    "correctAnswer": "50,000",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://sony.mediaroom.com/2009-09-29-Columbia-Records-and-Albert-Productions-Unleash-Backtracks-the-Ultimate-AC-DC-Experience-Available-in-Two-Special-Boxed-Editions-on-Tuesday-November-10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26688",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the title of the exclusive concert DVD in the deluxe Backtracks collection?",
+    "answers": [
+      "Live at the Circus Krone",
+      "Live at Donington",
+      "Live at River Plate",
+      "Stiff Upper Lip Live"
+    ],
+    "correctAnswer": "Live at the Circus Krone",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://sony.mediaroom.com/2009-09-29-Columbia-Records-and-Albert-Productions-Unleash-Backtracks-the-Ultimate-AC-DC-Experience-Available-in-Two-Special-Boxed-Editions-on-Tuesday-November-10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26689",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many pages were in the hardback book included in the deluxe Backtracks box set?",
+    "answers": [
+      "64",
+      "124",
+      "224",
+      "164"
+    ],
+    "correctAnswer": "164",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.wired.com/2009/10/acdc-amplifier-box-set/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26690",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which numbered disc of the Family Jewels video collection made its debut in Backtracks?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://sony.mediaroom.com/2009-09-29-Columbia-Records-and-Albert-Productions-Unleash-Backtracks-the-Ultimate-AC-DC-Experience-Available-in-Two-Special-Boxed-Editions-on-Tuesday-November-10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26691",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many CDs of live rarities were included in the deluxe edition of Backtracks?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://sony.mediaroom.com/2009-09-29-Columbia-Records-and-Albert-Productions-Unleash-Backtracks-the-Ultimate-AC-DC-Experience-Available-in-Two-Special-Boxed-Editions-on-Tuesday-November-10"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26692",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many songs were included on the standard AC/DC Iron Man 2 soundtrack album?",
+    "answers": [
+      "15",
+      "10",
+      "12",
+      "20"
+    ],
+    "correctAnswer": "15",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.acdc.com/music/iron-man-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26693",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC song from 2008 is included on the Iron Man 2 soundtrack album?",
+    "answers": [
+      "Big Jack",
+      "Money Made",
+      "Decibel",
+      "War Machine"
+    ],
+    "correctAnswer": "War Machine",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.acdc.com/music/iron-man-2/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26694",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which South American city was Live at River Plate recorded in December 2009?",
+    "answers": [
+      "Santiago",
+      "Lima",
+      "Buenos Aires",
+      "Rio de Janeiro"
+    ],
+    "correctAnswer": "Buenos Aires",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.acdc.com/ac-dc-at-estadio-de-river-plate-2009/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26695",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many nights did AC/DC play at River Plate Stadium in December 2009?",
+    "answers": [
+      "1",
+      "3",
+      "2",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://www.acdc.com/ac-dc-at-estadio-de-river-plate-2009/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26696",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What colour was the limited UK and European triple vinyl edition of Live at River Plate?",
+    "answers": [
+      "Red",
+      "Blue",
+      "White",
+      "Green"
+    ],
+    "correctAnswer": "Red",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://shop.acdc.com/products/ac-slash-dc-live-at-river-plate-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26697",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many tracks were on the triple vinyl edition of Live at River Plate?",
+    "answers": [
+      "12",
+      "15",
+      "25",
+      "19"
+    ],
+    "correctAnswer": "19",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Source: https://shop.acdc.com/products/ac-slash-dc-live-at-river-plate-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26698",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Complete the Black Ice song title: Rock N Roll ___.",
+    "answers": [
+      "Party",
+      "Road",
+      "Dream",
+      "Night"
+    ],
+    "correctAnswer": "Dream",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "2000–2012",
+      "Missing words",
+      "Song titles",
+      "Source: https://www.acdc.com/music/black-ice"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
