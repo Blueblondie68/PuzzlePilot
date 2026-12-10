@@ -1610,7 +1610,7 @@ const questions = [
     "id": "music_26436",
     "category": "Music",
     "topic": "A Perfect Circle",
-    "question": "Which track received a Frosted Yogurt mix by James Iha and Geoff Sanoff on aMOTION?",
+    "question": "Which track received a Frosted Yogurt mix by James Iha on aMOTION?",
     "answers": [
       "The Outsider",
       "Judith",
@@ -1624,7 +1624,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Remixes",
-      "Source: https://musicbrainz.org/release/eeff0891-3c7c-4bf2-b98a-911f48a96296"
+      "Source: https://en.wikipedia.org/wiki/Amotion"
     ],
     "dailyEligible": true
   },
@@ -1911,6 +1911,512 @@ const questions = [
       "Artist: A Perfect Circle",
       "Recording credits",
       "Source: https://recordtribe.com/albums/a-perfect-circle-eat-the-elephant/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26450",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which song appeared as a demo on the original UK four-track Judith 7-inch EP?",
+    "answers": [
+      "Thomas",
+      "Over",
+      "Orestes",
+      "Rose"
+    ],
+    "correctAnswer": "Orestes",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Singles",
+      "Source: https://eil.com/shop/wanted.asp?artist=a-perfect-circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26451",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "At which Los Angeles venue were the live versions of Magdalena and Breña on the original UK Judith EP recorded?",
+    "answers": [
+      "Troubadour",
+      "Roxy Theatre",
+      "Whisky a Go Go",
+      "Key Club"
+    ],
+    "correctAnswer": "Key Club",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Live recordings",
+      "Source: https://eil.com/shop/wanted.asp?artist=a-perfect-circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26452",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which mix of The Hollow appeared on the original UK enhanced CD single VUSDX181?",
+    "answers": [
+      "The Bunk Mix",
+      "Feel My Ice Dub Mix",
+      "Bird Shake Mix",
+      "Frosted Yogurt Mix"
+    ],
+    "correctAnswer": "The Bunk Mix",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Remixes",
+      "Source: https://eil.com/shop/wanted.asp?artist=a-perfect-circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26453",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which track appeared in a live Phoenix recording alongside the All Main Courses mix on the second 3 Libras CD single?",
+    "answers": [
+      "Orestes",
+      "Sleeping Beauty",
+      "Rose",
+      "Thomas"
+    ],
+    "correctAnswer": "Sleeping Beauty",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Singles",
+      "Source: https://en.wikipedia.org/wiki/3_Libras"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26454",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "In which time signature is the original album recording of 3 Libras performed?",
+    "answers": [
+      "5/4",
+      "7/8",
+      "6/8",
+      "4/4"
+    ],
+    "correctAnswer": "6/8",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Musical composition",
+      "Source: https://en.wikipedia.org/wiki/3_Libras"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26455",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Bristol group supplied the All Main Courses mix of 3 Libras?",
+    "answers": [
+      "Portishead",
+      "Morcheeba",
+      "Tricky",
+      "Massive Attack"
+    ],
+    "correctAnswer": "Massive Attack",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Remixes",
+      "Source: https://en.wikipedia.org/wiki/Amotion"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26456",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which guitarist from Limp Bizkit shared the remix credit for the Tilling My Grave mix of Weak and Powerless?",
+    "answers": [
+      "Wes Borland",
+      "Mike Smith",
+      "Terry Balsamo",
+      "John Otto"
+    ],
+    "correctAnswer": "Wes Borland",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Remixes",
+      "Source: https://en.wikipedia.org/wiki/Amotion"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26457",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which track received the Bird Shake mix by James Iha and Geoff Sanoff on aMOTION?",
+    "answers": [
+      "3 Libras",
+      "Blue",
+      "The Hollow",
+      "Judith"
+    ],
+    "correctAnswer": "Blue",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Remixes",
+      "Source: https://en.wikipedia.org/wiki/Amotion"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26458",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which original band member supplied the Constantly Consuming mix of The Hollow?",
+    "answers": [
+      "Troy Van Leeuwen",
+      "Josh Freese",
+      "Paz Lenchantin",
+      "Tim Alexander"
+    ],
+    "correctAnswer": "Paz Lenchantin",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Remixes",
+      "Source: https://en.wikipedia.org/wiki/Amotion"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26459",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who worked with Troy Van Leeuwen on The Bunk Mix of The Hollow?",
+    "answers": [
+      "Danny Lohner",
+      "Joshua Eustis",
+      "James Iha",
+      "Josh Abraham"
+    ],
+    "correctAnswer": "Josh Abraham",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Remixes",
+      "Source: https://en.wikipedia.org/wiki/Amotion"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26460",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which song was included as a live performance video on the original aMOTION DVD?",
+    "answers": [
+      "The Noose",
+      "Gravity",
+      "The Package",
+      "Magdalena"
+    ],
+    "correctAnswer": "The Noose",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Video releases",
+      "Source: https://en.wikipedia.org/wiki/Amotion"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26461",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which directing duo made the music video for Weak and Powerless?",
+    "answers": [
+      "The Duffer Brothers",
+      "The Brothers Strause",
+      "The Hughes Brothers",
+      "The Wachowskis"
+    ],
+    "correctAnswer": "The Brothers Strause",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Music videos",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26462",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the US Billboard Hot 100 peak of The Outsider?",
+    "answers": [
+      "59",
+      "69",
+      "79",
+      "49"
+    ],
+    "correctAnswer": "79",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "US charts",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26463",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the Australian singles chart peak of Judith?",
+    "answers": [
+      "15",
+      "35",
+      "45",
+      "25"
+    ],
+    "correctAnswer": "25",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26464",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "What was the New Zealand singles chart peak of Judith?",
+    "answers": [
+      "34",
+      "14",
+      "24",
+      "44"
+    ],
+    "correctAnswer": "34",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "International charts",
+      "Source: https://en.wikipedia.org/wiki/A_Perfect_Circle_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26465",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "How many consecutive weeks did Starless spend at number one on Billboard's Mainstream Rock Airplay chart in October 2026?",
+    "answers": [
+      "5",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "US charts",
+      "Source: https://www.bmg.com/news/tank-a-perfect-circle-and-john-morgan-top-the-radio-charts"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26466",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which A Perfect Circle single became the band's first Billboard Mainstream Rock Airplay chart-topper in nearly 23 years in October 2026?",
+    "answers": [
+      "To Whom It May Concern",
+      "The Doomed",
+      "Starless",
+      "Kindred"
+    ],
+    "correctAnswer": "Starless",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "US charts",
+      "Source: https://www.bmg.com/news/tank-a-perfect-circle-and-john-morgan-top-the-radio-charts"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26467",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Canadian album certification was awarded to Mer de Noms on 6 March 2001?",
+    "answers": [
+      "Gold",
+      "Double platinum",
+      "Diamond",
+      "Platinum"
+    ],
+    "correctAnswer": "Platinum",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=+A+Perfect+Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26468",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which Canadian certification did Thirteenth Step receive on 3 November 2003?",
+    "answers": [
+      "Gold",
+      "Platinum",
+      "Double platinum",
+      "Diamond"
+    ],
+    "correctAnswer": "Gold",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=+A+Perfect+Circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26469",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "At what position did Eat the Elephant debut on the Australian ARIA Albums Chart in 2018?",
+    "answers": [
+      "8",
+      "2",
+      "4",
+      "6"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "International charts",
+      "Source: https://www.aria.com.au/charts/news/j-coles-kod-debuts-at-1"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26470",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which live album celebrates Maynard James Keenan's 50th birthday with performances by A Perfect Circle, Failure and Puscifer?",
+    "answers": [
+      "Three Sixty",
+      "Sessanta E.P.P.P.",
+      "Cinquanta",
+      "Stone and Echo"
+    ],
+    "correctAnswer": "Cinquanta",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Live releases",
+      "Source: https://puscifer.com/products/cinquanta-a-50th-birthday-celebration-for-maynard-james-keenan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26471",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "In which city were the performances featured on Cinquanta recorded in 2014?",
+    "answers": [
+      "Phoenix",
+      "Las Vegas",
+      "Seattle",
+      "Los Angeles"
+    ],
+    "correctAnswer": "Los Angeles",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Live releases",
+      "Source: https://puscifer.com/products/cinquanta-a-50th-birthday-celebration-for-maynard-james-keenan"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26472",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which band performs The Nurse Who Loved Me on the live album Cinquanta?",
+    "answers": [
+      "Failure",
+      "A Perfect Circle",
+      "Puscifer",
+      "Primus"
+    ],
+    "correctAnswer": "Failure",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Live releases",
+      "Source: https://puscifer.com/products/cinquanta-a-50th-birthday-celebration-for-maynard-james-keenan"
     ],
     "dailyEligible": true
   }
