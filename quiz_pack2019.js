@@ -5005,6 +5005,600 @@ const questions = [
       "Source: https://www.nme.com/news/music/watch-dave-grohl-join-ac-dc-highway-to-hell-power-up-3972071"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26726",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which year were AC/DC inducted into the Rock & Roll Hall of Fame?",
+    "answers": [
+      "1998",
+      "2003",
+      "2008",
+      "2013"
+    ],
+    "correctAnswer": "2003",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://rockhall.com/inductees/acdc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26727",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Aerosmith singer inducted AC/DC into the Rock & Roll Hall of Fame?",
+    "answers": [
+      "Steven Tyler",
+      "Joe Perry",
+      "Brad Whitford",
+      "Tom Hamilton"
+    ],
+    "correctAnswer": "Steven Tyler",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://rockhall.com/inductees/acdc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26728",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which former lead singer was posthumously inducted into the Rock & Roll Hall of Fame as a member of AC/DC in 2003?",
+    "answers": [
+      "Dave Evans",
+      "Brian Johnson",
+      "Angus Young",
+      "Bon Scott"
+    ],
+    "correctAnswer": "Bon Scott",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://rockhall.com/inductees/acdc/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26729",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "In which year were AC/DC among the inaugural ARIA Hall of Fame inductees?",
+    "answers": [
+      "1985",
+      "1992",
+      "1988",
+      "1998"
+    ],
+    "correctAnswer": "1988",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://www.aria.com.au/hall-of-fame/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26730",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC album received the band's first Grammy nomination in 1989?",
+    "answers": [
+      "Fly on the Wall",
+      "Blow Up Your Video",
+      "Who Made Who",
+      "The Razors Edge"
+    ],
+    "correctAnswer": "Blow Up Your Video",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://www.grammy.com/artists/acdc/7121/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26731",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC song was nominated for Best Hard Rock Performance with Vocal at the 1992 Grammy Awards?",
+    "answers": [
+      "Moneytalks",
+      "Thunderstruck",
+      "Are You Ready",
+      "Big Gun"
+    ],
+    "correctAnswer": "Moneytalks",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://www.grammy.com/artists/acdc/7121/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26732",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC song was nominated for Best Hard Rock Performance with Vocal at the 1994 Grammy Awards?",
+    "answers": [
+      "Moneytalks",
+      "Big Gun",
+      "Hard as a Rock",
+      "Highway to Hell"
+    ],
+    "correctAnswer": "Highway to Hell",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://www.grammy.com/artists/acdc/7121/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26733",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which Black Ice single was nominated for Best Rock Performance by a Duo or Group with Vocals at the 2009 Grammy Awards?",
+    "answers": [
+      "Big Jack",
+      "War Machine",
+      "Rock N Roll Train",
+      "Anything Goes"
+    ],
+    "correctAnswer": "Rock N Roll Train",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://www.grammy.com/artists/acdc/7121/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26734",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC album was nominated for Best Rock Album at the 2022 Grammy Awards?",
+    "answers": [
+      "Rock or Bust",
+      "Power Up",
+      "Black Ice",
+      "Stiff Upper Lip"
+    ],
+    "correctAnswer": "Power Up",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://www.grammy.com/artists/acdc/7121/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26735",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC single was nominated for both Best Rock Performance and Best Music Video at the 2022 Grammy Awards?",
+    "answers": [
+      "Shot in the Dark",
+      "Realize",
+      "Demon Fire",
+      "Through the Mists of Time"
+    ],
+    "correctAnswer": "Shot in the Dark",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://www.grammy.com/artists/acdc/7121/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26736",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Who directed the Grammy-nominated music video for AC/DC's Shot in the Dark?",
+    "answers": [
+      "Wayne Isham",
+      "Russell Mulcahy",
+      "David Fincher",
+      "David Mallet"
+    ],
+    "correctAnswer": "David Mallet",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Music videos",
+      "Source: https://www.grammy.com/news/best-music-video-nominees-nominations-2022-grammys-awards-64th-ac-dc-jon-batiste-tony-bennett-lady-gaga-justin-bieber-daniel-caesar-giveon-billie/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26737",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC album won both Best Rock Album and Highest Selling Album at the 2009 ARIA Awards?",
+    "answers": [
+      "Stiff Upper Lip",
+      "Rock or Bust",
+      "Black Ice",
+      "Power Up"
+    ],
+    "correctAnswer": "Black Ice",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Awards",
+      "Source: https://www.aria.com.au/awards/past-winners/2009"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26738",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "How many Australian number-one albums had AC/DC achieved when Power Up topped the chart in November 2020?",
+    "answers": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Australian charts",
+      "Source: https://www.aria.com.au/charts/news/ac/dc-return-to-claim-six-australian-1-album-with-pwr/up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26739",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which 1992 AC/DC release reached number one in Australia in November that year?",
+    "answers": [
+      "Live",
+      "The Razors Edge",
+      "Bonfire",
+      "Ballbreaker"
+    ],
+    "correctAnswer": "Live",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Australian charts",
+      "Source: https://www.aria.com.au/charts/news/ac/dc-return-to-claim-six-australian-1-album-with-pwr/up"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26740",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of Black Ice in 2008?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/acdc-black-ice/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26741",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the UK Albums Chart peak of AC/DC's Iron Man 2 soundtrack in 2010?",
+    "answers": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "correctAnswer": "1",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "UK charts",
+      "Source: https://www.officialcharts.com/albums/acdc-iron-man-2-ost/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26742",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which song gave AC/DC their first number-one Billboard Mainstream Rock Airplay hit in 20 years in 2020?",
+    "answers": [
+      "Realize",
+      "Shot in the Dark",
+      "Demon Fire",
+      "Systems Down"
+    ],
+    "correctAnswer": "Shot in the Dark",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "US charts",
+      "Source: https://www.grammy.com/news/for-the-record-how-acdc-power-up-continues-electrifying-legacy/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26743",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the B-side of AC/DC's original 1976 Australian Jailbreak single?",
+    "answers": [
+      "Fling Thing",
+      "Rocker",
+      "R.I.P. (Rock in Peace)",
+      "Carry Me Home"
+    ],
+    "correctAnswer": "Fling Thing",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1976-8/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26744",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which traditional Scottish tune was adapted by AC/DC as Fling Thing?",
+    "answers": [
+      "Auld Lang Syne",
+      "Scotland the Brave",
+      "The Skye Boat Song",
+      "Loch Lomond"
+    ],
+    "correctAnswer": "Loch Lomond",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Rarities",
+      "Source: https://www.acdc.com/on-this-day-1976-8/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26745",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which song was the B-side of the original 1977 Australian Dog Eat Dog single?",
+    "answers": [
+      "Rocker",
+      "Fling Thing",
+      "Carry Me Home",
+      "Cold Hearted Man"
+    ],
+    "correctAnswer": "Carry Me Home",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/otd-1977-ac-dc-let-there-be-rock-released-in-australia/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26746",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the B-side of the 1978 UK single Rock 'n' Roll Damnation?",
+    "answers": [
+      "Riff Raff",
+      "Sin City",
+      "Gimme a Bullet",
+      "Gone Shootin'"
+    ],
+    "correctAnswer": "Sin City",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1978-4/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26747",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the B-side of AC/DC's 1979 UK single Girls Got Rhythm?",
+    "answers": [
+      "Get It Hot",
+      "Night Prowler",
+      "Touch Too Much",
+      "Shot Down in Flames"
+    ],
+    "correctAnswer": "Get It Hot",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1979-13/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26748",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the B-side of the 1980 US single Back in Black?",
+    "answers": [
+      "Hells Bells",
+      "Shoot to Thrill",
+      "Shake a Leg",
+      "What Do You Do for Money Honey"
+    ],
+    "correctAnswer": "What Do You Do for Money Honey",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1980-14/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26749",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the B-side of AC/DC's 1985 UK single Danger?",
+    "answers": [
+      "Stand Up",
+      "Sink the Pink",
+      "Back in Business",
+      "Send for the Man"
+    ],
+    "correctAnswer": "Back in Business",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1985-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26750",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which 1983 single was AC/DC's first picture disc single, according to the band's official archive?",
+    "answers": [
+      "Nervous Shakedown",
+      "Guns for Hire",
+      "Danger",
+      "Who Made Who"
+    ],
+    "correctAnswer": "Guns for Hire",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "Vinyl editions",
+      "Source: https://www.acdc.com/on-this-day-1983-3/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26751",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "What was the B-side of the 1985 US Shake Your Foundations single?",
+    "answers": [
+      "Send for the Man",
+      "Danger",
+      "Back in Business",
+      "Stand Up"
+    ],
+    "correctAnswer": "Send for the Man",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1985-4/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26752",
+    "category": "Music",
+    "topic": "AC/DC",
+    "question": "Which AC/DC song's live recording was the B-side of the original 1982 Australian For Those About to Rock single?",
+    "answers": [
+      "Live Wire",
+      "Rocker",
+      "High Voltage",
+      "Let There Be Rock"
+    ],
+    "correctAnswer": "Let There Be Rock",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "AC/DC",
+      "Artist: AC/DC",
+      "B-sides",
+      "Source: https://www.acdc.com/on-this-day-1982-3/"
+    ],
+    "dailyEligible": true
   }
 ];
 module.exports = questions;
