@@ -7256,6 +7256,593 @@ const questions = [
       "Source: https://www.grammy.com/news/in-another-dimension-with-aerosmith/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27096",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the name of Joe Perry's basement recording studio where he recorded his self-titled 2005 solo album?",
+    "answers": [
+      "The BoneYard",
+      "The Hit Factory",
+      "The Warehouse",
+      "The Power Station"
+    ],
+    "correctAnswer": "The BoneYard",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Solo projects",
+      "Source: https://joeperry.com/bio/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27097",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which Grammy category was Joe Perry nominated for 'Mercy' in 2006?",
+    "answers": [
+      "Best Rock Song",
+      "Best Hard Rock Performance",
+      "Best Rock Album",
+      "Best Rock Instrumental Performance"
+    ],
+    "correctAnswer": "Best Rock Instrumental Performance",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/awards/categories/best-rock-instrumental-performance/2006/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27098",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which solo album did Joe Perry release in 2009?",
+    "answers": [
+      "Let the Music Do the Talking",
+      "Once a Rocker, Always a Rocker",
+      "Have Guitar, Will Travel",
+      "Sweetzerland Manifesto"
+    ],
+    "correctAnswer": "Have Guitar, Will Travel",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Solo projects",
+      "Source: https://joeperry.com/bio/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27099",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of Joe Perry's solo album released in January 2018?",
+    "answers": [
+      "I've Got the Rock 'n' Rolls Again",
+      "Sweetzerland Manifesto",
+      "Have Guitar, Will Travel",
+      "Joe Perry"
+    ],
+    "correctAnswer": "Sweetzerland Manifesto",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Solo projects",
+      "Source: https://joeperry.com/joe-perrys-new-cd-released-11918/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27100",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Cheap Trick vocalist collaborated on Joe Perry's 2018 album 'Sweetzerland Manifesto'?",
+    "answers": [
+      "Robin Zander",
+      "Rick Nielsen",
+      "Tom Petersson",
+      "Bun E. Carlos"
+    ],
+    "correctAnswer": "Robin Zander",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Collaborations",
+      "Source: https://joeperry.com/joe-perrys-new-cd-released-11918/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27101",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which former New York Dolls frontman collaborated on Joe Perry's 2018 solo album?",
+    "answers": [
+      "Johnny Thunders",
+      "Sylvain Sylvain",
+      "Arthur Kane",
+      "David Johansen"
+    ],
+    "correctAnswer": "David Johansen",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Collaborations",
+      "Source: https://joeperry.com/joe-perrys-new-cd-released-11918/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27102",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of Steven Tyler's debut solo studio album in 2016?",
+    "answers": [
+      "Living the Dream",
+      "Love Is Your Name",
+      "We're All Somebody from Somewhere",
+      "Somewhere Down the Road"
+    ],
+    "correctAnswer": "We're All Somebody from Somewhere",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Solo projects",
+      "Source: https://www.officialcharts.com/albums/steven-tyler-were-all-somebody-from-somewhere/",
+      "Source: https://en.wikipedia.org/wiki/We%27re_All_Somebody_from_Somewhere"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27103",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which genre did Steven Tyler explore on his 2016 debut solo album?",
+    "answers": [
+      "Electronic dance music",
+      "Country",
+      "Reggae",
+      "Jazz fusion"
+    ],
+    "correctAnswer": "Country",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Solo projects",
+      "Source: https://www.officialcharts.com/albums/steven-tyler-were-all-somebody-from-somewhere/",
+      "Source: https://en.wikipedia.org/wiki/We%27re_All_Somebody_from_Somewhere"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27104",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which producer from their 1970s albums returned to co-produce most of 'Music from Another Dimension!'?",
+    "answers": [
+      "Jack Douglas",
+      "Bruce Fairbairn",
+      "Kevin Shirley",
+      "Ted Templeman"
+    ],
+    "correctAnswer": "Jack Douglas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://joeperry.com/bio/",
+      "Source: https://www.qobuz.com/us-en/album/music-from-another-dimension-aerosmith/pgshluguyzvja"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27105",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 2012 single originated as an outtake from the 'Get a Grip' recording sessions?",
+    "answers": [
+      "Oh Yeah",
+      "Lover Alot",
+      "What Could Have Been Love",
+      "Legendary Child"
+    ],
+    "correctAnswer": "Legendary Child",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording history",
+      "Source: https://blabbermouth.net/news/aerosmith-new-album-title-revealed-first-single-available-for-streaming"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27106",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the name of the band's 2012 tour on which 'Oh Yeah' and 'Legendary Child' were performed?",
+    "answers": [
+      "Blue Army Tour",
+      "Peace Out Tour",
+      "Global Warming Tour",
+      "Aero-Vederci Baby! Tour"
+    ],
+    "correctAnswer": "Global Warming Tour",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.prnewswire.com/news-releases/aerosmith-to-release-music-from-another-dimension-november-6-on-columbia-records-167696225.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27107",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which city hosted the opening show of the band's 2023 Peace Out farewell tour?",
+    "answers": [
+      "Seattle",
+      "Philadelphia",
+      "Boston",
+      "Toronto"
+    ],
+    "correctAnswer": "Philadelphia",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.aerosmith.com/news/tickets-on-sale-today--peace-out---let--------s-go-crazy-one-last-time"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27108",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year did the band announce its retirement from touring following Steven Tyler's vocal injury?",
+    "answers": [
+      "2024",
+      "2022",
+      "2023",
+      "2025"
+    ],
+    "correctAnswer": "2024",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.aerosmith.com/news/important-touring-announcement"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27109",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which British musician collaborated with Aerosmith on the 2025 EP 'One More Time'?",
+    "answers": [
+      "Sam Fender",
+      "Ed Sheeran",
+      "Lewis Capaldi",
+      "Yungblud"
+    ],
+    "correctAnswer": "Yungblud",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Collaborations",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records",
+      "Source: https://www.officialcharts.com/albums/aerosmithyungblud-one-more-time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27110",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "How many tracks were included on the original edition of 'One More Time'?",
+    "answers": [
+      "6",
+      "8",
+      "5",
+      "4"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "EPs",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records",
+      "Source: https://www.officialcharts.com/albums/aerosmithyungblud-one-more-time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27111",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which older Aerosmith song was newly remixed for their 2025 collaborative EP?",
+    "answers": [
+      "Walk This Way",
+      "Back in the Saddle",
+      "Dream On",
+      "Sweet Emotion"
+    ],
+    "correctAnswer": "Back in the Saddle",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "EPs",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27112",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which record label released the 2025 EP 'One More Time'?",
+    "answers": [
+      "Capitol",
+      "Columbia",
+      "Geffen",
+      "Atlantic"
+    ],
+    "correctAnswer": "Capitol",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "EPs",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records",
+      "Source: https://www.officialcharts.com/albums/aerosmithyungblud-one-more-time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27113",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year did Aerosmith achieve their first UK Official Albums Chart number one?",
+    "answers": [
+      "1989",
+      "1993",
+      "2001",
+      "2025"
+    ],
+    "correctAnswer": "2025",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/chart-news/aerosmith-yungblud-one-more-time-number-1-album-0/",
+      "Source: https://www.officialcharts.com/albums/aerosmithyungblud-one-more-time/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27114",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the lead single from the 2025 EP: 'My Only ___'.",
+    "answers": [
+      "Love",
+      "Dream",
+      "Angel",
+      "Friend"
+    ],
+    "correctAnswer": "Angel",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmith.com/news/aerosmith-yungblud-s-collaborative-ep-one-more-time-out-today-via-capitol-records",
+      "Source: https://storeuk.aerosmith.com/products/aerosmith-yungblud-one-more-time-1-year-anniversary-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27115",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "How many bonus tracks were added to the one-year anniversary vinyl edition of 'One More Time'?",
+    "answers": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "EP editions",
+      "Source: https://storeuk.aerosmith.com/products/aerosmith-yungblud-one-more-time-1-year-anniversary-vinyl"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27116",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which of the band's studio albums received a 'Legendary Edition' reissue in March 2026?",
+    "answers": [
+      "Aerosmith",
+      "Get Your Wings",
+      "Rocks",
+      "Pump"
+    ],
+    "correctAnswer": "Aerosmith",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Reissues",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27117",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which venue supplied the vintage live recordings included in the 2026 deluxe edition of the band's debut album?",
+    "answers": [
+      "Max's Kansas City",
+      "The Marquee",
+      "CBGB",
+      "Paul's Mall"
+    ],
+    "correctAnswer": "Paul's Mall",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Reissues",
+      "Source: https://www.aerosmith.com/news/aerosmith-celebrate-five-decades-of-groundbreaking-self-titled-debut-album-with-new-aerosmith-legendary-edition-out-now"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27118",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Los Angeles venue hosted the 'California, Dream On: Aerosmith & Friends' concerts in 2026?",
+    "answers": [
+      "Greek Theatre",
+      "Dodger Stadium",
+      "Hollywood Bowl",
+      "The Forum"
+    ],
+    "correctAnswer": "Hollywood Bowl",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.aerosmith.com/news/california-dream-on-aerosmith-friends",
+      "Source: https://www.ticketmaster.com/aerosmith-tickets/artist/734396?tt_scene=anchor_view",
+      "Source: https://www.latimes.com/entertainment-arts/music/story/2026-10-30/aerosmith-hollywood-bowl-california-dream-on-steven-tyler"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27119",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "How many nights were included in the 'California, Dream On: Aerosmith & Friends' concert celebration in 2026?",
+    "answers": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctAnswer": "2",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://www.aerosmith.com/news/california-dream-on-aerosmith-friends",
+      "Source: https://www.ticketmaster.com/aerosmith-tickets/artist/734396?tt_scene=anchor_view"
+    ],
+    "dailyEligible": true
   }
 ];
 
