@@ -11216,7 +11216,8 @@ const questions = [
       "American music",
       "Rock",
       "Certifications",
-      "Source: https://www.aerosmith.com/news/aerohistory--greatest-hits"
+      "Source: https://www.aerosmith.com/news/aerohistory--greatest-hits",
+      "Source: https://blabbermouth.net/news/aerosmith-greatest-hits-reaches-11-million-mark"
     ],
     "dailyEligible": true
   },
@@ -11240,7 +11241,8 @@ const questions = [
       "American music",
       "Rock",
       "Certifications",
-      "Source: https://www.aerosmith.com/news?n_id=2503"
+      "Source: https://www.aerosmith.com/news?n_id=2503",
+      "Source: https://www.aerosmith.com/news/aerohistory-rocks-"
     ],
     "dailyEligible": true
   },
@@ -11264,7 +11266,9 @@ const questions = [
       "American music",
       "Rock",
       "Television",
-      "Source: https://www.aerosmith.com/news?n_id=2676"
+      "Source: https://www.aerosmith.com/news?n_id=2676",
+      "Source: https://www.aerosmith.com/news/aerosmith--jimmy-fallon---the-roots-sing--walk-this-way-",
+      "Source: https://headlineplanet.com/home/2018/09/11/first-look-aerosmith-performs-classroom-instruments-wednesdays-tonight-show/"
     ],
     "dailyEligible": true
   },
@@ -11272,7 +11276,7 @@ const questions = [
     "id": "music_27244",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which song by Post Malone featuring 21 Savage formed part of their joint performance with Aerosmith at the 2018 MTV Video Music Awards?",
+    "question": "Which Post Malone and 21 Savage hit opened the closing performance of the 2018 MTV Video Music Awards, before Aerosmith joined the set?",
     "answers": [
       "Rockstar",
       "Congratulations",
@@ -11288,7 +11292,81 @@ const questions = [
       "American music",
       "Rock",
       "Live performances",
-      "Source: https://www.aerosmith.com/news?n_id=2462"
+      "Source: https://www.aerosmith.com/news?n_id=2462",
+      "Source: https://www.aerosmith.com/news/aerosmith--post-malone-and-21-savage-dominate-the-2018-video-music-awards-",
+      "Source: https://www.guitarworld.com/news/watch-aerosmith-and-post-malone-duet-on-dream-on-toys-in-the-attic-at-mtv-vmas"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27245",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the highest Canadian album certification awarded to Aerosmith's live album 'A Little South of Sanity' on 20 October 1998?",
+    "answers": [
+      "Gold",
+      "Platinum",
+      "Double platinum",
+      "Triple platinum"
+    ],
+    "correctAnswer": "Platinum",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27246",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Aerosmith video compilation received a Canadian platinum video certification on 1 December 1994?",
+    "answers": [
+      "Permanent Vacation 3x5",
+      "The Making of Pump",
+      "Big Ones You Can Look At",
+      "Video Scrapbook"
+    ],
+    "correctAnswer": "Big Ones You Can Look At",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27247",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the highest Canadian album certification awarded to Aerosmith's original 'Greatest Hits' compilation on 27 February 1997?",
+    "answers": [
+      "Double platinum",
+      "Gold",
+      "Triple platinum",
+      "Platinum"
+    ],
+    "correctAnswer": "Platinum",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://musiccanada.com/gold-platinum/?_gp_search=Aerosmith"
     ],
     "dailyEligible": true
   }
