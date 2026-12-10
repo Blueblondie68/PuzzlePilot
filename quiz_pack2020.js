@@ -6361,6 +6361,541 @@ const questions = [
       "Source: https://www.grammy.com/songs/jaded/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27059",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which music video from 'Just Push Play' received a 2002 Grammy nomination for Best Short Form Music Video?",
+    "answers": [
+      "Fly Away from Here",
+      "Jaded",
+      "Sunshine",
+      "Just Push Play"
+    ],
+    "correctAnswer": "Fly Away from Here",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/artists/aerosmith/16289/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27060",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 2002 compilation introduced 'Girls of Summer' and 'Lay It Down'?",
+    "answers": [
+      "Big Ones",
+      "Young Lust",
+      "Pandora's Box",
+      "O, Yeah! Ultimate Aerosmith Hits"
+    ],
+    "correctAnswer": "O, Yeah! Ultimate Aerosmith Hits",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Compilations",
+      "Source: https://www.aerosmith.com/news/aerohistory--july-2nd-2002-o--yeah--released",
+      "Source: https://www.aerosmithsetlists.com/album/24/o-yeah-ultimate-aerosmith-hits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27061",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Albums Chart peak of 'O, Yeah! Ultimate Aerosmith Hits'?",
+    "answers": [
+      "12",
+      "16",
+      "6",
+      "2"
+    ],
+    "correctAnswer": "6",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/albums/aerosmith-o-yeah-ultimate-hits/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27062",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard 200 peak of 'O, Yeah! Ultimate Aerosmith Hits'?",
+    "answers": [
+      "14",
+      "4",
+      "1",
+      "8"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-08-hits.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27063",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song by the band was nominated for Best Rock Performance by a Duo or Group with Vocal at the 2003 Grammy Awards?",
+    "answers": [
+      "Girls of Summer",
+      "Lay It Down",
+      "Sunshine",
+      "Jaded"
+    ],
+    "correctAnswer": "Girls of Summer",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/artists/aerosmith/16289/",
+      "Source: https://www.grammy.com/awards/categories/best-rock-performance-by-a-duo-or-group-with-vocal/2003/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27064",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which British band won the 2003 Grammy for Best Rock Performance by a Duo or Group with Vocal, beating 'Girls of Summer'?",
+    "answers": [
+      "U2",
+      "Radiohead",
+      "The Rolling Stones",
+      "Coldplay"
+    ],
+    "correctAnswer": "Coldplay",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Awards",
+      "Source: https://www.grammy.com/awards/categories/best-rock-performance-by-a-duo-or-group-with-vocal/2003/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27065",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 2002 superhero film's soundtrack included the band's recording of the character's television theme?",
+    "answers": [
+      "Daredevil",
+      "Hulk",
+      "Spider-Man",
+      "Blade II"
+    ],
+    "correctAnswer": "Spider-Man",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Film",
+      "Source: https://www.nme.com/news/music/aerosmith-101-1382554"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27066",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which band's members shared headline billing with Aerosmith on the 2003 Rocksimus Maximus Tour?",
+    "answers": [
+      "Van Halen",
+      "Kiss",
+      "Def Leppard",
+      "Bon Jovi"
+    ],
+    "correctAnswer": "Kiss",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://blabbermouth.net/news/aerosmith-kiss-more-dates-announced",
+      "Source: https://www.liveaerosmith.com/lista/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27067",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which year did the band release the blues-influenced studio album 'Honkin' on Bobo'?",
+    "answers": [
+      "2004",
+      "2002",
+      "2006",
+      "2008"
+    ],
+    "correctAnswer": "2004",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://store.aerosmith.com/products/aerosmith-honkin-on-bobo-cd"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27068",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which track on 'Honkin' on Bobo' was newly written rather than a cover version?",
+    "answers": [
+      "Temperature",
+      "Road Runner",
+      "I'm Ready",
+      "The Grind"
+    ],
+    "correctAnswer": "The Grind",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://store.aerosmith.com/products/aerosmith-honkin-on-bobo-cd",
+      "Source: https://music.apple.com/us/album/honkin-on-bobo/1658643878"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27069",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which long-time producer from the band's 1970s recordings returned to work on 'Honkin' on Bobo'?",
+    "answers": [
+      "Bruce Fairbairn",
+      "Ted Templeman",
+      "Jack Douglas",
+      "Adrian Barber"
+    ],
+    "correctAnswer": "Jack Douglas",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://music.apple.com/us/album/honkin-on-bobo/1658643878",
+      "Source: https://en.wikipedia.org/wiki/Honkin%27_on_Bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27070",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "At whose ranch was 'Honkin' on Bobo' recorded?",
+    "answers": [
+      "Brad Whitford's",
+      "Joe Perry's",
+      "Steven Tyler's",
+      "Tom Hamilton's"
+    ],
+    "correctAnswer": "Joe Perry's",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://music.apple.com/us/album/honkin-on-bobo/1658643878",
+      "Source: https://en.wikipedia.org/wiki/Honkin%27_on_Bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27071",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which blues guitarist, also known as Bo Diddley, wrote the opening track 'Road Runner' on 'Honkin' on Bobo'?",
+    "answers": [
+      "Ellas McDaniel",
+      "Willie Dixon",
+      "Muddy Waters",
+      "Howlin' Wolf"
+    ],
+    "correctAnswer": "Ellas McDaniel",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27072",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which blues musician is credited as the songwriter of 'Eyesight to the Blind' on 'Honkin' on Bobo'?",
+    "answers": [
+      "Jimmy Reed",
+      "John Lee Hooker",
+      "Lightnin' Hopkins",
+      "Sonny Boy Williamson"
+    ],
+    "correctAnswer": "Sonny Boy Williamson",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27073",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which songwriter wrote 'I'm Ready', covered on the band's 2004 blues album?",
+    "answers": [
+      "Elmore James",
+      "Robert Johnson",
+      "Willie Dixon",
+      "Fred McDowell"
+    ],
+    "correctAnswer": "Willie Dixon",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27074",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Fleetwood Mac guitarist shares a writing credit on 'Stop Messin' Around', covered on 'Honkin' on Bobo'?",
+    "answers": [
+      "Lindsey Buckingham",
+      "Peter Green",
+      "Danny Kirwan",
+      "Jeremy Spencer"
+    ],
+    "correctAnswer": "Peter Green",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27075",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which musician co-wrote 'The Grind' with Steven Tyler and Joe Perry?",
+    "answers": [
+      "Marti Frederiksen",
+      "Desmond Child",
+      "Jim Vallance",
+      "Mark Hudson"
+    ],
+    "correctAnswer": "Marti Frederiksen",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27076",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the blues cover on 'Honkin' on Bobo': 'You Gotta ___'.",
+    "answers": [
+      "Dance",
+      "Sing",
+      "Run",
+      "Move"
+    ],
+    "correctAnswer": "Move",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27077",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the closing track on 'Honkin' on Bobo': 'Jesus Is on the Main ___'.",
+    "answers": [
+      "Stage",
+      "Street",
+      "Line",
+      "Road"
+    ],
+    "correctAnswer": "Line",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.aerosmithsetlists.com/album/25/honkin-on-bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27078",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which singer supplied guest vocals on 'Back Back Train' and 'Jesus Is on the Main Line'?",
+    "answers": [
+      "Joan Osborne",
+      "Tracy Bonham",
+      "Sheryl Crow",
+      "Alison Krauss"
+    ],
+    "correctAnswer": "Tracy Bonham",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://en.wikipedia.org/wiki/Honkin%27_on_Bobo"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27079",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Albums Chart peak of 'Honkin' on Bobo'?",
+    "answers": [
+      "28",
+      "8",
+      "18",
+      "38"
+    ],
+    "correctAnswer": "28",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/albums/aerosmith-honkin-on-bobo/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27080",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard 200 peak of 'Honkin' on Bobo'?",
+    "answers": [
+      "1",
+      "10",
+      "15",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.musicchartsarchive.com/albums/aerosmith/honkin-on-bobo",
+      "Source: https://blabbermouth.net/news/aerosmith-sell-more-than-160k-copies-of-bobo-land-at-no"
+    ],
+    "dailyEligible": true
   }
 ];
 
