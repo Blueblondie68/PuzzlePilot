@@ -2724,7 +2724,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "B-sides",
-      "Source: https://www.kerrang.com/listen-to-a-perfect-circles-ac-dc-cover"
+      "Source: https://recordstoreday.com/SpecialRelease/10401"
     ],
     "dailyEligible": true
   },
@@ -2922,7 +2922,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Vinyl editions",
-      "Source: https://www.kerrang.com/a-perfect-circle-release-video-for-disillusioned"
+      "Source: https://pittsburghmusicmagazine.net/2018/02/05/a-perfect-circle-release-eat-the-elephant-on-april-20-via-bmg-stream-talktalk/"
     ],
     "dailyEligible": true
   },
@@ -2944,7 +2944,7 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Vinyl editions",
-      "Source: https://www.kerrang.com/a-perfect-circle-post-apocalyptic-video-for-so-long-and-thanks-for-all-the-fish"
+      "Source: https://recordstoreday.com/SpecialRelease/10401"
     ],
     "dailyEligible": true
   },
@@ -2966,7 +2966,51 @@ const questions = [
       "A Perfect Circle",
       "Artist: A Perfect Circle",
       "Album tracks",
-      "Source: https://www.aperfectcircle.com/"
+      "Source: https://www.aqdpi.com/a-perfect-circle-2018.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26498",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Who filled in for James Iha as A Perfect Circle's touring guitarist in 2018?",
+    "answers": [
+      "Troy Van Leeuwen",
+      "Greg Edwards",
+      "Danny Lohner",
+      "Tim Alexander"
+    ],
+    "correctAnswer": "Greg Edwards",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Touring personnel",
+      "Source: https://www.ovoarena.co.uk/events/detail/a-perfect-circle"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26499",
+    "category": "Music",
+    "topic": "A Perfect Circle",
+    "question": "Which colours were splattered across the white vinyl of the October 2026 Eat the Elephant reissue?",
+    "answers": [
+      "Green and yellow",
+      "Black and gold",
+      "Red and blue",
+      "Purple and orange"
+    ],
+    "correctAnswer": "Red and blue",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "A Perfect Circle",
+      "Artist: A Perfect Circle",
+      "Reissues",
+      "Source: https://www.roughtrade.com/en-gb/product/a-perfect-circle/eat-the-elephant"
     ],
     "dailyEligible": true
   }
