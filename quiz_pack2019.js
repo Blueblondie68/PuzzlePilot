@@ -4599,7 +4599,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/"
+      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/",
+      "Source: https://au.rollingstone.com/music/music-features/acdc-interview-brian-johnson-angus-young-power-up-17723/"
     ],
     "dailyEligible": true
   },
@@ -4607,7 +4608,7 @@ const questions = [
     "id": "music_26704",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "What health issue forced Brian Johnson to stop touring with AC/DC in 2016?",
+    "question": "What risk did doctors warn Brian Johnson about, prompting him to stop touring with AC/DC in 2016?",
     "answers": [
       "Risk of total hearing loss",
       "Vocal cord paralysis",
@@ -4621,7 +4622,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/"
+      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/",
+      "Source: https://kommunikasjon.ntb.no/pressemelding/10402099/acdc---brian-johnson-statement?publisherId=8931514"
     ],
     "dailyEligible": true
   },
@@ -4665,7 +4667,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/"
+      "Source: https://www.acdc.com/ac-dc-are-coming-back-to-the-usa-re-scheduled-us-tour-dates-confirmed/",
+      "Source: https://www.acdc.com/acdccolumbus/"
     ],
     "dailyEligible": true
   },
@@ -4731,7 +4734,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.qobuz.com/us-en/album/power-up-ac-dc/lf4lekh9s5v1a"
+      "Source: https://www.qobuz.com/us-en/album/power-up-ac-dc/lf4lekh9s5v1a",
+      "Source: https://www.allmusic.com/album/power-up-mw0003437002"
     ],
     "dailyEligible": true
   },
@@ -4753,7 +4757,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.acdc.com/music/power-up/"
+      "Source: https://www.acdc.com/music/power-up/",
+      "Source: https://shop.acdc.com/products/power-up-cd"
     ],
     "dailyEligible": true
   },
@@ -4775,7 +4780,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.acdc.com/music/power-up/"
+      "Source: https://www.acdc.com/music/power-up/",
+      "Source: https://shop.acdc.com/products/power-up-cd"
     ],
     "dailyEligible": true
   },
@@ -4935,7 +4941,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.acdc.com/ac-dc-power-up-tour-europe-2024/"
+      "Source: https://www.acdc.com/ac-dc-power-up-tour-europe-2024/",
+      "Source: https://www.nme.com/news/music/watch-dave-grohl-join-ac-dc-highway-to-hell-power-up-3972071"
     ],
     "dailyEligible": true
   },
@@ -4957,7 +4964,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.acdc.com/ac-dc-50th-anniversary-gold-vinyl-out-now/"
+      "Source: https://www.acdc.com/ac-dc-50th-anniversary-gold-vinyl-out-now/",
+      "Source: https://www.acdc.com/ac-dc-celebrating-50-years-with-entire-catalog-on-gold-vinyl/"
     ],
     "dailyEligible": true
   },
@@ -4965,7 +4973,7 @@ const questions = [
     "id": "music_26720",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Which Baltic country was included for AC/DC's first-ever concert there on the 2025 European tour announcement?",
+    "question": "Which Baltic country was scheduled to host its first-ever AC/DC concert, according to the band's 2025 European tour announcement?",
     "answers": [
       "Estonia",
       "Latvia",
@@ -5045,7 +5053,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.acdc.com/ac-dc-power-up-tour-continues/"
+      "Source: https://www.acdc.com/ac-dc-power-up-tour-continues/",
+      "Source: https://www.acdc.com/ac-dc-announce-australian-tour/"
     ],
     "dailyEligible": true
   },
@@ -5067,7 +5076,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.nme.com/news/music/watch-dave-grohl-join-ac-dc-highway-to-hell-power-up-3972071"
+      "Source: https://www.nme.com/news/music/watch-dave-grohl-join-ac-dc-highway-to-hell-power-up-3972071",
+      "Source: https://au.rollingstone.com/music/music-news/ac-dc-out-dave-grohl-highway-to-hell-power-up-tour-finale-101818/"
     ],
     "dailyEligible": true
   },
@@ -5089,7 +5099,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "2014–2026",
-      "Source: https://www.nme.com/news/music/watch-dave-grohl-join-ac-dc-highway-to-hell-power-up-3972071"
+      "Source: https://www.nme.com/news/music/watch-dave-grohl-join-ac-dc-highway-to-hell-power-up-3972071",
+      "Source: https://www.njarts.net/dave-grohl-plays-highway-to-hell-with-ac-dc-at-metlife-stadium-watch-video/"
     ],
     "dailyEligible": true
   },
