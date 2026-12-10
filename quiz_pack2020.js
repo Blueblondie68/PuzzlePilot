@@ -11195,6 +11195,102 @@ const questions = [
       "Source: https://www.officialcharts.com/albums/aerosmith-greatest-hits/"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_27241",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "According to Aerosmith's October 2018 retrospective, what US RIAA certification did their original 'Greatest Hits' album receive in 2007?",
+    "answers": [
+      "Seven times platinum",
+      "Nine times platinum",
+      "Eleven times platinum",
+      "Thirteen times platinum"
+    ],
+    "correctAnswer": "Eleven times platinum",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://www.aerosmith.com/news/aerohistory--greatest-hits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27242",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "According to Aerosmith's May 2024 retrospective, what platinum certification level had their 1976 album 'Rocks' reached?",
+    "answers": [
+      "Double platinum",
+      "Quadruple platinum",
+      "Triple platinum",
+      "Six times platinum"
+    ],
+    "correctAnswer": "Quadruple platinum",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Certifications",
+      "Source: https://www.aerosmith.com/news?n_id=2503"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27243",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which American television host performed 'Walk This Way' with Aerosmith and the Roots using classroom instruments in 2018?",
+    "answers": [
+      "Jimmy Kimmel",
+      "Stephen Colbert",
+      "Conan O'Brien",
+      "Jimmy Fallon"
+    ],
+    "correctAnswer": "Jimmy Fallon",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Television",
+      "Source: https://www.aerosmith.com/news?n_id=2676"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_27244",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song by Post Malone featuring 21 Savage formed part of their joint performance with Aerosmith at the 2018 MTV Video Music Awards?",
+    "answers": [
+      "Rockstar",
+      "Congratulations",
+      "Better Now",
+      "Psycho"
+    ],
+    "correctAnswer": "Rockstar",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Live performances",
+      "Source: https://www.aerosmith.com/news?n_id=2462"
+    ],
+    "dailyEligible": true
   }
 ];
 
