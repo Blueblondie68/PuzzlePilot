@@ -717,14 +717,14 @@ const questions = [
     "id": "music_26272",
     "category": "Music",
     "topic": "Adamski",
-    "question": "Which rapper is credited on Space Jungle on Doctor Adamski's Musical Pharmacy?",
+    "question": "Which rapper, also known as Ricardo Lyte, performed on Adamski's Space Jungle?",
     "answers": [
       "Daddy Chester",
-      "Mykki Blanco",
-      "Ricky Lyte",
-      "Ricardo"
+      "Ricardo da Force",
+      "Kurtis Blow",
+      "MC Wildflower"
     ],
-    "correctAnswer": "Ricky Lyte",
+    "correctAnswer": "Ricardo da Force",
     "difficulty": "Hard",
     "tags": [
       "Music",
@@ -732,7 +732,8 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
-      "Source: https://en.wikipedia.org/wiki/Doctor_Adamski%27s_Musical_Pharmacy"
+      "Source: https://open.spotify.com/album/4tr6huX1QRgVJ8KEFsAKd7",
+      "Source: https://en.wikipedia.org/wiki/Ricardo_da_Force"
     ],
     "dailyEligible": true
   },
@@ -2788,7 +2789,7 @@ const questions = [
     "id": "music_26362",
     "category": "Music",
     "topic": "Adamski",
-    "question": "What title was given to the instrumental version on the original UK single of The Space Jungle?",
+    "question": "What title was given to the instrumental version on the 1990 UK 12-inch Earthquake Mix single of The Space Jungle (MCAX 1435)?",
     "answers": [
       "Space Trip",
       "All Shook Down",
@@ -2803,7 +2804,7 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Singles",
-      "Source: https://www.energyflash.co.uk/catalogue/title.phtml?product_id=220926"
+      "Source: https://uk.rarevinyl.com/products/adamski-the-space-jungle-uk-12-inch-vinyl-single-maxi-mcax1435-31465"
     ],
     "dailyEligible": true
   }
