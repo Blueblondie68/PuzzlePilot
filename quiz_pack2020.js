@@ -2492,6 +2492,622 @@ const questions = [
       "Source: https://mion.music/en/records/artists/aerosmith/albums/aerosmith-done-with-mirrors"
     ],
     "dailyEligible": true
+  },
+  {
+    "id": "music_26901",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who suggested that Run-DMC record a version of 'Walk This Way' with the original rock musicians?",
+    "answers": [
+      "Rick Rubin",
+      "Quincy Jones",
+      "Teddy Riley",
+      "Nile Rodgers"
+    ],
+    "correctAnswer": "Rick Rubin",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Collaborations",
+      "Source: https://www.theguardian.com/music/musicblog/2016/jul/04/walk-this-way-run-dmc-aerosmith",
+      "Source: https://www.musicradar.com/artists/bands/he-played-a-solo-that-i-thought-was-not-great-i-said-i-feel-like-you-could-do-better-what-rick-rubin-told-legendary-guitarist-joe-perry-during-the-recording-of-run-dmc-and-aerosmiths-mega-hit-collaboration-walk-this-way"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26902",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which Run-DMC studio album featured their 1986 collaboration with Steven Tyler and Joe Perry?",
+    "answers": [
+      "King of Rock",
+      "Tougher Than Leather",
+      "Back from Hell",
+      "Raising Hell"
+    ],
+    "correctAnswer": "Raising Hell",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Collaborations",
+      "Source: https://www.independent.co.uk/arts-entertainment/music/changing-the-way-we-walk-how-aerosmith-and-rundmc-made-walk-this-way-a7049886.html",
+      "Source: https://www.musicradar.com/artists/bands/he-played-a-solo-that-i-thought-was-not-great-i-said-i-feel-like-you-could-do-better-what-rick-rubin-told-legendary-guitarist-joe-perry-during-the-recording-of-run-dmc-and-aerosmiths-mega-hit-collaboration-walk-this-way"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26903",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who directed the music video for the 1986 Run-DMC collaboration 'Walk This Way'?",
+    "answers": [
+      "Wayne Isham",
+      "Marty Callner",
+      "Jon Small",
+      "David Fincher"
+    ],
+    "correctAnswer": "Jon Small",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Music videos",
+      "Source: https://www.independent.co.uk/arts-entertainment/music/changing-the-way-we-walk-how-aerosmith-and-rundmc-made-walk-this-way-a7049886.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26904",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the UK Singles Chart peak of the 1986 Run-DMC and Aerosmith collaboration?",
+    "answers": [
+      "12",
+      "8",
+      "2",
+      "4"
+    ],
+    "correctAnswer": "8",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.officialcharts.com/songs/run-dmcaerosmith-walk-this-way/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26905",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of Run-DMC's version of 'Walk This Way'?",
+    "answers": [
+      "4",
+      "8",
+      "10",
+      "14"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://en.wikipedia.org/wiki/Walk_This_Way"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26906",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which label issued the original UK single of the 1986 Run-DMC collaboration according to Official Charts?",
+    "answers": [
+      "Geffen",
+      "Columbia",
+      "Island",
+      "London"
+    ],
+    "correctAnswer": "London",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Singles",
+      "Source: https://www.officialcharts.com/songs/run-dmcaerosmith-walk-this-way/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26907",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which 1987 studio album marked the band's major commercial comeback?",
+    "answers": [
+      "Get a Grip",
+      "Done with Mirrors",
+      "Permanent Vacation",
+      "Pump"
+    ],
+    "correctAnswer": "Permanent Vacation",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Albums",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
+      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26908",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who produced the 1987 album 'Permanent Vacation'?",
+    "answers": [
+      "Jack Douglas",
+      "Bruce Fairbairn",
+      "Bob Rock",
+      "Ted Templeman"
+    ],
+    "correctAnswer": "Bruce Fairbairn",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
+      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26909",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "In which Canadian city was 'Permanent Vacation' recorded?",
+    "answers": [
+      "Vancouver",
+      "Toronto",
+      "Montreal",
+      "Calgary"
+    ],
+    "correctAnswer": "Vancouver",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
+      "Source: https://www.aerosmithsetlists.com/album.php?album=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26910",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which musician engineered 'Permanent Vacation' before later producing albums for Metallica?",
+    "answers": [
+      "Mike Fraser",
+      "George Marino",
+      "Jim Vallance",
+      "Bob Rock"
+    ],
+    "correctAnswer": "Bob Rock",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26911",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Who was the assistant engineer on 'Permanent Vacation', according to songwriter Jim Vallance's account?",
+    "answers": [
+      "Bob Clearmountain",
+      "Tom Lord-Alge",
+      "Mike Fraser",
+      "Bob Ezrin"
+    ],
+    "correctAnswer": "Mike Fraser",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Recording credits",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26912",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which outside songwriter co-wrote 'Angel' with Steven Tyler?",
+    "answers": [
+      "Diane Warren",
+      "Desmond Child",
+      "Jim Vallance",
+      "Holly Knight"
+    ],
+    "correctAnswer": "Desmond Child",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.musicradar.com/artists/steven-started-singing-cruisin-for-the-ladies-i-said-thats-really-bad-i-dont-think-van-halen-would-put-that-on-the-b-side-of-their-worst-record-when-aerosmith-got-schooled-by-hit-songwriter-desmond-child",
+      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26913",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which female songwriter shares a credit on 'Rag Doll'?",
+    "answers": [
+      "Holly Knight",
+      "Diane Warren",
+      "Linda Perry",
+      "Carole King"
+    ],
+    "correctAnswer": "Holly Knight",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://www.allmusic.com/album/permanent-vacation-mw0000192978/credits",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
+      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26914",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which musician co-wrote 'Hangman Jury', 'Magic Touch', 'Rag Doll' and 'Simoriah'?",
+    "answers": [
+      "Desmond Child",
+      "Rick Rubin",
+      "Bruce Fairbairn",
+      "Jim Vallance"
+    ],
+    "correctAnswer": "Jim Vallance",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Songwriting",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26915",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1987 track 'Heart's Done ___'.",
+    "answers": [
+      "Good",
+      "Enough",
+      "Time",
+      "Wrong"
+    ],
+    "correctAnswer": "Time",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://www.musicradar.com/artists/steven-started-singing-cruisin-for-the-ladies-i-said-thats-really-bad-i-dont-think-van-halen-would-put-that-on-the-b-side-of-their-worst-record-when-aerosmith-got-schooled-by-hit-songwriter-desmond-child",
+      "Source: https://www.aerosmithsetlists.com/album.php?album=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26916",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1987 track 'Hangman ___'.",
+    "answers": [
+      "Song",
+      "Jury",
+      "Blues",
+      "Road"
+    ],
+    "correctAnswer": "Jury",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
+      "Source: https://www.aerosmithsetlists.com/album.php?album=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26917",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Complete the title of the 1987 track 'Magic ___'.",
+    "answers": [
+      "Touch",
+      "Night",
+      "Hand",
+      "Spell"
+    ],
+    "correctAnswer": "Touch",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Missing title",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
+      "Source: https://www.aerosmithsetlists.com/album.php?album=13"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26918",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the highest UK Albums Chart position achieved by 'Permanent Vacation'?",
+    "answers": [
+      "11",
+      "24",
+      "52",
+      "37"
+    ],
+    "correctAnswer": "37",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
+      "Source: https://www.officialcharts.com/albums/aerosmith-permanent-vacation/"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26919",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What position did 'Permanent Vacation' reach on the US Billboard 200?",
+    "answers": [
+      "17",
+      "27",
+      "11",
+      "3"
+    ],
+    "correctAnswer": "11",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://jimvallance.com/01-music-folder/albums-folder/pg-album-aaero-01-perm.html",
+      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26920",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'Dude (Looks Like a Lady)'?",
+    "answers": [
+      "24",
+      "14",
+      "4",
+      "20"
+    ],
+    "correctAnswer": "14",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.pro-quo.com/aerosmith/discography.html",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26921",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'Angel'?",
+    "answers": [
+      "3",
+      "8",
+      "14",
+      "17"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.pro-quo.com/aerosmith/discography.html",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26922",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the US Billboard Hot 100 peak of 'Rag Doll'?",
+    "answers": [
+      "7",
+      "27",
+      "37",
+      "17"
+    ],
+    "correctAnswer": "17",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Charts",
+      "Source: https://www.pro-quo.com/aerosmith/discography.html",
+      "Source: https://en.wikipedia.org/wiki/Aerosmith_discography"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26923",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which song appeared on the B-side of the single 'Angel'?",
+    "answers": [
+      "Simoriah",
+      "Hangman Jury",
+      "Girl Keeps Coming Apart",
+      "Magic Touch"
+    ],
+    "correctAnswer": "Girl Keeps Coming Apart",
+    "difficulty": "Hard",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "B-sides",
+      "Source: https://en.wikipedia.org/wiki/Angel_%28Aerosmith_song%29"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26924",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "Which band supported the group on part of their 1988 Permanent Vacation Tour?",
+    "answers": [
+      "Soundgarden",
+      "Guns N' Roses",
+      "Nirvana",
+      "Pearl Jam"
+    ],
+    "correctAnswer": "Guns N' Roses",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Tours",
+      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_Tour"
+    ],
+    "dailyEligible": true
+  },
+  {
+    "id": "music_26925",
+    "category": "Music",
+    "topic": "Aerosmith",
+    "question": "What was the title of the 1988 VHS compilation featuring the videos for 'Dude (Looks Like a Lady)', 'Angel' and 'Rag Doll'?",
+    "answers": [
+      "Permanent Vacation 3x5",
+      "Video Scrapbook",
+      "Big Ones You Can Look At",
+      "Things That Go Pump in the Night"
+    ],
+    "correctAnswer": "Permanent Vacation 3x5",
+    "difficulty": "Medium",
+    "tags": [
+      "Music",
+      "Aerosmith",
+      "Artist: Aerosmith",
+      "American music",
+      "Rock",
+      "Video releases",
+      "Source: https://en.wikipedia.org/wiki/Permanent_Vacation_%28Aerosmith_album%29"
+    ],
+    "dailyEligible": true
   }
 ];
 
