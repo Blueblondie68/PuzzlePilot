@@ -2822,7 +2822,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc"
+      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc",
+      "Source: https://albumlinernotes.com/The_Razors_Edge.html"
     ],
     "dailyEligible": true
   },
@@ -2844,7 +2845,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://www.acdc.com/music/the-razors-edge/"
+      "Source: https://www.acdc.com/music/the-razors-edge/",
+      "Source: https://albumlinernotes.com/The_Razors_Edge.html"
     ],
     "dailyEligible": true
   },
@@ -2866,7 +2868,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc"
+      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc",
+      "Source: https://albumlinernotes.com/The_Razors_Edge.html"
     ],
     "dailyEligible": true
   },
@@ -2874,7 +2877,7 @@ const questions = [
     "id": "music_26628",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Who engineered and mixed The Razors Edge?",
+    "question": "Who is credited with engineering and mixing The Razors Edge in the 2003 reissue liner notes?",
     "answers": [
       "Tony Platt",
       "Mark Opitz",
@@ -2888,7 +2891,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc"
+      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc",
+      "Source: https://albumlinernotes.com/The_Razors_Edge.html"
     ],
     "dailyEligible": true
   },
@@ -2896,7 +2900,7 @@ const questions = [
     "id": "music_26629",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "In which Canadian city was the main studio used to record The Razors Edge located?",
+    "question": "In which Canadian city was Little Mountain Studios, where AC/DC recorded The Razors Edge?",
     "answers": [
       "Toronto",
       "Vancouver",
@@ -2910,7 +2914,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://en.wikipedia.org/wiki/The_Razors_Edge_(AC/DC_album)"
+      "Source: https://en.wikipedia.org/wiki/The_Razors_Edge_(AC/DC_album)",
+      "Source: https://albumlinernotes.com/The_Razors_Edge.html"
     ],
     "dailyEligible": true
   },
@@ -2932,7 +2937,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc"
+      "Source: https://musicbrainz.org/release/ecc5dddd-268a-4bcf-aa0b-affb3b6c8ffc",
+      "Source: https://albumlinernotes.com/The_Razors_Edge.html"
     ],
     "dailyEligible": true
   },
@@ -2976,7 +2982,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://www.officialcharts.com/albums/acdc-the-razors-edge/"
+      "Source: https://www.officialcharts.com/albums/acdc-the-razors-edge/",
+      "Source: https://www.officialcharts.com/songs/acdc-thunderstruck/"
     ],
     "dailyEligible": true
   },
@@ -3116,7 +3123,7 @@ const questions = [
     "id": "music_26639",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "In which year was Live at Donington reissued on Blu-ray, according to the official 2007 Blu-ray product description?",
+    "question": "In which year did the Blu-ray special edition of AC/DC's Live at Donington appear?",
     "answers": [
       "2001",
       "2005",
@@ -3130,7 +3137,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://store.acdc.com/products/acdc-live-at-donington-bluray"
+      "Source: https://store.acdc.com/products/acdc-live-at-donington-bluray",
+      "Source: https://blabbermouth.net/news/ac-dc-to-rock-blu-ray-with-live-at-donington"
     ],
     "dailyEligible": true
   },
@@ -3196,7 +3204,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://shop.acdc.com/products/ac-dc-ballbreaker-gold-vinyl"
+      "Source: https://shop.acdc.com/products/ac-dc-ballbreaker-gold-vinyl",
+      "Source: https://www.spokesman.com/stories/1996/feb/07/tried-and-true-acdc-has-maintained-its-popularity/"
     ],
     "dailyEligible": true
   },
@@ -3218,7 +3227,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://www.qobuz.com/ca-en/album/ballbreaker-ac-dc/0886444890175"
+      "Source: https://www.qobuz.com/ca-en/album/ballbreaker-ac-dc/0886444890175",
+      "Source: https://recordtribe.com/albums/ac-dc-ballbreaker/"
     ],
     "dailyEligible": true
   },
@@ -3284,7 +3294,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1990–1997",
-      "Source: https://shop.acdc.com/products/ac-dc-ballbreaker-gold-vinyl"
+      "Source: https://shop.acdc.com/products/ac-dc-ballbreaker-gold-vinyl",
+      "Source: https://recordtribe.com/albums/ac-dc-ballbreaker/"
     ],
     "dailyEligible": true
   },
