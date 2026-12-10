@@ -884,7 +884,9 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Recording",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5",
+      "Source: https://iconsofpopculture.com/lots/love-at-first-feel-7-inch-single-acdc-229",
+      "Source: https://www.ftrecord.com/liner-notes/acdc-dirty-deeds-done-dirt-cheap-1976"
     ],
     "dailyEligible": true
   },
@@ -2234,7 +2236,7 @@ const questions = [
     "id": "music_26599",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Who took the photograph inside the original gatefold sleeve of For Those About to Rock We Salute You?",
+    "question": "Which photographer published AC/DC We Salute You: Inside The Tour, a collection of his photographs from the band's 1981–82 tour?",
     "answers": [
       "Jim Houghton",
       "Robert Ellis",
@@ -2248,7 +2250,7 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+      "Source: https://www.therocklibrary.com/index_book_acdc3.php6"
     ],
     "dailyEligible": true
   },
