@@ -435,7 +435,7 @@ const questions = [
     "id": "music_26519",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "What was Love Song from the original High Voltage album previously called?",
+    "question": "From which earlier unrecorded song did AC/DC's Love Song develop?",
     "answers": [
       "Love at First Feel",
       "Little Lover",
@@ -450,7 +450,8 @@ const questions = [
       "Artist: AC/DC",
       "Songwriting",
       "Source: https://www.loudersound.com/features/ac-dc-the-final-salute-the-first-steps",
-      "Source: https://en.wikipedia.org/wiki/High_Voltage_(1975_album)"
+      "Source: https://en.wikipedia.org/wiki/High_Voltage_(1975_album)",
+      "Source: https://www.loudersound.com/bands-artists/angus-young-on-acdc-song-they-should-have-never-released"
     ],
     "dailyEligible": true
   },
@@ -542,7 +543,8 @@ const questions = [
       "Artist: AC/DC",
       "Cover versions",
       "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=2",
-      "Source: https://en.wikipedia.org/wiki/T.N.T._(album)"
+      "Source: https://en.wikipedia.org/wiki/T.N.T._(album)",
+      "Source: https://www.qobuz.com/us-en/album/bonfire-ac-dc/0886444890236"
     ],
     "dailyEligible": true
   },
@@ -678,7 +680,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Artwork",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=3"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=3",
+      "Source: https://www.amoeba.com/ajax/album_credits.php?id=802217"
     ],
     "dailyEligible": true
   },
@@ -700,7 +703,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Reissues",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=3"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=3",
+      "Source: https://musicbrainz.org/release/907374a9-c60f-4125-9546-d25b067afb76"
     ],
     "dailyEligible": true
   },
@@ -924,7 +928,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Photography",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5",
+      "Source: https://www.allmusic.com/album/r403594"
     ],
     "dailyEligible": true
   },
@@ -955,7 +960,7 @@ const questions = [
     "id": "music_26542",
     "category": "Music",
     "topic": "AC/DC",
-    "question": "Who mastered the 1981 US vinyl edition of Dirty Deeds Done Dirt Cheap?",
+    "question": "Who is credited with cutting the lacquer for the 1981 US pressing of Dirty Deeds Done Dirt Cheap?",
     "answers": [
       "George Piros",
       "George Peckham",
@@ -969,7 +974,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Production",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=5",
+      "Source: https://lulorecords.com/products/ac-dc-dirty-deeds-done-dirt-cheap-lp-very-good-plus-vg"
     ],
     "dailyEligible": true
   },
@@ -1277,7 +1283,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Production",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=8"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=8",
+      "Source: https://www.allmusic.com/album/powerage-mw0000194999/credits"
     ],
     "dailyEligible": true
   },
@@ -1299,7 +1306,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "Artwork",
-      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=8"
+      "Source: https://www.ac-dc.net/discography1/acdc_discography.php?discography_id=8",
+      "Source: https://www.allmusic.com/album/powerage-mw0000194999/credits"
     ],
     "dailyEligible": true
   },
@@ -2262,7 +2270,8 @@ const questions = [
       "AC/DC",
       "Artist: AC/DC",
       "1981–1988",
-      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13"
+      "Source: https://ac-dc.net/discography1/acdc_discography.php?discography_id=13",
+      "Source: https://interrecords.net/ac-dc-for-those-about-to-rock-we-salute-you-atlantic-disc2543610n1.html"
     ],
     "dailyEligible": true
   },
@@ -5189,7 +5198,8 @@ const questions = [
       "Artist: AC/DC",
       "Awards",
       "Source: https://www.aria.com.au/hall-of-fame/",
-      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_AC/DC"
+      "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_AC/DC",
+      "Source: https://www.aria.com.au/awards/past-winners/1988"
     ],
     "dailyEligible": true
   },
@@ -6350,7 +6360,8 @@ const questions = [
       "Artist: AC/DC",
       "B-sides",
       "Source: https://highwaytoacdc.com/index.php?rubrique=singles",
-      "Source: https://www.highwaytoacdc.com/index.php?zone=singles%2Findex"
+      "Source: https://www.highwaytoacdc.com/index.php?zone=singles%2Findex",
+      "Source: https://eil.com/shop/moreinfo.asp?catalogid=806367"
     ],
     "dailyEligible": true
   },
