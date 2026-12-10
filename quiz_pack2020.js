@@ -1040,7 +1040,9 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
-      "Source: https://en.wikipedia.org/wiki/Dream_On_%28Aerosmith_song%29"
+      "Source: https://en.wikipedia.org/wiki/Dream_On_%28Aerosmith_song%29",
+      "Source: https://www.chartvault.fm/song/32118/dream-on-aerosmith",
+      "Source: https://www.allmusic.com/artist/mn0000604852"
     ],
     "dailyEligible": true
   },
@@ -1048,7 +1050,7 @@ const questions = [
     "id": "music_26841",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the US Billboard Hot 100 peak of the 1976 reissue of 'Dream On'?",
+    "question": "What was the US Billboard Hot 100 peak of the reissue of Aerosmith's 'Dream On' in 1976?",
     "answers": [
       "11",
       "16",
@@ -1066,7 +1068,8 @@ const questions = [
       "Charts",
       "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
       "Source: https://hitstory.app/artist/aerosmith",
-      "Source: https://en.wikipedia.org/wiki/Dream_On_%28Aerosmith_song%29"
+      "Source: https://en.wikipedia.org/wiki/Dream_On_%28Aerosmith_song%29",
+      "Source: https://www.chartvault.fm/song/32118/dream-on-aerosmith"
     ],
     "dailyEligible": true
   },
@@ -1074,7 +1077,7 @@ const questions = [
     "id": "music_26842",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which 1975 single became the band's first US Billboard Hot 100 top 40 hit?",
+    "question": "Which 1975 single became Aerosmith's first US Billboard Hot 100 top 40 hit?",
     "answers": [
       "You See Me Crying",
       "Sweet Emotion",
@@ -1091,7 +1094,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
-      "Source: https://hitstory.app/artist/aerosmith"
+      "Source: https://hitstory.app/artist/aerosmith",
+      "Source: https://www.allmusic.com/artist/mn0000604852"
     ],
     "dailyEligible": true
   },
@@ -1116,7 +1120,8 @@ const questions = [
       "Rock",
       "B-sides",
       "Source: https://www.siddalls.com/aerosmith_45s_in_order.htm",
-      "Source: https://umdmusic.com/default.asp?Lang=English&Umd=A370"
+      "Source: https://umdmusic.com/default.asp?Lang=English&Umd=A370",
+      "Source: https://musicbrainz.org/artist/3d2b98e5-556f-4451-a3ff-c50ea18d57cb/releases"
     ],
     "dailyEligible": true
   },
@@ -1214,7 +1219,8 @@ const questions = [
       "American music",
       "Rock",
       "Songwriting",
-      "Source: https://en.wikipedia.org/wiki/Greatest_Hits_%28Aerosmith_album%29"
+      "Source: https://en.wikipedia.org/wiki/Greatest_Hits_%28Aerosmith_album%29",
+      "Source: https://musicbrainz.org/release/eb33aa06-6e5c-34bb-b675-2e2121220bc3"
     ],
     "dailyEligible": true
   },
@@ -1239,7 +1245,8 @@ const questions = [
       "Rock",
       "Songwriting",
       "Source: https://en.wikipedia.org/wiki/Greatest_Hits_%28Aerosmith_album%29",
-      "Source: https://musicbrainz.org/release/5f7c8e9c-5a5c-34be-a621-f2e6d3f384e8"
+      "Source: https://musicbrainz.org/release/5f7c8e9c-5a5c-34be-a621-f2e6d3f384e8",
+      "Source: https://musicbrainz.org/release/eb33aa06-6e5c-34bb-b675-2e2121220bc3"
     ],
     "dailyEligible": true
   },
@@ -1264,7 +1271,8 @@ const questions = [
       "Rock",
       "Recording credits",
       "Source: https://musicbrainz.org/release/5f7c8e9c-5a5c-34be-a621-f2e6d3f384e8",
-      "Source: https://www.allmusic.com/album/rocks-mw0000649813/credits"
+      "Source: https://www.allmusic.com/album/rocks-mw0000649813/credits",
+      "Source: https://musicbrainz.org/release/eb33aa06-6e5c-34bb-b675-2e2121220bc3"
     ],
     "dailyEligible": true
   },
@@ -1339,7 +1347,8 @@ const questions = [
       "Rock",
       "Charts",
       "Source: https://en.wikipedia.org/wiki/Aerosmith_discography",
-      "Source: https://hitstory.app/artist/aerosmith"
+      "Source: https://hitstory.app/artist/aerosmith",
+      "Source: https://www.chartreign.com/song/70637?chart=billboard-hot-100"
     ],
     "dailyEligible": true
   },
@@ -1347,7 +1356,7 @@ const questions = [
     "id": "music_26853",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which London venue hosted the group on 17 October 1976 during the Rocks Tour?",
+    "question": "Which London venue hosted Aerosmith on 17 October 1976 during the Rocks Tour?",
     "answers": [
       "Royal Albert Hall",
       "Earls Court",
@@ -1364,7 +1373,8 @@ const questions = [
       "Rock",
       "Tours",
       "Source: https://www.liveaerosmith.com/lista/",
-      "Source: https://www.aerosmithsetlists.com/tour/4/rocks-tour"
+      "Source: https://www.aerosmithsetlists.com/tour/4/rocks-tour",
+      "Source: https://www.aerosmithsetlists.com/setlist/197610170/1976-10-17-hammersmith"
     ],
     "dailyEligible": true
   },
@@ -1372,7 +1382,7 @@ const questions = [
     "id": "music_26854",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "In which city did the band perform at the Nippon Budokan on 31 January 1977?",
+    "question": "In which city did Aerosmith perform at the Nippon Budokan on 31 January 1977?",
     "answers": [
       "Kyoto",
       "Tokyo",
@@ -1388,7 +1398,8 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.liveaerosmith.com/lista/"
+      "Source: https://www.liveaerosmith.com/lista/",
+      "Source: https://aerosmithsetlists.com/tourdates.php?tour=4"
     ],
     "dailyEligible": true
   },
@@ -1396,7 +1407,7 @@ const questions = [
     "id": "music_26855",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which US city hosted the 1978 Texxas Jam at which the group performed?",
+    "question": "Which US city hosted the 1978 Texxas Jam at which Aerosmith performed?",
     "answers": [
       "Dallas",
       "Houston",
@@ -1412,7 +1423,8 @@ const questions = [
       "American music",
       "Rock",
       "Tours",
-      "Source: https://www.liveaerosmith.com/lista/"
+      "Source: https://www.liveaerosmith.com/lista/",
+      "Source: https://www.setlist.fm/setlist/aerosmith/1978/cotton-bowl-dallas-tx-23d700af.html"
     ],
     "dailyEligible": true
   },
@@ -1420,7 +1432,7 @@ const questions = [
     "id": "music_26856",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which 1978 festival did the band play at Ontario Motor Speedway in California?",
+    "question": "Which 1978 festival did Aerosmith play at Ontario Motor Speedway in California?",
     "answers": [
       "US Festival",
       "Monsters of Rock",
@@ -1444,7 +1456,7 @@ const questions = [
     "id": "music_26857",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the band's fifth studio album?",
+    "question": "What was Aerosmith's fifth studio album?",
     "answers": [
       "Rocks",
       "Rock in a Hard Place",
@@ -1461,7 +1473,8 @@ const questions = [
       "Rock",
       "Albums",
       "Source: https://www.allmusic.com/artist/mn0000604852",
-      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/"
+      "Source: https://www.classicrockhistory.com/complete-list-of-aerosmith-albums-and-discography/",
+      "Source: https://www.prnewswire.com/news-releases/aerosmiths-classic-columbia-records-catalog-1973-1987-to-debut-on-the-itunes-store-tuesday-september-6-128395393.html"
     ],
     "dailyEligible": true
   },
@@ -1486,7 +1499,8 @@ const questions = [
       "Rock",
       "Recording credits",
       "Source: https://www.allmusic.com/album/draw-the-line-mw0000189016/credits",
-      "Source: https://musicbrainz.org/release/8581ad1d-fbf1-4f08-a656-837a48996037"
+      "Source: https://musicbrainz.org/release/8581ad1d-fbf1-4f08-a656-837a48996037",
+      "Source: https://aerosmithsetlists.com/album/5/draw-the-line"
     ],
     "dailyEligible": true
   },
@@ -1494,7 +1508,7 @@ const questions = [
     "id": "music_26859",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which musician made his first lead vocal appearance on an album by the band with 'Bright Light Fright'?",
+    "question": "Which Aerosmith guitarist made his first lead vocal appearance on an Aerosmith record with 'Bright Light Fright'?",
     "answers": [
       "Joe Perry",
       "Brad Whitford",
@@ -1510,7 +1524,8 @@ const questions = [
       "American music",
       "Rock",
       "Recording credits",
-      "Source: https://www.qobuz.com/ca-en/album/draw-the-line-aerosmith/o77vi7eogthyc"
+      "Source: https://www.qobuz.com/ca-en/album/draw-the-line-aerosmith/o77vi7eogthyc",
+      "Source: https://www.allmusic.com/album/draw-the-line-mw0000189016/credits"
     ],
     "dailyEligible": true
   },
@@ -1593,7 +1608,7 @@ const questions = [
     "id": "music_26863",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "What was the title of the band's first live double album, released in 1978?",
+    "question": "What was the title of Aerosmith's first live double album, released in 1978?",
     "answers": [
       "Live! Bootleg",
       "Classics Live!",
@@ -1610,7 +1625,8 @@ const questions = [
       "Rock",
       "Live albums",
       "Source: https://www.qobuz.com/gb-en/album/live-bootleg-aerosmith/kh7244fybfhrc",
-      "Source: https://www.allmusic.com/artist/mn0000604852"
+      "Source: https://www.allmusic.com/artist/mn0000604852",
+      "Source: https://www.rockthisway.net/discography/disc_06_livebootleg.htm"
     ],
     "dailyEligible": true
   },
@@ -1634,7 +1650,8 @@ const questions = [
       "American music",
       "Rock",
       "Live albums",
-      "Source: https://www.qobuz.com/gb-en/album/live-bootleg-aerosmith/kh7244fybfhrc"
+      "Source: https://www.qobuz.com/gb-en/album/live-bootleg-aerosmith/kh7244fybfhrc",
+      "Source: https://www.rockthisway.net/discography/disc_06_livebootleg.htm"
     ],
     "dailyEligible": true
   },
@@ -1666,7 +1683,7 @@ const questions = [
     "id": "music_26866",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which fictional group did the band portray in the 1978 film 'Sgt. Pepper's Lonely Hearts Club Band'?",
+    "question": "Which fictional group did Aerosmith portray in the 1978 film 'Sgt. Pepper's Lonely Hearts Club Band'?",
     "answers": [
       "Electric Mayhem",
       "Future Villain Band",
@@ -1682,7 +1699,8 @@ const questions = [
       "American music",
       "Rock",
       "Film",
-      "Source: https://www.aerosmith.com/news?n_id=2490"
+      "Source: https://www.aerosmith.com/news?n_id=2490",
+      "Source: https://catalog.afi.com/Catalog/MovieDetails/57002"
     ],
     "dailyEligible": true
   },
@@ -1706,7 +1724,8 @@ const questions = [
       "American music",
       "Rock",
       "Albums",
-      "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga"
+      "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga",
+      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944"
     ],
     "dailyEligible": true
   },
@@ -1714,7 +1733,7 @@ const questions = [
     "id": "music_26868",
     "category": "Music",
     "topic": "Aerosmith",
-    "question": "Which guitarist contributed to 'Night in the Ruts' as Joe Perry's replacement?",
+    "question": "Which guitarist joined Aerosmith as Joe Perry's replacement and contributed to the 1979 album 'Night in the Ruts'?",
     "answers": [
       "Rick Dufay",
       "Ray Tabano",
@@ -1730,7 +1749,9 @@ const questions = [
       "American music",
       "Rock",
       "Line-up",
-      "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga"
+      "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga",
+      "Source: https://tomguerra.com/tom-guerra-interviews-jimmy-crespo/",
+      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944"
     ],
     "dailyEligible": true
   },
@@ -1754,7 +1775,9 @@ const questions = [
       "American music",
       "Rock",
       "Side projects",
-      "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga"
+      "Source: https://www.qobuz.com/se-en/album/night-in-the-ruts-aerosmith/gafwvszlym0ga",
+      "Source: https://www.allmusic.com/album/night-in-the-ruts-mw0000652944",
+      "Source: https://www.guitarworld.com/features/joe-perry-50-years-of-aerosmith"
     ],
     "dailyEligible": true
   },
