@@ -19,7 +19,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "History",
+      "Career",
+      "UK music",
+      "Liberty Records",
+      "Related person: Ray Williams",
+      "Co-subject: Bernie Taupin",
+      "Songwriting partnerships",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -42,7 +47,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "History",
+      "Career",
+      "UK music",
+      "Related act: Bluesology",
+      "Early bands",
+      "Pre-solo career",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -66,6 +75,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Related act: Bluesology",
+      "Co-subject: Long John Baldry",
+      "Blues",
+      "Backing bands",
       "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain"
     ],
     "dailyEligible": true
@@ -89,6 +103,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Empty Sky",
+      "Debut albums",
+      "Studio albums",
       "Source: https://store.eltonjohn.com/products/empty-sky-vinyl-lp",
       "Source: https://www.eltonjohn.com/stories/empty-sky-50"
     ],
@@ -112,7 +130,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Empty Sky",
+      "Producer: Steve Brown",
       "Source: https://www.eltonjohn.com/stories/eltons-first-album-released-45-years-ago-this-week",
       "Source: https://www.eltonjohn.com/stories/empty-sky-50"
     ],
@@ -136,7 +157,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: Empty Sky",
+      "Dick James Studios",
+      "Recording studios",
+      "London",
       "Source: https://www.eltonjohn.com/stories/eltons-first-album-released-45-years-ago-this-week",
       "Source: https://www.eltonjohn.com/stories/empty-sky-50"
     ],
@@ -161,6 +187,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Release history",
+      "UK music",
+      "1969",
+      "1975",
+      "1960s",
+      "1970s",
+      "Album: Empty Sky",
+      "US releases",
       "Source: https://www.eltonjohn.com/stories/empty-sky-50"
     ],
     "dailyEligible": true
@@ -184,6 +217,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "Album: Empty Sky",
+      "DJM Records",
+      "UK releases",
       "Source: https://www.eltonjohn.com/stories/empty-sky-50"
     ],
     "dailyEligible": true
@@ -207,6 +244,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Instruments",
+      "UK music",
+      "Album: Empty Sky",
+      "Song: Skyline Pigeon",
+      "Harpsichord",
+      "Keyboard instruments",
       "Source: https://store.eltonjohn.com/products/empty-sky-vinyl-lp",
       "Source: https://www.eltonjohn.com/stories/empty-sky-50"
     ],
@@ -231,6 +273,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1973",
+      "1970s",
+      "Album: Empty Sky",
+      "Song: Skyline Pigeon",
+      "Re-recordings",
+      "Non-album tracks",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -254,6 +303,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "1969",
+      "1960s",
+      "Song: I Can't Go On Living Without You",
+      "Songwriter: Bernie Taupin",
+      "Co-subject: Lulu",
+      "Eurovision Song Contest",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -277,6 +333,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "1970",
+      "1970s",
+      "Album: Elton John (1970)",
+      "Song: Your Song",
+      "Album tracks",
       "Source: https://www.eltonjohn.com/timelines/1960s",
       "Source: https://www.eltonjohn.com/stories/your-song-named-the-uks-favourite-elton-song"
     ],
@@ -300,7 +362,15 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "1970",
+      "1970s",
+      "Album: Elton John (1970)",
+      "Arranger: Paul Buckmaster",
+      "Orchestral arrangements",
+      "Related artist: David Bowie",
+      "Related song: Space Oddity",
       "Source: https://www.eltonjohn.com/stories/paul-buckmaster%3A-in-his-own-words",
       "Source: https://www.eltonjohn.com/stories/paul-buckmaster:-in-his-own-words"
     ],
@@ -324,7 +394,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Elton John (1970)",
+      "Arranger: Paul Buckmaster",
+      "Producer: Gus Dudgeon",
       "Source: https://www.eltonjohn.com/stories/elton-pops-up-in-sohoagain",
       "Source: https://www.eltonjohn.com/stories/paul-buckmaster:-in-his-own-words"
     ],
@@ -349,6 +423,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Grey Seal",
+      "Song: Bad Side of the Moon",
+      "Arranger: Paul Buckmaster",
+      "Non-album tracks",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/stories/paul-buckmaster%3A-in-his-own-words",
       "Source: https://www.eltonjohn.com/stories/paul-buckmaster:-in-his-own-words"
     ],
@@ -372,7 +452,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Charts",
+      "Chart achievements",
+      "UK music",
+      "Album: Tumbleweed Connection",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -395,7 +479,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Charts",
+      "Chart achievements",
+      "UK music",
+      "Album: Tumbleweed Connection",
+      "Billboard 200",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -418,7 +507,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: Tumbleweed Connection",
+      "Trident Studios",
+      "Recording studios",
+      "London",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -442,6 +536,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musicians",
+      "UK music",
+      "Album: Tumbleweed Connection",
+      "Co-subject: Hookfoot",
+      "Backing musicians",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -465,6 +563,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Tumbleweed Connection",
+      "Song: Love Song",
+      "Songwriter: Lesley Duncan",
+      "Songwriter: Bernie Taupin",
+      "Cover versions",
       "Source: https://www.eltonjohn.com/discography/tumbleweed-connection-3",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
@@ -488,7 +592,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "UK music",
+      "Song: Country Comfort",
+      "Album: Tumbleweed Connection",
+      "Related artist: Rod Stewart",
+      "Related album: Gasoline Alley",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -512,6 +621,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Film",
+      "UK music",
+      "Film: Dog Day Afternoon",
+      "Song: Amoreena",
+      "Film soundtracks",
+      "Opening scenes",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -535,6 +649,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musicians",
+      "UK music",
+      "Album: Tumbleweed Connection",
+      "Song: Amoreena",
+      "Musician: Dee Murray",
+      "Musician: Nigel Olsson",
+      "Rhythm section",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -558,6 +678,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Song inspiration",
+      "UK music",
+      "Song: Amoreena",
+      "Related person: Ray Williams",
+      "Personal connections",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -581,6 +705,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Song inspiration",
+      "UK music",
+      "Song: My Father's Gun",
+      "American Civil War",
+      "Historical song themes",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -603,7 +731,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: Tumbleweed Connection",
+      "Song: Talking Old Soldiers",
+      "Piano",
+      "Solo performances",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -626,7 +759,16 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "1970",
+      "2020",
+      "1970s",
+      "2020s",
+      "Song: Come Down in Time",
+      "Jazz",
+      "Alternate versions",
+      "Ten-inch singles",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50"
     ],
     "dailyEligible": true
@@ -650,6 +792,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Your Song",
+      "Song: Into the Old Man's Shoes",
+      "UK releases",
       "Source: https://www.eltonjohn.com/stories/tumbleweed50",
       "Source: https://www.eltonography.com/singles/your_song.html",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=115996"
@@ -675,6 +821,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Concerts",
+      "UK music",
+      "1970",
+      "1970s",
+      "Venue: The Troubadour",
+      "Los Angeles",
+      "US live debut",
       "Source: https://www.eltonjohn.com/stories/troubadour-50"
     ],
     "dailyEligible": true
@@ -698,6 +850,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: 17-11-70",
+      "Debut live albums",
+      "Concert recordings",
       "Source: https://www.eltonjohn.com/discography/17-11-70-2",
       "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
     ],
@@ -722,6 +878,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: 17-11-70",
+      "New York",
+      "Concert recordings",
       "Source: https://www.eltonjohn.com/discography/17-11-70-2",
       "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
     ],
@@ -746,6 +906,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: 17-11-70",
+      "Live musician: Dee Murray",
+      "Bass guitar",
       "Source: https://www.eltonjohn.com/discography/17-11-70-2",
       "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
     ],
@@ -770,6 +934,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: 17-11-70",
+      "Live musician: Nigel Olsson",
+      "Drums",
       "Source: https://www.eltonjohn.com/discography/17-11-70-2",
       "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
     ],
@@ -793,7 +961,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: 17-11-70",
+      "Engineer: Phil Ramone",
+      "Radio broadcasts",
+      "Concert recordings",
       "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
     ],
     "dailyEligible": true
@@ -816,7 +989,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: 17-11-70",
+      "Photographer: David Larkham",
+      "Sleeve photography",
       "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
     ],
     "dailyEligible": true
@@ -839,7 +1016,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "2017",
+      "2010s",
+      "Album: 17-11-70+",
+      "Record Store Day",
+      "Expanded editions",
+      "Vinyl releases",
       "Source: https://www.eltonjohn.com/stories/elton-celebrates-10th-record-store-day-with-17-11-70",
       "Source: https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70"
     ],
@@ -864,6 +1048,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Film",
+      "UK music",
+      "Album: Madman Across the Water",
+      "Song: Tiny Dancer",
+      "Film: Almost Famous",
+      "Film soundtracks",
       "Source: https://www.eltonjohn.com/discography/madman-across-the-water-2"
     ],
     "dailyEligible": true
@@ -887,6 +1076,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musicians",
+      "UK music",
+      "Song: Madman Across the Water",
+      "Producer: Gus Dudgeon",
+      "Musician: Davey Johnstone",
+      "Acoustic guitar",
       "Source: https://www.eltonjohn.com/stories/madman-across-the-water:-in-the-studio"
     ],
     "dailyEligible": true
@@ -910,6 +1104,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musicians",
+      "UK music",
+      "Song: Madman Across the Water",
+      "Guest musician: Rick Wakeman",
+      "Related act: Yes",
+      "Organ",
       "Source: https://www.eltonjohn.com/stories/madman-across-the-water:-in-the-studio"
     ],
     "dailyEligible": true
@@ -933,6 +1132,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musicians",
+      "UK music",
+      "1970",
+      "1970s",
+      "Song: Madman Across the Water",
+      "Guest musician: Mick Ronson",
+      "Related artist: David Bowie",
+      "Guitar",
+      "Early versions",
       "Source: https://www.eltonjohn.com/stories/madman-across-the-water:-in-the-studio"
     ],
     "dailyEligible": true
@@ -956,6 +1163,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Reissues",
+      "UK music",
+      "2022",
+      "2020s",
+      "Album: Madman Across the Water",
+      "Anniversary editions",
       "Source: https://www.eltonjohn.com/stories/madman-across-the-water-50th-anniversary-reissue-announced"
     ],
     "dailyEligible": true
@@ -978,7 +1190,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Ballad of a Well-Known Gun",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/tumbleweed-connection-3"
     ],
     "dailyEligible": true
@@ -1001,7 +1216,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Where to Now St. Peter?",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/tumbleweed-connection-3"
     ],
     "dailyEligible": true
@@ -1024,7 +1242,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Madman Across the Water",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/madman-across-the-water-2"
     ],
     "dailyEligible": true
@@ -1047,7 +1268,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Film: Friends",
+      "Album: Friends",
+      "Songwriter: Bernie Taupin",
+      "Film soundtracks",
+      "First soundtracks",
       "Source: https://www.eltonjohn.com/discography/friends"
     ],
     "dailyEligible": true
@@ -1070,7 +1297,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1971",
+      "1970s",
+      "Album: Friends",
+      "Arranger: Paul Buckmaster",
+      "Film soundtracks",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/discography/friends"
     ],
     "dailyEligible": true
@@ -1093,7 +1327,15 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "B-sides and rarities",
+      "B-sides",
+      "UK music",
+      "1992",
+      "1990s",
+      "Album: Rare Masters",
+      "Album: Friends",
+      "CD editions",
+      "Film soundtracks",
+      "Compilations",
       "Source: https://www.eltonjohn.com/discography/friends",
       "Source: https://www.eltonjohn.com/discography/rare-masters"
     ],
@@ -1118,6 +1360,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1972",
+      "1970s",
+      "Album: Friends",
+      "Grammy Awards",
+      "Film scores",
+      "Award nominations",
       "Source: https://www.eltonjohn.com/discography/friends"
     ],
     "dailyEligible": true
@@ -1140,7 +1389,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1971",
+      "1970s",
+      "Album: Friends",
+      "Song: Michelle's Song",
+      "Film soundtracks",
       "Source: https://www.eltonjohn.com/discography/friends"
     ],
     "dailyEligible": true
@@ -1163,7 +1418,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Honky Château",
+      "Château d’Hérouville",
+      "Recording studios",
+      "France",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1186,7 +1446,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Charts",
+      "Chart achievements",
+      "UK music",
+      "Album: Honky Château",
+      "Billboard 200",
+      "US charts",
+      "Number-one albums",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1209,7 +1474,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Honky Château",
+      "Song: Salvation",
+      "Recording chronology",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1232,7 +1501,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Honky Château",
+      "Song: Susie (Dramas)",
+      "Working titles",
+      "Black-Eyed Suzie",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1255,7 +1529,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Mellow",
+      "Guest musician: Jean-Luc Ponty",
+      "Jazz violin",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1278,7 +1556,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Honky Château",
+      "Related artist: Marc Bolan",
+      "Related act: T. Rex",
+      "Guest musician: Jean-Luc Ponty",
+      "Musician recruitment",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1301,7 +1585,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Honky Cat",
+      "Musician: Davey Johnstone",
+      "Banjo",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1324,7 +1612,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Honky Château",
+      "Song: Mona Lisas and Mad Hatters",
+      "Musician: Davey Johnstone",
+      "Mandolin",
+      "Overdubbing",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1347,7 +1641,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "B-sides and rarities",
+      "B-sides",
+      "UK music",
+      "1992",
+      "1990s",
+      "Song: Slave",
+      "Album: Rare Masters",
+      "Alternate recordings",
+      "Archive releases",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1370,7 +1671,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "1972",
+      "1970s",
+      "NASA",
+      "Houston",
+      "Apollo 15",
+      "Related person: Al Worden",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1393,7 +1700,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Charts",
+      "Chart achievements",
+      "UK music",
+      "1972",
+      "1970s",
+      "Song: Honky Cat",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1416,7 +1729,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "B-sides and rarities",
+      "B-sides",
+      "UK music",
+      "Song: Rocket Man",
+      "Song: Susie (Dramas)",
+      "US releases",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
     "dailyEligible": true
@@ -1439,7 +1756,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Charts",
+      "Chart achievements",
+      "UK music",
+      "1973",
+      "1970s",
+      "Album: Don't Shoot Me I'm Only the Piano Player",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1462,7 +1785,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Don't Shoot Me I'm Only the Piano Player",
+      "Song: I'm Going to Be a Teenage Idol",
+      "Songwriting chronology",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1485,7 +1812,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Daniel",
+      "Songwriter: Bernie Taupin",
+      "Song inspiration",
+      "Newsweek",
+      "Vietnam War",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1509,6 +1842,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "Song: Daniel",
+      "Ivor Novello Awards",
+      "Award winners",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1531,7 +1868,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Blues for Baby and Me",
+      "Musician: Davey Johnstone",
+      "Sitar",
+      "Guitars",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1554,7 +1896,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Midnight Creeper",
+      "Producer: Gus Dudgeon",
+      "Banjo",
+      "Recording arrangements",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1577,7 +1924,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Texan Love Song",
+      "Harmonium",
+      "Keyboard instruments",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1600,7 +1951,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Don't Shoot Me I'm Only the Piano Player",
+      "Album: Goodbye Yellow Brick Road",
+      "Song: Jack Rabbit",
+      "Anniversary editions",
+      "Early versions",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1623,7 +1980,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1964",
+      "1960s",
+      "Album: Don't Shoot Me I'm Only the Piano Player",
+      "Song: Hi-Heel Sneakers",
+      "Related artist: Tommy Tucker",
+      "Cover versions",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1646,7 +2010,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1973",
+      "1970s",
+      "Song: Elderberry Wine",
+      "Concerts",
+      "Opening songs",
+      "Setlists",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1669,7 +2040,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "B-sides and rarities",
+      "B-sides",
+      "UK music",
+      "Song: Crocodile Rock",
+      "Song: Elderberry Wine",
       "Source: https://www.eltonjohn.com/stories/dont-shoot-me-im-only-the-piano-player-inside-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
@@ -1692,7 +2066,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Goodbye Yellow Brick Road",
+      "Jamaica",
+      "Recording locations",
       "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
     ],
     "dailyEligible": true
@@ -1715,7 +2093,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Goodbye Yellow Brick Road",
+      "Working titles",
+      "Silent Movies and Talking Pictures",
       "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
     ],
     "dailyEligible": true
@@ -1738,7 +2120,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Goodbye Yellow Brick Road",
+      "Engineer: David Hentschel",
+      "Engineer: Ken Scott",
+      "France",
       "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
     ],
     "dailyEligible": true
@@ -1761,7 +2148,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Goodbye Yellow Brick Road",
+      "Trident Studios",
+      "London",
+      "Mixing",
       "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
     ],
     "dailyEligible": true
@@ -1784,7 +2176,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Goodbye Yellow Brick Road",
+      "Arranger: Del Newman",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
     ],
     "dailyEligible": true
@@ -1807,7 +2203,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Goodbye Yellow Brick Road",
+      "Song: Bennie and the Jets",
+      "Mixing",
+      "Sound effects",
       "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
     ],
     "dailyEligible": true
@@ -1830,7 +2231,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Funeral for a Friend",
+      "Engineer: David Hentschel",
+      "Synthesiser",
+      "Overtures",
       "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
     ],
     "dailyEligible": true
@@ -1853,7 +2259,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Goodbye Yellow Brick Road",
+      "Song: All the Girls Love Alice",
+      "Musician: Ray Cooper",
+      "Tambourine",
+      "Overdubbing",
       "Source: https://www.eltonjohn.com/stories/goodbyeyellowbrickroad-recording"
     ],
     "dailyEligible": true
@@ -1876,7 +2288,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Charts",
+      "Chart achievements",
+      "UK music",
+      "Album: Goodbye Yellow Brick Road",
+      "Billboard 200",
+      "US charts",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.eltonjohn.com/discography/goodbye-yellow-brick-road?l=strip"
     ],
     "dailyEligible": true
@@ -1899,7 +2317,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Goodbye Yellow Brick Road",
+      "Song: Harmony",
+      "Double albums",
+      "Closing tracks",
       "Source: https://www.eltonjohn.com/discography/goodbye-yellow-brick-road?l=strip"
     ],
     "dailyEligible": true
@@ -1922,7 +2345,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: The Ballad of Danny Bailey",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/goodbye-yellow-brick-road?l=strip"
     ],
     "dailyEligible": true
@@ -1945,7 +2371,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Caribou",
+      "Caribou Ranch",
+      "Recording studios",
+      "Colorado",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -1968,7 +2399,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "Caribou Ranch",
+      "Studio owners",
+      "Related person: James Guercio",
+      "Related act: Chicago",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -1991,7 +2426,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "B-sides and rarities",
+      "B-sides",
+      "UK music",
+      "Song: Don't Let the Sun Go Down on Me",
+      "Song: Sick City",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -2014,7 +2452,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Don't Let the Sun Go Down on Me",
+      "Arranger: Bruce Johnston",
+      "Related act: The Beach Boys",
+      "Backing vocals",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -2037,7 +2480,15 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Caribou",
+      "Song: Stinker",
+      "Song: You're So Static",
+      "Co-subject: Tower of Power",
+      "Horn sections",
+      "Soul music",
+      "Funk",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -2060,7 +2511,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Stinker",
+      "Guest musician: Chester Thompson",
+      "Related act: Tower of Power",
+      "Organ",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -2083,7 +2539,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Caribou",
+      "Song: Solar Prestige a Gammon",
+      "Songwriter: Bernie Taupin",
+      "Lyric themes",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -2106,7 +2567,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Caribou",
+      "Song: Grimsby",
+      "Lincolnshire",
+      "Song inspiration",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -2129,7 +2595,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "B-sides and rarities",
+      "B-sides",
+      "UK music",
+      "Album: Caribou",
+      "Song: Someone Saved My Life Tonight",
+      "Song: House of Cards",
+      "Archive recordings",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -2152,7 +2623,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "B-sides and rarities",
+      "B-sides",
+      "UK music",
+      "Song: The Bitch Is Back",
+      "Song: Cold Highway",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -2175,7 +2649,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Charts",
+      "Chart achievements",
+      "UK music",
+      "1974",
+      "1970s",
+      "Song: Don't Let the Sun Go Down on Me",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/caribou-inside-the-studio-and-on-the-charts%60"
     ],
     "dailyEligible": true
@@ -2198,7 +2678,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1974",
+      "1970s",
+      "Song: (Gotta Get A) Meal Ticket",
+      "SS France",
+      "Songwriting locations",
       "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
     ],
     "dailyEligible": true
@@ -2221,7 +2707,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1975",
+      "1970s",
+      "Album: Captain Fantastic and the Brown Dirt Cowboy",
+      "Album packaging",
+      "Booklets",
       "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
     ],
     "dailyEligible": true
@@ -2244,7 +2736,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Charts",
+      "Chart achievements",
+      "UK music",
+      "Album: Captain Fantastic and the Brown Dirt Cowboy",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
     ],
     "dailyEligible": true
@@ -2267,7 +2763,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Charts",
+      "Chart achievements",
+      "UK music",
+      "1975",
+      "1970s",
+      "Song: Someone Saved My Life Tonight",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio",
       "Source: https://www.officialcharts.com/songs/elton-john-someone-saved-my-life-tonight/"
     ],
@@ -2291,7 +2793,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1975",
+      "1970s",
+      "Album: Captain Fantastic and the Brown Dirt Cowboy",
+      "Venue: Wembley Stadium",
+      "London",
+      "Concerts",
       "Source: https://www.eltonjohn.com/stories/captain-fantastic-and-the-brown-dirt-cowboy-inside-the-studio"
     ],
     "dailyEligible": true
@@ -2314,7 +2823,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Rock of the Westies",
+      "Musician: Kenny Passarelli",
+      "Bass guitar",
+      "Line-up changes",
       "Source: https://www.eltonjohn.com/stories/rock-of-the-westies-in-the-studio-and-on-the-charts"
     ],
     "dailyEligible": true
