@@ -18,6 +18,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "History",
+      "Oslo",
+      "Norway",
+      "Group formation",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -40,6 +43,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "History",
+      "Norway",
+      "Group formation",
+      "1982",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -62,6 +69,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Line-up",
+      "Member: Magne Furuholmen",
+      "Keyboards",
+      "Founding members",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -84,6 +94,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Line-up",
+      "Member: Paul Waaktaar-Savoy",
+      "Guitar",
+      "Founding members",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -106,6 +119,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "History",
+      "London",
+      "United Kingdom",
+      "Norway",
+      "Early career",
+      "Relocation",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -128,6 +146,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Song: Take On Me",
+      "Original releases",
+      "1984",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -150,6 +172,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Take On Me",
+      "UK singles chart",
+      "Chart positions",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -172,6 +199,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: The Sun Always Shines on T.V.",
+      "UK singles chart",
+      "Number-one singles",
+      "1986",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -194,6 +226,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: The Sun Always Shines on T.V.",
+      "UK singles chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -216,6 +252,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Train of Thought",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -238,6 +277,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Hunting High and Low",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -260,6 +302,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Manhattan Skyline",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -282,6 +327,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Cry Wolf",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -304,6 +352,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "BRIT Awards",
+      "Best International Group",
+      "Award nominations",
+      "1987",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -326,6 +379,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: Scoundrel Days",
+      "Studio albums",
+      "Release order",
+      "1986",
+      "1980s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -348,6 +406,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: Stay on These Roads",
+      "Album: Scoundrel Days",
+      "Studio albums",
+      "Release order",
+      "1988",
+      "1980s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -370,6 +434,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: East of the Sun, West of the Moon",
+      "Studio albums",
+      "1990",
+      "1990s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -392,6 +460,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: Memorial Beach",
+      "Studio albums",
+      "1993",
+      "1990s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -414,6 +486,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: Minor Earth Major Sky",
+      "Studio albums",
+      "Comeback albums",
+      "2000",
+      "2000s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -436,6 +513,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: Lifelines",
+      "Studio albums",
+      "2002",
+      "2000s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -458,6 +539,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: Analogue",
+      "Studio albums",
+      "Release order",
+      "2005",
+      "2000s",
       "Source: https://www.recordstoreday.co.uk/release/a-ha-analogue-20th-anniversary-deluxe-edition"
     ],
     "dailyEligible": true
@@ -480,6 +566,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: Foot of the Mountain",
+      "Studio albums",
+      "2009",
+      "2000s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -502,6 +592,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: Cast in Steel",
+      "Studio albums",
+      "2015",
+      "2010s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -524,6 +618,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Albums",
+      "Album: True North",
+      "Video release: True North",
+      "Studio albums",
+      "2022",
+      "2020s",
       "Source: https://staging.a-ha.com/de/music/true-north-2022"
     ],
     "dailyEligible": true
@@ -546,6 +645,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Film",
+      "Album: True North",
+      "Video release: True North",
+      "Bodø",
+      "Norway",
+      "Filming locations",
+      "2021",
+      "2020s",
       "Source: https://staging.a-ha.com/de/music/true-north-2022"
     ],
     "dailyEligible": true
@@ -568,6 +674,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "2026 releases",
+      "Album: Analogue",
+      "Record Store Day",
+      "Anniversary editions",
+      "Vinyl releases",
+      "2026",
+      "2020s",
       "Source: https://www.recordstoreday.co.uk/release/a-ha-analogue-20th-anniversary-deluxe-edition"
     ],
     "dailyEligible": true
@@ -590,6 +702,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Rarities",
+      "Album: Hunting High and Low",
+      "Box sets",
+      "Deluxe editions",
+      "Vinyl releases",
+      "2023",
+      "2020s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -612,6 +730,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Live albums",
+      "Album: Summer Solstice",
+      "MTV Unplugged",
+      "Acoustic recordings",
+      "2017",
+      "2010s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -634,6 +757,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Live albums",
+      "Album: How Can I Sleep with Your Voice in My Head",
+      "Concert recordings",
+      "2003",
+      "2000s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -656,6 +783,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Tours",
+      "Venue: Oslo Spektrum",
+      "Oslo",
+      "Norway",
+      "Farewell concerts",
+      "2010",
+      "2010s",
       "Source: https://staging.a-ha.com/music/ending-on-a-high-note-the-final-concert"
     ],
     "dailyEligible": true
@@ -678,6 +811,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Film",
+      "Song: The Living Daylights",
+      "Film: The Living Daylights",
+      "Composer: John Barry",
+      "James Bond themes",
+      "Songwriting",
       "Source: https://staging.a-ha.com/music/ending-on-a-high-note-the-final-concert"
     ],
     "dailyEligible": true
@@ -700,6 +838,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Song: Take On Me",
+      "MTV Video Music Awards",
+      "Award winners",
+      "1986",
+      "1980s",
       "Source: https://www.staging.a-ha.com/news/a-has-take-on-me-video-now-available-in-4k"
     ],
     "dailyEligible": true
@@ -722,6 +865,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Music videos",
+      "Song: Take On Me",
+      "Animation",
+      "Pencil sketches",
+      "Live action",
+      "Video techniques",
       "Source: https://www.staging.a-ha.com/news/a-has-take-on-me-video-now-available-in-4k"
     ],
     "dailyEligible": true
@@ -744,6 +892,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Compilations",
+      "Album: Headlines and Deadlines",
+      "Greatest hits albums",
+      "1991",
+      "1990s",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -766,6 +918,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Missing Title",
+      "Album: Cast in Steel",
+      "Missing words",
+      "Album titles",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -788,6 +943,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Missing Title",
+      "Album: Foot of the Mountain",
+      "Missing words",
+      "Album titles",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -810,6 +968,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Missing Title",
+      "Album: Memorial Beach",
+      "Missing words",
+      "Album titles",
       "Source: https://www.staging.a-ha.com/music/albums"
     ],
     "dailyEligible": true
@@ -832,6 +993,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Production",
+      "Song: Take On Me",
+      "Producer: Tony Mansfield",
+      "Original recordings",
+      "1984",
+      "1980s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -854,6 +1020,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Production",
+      "Song: Take On Me",
+      "Producer: Alan Tarney",
+      "Re-recordings",
+      "1985",
+      "1980s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -876,6 +1047,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Music videos",
+      "Song: Take On Me",
+      "Director: Steve Barron",
+      "Animation",
+      "Video direction",
+      "1985",
+      "1980s",
       "Source: https://staging.a-ha.com/de/neuigkeiten/a-ha-reaches-one-billion-views-with-take-on-me"
     ],
     "dailyEligible": true
@@ -898,6 +1075,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Tours",
+      "Perth",
+      "Australia",
+      "Live debuts",
+      "1986",
+      "1980s",
       "Source: https://staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -920,6 +1102,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Music videos",
+      "Song: Take On Me",
+      "YouTube",
+      "Viewing milestones",
+      "2020",
+      "2020s",
       "Source: https://staging.a-ha.com/de/neuigkeiten/a-ha-reaches-one-billion-views-with-take-on-me"
     ],
     "dailyEligible": true
@@ -942,6 +1129,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "B-sides",
+      "Song: Take On Me",
+      "Song: And You Tell Me",
+      "UK releases",
+      "1984",
+      "1980s",
       "Source: https://a-hadiscography.com/a-ha/tom.htm"
     ],
     "dailyEligible": true
@@ -964,6 +1156,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "B-sides",
+      "Song: Take On Me",
+      "Song: Love Is Reason",
+      "UK releases",
+      "7-inch singles",
+      "1985",
+      "1980s",
       "Source: https://www.45cat.com/record/w9006"
     ],
     "dailyEligible": true
@@ -986,6 +1184,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Rarities",
+      "Album: Hunting High and Low",
+      "Song: Take On Me",
+      "Song: Lesson One",
+      "Demo recordings",
+      "Deluxe editions",
+      "1982",
+      "1980s",
       "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
     ],
     "dailyEligible": true
@@ -1008,6 +1213,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Rarities",
+      "Album: Hunting High and Low",
+      "Song: Driftwood",
+      "B-sides",
+      "Deluxe editions",
+      "2010",
+      "2010s",
       "Source: https://staging.a-ha.com/de/music/hunting-high-and-low-deluxe-edition"
     ],
     "dailyEligible": true
@@ -1030,6 +1241,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "B-sides",
+      "Song: I've Been Losing You",
+      "Song: This Alone Is Love",
+      "Early versions",
       "Source: https://theseconddisc.com/2010/03/29/reissue-theory-a-ha-scoundrel-days/"
     ],
     "dailyEligible": true
@@ -1052,6 +1266,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "B-sides",
+      "Song: Stay on These Roads",
+      "Song: Soft Rains of April",
+      "Original mixes",
       "Source: https://en.wikipedia.org/wiki/Stay_on_These_Roads_%28song%29"
     ],
     "dailyEligible": true
@@ -1074,6 +1291,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Cover versions",
+      "Song: Crying in the Rain",
+      "Related act: The Everly Brothers",
+      "Original recordings",
+      "1990",
+      "1990s",
       "Source: https://a-hadiscography.com/a-ha/citr.htm"
     ],
     "dailyEligible": true
@@ -1096,6 +1318,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Songwriting",
+      "Song: Crying in the Rain",
+      "Songwriter: Carole King",
+      "Songwriter: Howard Greenfield",
+      "Cover versions",
       "Source: https://a-hadiscography.com/a-ha/citr.htm"
     ],
     "dailyEligible": true
@@ -1118,8 +1344,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Sport",
-      "Source: https://www.staging.a-ha.com/story",
-      "sport"
+      "Song: Shapes That Go Together",
+      "Winter Paralympics",
+      "Official event songs",
+      "1994",
+      "1990s",
+      "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
   },
@@ -1141,6 +1371,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "History",
+      "Nobel Peace Prize Concert",
+      "Oslo",
+      "Norway",
+      "Reunion concerts",
+      "1998",
+      "1990s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -1163,6 +1399,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Live performances",
+      "Song: Summer Moved On",
+      "Nobel Peace Prize Concert",
+      "Reunion concerts",
+      "1998",
+      "1990s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -1185,6 +1426,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Analogue (All I Want)",
+      "UK singles chart",
+      "Top 10 singles",
+      "2006",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -1207,6 +1453,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: The Living Daylights",
+      "Film: The Living Daylights",
+      "James Bond themes",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -1229,6 +1480,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Stay on These Roads",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -1251,6 +1505,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Touchy!",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -1273,6 +1530,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Crying in the Rain",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -1295,6 +1555,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Album tracks",
+      "Album: Hunting High and Low",
+      "Song: The Blue Sky",
+      "Song: And You Tell Me",
       "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
     ],
     "dailyEligible": true
@@ -1317,6 +1580,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Album tracks",
+      "Album: Scoundrel Days",
+      "Song: Scoundrel Days",
+      "Song: The Swing of Things",
+      "Track sequencing",
+      "Opening tracks",
       "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
     ],
     "dailyEligible": true
