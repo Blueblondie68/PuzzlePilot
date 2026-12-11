@@ -859,7 +859,7 @@ const questions = [
       "1960s",
       "Album: David Bowie (1969)",
       "Illustration",
-      "Artist: George Underwood",
+      "Illustrator: George Underwood",
       "Source: https://www.davidbowie.com/david-bowie-1969"
     ],
     "dailyEligible": true
@@ -1713,7 +1713,7 @@ const questions = [
       "UK music",
       "Album: Hunky Dory",
       "Colourisation",
-      "Artist: Terry Pastor",
+      "Visual artist: Terry Pastor",
       "Photographer: Brian Ward",
       "Source: https://www.davidbowie.com/hunky-dory"
     ],
@@ -2064,7 +2064,7 @@ const questions = [
       "UK music",
       "Song: The Width of a Circle",
       "Song inspiration",
-      "Artist: George Underwood",
+      "Visual artist: George Underwood",
       "Source: https://store.davidbowie.com/products/the-width-of-a-circle-2cd"
     ],
     "dailyEligible": true
@@ -2145,7 +2145,7 @@ const questions = [
       "UK music",
       "Album: The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
       "Colourisation",
-      "Artist: Terry Pastor",
+      "Visual artist: Terry Pastor",
       "Photographer: Brian Ward",
       "Source: https://www.davidbowie.com/the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars"
     ],
@@ -3735,7 +3735,7 @@ const questions = [
       "Album: Diamond Dogs",
       "Gatefold sleeves",
       "Photomontage",
-      "Artist: Lee Black Childers",
+      "Photographer: Lee Black Childers",
       "Source: https://www.davidbowie.com/diamond-dogs"
     ],
     "dailyEligible": true
@@ -10672,7 +10672,7 @@ const questions = [
       "UK music",
       "Album: Reality",
       "Graphic design",
-      "Artist: Rex Ray",
+      "Visual artist: Rex Ray",
       "Designer: Jonathan Barnbrook",
       "Source: https://www.davidbowie.com/2003/2003/07/08/bowies-new-album-is-now-a-reality"
     ],
