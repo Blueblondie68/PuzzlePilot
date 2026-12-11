@@ -1740,6 +1740,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: Sheet Music",
+      "UK albums chart",
+      "Chart positions",
+      "1974",
+      "1970s",
       "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
     ],
     "dailyEligible": true
@@ -1764,6 +1769,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: How Dare You!",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
     ],
     "dailyEligible": true
@@ -1788,6 +1796,12 @@ const questions = [
       "British music",
       "Rock",
       "Live",
+      "Album: Live and Let Live",
+      "Manchester",
+      "London",
+      "Concert recordings",
+      "1977",
+      "1970s",
       "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
     ],
     "dailyEligible": true
@@ -1812,6 +1826,11 @@ const questions = [
       "British music",
       "Rock",
       "Reissues",
+      "Box set: 20 Years: 1972–1992",
+      "Writer: Liam Newton",
+      "Liner notes",
+      "2024",
+      "2020s",
       "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
     ],
     "dailyEligible": true
@@ -1836,6 +1855,11 @@ const questions = [
       "British music",
       "Rock",
       "Reissues",
+      "Box set: 20 Years: 1972–1992",
+      "CD box sets",
+      "Disc counts",
+      "2024",
+      "2020s",
       "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/10cc-20-years-1972-1992-14cd/"
     ],
     "dailyEligible": true
@@ -1860,6 +1884,11 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: Sheet Music",
+      "Song: Oh Effendi",
+      "Closing tracks",
+      "1974",
+      "1970s",
       "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
     ],
     "dailyEligible": true
@@ -1884,6 +1913,12 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: 10cc",
+      "Song: Johnny, Don't Do It!",
+      "Debut albums",
+      "Opening tracks",
+      "1973",
+      "1970s",
       "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
     ],
     "dailyEligible": true
@@ -1908,6 +1943,12 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: 10cc",
+      "Song: Fresh Air for My Mama",
+      "Debut albums",
+      "Closing tracks",
+      "1973",
+      "1970s",
       "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
     ],
     "dailyEligible": true
@@ -1932,6 +1973,12 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: One-Two-Five",
+      "Song: Only Child",
+      "UK releases",
+      "Single pairings",
+      "1980",
+      "1980s",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -1956,6 +2003,12 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Don't Turn Me Away",
+      "Song: Tomorrow's World Today",
+      "UK releases",
+      "Single pairings",
+      "1981",
+      "1980s",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -1980,6 +2033,12 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: The Power of Love",
+      "Song: You're Coming Home Again",
+      "UK releases",
+      "Single pairings",
+      "1982",
+      "1980s",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -2004,6 +2063,12 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Feel the Love",
+      "Song: She Gives Me Pain",
+      "UK releases",
+      "Single pairings",
+      "1983",
+      "1980s",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -2028,6 +2093,12 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Food for Thought",
+      "Song: The Secret Life of Henry",
+      "European releases",
+      "Single pairings",
+      "1983",
+      "1980s",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -2052,6 +2123,14 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Welcome to Paradise",
+      "Song: Don't",
+      "Song: Lost in Love",
+      "Non-album tracks",
+      "CD singles",
+      "UK releases",
+      "1992",
+      "1990s",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -2076,6 +2155,12 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Woman in Love",
+      "Song: Man with a Mission",
+      "UK releases",
+      "Single pairings",
+      "1992",
+      "1990s",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -2100,6 +2185,10 @@ const questions = [
       "British music",
       "Rock",
       "Recording",
+      "Album: Windows in the Jungle",
+      "Recording studio: Strawberry North",
+      "Stockport",
+      "Recording locations",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -2124,6 +2213,13 @@ const questions = [
       "British music",
       "Rock",
       "Personnel",
+      "Album: ...Meanwhile",
+      "Guest musician: Freddie Washington",
+      "Member: Graham Gouldman",
+      "Bass guitar",
+      "Recording credits",
+      "1992",
+      "1990s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -2148,6 +2244,12 @@ const questions = [
       "British music",
       "Rock",
       "Recording",
+      "Album: ...Meanwhile",
+      "Member: Graham Gouldman",
+      "Member: Eric Stewart",
+      "Producer: Gary Katz",
+      "New York",
+      "Recording locations",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -2172,6 +2274,10 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: Ten Out of 10",
+      "Song: Overdraft in Overdrive",
+      "Song: Notell Hotel",
+      "Track listings",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -2196,6 +2302,10 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: ...Meanwhile",
+      "Song: Green Eyed Monster",
+      "Song: Charity Begins at Home",
+      "Track listings",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -2220,6 +2330,10 @@ const questions = [
       "British music",
       "Rock",
       "Singles",
+      "Album: Mirror Mirror",
+      "Song: Ready to Go Home",
+      "Member: Graham Gouldman",
+      "Release history",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -2244,6 +2358,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: The Original Soundtrack",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.10cc.world/10cc-20-years-1972-1992-cd-box-set-new-release"
     ],
     "dailyEligible": true
@@ -2268,6 +2385,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: Sheet Music",
+      "Album: Bloody Tourists",
+      "UK albums chart",
+      "Top 10 albums",
+      "Consecutive chart achievements",
       "Source: https://www.10cc.world/10cc-20-years-1972-1992-cd-box-set-new-release"
     ],
     "dailyEligible": true
@@ -2292,6 +2414,9 @@ const questions = [
       "British music",
       "Rock",
       "Early career",
+      "Album: Deceptive Bends",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -2316,6 +2441,12 @@ const questions = [
       "British music",
       "Rock",
       "Songwriting",
+      "Member: Graham Gouldman",
+      "Related act: The Hollies",
+      "Related song: Bus Stop",
+      "Songwriting credits",
+      "1966",
+      "1960s",
       "Source: https://www.songhall.org/profiles/graham-gouldman"
     ],
     "dailyEligible": true
@@ -2340,6 +2471,10 @@ const questions = [
       "British music",
       "Rock",
       "Songwriting",
+      "Member: Graham Gouldman",
+      "Related act: Herman's Hermits",
+      "Related song: No Milk Today",
+      "Songwriting credits",
       "Source: https://www.songhall.org/profiles/graham-gouldman"
     ],
     "dailyEligible": true
@@ -2364,6 +2499,10 @@ const questions = [
       "British music",
       "Rock",
       "Songwriting",
+      "Member: Graham Gouldman",
+      "Related artist: Wayne Fontana",
+      "Related song: Pamela, Pamela",
+      "Songwriting credits",
       "Source: https://www.grahamgouldman.info/biography"
     ],
     "dailyEligible": true
@@ -2388,6 +2527,10 @@ const questions = [
       "British music",
       "Rock",
       "Songwriting",
+      "Member: Graham Gouldman",
+      "Related artist: Jeff Beck",
+      "Related song: Tallyman",
+      "Songwriting credits",
       "Source: https://www.grahamgouldman.info/biography"
     ],
     "dailyEligible": true
@@ -2412,6 +2555,11 @@ const questions = [
       "British music",
       "Rock",
       "Film music",
+      "Member: Graham Gouldman",
+      "Film: Animalympics",
+      "Film scores",
+      "Animation",
+      "Solo work",
       "Source: https://www.10cc.world/graham-gouldman"
     ],
     "dailyEligible": true
@@ -2436,6 +2584,13 @@ const questions = [
       "British music",
       "Rock",
       "Film music",
+      "Member: Graham Gouldman",
+      "Member: Eric Stewart",
+      "Film: Sunburn",
+      "Related song: Sunburn",
+      "Film songs",
+      "1979",
+      "1970s",
       "Source: https://www.10cc.world/graham-gouldman"
     ],
     "dailyEligible": true
@@ -2460,6 +2615,11 @@ const questions = [
       "British music",
       "Rock",
       "Awards",
+      "Member: Graham Gouldman",
+      "Songwriters Hall of Fame",
+      "Hall of fame inductions",
+      "2014",
+      "2010s",
       "Source: https://www.songhall.org/profiles/graham-gouldman"
     ],
     "dailyEligible": true
@@ -2484,6 +2644,12 @@ const questions = [
       "British music",
       "Rock",
       "Awards",
+      "Member: Graham Gouldman",
+      "BMI",
+      "Icon Award",
+      "Songwriting awards",
+      "2015",
+      "2010s",
       "Source: https://www.bmi.com/news/bmi_to_name_graham_gouldman_as_bmi_icon_at_2015_bmi_london_awards"
     ],
     "dailyEligible": true
@@ -2508,6 +2674,13 @@ const questions = [
       "British music",
       "Rock",
       "Solo releases",
+      "Member: Graham Gouldman",
+      "Related album: Love & Work",
+      "Related song: The Halls of Rock 'N' Roll",
+      "Related song: Ariella",
+      "Solo albums",
+      "2012",
+      "2010s",
       "Source: https://www.grahamgouldman.info/discography"
     ],
     "dailyEligible": true
@@ -2532,6 +2705,12 @@ const questions = [
       "British music",
       "Rock",
       "Solo releases",
+      "Member: Graham Gouldman",
+      "Related EP: Play Nicely and Share",
+      "Related song: Come to Mine",
+      "Related song: Rave On",
+      "2017",
+      "2010s",
       "Source: https://www.grahamgouldman.info/discography"
     ],
     "dailyEligible": true
@@ -2556,6 +2735,13 @@ const questions = [
       "British music",
       "Rock",
       "Solo releases",
+      "Member: Graham Gouldman",
+      "Related album: Modesty Forbids",
+      "Related song: Russian Doll",
+      "Related song: New Star",
+      "Solo albums",
+      "2020",
+      "2020s",
       "Source: https://www.grahamgouldman.info/discography"
     ],
     "dailyEligible": true
@@ -2580,6 +2766,13 @@ const questions = [
       "British music",
       "Rock",
       "Solo releases",
+      "Member: Graham Gouldman",
+      "Related album: I Have Notes",
+      "Related song: We're Alive",
+      "Related song: Celestial Light",
+      "Solo albums",
+      "2024",
+      "2020s",
       "Source: https://www.grahamgouldman.info/discography"
     ],
     "dailyEligible": true
@@ -2604,6 +2797,11 @@ const questions = [
       "British music",
       "Rock",
       "Collaborations",
+      "Member: Graham Gouldman",
+      "Related song: Couldn't Love You More",
+      "Guest musician: Ringo Starr",
+      "Related act: The Beatles",
+      "Solo collaborations",
       "Source: https://www.grahamgouldman.info/i-have-notes"
     ],
     "dailyEligible": true
@@ -2628,6 +2826,12 @@ const questions = [
       "British music",
       "Rock",
       "Collaborations",
+      "Member: Graham Gouldman",
+      "Related song: When You Find Love",
+      "Guest musician: Hank Marvin",
+      "Related act: The Shadows",
+      "Guitar",
+      "Solo collaborations",
       "Source: https://www.grahamgouldman.info/i-have-notes"
     ],
     "dailyEligible": true
@@ -2651,7 +2855,11 @@ const questions = [
       "Artist: 10cc",
       "British music",
       "Rock",
-      "christmas",
+      "Member: Graham Gouldman",
+      "Related song: A Christmas Affair",
+      "Guest vocalist: Beth Nielsen Chapman",
+      "Christmas music",
+      "Solo collaborations",
       "Source: https://www.grahamgouldman.info/i-have-notes"
     ],
     "dailyEligible": true
@@ -2676,6 +2884,11 @@ const questions = [
       "British music",
       "Rock",
       "Collaborations",
+      "Member: Graham Gouldman",
+      "Related song: Say You Love Me Tonight",
+      "Guest musician: Albert Lee",
+      "Guitar",
+      "Solo collaborations",
       "Source: https://www.grahamgouldman.info/i-have-notes"
     ],
     "dailyEligible": true
@@ -2700,6 +2913,11 @@ const questions = [
       "British music",
       "Rock",
       "Artwork",
+      "Member: Graham Gouldman",
+      "Related album: I Have Notes",
+      "Designer: Peter Curzon",
+      "Design group: StormStudios",
+      "Album artwork",
       "Source: https://www.grahamgouldman.info/announces-new-solo-album-i-have-notesreleased-5th-july-on-lojinx"
     ],
     "dailyEligible": true
@@ -2724,6 +2942,13 @@ const questions = [
       "British music",
       "Rock",
       "Live",
+      "Member: Graham Gouldman",
+      "Related album: I Have Notes",
+      "Venue: PizzaExpress Live in Holborn",
+      "London",
+      "Album launch shows",
+      "2024",
+      "2020s",
       "Source: https://www.grahamgouldman.info/announces-new-solo-album-i-have-notesreleased-5th-july-on-lojinx"
     ],
     "dailyEligible": true
@@ -2748,6 +2973,12 @@ const questions = [
       "British music",
       "Rock",
       "Tours",
+      "Member: Graham Gouldman",
+      "Related project: Heart Full of Songs",
+      "UK tours",
+      "Semi-acoustic performances",
+      "2026",
+      "2020s",
       "Source: https://www.grahamgouldman.info/"
     ],
     "dailyEligible": true
@@ -2772,6 +3003,12 @@ const questions = [
       "British music",
       "Rock",
       "Production",
+      "Member: Graham Gouldman",
+      "Related artist: Gilbert O'Sullivan",
+      "Related album: Life & Rhymes",
+      "Production credits",
+      "1982",
+      "1980s",
       "Source: https://www.grahamgouldman.info/"
     ],
     "dailyEligible": true
@@ -2796,6 +3033,12 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: Consequences",
+      "Debut albums",
+      "Vinyl box sets",
+      "Disc counts",
+      "Member: Kevin Godley",
+      "Member: Lol Creme",
       "Source: https://burningshed.com/godley-and-creme_consequences_boxset"
     ],
     "dailyEligible": true
@@ -2820,6 +3063,10 @@ const questions = [
       "British music",
       "Rock",
       "Personnel",
+      "Album: Consequences",
+      "Guest performer: Peter Cook",
+      "Spoken word",
+      "Voice acting",
       "Source: https://burningshed.com/godley-and-creme_consequences_boxset"
     ],
     "dailyEligible": true
@@ -2844,6 +3091,11 @@ const questions = [
       "British music",
       "Rock",
       "Collaborations",
+      "Album: Consequences",
+      "Song: Lost Weekend",
+      "Guest vocalist: Sarah Vaughan",
+      "Jazz",
+      "Recording credits",
       "Source: https://burningshed.com/godley-and-creme_consequences_boxset"
     ],
     "dailyEligible": true
@@ -2868,6 +3120,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Under Your Thumb",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
     ],
     "dailyEligible": true
@@ -2892,6 +3147,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Wedding Bells",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
     ],
     "dailyEligible": true
@@ -2916,6 +3174,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Cry",
+      "UK singles chart",
+      "Chart positions",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
     ],
     "dailyEligible": true
@@ -2940,6 +3203,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: Ismism",
+      "UK albums chart",
+      "Chart positions",
+      "1981",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
     ],
     "dailyEligible": true
@@ -2964,6 +3232,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: L",
+      "UK albums chart",
+      "Chart positions",
+      "1978",
+      "1970s",
       "Source: https://www.officialcharts.com/artist/19218/godley-and-creme/"
     ],
     "dailyEligible": true
@@ -2988,6 +3261,9 @@ const questions = [
       "British music",
       "Rock",
       "Music videos",
+      "Song: An Englishman in New York",
+      "Video direction",
+      "Career milestones",
       "Source: https://www.staffs.ac.uk/about/honorary-graduates/kevin-godley"
     ],
     "dailyEligible": true
@@ -3012,6 +3288,10 @@ const questions = [
       "British music",
       "Rock",
       "Honours",
+      "Staffordshire University",
+      "Honorary doctorates",
+      "2018",
+      "2010s",
       "Source: https://www.staffs.ac.uk/about/honorary-graduates/kevin-godley"
     ],
     "dailyEligible": true
@@ -3036,6 +3316,9 @@ const questions = [
       "British music",
       "Rock",
       "Early career",
+      "Stoke-on-Trent Regional College of Art",
+      "Graphic design",
+      "Education",
       "Source: https://www.staffs.ac.uk/about/honorary-graduates/kevin-godley"
     ],
     "dailyEligible": true
@@ -3060,6 +3343,13 @@ const questions = [
       "British music",
       "Rock",
       "Awards",
+      "Related artist: George Harrison",
+      "Related song: When We Was Fab",
+      "Grammy Awards",
+      "Best Concept Music Video",
+      "Award nominations",
+      "1989",
+      "1980s",
       "Source: https://www.grammy.com/artists/kevin-godley/12757/"
     ],
     "dailyEligible": true
@@ -3084,6 +3374,12 @@ const questions = [
       "British music",
       "Rock",
       "Awards",
+      "Film: Sun City",
+      "Anti-apartheid music",
+      "Grammy Awards",
+      "Award nominations",
+      "1987",
+      "1980s",
       "Source: https://www.grammy.com/artists/kevin-godley/12757/"
     ],
     "dailyEligible": true
@@ -3108,6 +3404,13 @@ const questions = [
       "British music",
       "Rock",
       "Awards",
+      "Related act: The Police",
+      "Video release: The Police Synchronicity Concert",
+      "Grammy Awards",
+      "Best Music Film",
+      "Award nominations",
+      "1986",
+      "1980s",
       "Source: https://www.grammy.com/artists/kevin-godley/12757/"
     ],
     "dailyEligible": true
@@ -3132,6 +3435,10 @@ const questions = [
       "British music",
       "Rock",
       "Solo releases",
+      "Album: Muscle Memory",
+      "Solo albums",
+      "2020",
+      "2020s",
       "Source: https://www.kevin-godley.com/news"
     ],
     "dailyEligible": true
@@ -3156,6 +3463,11 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: Muscle Memory",
+      "Song: Expecting a Message",
+      "Opening tracks",
+      "2020",
+      "2020s",
       "Source: https://www.kevin-godley.com/news"
     ],
     "dailyEligible": true
