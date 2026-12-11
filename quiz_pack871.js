@@ -3335,6 +3335,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: 5 (Murder by Numbers)",
+      "Song: My Crown",
+      "Opening tracks",
+      "2012",
+      "2010s",
       "Source: https://livemixtapes.com/mixtape/50-cent-5-murder-by-numbers"
     ],
     "dailyEligible": true
@@ -3358,6 +3363,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: 5 (Murder by Numbers)",
+      "Song: Business Mind",
+      "Guest rapper: Hayes",
+      "Recording collaborations",
       "Source: https://livemixtapes.com/mixtape/50-cent-5-murder-by-numbers"
     ],
     "dailyEligible": true
@@ -3381,6 +3390,13 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: If I Can't",
+      "Song: Them Thangs",
+      "UK singles chart",
+      "Double A-sides",
+      "Chart positions",
+      "2004",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3404,6 +3420,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: Victory 2004",
+      "Co-subject: P. Diddy",
+      "Co-subject: The Notorious B.I.G.",
+      "UK singles chart",
+      "2004",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3427,6 +3449,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: So Seductive",
+      "Co-subject: Tony Yayo",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3450,6 +3476,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: The Woo",
+      "Co-subject: Pop Smoke",
+      "Co-subject: Roddy Ricch",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3473,6 +3504,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Album: Animal Ambition",
+      "Song: Pilot",
+      "UK singles chart",
+      "Chart positions",
+      "2014",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3496,6 +3533,9 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Mixtape: Guess Who's Back?",
+      "UK Independent Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3519,6 +3559,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Related act: G-Unit",
+      "Related release: Tha Gangsta Mix",
+      "UK Independent Albums Chart",
+      "Chart positions",
+      "2005",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3542,6 +3588,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Album: Get Rich or Die Tryin' (soundtrack)",
+      "Film: Get Rich or Die Tryin'",
+      "UK Soundtrack Albums Chart",
+      "Number-one albums",
+      "2005",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3565,6 +3617,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Album: Curtis",
+      "Scottish Albums Chart",
+      "Chart positions",
+      "2007",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3588,6 +3645,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Album: Before I Self Destruct",
+      "Scottish Albums Chart",
+      "Chart positions",
+      "2009",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3611,6 +3673,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Album: Animal Ambition",
+      "Scottish Albums Chart",
+      "Chart positions",
+      "2014",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3634,6 +3701,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "BRIT Awards",
+      "International Breakthrough Artist",
+      "Award winners",
+      "2004",
+      "2000s",
       "Source: https://www.brits.co.uk/history/the-brits-2004/"
     ],
     "dailyEligible": true
@@ -3657,6 +3729,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Album: The Massacre",
+      "Billboard Music Awards",
+      "Album of the Year",
+      "Award winners",
+      "2005",
+      "2000s",
       "Source: https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005"
     ],
     "dailyEligible": true
@@ -3680,6 +3758,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Song: Candy Shop",
+      "Billboard Music Awards",
+      "Ringtone of the Year",
+      "Award winners",
+      "2005",
+      "2000s",
       "Source: https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005"
     ],
     "dailyEligible": true
@@ -3703,6 +3787,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Billboard Music Awards",
+      "Award totals",
+      "Award winners",
+      "2005",
+      "2000s",
       "Source: https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005"
     ],
     "dailyEligible": true
@@ -3726,6 +3815,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Album: Get Rich or Die Tryin'",
+      "American Music Awards",
+      "Rap and hip-hop albums",
+      "Award winners",
+      "2003",
+      "2000s",
       "Source: https://www.cbsnews.com/news/vandross-50-cent-big-ama-winners/"
     ],
     "dailyEligible": true
@@ -3749,6 +3844,13 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Song: In Da Club",
+      "MTV Video Music Awards",
+      "Best Rap Video",
+      "Best New Artist in a Video",
+      "Award winners",
+      "2003",
+      "2000s",
       "Source: https://www.theguardian.com/culture/2003/aug/29/awardsandprizes"
     ],
     "dailyEligible": true
@@ -3772,6 +3874,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Billboard R&B/Hip-Hop Awards",
+      "Miami Beach",
+      "Award totals",
+      "Award winners",
+      "2003",
+      "2000s",
       "Source: https://completemusicupdate.com/50-cent-takes-four-awards-at-billboard-randb-hip-hop-awards/"
     ],
     "dailyEligible": true
@@ -3795,6 +3903,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Song: P.I.M.P.",
+      "Guest rapper: Snoop Dogg",
+      "MTV Video Music Awards",
+      "Live performances",
+      "2003",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/2003_MTV_Video_Music_Awards"
     ],
     "dailyEligible": true
@@ -3818,6 +3932,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Album: Before I Self Destruct",
+      "Song: The Invitation",
+      "Producer: Ty Fyffe",
+      "Recording credits",
       "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
     ],
     "dailyEligible": true
@@ -3841,6 +3959,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Album: Before I Self Destruct",
+      "Song: Crime Wave",
+      "Producer: Team Demo",
+      "Recording credits",
       "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
     ],
     "dailyEligible": true
@@ -3864,6 +3986,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Song: Gangsta's Delight",
+      "Producer: Havoc",
+      "Related act: Mobb Deep",
+      "Recording credits",
       "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
     ],
     "dailyEligible": true
@@ -3887,6 +4013,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Album: Before I Self Destruct",
+      "Song: Do You Think About Me",
+      "Producer: Rockwilder",
+      "Recording credits",
       "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/",
       "Source: https://musicbrainz.org/release/94617919-d91f-4c3e-ae77-662d537d5d91"
     ],
@@ -3911,6 +4041,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Song: Death to My Enemies",
+      "Song: OK, You're Right",
+      "Producer: Mark Batson",
+      "Producer: Dr. Dre",
+      "Recording credits",
       "Source: https://hiphop-n-more.com/2009/11/50-cent-before-i-self-destruct-production-credits/"
     ],
     "dailyEligible": true
@@ -3934,6 +4069,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Album: Before I Self Destruct",
+      "Song: Could've Been You",
+      "Guest vocalist: R. Kelly",
+      "Record label: Shady Records",
+      "Recording credits",
       "Source: https://www.shadyrecords.com/album/before-i-self-destruct/"
     ],
     "dailyEligible": true
@@ -3957,6 +4097,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Album: Before I Self Destruct",
+      "Song: Flight 187",
+      "Bonus tracks",
+      "Record label: Shady Records",
       "Source: https://www.shadyrecords.com/album/before-i-self-destruct/"
     ],
     "dailyEligible": true
@@ -3980,6 +4124,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Album: Animal Ambition",
+      "Song: Hold On",
+      "Song: Don't Worry 'Bout It",
+      "Promotional releases",
+      "2014",
+      "2010s",
       "Source: https://www.prnewswire.com/news-releases/50-cent-debuts-first-songs-off-animal-ambition-250772521.html"
     ],
     "dailyEligible": true
@@ -4003,6 +4153,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Album: Animal Ambition",
+      "Digital music stores",
+      "iTunes",
+      "Exclusive releases",
       "Source: https://www.prnewswire.com/news-releases/50-cent-debuts-first-songs-off-animal-ambition-250772521.html"
     ],
     "dailyEligible": true
@@ -4026,6 +4180,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Recording",
+      "Album: Animal Ambition",
+      "Song: Hold On",
+      "Producer: Frank Dukes",
+      "Recording credits",
       "Source: https://www.youtube.com/watch?v=y6LVSfDxrpE"
     ],
     "dailyEligible": true
@@ -4048,6 +4206,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Get Rich or Die Tryin'",
+      "Song: Patiently Waiting",
+      "Guest rapper: Eminem",
+      "Recording collaborations",
       "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
     ],
     "dailyEligible": true
@@ -4070,6 +4232,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Blood Hound",
+      "Guest rapper: Young Buck",
+      "Related act: G-Unit",
+      "Recording collaborations",
       "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
     ],
     "dailyEligible": true
@@ -4092,6 +4258,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Like My Style",
+      "Guest rapper: Tony Yayo",
+      "Related act: G-Unit",
+      "Recording collaborations",
       "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
     ],
     "dailyEligible": true
@@ -4114,6 +4284,11 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Get Rich or Die Tryin'",
+      "Song: Don't Push Me",
+      "Guest rapper: Lloyd Banks",
+      "Guest rapper: Eminem",
+      "Recording collaborations",
       "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
     ],
     "dailyEligible": true
@@ -4136,6 +4311,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Many Men (Wish Death)",
+      "Missing Title",
+      "Missing words",
+      "Song titles",
       "Source: https://www.shadyrecords.com/album/get-rich-or-die-tryin/"
     ],
     "dailyEligible": true
@@ -4158,6 +4337,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: The Massacre",
+      "Song: In My Hood",
+      "Song: Ryder Music",
+      "Track listings",
       "Source: https://www.shadyrecords.com/album/the-massacre/"
     ],
     "dailyEligible": true
@@ -4180,6 +4363,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: My Toy Soldier",
+      "Guest rapper: Tony Yayo",
+      "Related act: G-Unit",
+      "Recording collaborations",
       "Source: https://www.shadyrecords.com/album/the-massacre/"
     ],
     "dailyEligible": true
@@ -4202,6 +4389,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: The Massacre",
+      "Song: So Amazing",
+      "Guest vocalist: Olivia",
+      "Recording collaborations",
       "Source: https://www.shadyrecords.com/album/the-massacre/"
     ],
     "dailyEligible": true
@@ -4224,6 +4415,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Curtis",
+      "Song: Peep Show",
+      "Guest rapper: Eminem",
+      "Recording collaborations",
       "Source: https://www.shadyrecords.com/album/curtis/"
     ],
     "dailyEligible": true
@@ -4246,6 +4441,11 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Curtis",
+      "Song: Touch the Sky",
+      "Guest rapper: Tony Yayo",
+      "Related act: G-Unit",
+      "Recording collaborations",
       "Source: https://www.shadyrecords.com/album/curtis/"
     ],
     "dailyEligible": true
@@ -4268,6 +4468,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Curtis",
+      "Song: Movin' On Up",
+      "Song: Fully Loaded Clip",
+      "Track listings",
       "Source: https://www.shadyrecords.com/album/curtis/"
     ],
     "dailyEligible": true
@@ -4290,6 +4494,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Do You Think About Me",
+      "Guest vocalist: Governor",
+      "Record label: Shady Records",
+      "Recording credits",
       "Source: https://www.shadyrecords.com/album/before-i-self-destruct/"
     ],
     "dailyEligible": true
@@ -4312,6 +4520,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Animal Ambition",
+      "Song: Animal Ambition",
+      "Producer: Swiff D",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
     ],
     "dailyEligible": true
@@ -4334,6 +4546,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Animal Ambition",
+      "Song: Hustler",
+      "Producer: Jake One",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
     ],
     "dailyEligible": true
@@ -4356,6 +4572,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Animal Ambition",
+      "Song: Twisted",
+      "Guest vocalist: Mr. Probz",
+      "Recording collaborations",
       "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
     ],
     "dailyEligible": true
@@ -4378,6 +4598,9 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Winners Circle",
+      "Guest vocalist: Guordan Banks",
+      "Recording collaborations",
       "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
     ],
     "dailyEligible": true
@@ -4400,6 +4623,11 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Chase the Paper",
+      "Guest rapper: Prodigy",
+      "Guest rapper: Kidd Kidd",
+      "Guest rapper: Styles P",
+      "Recording collaborations",
       "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
     ],
     "dailyEligible": true
@@ -4422,6 +4650,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Smoke",
+      "Producer: Dr. Dre",
+      "Producer: Dawaun Parker",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
     ],
     "dailyEligible": true
@@ -4444,6 +4676,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Animal Ambition",
+      "Song: Everytime I Come Around",
+      "Producer: Steve Alien",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
     ],
     "dailyEligible": true
@@ -4466,6 +4702,12 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Pilot",
+      "Producer: Shamtrax",
+      "Producer: S. Dot",
+      "Producer: Pro",
+      "Producer: Ky Miller",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/animal-ambition-an-untamed-desire-to-win-50-cent/0086490400003"
     ],
     "dailyEligible": true
@@ -4488,6 +4730,12 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: How We Do",
+      "Co-subject: The Game",
+      "UK singles chart",
+      "Chart positions",
+      "2005",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -4510,6 +4758,9 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Curtis",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -4532,6 +4783,9 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Before I Self Destruct",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -4554,6 +4808,11 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Get Up",
+      "UK singles chart",
+      "Chart positions",
+      "2009",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -4576,6 +4835,9 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Animal Ambition",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -4598,6 +4860,12 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Get Rich or Die Tryin' (soundtrack)",
+      "Film: Get Rich or Die Tryin'",
+      "UK albums chart",
+      "Chart positions",
+      "2005",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -4620,6 +4888,13 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Bulletproof (soundtrack)",
+      "Video game: 50 Cent: Bulletproof",
+      "Video game soundtracks",
+      "UK Soundtrack Albums Chart",
+      "Chart positions",
+      "2006",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -4642,6 +4917,13 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Best of 50 Cent",
+      "Compilation albums",
+      "Record label: Shady Records",
+      "Record label: Aftermath",
+      "Record label: Interscope",
+      "2017",
+      "2010s",
       "Source: https://music.apple.com/us/album/best-of-50-cent/1440879586"
     ],
     "dailyEligible": true
@@ -4664,6 +4946,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Big Rich Town",
+      "TV programme: Power",
+      "Guest vocalist: Joe",
+      "Television theme songs",
       "Source: https://www.starz.com/us/en/series/power/season-1/bonus/power-50-cents-big-rich-town-music-video/21595"
     ],
     "dailyEligible": true
@@ -4686,6 +4972,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Distributor: Caroline",
+      "Distribution agreements",
+      "2014",
+      "2010s",
       "Source: https://www.prnewswire.com/news-releases/50-cent-and-g-unit-records-sign-exclusive-worldwide-distribution-agreement-246288751.html"
     ],
     "dailyEligible": true
@@ -4708,6 +4998,11 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: No One Told Us",
+      "Guest artist: Leon Thomas",
+      "Single releases",
+      "2026",
+      "2020s",
       "Source: https://www.qobuz.com/gb-en/album/no-one-told-us-50-cent-feat-leon-thomas/f6g3fo5q9hasq"
     ],
     "dailyEligible": true
@@ -4730,6 +5025,11 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: No One Told Us",
+      "Guest rapper: Fetty Wap",
+      "Extended versions",
+      "2026",
+      "2020s",
       "Source: https://music.apple.com/us/album/no-one-told-us-extended-version-feat-leon-thomas-fetty/1893128418"
     ],
     "dailyEligible": true
@@ -4752,6 +5052,12 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: PHANTOM",
+      "Co-subject: Geolier",
+      "Italian hip-hop",
+      "Single releases",
+      "2026",
+      "2020s",
       "Source: https://www.youtube.com/watch?v=R8HPTytwHtU"
     ],
     "dailyEligible": true
@@ -4774,6 +5080,11 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Related album: Missionary",
+      "Song: Gunz N Smoke",
+      "Co-subject: Snoop Dogg",
+      "Co-subject: Eminem",
+      "Recording collaborations",
       "Source: https://interscope.com/products/missionary-digital-album"
     ],
     "dailyEligible": true
@@ -4796,6 +5107,11 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Power of the Dollar",
+      "Unreleased albums",
+      "Record label: Columbia",
+      "2000",
+      "2000s",
       "Source: https://discover.ticketmaster.co.uk/feature/get-rich-or-die-tryin-turns-20-59860/"
     ],
     "dailyEligible": true
@@ -4818,6 +5134,10 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Album: Power of the Dollar",
+      "Producer: Sha Money XL",
+      "Mixtapes",
+      "Early career",
       "Source: https://discover.ticketmaster.co.uk/feature/get-rich-or-die-tryin-turns-20-59860/"
     ],
     "dailyEligible": true
@@ -4840,6 +5160,12 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Venue: Wembley Arena",
+      "London",
+      "UK concerts",
+      "Headlining performances",
+      "2003",
+      "2000s",
       "Source: https://www.nme.com/news/music/50-cent-170-1383681"
     ],
     "dailyEligible": true
@@ -4862,6 +5188,11 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Billboard Music Awards",
+      "Artist of the Year",
+      "Award winners",
+      "2005",
+      "2000s",
       "Source: https://www.billboardmusicawards.com/winners-database/?winnerCategory=&winnerKeyword=&winnerYear=2005"
     ],
     "dailyEligible": true
@@ -4884,6 +5215,12 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
+      "Song: Big Rich Town",
+      "TV programme: Power",
+      "Guest vocalist: Trey Songz",
+      "Related artist: Joe",
+      "Remixes",
+      "Television theme songs",
       "Source: https://www.digitalspy.com/tv/ustv/a28897348/power-theme-song-returning-50-cent/"
     ],
     "dailyEligible": true
@@ -4902,11 +5239,14 @@ const questions = [
     "correctAnswer": "50 Cent",
     "difficulty": "Easy",
     "tags": [
-      "50 Cent",
       "Music",
       "Picture Identification",
       "Picture Round",
-      "Artist: 50 Cent"
+      "Depicted person: 50 Cent",
+      "Concert photography",
+      "Black-and-white photography",
+      "Rapper identification",
+      "Live performances"
     ],
     "picture": {
       "file": "pp_169583601202.jpg"
