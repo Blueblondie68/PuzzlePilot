@@ -18,8 +18,10 @@ const questions = [
       "Music",
       "Alex Warren",
       "Artist: Alex Warren",
-      "Pop/Rock",
       "Career",
+      "Hype House",
+      "Social media",
+      "Early career",
       "Source: https://www.allmusic.com/artist/alex-warren-mn0001014965",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
@@ -44,6 +46,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Singles",
+      "US music",
+      "2021",
+      "2020s",
+      "Song: One More I Love You",
+      "Debut singles",
+      "Release dates",
       "Source: https://www.allmusic.com/artist/alex-warren-mn0001014965",
       "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491"
     ],
@@ -68,6 +76,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Singles",
+      "US music",
+      "Song: One More I Love You",
+      "Debut singles",
+      "Dedications",
+      "Family history",
       "Source: https://www.allmusic.com/artist/alex-warren-mn0001014965",
       "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491"
     ],
@@ -92,6 +105,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Career",
+      "US music",
+      "2022",
+      "2020s",
+      "Record contracts",
+      "Record labels",
+      "Atlantic Records",
       "Source: https://www.allmusic.com/artist/alex-warren-mn0001014965",
       "Source: https://shorefire.com/releases/entry/alex-warren-announces-signing-and-debut-single-with-atlantic-records"
     ],
@@ -114,8 +133,9 @@ const questions = [
       "Music",
       "Alex Warren",
       "Artist: Alex Warren",
-      "Pop/Rock",
       "Biography",
+      "California",
+      "Personal history",
       "Source: https://www.officialcharts.com/artist/alex-warren/",
       "Source: https://www.paramountpressexpress.com/cbs-entertainment/talent/?view=alex-warren"
     ],
@@ -138,8 +158,10 @@ const questions = [
       "Music",
       "Alex Warren",
       "Artist: Alex Warren",
-      "Pop/Rock",
       "Biography",
+      "Hype House",
+      "Family history",
+      "Related person: Kouvr Annon",
       "Source: https://www.allmusic.com/artist/alex-warren-mn0001014965",
       "Source: https://www.hitsdailydouble.com/news/feature/alex-warren-ordinary-interview-2025-04-01",
       "Source: https://people.com/alex-warren-recalls-hierarchy-of-hype-house-tiktok-group-11923712"
@@ -165,6 +187,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Carry You Home",
+      "UK Singles Chart",
+      "Top 40 hits",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -188,6 +216,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Carry You Home",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -211,6 +243,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Burning Down",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -233,7 +269,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Before You Leave Me",
+      "Song titles",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -256,7 +297,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Save You a Seat",
+      "Song titles",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -280,6 +326,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Singles",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Ordinary",
+      "Release dates",
       "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/"
     ],
     "dailyEligible": true
@@ -303,6 +354,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Ordinary",
+      "UK Singles Chart",
+      "Number-one singles",
       "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/"
     ],
     "dailyEligible": true
@@ -326,6 +381,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Ordinary",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/",
       "Source: https://www.paramountpressexpress.com/cbs-entertainment/talent/?view=alex-warren",
       "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-song-of-summer-2025/"
@@ -351,6 +413,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "1955",
+      "1950s",
+      "Song: Ordinary",
+      "UK Singles Chart",
+      "Chart records",
+      "Related artist: Slim Whitman",
       "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
@@ -375,6 +443,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "Song: Ordinary",
+      "UK Singles Chart",
+      "Chart records",
+      "Related artist: Slim Whitman",
+      "Related song: Rose Marie",
       "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
@@ -398,7 +471,13 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Ordinary",
+      "Record producers",
+      "Producer: Adam Yaron",
       "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/"
     ],
     "dailyEligible": true
@@ -422,6 +501,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Songwriting",
+      "US music",
+      "Song: Ordinary",
+      "Songwriter: Adam Yaron",
+      "Songwriter: Cal Shapiro",
+      "Songwriter: Mags Duval",
       "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/"
     ],
     "dailyEligible": true
@@ -444,7 +528,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "2025",
+      "2020s",
+      "Album: You'll Be Alright, Kid",
+      "Track counts",
       "Source: https://www.officialcharts.com/chart-news/alex-warren-youll-be-alright-kid-number-1-album/",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
@@ -469,6 +558,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2025",
+      "2020s",
+      "Album: You'll Be Alright, Kid",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.officialcharts.com/artist/alex-warren/",
       "Source: https://www.officialcharts.com/chart-news/alex-warren-youll-be-alright-kid-number-1-album/"
     ],
@@ -493,6 +588,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2025",
+      "2020s",
+      "Album: You'll Be Alright, Kid",
+      "UK Albums Chart",
+      "Year-end charts",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/the-official-biggest-albums-of-2025/"
     ],
     "dailyEligible": true
@@ -516,6 +618,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "MTV Video Music Awards",
+      "Award winners",
+      "Best New Artist",
       "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491",
       "Source: https://www.mtv.com/info-page/prnkr6/winners-for-2025-mtv-video-music-awards",
       "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-arena-tour-little-orphan-alex-live"
@@ -541,6 +649,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "Grammy Awards",
+      "Award nominations",
+      "Best New Artist",
       "Source: https://www.grammy.com/artists/alex-warren/61517/",
       "Source: https://www.grammy.com/news/2026-grammys-nominations-best-new-artist/"
     ],
@@ -564,7 +678,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "2026",
+      "2020s",
+      "Album: WILDCHILD",
+      "Release dates",
       "Source: https://shop.alexwarrenofficial.com/products/wildchild-cd",
       "Source: https://music.apple.com/us/album/wildchild/6773456078",
       "Source: https://www.warnermusic.ie/news/2026/lex-warren-announces-sophomore-studio-album-wildchild-out-august-28th"
@@ -589,7 +708,11 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "Album: WILDCHILD",
+      "Track counts",
+      "Track listings",
       "Source: https://music.apple.com/us/album/wildchild/6773456078"
     ],
     "dailyEligible": true
@@ -613,6 +736,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Album tracks",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Emerald Eyes",
+      "Disco",
+      "Musical style",
       "Source: https://music.apple.com/us/album/wildchild/6773456078"
     ],
     "dailyEligible": true
@@ -635,7 +763,11 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Cry Wolf",
+      "Song titles",
       "Source: https://music.apple.com/us/album/wildchild/6773456078"
     ],
     "dailyEligible": true
@@ -659,6 +791,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2026",
+      "2020s",
+      "Tour: Little Orphan Alex Live",
+      "Tour announcements",
+      "Arena tours",
+      "Live Nation",
       "Source: https://www.ticketmaster.co.uk/alex-warren-tickets/artist/5404491",
       "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-arena-tour-little-orphan-alex-live"
     ],
@@ -683,6 +822,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Singles",
+      "US music",
+      "2022",
+      "2020s",
+      "Song: Headlights",
+      "Major-label debuts",
+      "Atlantic Records",
       "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography",
       "Source: https://www.youtube.com/watch?v=9wXV2fvXD6A",
       "Source: https://shorefire.com/releases/entry/alex-warren-label-debut-single-headlights"
@@ -707,7 +852,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "2021",
+      "2020s",
+      "Song: Screaming Underwater",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography",
       "Source: https://music.apple.com/us/album/screaming-underwater-single/1759617483"
     ],
@@ -731,7 +881,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "2021",
+      "2020s",
+      "Song: Remember Me Happy",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography",
       "Source: https://music.apple.com/us/album/remember-me-happy-single/1759611663"
     ],
@@ -756,6 +911,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Singles",
+      "US music",
+      "2023",
+      "2020s",
+      "Song: Yard Sale",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Alex_Warren_discography",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
@@ -780,6 +940,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Before You Leave Me",
+      "UK Singles Chart",
+      "Chart debuts",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -803,6 +969,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Save You a Seat",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -826,6 +996,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Collaborations",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Carry You Home",
+      "Co-subject: Ella Henderson",
+      "Alternate recordings",
       "Source: https://musicbrainz.org/release/ca890800-a436-4965-968a-32fcc345d533",
       "Source: https://dutchcharts.nl/artist/Alex_Warren",
       "Source: https://music.apple.com/us/album/carry-you-home-feat-ella-henderson-single/1760836464"
@@ -851,6 +1027,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Collaborations",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Burning Down",
+      "Co-subject: Joe Jonas",
+      "Related act: Jonas Brothers",
+      "Alternate recordings",
       "Source: https://www.youtube.com/watch?v=4zcvNOJTC9s",
       "Source: https://dutchcharts.nl/artist/Alex_Warren",
       "Source: https://www.youtube.com/watch?v=QC_mOB2uBj4"
@@ -875,7 +1058,13 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "2024",
+      "2020s",
+      "Album: You'll Be Alright, Kid (Chapter 1)",
+      "Track counts",
+      "Song: Ordinary",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-chapter-1-alex-warren/sbe8jfsjrlkpb",
       "Source: https://musicbrainz.org/release/69efc1d5-34e9-43c1-8aee-7d176a9798a5",
       "Source: https://music.apple.com/us/album/youll-be-alright-kid-chapter-1/1768757362"
@@ -900,7 +1089,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Catch My Breath",
+      "Song: Yard Sale",
+      "Harmonica",
+      "Producer: Adam Yaron",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
@@ -924,6 +1118,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Songwriting",
+      "US music",
+      "Song: Chasing Shadows",
+      "Songwriter: Nolan Sipe",
+      "Songwriter: Adam Yaron",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
@@ -946,7 +1144,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Burning Down",
+      "Song: Yard Sale",
+      "Drums",
+      "Guest musician: Dan Bailey",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
@@ -969,7 +1172,11 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Before You Leave Me",
+      "Mixing",
+      "Engineer: Pedro Calloni",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
@@ -992,7 +1199,13 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: First Time on Earth",
+      "String arrangements",
+      "Cello",
+      "Viola",
+      "Guest musician: Tiger Darrow",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
@@ -1015,7 +1228,11 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Getaway Car",
+      "Electric guitar",
+      "Guest musician: Enzo Ianello",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
@@ -1039,6 +1256,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Collaborations",
+      "US music",
+      "Song: On My Mind",
+      "Co-subject: Rosé",
+      "Related act: BLACKPINK",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
@@ -1062,7 +1283,14 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: On My Mind",
+      "Record producers",
+      "Producer: Ammo",
+      "Producer: John Ryan",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
@@ -1086,6 +1314,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: On My Mind",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -1109,6 +1341,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Songwriting",
+      "US music",
+      "Song: Bloodline",
+      "Co-subject: Jelly Roll",
+      "Alias: Jason DeFord",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
@@ -1131,7 +1367,13 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: You Can't Stop This",
+      "Brass instruments",
+      "Trumpet",
+      "Guest musician: Jesse McGinty",
+      "Guest musician: Michael Cordone",
       "Source: https://www.qobuz.com/us-en/album/youll-be-alright-kid-alex-warren/fmv3cx8tx7yvb"
     ],
     "dailyEligible": true
@@ -1155,6 +1397,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Eternity",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -1177,7 +1423,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "2026",
+      "2020s",
+      "Album: WILDCHILD",
+      "Release dates",
       "Source: https://austore.alexwarrenofficial.com/products/wildchild-digital-download",
       "Source: https://music.apple.com/us/album/wildchild/6773456078"
     ],
@@ -1202,6 +1453,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Album tracks",
+      "US music",
+      "Album: WILDCHILD",
+      "Opening tracks",
+      "Song: Emerald Eyes",
       "Source: https://shop.alexwarrenofficial.com/products/wildchild-cd"
     ],
     "dailyEligible": true
@@ -1225,6 +1480,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Album tracks",
+      "US music",
+      "Album: WILDCHILD",
+      "Track listings",
+      "Song: Emerald Eyes",
+      "Song: Same Stars",
       "Source: https://shop.alexwarrenofficial.com/products/wildchild-cd"
     ],
     "dailyEligible": true
@@ -1247,7 +1507,11 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: I Miss You More",
+      "Song titles",
       "Source: https://shop.alexwarrenofficial.com/products/wildchild-cd"
     ],
     "dailyEligible": true
@@ -1270,7 +1534,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Won't Go Back Again",
+      "Beatboxing",
+      "Vocal percussion",
       "Source: https://music.apple.com/us/album/wildchild/6773456078"
     ],
     "dailyEligible": true
@@ -1294,6 +1563,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Fever Dream",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -1317,6 +1590,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Fine Place to Die",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -1340,6 +1617,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Passenger",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -1363,6 +1644,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Rescuer",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
@@ -1386,6 +1671,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Album: WILDCHILD",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.officialcharts.com/chart-news/alex-warren-number-1-album-wildchild/"
     ],
     "dailyEligible": true
@@ -1409,6 +1698,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Ordinary",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-record-breaker-longest-running-number-1-us-male-artist/",
       "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-song-of-summer-2025/",
       "Source: https://www.officialcharts.com/chart-news/the-official-biggest-songs-of-2025/"
@@ -1434,6 +1730,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Ordinary",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart dates",
       "Source: https://www.officialcharts.com/songs/alex-warren-ordinary/"
     ],
     "dailyEligible": true
@@ -1457,6 +1760,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Ordinary",
+      "Official Song of the Summer",
       "Source: https://www.officialcharts.com/chart-news/alex-warren-ordinary-song-of-summer-2025/"
     ],
     "dailyEligible": true
@@ -1479,7 +1787,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Emerald Eyes",
+      "Electric guitar",
+      "Producer: Nile Rodgers",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1502,7 +1815,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: WILDCHILD",
+      "Electric guitar",
+      "Producer: John Mayer",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1525,7 +1843,11 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Album: WILDCHILD",
+      "Record producers",
+      "Producer: Adam Yaron",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1547,8 +1869,11 @@ const questions = [
       "Music",
       "Alex Warren",
       "Artist: Alex Warren",
-      "Pop/Rock",
       "Biography",
+      "Album: WILDCHILD",
+      "Album title origins",
+      "Nicknames",
+      "Family history",
       "Source: https://www.alexwarrenofficial.com/fyc"
     ],
     "dailyEligible": true
@@ -1571,7 +1896,13 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Emerald Eyes",
+      "Song: WILDCHILD",
+      "Drums",
+      "Guest musician: Jon Truman",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1594,7 +1925,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Passenger",
+      "Song: Cry Wolf",
+      "Drums",
+      "Guest musician: Aaron Sterling",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1617,7 +1953,13 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Cry Wolf",
+      "Song: WILDCHILD",
+      "Bass guitar",
+      "Guest musician: Sean Hurley",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1640,7 +1982,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Cry Wolf",
+      "Song: Only Thing Left",
+      "Cello",
+      "Guest musician: Isaiah Gage",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1663,7 +2010,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Emerald Eyes",
+      "Mixing",
+      "Engineer: Manny Marroquin",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1686,7 +2038,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Passenger",
+      "Mixing",
+      "Engineer: Alex Ghenea",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1709,7 +2066,11 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: WILDCHILD",
+      "Mastering",
+      "Engineer: Nathan Dantzler",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1732,7 +2093,12 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Same Stars",
+      "Violin",
+      "String arrangements",
+      "Guest musician: Shawn Law Yone Gilad",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1756,6 +2122,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Musical styles",
+      "US music",
+      "Song: Cry Wolf",
+      "Gospel",
+      "Musical influences",
       "Source: https://music.apple.com/us/album/wildchild/6773456078"
     ],
     "dailyEligible": true
@@ -1778,7 +2148,11 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Only Thing Left",
+      "Song titles",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1801,7 +2175,11 @@ const questions = [
       "Alex Warren",
       "Artist: Alex Warren",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "Album: WILDCHILD",
+      "Song: Won't Go Back Again",
+      "Song titles",
       "Source: https://www.qobuz.com/us-en/album/wildchild-alex-warren/h2micq1r2k1s1"
     ],
     "dailyEligible": true
@@ -1825,6 +2203,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "Song: Ordinary",
+      "BRIT Awards",
+      "Award nominations",
+      "International Song of the Year",
       "Source: https://www.brits.co.uk/news/2026/alex-warren-to-play-brits-2026/"
     ],
     "dailyEligible": true
@@ -1848,6 +2233,14 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "Song: Ordinary",
+      "BRIT Awards",
+      "Award nominations",
+      "International Song of the Year",
+      "Related song: APT.",
       "Source: https://www.brits.co.uk/news/2026/the-brit-awards-2026-winners/"
     ],
     "dailyEligible": true
@@ -1871,6 +2264,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "Grammy Awards",
+      "Award nominations",
+      "Best New Artist",
+      "Related artist: Olivia Dean",
       "Source: https://www.reuters.com/business/media-telecom/olivia-dean-takes-home-best-new-artist-grammy-2026-02-02/",
       "Source: https://www.grammy.com/news/2026-grammys-nominations-full-winners-nominees-list/"
     ],
@@ -1895,6 +2295,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Music videos",
+      "US music",
+      "Song: Ordinary",
+      "Song: Eternity",
+      "Music video directors",
+      "Director: B Barone",
       "Source: https://www.youtube.com/watch?v=u2ah9tWTkmk",
       "Source: https://www.youtube.com/watch?v=jXqf3uqLkkU"
     ],
@@ -1919,6 +2324,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Music videos",
+      "US music",
+      "Song: Passenger",
+      "Music video directors",
+      "Director: Blythe Thomas",
       "Source: https://www.youtube.com/watch?v=RGq8HhCxYrM",
       "Source: https://www.warnermusic.ie/news/2026/lex-warren-announces-sophomore-studio-album-wildchild-out-august-28th"
     ],
@@ -1943,6 +2352,10 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Music videos",
+      "US music",
+      "Song: Rescuer",
+      "Music video directors",
+      "Director: Andrew Donoho",
       "Source: https://www.youtube.com/watch?v=tVXXD7KXAec",
       "Source: https://sony-cinematography.com/sony-fx5-takes-a-vintage-anamorphic-look-into-the-night-for-alex-warren-s-rescuer/"
     ],
@@ -1967,6 +2380,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Music videos",
+      "US music",
+      "2026",
+      "2020s",
+      "Song: Passenger",
+      "Music video storylines",
+      "Animals in music videos",
       "Source: https://people.com/alex-warren-woo-girl-ignoring-him-passenger-music-video-watch-11991976"
     ],
     "dailyEligible": true
@@ -1990,6 +2409,11 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2025",
+      "2020s",
+      "Tour: Cheaper Than Therapy",
+      "Headline tours",
       "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/"
     ],
     "dailyEligible": true
@@ -2013,6 +2437,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2026",
+      "2020s",
+      "London",
+      "Venue: The O2",
+      "Arena concerts",
       "Source: https://www.theo2.co.uk/events/detail/alex-warren"
     ],
     "dailyEligible": true
@@ -2036,6 +2466,14 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Live performances",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Ordinary",
+      "Co-subject: Luke Combs",
+      "Lollapalooza",
+      "Chicago",
+      "Country music",
       "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/"
     ],
     "dailyEligible": true
@@ -2059,6 +2497,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "American Music Awards",
+      "Award performances",
+      "Live debuts",
       "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/",
       "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-arena-tour-little-orphan-alex-live"
     ],
@@ -2083,6 +2527,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "US charts",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Ordinary",
+      "Billboard Hot 100",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/"
     ],
     "dailyEligible": true
@@ -2106,6 +2557,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "SoundExchange",
+      "Award winners",
+      "Breakout Artist",
+      "Music royalties",
       "Source: https://www.soundexchange.com/news/alex-warren-named-soundexchange-2025-breakout-artist/"
     ],
     "dailyEligible": true
@@ -2129,6 +2587,14 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "iHeartRadio Music Awards",
+      "Award winners",
+      "Song of the Year",
+      "Favorite Debut Album",
+      "Song: Ordinary",
       "Source: https://content.iheartmedia.com/taxonomy/term/5666",
       "Source: https://news.iheart.com/content/2026-03-25-2026-iheartradio-music-awards-see-the-complete-list-of-winners-revealed/"
     ],
@@ -2153,6 +2619,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "iHeartRadio Music Awards",
+      "Award winners",
+      "Breakthrough Artist of the Year",
       "Source: https://content.iheartmedia.com/taxonomy/term/5666",
       "Source: https://news.iheart.com/featured/iheartradio-music-awards/content/2026-03-26-alex-warren-shares-inspirational-message-after-breakthrough-artist-win/"
     ],
@@ -2175,8 +2647,12 @@ const questions = [
       "Music",
       "Alex Warren",
       "Artist: Alex Warren",
-      "Pop/Rock",
       "Television",
+      "2026",
+      "2020s",
+      "Nickelodeon Kids' Choice Awards",
+      "Award presenters",
+      "US television",
       "Source: https://www.paramountpressexpress.com/nickelodeon/shows/cbs-presents-nickelodeon-kids-choice-awards-kcas/releases/?view=113581-cbs-presents-nickelodeon-kids-choice-awards-2026-kcas-highlights-and-winners",
       "Source: https://people.com/kids-choice-awards-2026-complete-winners-list-12251293"
     ],
@@ -2199,8 +2675,12 @@ const questions = [
       "Music",
       "Alex Warren",
       "Artist: Alex Warren",
-      "Pop/Rock",
       "Honours",
+      "2026",
+      "2020s",
+      "TIME100 Next",
+      "TIME",
+      "Magazine honours",
       "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-dates-for-his-finding-more-family-on-the-road"
     ],
     "dailyEligible": true
@@ -2224,6 +2704,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "American Music Awards",
+      "Award nominations",
+      "Song of the Summer",
+      "Song: Fever Dream",
       "Source: https://www.theamas.com/winners/2026-winners/"
     ],
     "dailyEligible": true
@@ -2247,6 +2734,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "American Music Awards",
+      "Award nominations",
+      "New Artist of the Year",
+      "Related act: KATSEYE",
       "Source: https://www.theamas.com/winners/2026-winners/"
     ],
     "dailyEligible": true
@@ -2268,8 +2762,12 @@ const questions = [
       "Music",
       "Alex Warren",
       "Artist: Alex Warren",
-      "Pop/Rock",
       "Charity",
+      "2027",
+      "2020s",
+      "PLUS1",
+      "Charity partnerships",
+      "Touring",
       "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-dates-for-his-finding-more-family-on-the-road"
     ],
     "dailyEligible": true
@@ -2291,8 +2789,13 @@ const questions = [
       "Music",
       "Alex Warren",
       "Artist: Alex Warren",
-      "Pop/Rock",
       "Tours",
+      "2026",
+      "2027",
+      "2020s",
+      "Tour announcements",
+      "North American concerts",
+      "Related person: Eric Stonestreet",
       "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-dates-for-his-finding-more-family-on-the-road"
     ],
     "dailyEligible": true
@@ -2316,6 +2819,12 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2026",
+      "2027",
+      "2020s",
+      "Tour: Finding (More) Family on the Road",
+      "Tour announcements",
       "Source: https://news.livenationentertainment.com/news/alex-warren-announces-north-american-dates-for-his-finding-more-family-on-the-road"
     ],
     "dailyEligible": true
@@ -2339,6 +2848,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "Concerts",
+      "US music",
+      "2026",
+      "2020s",
+      "SiriusXM",
+      "Small Stage Series",
+      "New York",
+      "Venue: Irving Plaza",
       "Source: https://investor.siriusxm.com/news-events/press-releases/detail/2324/alex-warren-takes-on-new-york-city-for-exclusive-siriusxm"
     ],
     "dailyEligible": true
@@ -2362,6 +2878,14 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "International charts",
+      "US music",
+      "2026",
+      "2020s",
+      "Album: WILDCHILD",
+      "ARIA",
+      "Australian Albums Chart",
+      "Number-one albums",
+      "Chart debuts",
       "Source: https://www.aria.com.au/charts/news/alex-warrens-wild-debut"
     ],
     "dailyEligible": true
@@ -2385,6 +2909,13 @@ const questions = [
       "Artist: Alex Warren",
       "Pop/Rock",
       "UK charts",
+      "1955",
+      "1950s",
+      "UK Singles Chart",
+      "Chart duration",
+      "Chart records",
+      "Related artist: Slim Whitman",
+      "Related song: Rose Marie",
       "Source: https://www.officialcharts.com/artist/alex-warren/"
     ],
     "dailyEligible": true
