@@ -17,8 +17,10 @@ const questions = [
       "Music",
       "Alessandra Mele",
       "Artist: Alessandra Mele",
-      "Pop",
       "Biography",
+      "Birthplaces",
+      "Italy",
+      "Pietra Ligure",
       "Source: https://eurovoix.com/2023/02/28/norway-who-is-alessandra/",
       "Source: https://www.qobuz.com/gb-en/interpreter/alessandra/717535"
     ],
@@ -41,8 +43,9 @@ const questions = [
       "Music",
       "Alessandra Mele",
       "Artist: Alessandra Mele",
-      "Pop",
       "Biography",
+      "Birth names",
+      "Personal history",
       "Source: https://eurovoix.com/2023/02/28/norway-who-is-alessandra/",
       "Source: https://www.qobuz.com/gb-en/interpreter/alessandra/717535"
     ],
@@ -67,6 +70,13 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Early career",
+      "Norwegian music",
+      "2022",
+      "2020s",
+      "Norwegian television",
+      "Talent competitions",
+      "TV programme: The Voice",
+      "Auditions",
       "Source: https://eurovoix.com/2023/02/28/norway-who-is-alessandra/"
     ],
     "dailyEligible": true
@@ -90,6 +100,10 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Early career",
+      "Italian music",
+      "Talent competitions",
+      "Competition winners",
+      "VB Factor",
       "Source: https://eurovoix.com/2023/02/28/norway-who-is-alessandra/"
     ],
     "dailyEligible": true
@@ -113,6 +127,10 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Education",
+      "Norway",
+      "Lillehammer",
+      "Music education",
+      "Music production",
       "Source: https://eurovoix.com/2023/02/28/norway-who-is-alessandra/"
     ],
     "dailyEligible": true
@@ -136,6 +154,12 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Eurovision",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Eurovision Song Contest",
+      "Norway",
+      "Song: Queen of Kings",
       "Source: https://www.eurovision.com/eurovision-song-contest/liverpool-2023/participants/alessandra/"
     ],
     "dailyEligible": true
@@ -159,6 +183,14 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Eurovision",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Eurovision Song Contest",
+      "Norway",
+      "Song: Queen of Kings",
+      "Grand finals",
+      "Competition results",
       "Source: https://www.eurovision.com/eurovision-song-contest/liverpool-2023/participants/alessandra/"
     ],
     "dailyEligible": true
@@ -182,6 +214,14 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Eurovision",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Eurovision Song Contest",
+      "Norway",
+      "Song: Queen of Kings",
+      "Grand finals",
+      "Voting",
       "Source: https://twelvepoints.tv/songs/2023-no",
       "Source: https://eurovisionworld.com/eurovision/2023/norway"
     ],
@@ -206,6 +246,14 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Eurovision",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Eurovision Song Contest",
+      "Norway",
+      "Song: Queen of Kings",
+      "Grand finals",
+      "Televoting",
       "Source: https://twelvepoints.tv/songs/2023-no",
       "Source: https://eurovisionworld.com/eurovision/2023/norway"
     ],
@@ -230,6 +278,14 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Eurovision",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Eurovision Song Contest",
+      "Norway",
+      "National selections",
+      "Melodi Grand Prix",
+      "Competition winners",
       "Source: https://www.eurovision.com/eurovision-song-contest/liverpool-2023/participants/alessandra/"
     ],
     "dailyEligible": true
@@ -253,6 +309,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Songwriting",
+      "Norwegian music",
+      "Song: Queen of Kings",
+      "Songwriter: Linda Dale",
+      "Songwriter: Henning Olerud",
+      "Songwriter: Stanley Ferdinandez",
       "Source: https://www.eurovision.com/eurovision-song-contest/liverpool-2023/participants/alessandra/",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
@@ -277,6 +338,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "UK charts",
+      "Norwegian music",
+      "Song: Queen of Kings",
+      "UK Singles Chart",
+      "Chart positions",
+      "UK music",
       "Source: https://www.officialcharts.com/artist/64142/alessandra/",
       "Source: https://www.officialcharts.com/charts/uk-top-40-singles-chart/20230526/750140/"
     ],
@@ -301,6 +367,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "International charts",
+      "Norwegian music",
+      "Song: Queen of Kings",
+      "Irish charts",
+      "Irish Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/64142/alessandra/",
       "Source: https://www.officialcharts.com/charts/irish-singles-chart/20230526/ie7501/"
     ],
@@ -325,6 +396,12 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "EPs",
+      "Norwegian music",
+      "2024",
+      "2020s",
+      "EP: Best Year of My Life",
+      "Debut EPs",
+      "Release dates",
       "Source: https://kommunikasjon.ntb.no/pressemelding/18048682/alessandra-slipper-splitter-ny-ep-best-year-of-my-life?lang=no&publisherId=6987388",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
@@ -349,6 +426,10 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "EPs",
+      "Norwegian music",
+      "EP: Best Year of My Life",
+      "Track listings",
+      "Track counts",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
@@ -372,6 +453,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "EPs",
+      "Norwegian music",
+      "EP: Best Year of My Life",
+      "Closing tracks",
+      "Track listings",
+      "Song: Queen of Kings",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
@@ -395,6 +481,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Songwriting",
+      "Norwegian music",
+      "EP: Best Year of My Life",
+      "Song: Best Year of My Life",
+      "Songwriter: Phoebe Ryan",
+      "Songwriter: Johan Lindbrandt",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
@@ -417,7 +508,11 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Production",
+      "Recording credits",
+      "Norwegian music",
+      "Song: Narcissist",
+      "Record producers",
+      "Producer: Cj Philip",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
@@ -441,6 +536,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Songwriting",
+      "Norwegian music",
+      "Song: Mama I'm Sorry",
+      "Songwriter: Iselin Solheim",
+      "Related artist: Alan Walker",
+      "Related song: Faded",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
@@ -463,7 +563,12 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Production",
+      "Recording credits",
+      "Norwegian music",
+      "Song: Heavy",
+      "Ballads",
+      "Record producers",
+      "Producer: James Birt",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
@@ -487,6 +592,13 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Touring",
+      "Norwegian music",
+      "2024",
+      "2020s",
+      "European tours",
+      "Tour opening dates",
+      "Estonia",
+      "Tour: The Queen of Kings Tour",
       "Source: https://kommunikasjon.ntb.no/pressemelding/18048682/alessandra-slipper-splitter-ny-ep-best-year-of-my-life?lang=no&publisherId=6987388"
     ],
     "dailyEligible": true
@@ -510,6 +622,12 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "EPs",
+      "Norwegian music",
+      "2025",
+      "2020s",
+      "EP: Peperoncina",
+      "Release dates",
+      "Track counts",
       "Source: https://kommunikasjon.ntb.no/pressemelding/18719711/alessandra-slipper-ep-en-peperoncina-en-feiring-av-dualitet-styrke-og-selvinnsikt?lang=no&publisherId=6987388",
       "Source: https://music.apple.com/us/album/peperoncina-ep/1848244759"
     ],
@@ -534,6 +652,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "EPs",
+      "Norwegian music",
+      "EP: Peperoncina",
+      "Opening tracks",
+      "Track listings",
+      "Song: Queen Almighty",
       "Source: https://kommunikasjon.ntb.no/pressemelding/18719711/alessandra-slipper-ep-en-peperoncina-en-feiring-av-dualitet-styrke-og-selvinnsikt?lang=no&publisherId=6987388"
     ],
     "dailyEligible": true
@@ -557,6 +680,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "EPs",
+      "Norwegian music",
+      "EP: Peperoncina",
+      "Closing tracks",
+      "Track listings",
+      "Song: Language of Love",
       "Source: https://kommunikasjon.ntb.no/pressemelding/18719711/alessandra-slipper-ep-en-peperoncina-en-feiring-av-dualitet-styrke-og-selvinnsikt?lang=no&publisherId=6987388"
     ],
     "dailyEligible": true
@@ -578,8 +706,12 @@ const questions = [
       "Music",
       "Alessandra Mele",
       "Artist: Alessandra Mele",
-      "Pop",
       "Television",
+      "2026",
+      "2020s",
+      "Norwegian television",
+      "Dance competitions",
+      "TV programme: Skal vi danse",
       "Source: https://api.kommunikasjon.ntb.no/pressemelding/19014092/her-er-arets-skal-vi-danse-deltakere?lang=no&publisherId=13318709"
     ],
     "dailyEligible": true
@@ -601,8 +733,13 @@ const questions = [
       "Music",
       "Alessandra Mele",
       "Artist: Alessandra Mele",
-      "Pop",
       "Television",
+      "2026",
+      "2020s",
+      "Norwegian television",
+      "Dance competitions",
+      "TV programme: Skal vi danse",
+      "Co-subject: Jone Snilstveit",
       "Source: https://www.vg.no/rampelys/i/aJAmMO/skal-vi-danse-henriette-liens-erstatter-er-klar"
     ],
     "dailyEligible": true
@@ -626,6 +763,9 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Missing words",
+      "Norwegian music",
+      "Song: Pretty Devil",
+      "Song titles",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
@@ -649,6 +789,9 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Missing words",
+      "Norwegian music",
+      "Song: Not That Deep",
+      "Song titles",
       "Source: https://kommunikasjon.ntb.no/pressemelding/18719711/alessandra-slipper-ep-en-peperoncina-en-feiring-av-dualitet-styrke-og-selvinnsikt?lang=no&publisherId=6987388"
     ],
     "dailyEligible": true
@@ -672,6 +815,10 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Missing words",
+      "Norwegian music",
+      "Song: Language of Love",
+      "Song titles",
+      "EP: Peperoncina",
       "Source: https://kommunikasjon.ntb.no/pressemelding/18719711/alessandra-slipper-ep-en-peperoncina-en-feiring-av-dualitet-styrke-og-selvinnsikt?lang=no&publisherId=6987388"
     ],
     "dailyEligible": true
@@ -695,6 +842,12 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "International charts",
+      "Norwegian music",
+      "Song: Queen of Kings",
+      "Norwegian charts",
+      "Topplista",
+      "Number-one singles",
+      "Chart positions",
       "Source: https://topplista.no/charts/singles/2023-w06/",
       "Source: https://acharts.co/song/183797"
     ],
@@ -719,6 +872,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "International charts",
+      "Norwegian music",
+      "Song: Queen of Kings",
+      "Finnish charts",
+      "Finnish Singles Chart",
+      "Chart positions",
       "Source: https://acharts.co/song/183797"
     ],
     "dailyEligible": true
@@ -742,6 +900,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "International charts",
+      "Norwegian music",
+      "Song: Queen of Kings",
+      "Swedish charts",
+      "Swedish Singles Chart",
+      "Chart positions",
       "Source: https://acharts.co/song/183797"
     ],
     "dailyEligible": true
@@ -765,6 +928,12 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Awards",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Spellemann Awards",
+      "Award nominations",
+      "Breakthrough of the Year",
       "Source: https://kommunikasjon.ntb.no/pressemelding/18053436/stjerneskuddet-alessandra-med-to-gjeve-nominasjoner-til-spellemann-2023?lang=no&publisherId=6987388"
     ],
     "dailyEligible": true
@@ -788,6 +957,13 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Awards",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Spellemann Awards",
+      "Award nominations",
+      "Song of the Year",
+      "Song: Queen of Kings",
       "Source: https://kommunikasjon.ntb.no/pressemelding/18053436/stjerneskuddet-alessandra-med-to-gjeve-nominasjoner-til-spellemann-2023?lang=no&publisherId=6987388"
     ],
     "dailyEligible": true
@@ -810,7 +986,13 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Production",
+      "Recording credits",
+      "Norwegian music",
+      "2025",
+      "2020s",
+      "Song: Toscana",
+      "Record producers",
+      "Producer: William Larsen",
       "Source: https://www.qobuz.com/gb-en/album/toscana-alessandra/pj4hwzl6epd4a"
     ],
     "dailyEligible": true
@@ -833,7 +1015,11 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Production",
+      "Recording credits",
+      "Norwegian music",
+      "Song: Toscana",
+      "Mixing",
+      "Engineer: Simon Bergseth",
       "Source: https://www.qobuz.com/gb-en/album/toscana-alessandra/pj4hwzl6epd4a"
     ],
     "dailyEligible": true
@@ -857,6 +1043,12 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Collaborations",
+      "Norwegian music",
+      "2026",
+      "2020s",
+      "Song: Sydenflyet",
+      "Co-subject: DJ MøMø",
+      "Singles",
       "Source: https://music.apple.com/us/album/sydenflyet-single/6772302437",
       "Source: https://www.youtube.com/watch?v=ly8TKbTpJrc"
     ],
@@ -879,8 +1071,15 @@ const questions = [
       "Music",
       "Alessandra Mele",
       "Artist: Alessandra Mele",
-      "Pop",
       "Television",
+      "2026",
+      "2020s",
+      "Norwegian television",
+      "Dance competitions",
+      "TV programme: Skal vi danse",
+      "Competition finalists",
+      "Related artist: Victoria Nadine",
+      "Related person: Øyunn Krogh",
       "Source: https://www.vg.no/rampelys/i/j3BM5q/skal-vi-danse-i-kveld-ryker-to-par"
     ],
     "dailyEligible": true
@@ -904,6 +1103,10 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Touring",
+      "Norwegian music",
+      "European tours",
+      "Headline tours",
+      "Tour: The Queen of Kings Tour",
       "Source: https://kommunikasjon.ntb.no/pressemelding/17967980/alessandra-slar-rekord-pa-global-spotify-liste?publisherId=6987388"
     ],
     "dailyEligible": true
@@ -927,6 +1130,14 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Eurovision",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Eurovision Song Contest",
+      "Norway",
+      "National selections",
+      "Melodi Grand Prix",
+      "Competition results",
       "Source: https://www.eurovision.com/stories/norway-alessandra-wins-melodi-grand-prix-with-queen-of-kings/"
     ],
     "dailyEligible": true
@@ -948,8 +1159,10 @@ const questions = [
       "Music",
       "Alessandra Mele",
       "Artist: Alessandra Mele",
-      "Pop",
       "Biography",
+      "Personal history",
+      "Italy",
+      "Cisano sul Neva",
       "Source: https://www.qobuz.com/gb-en/interpreter/alessandra/717535"
     ],
     "dailyEligible": true
@@ -973,6 +1186,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Singles",
+      "Norwegian music",
+      "2026",
+      "2020s",
+      "Song: Head Over Water",
+      "Release dates",
       "Source: https://www.qobuz.com/it-it/album/head-over-water-alessandra/gdbhvqxd94tkl",
       "Source: https://www.radiobrunolombardia.it/alessandra-head-over-water/"
     ],
@@ -996,7 +1214,13 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Production",
+      "Recording credits",
+      "Norwegian music",
+      "2026",
+      "2020s",
+      "Song: Head Over Water",
+      "Record producers",
+      "Producer: Joonas Parkkonen",
       "Source: https://www.qobuz.com/it-it/album/head-over-water-alessandra/gdbhvqxd94tkl"
     ],
     "dailyEligible": true
@@ -1019,7 +1243,11 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Production",
+      "Recording credits",
+      "Norwegian music",
+      "Song: Queen of Kings",
+      "Mastering",
+      "Mastering engineer: Björn Engelmann",
       "Source: https://www.universalmusic.it/popular-music/album/queen-of-kings_36112050489/"
     ],
     "dailyEligible": true
@@ -1043,6 +1271,12 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Remixes",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Song: Queen of Kings",
+      "Remix artist: Gabry Ponte",
+      "Dance music",
       "Source: https://www.kworb.net/spotify/artist/35HMF6Y8dSzNfeJs3X65fw_songs.html",
       "Source: https://kommunikasjon.ntb.no/pressemelding/17969845/alessandra-far-med-seg-hitmaskinen-gabry-ponte-pa-ny-remix-av-queen-of-kings?publisherId=6987388"
     ],
@@ -1067,6 +1301,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Remixes",
+      "Norwegian music",
+      "Song: Queen of Kings",
+      "Remix artist: Da Tweekaz",
+      "Remix artist: Tungevaag",
+      "Dance music",
       "Source: https://www.kworb.net/spotify/artist/35HMF6Y8dSzNfeJs3X65fw_songs.html",
       "Source: https://www.universalmusic.it/popular-music/album/queen-of-kings_36274547116/"
     ],
@@ -1091,6 +1330,13 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Singles",
+      "Norwegian music",
+      "2024",
+      "2020s",
+      "Song: Sarà Lì Che Mi Troverai",
+      "Song: Supposed To Be",
+      "Italian-language recordings",
+      "Alternate recordings",
       "Source: https://www.universalmusic.it/popular-music/album/sara-li-che-mi-troverai_37311564858/"
     ],
     "dailyEligible": true
@@ -1114,6 +1360,10 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Music videos",
+      "Norwegian music",
+      "Song: Queen of Kings",
+      "Music video directors",
+      "Director: Alexander Zarare Frez",
       "Source: https://www.esc-plus.com/norway-2023-alessandra-releases-official-music-video-of-her-entry-queen-of-kings/",
       "Source: https://muvvoo.com/alessandra-queen-of-kings/"
     ],
@@ -1138,6 +1388,14 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Eurovision",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Eurovision Song Contest",
+      "Norway",
+      "Song: Queen of Kings",
+      "Semi-finals",
+      "Competition results",
       "Source: https://www.eurovision.com/eurovision-song-contest/liverpool-2023/participants/alessandra/",
       "Source: https://twelvepoints.tv/songs/2023-no"
     ],
@@ -1161,7 +1419,11 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Production",
+      "Recording credits",
+      "Norwegian music",
+      "Song: Mama I'm Sorry",
+      "Record producers",
+      "Producer: Tormod Løkling",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
@@ -1185,6 +1447,10 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Songwriting",
+      "Norwegian music",
+      "Song: Narcissist",
+      "Songwriter: Clara Hagman",
+      "Songwriter: Carl-Philip Ström",
       "Source: https://www.qobuz.com/gb-en/album/best-year-of-my-life-alessandra/owsms09cgtlxb"
     ],
     "dailyEligible": true
@@ -1207,7 +1473,14 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Certification",
+      "Certifications",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Song: Queen of Kings",
+      "Norwegian certifications",
+      "IFPI Norway",
+      "Platinum certifications",
       "Source: https://ifpi.no/trofe/trofeoversikt/?searchterm=Queen"
     ],
     "dailyEligible": true
@@ -1230,7 +1503,14 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Certification",
+      "Certifications",
+      "Norwegian music",
+      "2023",
+      "2020s",
+      "Song: Pretty Devil",
+      "Norwegian certifications",
+      "IFPI Norway",
+      "Platinum certifications",
       "Source: https://ifpi.no/trofe/trofeoversikt/?limit=0&pg=6"
     ],
     "dailyEligible": true
@@ -1253,7 +1533,14 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Production",
+      "Recording credits",
+      "Norwegian music",
+      "2025",
+      "2020s",
+      "Song: Non Stop",
+      "Record producers",
+      "Producer: Anders Nilsen",
+      "Producer: Mathias Nilsen",
       "Source: https://www.universalmusic.it/popular-music/album/non-stop_38030626124/"
     ],
     "dailyEligible": true
@@ -1276,7 +1563,13 @@ const questions = [
       "Alessandra Mele",
       "Artist: Alessandra Mele",
       "Pop",
-      "Production",
+      "Recording credits",
+      "Norwegian music",
+      "2025",
+      "2020s",
+      "Song: Language of Love",
+      "Record producers",
+      "Producer: Heviteemu",
       "Source: https://www.universalmusic.it/popular-music/album/language-of-love_37976310216/"
     ],
     "dailyEligible": true
@@ -1300,6 +1593,11 @@ const questions = [
       "Artist: Alessandra Mele",
       "Pop",
       "Touring",
+      "Norwegian music",
+      "2025",
+      "2020s",
+      "EP: Peperoncina",
+      "Tour: The Queen Is Back Tour",
       "Source: https://linktr.ee/alessandramusic",
       "Source: https://www.mediterraneangirlsinmusic.com/post/interview-alessandra-mele-peperoncina"
     ],
