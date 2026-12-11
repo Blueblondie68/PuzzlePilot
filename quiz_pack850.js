@@ -14195,6 +14195,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Changes",
+      "Song: Andy Warhol",
+      "UK releases",
       "Source: https://www.davidbowie.com/2015/2015/01/07/changes-45-released-43-years-ago-today",
       "Source: https://www.45cat.com/record/rca2160"
     ],
@@ -14218,7 +14222,15 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Rerecordings",
+      "Re-recordings",
+      "UK music",
+      "2000",
+      "2002",
+      "2000s",
+      "Album: Toy",
+      "Album: Heathen",
+      "Song: Conversation Piece",
+      "Bonus tracks",
       "Source: https://www.davidbowie.com/2015/2015/03/07/the-prettiest-star-and-the-world-of-david-bowie-are-45"
     ],
     "dailyEligible": true
@@ -14242,6 +14254,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "1993",
+      "1990s",
+      "Album: Black Tie White Noise",
+      "Song: Black Tie White Noise",
+      "Co-subject: Al B. Sure!",
+      "Guest vocals",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14264,7 +14283,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "Film: Cool World",
+      "Song: Real Cool World",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14287,7 +14309,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "Film: Basquiat",
+      "Song: A Small Plot of Land",
+      "Extended versions",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14311,6 +14337,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Re:Call 5",
+      "Song: Planet of Dreams",
+      "Co-subject: Gail Ann Dorsey",
+      "Joint artist credits",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14333,7 +14364,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "Film: The Ice Storm",
+      "Song: I Can't Read",
+      "Extended versions",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14357,6 +14392,9 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Song: A Foggy Day in London Town",
+      "Co-subject: Angelo Badalamenti",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14379,7 +14417,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "Album: hours…",
+      "Song: Something in the Air",
+      "Film: American Psycho",
+      "Remixes",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14401,8 +14444,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Cultural impact",
+      "2013",
+      "2010s",
+      "Song: Space Oddity",
+      "Cover versions",
+      "Related person: Chris Hadfield",
+      "International Space Station",
       "Source: https://www.davidbowie.com/blog/2019/5/8/space-oddity-50th-anniversary-2-x-7-vinyl-box-with-tv-remixes",
       "Source: https://www.asc-csa.gc.ca/eng/blog/2016/08/29/12-wonderful-chris-hadfield-moments-in-space.asp"
     ],
@@ -14426,7 +14474,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: Wild Eyed Boy from Freecloud",
+      "Song titles",
       "Source: https://www.davidbowie.com/2015/2015/06/22/five-years-1969-1973-box-set-due-september"
     ],
     "dailyEligible": true
@@ -14449,7 +14500,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: An Occasional Dream",
+      "Song titles",
       "Source: https://www.davidbowie.com/blog/2019/2/12/clareville-grove-demos-box-due"
     ],
     "dailyEligible": true
@@ -14472,7 +14526,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: Memory of a Free Festival",
+      "Song titles",
       "Source: https://www.davidbowie.com/2015/2015/06/22/five-years-1969-1973-box-set-due-september"
     ],
     "dailyEligible": true
@@ -14495,7 +14552,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: A Small Plot of Land",
+      "Song titles",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14518,7 +14578,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: Looking for Satellites",
+      "Song titles",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14541,7 +14604,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: New Angels of Promise",
+      "Song titles",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14564,7 +14630,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: The Pretty Things Are Going to Hell",
+      "Song titles",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -14588,6 +14657,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "1972",
+      "1970s",
+      "Co-subject: Lou Reed",
+      "Venue: Royal Festival Hall",
+      "London",
+      "Guest appearances",
       "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
     ],
     "dailyEligible": true
@@ -14610,7 +14686,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: All the Young Dudes",
+      "Song: Sweet Jane",
+      "Co-subject: Mott the Hoople",
+      "Songwriter: Lou Reed",
+      "Opening tracks",
       "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
     ],
     "dailyEligible": true
@@ -14634,6 +14716,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "Song: Little Toy Soldier",
+      "Related song: Venus in Furs",
+      "Related act: The Velvet Underground",
+      "Song inspiration",
       "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
     ],
     "dailyEligible": true
@@ -14655,8 +14742,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Collaborations",
+      "Related album: Play Don't Worry",
+      "Related artist: Mick Ronson",
+      "Song: White Light/White Heat",
+      "Album: Pin Ups",
       "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
     ],
     "dailyEligible": true
@@ -14680,6 +14770,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Transformer",
+      "Song: Satellite of Love",
+      "Co-subject: Lou Reed",
+      "Backing vocals",
+      "Sleeve notes",
+      "Related album: NYC Man",
       "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
     ],
     "dailyEligible": true
@@ -14701,8 +14798,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Collaborations",
+      "Song: Walk on the Wild Side",
+      "Related artist: Lou Reed",
+      "Saxophone",
+      "Guest musician: Ronnie Ross",
+      "Music tutors",
       "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
     ],
     "dailyEligible": true
@@ -14726,6 +14827,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Charity recordings",
+      "UK music",
+      "1997",
+      "1990s",
+      "Song: Perfect Day",
+      "BBC Children in Need",
+      "BBC",
+      "Charity singles",
       "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
     ],
     "dailyEligible": true
@@ -14749,6 +14857,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live collaborations",
+      "UK music",
+      "Song: Dirty Boulevard",
+      "Co-subject: Lou Reed",
+      "Related album: New York",
+      "Birthday concerts",
       "Source: https://www.davidbowie.com/2003/2003/06/03/lou-reed-competition-winners"
     ],
     "dailyEligible": true
@@ -14772,6 +14885,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Music videos",
+      "UK music",
+      "Song: Dancing in the Street",
+      "Co-subject: Mick Jagger",
+      "Filming locations",
+      "Spillers Millennium Mills",
+      "London",
       "Source: https://www.davidbowie.com/blog/2020/7/13/bowie-and-jagger-and-that-video"
     ],
     "dailyEligible": true
@@ -14795,6 +14914,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Music videos",
+      "UK music",
+      "1985",
+      "1980s",
+      "Song: Dancing in the Street",
+      "Co-subject: Mick Jagger",
+      "Director: David Mallet",
       "Source: https://www.davidbowie.com/blog/2020/7/13/bowie-and-jagger-and-that-video"
     ],
     "dailyEligible": true
@@ -14817,7 +14942,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Single formats",
+      "Release formats",
+      "UK music",
+      "Album: Lodger",
+      "Song: D.J.",
+      "Coloured vinyl",
+      "Limited editions",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -14840,7 +14971,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional releases",
+      "International releases",
+      "UK music",
+      "1979",
+      "1970s",
+      "Song: Boys Keep Swinging",
+      "Picture discs",
+      "Promotional releases",
+      "Spanish editions",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -14863,7 +15001,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Lodger",
+      "Engineer: Eugene Chaplin",
+      "Switzerland",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -14887,6 +15029,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Lodger",
+      "Song: D.J.",
+      "Songwriter: Carlos Alomar",
+      "Songwriter: Brian Eno",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -14909,7 +15056,17 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Archival releases",
+      "Archive releases",
+      "UK music",
+      "1979",
+      "1992",
+      "1970s",
+      "1990s",
+      "Song: Panic in Detroit",
+      "Album: Scary Monsters (And Super Creeps)",
+      "Re-recordings",
+      "Reissues",
+      "Bonus tracks",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
       "Source: https://musicbrainz.org/release/968b7e86-4645-3417-b6c0-59d8c2b9862f"
     ],
@@ -14933,7 +15090,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional releases",
+      "International releases",
+      "UK music",
+      "Album: Scary Monsters (And Super Creeps)",
+      "Song: It's No Game (Part 1)",
+      "Song: Fashion",
+      "Japanese releases",
+      "B-sides",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
@@ -14956,7 +15119,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Single formats",
+      "Release formats",
+      "UK music",
+      "Album: Scary Monsters (And Super Creeps)",
+      "Song: Ashes to Ashes",
+      "UK releases",
+      "Alternate sleeves",
+      "Collectible stamps",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
@@ -14979,7 +15148,15 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1980",
+      "1980s",
+      "Co-subject: Iggy Pop",
+      "Album: Soldier",
+      "Song: Play It Safe",
+      "Songwriting",
+      "Song titles",
       "Source: https://www.allmusic.com/album/soldier-mw0000067115",
       "Source: https://musicbrainz.org/release/aa29d9e5-15b3-40d0-9644-b7da3310d21e"
     ],
@@ -15003,7 +15180,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: Eight Line Poem",
+      "Song titles",
       "Source: https://www.davidbowie.com/hunky-dory/"
     ],
     "dailyEligible": true
@@ -15026,7 +15206,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: Song for Bob Dylan",
+      "Song titles",
+      "Related artist: Bob Dylan",
       "Source: https://www.davidbowie.com/hunky-dory/"
     ],
     "dailyEligible": true
@@ -15049,7 +15233,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: The Bewlay Brothers",
+      "Song titles",
       "Source: https://www.davidbowie.com/hunky-dory/"
     ],
     "dailyEligible": true
@@ -15072,7 +15259,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: We Are the Dead",
+      "Song titles",
       "Source: https://www.davidbowie.com/diamond-dogs"
     ],
     "dailyEligible": true
@@ -15095,7 +15285,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: African Night Flight",
+      "Song titles",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -15118,7 +15311,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: Fantastic Voyage",
+      "Song titles",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -15141,7 +15337,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: Teenage Wildlife",
+      "Song titles",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
