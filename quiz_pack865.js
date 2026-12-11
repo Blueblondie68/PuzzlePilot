@@ -4868,6 +4868,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Song: Birthright",
+      "Promotional singles",
+      "Norwegian releases",
+      "2005",
+      "2000s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -4890,6 +4895,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Related act: Savoy",
+      "Related album: Lackluster Me",
+      "Studio albums",
+      "1997",
+      "1990s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-albums/"
     ],
     "dailyEligible": true
@@ -4912,6 +4922,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Related act: Savoy",
+      "Related album: Mountains of Time",
+      "Spellemannprisen",
+      "Pop group",
+      "Award winners",
+      "1999",
+      "1990s",
       "Source: https://spellemann.no/arkiv/?order=artist&pg=27"
     ],
     "dailyEligible": true
@@ -4934,6 +4951,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Related act: Savoy",
+      "Related album: Reasons to Stay Indoors",
+      "Spellemannprisen",
+      "Pop group",
+      "Award winners",
+      "2001",
+      "2000s",
       "Source: https://spellemann.no/arkiv/?order=artist&pg=27"
     ],
     "dailyEligible": true
@@ -4956,6 +4980,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Related act: Savoy",
+      "Related album: Savoy Songbook Vol. 1",
+      "Compilation albums",
+      "Double CDs",
+      "2007",
+      "2000s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-albums/"
     ],
     "dailyEligible": true
@@ -4978,6 +5008,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Related act: Waaktaar & Zoe",
+      "Related album: World of Trouble",
+      "Side projects",
+      "2017",
+      "2010s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-albums/"
     ],
     "dailyEligible": true
@@ -5000,6 +5035,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Related act: Savoy",
+      "Related album: Savoy",
+      "Related album: Whalebone",
+      "Digital reissues",
+      "2004",
+      "2024",
       "Source: https://a-ha-live.com/2024/11/"
     ],
     "dailyEligible": true
@@ -5022,8 +5063,14 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
-      "Source: https://www.officialcharts.com/artist/31907/morten-harket/",
-      "christmas"
+      "Member: Morten Harket",
+      "Related song: A Kind of Christmas Card",
+      "Christmas music",
+      "UK singles chart",
+      "Solo releases",
+      "1995",
+      "1990s",
+      "Source: https://www.officialcharts.com/artist/31907/morten-harket/"
     ],
     "dailyEligible": true
   },
@@ -5045,6 +5092,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: Heaven's Not for Saints",
+      "Solo releases",
+      "Song subtitles",
+      "1996",
+      "1990s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5067,6 +5120,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related album: Wild Seed",
+      "Related song: Spanish Steps",
+      "Related song: A Kind of Christmas Card",
+      "Solo releases",
+      "Release order",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5089,6 +5148,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "2026 releases",
+      "Member: Morten Harket",
+      "Related artist: Tomine Harket",
+      "Related song: Hold Me",
+      "UK Singles Downloads Chart",
+      "Solo collaborations",
+      "2026",
+      "2020s",
       "Source: https://www.officialcharts.com/artist/31907/morten-harket/"
     ],
     "dailyEligible": true
@@ -5111,6 +5177,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Song: Love Is Reason",
+      "Norwegian releases",
+      "7-inch singles",
+      "1985",
+      "1980s",
       "Source: https://a-hadiscography.com/a-ha/lir.htm"
     ],
     "dailyEligible": true
@@ -5133,6 +5204,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: Lifelines",
+      "Song: Did Anyone Approach You?",
+      "Single releases",
+      "2002",
+      "2000s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -5155,6 +5231,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: Foot of the Mountain",
+      "Song: Shadowside",
+      "Single releases",
+      "2009",
+      "2000s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -5177,6 +5258,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: Foot of the Mountain",
+      "Song: Nothing Is Keeping You Here",
+      "Single releases",
+      "2009",
+      "2000s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -5199,6 +5285,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: Cast in Steel",
+      "Song: The Wake",
+      "UK releases",
+      "2015",
+      "2010s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -5221,6 +5312,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: Cast in Steel",
+      "Song: Forest Fire",
+      "Single releases",
+      "2015",
+      "2010s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -5243,6 +5339,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: Cast in Steel",
+      "Song: Objects in the Mirror",
+      "Remixer: Steve Osborne",
+      "UK releases",
+      "2016",
+      "2010s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -5265,6 +5367,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: True North",
+      "Song: You Have What It Takes",
+      "Song: I'm In",
+      "Release order",
+      "2022",
+      "2020s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -5287,6 +5395,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Catalogue",
+      "Album: Time and Again: The Ultimate a-ha",
+      "Compilation albums",
+      "2016",
+      "2010s",
       "Source: https://www.staging.a-ha.com/music"
     ],
     "dailyEligible": true
@@ -5309,6 +5421,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Catalogue",
+      "Video release: Homecoming: Live at Vallhall",
+      "Venue: Vallhall Arena",
+      "Oslo",
+      "Norway",
+      "Concert films",
+      "2001",
+      "2000s",
       "Source: https://staging.a-ha.com/music/homecoming-live-at-vallhall"
     ],
     "dailyEligible": true
@@ -5331,6 +5450,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Catalogue",
+      "Album: The Demo Tapes",
+      "Demo recordings",
+      "Compilation albums",
+      "2004",
+      "2000s",
       "Source: https://www.staging.a-ha.com/music"
     ],
     "dailyEligible": true
@@ -5353,6 +5477,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Catalogue",
+      "Album: Ending on a High Note",
+      "Farewell concerts",
+      "Live releases",
+      "2010",
+      "2011",
       "Source: https://www.staging.a-ha.com/music"
     ],
     "dailyEligible": true
@@ -5375,6 +5504,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "B-sides",
+      "Song: Cry Wolf",
+      "Song: Maybe, Maybe",
+      "Single releases",
+      "1986",
+      "1980s",
       "Source: https://a-hadiscography.com/a-ha/cw.htm"
     ],
     "dailyEligible": true
@@ -5397,6 +5531,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "B-sides",
+      "Song: Hunting High and Low",
+      "Song: The Blue Sky",
+      "Demo recordings",
+      "UK releases",
+      "1986",
+      "1980s",
       "Source: https://a-hadiscography.com/a-ha/hhal.htm"
     ],
     "dailyEligible": true
@@ -5419,6 +5559,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "B-sides",
+      "Song: Manhattan Skyline",
+      "Song: We're Looking for the Whales",
+      "Live recordings",
+      "1987",
+      "1980s",
       "Source: https://a-hadiscography.com/a-ha/ms.htm"
     ],
     "dailyEligible": true
@@ -5441,6 +5586,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "B-sides",
+      "Song: Analogue (All I Want)",
+      "Song: Case Closed on Silver Shore",
+      "Limited editions",
+      "German releases",
+      "CD singles",
       "Source: https://a-hadiscography.com/a-ha/analogue.htm"
     ],
     "dailyEligible": true
@@ -5463,6 +5613,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Rarities",
+      "Album: Analogue",
+      "Song: Slanted Floor",
+      "Song: Windfalls",
+      "Song: With You - With Me",
+      "Deluxe editions",
+      "2026",
+      "2020s",
       "Source: https://www.roughtrade.com/product/a-ha/analogue-1"
     ],
     "dailyEligible": true
@@ -5485,6 +5642,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: Los Angeles",
+      "Solo releases",
+      "Norwegian releases",
+      "CD singles",
+      "1996",
+      "1990s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5507,6 +5671,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related act: Earth Affair",
+      "Related song: Gildas Prayer",
+      "Solo collaborations",
+      "German releases",
+      "2004",
+      "2000s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5529,6 +5700,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: Movies",
+      "Solo releases",
+      "Norwegian releases",
+      "2007",
+      "2000s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5551,6 +5728,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Missing Title",
+      "Member: Morten Harket",
+      "Related song: Darkspace (You're With Me)",
+      "Solo releases",
+      "Missing words",
+      "Song titles",
+      "2008",
+      "2000s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5573,6 +5757,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: We'll Never Speak Again",
+      "Solo releases",
+      "Norwegian releases",
+      "Digital singles",
+      "2008",
+      "2000s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5595,6 +5786,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: Lightning",
+      "Solo releases",
+      "Norwegian releases",
+      "Digital singles",
+      "2012",
+      "2010s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5617,6 +5815,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: Scared of Heights",
+      "Solo releases",
+      "German releases",
+      "CD singles",
+      "2012",
+      "2010s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5639,6 +5844,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: Burn Money Burn",
+      "Solo releases",
+      "Promotional singles",
+      "UK releases",
+      "2012",
+      "2010s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5661,6 +5873,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: There Is a Place",
+      "Solo releases",
+      "Digital singles",
+      "2013",
+      "2010s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5683,6 +5901,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: Do You Remember Me?",
+      "Solo releases",
+      "Single releases",
+      "2014",
+      "2010s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -5705,6 +5929,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Tours",
+      "St Petersburg",
+      "Russia",
+      "Concert history",
+      "Hiatus",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -5727,6 +5955,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Tours",
+      "Live 8",
+      "Berlin",
+      "Germany",
+      "Benefit concerts",
+      "2005",
+      "2000s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -5749,6 +5983,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Tours",
+      "Venue: Frognerparken",
+      "Oslo",
+      "Norway",
+      "Related organisation: Hydro",
+      "Anniversary concerts",
+      "2005",
+      "2000s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -5771,6 +6012,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Music videos",
+      "Song: Analogue (All I Want)",
+      "Littlebrook Power Station",
+      "Dartford",
+      "England",
+      "Filming locations",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -5793,6 +6039,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Tours",
+      "Album: Hunting High and Low",
+      "Venue: Royal Albert Hall",
+      "London",
+      "Orchestral performances",
+      "2010",
+      "2010s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -5815,6 +6067,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Song: Cast in Steel",
+      "Remixer: Steve Osborne",
+      "Alternate versions",
+      "2015",
+      "2010s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -5837,6 +6094,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Song: Summer Moved On",
+      "Song: Scoundrel Days",
+      "Live singles",
+      "2011",
+      "2010s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -5859,6 +6121,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Music videos",
+      "Song: Lifelines",
+      "Filmmaker: Morten Skallerud",
+      "Short films",
+      "Video footage",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -5881,6 +6147,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "History",
+      "Record label: Universal Records",
+      "Recording contracts",
+      "2004",
+      "2000s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -5903,6 +6173,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "US Charts",
+      "Album: Hunting High and Low",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
+      "Debut albums",
       "Source: https://www.chartvault.fm/artist/428/a-ha"
     ],
     "dailyEligible": true
@@ -5925,6 +6200,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "US Charts",
+      "Song: The Sun Always Shines on T.V.",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/428/a-ha"
     ],
     "dailyEligible": true
@@ -5947,6 +6226,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "International Charts",
+      "Album: Lifelines",
+      "Song: Forever Not Yours",
+      "Norwegian singles chart",
+      "Number-one singles",
+      "2002",
+      "2000s",
       "Source: https://norwegiancharts.com/artist/a-ha-61"
     ],
     "dailyEligible": true
@@ -5969,6 +6254,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "International Charts",
+      "Song: Celice",
+      "Norwegian singles chart",
+      "Number-one singles",
+      "2005",
+      "2000s",
       "Source: https://norwegiancharts.com/artist/a-ha-61"
     ],
     "dailyEligible": true
@@ -5991,6 +6281,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "International Charts",
+      "Album: Foot of the Mountain",
+      "Norwegian albums chart",
+      "Chart history",
+      "Studio albums",
       "Source: https://norwegiancharts.com/artist/a-ha-61"
     ],
     "dailyEligible": true
@@ -6013,6 +6307,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "International Charts",
+      "Album: True North",
+      "Norwegian albums chart",
+      "Chart positions",
       "Source: https://norwegiancharts.com/artist/a-ha-61"
     ],
     "dailyEligible": true
@@ -6035,6 +6332,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "International Charts",
+      "Song: Move to Memphis",
+      "Norwegian singles chart",
+      "Chart positions",
+      "1991",
+      "1990s",
       "Source: https://norwegiancharts.com/artist/a-ha-61"
     ],
     "dailyEligible": true
@@ -6057,6 +6359,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "International Charts",
+      "Song: The Living Daylights",
+      "Film: The Living Daylights",
+      "James Bond themes",
+      "Norwegian singles chart",
+      "Number-one singles",
       "Source: https://norwegiancharts.com/artist/a-ha-61"
     ],
     "dailyEligible": true
@@ -6079,6 +6386,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Magne Furuholmen",
+      "Related artist: Kjetil Bjerkestrand",
+      "Related song: In the Hands of Fools",
+      "Solo collaborations",
+      "Promotional singles",
+      "1996",
+      "1990s",
       "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
@@ -6101,6 +6415,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Magne Furuholmen",
+      "Related song: Kryptonite",
+      "Solo releases",
+      "UK releases",
+      "CD singles",
+      "2005",
+      "2000s",
       "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
@@ -6123,6 +6444,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Missing Title",
+      "Member: Magne Furuholmen",
+      "Related song: 2cu Shine",
+      "Solo releases",
+      "Missing words",
+      "Song titles",
+      "2005",
+      "2000s",
       "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
@@ -6145,6 +6473,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Side projects",
+      "Related act: Apparatjik",
+      "Related song: Electric Eye",
+      "Digital singles",
+      "Vinyl releases",
+      "2009",
+      "2010",
       "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
@@ -6167,6 +6501,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Missing Title",
+      "Related act: Apparatjik",
+      "Related EP: 4 Can Keep a Secret If 3 of Them Are Dead",
+      "Missing words",
+      "EP titles",
+      "2010",
+      "2010s",
       "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
