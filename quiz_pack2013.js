@@ -19,6 +19,9 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Early career",
+      "Family history",
+      "Related artist: Melissa Bell",
+      "Related act: Soul II Soul",
       "Source: https://www.itv.com/news/anglia/2016-05-26/10-facts-you-didnt-know-about-x-factor-sensation-alexandra-burke"
     ],
     "dailyEligible": true
@@ -41,7 +44,11 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "The X Factor",
+      "TV programme: The X Factor",
+      "Pop",
+      "Talent competitions",
+      "Competition winners",
+      "Music television",
       "Source: https://www.allmusic.com/artist/alexandra-burke-mn0002113491/biography"
     ],
     "dailyEligible": true
@@ -64,7 +71,12 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "The X Factor",
+      "TV programme: The X Factor",
+      "Pop",
+      "2005",
+      "2000s",
+      "Auditions",
+      "Talent competitions",
       "Source: https://www.allmusic.com/artist/alexandra-burke-mn0002113491/biography"
     ],
     "dailyEligible": true
@@ -87,7 +99,12 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "The X Factor",
+      "TV programme: The X Factor",
+      "Pop",
+      "2008",
+      "2000s",
+      "Competition winners",
+      "Mentor: Cheryl Cole",
       "Source: https://www.allmusic.com/artist/alexandra-burke-mn0002113491/biography"
     ],
     "dailyEligible": true
@@ -110,7 +127,12 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "The X Factor",
+      "TV programme: The X Factor",
+      "Pop",
+      "2008",
+      "2000s",
+      "Competition finalists",
+      "Related act: JLS",
       "Source: https://www.itv.com/news/anglia/2016-05-26/10-facts-you-didnt-know-about-x-factor-sensation-alexandra-burke"
     ],
     "dailyEligible": true
@@ -133,7 +155,14 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "The X Factor",
+      "TV programme: The X Factor",
+      "Pop",
+      "2008",
+      "2000s",
+      "Duets",
+      "Live performances",
+      "Co-subject: Beyoncé",
+      "Song: Listen",
       "Source: https://www.youtube.com/watch?v=3jeJe5cga80"
     ],
     "dailyEligible": true
@@ -157,6 +186,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Song: Hallelujah",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -180,6 +214,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Song: Broken Heels",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -203,6 +241,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Song: All Night Long",
+      "UK Singles Chart",
+      "Chart positions",
+      "Co-subject: Pitbull",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -226,6 +269,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Song: Start Without You",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -249,6 +297,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Song: The Silence",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -272,6 +324,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Song: Elephant",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -295,6 +351,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Song: Let It Go",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -318,6 +378,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Album: Overcome",
+      "Studio albums",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -341,6 +406,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Album: Heartbreak on Hold",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -364,6 +433,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Album: The Truth Is",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -387,6 +460,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Collaborations",
+      "Pop",
+      "Song: Start Without You",
+      "Co-subject: Laza Morgan",
+      "Featured artists",
       "Source: https://alexandraburke.bandcamp.com/album/overcome-deluxe-version"
     ],
     "dailyEligible": true
@@ -410,6 +487,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Collaborations",
+      "Pop",
+      "Song: What Happens on the Dancefloor",
+      "Co-subject: Cobra Starship",
+      "Featured artists",
       "Source: https://alexandraburke.bandcamp.com/album/overcome-deluxe-version"
     ],
     "dailyEligible": true
@@ -433,6 +514,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Collaborations",
+      "Pop",
+      "Song: Good Night Good Morning",
+      "Co-subject: Ne-Yo",
+      "Featured artists",
+      "R&B",
       "Source: https://alexandraburke.bandcamp.com/album/overcome-deluxe-version"
     ],
     "dailyEligible": true
@@ -456,6 +542,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Albums",
+      "Pop",
+      "Album: The Truth Is",
+      "Studio albums",
+      "Record labels",
+      "Decca Records",
       "Source: https://shop.decca.com/products/the-truth-is-1"
     ],
     "dailyEligible": true
@@ -479,6 +570,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "EPs",
+      "Pop",
+      "EP: Renegade",
+      "Independent releases",
+      "Self-funded releases",
       "Source: https://alexandraburkeofficial.com/about-alex/"
     ],
     "dailyEligible": true
@@ -501,7 +596,10 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "Song: Before the Rain",
+      "Song titles",
       "Source: https://alexandraburke.bandcamp.com/album/overcome-deluxe-version"
     ],
     "dailyEligible": true
@@ -524,7 +622,11 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "Album: Heartbreak on Hold",
+      "Song: This Love Will Survive",
+      "Song titles",
       "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
     ],
     "dailyEligible": true
@@ -547,7 +649,11 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "Album: Heartbreak on Hold",
+      "Song: What Money Can't Buy",
+      "Song titles",
       "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
     ],
     "dailyEligible": true
@@ -571,6 +677,13 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Deluxe editions",
+      "Pop",
+      "Album: Heartbreak on Hold",
+      "Acoustic recordings",
+      "Digital editions",
+      "Track listings",
+      "Song: Heartbreak on Hold",
+      "Song: Let It Go",
       "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
     ],
     "dailyEligible": true
@@ -594,6 +707,9 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "Musical: The Bodyguard",
+      "Stage performances",
+      "Character: Rachel Marron",
       "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -617,6 +733,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2014",
+      "2010s",
+      "Musical: The Bodyguard",
+      "West End",
+      "Stage debuts",
       "Source: https://www.londontheatre.co.uk/stars-on-stage/alexandra-burke"
     ],
     "dailyEligible": true
@@ -640,6 +761,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2016",
+      "2010s",
+      "Musical: Sister Act",
+      "Touring",
+      "Character: Deloris Van Cartier",
       "Source: https://alexandraburkeofficial.com/theatre/alexandra-to-star-as-deloris-van-cartier-in-the-national-tour-of-curves-all-new-production-of-sister-act/"
     ],
     "dailyEligible": true
@@ -663,6 +789,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2024",
+      "2020s",
+      "Musical: Sister Act",
+      "West End",
+      "London",
+      "Venue: Dominion Theatre",
       "Source: https://www.londontheatre.co.uk/stars-on-stage/alexandra-burke"
     ],
     "dailyEligible": true
@@ -685,7 +817,11 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Song: Bad Boys",
+      "Record producers",
+      "Producer: The Phantom Boyz",
       "Source: https://www.qobuz.com/se-en/album/overcome-alexandra-burke/cowd5q0accv3b"
     ],
     "dailyEligible": true
@@ -708,7 +844,13 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Song: The Silence",
+      "Song: Broken Heels",
+      "Song: Dumb",
+      "Record producers",
+      "Producer: RedOne",
       "Source: https://www.qobuz.com/se-en/album/overcome-alexandra-burke/cowd5q0accv3b"
     ],
     "dailyEligible": true
@@ -732,6 +874,9 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Songwriting",
+      "Pop",
+      "Song: You Broke My Heart",
+      "Songwriter: Pixie Lott",
       "Source: https://www.qobuz.com/se-en/album/overcome-alexandra-burke/cowd5q0accv3b"
     ],
     "dailyEligible": true
@@ -754,7 +899,11 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Song: Nothing but the Girl",
+      "Record producers",
+      "Producer: Chase & Status",
       "Source: https://www.qobuz.com/se-en/album/overcome-alexandra-burke/cowd5q0accv3b"
     ],
     "dailyEligible": true
@@ -778,6 +927,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Songwriting",
+      "Pop",
+      "2010",
+      "2010s",
+      "Song: Perfect",
+      "Songwriter: Bruno Mars",
       "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
     ],
     "dailyEligible": true
@@ -800,7 +954,13 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Song: Before the Rain",
+      "Record producers",
+      "Producer: Steve Mac",
+      "Songwriter: Ina Wroldsen",
+      "Songwriting",
       "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
     ],
     "dailyEligible": true
@@ -823,7 +983,13 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Song: Heartbreak on Hold",
+      "Record producers",
+      "Producer: David Gamson",
+      "Producer: James Reynolds",
+      "Songwriting",
       "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
     ],
     "dailyEligible": true
@@ -846,7 +1012,12 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Song: Love You That Much",
+      "Record producers",
+      "Producer: Fred Falke",
+      "Musical instruments",
       "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
     ],
     "dailyEligible": true
@@ -869,7 +1040,12 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Song: Daylight Robbery",
+      "Record producers",
+      "Producer: Michael Woods",
+      "Songwriting",
       "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
     ],
     "dailyEligible": true
@@ -893,6 +1069,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Songwriting",
+      "Pop",
+      "Song: Oh La La",
+      "Interpolation",
+      "Related artist: Crystal Waters",
+      "Related song: Gypsy Woman (She's Homeless)",
       "Source: https://www.allmusic.com/album/heartbreak-on-hold-mw0002355993"
     ],
     "dailyEligible": true
@@ -916,6 +1097,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musicians",
+      "Pop",
+      "Song: What Money Can't Buy",
+      "Piano",
+      "Guest musician: Mark Read",
+      "Related act: A1",
       "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
     ],
     "dailyEligible": true
@@ -938,7 +1124,13 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Song: What Money Can't Buy",
+      "Songwriting",
+      "Record producers",
+      "Producer: Ben Adams",
+      "Related act: A1",
       "Source: https://www.qobuz.com/us-en/album/hallelujah-alexandra-burke/kkinp9hq4zxoa"
     ],
     "dailyEligible": true
@@ -962,6 +1154,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Albums",
+      "Pop",
+      "2012",
+      "2010s",
+      "Album: Heartbreak on Hold",
+      "Release dates",
+      "Studio albums",
       "Source: https://www.allmusic.com/album/heartbreak-on-hold-mw0002355993"
     ],
     "dailyEligible": true
@@ -984,7 +1182,11 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "Album: Heartbreak on Hold",
+      "Song: Daylight Robbery",
+      "Song titles",
       "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
     ],
     "dailyEligible": true
@@ -1007,7 +1209,11 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "Album: Heartbreak on Hold",
+      "Song: Between the Sheets",
+      "Song titles",
       "Source: https://alexandraburke.bandcamp.com/album/heartbreak-on-hold-deluxe-version"
     ],
     "dailyEligible": true
@@ -1031,6 +1237,13 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Albums",
+      "Pop",
+      "2018",
+      "2010s",
+      "Album: The Truth Is",
+      "Opening tracks",
+      "Track listings",
+      "Song: All the Things You Are",
       "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
     ],
     "dailyEligible": true
@@ -1054,6 +1267,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Singles",
+      "Pop",
+      "Album: The Truth Is",
+      "Lead singles",
+      "Song: Shadow",
       "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
     ],
     "dailyEligible": true
@@ -1076,7 +1293,11 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Covers",
+      "Cover versions",
+      "Pop",
+      "Song: All I Need",
+      "Original recordings",
+      "Related act: Air",
       "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
     ],
     "dailyEligible": true
@@ -1099,7 +1320,11 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Album: The Truth Is",
+      "Record producers",
+      "Producer: Gordon Mills Jr",
       "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
     ],
     "dailyEligible": true
@@ -1122,7 +1347,12 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Production",
+      "Recording credits",
+      "Pop",
+      "Song: Shadow",
+      "Record producers",
+      "Producer: Brian Rawling",
+      "Producer: Paul Meehan",
       "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
     ],
     "dailyEligible": true
@@ -1146,6 +1376,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musicians",
+      "Pop",
+      "Album: The Truth Is",
+      "Song: All the Things You Are",
+      "Song: All I Need",
+      "Bass guitar",
+      "Guest musician: Tim Slade",
       "Source: https://www.qobuz.com/us-en/album/the-truth-is-alexandra-burke/l0a9hhex787gc"
     ],
     "dailyEligible": true
@@ -1169,6 +1405,13 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "EPs",
+      "Pop",
+      "2015",
+      "2010s",
+      "EP: Renegade",
+      "Release dates",
+      "UK releases",
+      "Digital downloads",
       "Source: https://www.officialcharts.com/chart-news/alexandra-burke-debuts-dramatic-new-renegade-video__9044/"
     ],
     "dailyEligible": true
@@ -1192,6 +1435,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "Musical: Chess",
+      "London",
+      "Venue: London Coliseum",
+      "Character: Svetlana Sergievsky",
       "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -1215,6 +1462,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2018",
+      "2010s",
+      "Musical: Chicago",
+      "West End",
+      "Venue: Phoenix Theatre",
+      "Character: Roxie Hart",
       "Source: https://www.londontheatre.co.uk/stars-on-stage/alexandra-burke"
     ],
     "dailyEligible": true
@@ -1238,6 +1491,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "Musical: Joseph and the Amazing Technicolor Dreamcoat",
+      "West End",
+      "Venue: London Palladium",
+      "Character: The Narrator",
       "Source: https://www.londontheatre.co.uk/stars-on-stage/alexandra-burke"
     ],
     "dailyEligible": true
@@ -1261,6 +1518,9 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "Musical: The Addams Family",
+      "Stage performances",
+      "Character: Morticia Addams",
       "Source: https://theaddamsfamily.co.uk/about/"
     ],
     "dailyEligible": true
@@ -1284,6 +1544,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2026",
+      "2020s",
+      "Musical: I'm Every Woman",
+      "Biographical musicals",
+      "Related artist: Chaka Khan",
       "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
     ],
     "dailyEligible": true
@@ -1307,6 +1572,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2026",
+      "2020s",
+      "Musical: I'm Every Woman",
+      "London",
+      "Venue: Troubadour Wembley Park Theatre",
       "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
     ],
     "dailyEligible": true
@@ -1330,6 +1600,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2026",
+      "2020s",
+      "Musical: I'm Every Woman",
+      "Stage casting",
+      "Related performer: Jordan Frazier",
+      "Related artist: Chaka Khan",
       "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
     ],
     "dailyEligible": true
@@ -1353,6 +1629,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "Musical: I'm Every Woman",
+      "Musical librettos",
+      "Writer: Nia T Hill",
+      "Related artist: Chaka Khan",
       "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
     ],
     "dailyEligible": true
@@ -1376,6 +1656,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2026",
+      "2020s",
+      "Musical: I'm Every Woman",
+      "Theatre directors",
+      "Director: Racky Plews",
       "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
     ],
     "dailyEligible": true
@@ -1399,6 +1684,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2026",
+      "2020s",
+      "Musical: I'm Every Woman",
+      "Theatre venues",
+      "Venue: Peacock Theatre",
+      "Production changes",
       "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
     ],
     "dailyEligible": true
@@ -1422,6 +1713,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Television",
+      "2017",
+      "2010s",
+      "TV programme: Strictly Come Dancing",
+      "Dance competitions",
+      "Co-subject: Gorka Márquez",
       "Source: https://www.rte.ie/entertainment/2017/1014/912413-strictlys-alexandra-burke-scores/"
     ],
     "dailyEligible": true
@@ -1445,6 +1741,13 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Television",
+      "2017",
+      "2010s",
+      "TV programme: Strictly Come Dancing",
+      "Jive",
+      "Related artist: Tina Turner",
+      "Song: Proud Mary",
+      "Dance scores",
       "Source: https://www.rte.ie/entertainment/2017/1014/912413-strictlys-alexandra-burke-scores/"
     ],
     "dailyEligible": true
@@ -1468,6 +1771,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Television",
+      "2017",
+      "2010s",
+      "TV programme: Strictly Come Dancing",
+      "Jive",
+      "Dance scores",
+      "Co-subject: Gorka Márquez",
       "Source: https://www.rte.ie/entertainment/2017/1014/912413-strictlys-alexandra-burke-scores/"
     ],
     "dailyEligible": true
@@ -1491,6 +1800,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Film",
+      "Acting career",
+      "Film: Pretty Red Dress",
+      "Film debuts",
+      "Character: Candice May",
       "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -1514,6 +1827,13 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Awards",
+      "2023",
+      "2020s",
+      "Acting career",
+      "Film: Pretty Red Dress",
+      "British Independent Film Awards",
+      "Award nominations",
+      "Best Supporting Performance",
       "Source: https://www.rte.ie/entertainment/2023/1102/1414308-paul-mescal-andrew-scott-among-bifa-nominees/"
     ],
     "dailyEligible": true
@@ -1537,6 +1857,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Television",
+      "2024",
+      "2020s",
+      "Acting career",
+      "TV programme: Curfew",
+      "Paramount+",
+      "Streaming",
       "Source: https://www.intl.paramountplus.com/gb/shows/curfew/"
     ],
     "dailyEligible": true
@@ -1560,6 +1886,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Television",
+      "TV programme: The Great Celebrity Bake Off",
+      "Baking competitions",
+      "Charity television",
+      "Star Baker",
       "Source: https://www.whatsonstage.com/stage-names/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -1583,6 +1913,13 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Tours",
+      "Pop",
+      "2011",
+      "2010s",
+      "Touring",
+      "UK concerts",
+      "Tour: All Night Long",
+      "Headline tours",
       "Source: https://www.irishtimes.com/culture/music/rock-pop/alexandra-burke-1.1278365"
     ],
     "dailyEligible": true
@@ -1606,6 +1943,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Charity",
+      "Charity foundations",
+      "Family history",
+      "Related artist: Melissa Bell",
+      "The Melissa Bell Foundation",
       "Source: https://nhcarnival.org/who-we-are/ambassadors/alexandra-burke"
     ],
     "dailyEligible": true
@@ -1629,6 +1970,9 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Charity",
+      "The Melissa Bell Foundation",
+      "Arts education",
+      "Sylvia Young Theatre School",
       "Source: https://nhcarnival.org/who-we-are/ambassadors/alexandra-burke"
     ],
     "dailyEligible": true
@@ -1652,6 +1996,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Charity",
+      "2018",
+      "2010s",
+      "The Melissa Bell Foundation",
+      "Charity foundations",
       "Source: https://nhcarnival.org/who-we-are/ambassadors/alexandra-burke"
     ],
     "dailyEligible": true
@@ -1675,6 +2023,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Awards",
+      "Pop",
+      "BRIT Awards",
+      "Award nominations",
+      "Music awards",
       "Source: https://www.whatsonstage.com/news/alexandra-burke-on-the-joys-of-originating-her-first-stage-role-as-chaka-khan_1727242/"
     ],
     "dailyEligible": true
@@ -1698,6 +2050,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "Song: Bad Boys",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -1721,6 +2078,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "2018",
+      "2010s",
+      "Song: Broken Heels",
+      "Record sales",
+      "UK sales",
       "Source: https://www.officialcharts.com/chart-news/alexandra-burkes-official-top-10-biggest-hits-revealed__22315/"
     ],
     "dailyEligible": true
@@ -1744,6 +2107,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Chart achievements",
+      "Pop",
+      "Song: Hallelujah",
+      "UK sales",
+      "Record sales",
+      "Chart records",
+      "Million-selling singles",
       "Source: https://www.officialcharts.com/artist/5327/alexandra-burke/"
     ],
     "dailyEligible": true
@@ -1767,6 +2136,13 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "UK charts",
+      "Pop",
+      "2018",
+      "2010s",
+      "Song: Good Night Good Morning",
+      "Co-subject: Ne-Yo",
+      "UK sales",
+      "Official Charts",
       "Source: https://www.officialcharts.com/chart-news/alexandra-burkes-official-top-10-biggest-hits-revealed__22315/"
     ],
     "dailyEligible": true
@@ -1790,6 +2166,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "International charts",
+      "Pop",
+      "Album: Overcome",
+      "Irish charts",
+      "Irish Albums Chart",
+      "Chart positions",
       "Source: https://acharts.co/album/51318"
     ],
     "dailyEligible": true
@@ -1813,6 +2194,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "International charts",
+      "Pop",
+      "Album: Overcome",
+      "Swiss charts",
+      "Swiss Albums Chart",
+      "Chart positions",
       "Source: https://www.hitparade.ch/album/Alexandra-Burke/Overcome-120459"
     ],
     "dailyEligible": true
@@ -1836,6 +2222,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "International charts",
+      "Pop",
+      "Album: Overcome",
+      "Dutch charts",
+      "Dutch Albums Chart",
+      "Chart positions",
       "Source: https://dutchcharts.nl/showitem.asp?cat=a&interpret=Alexandra+Burke&titel=Overcome"
     ],
     "dailyEligible": true
@@ -1859,6 +2250,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "EPs",
+      "Pop",
+      "2013",
+      "2010s",
+      "EP: #NewRules",
+      "EP titles",
       "Source: https://alexandraburkeofficial.com/music/"
     ],
     "dailyEligible": true
@@ -1882,6 +2278,13 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "EPs",
+      "Pop",
+      "2013",
+      "2010s",
+      "EP: #NewRules",
+      "Guest artists",
+      "Related artist: Wretch 32",
+      "Rap",
       "Source: https://completemusicupdate.com/alexandra-burke-to-premiere-new-ep-via-mail-online/"
     ],
     "dailyEligible": true
@@ -1905,6 +2308,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "EPs",
+      "Pop",
+      "EP: #NewRules",
+      "Digital downloads",
+      "Free releases",
+      "Daily Mail",
       "Source: https://completemusicupdate.com/alexandra-burke-to-premiere-new-ep-via-mail-online/"
     ],
     "dailyEligible": true
@@ -1928,6 +2336,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "EPs",
+      "Pop",
+      "2012",
+      "2010s",
+      "EP: Christmas Gift",
+      "Christmas music",
       "Source: https://alexandraburkeofficial.com/music/"
     ],
     "dailyEligible": true
@@ -1951,6 +2364,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Christmas recordings",
+      "Pop",
+      "EP: Christmas Gift",
+      "Christmas music",
+      "Christmas carols",
+      "Song: Silent Night",
       "Source: https://www.classicrockhistory.com/complete-list-of-alexandra-burke-albums-and-discography/"
     ],
     "dailyEligible": true
@@ -1974,6 +2392,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Collaborations",
+      "Pop",
+      "2020",
+      "2020s",
+      "Song: Naturally",
+      "Co-subject: Beenie Man",
+      "Dancehall",
       "Source: https://alexandraburkeofficial.com/music/"
     ],
     "dailyEligible": true
@@ -1996,7 +2420,13 @@ const questions = [
       "Alexandra Burke",
       "Artist: Alexandra Burke",
       "UK music",
-      "Covers",
+      "Cover versions",
+      "Pop",
+      "2017",
+      "2010s",
+      "Song: Woman",
+      "Live recordings",
+      "Related artist: Neneh Cherry",
       "Source: https://alexandraburkeofficial.com/music/"
     ],
     "dailyEligible": true
@@ -2020,6 +2450,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Charity singles",
+      "Pop",
+      "2014",
+      "2010s",
+      "Song: All Together Now",
+      "Related act: The Peace Collective",
       "Source: https://www.officialcharts.com/chart-news/alexandra-burke-guy-chambers-gorgon-city-and-engelbert-humperdinck-for-new-christmas-charity-single__6918/"
     ],
     "dailyEligible": true
@@ -2043,6 +2478,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Charity singles",
+      "Pop",
+      "Song: All Together Now",
+      "Related act: The Peace Collective",
+      "Record producers",
+      "Producer: Simon Britton",
       "Source: https://www.officialcharts.com/chart-news/alexandra-burke-guy-chambers-gorgon-city-and-engelbert-humperdinck-for-new-christmas-charity-single__6918/"
     ],
     "dailyEligible": true
@@ -2066,6 +2506,14 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Awards",
+      "Pop",
+      "2011",
+      "2010s",
+      "Song: All Night Long",
+      "Co-subject: Pitbull",
+      "BRIT Awards",
+      "Award nominations",
+      "British Single",
       "Source: https://www.brits.co.uk/news/2011/2011-nominees-revealed/"
     ],
     "dailyEligible": true
@@ -2089,6 +2537,13 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Awards",
+      "Pop",
+      "2010",
+      "2010s",
+      "Song: Bad Boys",
+      "Co-subject: Flo Rida",
+      "BRIT Awards",
+      "Award nominations",
       "Source: https://www.brits.co.uk/news/2010/brit-awards-2010-nominations-playlist-with-spotify/"
     ],
     "dailyEligible": true
@@ -2112,6 +2567,14 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Albums",
+      "Pop",
+      "2018",
+      "2010s",
+      "Album: The Truth Is",
+      "Studio albums",
+      "Release dates",
+      "Record labels",
+      "Decca Records",
       "Source: https://shop.decca.com/products/the-truth-is-1"
     ],
     "dailyEligible": true
@@ -2135,6 +2598,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Cast recordings",
+      "Musical: The Bodyguard",
+      "Cast albums",
+      "Record labels",
+      "First Night Records",
       "Source: https://www.prestomusic.com/classical/products/9772779--the-bodyguard-the-musical-world-premiere-cast-recording"
     ],
     "dailyEligible": true
@@ -2158,6 +2625,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Cast recordings",
+      "Musical: The Bodyguard",
+      "Song: Run to You",
+      "Duets",
+      "Co-subject: Melissa James",
       "Source: https://www.prestomusic.com/classical/products/9772779--the-bodyguard-the-musical-world-premiere-cast-recording"
     ],
     "dailyEligible": true
@@ -2181,6 +2652,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Cast recordings",
+      "Musical: The Bodyguard",
+      "Song: I Have Nothing",
+      "Track listings",
+      "Act One",
       "Source: https://www.prestomusic.com/classical/products/9772779--the-bodyguard-the-musical-world-premiere-cast-recording"
     ],
     "dailyEligible": true
@@ -2204,6 +2679,15 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Awards",
+      "Pop",
+      "2009",
+      "2000s",
+      "BRIT Awards",
+      "British Single",
+      "Award nominations",
+      "Award winners",
+      "Song: Hallelujah",
+      "Related act: Girls Aloud",
       "Source: https://www.nme.com/news/music/brit-awards-2009-27-1307860"
     ],
     "dailyEligible": true
@@ -2227,6 +2711,12 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "EPs",
+      "Pop",
+      "2013",
+      "2010s",
+      "EP: #NewRules",
+      "Track counts",
+      "Announced releases",
       "Source: https://completemusicupdate.com/alexandra-burke-to-premiere-new-ep-via-mail-online/"
     ],
     "dailyEligible": true
@@ -2250,6 +2740,10 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Collaborations",
+      "Pop",
+      "Song: Say We'll Meet Again",
+      "Duets",
+      "Co-subject: Ronan Keating",
       "Source: https://shop.decca.com/products/the-truth-is-1"
     ],
     "dailyEligible": true
@@ -2273,6 +2767,14 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2016",
+      "2010s",
+      "Musical: Sister Act",
+      "Touring",
+      "Theatre directors",
+      "Choreography",
+      "Director: Craig Revel Horwood",
+      "Related TV programme: Strictly Come Dancing",
       "Source: https://alexandraburkeofficial.com/theatre/alexandra-to-star-as-deloris-van-cartier-in-the-national-tour-of-curves-all-new-production-of-sister-act/"
     ],
     "dailyEligible": true
@@ -2296,6 +2798,14 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "Musical theatre",
+      "2025",
+      "2020s",
+      "Musical: The Addams Family",
+      "UK tours",
+      "Stage casting",
+      "Related performer: Ricardo Afonso",
+      "Character: Gomez Addams",
+      "Character: Morticia Addams",
       "Source: https://theaddamsfamily.co.uk/about/"
     ],
     "dailyEligible": true
@@ -2319,6 +2829,11 @@ const questions = [
       "Artist: Alexandra Burke",
       "UK music",
       "EPs",
+      "Pop",
+      "EP: Renegade",
+      "Song: Go Down",
+      "Co-subject: Shakka",
+      "Featured artists",
       "Source: https://www.officialcharts.com/chart-news/alexandra-burke-debuts-new-single-renegade__8767/"
     ],
     "dailyEligible": true
