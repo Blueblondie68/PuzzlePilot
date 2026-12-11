@@ -19,6 +19,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1990",
+      "1990s",
+      "UK Singles Chart",
+      "Chart positions",
+      "Song: N-R-G",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -42,6 +49,15 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1990",
+      "1990s",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
+      "Song: Killer",
+      "Co-subject: Seal",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -65,6 +81,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1990",
+      "1990s",
+      "UK Singles Chart",
+      "Chart positions",
+      "Song: The Space Jungle",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -88,6 +111,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1990",
+      "1990s",
+      "UK Singles Chart",
+      "Chart positions",
+      "Song: Flashback Jack",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -111,6 +141,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1991",
+      "1990s",
+      "UK Singles Chart",
+      "Chart positions",
+      "Song: Never Goin' Down!",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -134,6 +171,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1992",
+      "1990s",
+      "UK Singles Chart",
+      "Chart positions",
+      "Song: Get Your Body!",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -157,6 +201,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1992",
+      "1990s",
+      "UK Singles Chart",
+      "Chart positions",
+      "Song: Back to Front",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -180,6 +231,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1998",
+      "1990s",
+      "UK Singles Chart",
+      "Chart positions",
+      "Alias: Adamski's Thing",
+      "Song: One of the People",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -203,6 +262,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "UK Albums Chart",
+      "Chart positions",
+      "Album: Liveandirect",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -226,6 +290,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "UK Albums Chart",
+      "Chart positions",
+      "Album: Doctor Adamski's Musical Pharmacy",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -249,6 +318,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1998",
+      "1990s",
+      "UK Independent Singles Chart",
+      "Chart positions",
+      "Song: One of the People",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -272,6 +348,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1998",
+      "1990s",
+      "UK Independent Singles Chart",
+      "Chart positions",
+      "Alias: Adamski's Thing",
+      "Song: Intravenous Venus",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -295,6 +379,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Biography",
+      "Electronic music",
+      "Dance music",
+      "Birth names",
+      "Artist names",
+      "Personal history",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -318,6 +407,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early career",
+      "Electronic music",
+      "Dance music",
+      "Previous bands",
+      "Band formation",
+      "Punk rock",
+      "Related act: The Stupid Babies",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -341,6 +436,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early career",
+      "Electronic music",
+      "Dance music",
+      "Previous bands",
+      "Punk rock",
+      "Related act: The Stupid Babies",
+      "Record labels",
+      "Fast Product",
+      "Compilation albums",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -364,6 +467,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early career",
+      "Electronic music",
+      "Dance music",
+      "Related act: The Stupid Babies",
+      "Punk rock",
+      "Related song: Babysitters",
+      "Radio",
+      "BBC Radio 1",
+      "Presenter: John Peel",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -387,6 +498,15 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early career",
+      "Electronic music",
+      "Dance music",
+      "1988",
+      "1980s",
+      "Previous bands",
+      "Related act: Diskord Datkord",
+      "Cover versions",
+      "Song: Identity",
+      "Punk rock",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -410,6 +530,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early career",
+      "Electronic music",
+      "Dance music",
+      "Previous bands",
+      "Related act: Diskord Datkord",
+      "Original recordings",
+      "Song: Identity",
+      "Related act: X-Ray Spex",
+      "Cover versions",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -433,6 +561,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early career",
+      "Electronic music",
+      "Dance music",
+      "Previous bands",
+      "Related act: Diskord Datkord",
+      "Band members",
+      "Related musician: Jonny Slut",
+      "Family history",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -456,6 +591,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Career",
+      "Electronic music",
+      "Dance music",
+      "Artist names",
+      "Aliases",
+      "DJing",
+      "Alias: Adam Sky",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -479,6 +620,16 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Career",
+      "Electronic music",
+      "Dance music",
+      "2002",
+      "2000s",
+      "Alias: Adam Sky",
+      "DJing",
+      "Electroclash",
+      "London",
+      "Club nights",
+      "Nag Nag Nag",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -502,6 +653,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Career",
+      "Electronic music",
+      "Dance music",
+      "Futurewaltz",
+      "Time signatures",
+      "Music theory",
+      "Musical composition",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -525,6 +682,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Career",
+      "Electronic music",
+      "Dance music",
+      "Artist names",
+      "Aliases",
+      "Alias: Sonny Eriksson",
+      "Psychobilly",
+      "Side projects",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -548,6 +712,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording history",
+      "Electronic music",
+      "Dance music",
+      "Co-subject: Seal",
+      "Live performances",
+      "Rave culture",
+      "Sunrise 5000",
+      "Northamptonshire",
+      "Venue: Santa Pod",
       "Source: https://www.theguardian.com/music/2013/mar/11/how-we-made-killer"
     ],
     "dailyEligible": true
@@ -571,6 +743,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording history",
+      "Electronic music",
+      "Dance music",
+      "Co-subject: Seal",
+      "Demos",
+      "Sunrise 5000",
+      "Rave culture",
+      "Related musician: Daddy Chester",
       "Source: https://www.theguardian.com/music/2013/mar/11/how-we-made-killer"
     ],
     "dailyEligible": true
@@ -594,6 +773,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording history",
+      "Electronic music",
+      "Dance music",
+      "Song: Killer",
+      "Drum machines",
+      "Roland TR-909",
+      "Recording equipment",
+      "Co-subject: Seal",
       "Source: https://www.theguardian.com/music/2013/mar/11/how-we-made-killer"
     ],
     "dailyEligible": true
@@ -617,6 +803,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "1989",
+      "1980s",
+      "Live albums",
+      "Album: Liveandirect",
+      "Record labels",
+      "MCA",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -640,6 +834,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "Album: Liveandirect",
+      "Live recordings",
+      "Nightclubs",
+      "Ibiza",
+      "Venue: Amnesia",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -663,6 +864,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Liveandirect",
+      "Recording equipment",
+      "Sequencers",
+      "Ensoniq SQ-80",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -686,6 +893,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "2009",
+      "2000s",
+      "Album: Liveandirect",
+      "Album: Vile Acid Rent",
+      "Re-recordings",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -709,6 +923,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "Album: Doctor Adamski's Musical Pharmacy",
+      "Opening tracks",
+      "Track listings",
+      "Song: Flashback Jack",
       "Source: https://en.wikipedia.org/wiki/Doctor_Adamski%27s_Musical_Pharmacy"
     ],
     "dailyEligible": true
@@ -732,6 +952,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Song: The Space Jungle",
+      "Rap",
+      "Guest vocalist: Ricardo da Force",
+      "Alias: Ricardo Lyte",
       "Source: https://open.spotify.com/album/4tr6huX1QRgVJ8KEFsAKd7",
       "Source: https://en.wikipedia.org/wiki/Ricardo_da_Force"
     ],
@@ -756,6 +982,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Song: Future Freak (Supernova Bossanova)",
+      "Percussion",
+      "Bongos",
+      "Guest musician: Toe B. Harrison",
       "Source: https://en.wikipedia.org/wiki/Doctor_Adamski%27s_Musical_Pharmacy"
     ],
     "dailyEligible": true
@@ -779,6 +1011,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Missing words",
+      "Electronic music",
+      "Dance music",
+      "Album: Doctor Adamski's Musical Pharmacy",
+      "Song titles",
+      "Song: N.R.G. Symphony in F Minor",
       "Source: https://en.wikipedia.org/wiki/Doctor_Adamski%27s_Musical_Pharmacy"
     ],
     "dailyEligible": true
@@ -802,6 +1039,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "Album: Doctor Adamski's Musical Pharmacy",
+      "Closing tracks",
+      "Track listings",
+      "Song: Over Killer",
       "Source: https://en.wikipedia.org/wiki/Doctor_Adamski%27s_Musical_Pharmacy"
     ],
     "dailyEligible": true
@@ -825,6 +1068,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "1992",
+      "1990s",
+      "Studio albums",
+      "Album: Naughty",
+      "Release dates",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -848,6 +1098,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Naughty",
+      "Song: Born to Be Alive!",
+      "Guest vocals",
+      "Co-subject: Soho",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -871,6 +1127,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Naughty",
+      "Song: Get Your Body!",
+      "Guest vocals",
+      "Co-subject: Nina Hagen",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -894,6 +1156,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Song: Never Goin' Down!",
+      "Songwriting",
+      "Songwriter: Jimi Polo",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -917,6 +1184,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Naughty",
+      "Song: The Sky Is Falling",
+      "Bass guitar",
+      "Guest musician: Youth",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -940,6 +1213,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Naughty",
+      "Album artwork",
+      "Photography",
+      "Photographer: Simon Fowler",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -963,6 +1242,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "1992",
+      "1990s",
+      "Album: Naughty",
+      "Song: Newsflash",
+      "Piano",
+      "Guest musician: Jimi Polo",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -986,6 +1273,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "2020",
+      "2020s",
+      "Album: Free to Kill Again",
+      "Anniversaries",
+      "Song: Killer",
+      "Re-recordings",
       "Source: https://www.adamskiofficial.com/shop"
     ],
     "dailyEligible": true
@@ -1009,6 +1304,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "Song: Painkiller",
+      "Collaborations",
+      "Co-subject: Mykki Blanco",
+      "Co-subject: Theo Zero",
       "Source: https://www.adamskiofficial.com/shop"
     ],
     "dailyEligible": true
@@ -1032,6 +1333,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "Song: Killer",
+      "Collaborations",
+      "Co-subject: Boy George",
+      "Mixing",
+      "Engineer: Adrian Sherwood",
+      "Anniversary releases",
       "Source: https://www.adamskiofficial.com/shop"
     ],
     "dailyEligible": true
@@ -1055,6 +1364,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "Song: Don't Killer Animals",
+      "Collaborations",
+      "Co-subject: Nina Hagen",
       "Source: https://www.adamskiofficial.com/shop"
     ],
     "dailyEligible": true
@@ -1078,6 +1392,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "Song: N-R-G",
+      "Remixes",
+      "Release: re:NRGize",
+      "Track counts",
       "Source: https://www.adamskiofficial.com/shop"
     ],
     "dailyEligible": true
@@ -1101,6 +1421,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "2015",
+      "2010s",
+      "Release: Revolt",
+      "Box sets",
+      "Limited editions",
+      "Vinyl editions",
       "Source: https://www.adamskiofficial.com/shop"
     ],
     "dailyEligible": true
@@ -1124,6 +1452,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Live performances",
+      "Electronic music",
+      "Dance music",
+      "2012",
+      "2010s",
+      "Neo-Waltz",
+      "Hackney",
+      "London",
+      "Venue: Chats Palace",
       "Source: https://www.electricityclub.co.uk/the-adamski-interview/"
     ],
     "dailyEligible": true
@@ -1147,6 +1483,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early career",
+      "Electronic music",
+      "Dance music",
+      "Previous bands",
+      "Band formation",
+      "Related act: The Stupid Babies",
+      "New Forest",
+      "Punk rock",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -1170,6 +1513,15 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early career",
+      "Electronic music",
+      "Dance music",
+      "1988",
+      "1980s",
+      "Previous bands",
+      "Related act: Diskord Datkord",
+      "Song: Identity",
+      "Cover versions",
+      "Release dates",
       "Source: https://www.adamskiofficial.com/about"
     ],
     "dailyEligible": true
@@ -1193,6 +1545,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early career",
+      "Electronic music",
+      "Dance music",
+      "Music technology",
+      "Sequencers",
+      "Related musician: Jimi Polo",
+      "Musical influences",
+      "House music",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -1216,6 +1575,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Singles",
+      "Electronic music",
+      "Dance music",
+      "Song: N-R-G",
+      "Song: I Love Teknology",
+      "UK singles",
+      "B-sides",
+      "7-inch singles",
       "Source: https://uk.rarevinyl.com/products/adamski-n-r-g-uk-7-inch-vinyl-single-mca1386-301970"
     ],
     "dailyEligible": true
@@ -1239,6 +1605,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Artwork",
+      "Electronic music",
+      "Dance music",
+      "Song: N-R-G",
+      "Single artwork",
+      "Parodies",
+      "Lucozade",
+      "Packaging",
       "Source: https://en.wikipedia.org/wiki/N-R-G"
     ],
     "dailyEligible": true
@@ -1262,6 +1635,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Singles",
+      "Electronic music",
+      "Dance music",
+      "Song: Killer",
+      "Song: Bass Line Changed My Life",
+      "Song: I Dream of You",
+      "UK singles",
+      "12-inch singles",
+      "Track listings",
       "Source: https://uk.rarevinyl.com/products/adamski-killer-uk-12-inch-vinyl-single-maxi-mcat1400-65502"
     ],
     "dailyEligible": true
@@ -1285,6 +1666,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "Album: Liveandirect",
+      "Opening tracks",
+      "Track listings",
+      "Song: N-R-G (Part 1 & 2)",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -1308,6 +1695,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Missing words",
+      "Electronic music",
+      "Dance music",
+      "Album: Liveandirect",
+      "Song titles",
+      "Song: The Bassline Changed My Life",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -1331,6 +1723,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Artwork",
+      "Electronic music",
+      "Dance music",
+      "Album: Liveandirect",
+      "Album artwork",
+      "Designer: The Thunder Jockeys",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -1354,6 +1751,15 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Television",
+      "Electronic music",
+      "Dance music",
+      "1989",
+      "1980s",
+      "New Year's Eve",
+      "Live performances",
+      "TV programme: Dancing into the Nineties",
+      "London",
+      "Venue: Brixton Academy",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -1377,6 +1783,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "1990",
+      "1990s",
+      "Album: Liveandirect",
+      "US editions",
+      "Bonus tracks",
+      "Song: Killer",
       "Source: https://en.wikipedia.org/wiki/Liveandirect"
     ],
     "dailyEligible": true
@@ -1400,6 +1814,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Remixes",
+      "Electronic music",
+      "Dance music",
+      "Song: Flashback Jack",
+      "House music",
+      "Chicago house",
+      "Remix artist: Larry Heard",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1423,6 +1843,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording history",
+      "Electronic music",
+      "Dance music",
+      "Song: Flashback Jack",
+      "Advertising",
+      "Television adverts",
+      "Shake n' Vac",
+      "Musical influences",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1446,6 +1873,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Cover versions",
+      "Electronic music",
+      "Dance music",
+      "Song: Soul Kitsch Inc",
+      "Related song: Soul Kitchen",
+      "Related act: The Doors",
+      "Musical influences",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1469,6 +1902,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording history",
+      "Electronic music",
+      "Dance music",
+      "Song: Soul Kitsch Inc",
+      "Recording studios",
+      "Hollywood",
+      "Los Angeles",
+      "Sunset Sound Recorders",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1492,6 +1932,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Film links",
+      "Electronic music",
+      "Dance music",
+      "Song: Everything Is Fine",
+      "Film: Eraserhead",
+      "Related director: David Lynch",
+      "Musical influences",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1515,6 +1961,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Doctor Adamski's Musical Pharmacy",
+      "Song: Everything Is Fine",
+      "Guest vocalist: Natalie Williams",
+      "Vocals",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1538,6 +1990,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "Song: Everything Is Fine",
+      "Co-subject: Seal",
+      "Related song: Future Love Paradise",
+      "Live performances",
+      "Early versions",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1561,6 +2020,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Doctor Adamski's Musical Pharmacy",
+      "Song: I Want You Back",
+      "Guest vocalist: Kurtis Blow",
+      "Hip hop",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1584,6 +2049,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording history",
+      "Electronic music",
+      "Dance music",
+      "Song: Future Freak",
+      "Sampling",
+      "Keyboards",
+      "Bossa nova",
+      "Musical composition",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1607,6 +2079,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording history",
+      "Electronic music",
+      "Dance music",
+      "Song: Squiggy Groove",
+      "Song titles",
+      "Alternate titles",
+      "Record label errors",
       "Source: https://www.musicradar.com/news/classic-album-adamski-on-doctor-adamskis-musical-pharmacy"
     ],
     "dailyEligible": true
@@ -1630,6 +2108,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "Album: Naughty",
+      "Album: Doctor Adamski's Musical Pharmacy",
+      "Song: Never Goin' Down!",
+      "Song: Future Freak",
+      "Reworked recordings",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -1653,6 +2138,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Naughty",
+      "Song: Take the Money 'N' Run",
+      "Guest vocalist: Jonny Slut",
+      "Backing vocals",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -1676,6 +2167,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Naughty",
+      "Mixing",
+      "Engineer: Mike 'Spike' Drake",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -1699,6 +2195,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Missing words",
+      "Electronic music",
+      "Dance music",
+      "Album: Naughty",
+      "Song titles",
+      "Song: Time Capsule",
       "Source: https://en.wikipedia.org/wiki/Naughty_(Adamski_album)"
     ],
     "dailyEligible": true
@@ -1722,6 +2223,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Album: Doctor Adamski's Musical Pharmacy",
+      "Song: Pipe Groover",
+      "Engineer: Eugene Romain",
       "Source: https://en.wikipedia.org/wiki/Doctor_Adamski%27s_Musical_Pharmacy"
     ],
     "dailyEligible": true
@@ -1745,6 +2251,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "Album: Liveandirect",
+      "UK Albums Chart",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -1768,6 +2279,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "Album: Doctor Adamski's Musical Pharmacy",
+      "UK Albums Chart",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -1791,6 +2307,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "1998",
+      "1990s",
+      "Album: Adamski's Thing",
+      "Alias: Adamski's Thing",
+      "Record labels",
+      "ZTT",
       "Source: https://www.musicmagpie.co.uk/store/products/adamski-s-thing/"
     ],
     "dailyEligible": true
@@ -1814,6 +2338,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "Album: Adamski's Thing",
+      "CD editions",
+      "Opening tracks",
+      "Track listings",
+      "Song: Memories of the Future",
       "Source: https://www.musicmagpie.co.uk/store/products/adamski-s-thing/"
     ],
     "dailyEligible": true
@@ -1837,6 +2368,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Missing words",
+      "Electronic music",
+      "Dance music",
+      "Album: Adamski's Thing",
+      "Song titles",
+      "Song: Champagne or Real Pain?",
       "Source: https://www.musicmagpie.co.uk/store/products/adamski-s-thing/"
     ],
     "dailyEligible": true
@@ -1860,6 +2396,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "1998",
+      "1990s",
+      "Album: Adamski's Thing",
+      "Song: Piccadilly Circus",
+      "Song titles",
+      "London",
       "Source: https://www.musicmagpie.co.uk/store/products/adamski-s-thing/"
     ],
     "dailyEligible": true
@@ -1883,6 +2427,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Alias: Adamski's Thing",
+      "Song: One of the People",
+      "Guest vocalist: Gerideau",
       "Source: https://koramusic.app/release/adamski-s-thing/adamski-s-thing"
     ],
     "dailyEligible": true
@@ -1906,6 +2455,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "Song: One of the People",
+      "Remixes",
+      "Remix artist: Dan Bierton",
+      "Remix artist: Marc Lane",
       "Source: https://koramusic.app/release/adamski-s-thing/adamski-s-thing"
     ],
     "dailyEligible": true
@@ -1929,6 +2484,15 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "2006",
+      "2000s",
+      "Alias: Adam Sky",
+      "Song: Ape-X",
+      "Record labels",
+      "Kitsuné",
+      "French labels",
       "Source: https://music.apple.com/us/album/ape-x-single/210710321"
     ],
     "dailyEligible": true
@@ -1952,6 +2516,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "2009",
+      "2000s",
+      "Alias: Adam Sky",
+      "Song: The Imperious Urge",
+      "Co-subject: Danny Williams",
       "Source: https://exploited.bandcamp.com/album/the-imperious-urge"
     ],
     "dailyEligible": true
@@ -1975,6 +2546,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "Alias: Adam Sky",
+      "Song: The Imperious Urge",
+      "Record labels",
+      "Exploited",
       "Source: https://exploited.bandcamp.com/album/the-imperious-urge"
     ],
     "dailyEligible": true
@@ -1998,6 +2575,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Remixes",
+      "Electronic music",
+      "Dance music",
+      "2009",
+      "2000s",
+      "Song: The Imperious Urge",
+      "Alias: Adam Sky",
+      "Remix artist: JBAG",
+      "Related musician: Jerry Bouthier",
       "Source: https://exploited.bandcamp.com/album/the-imperious-urge"
     ],
     "dailyEligible": true
@@ -2021,6 +2606,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Remixes",
+      "Electronic music",
+      "Dance music",
+      "Alias: Adam Sky",
+      "Song: The Imperious Urge",
+      "Skinpop mix",
+      "Instrumental tracks",
       "Source: https://exploited.bandcamp.com/album/the-imperious-urge"
     ],
     "dailyEligible": true
@@ -2044,6 +2635,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "Release: Revolt",
+      "Box sets",
+      "Limited editions",
+      "Packaging",
+      "Vinyl editions",
       "Source: https://adamskiofficial.bandcamp.com/album/revolt"
     ],
     "dailyEligible": true
@@ -2067,6 +2665,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Albums",
+      "Electronic music",
+      "Dance music",
+      "Release: Revolt",
+      "Box sets",
+      "Vinyl editions",
+      "10-inch records",
+      "Disc counts",
       "Source: https://adamskiofficial.bandcamp.com/album/revolt"
     ],
     "dailyEligible": true
@@ -2090,6 +2695,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "Release: Revolt",
+      "Song: The Last Waltz",
+      "Co-subject: David McAlmont",
+      "Opening tracks",
       "Source: https://adamskiofficial.bandcamp.com/album/revolt"
     ],
     "dailyEligible": true
@@ -2113,6 +2724,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "Song: Oom Dada",
+      "Co-subject: Asia Argento",
+      "Guest musicians",
+      "Film links",
       "Source: https://adamskiofficial.bandcamp.com/album/revolt"
     ],
     "dailyEligible": true
@@ -2136,6 +2753,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "Song: Boo Pope",
+      "Co-subject: Lee 'Scratch' Perry",
+      "Reggae",
+      "Record producers",
       "Source: https://adamskiofficial.bandcamp.com/album/revolt"
     ],
     "dailyEligible": true
@@ -2159,6 +2782,10 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "Song: London Dungeon",
+      "Co-subject: Congo Natty",
       "Source: https://adamskiofficial.bandcamp.com/album/revolt"
     ],
     "dailyEligible": true
@@ -2182,6 +2809,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "Release: Revolt",
+      "Song: Useless Man",
+      "3step",
+      "Co-subject: Minty",
+      "Related artist: Leigh Bowery",
       "Source: https://adamskiofficial.bandcamp.com/album/revolt"
     ],
     "dailyEligible": true
@@ -2205,6 +2839,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "Release: Revolt",
+      "Song: Leaving U",
+      "Co-subject: Bishi",
       "Source: https://adamskiofficial.bandcamp.com/album/revolt"
     ],
     "dailyEligible": true
@@ -2228,6 +2867,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "Release: Revolt",
+      "Song: Golden Brown",
+      "Guest vocalist: Shanki",
+      "Closing tracks",
       "Source: https://adamskiofficial.bandcamp.com/album/revolt"
     ],
     "dailyEligible": true
@@ -2251,6 +2896,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "Album: Free to Kill Again",
+      "CD editions",
+      "Opening tracks",
+      "Guest vocalist: Hannah Jane",
       "Source: https://www.adamskiofficial.com/shop"
     ],
     "dailyEligible": true
@@ -2274,6 +2925,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Missing words",
+      "Electronic music",
+      "Dance music",
+      "Album: Free to Kill Again",
+      "Song titles",
+      "Song: Killer Instinct",
       "Source: https://www.adamskiofficial.com/shop"
     ],
     "dailyEligible": true
@@ -2297,6 +2953,15 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "International charts",
+      "Electronic music",
+      "Dance music",
+      "1990",
+      "1990s",
+      "Song: Killer",
+      "Belgian charts",
+      "Flanders",
+      "Number-one singles",
+      "Co-subject: Seal",
       "Source: https://swedishcharts.com/song/adamski/killer-2146"
     ],
     "dailyEligible": true
@@ -2320,6 +2985,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "International charts",
+      "Electronic music",
+      "Dance music",
+      "Song: Killer",
+      "German charts",
+      "German Singles Chart",
+      "Chart positions",
+      "Co-subject: Seal",
       "Source: https://swedishcharts.com/song/adamski/killer-2146"
     ],
     "dailyEligible": true
@@ -2343,6 +3015,15 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "International charts",
+      "Electronic music",
+      "Dance music",
+      "1990",
+      "1990s",
+      "Song: Killer",
+      "Swedish charts",
+      "Swedish Singles Chart",
+      "Chart positions",
+      "Co-subject: Seal",
       "Source: https://swedishcharts.com/song/adamski/killer-2146"
     ],
     "dailyEligible": true
@@ -2366,6 +3047,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "International charts",
+      "Electronic music",
+      "Dance music",
+      "Song: Killer",
+      "New Zealand charts",
+      "New Zealand Singles Chart",
+      "Chart positions",
+      "Co-subject: Seal",
       "Source: https://swedishcharts.com/song/adamski/killer-2146"
     ],
     "dailyEligible": true
@@ -2389,6 +3077,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "Artist names",
+      "Aliases",
+      "Alias: Sonny E.",
+      "Song: The Ghost of Xmas Future",
       "Source: https://adamskiofficial.bandcamp.com/"
     ],
     "dailyEligible": true
@@ -2412,6 +3106,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "UK charts",
+      "Electronic music",
+      "Dance music",
+      "1990",
+      "1990s",
+      "Song: Killer",
+      "UK Singles Chart",
+      "Chart duration",
+      "Co-subject: Seal",
       "Source: https://www.officialcharts.com/artist/25893/adamski/"
     ],
     "dailyEligible": true
@@ -2435,6 +3137,16 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Awards",
+      "Electronic music",
+      "Dance music",
+      "1991",
+      "1990s",
+      "Song: Killer",
+      "Ivor Novello Awards",
+      "Award winners",
+      "Songwriting",
+      "Best Contemporary Song",
+      "Co-subject: Seal",
       "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1990s%E2%80%932000s)"
     ],
     "dailyEligible": true
@@ -2458,6 +3170,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Awards",
+      "Electronic music",
+      "Dance music",
+      "1991",
+      "1990s",
+      "Song: Killer",
+      "BRIT Awards",
+      "Award nominations",
+      "British Video of the Year",
       "Source: https://en.wikipedia.org/wiki/Brit_Awards_1991"
     ],
     "dailyEligible": true
@@ -2481,6 +3201,15 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Live performances",
+      "Electronic music",
+      "Dance music",
+      "1991",
+      "1990s",
+      "Song: Killer",
+      "BRIT Awards",
+      "London",
+      "Venue: Dominion Theatre",
+      "Co-subject: Seal",
       "Source: https://en.wikipedia.org/wiki/Brit_Awards_1991",
       "Source: https://www.brits.co.uk/news/2010/the-brits-hit-30"
     ],
@@ -2505,6 +3234,14 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "2022",
+      "2020s",
+      "EP: Black Star Acid",
+      "Record labels",
+      "Boysnoize Records",
+      "Release dates",
       "Source: https://boysnoizerecords.com/releases/boys-noize-records/adamski-black-star-acid/"
     ],
     "dailyEligible": true
@@ -2528,6 +3265,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Missing words",
+      "Electronic music",
+      "Dance music",
+      "EP: Black Star Acid",
+      "Song titles",
+      "Track listings",
+      "Song: Baby Let's Play Acid House",
       "Source: https://boysnoizerecords.com/releases/boys-noize-records/adamski-black-star-acid/"
     ],
     "dailyEligible": true
@@ -2551,6 +3294,15 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Cover versions",
+      "Electronic music",
+      "Dance music",
+      "2018",
+      "2010s",
+      "Song: Killer",
+      "Related artist: Boys Noize",
+      "EP: Black Star Acid",
+      "Record labels",
+      "Boysnoize Records",
       "Source: https://boysnoizerecords.com/releases/boys-noize-records/adamski-black-star-acid/"
     ],
     "dailyEligible": true
@@ -2574,6 +3326,11 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "EP: This Is 3-Step",
+      "Song: Detonate My Luv",
+      "Guest artist: Harmony",
       "Source: https://adamskiofficial.bandcamp.com/album/this-is-3-step-ep"
     ],
     "dailyEligible": true
@@ -2597,6 +3354,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Missing words",
+      "Electronic music",
+      "Dance music",
+      "EP: This Is 3-Step",
+      "Song titles",
+      "Closing tracks",
+      "Song: Cuckoo Blood",
       "Source: https://adamskiofficial.bandcamp.com/album/this-is-3-step-ep"
     ],
     "dailyEligible": true
@@ -2620,6 +3383,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Early recordings",
+      "Electronic music",
+      "Dance music",
+      "Song: Alien Breed",
+      "Acid house",
+      "Early career",
+      "Recording history",
       "Source: https://adamskiofficial.bandcamp.com/track/alien-breed"
     ],
     "dailyEligible": true
@@ -2643,6 +3412,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Record labels",
+      "Electronic music",
+      "Dance music",
+      "1988",
+      "1980s",
+      "Song: Alien Breed",
+      "AVM Records",
+      "Acid house",
       "Source: https://adamskiofficial.bandcamp.com/track/alien-breed"
     ],
     "dailyEligible": true
@@ -2666,6 +3442,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Later releases",
+      "Electronic music",
+      "Dance music",
+      "2024",
+      "2020s",
+      "Song: Hippie",
+      "Guest guitarist: Jon Klein",
+      "Related act: Siouxsie and the Banshees",
       "Source: https://adamskiofficial.bandcamp.com/track/hippie"
     ],
     "dailyEligible": true
@@ -2689,6 +3472,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Recording credits",
+      "Electronic music",
+      "Dance music",
+      "2024",
+      "2020s",
+      "Song: Hippie",
+      "Backing vocals",
+      "Guest vocalist: Louise Prey",
       "Source: https://adamskiofficial.bandcamp.com/track/hippie"
     ],
     "dailyEligible": true
@@ -2712,6 +3502,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Artwork",
+      "Electronic music",
+      "Dance music",
+      "2024",
+      "2020s",
+      "Song: Hippie",
+      "Single artwork",
+      "Designer: Rey Zorro",
       "Source: https://adamskiofficial.bandcamp.com/track/hippie"
     ],
     "dailyEligible": true
@@ -2735,6 +3532,13 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Collaborations",
+      "Electronic music",
+      "Dance music",
+      "2022",
+      "2020s",
+      "Song: Black Butterfly",
+      "Co-subject: Robert Owens",
+      "House music",
       "Source: https://linktr.ee/officialadamski"
     ],
     "dailyEligible": true
@@ -2758,6 +3562,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Charity",
+      "Electronic music",
+      "Dance music",
+      "Song: Black Butterfly",
+      "Co-subject: Robert Owens",
+      "Charity campaigns",
+      "Million Women Rise",
       "Source: https://linktr.ee/officialadamski"
     ],
     "dailyEligible": true
@@ -2781,6 +3591,12 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Cover versions",
+      "Electronic music",
+      "Dance music",
+      "Song: The Space Jungle",
+      "Related song: All Shook Up",
+      "Related artist: Elvis Presley",
+      "Reworked recordings",
       "Source: https://jameshamiltonsdiscopage.com/1990/09/08/september-8-1990-maestro-fresh-wes-adamski-seduction-lost-entity-n-w-a/"
     ],
     "dailyEligible": true
@@ -2804,6 +3620,16 @@ const questions = [
       "Artist: Adamski",
       "UK music",
       "Singles",
+      "Electronic music",
+      "Dance music",
+      "1990",
+      "1990s",
+      "Song: The Space Jungle",
+      "Song: All Shook Down",
+      "UK singles",
+      "12-inch singles",
+      "Earthquake Mix",
+      "Instrumental tracks",
       "Source: https://uk.rarevinyl.com/products/adamski-the-space-jungle-uk-12-inch-vinyl-single-maxi-mcax1435-31465"
     ],
     "dailyEligible": true
