@@ -3242,6 +3242,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
+      "Album: You Can Dance",
+      "Writer: Brian Chin",
+      "Liner notes",
+      "Remix albums",
       "Source: https://drownedmadonna.com/albums/you-can-dance"
     ],
     "dailyEligible": true
@@ -3264,6 +3268,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Spotlight",
+      "Songwriter: Curtis Hudson",
+      "Co-subject: Stephen Bray",
+      "Songwriting partnerships",
       "Source: https://drownedmadonna.com/albums/you-can-dance"
     ],
     "dailyEligible": true
@@ -3286,6 +3294,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: Like a Prayer",
+      "Song: Love Song",
+      "Co-subject: Prince",
+      "Songwriting partnerships",
+      "Collaborations",
       "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
     ],
@@ -3309,6 +3322,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Like a Prayer",
+      "UK singles chart",
+      "Number-one singles",
+      "Chart duration",
+      "1989",
+      "1980s",
       "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
     ],
     "dailyEligible": true
@@ -3331,6 +3350,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Express Yourself",
+      "UK singles chart",
+      "Chart positions",
+      "1989",
+      "1980s",
       "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
     ],
     "dailyEligible": true
@@ -3353,6 +3377,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Cherish",
+      "UK singles chart",
+      "Chart positions",
+      "1989",
+      "1980s",
       "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
     ],
     "dailyEligible": true
@@ -3375,6 +3404,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Dear Jessie",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
     ],
     "dailyEligible": true
@@ -3397,6 +3429,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Oh Father",
+      "Album: Like a Prayer",
+      "UK singles chart",
+      "Top 20 singles",
+      "1996",
+      "1990s",
       "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/"
     ],
     "dailyEligible": true
@@ -3419,6 +3457,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: Like a Prayer",
+      "Song: Express Yourself",
+      "Song: Keep It Together",
+      "Co-subject: Stephen Bray",
+      "Writing credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
     ],
     "dailyEligible": true
@@ -3441,6 +3484,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Like a Prayer",
+      "Song: Promise to Try",
+      "Song meanings",
+      "Family",
+      "Bereavement",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
     ],
     "dailyEligible": true
@@ -3463,6 +3511,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Song: Oh Father",
+      "Song meanings",
+      "Family",
+      "Personal relationships",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
     ],
     "dailyEligible": true
@@ -3485,6 +3537,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Album: Like a Prayer",
+      "Guest act: Andraé Crouch Choir",
+      "Gospel",
+      "Backing vocals",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
       "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
     ],
@@ -3508,6 +3565,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Album: Like a Prayer",
+      "Musician: Guy Pratt",
+      "Related act: Pink Floyd",
+      "Bass guitar",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
       "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
       "Source: https://au.rollingstone.com/music/music-features/guy-pratt-bassist-interview-pink-floyd-madonna-smiths-16992/"
@@ -3532,6 +3594,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Album: Like a Prayer",
+      "Musician: Larry Corbett",
+      "Cello",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
       "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
     ],
@@ -3555,6 +3621,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Like a Prayer",
+      "Arranger: Chuck Findley",
+      "Horn arrangements",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
       "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
     ],
@@ -3578,6 +3648,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Like a Prayer",
+      "Engineer: Bill Bottrell",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
       "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
     ],
@@ -3601,6 +3675,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Like a Prayer",
+      "Engineer: Bob Ludwig",
+      "Audio mastering",
+      "Recording credits",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
       "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738"
     ],
@@ -3624,6 +3702,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
+      "Album: Like a Prayer",
+      "Designer: Jeri Heiden",
+      "Art direction",
+      "Album artwork",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
     ],
     "dailyEligible": true
@@ -3646,6 +3728,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
+      "Album: Like a Prayer",
+      "Designer: Margo Chase",
+      "Logo design",
+      "Album artwork",
       "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/"
     ],
     "dailyEligible": true
@@ -3668,6 +3754,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Advertising",
+      "Song: Like a Prayer",
+      "Related brand: Pepsi",
+      "Television adverts",
+      "1989",
+      "1980s",
       "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
       "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/"
     ],
@@ -3691,6 +3782,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Advertising",
+      "Advertisement: Make a Wish",
+      "Related brand: Pepsi",
+      "Television adverts",
+      "1989",
+      "1980s",
       "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
       "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/"
     ],
@@ -3714,6 +3810,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Like a Prayer",
+      "Director: Mary Lambert",
+      "Music video directors",
       "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
     ],
     "dailyEligible": true
@@ -3736,6 +3835,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Like a Prayer",
+      "MTV Video Music Awards",
+      "Award winners",
+      "Viewer's Choice",
+      "1989",
+      "1980s",
       "Source: https://drownedmadonna.com/videos/like-a-prayer",
       "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_%E2%80%93_Viewer%27s_Choice"
     ],
@@ -3759,6 +3864,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Express Yourself",
+      "Film: Metropolis",
+      "Related director: Fritz Lang",
+      "Music video inspiration",
+      "Film references",
       "Source: https://en.wikipedia.org/wiki/Madonna_videography",
       "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
     ],
@@ -3782,6 +3892,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Express Yourself",
+      "Director: David Fincher",
+      "Music video directors",
       "Source: https://en.wikipedia.org/wiki/Madonna_videography",
       "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
     ],
@@ -3805,6 +3918,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Cherish",
+      "Director: Herb Ritts",
+      "Music video directors",
+      "Photography",
       "Source: https://en.wikipedia.org/wiki/Madonna_videography",
       "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
     ],
@@ -3828,6 +3945,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Song: Express Yourself",
+      "MTV Video Music Awards",
+      "Opening songs",
+      "1989",
+      "1980s",
       "Source: https://www.youtube.com/watch?v=pehMBaHgpWE",
       "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)"
     ],
@@ -3851,6 +3973,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Singles",
+      "Song: Vogue",
+      "Song: Keep It Together",
+      "B-sides",
+      "Release history",
       "Source: https://www.madonna.com/products/im-breathless"
     ],
     "dailyEligible": true
@@ -3873,6 +3999,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Hanky Panky",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/im-breathless"
     ],
     "dailyEligible": true
@@ -3895,6 +4024,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Hanky Panky",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/im-breathless"
     ],
     "dailyEligible": true
@@ -3917,6 +4050,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: I'm Breathless",
+      "Song: He's a Man",
+      "Track sequencing",
+      "Opening tracks",
       "Source: https://www.madonna.com/products/im-breathless"
     ],
     "dailyEligible": true
@@ -3939,6 +4076,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Album: I'm Breathless",
+      "Film: Dick Tracy",
+      "Film songs",
+      "Soundtrack contributions",
       "Source: https://www.madonna.com/products/im-breathless"
     ],
     "dailyEligible": true
@@ -3961,6 +4102,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Album: I'm Breathless",
+      "Film: Dick Tracy",
+      "Song: More",
+      "Film songs",
       "Source: https://www.madonna.com/products/im-breathless"
     ],
     "dailyEligible": true
@@ -3983,6 +4128,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Dick Tracy",
+      "Character: Breathless Mahoney",
+      "Acting career",
+      "Film roles",
+      "1990",
+      "1990s",
       "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy"
     ],
     "dailyEligible": true
@@ -4005,6 +4156,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Dick Tracy",
+      "Related actor: Glenne Headly",
+      "Related actor: Warren Beatty",
+      "Character: Tess Trueheart",
+      "Film casts",
       "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy"
     ],
     "dailyEligible": true
@@ -4027,6 +4183,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Dick Tracy",
+      "Related composer: Danny Elfman",
+      "Film scores",
+      "Orchestral music",
       "Source: https://moviemusicuk.us/2020/06/11/dick-tracy-danny-elfman/",
       "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy"
     ],
@@ -4050,6 +4210,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Film: Dick Tracy",
+      "Song: Sooner or Later (I Always Get My Man)",
+      "Academy Awards",
+      "Best Original Song",
+      "Award winners",
       "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
       "Source: https://www.oscars.org/oscars/ceremonies/1991"
     ],
@@ -4073,6 +4238,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Film: Dick Tracy",
+      "Song: Sooner or Later (I Always Get My Man)",
+      "Songwriter: Stephen Sondheim",
+      "Academy Awards",
+      "Best Original Song",
       "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
       "Source: https://www.oscars.org/oscars/ceremonies/1991"
     ],
@@ -4096,6 +4266,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording studios",
+      "Album: I'm Breathless",
+      "Recording studio: Ocean Way Studios",
+      "Recording studio: Johnny Yuma Recording",
+      "Los Angeles",
+      "Recording credits",
       "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200018847"
     ],
     "dailyEligible": true
@@ -4118,6 +4293,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Hanky Panky",
+      "Co-subject: Patrick Leonard",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/8a842b28-28a4-4e5b-8fd7-7db736dd21d2",
       "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963"
     ],
@@ -4141,6 +4319,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Vogue",
+      "Co-subject: Shep Pettibone",
+      "Songwriting partnerships",
+      "Co-production",
       "Source: https://madonnaunderground.com/madonna-live/album-promo/im-breathless/",
       "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963"
     ],
@@ -4164,6 +4346,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Working titles",
+      "Tour history",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
       "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)"
     ],
@@ -4187,6 +4372,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Makuhari",
+      "Chiba",
+      "Japan",
+      "Tour opening shows",
+      "1990",
+      "1990s",
       "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm"
     ],
     "dailyEligible": true
@@ -4209,6 +4401,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Related act: Technotronic",
+      "Support acts",
+      "Dance music",
+      "1990",
+      "1990s",
       "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm"
     ],
     "dailyEligible": true
@@ -4231,6 +4429,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Tour: Blond Ambition World Tour",
+      "Nice",
+      "France",
+      "LaserDisc",
+      "Video releases",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
       "Source: https://drownedmadonna.com/home-videos/blond-ambition-world-tour-live"
     ],
@@ -4254,6 +4457,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Grammy Awards",
+      "Best Music Video, Long Form",
+      "Award winners",
+      "Career milestones",
+      "1992",
+      "1990s",
       "Source: https://www.grammy.com/news/grammy-rewind-watch-madonna-win-best-pop-album-ray-light-1999/",
       "Source: https://www.grammy.com/awards/34th-annual-grammy-awards/"
     ],
@@ -4277,6 +4486,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Documentaries",
+      "Film: In Bed with Madonna",
+      "Director: Alek Keshishian",
+      "Documentary directors",
+      "Concert documentaries",
       "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
       "Source: https://catalog.afi.com/Catalog/MovieDetails/58912"
     ],
@@ -4300,6 +4513,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Documentaries",
+      "Film: In Bed with Madonna",
+      "Cinema releases",
+      "Concert documentaries",
+      "1991",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
       "Source: https://catalog.afi.com/Catalog/MovieDetails/58912"
     ],
@@ -4323,6 +4541,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Related person: Christopher Ciccone",
+      "Artistic directors",
+      "Tour production",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
     ],
     "dailyEligible": true
@@ -4345,6 +4567,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Musician: Jai Winding",
+      "Musical directors",
+      "Keyboards",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
     ],
     "dailyEligible": true
@@ -4367,6 +4593,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Tour: Blond Ambition World Tour",
+      "Musician: Darryl Jones",
+      "Related act: The Rolling Stones",
+      "Bass guitar",
+      "Touring musicians",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
       "Source: https://darryljones.com/biography/"
     ],
@@ -4390,6 +4621,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Tour: Blond Ambition World Tour",
+      "Musician: Jonathan Moffett",
+      "Drums",
+      "Touring musicians",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
     ],
     "dailyEligible": true
@@ -4412,6 +4647,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Tour: Blond Ambition World Tour",
+      "Musician: Luis Conte",
+      "Percussion",
+      "Touring musicians",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
     ],
     "dailyEligible": true
@@ -4434,6 +4673,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Costumes",
+      "Tour: Blond Ambition World Tour",
+      "Costume designer: Jean Paul Gaultier",
+      "Stage costumes",
+      "Fashion",
       "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
       "Source: https://www.vogue.com/article/madonna-blonde-ambition-jean-paul-gaultier-cone-bra"
@@ -4458,6 +4701,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Director: Vincent Paterson",
+      "Choreography",
+      "Tour production",
       "Source: https://drownedmadonna.com/tours/blond-ambition-tour",
       "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm"
     ],
@@ -4481,6 +4728,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Blond Ambition World Tour",
+      "Related brand: Pioneer",
+      "Tour sponsorship",
+      "Electronics",
       "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
       "Source: https://www.latimes.com/archives/la-xpm-1990-12-15-ca-5774-story.html"
     ],
@@ -4504,6 +4755,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Compilations",
+      "Album: The Immaculate Collection",
+      "Song: Justify My Love",
+      "Song: Rescue Me",
+      "Compilation albums",
+      "New recordings",
       "Source: https://www.madonna.com/products/the-immaculate-collection"
     ],
     "dailyEligible": true
@@ -4526,6 +4782,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Album: The Immaculate Collection",
+      "UK albums chart",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.officialcharts.com/chart-news/madonnas-official-biggest-selling-albums__26462/",
       "Source: https://www.madonna.com/products/the-immaculate-collection"
     ],
@@ -4549,6 +4809,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: The Immaculate Collection",
+      "Audio technology: QSound",
+      "Audio mixing",
+      "Spatial audio",
+      "Remixes",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
       "Source: https://mlvc.co.uk/immaculate-story/"
     ],
@@ -4572,6 +4837,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Justify My Love",
+      "Producer: Lenny Kravitz",
+      "Recording credits",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
       "Source: https://drownedmadonna.com/singles/justify-my-love",
       "Source: https://www.madonna.com/products/justify-my-love"
