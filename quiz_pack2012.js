@@ -5743,7 +5743,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Soul music",
+      "Album: Back to Black",
+      "Song: Some Unholy War",
+      "Song titles",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -5766,7 +5770,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Soul music",
+      "Album: Lioness: Hidden Treasures",
+      "Song: Between the Cheats",
+      "Song titles",
       "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
     ],
     "dailyEligible": true
@@ -5789,7 +5797,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Soul music",
+      "Album: Frank",
+      "Song: What Is It About Men",
+      "Song titles",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -5813,6 +5825,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Legacy",
+      "2014",
+      "2010s",
+      "Memorials",
+      "Sculpture",
+      "Sculptor: Scott Eaton",
+      "Camden",
       "Source: https://www.scott-eaton.com/2014/amy-winehouse-memorial-statue"
     ],
     "dailyEligible": true
@@ -5836,6 +5854,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Legacy",
+      "2014",
+      "2010s",
+      "Memorials",
+      "Sculpture",
+      "Camden",
+      "Stables Market",
+      "London",
       "Source: https://www.scott-eaton.com/2014/amy-winehouse-memorial-statue"
     ],
     "dailyEligible": true
@@ -5859,6 +5884,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Legacy",
+      "2016",
+      "2010s",
+      "Amy Winehouse Foundation",
+      "Charity projects",
+      "Amy's Place",
+      "London",
       "Source: https://amywinehousefoundation.org/2016/08/01/amys-place-new-recovery-house-women/"
     ],
     "dailyEligible": true
@@ -5882,6 +5913,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Certifications",
+      "Soul music",
+      "2015",
+      "2010s",
+      "Song: Back to Black",
+      "US certifications",
+      "RIAA",
+      "Gold certifications",
       "Source: https://www.riaa.com/wp-content/uploads/2016/01/RIAAS-2015-GOLD-PLATINUM-AWARDS1.pdf#page=25"
     ],
     "dailyEligible": true
@@ -5905,6 +5943,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
+      "Soul music",
+      "2007",
+      "2000s",
+      "MOBO Awards",
+      "Award winners",
+      "Best UK Female",
       "Source: https://mobo.com/history"
     ],
     "dailyEligible": true
@@ -5928,6 +5972,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "2008",
+      "2000s",
+      "Song: Rehab",
+      "Award winners",
+      "Best Female Pop Vocal Performance",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -5951,6 +6001,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
+      "2004",
+      "2000s",
+      "Album: Frank",
+      "Mercury Prize",
+      "Award nominations",
+      "Related act: Franz Ferdinand",
       "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
     ],
     "dailyEligible": true
@@ -5974,6 +6030,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
+      "2007",
+      "2000s",
+      "Album: Back to Black",
+      "Mercury Prize",
+      "Award nominations",
+      "Related act: Klaxons",
+      "Related album: Myths of the Near Future",
       "Source: https://www.officialcharts.com/galleries/every-mercury-prize-winner-ever/"
     ],
     "dailyEligible": true
@@ -5997,6 +6060,17 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
+      "Soul music",
+      "2008",
+      "2000s",
+      "1984",
+      "1980s",
+      "46664 concert",
+      "Hyde Park",
+      "London",
+      "Protest songs",
+      "Song: Free Nelson Mandela",
+      "Related person: Nelson Mandela",
       "Source: https://www.theguardian.com/media/2008/jun/30/tvratings.television2",
       "Source: https://www.gigwise.com/news/44178/amy-winehouse-confirmed-for-specials-collaboration-at-nelson-mandela-concert/"
     ],
@@ -6020,7 +6094,15 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Live releases",
+      "Live recordings",
+      "Soul music",
+      "2021",
+      "2020s",
+      "Album: At the BBC",
+      "Archival recordings",
+      "Expanded editions",
+      "CD editions",
+      "Vinyl editions",
       "Source: https://musicbrainz.org/release/7ce319a3-ad91-429f-b720-6fdfb9416557"
     ],
     "dailyEligible": true
@@ -6044,6 +6126,15 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
+      "Soul music",
+      "2004",
+      "2000s",
+      "Album: At the BBC",
+      "Music festivals",
+      "T in the Park",
+      "Scotland",
+      "Song: In My Bed",
+      "Song: October Song",
       "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
@@ -6067,6 +6158,15 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
+      "Soul music",
+      "2004",
+      "2000s",
+      "Album: At the BBC",
+      "Music festivals",
+      "Summer Sundae",
+      "Leicester",
+      "Song: Know You Now",
+      "Song: Best Friends, Right?",
       "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
@@ -6090,6 +6190,14 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Live performances",
+      "Soul music",
+      "2006",
+      "2000s",
+      "Album: At the BBC",
+      "Radio sessions",
+      "Presenter: Pete Mitchell",
+      "Song: Rehab",
+      "Song: To Know Him Is to Love Him",
       "Source: https://www.banquetrecords.com/amy-winehouse/at-the-bbc/3541560"
     ],
     "dailyEligible": true
@@ -6113,6 +6221,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
+      "Soul music",
+      "2020",
+      "2020s",
+      "Box set: The Collection",
+      "Song: Take the Box",
+      "Buggin' Mix",
+      "Remix artist: Seiji",
       "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
@@ -6136,6 +6251,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
+      "Soul music",
+      "2020",
+      "2020s",
+      "Box set: The Collection",
+      "Song: Tears Dry on Their Own",
+      "Sole Channel Mix",
+      "Remix artist: Alix Alvarez",
       "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
@@ -6159,6 +6281,11 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Remixes",
+      "Soul music",
+      "Box set: The Collection",
+      "Album: Remixes",
+      "Song: Stronger Than Me",
+      "Remix artist: Harmonic 33",
       "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
@@ -6182,6 +6309,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Legacy",
+      "Memorials",
+      "Birth anniversaries",
+      "Camden",
+      "Sculpture",
+      "2014",
+      "2010s",
       "Source: https://www.scott-eaton.com/2014/amy-winehouse-memorial-statue"
     ],
     "dailyEligible": true
@@ -6204,7 +6337,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Anniversary concerts",
+      "Anniversary editions",
+      "2026",
+      "2020s",
+      "Album: Back to Black",
+      "Tribute concerts",
+      "Camden",
+      "Venue: Roundhouse",
       "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
     ],
     "dailyEligible": true
@@ -6227,7 +6366,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Anniversary concerts",
+      "Anniversary editions",
+      "2026",
+      "2020s",
+      "Song: Back to Black",
+      "Tribute concerts",
+      "Venue: Roundhouse",
+      "Related artist: Corinne Bailey Rae",
       "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
     ],
     "dailyEligible": true
@@ -6250,7 +6395,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Anniversary concerts",
+      "Anniversary editions",
+      "2026",
+      "2020s",
+      "Song: Rehab",
+      "Tribute concerts",
+      "Venue: Roundhouse",
+      "Related artist: Jessie Reyez",
       "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
     ],
     "dailyEligible": true
@@ -6273,7 +6424,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Anniversary concerts",
+      "Anniversary editions",
+      "2026",
+      "2020s",
+      "Song: He Can Only Hold Her",
+      "Tribute concerts",
+      "Venue: Roundhouse",
+      "Related act: FLO",
       "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
     ],
     "dailyEligible": true
@@ -6296,7 +6453,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Anniversary concerts",
+      "Anniversary editions",
+      "2026",
+      "2020s",
+      "Song: Valerie",
+      "Tribute concerts",
+      "Venue: Roundhouse",
+      "Concert finales",
       "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
     ],
     "dailyEligible": true
@@ -6319,7 +6482,14 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Anniversary concerts",
+      "Anniversary editions",
+      "2026",
+      "2020s",
+      "Album: Back to Black",
+      "Tribute concerts",
+      "BBC Radio 2",
+      "Presenter: Jo Whiley",
+      "Radio broadcasts",
       "Source: https://www.universalmusic.ca/2026/10/23/amy-winehouse-back-to-black-20-celebrated-at-the-roundhouse/"
     ],
     "dailyEligible": true
@@ -6343,6 +6513,15 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Anniversary editions",
+      "Soul music",
+      "2026",
+      "2020s",
+      "Album: Back to Black",
+      "Deluxe editions",
+      "CD editions",
+      "Unreleased recordings",
+      "Demos",
+      "Track counts",
       "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
@@ -6366,6 +6545,14 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Anniversary editions",
+      "Soul music",
+      "2026",
+      "2020s",
+      "Album: Back to Black",
+      "Song: Me & Mr Jones",
+      "Demos",
+      "Alternate titles",
+      "Song: Fuckery",
       "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
@@ -6389,6 +6576,14 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Anniversary editions",
+      "Soul music",
+      "2026",
+      "2020s",
+      "Album: Back to Black",
+      "Photography",
+      "Album artwork",
+      "Photographer: Mischa Richter",
+      "Photographer: Alex Lake",
       "Source: https://www.universalmusic.ca/2026/08/25/amy-winehouse-celebrating-20th-anniversary-of-seminal-back-to-black-album-brand-new-3lp-3cd-digital-deluxe-reissue-with-alternative-artwork-plus-limited-edition-studio-album-variants/"
     ],
     "dailyEligible": true
@@ -6412,6 +6607,15 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "B-sides",
+      "Soul music",
+      "2020",
+      "2020s",
+      "Singles collections",
+      "Box sets",
+      "7-inch singles",
+      "Vinyl editions",
+      "Christmas music",
+      "Song: I Saw Mommy Kissing Santa Claus",
       "Source: https://www.universalmusic.ca/2020/10/01/amy-winehouse-announces-2-new-box-sets-a-posthumous-collection-of-renowned-hits-to-be-released-on-november-20/"
     ],
     "dailyEligible": true
@@ -6435,6 +6639,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Awards",
+      "Soul music",
+      "2016",
+      "2010s",
+      "BRIT Awards",
+      "Award nominations",
+      "Award counts",
       "Source: https://www.brits.co.uk/news/2016/british-female-solo-artist-nominations-announced/"
     ],
     "dailyEligible": true
