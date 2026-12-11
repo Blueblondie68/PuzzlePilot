@@ -18,8 +18,9 @@ const questions = [
       "Music",
       "Chappell Roan",
       "Artist: Chappell Roan",
-      "Pop",
       "Biography",
+      "Birth names",
+      "Personal history",
       "Source: https://www.iamchappellroan.com/albumcredits/",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
     ],
@@ -42,8 +43,9 @@ const questions = [
       "Music",
       "Chappell Roan",
       "Artist: Chappell Roan",
-      "Pop",
       "Biography",
+      "Personal history",
+      "Missouri",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
       "Source: https://www.allmusic.com/artist/mn0003654352"
     ],
@@ -66,8 +68,12 @@ const questions = [
       "Music",
       "Chappell Roan",
       "Artist: Chappell Roan",
-      "Pop",
       "Biography",
+      "US music",
+      "Artist names",
+      "Name origins",
+      "Related artist: Marty Robbins",
+      "Related song: The Strawberry Roan",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
       "Source: https://www.biography.com/musicians/a61100342/how-did-chappell-roan-get-famous"
     ],
@@ -92,6 +98,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Career",
+      "US music",
+      "2015",
+      "2010s",
+      "Record contracts",
+      "Record labels",
+      "Atlantic Records",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
       "Source: https://abc17news.com/entertainment/cnn-entertainment/2024/09/11/a-timeline-of-chappell-roans-rise-to-stardom/"
     ],
@@ -116,6 +128,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Career",
+      "US music",
+      "Song: Die Young",
+      "Early songwriting",
+      "Record contracts",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
     ],
     "dailyEligible": true
@@ -139,6 +155,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "2017",
+      "2010s",
+      "EP: School Nights",
+      "Release dates",
       "Source: https://music.apple.com/us/album/school-nights-ep/1285415885",
       "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
@@ -163,6 +184,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "EP: School Nights",
+      "Track counts",
+      "Track listings",
       "Source: https://music.apple.com/us/album/school-nights-ep/1285415885",
       "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
@@ -187,6 +212,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "EP: School Nights",
+      "Release dates",
+      "2017",
+      "2010s",
       "Source: https://music.apple.com/us/album/school-nights-ep/1285415885",
       "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
@@ -211,6 +241,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Career",
+      "US music",
+      "2023",
+      "2020s",
+      "Record labels",
+      "Record contracts",
+      "Amusement Records",
+      "Producer: Daniel Nigro",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
       "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988"
     ],
@@ -235,6 +272,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Career",
+      "US music",
+      "Song: Pink Pony Club",
+      "Song inspiration",
+      "West Hollywood",
+      "Venue: The Abbey",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
     ],
     "dailyEligible": true
@@ -258,6 +300,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Touring",
+      "US music",
+      "2023",
+      "2020s",
+      "Headline tours",
+      "Tour: Naked in North America",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
     ],
     "dailyEligible": true
@@ -281,6 +328,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Touring",
+      "US music",
+      "2024",
+      "2020s",
+      "Support acts",
+      "Related artist: Olivia Rodrigo",
+      "Related tour: GUTS World Tour",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
     ],
     "dailyEligible": true
@@ -304,6 +357,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Television",
+      "US music",
+      "2024",
+      "2020s",
+      "US television",
+      "Music television",
+      "TV programme: The Late Show with Stephen Colbert",
+      "Presenter: Stephen Colbert",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
       "Source: https://www.biography.com/musicians/a61100342/how-did-chappell-roan-get-famous"
     ],
@@ -328,6 +388,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Live performances",
+      "US music",
+      "2024",
+      "2020s",
+      "NPR",
+      "Tiny Desk Concert",
+      "Concert recordings",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
     ],
     "dailyEligible": true
@@ -350,7 +416,11 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "Track counts",
+      "Track listings",
       "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988",
       "Source: https://shopuk.iamchappellroan.com/collections/the-rise-and-fall-of-a-midwest-princess/products/the-rise-fall-of-a-midwest-princess-cd",
       "Source: https://www.universalmusic.ca/2023/08/02/chappell-roan-announces-highly-anticipated-debut-album-the-rise-and-fall-of-a-midwest-princess-out-september-22/"
@@ -375,7 +445,11 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "Opening tracks",
+      "Song: Femininomenon",
       "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988",
       "Source: https://www.iamchappellroan.com/albumcredits/",
       "Source: https://www.universalmusic.ca/2023/08/02/chappell-roan-announces-highly-anticipated-debut-album-the-rise-and-fall-of-a-midwest-princess-out-september-22/"
@@ -400,7 +474,11 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "Closing tracks",
+      "Song: Guilty Pleasure",
       "Source: https://www.iamchappellroan.com/albumcredits/",
       "Source: https://music.apple.com/us/album/the-rise-and-fall-of-a-midwest-princess/1707412988",
       "Source: https://shopuk.iamchappellroan.com/collections/the-rise-and-fall-of-a-midwest-princess/products/the-rise-fall-of-a-midwest-princess-cd",
@@ -426,7 +504,11 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "Record producers",
+      "Producer: Daniel Nigro",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -450,6 +532,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Songwriting",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "Song: Kaleidoscope",
+      "Solo songwriting",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -473,6 +559,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Songwriting",
+      "US music",
+      "Song: My Kink Is Karma",
+      "Songwriter: Justin Tranter",
+      "Songwriter: Daniel Nigro",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -496,6 +586,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Songwriting",
+      "US music",
+      "Song: Casual",
+      "Songwriter: Morgan St. Jean",
+      "Songwriter: Daniel Nigro",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -519,6 +613,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Musicians",
+      "US music",
+      "Song: Picture You",
+      "Saxophone",
+      "Guest musician: Ryan Linvill",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -542,6 +640,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Musicians",
+      "US music",
+      "Song: Pink Pony Club",
+      "Piano",
+      "Guest musician: Benjamin Romans",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -565,6 +667,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Musicians",
+      "US music",
+      "Song: Coffee",
+      "Flute",
+      "Guest musician: Ryan Linvill",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -587,7 +693,14 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Kaleidoscope",
+      "Mixing",
+      "Engineer: Tom Elmhirst",
+      "Recording studios",
+      "Electric Lady Studios",
+      "New York",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -611,6 +724,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Musicians",
+      "US music",
+      "Song: After Midnight",
+      "Bass guitar",
+      "Guest musician: Jared Solomon",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -634,6 +751,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Musicians",
+      "US music",
+      "Song: California",
+      "French horn",
+      "Guest musician: Danny Ward",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -657,6 +778,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "Song: Pink Pony Club",
+      "UK Singles Chart",
+      "Number-one singles",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -680,6 +805,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "Song: Good Luck, Babe!",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -703,6 +832,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "Song: HOT TO GO!",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -726,6 +859,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "Song: Red Wine Supernova",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -749,6 +886,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "Song: Casual",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -772,6 +913,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "Song: The Giver",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -795,6 +940,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: The Subway",
+      "UK Singles Chart",
+      "Number-one singles",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -818,6 +969,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -841,6 +996,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "Grammy Awards",
+      "Award winners",
+      "Best New Artist",
       "Source: https://www.grammy.com/artists/chappell-roan/56864/"
     ],
     "dailyEligible": true
@@ -864,6 +1025,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "BRIT Awards",
+      "Award winners",
+      "International Song of the Year",
+      "Song: Good Luck, Babe!",
       "Source: https://www.brits.co.uk/news/2025/2025-brits-winners"
     ],
     "dailyEligible": true
@@ -887,6 +1055,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "BRIT Awards",
+      "Award winners",
+      "International Artist of the Year",
       "Source: https://www.brits.co.uk/news/2025/2025-brits-winners"
     ],
     "dailyEligible": true
@@ -910,6 +1084,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "BBC Radio 1",
+      "Sound of poll",
+      "Award winners",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -933,6 +1113,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "Grammy Awards",
+      "Award nominations",
+      "Record of the Year",
+      "Song: The Subway",
       "Source: https://www.grammy.com/artists/chappell-roan/56864/",
       "Source: https://www.grammy.com/songs/the-subway/",
       "Source: https://www.grammy.com/news/2026-grammys-nominations-revealed/"
@@ -958,6 +1145,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Collaborations",
+      "US music",
+      "2026",
+      "2020s",
+      "Song: Expectations",
+      "Remixes",
+      "Co-subject: Olivia Rodrigo",
       "Source: https://www.nme.com/news/music/olivia-rodrigo-teams-up-with-chappell-roan-for-expectations-remix-and-david-byrne-and-dan-nigro-for-video-3973347",
       "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/"
     ],
@@ -982,6 +1175,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
+      "US music",
+      "Song: Expectations",
+      "Co-subject: Olivia Rodrigo",
+      "Guest appearances",
+      "Related artist: David Byrne",
+      "Related act: Talking Heads",
       "Source: https://www.nme.com/news/music/olivia-rodrigo-teams-up-with-chappell-roan-for-expectations-remix-and-david-byrne-and-dan-nigro-for-video-3973347",
       "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/",
       "Source: https://pitchfork.com/story/olivia-rodrigo-and-chappell-roan-play-david-byrnes-gameshow-in-expectations-video/"
@@ -1007,6 +1206,9 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Missing words",
+      "US music",
+      "Song: Super Graphic Ultra Modern Girl",
+      "Song titles",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1030,6 +1232,9 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Missing words",
+      "US music",
+      "Song: Naked in Manhattan",
+      "Song titles",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1053,6 +1258,9 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Missing words",
+      "US music",
+      "Song: Red Wine Supernova",
+      "Song titles",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1074,8 +1282,10 @@ const questions = [
       "Music",
       "Chappell Roan",
       "Artist: Chappell Roan",
-      "Pop",
       "Career",
+      "Record contracts",
+      "Early career",
+      "Atlantic Records",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan",
       "Source: https://abc17news.com/entertainment/cnn-entertainment/2024/09/11/a-timeline-of-chappell-roans-rise-to-stardom/"
     ],
@@ -1100,6 +1310,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Career",
+      "US music",
+      "2020",
+      "2020s",
+      "Record contracts",
+      "Record labels",
+      "Atlantic Records",
       "Source: https://www.allmusic.com/artist/mn0003654352",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
     ],
@@ -1124,6 +1340,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Career",
+      "US music",
+      "2022",
+      "2020s",
+      "Independent releases",
+      "Singles",
+      "Song: Naked in Manhattan",
       "Source: https://www.allmusic.com/artist/mn0003654352"
     ],
     "dailyEligible": true
@@ -1147,6 +1369,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "2017",
+      "2010s",
+      "EP: School Nights",
+      "Music videos",
+      "Song: Good Hurt",
       "Source: https://music.apple.com/us/album/school-nights-ep/1285415885"
     ],
     "dailyEligible": true
@@ -1170,6 +1398,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Singles",
+      "US music",
+      "2018",
+      "2010s",
+      "Song: School Nights",
+      "Atlantic Records",
+      "Release dates",
       "Source: https://music.apple.com/us/album/school-nights-single/1357335912",
       "Source: https://www.youtube.com/watch?v=IdM38ePUMM4"
     ],
@@ -1194,6 +1428,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Songwriting",
+      "US music",
+      "Song: Naked in Manhattan",
+      "Songwriter: Skyler Stonestreet",
+      "Songwriter: Daniel Nigro",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1216,7 +1454,12 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Casual",
+      "Record producers",
+      "Producer: Ryan Linvill",
+      "Producer: Daniel Nigro",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1239,7 +1482,12 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Super Graphic Ultra Modern Girl",
+      "Record producers",
+      "Producer: Mike Wise",
+      "Producer: Daniel Nigro",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1263,6 +1511,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Musicians",
+      "US music",
+      "Song: HOT TO GO!",
+      "Drums",
+      "Guest musician: Sterling Laws",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1285,7 +1537,11 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "Mastering",
+      "Mastering engineer: Randy Merrill",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1309,6 +1565,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Songwriting",
+      "US music",
+      "Song: After Midnight",
+      "Songwriter: Casey Smith",
+      "Songwriter: Daniel Nigro",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1332,6 +1592,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Musicians",
+      "US music",
+      "Song: Coffee",
+      "Piano",
+      "Arranger: Eric Leva",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -1355,6 +1619,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Television",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: The Giver",
+      "Live debuts",
+      "TV programme: Saturday Night Live",
       "Source: https://pitchfork.com/news/chappell-roan-sings-pink-pony-club-and-new-song-on-saturday-night-live-watch/"
     ],
     "dailyEligible": true
@@ -1378,6 +1648,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Television",
+      "US music",
+      "TV programme: Saturday Night Live",
+      "Guest hosts",
+      "Music television",
+      "Related person: John Mulaney",
       "Source: https://people.com/chappell-roan-performs-new-song-the-giver-during-first-snl-appearance-featuring-elaborate-sets-and-costumes-8732375"
     ],
     "dailyEligible": true
@@ -1399,8 +1674,12 @@ const questions = [
       "Music",
       "Chappell Roan",
       "Artist: Chappell Roan",
-      "Pop",
-      "Production",
+      "Recording credits",
+      "2024",
+      "2020s",
+      "TV programme: Saturday Night Live",
+      "Creative direction",
+      "Creative director: Ramisha Sattar",
       "Source: https://www.harpersbazaar.com/culture/art-books-music/a62802471/ramisha-sattar-chappell-roan-snl-interview-2024/"
     ],
     "dailyEligible": true
@@ -1424,6 +1703,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "Grammy Awards",
+      "Award nominations",
+      "Award counts",
       "Source: https://www.grammy.com/artists/chappell-roan/56864/"
     ],
     "dailyEligible": true
@@ -1447,6 +1732,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
+      "US music",
+      "2024",
+      "2020s",
+      "MTV Video Music Awards",
+      "Award winners",
+      "Best New Artist",
       "Source: https://www.biography.com/musicians/a62335057/chappell-roan"
     ],
     "dailyEligible": true
@@ -1470,6 +1761,14 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "Grammy Awards",
+      "Award nominations",
+      "Best Pop Solo Performance",
+      "Record of the Year",
+      "Song: The Subway",
       "Source: https://www.grammy.com/songs/the-subway/",
       "Source: https://www.grammy.com/artists/chappell-roan/56864/"
     ],
@@ -1494,6 +1793,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "BRIT Awards",
+      "Award nominations",
+      "International Artist of the Year",
       "Source: https://www.brits.co.uk/news/2026/brits-2026-nominees-announced/"
     ],
     "dailyEligible": true
@@ -1517,6 +1822,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Singles",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: The Giver",
+      "Country music",
+      "Musical style",
       "Source: https://www.officialcharts.com/songs/chappell-roan-the-giver/"
     ],
     "dailyEligible": true
@@ -1540,6 +1851,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Touring",
+      "US music",
+      "2026",
+      "2020s",
+      "Music festivals",
+      "Laneway Festival",
+      "Australian concerts",
+      "Headline performances",
       "Source: https://www.theguardian.com/culture/2025/sep/18/laneway-festival-2026-chappell-roan-leads-lineup-featuring-wet-leg-wolf-alice-and-pinkpantheress"
     ],
     "dailyEligible": true
@@ -1563,6 +1881,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Live performances",
+      "US music",
+      "2026",
+      "2020s",
+      "Charity concerts",
+      "The Super Graphic Spectacular",
       "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/",
       "Source: https://concerts.consequence.net/articles/chappell-roan-super-graphic-spectacular-trans-lgbtq-fundraiser",
       "Source: https://www.grrrlmusic.com/post/super-graphic-spectacular"
@@ -1588,6 +1911,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Live performances",
+      "US music",
+      "2026",
+      "2020s",
+      "Charity concerts",
+      "The Super Graphic Spectacular",
+      "Los Angeles",
+      "Venue: Shrine Auditorium",
       "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
     ],
     "dailyEligible": true
@@ -1609,8 +1939,13 @@ const questions = [
       "Music",
       "Chappell Roan",
       "Artist: Chappell Roan",
-      "Pop",
       "Career",
+      "2026",
+      "2020s",
+      "Charity concerts",
+      "The Super Graphic Spectacular",
+      "The Midwest Princess Project",
+      "Charity projects",
       "Source: https://concerts.consequence.net/articles/chappell-roan-super-graphic-spectacular-trans-lgbtq-fundraiser",
       "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
     ],
@@ -1635,6 +1970,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Live performances",
+      "US music",
+      "The Super Graphic Spectacular",
+      "Guest appearances",
+      "Related artist: PinkPantheress",
+      "Related song: Tonight",
       "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
     ],
     "dailyEligible": true
@@ -1658,6 +1998,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Live performances",
+      "US music",
+      "2026",
+      "2020s",
+      "The Super Graphic Spectacular",
+      "Duets",
+      "Co-subject: Caroline Polachek",
+      "Song: Look at Me Now",
       "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/",
       "Source: https://ca.rollingstone.com/music/chappell-roan-performance-pinkpantheress-lola-young/"
     ],
@@ -1682,6 +2029,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Live performances",
+      "US music",
+      "2026",
+      "2020s",
+      "The Super Graphic Spectacular",
+      "Guest appearances",
+      "Co-subject: Christina Aguilera",
       "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/",
       "Source: https://www.theguardian.com/music/2026/oct/22/chappell-roan-super-graphic-spectacular-review"
     ],
@@ -1706,6 +2059,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Live performances",
+      "US music",
+      "2026",
+      "2020s",
+      "The Super Graphic Spectacular",
+      "Duets",
+      "Co-subject: Lola Young",
+      "Song: Picture You",
       "Source: https://pitchfork.com/story/chappell-roan-duets-with-caroline-polachek-pinkpantheress-and-lola-young/"
     ],
     "dailyEligible": true
@@ -1729,6 +2089,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "Billboard 200",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
       "Source: https://musicchartsarchive.com/artists/chappell-roan"
     ],
@@ -1753,6 +2117,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "Song: Good Luck, Babe!",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
       "Source: https://musicchartsarchive.com/artists/chappell-roan",
       "Source: https://www.chartlinehits.com/artist/chappell-roan"
@@ -1778,6 +2146,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "Song: Pink Pony Club",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
       "Source: https://musicchartsarchive.com/artists/chappell-roan",
       "Source: https://www.chartlinehits.com/artist/chappell-roan"
@@ -1803,6 +2175,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "Song: The Giver",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
       "Source: https://musicchartsarchive.com/artists/chappell-roan",
       "Source: https://www.chartlinehits.com/artist/chappell-roan"
@@ -1828,6 +2204,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "Song: The Subway",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
       "Source: https://musicchartsarchive.com/artists/chappell-roan",
       "Source: https://www.chartlinehits.com/artist/chappell-roan"
@@ -1853,6 +2233,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "Song: HOT TO GO!",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/11160/chappell-roan",
       "Source: https://musicchartsarchive.com/artists/chappell-roan",
       "Source: https://www.chartlinehits.com/artist/chappell-roan"
@@ -1878,6 +2262,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "2024",
+      "2020s",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.officialcharts.com/artist/chappell-roan/"
     ],
     "dailyEligible": true
@@ -1901,6 +2291,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "UK charts",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Good Luck, Babe!",
+      "UK Singles Chart",
+      "Year-end charts",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/chappell-roan/",
       "Source: https://www.officialcharts.com/charts/end-of-year-singles-chart/20240101/37501/",
       "Source: https://www.officialcharts.com/chart-news/the-official-biggest-songs-of-2024/",
@@ -1927,6 +2324,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Festivals",
+      "US music",
+      "2024",
+      "2020s",
+      "Governors Ball",
+      "New York",
+      "Song: The Subway",
+      "Live debuts",
       "Source: https://www.nme.com/news/music/chappell-roan-debuts-new-song-subway-at-governors-ball-reveals-she-turned-down-a-pride-performance-at-the-white-house-3764152",
       "Source: https://www.universalmusic.ca/2025/08/01/chappell-roan-releases-long-awaited-studio-version-of-new-single-the-subway/"
     ],
@@ -1951,6 +2355,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Festivals",
+      "US music",
+      "2024",
+      "2020s",
+      "Governors Ball",
+      "New York",
+      "Stage costumes",
+      "Statue of Liberty",
       "Source: https://www.nme.com/news/music/chappell-roan-debuts-new-song-subway-at-governors-ball-reveals-she-turned-down-a-pride-performance-at-the-white-house-3764152",
       "Source: https://www.papermag.com/chappell-roan-forest-hills"
     ],
@@ -1975,6 +2386,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
+      "US music",
+      "Song: The Subway",
+      "Music video directors",
+      "Director: Amber Grace Johnson",
       "Source: https://www.universalmusic.ca/2025/08/01/chappell-roan-releases-long-awaited-studio-version-of-new-single-the-subway/",
       "Source: https://www.youtube.com/watch?v=woLfAvD5iXI"
     ],
@@ -1999,6 +2414,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
+      "US music",
+      "Song: The Subway",
+      "Film formats",
+      "35 mm film",
+      "Cinematography",
       "Source: https://www.universalmusic.ca/2025/08/01/chappell-roan-releases-long-awaited-studio-version-of-new-single-the-subway/"
     ],
     "dailyEligible": true
@@ -2022,6 +2442,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
+      "US music",
+      "Song: The Subway",
+      "New York Transit Museum",
+      "Music video production",
+      "Railway carriages",
       "Source: https://www.vogue.com/article/chappell-roan-the-subway-interview",
       "Source: https://www.amny.com/entertainment/transit-museum-chappell-roans-subway/"
     ],
@@ -2045,7 +2470,13 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Production",
+      "Recording credits",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: The Subway",
+      "Record producers",
+      "Producer: Daniel Nigro",
       "Source: https://pitchfork.com/news/chappell-roan-shares-new-song-the-subway-watch-the-video/"
     ],
     "dailyEligible": true
@@ -2069,6 +2500,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
+      "US music",
+      "Song: HOT TO GO!",
+      "Music video directors",
+      "Director: Jackie! Zhou",
       "Source: https://ethos.studio/project/chappell-roan-hot-to-go",
       "Source: https://www.youtube.com/watch?v=xaPNR-_Cfn0"
     ],
@@ -2093,6 +2528,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
+      "US music",
+      "Song: Casual",
+      "Music video directors",
+      "Director: Hadley Hillel",
       "Source: https://www.youtube.com/watch?v=AfSjnsYiY_A",
       "Source: https://muvvoo.com/crew/hadley-hillel/"
     ],
@@ -2117,6 +2556,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
+      "US music",
+      "Song: Red Wine Supernova",
+      "Alternate music videos",
+      "Magician's Cut",
       "Source: https://www.iamchappellroan.com/videos/",
       "Source: https://muvvoo.com/artist/chappell-roan/"
     ],
@@ -2141,6 +2584,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Touring",
+      "US music",
+      "2025",
+      "2020s",
+      "US concerts",
+      "Missing words",
+      "Tour titles",
+      "Tour: Visions of Damsels & Other Dangerous Things",
       "Source: https://www.chappellroanshows.com/",
       "Source: https://pitchfork.com/news/chappell-roan-announces-us-concert-series/"
     ],
@@ -2165,6 +2615,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Touring",
+      "US music",
+      "2025",
+      "2020s",
+      "Forest Hills",
+      "Cover versions",
+      "Song: Barracuda",
+      "Related act: Heart",
       "Source: https://www.papermag.com/chappell-roan-forest-hills",
       "Source: https://www.nme.com/news/music/watch-chappell-roan-bring-out-hearts-nancy-wilson-for-barracuda-in-new-york-3894232"
     ],
@@ -2189,6 +2646,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Touring",
+      "US music",
+      "2025",
+      "2020s",
+      "Forest Hills",
+      "Guest appearances",
+      "Co-subject: Nancy Wilson",
+      "Related act: Heart",
       "Source: https://www.papermag.com/chappell-roan-forest-hills",
       "Source: https://www.nme.com/news/music/watch-chappell-roan-bring-out-hearts-nancy-wilson-for-barracuda-in-new-york-3894232"
     ],
@@ -2213,6 +2677,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Festivals",
+      "US music",
+      "2025",
+      "2020s",
+      "Reading Festival",
+      "Headline performances",
+      "Stage design",
+      "Fairytales",
       "Source: https://bbcinsight.pages.dev/news/articles/cr74p245zdlo"
     ],
     "dailyEligible": true
@@ -2236,6 +2707,9 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Missing words",
+      "US music",
+      "Song: My Kink Is Karma",
+      "Song titles",
       "Source: https://music.apple.com/us/artist/chappell-roan/1264818718"
     ],
     "dailyEligible": true
@@ -2259,6 +2733,9 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Missing words",
+      "US music",
+      "Song: Guilty Pleasure",
+      "Song titles",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -2282,6 +2759,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "EP: School Nights",
+      "Opening tracks",
+      "Song: Die Young",
       "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
     "dailyEligible": true
@@ -2305,6 +2786,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "EP: School Nights",
+      "Closing tracks",
+      "Song: Bad for You",
       "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
     "dailyEligible": true
@@ -2328,6 +2813,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "EP: School Nights",
+      "Song: Meantime",
+      "Songwriting",
+      "Songwriter: Andrew Wells",
       "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
     "dailyEligible": true
@@ -2351,6 +2841,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "EP: School Nights",
+      "Song: Good Hurt",
+      "Songwriting",
+      "Record producers",
+      "Songwriter: Jennifer Decilveo",
+      "Songwriter: Andrew Wells",
       "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
     "dailyEligible": true
@@ -2374,6 +2871,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "EP: School Nights",
+      "Song: Sugar High",
+      "Songwriting",
+      "Songwriter: Stelios Phili",
       "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283",
       "Source: https://skyvalleyrecords.com/products/chappell-roan-school-nights-lp-import",
       "Source: https://tone.tr/en/song/sugar-high"
@@ -2399,6 +2901,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "EPs",
+      "US music",
+      "2017",
+      "2010s",
+      "EP: School Nights",
+      "Release dates",
       "Source: https://music.apple.com/us/album/school-nights-ep/1285415885",
       "Source: https://www.qobuz.com/us-en/album/school-nights-chappell-roan/0075679890283"
     ],
@@ -2423,6 +2930,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "International charts",
+      "US music",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "New Zealand charts",
+      "New Zealand Albums Chart",
+      "Number-one albums",
       "Source: https://charts.nz/artist/chappell-roan-344673"
     ],
     "dailyEligible": true
@@ -2446,6 +2958,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "International charts",
+      "US music",
+      "Song: Good Luck, Babe!",
+      "New Zealand charts",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/chappell-roan-344673"
     ],
     "dailyEligible": true
@@ -2469,6 +2986,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "International charts",
+      "US music",
+      "Song: The Subway",
+      "New Zealand charts",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/chappell-roan-344673"
     ],
     "dailyEligible": true
@@ -2492,6 +3014,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "Song: Red Wine Supernova",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://musicchartsarchive.com/artists/chappell-roan",
       "Source: https://www.chartlinehits.com/artist/chappell-roan"
     ],
@@ -2516,6 +3042,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "Song: Expectations",
+      "Co-subject: Olivia Rodrigo",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://musicchartsarchive.com/artists/chappell-roan",
       "Source: https://www.chartlinehits.com/artist/chappell-roan",
       "Source: https://ca.billboard.com/charts/hot-100/2026-11-28"
@@ -2541,6 +3072,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Television",
+      "US music",
+      "2024",
+      "2020s",
+      "TV programme: The Late Show with Stephen Colbert",
+      "Music television",
+      "Song: Red Wine Supernova",
+      "Live performances",
       "Source: https://www.biography.com/musicians/a61100342/how-did-chappell-roan-get-famous",
       "Source: https://stereogum.com/2252148/watch-chappell-roan-make-her-ultra-theatrical-tv-debut-singing-red-wine-supernova-on-colbert/news"
     ],
@@ -2564,7 +3102,12 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "2023",
+      "2020s",
+      "Album: The Rise and Fall of a Midwest Princess",
+      "Release dates",
       "Source: https://www.universalmusic.ca/2023/08/02/chappell-roan-announces-highly-anticipated-debut-album-the-rise-and-fall-of-a-midwest-princess-out-september-22/"
     ],
     "dailyEligible": true
@@ -2587,7 +3130,12 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Guilty Pleasure",
+      "Viola",
+      "Violin",
+      "Guest musician: Paul Cartwright",
       "Source: https://www.iamchappellroan.com/albumcredits/"
     ],
     "dailyEligible": true
@@ -2611,6 +3159,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Songwriting",
+      "US music",
+      "Song: Good Luck, Babe!",
+      "Songwriter: Justin Tranter",
+      "Songwriter: Daniel Nigro",
       "Source: https://www.iamchappellroan.com/glbcredits/"
     ],
     "dailyEligible": true
@@ -2634,6 +3186,11 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "B-sides",
+      "US music",
+      "Song: Good Luck, Babe!",
+      "Song: Read & Make Out",
+      "Demos",
+      "Single editions",
       "Source: https://www.iamchappellroan.com/glbcredits/",
       "Source: https://musicbrainz.org/release/5e8b5578-9094-4086-8aef-76aededf968c"
     ],
@@ -2657,7 +3214,12 @@ const questions = [
       "Chappell Roan",
       "Artist: Chappell Roan",
       "Pop",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Read & Make Out",
+      "Demos",
+      "Record producers",
+      "Self-production",
       "Source: https://www.iamchappellroan.com/glbcredits/"
     ],
     "dailyEligible": true
@@ -2681,6 +3243,10 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Songwriting",
+      "US music",
+      "Song: The Giver",
+      "Songwriter: Paul Cartwright",
+      "Songwriter: Daniel Nigro",
       "Source: https://www.qobuz.com/gb-en/album/the-giver-chappell-roan/b4rwzw3d99mvc"
     ],
     "dailyEligible": true
@@ -2704,6 +3270,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "Song: The Giver",
+      "Hot Country Songs",
+      "Country music",
+      "Number-one singles",
+      "Chart debuts",
       "Source: https://www.rttnews.com/story.aspx?Id=3524870"
     ],
     "dailyEligible": true
@@ -2727,6 +3299,14 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Music videos",
+      "US music",
+      "2026",
+      "2020s",
+      "Song: Expectations",
+      "Co-subject: Olivia Rodrigo",
+      "Remixes",
+      "Music video directors",
+      "Director: Bardia Zeinali",
       "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/"
     ],
     "dailyEligible": true
@@ -2750,6 +3330,12 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "Festivals",
+      "US music",
+      "2026",
+      "2020s",
+      "Daisy Chain Fields",
+      "Related artist: Olivia Rodrigo",
+      "Festival performances",
       "Source: https://www.universalmusic.ca/2026/10/15/olivia-rodrigo-releases-expectations-remix-featuring-chappell-roan/"
     ],
     "dailyEligible": true
@@ -2773,6 +3359,13 @@ const questions = [
       "Artist: Chappell Roan",
       "Pop",
       "US charts",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Good Luck, Babe!",
+      "Billboard Pop Airplay",
+      "Number-one singles",
+      "Radio airplay",
       "Source: https://www.yahoo.com/entertainment/chappell-roan-crowns-pop-airplay-145955826.html"
     ],
     "dailyEligible": true
