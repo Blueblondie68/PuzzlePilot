@@ -1273,7 +1273,7 @@ const questions = [
       "UK music",
       "Song: The Fairy Feller's Master-Stroke",
       "Song inspiration",
-      "Artist: Richard Dadd",
+      "Visual artist: Richard Dadd",
       "Songwriter: Freddie Mercury",
       "Source: https://www.queenonline.com/features/the-black-white-and-grey-of-queen-ii-fan-feature-by-patrick-lemieux"
     ],
@@ -16843,8 +16843,8 @@ const questions = [
       "Artist: Queen",
       "Picture Round",
       "UK music",
-      "Member: Brian May",
-      "Band member identification"
+      "Band member identification",
+      "Depicted person: Brian May"
     ],
     "picture": {
       "file": "pp_09992cc44c5e.jpg"
@@ -16873,10 +16873,10 @@ const questions = [
       "UK music",
       "1977",
       "1970s",
-      "Member: Freddie Mercury",
       "Band member identification",
       "Concert photography",
-      "Lead vocals"
+      "Lead vocals",
+      "Depicted person: Freddie Mercury"
     ],
     "picture": {
       "file": "pp_9c491b3b9e07.jpg"
@@ -16903,9 +16903,9 @@ const questions = [
       "Artist: Queen",
       "Picture Round",
       "UK music",
-      "Member: John Deacon",
       "Band member identification",
-      "Bass guitar"
+      "Bass guitar",
+      "Depicted person: John Deacon"
     ],
     "picture": {
       "file": "pp_922a421047d7.jpg"
@@ -16932,9 +16932,9 @@ const questions = [
       "Artist: Queen",
       "Picture Round",
       "UK music",
-      "Member: Roger Taylor",
       "Band member identification",
-      "Concert photography"
+      "Concert photography",
+      "Depicted person: Roger Taylor"
     ],
     "picture": {
       "file": "pp_4265ad80f769.jpg"
@@ -16955,17 +16955,16 @@ const questions = [
     "correctAnswer": "Queen",
     "difficulty": "Medium",
     "tags": [
-      "Queen",
       "Music",
       "Picture Identification",
-      "Artist: Queen",
       "Picture Round",
       "UK music",
       "1980",
       "1980s",
       "Band identification",
       "Concert photography",
-      "Oakland"
+      "Oakland",
+      "Depicted band: Queen"
     ],
     "picture": {
       "file": "pp_09ecda296e98.jpg"
@@ -16986,17 +16985,15 @@ const questions = [
     "correctAnswer": "Tim Staffell",
     "difficulty": "Medium",
     "tags": [
-      "Queen",
       "Music",
       "Picture Identification",
-      "Artist: Queen",
       "Picture Round",
       "2019",
       "2010s",
-      "Related musician: Tim Staffell",
       "Related act: Smile",
       "Ealing Blues Festival",
-      "Musician identification"
+      "Musician identification",
+      "Depicted person: Tim Staffell"
     ],
     "picture": {
       "file": "pp_89c873b70560.jpg"
@@ -17025,11 +17022,11 @@ const questions = [
       "UK music",
       "2005",
       "2000s",
-      "Co-subject: Paul Rodgers",
       "Member: Roger Taylor",
       "Member: Brian May",
       "Guest singer identification",
-      "Concert photography"
+      "Concert photography",
+      "Depicted person: Paul Rodgers"
     ],
     "picture": {
       "file": "pp_dddfe5321a26.jpg"
@@ -17056,10 +17053,10 @@ const questions = [
       "Artist: Queen",
       "Picture Round",
       "UK music",
-      "Co-subject: Adam Lambert",
       "Glasgow",
       "Guest singer identification",
-      "Concert photography"
+      "Concert photography",
+      "Depicted person: Adam Lambert"
     ],
     "picture": {
       "file": "pp_1d26cf4881e2.jpg"
