@@ -19,6 +19,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "History",
+      "Group formation",
+      "Boy bands",
+      "1995",
+      "1990s",
       "Source: https://www.allmusic.com/artist/911-mn0000328322"
     ],
     "dailyEligible": true
@@ -42,6 +46,11 @@ const questions = [
       "Artist: 911",
       "Pop",
       "History",
+      "TV programme: The Hitman and Her",
+      "Member: Jimmy Constable",
+      "Member: Spike Dawbarn",
+      "Dancing",
+      "Early career",
       "Source: https://www.nts.live/artists/63349-911"
     ],
     "dailyEligible": true
@@ -65,6 +74,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Members",
+      "Member: Spike Dawbarn",
+      "Real names",
+      "Band members",
       "Source: https://en.wikipedia.org/wiki/911_(group)"
     ],
     "dailyEligible": true
@@ -88,6 +100,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Members",
+      "Member: Lee Brennan",
+      "Member: Jimmy Constable",
+      "Member: Spike Dawbarn",
+      "Group formation",
       "Source: https://www.allmusic.com/artist/911-mn0000328322"
     ],
     "dailyEligible": true
@@ -111,6 +127,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "History",
+      "Manager: Steve Gilmour",
+      "Group formation",
+      "Artist management",
       "Source: https://www.nts.live/artists/63349-911"
     ],
     "dailyEligible": true
@@ -134,6 +153,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Singles",
+      "Song: Night to Remember",
+      "Related act: Shalamar",
+      "Cover versions",
+      "Debut singles",
       "Source: https://en.wikipedia.org/wiki/911_(group)"
     ],
     "dailyEligible": true
@@ -157,6 +180,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: Night to Remember",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -180,6 +206,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: Love Sensation",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -203,6 +232,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: Don't Make Me Wait",
+      "UK singles chart",
+      "Top 10 singles",
+      "Chart milestones",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -226,6 +259,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: The Day We Find Love",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -249,6 +285,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: Bodyshakin'",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -272,6 +311,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: The Journey",
+      "UK singles chart",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -295,6 +337,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: Party People...Friday Night",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -318,6 +363,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: All I Want Is You",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -341,6 +389,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: How Do You Want Me to Love You?",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -364,6 +415,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: More Than a Woman",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -387,6 +441,11 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: A Little Bit More",
+      "UK singles chart",
+      "Number-one singles",
+      "1999",
+      "1990s",
       "Source: https://www.beyond.radio/news/whats-on/popular-90s-boyband-announce-morecambe-date-to-kick-off-30th-anniversary-tour/"
     ],
     "dailyEligible": true
@@ -410,6 +469,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: A Little Bit More",
+      "UK singles chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -433,6 +496,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: Private Number",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -456,6 +522,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Song: Wonderland",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -479,6 +548,11 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Soundtracks",
+      "Song: Love Sensation",
+      "Film: Casper: A Spirited Beginning",
+      "Film soundtracks",
+      "1997",
+      "1990s",
       "Source: https://www.empireleisure.co.uk/portfolio/911/"
     ],
     "dailyEligible": true
@@ -502,6 +576,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "History",
+      "Record label: Virgin",
+      "Recording contracts",
+      "Independent releases",
       "Source: https://www.empireleisure.co.uk/portfolio/911/"
     ],
     "dailyEligible": true
@@ -525,6 +602,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Albums",
+      "Album: The Journey",
+      "Debut albums",
+      "Studio albums",
       "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
     ],
     "dailyEligible": true
@@ -548,6 +628,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Albums",
+      "Album: The Journey",
+      "Debut albums",
+      "1997",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
     ],
     "dailyEligible": true
@@ -571,6 +655,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Album: The Journey",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -594,6 +681,11 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Album: The Journey",
+      "Scottish Albums Chart",
+      "Number-one albums",
+      "1997",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -617,6 +709,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Certifications",
+      "Album: The Journey",
+      "UK certifications",
+      "Gold certification",
       "Source: https://en.wikipedia.org/wiki/911_discography"
     ],
     "dailyEligible": true
@@ -640,6 +735,11 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Album: The Journey",
+      "Song: The Journey",
+      "Member: Lee Brennan",
+      "Songwriter: John McLaughlin",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
     ],
     "dailyEligible": true
@@ -663,6 +763,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Song: The Day We Find Love",
+      "Songwriter: Eliot Kennedy",
+      "Songwriter: Helen Boulding",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
     ],
     "dailyEligible": true
@@ -686,6 +790,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Album: The Journey",
+      "Song: Rhythm of the Night",
+      "Songwriter: Diane Warren",
+      "Cover versions",
       "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
     ],
     "dailyEligible": true
@@ -709,6 +817,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Song: Don't Make Me Wait",
+      "Songwriter: Alan Rankine",
+      "Related act: The Associates",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
     ],
     "dailyEligible": true
@@ -731,7 +843,11 @@ const questions = [
       "911",
       "Artist: 911",
       "Pop",
-      "Missing title",
+      "Missing Title",
+      "Album: The Journey",
+      "Song: Our Last Goodbye",
+      "Missing words",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
     ],
     "dailyEligible": true
@@ -754,7 +870,11 @@ const questions = [
       "911",
       "Artist: 911",
       "Pop",
-      "Missing title",
+      "Missing Title",
+      "Album: The Journey",
+      "Song: Take Good Care",
+      "Missing words",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/The_Journey_(911_album)"
     ],
     "dailyEligible": true
@@ -778,6 +898,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Albums",
+      "Album: Moving On",
+      "Studio albums",
+      "Release order",
       "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
     ],
     "dailyEligible": true
@@ -801,6 +924,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Album: Moving On",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -824,6 +950,11 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Singles",
+      "Album: Moving On",
+      "Song: Party People...Friday Night",
+      "Single releases",
+      "1997",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
     ],
     "dailyEligible": true
@@ -847,6 +978,11 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Production",
+      "Album: Moving On",
+      "Song: All I Want Is You",
+      "Producer: Jon Douglas",
+      "Opening tracks",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
     ],
     "dailyEligible": true
@@ -870,6 +1006,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Production",
+      "Album: Moving On",
+      "Song: Moving On",
+      "Producer: Ian Green",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
     ],
     "dailyEligible": true
@@ -893,6 +1033,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Song: How Do You Want Me to Love You?",
+      "Songwriter: Carl Sturken",
+      "Songwriter: Evan Rogers",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
     ],
     "dailyEligible": true
@@ -915,7 +1059,11 @@ const questions = [
       "911",
       "Artist: 911",
       "Pop",
-      "Missing title",
+      "Missing Title",
+      "Album: Moving On",
+      "Song: New Groove Generation",
+      "Missing words",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
     ],
     "dailyEligible": true
@@ -938,7 +1086,11 @@ const questions = [
       "911",
       "Artist: 911",
       "Pop",
-      "Missing title",
+      "Missing Title",
+      "Album: Moving On",
+      "Song: Nothing Stops the Rain",
+      "Missing words",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
     ],
     "dailyEligible": true
@@ -962,6 +1114,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Production",
+      "Album: Moving On",
+      "Song: Should've Been the One",
+      "Producer: Chris Porter",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/Moving_On_(911_album)"
     ],
     "dailyEligible": true
@@ -985,6 +1141,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Albums",
+      "Album: There It Is",
+      "Cover versions",
+      "Studio albums",
       "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
     ],
     "dailyEligible": true
@@ -1008,6 +1167,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Charts",
+      "Album: There It Is",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -1031,6 +1193,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Song: A Little Bit More",
+      "Songwriter: Bobby Gosh",
+      "Cover versions",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
     ],
     "dailyEligible": true
@@ -1054,6 +1220,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Covers",
+      "Song: A Little Bit More",
+      "Related act: Dr Hook",
+      "Cover versions",
+      "Earlier recordings",
       "Source: https://www.beyond.radio/news/whats-on/popular-90s-boyband-announce-morecambe-date-to-kick-off-30th-anniversary-tour/"
     ],
     "dailyEligible": true
@@ -1077,6 +1247,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Collaborations",
+      "Album: There It Is",
+      "Song: Private Number",
+      "Guest vocalist: Natalie Jordan",
+      "UK releases",
       "Source: https://www.chartsurfer.de/artist/911/there-it-is-album_fhcueh.html"
     ],
     "dailyEligible": true
@@ -1100,6 +1274,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Collaborations",
+      "Song: Private Number",
+      "Guest vocalist: Fann Wong",
+      "Asian releases",
+      "Duets",
       "Source: https://en.wikipedia.org/wiki/Private_Number_(Judy_Clay_and_William_Bell_song)"
     ],
     "dailyEligible": true
@@ -1123,6 +1301,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Covers",
+      "Album: There It Is",
+      "Song: Never Gonna Give You Up",
+      "Related artist: Rick Astley",
+      "Cover versions",
       "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
     ],
     "dailyEligible": true
@@ -1146,6 +1328,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Album: There It Is",
+      "Song: You're the Best Thing",
+      "Songwriter: Paul Weller",
+      "Cover versions",
       "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
     ],
     "dailyEligible": true
@@ -1169,6 +1355,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Song: Boogie Nights",
+      "Songwriter: Rod Temperton",
+      "Cover versions",
       "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
     ],
     "dailyEligible": true
@@ -1192,6 +1381,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Song: Rock Me Gently",
+      "Songwriter: Andy Kim",
+      "Cover versions",
       "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
     ],
     "dailyEligible": true
@@ -1215,6 +1407,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Production",
+      "Song: I Wanna Get Next to You",
+      "Producer: Steve Levine",
+      "Cover versions",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
     ],
     "dailyEligible": true
@@ -1238,6 +1434,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Songwriting",
+      "Song: Private Number",
+      "Songwriter: Booker T. Jones",
+      "Songwriter: William Bell",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/There_It_Is_(911_album)"
     ],
     "dailyEligible": true
@@ -1261,6 +1461,10 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Compilations",
+      "Album: The Greatest Hits and a Little Bit More",
+      "Greatest hits albums",
+      "1999",
+      "1990s",
       "Source: https://www.qobuz.com/gb-en/album/the-greatest-hits-and-a-little-bit-more-911/0724384854454"
     ],
     "dailyEligible": true
@@ -1284,6 +1488,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Videos",
+      "Video release: The Journey So Far",
+      "UK Official Music Video Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/32786/911/"
     ],
     "dailyEligible": true
@@ -1307,6 +1514,9 @@ const questions = [
       "Artist: 911",
       "Pop",
       "History",
+      "Group disbandment",
+      "2000",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/911_(group)"
     ],
     "dailyEligible": true
@@ -1330,6 +1540,11 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Television",
+      "TV programme: Hit Me, Baby, One More Time",
+      "ITV",
+      "Reunions",
+      "2005",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/911_(group)"
     ],
     "dailyEligible": true
@@ -1353,6 +1568,12 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Television",
+      "TV programme: Hit Me, Baby, One More Time",
+      "Song: Don't Stop Movin'",
+      "Related act: S Club 7",
+      "Cover performances",
+      "2005",
+      "2000s",
       "Source: https://www.ukgameshows.com/ukgs/Hit_Me_Baby_One_More_Time"
     ],
     "dailyEligible": true
@@ -1376,6 +1597,11 @@ const questions = [
       "Artist: 911",
       "Pop",
       "Television",
+      "TV programme: The Big Reunion",
+      "ITV2",
+      "Reunions",
+      "2013",
+      "2010s",
       "Source: https://www.tdpromo.com/artist/911-boyband/"
     ],
     "dailyEligible": true
