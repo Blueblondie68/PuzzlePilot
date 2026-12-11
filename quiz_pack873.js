@@ -19,6 +19,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "History",
+      "Atlanta",
+      "Georgia",
+      "United States",
+      "Group formation",
       "Source: https://en.wikipedia.org/wiki/112_(band)"
     ],
     "dailyEligible": true
@@ -42,6 +46,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "History",
+      "Related act: Forte",
+      "Group names",
+      "Early career",
+      "Record label: Bad Boy",
       "Source: https://en.wikipedia.org/wiki/112_(band)"
     ],
     "dailyEligible": true
@@ -65,6 +73,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "History",
+      "Group names",
+      "Nightclubs",
+      "Name origins",
       "Source: https://en.wikipedia.org/wiki/112_(band)"
     ],
     "dailyEligible": true
@@ -88,6 +99,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Members",
+      "Member: Slim",
+      "Real names",
+      "Marvin Scandrick",
       "Source: https://en.wikipedia.org/wiki/112_(band)"
     ],
     "dailyEligible": true
@@ -111,6 +125,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Members",
+      "Member: Q Parker",
+      "Real names",
+      "Quinnes",
       "Source: https://en.wikipedia.org/wiki/112_(band)"
     ],
     "dailyEligible": true
@@ -134,6 +151,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Members",
+      "Member: Daron Jones",
+      "Original line-up",
+      "Group membership",
       "Source: https://en.wikipedia.org/wiki/112_(band)"
     ],
     "dailyEligible": true
@@ -157,6 +177,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Members",
+      "Member: Michael Keith",
+      "Member: Slim",
+      "Member: Q Parker",
+      "Member: Daron Jones",
+      "Group membership",
       "Source: https://en.wikipedia.org/wiki/112_(band)"
     ],
     "dailyEligible": true
@@ -180,6 +205,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "History",
+      "Producer: Tim & Bob",
+      "Artist development",
+      "Early career",
+      "Record label: Bad Boy",
       "Source: https://youknowigotsoul.com/tim-kelley-interview-tim-bob-production-origins-finding-112-work-bobby-v-new-label"
     ],
     "dailyEligible": true
@@ -203,6 +232,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "History",
+      "Album: 112",
+      "Record label: Bad Boy",
+      "Debut albums",
       "Source: https://www.allmusic.com/artist/112-mn0001055285"
     ],
     "dailyEligible": true
@@ -226,6 +258,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Albums",
+      "Album: 112",
+      "Debut albums",
+      "1996",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -249,6 +285,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Singles",
+      "Song: Only You",
+      "Debut singles",
+      "Single releases",
       "Source: https://www.allmusic.com/artist/112-mn0001055285"
     ],
     "dailyEligible": true
@@ -272,6 +311,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: Come See Me",
+      "Guest rapper: Mr. Cheeks",
+      "Recording collaborations",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -295,6 +337,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Charts",
+      "Song: Cupid",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Cupid_(112_song)"
     ],
     "dailyEligible": true
@@ -318,6 +364,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Certifications",
+      "Album: 112",
+      "Debut albums",
+      "US certifications",
+      "Double platinum certification",
       "Source: https://uaagency.com/hip-hop-rb/112/"
     ],
     "dailyEligible": true
@@ -341,6 +391,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: All Cried Out",
+      "Co-subject: Allure",
+      "Recording collaborations",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -364,6 +417,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: Sky's the Limit",
+      "Co-subject: The Notorious B.I.G.",
+      "Related album: Life After Death",
+      "Guest appearances",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -387,6 +444,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: Right Here Waiting",
+      "Co-subject: Monica",
+      "Related album: The Boy Is Mine",
+      "Recording collaborations",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -410,6 +471,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Albums",
+      "Album: Room 112",
+      "Studio albums",
+      "Release order",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -433,6 +497,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: Love Me",
+      "Guest rapper: Mase",
+      "Recording collaborations",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -456,6 +523,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: Anywhere",
+      "Guest rapper: Lil' Zane",
+      "Recording collaborations",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -479,6 +549,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Charts",
+      "Album: Room 112",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -502,6 +576,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Albums",
+      "Album: Part III",
+      "Studio albums",
+      "2001",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
     ],
     "dailyEligible": true
@@ -525,6 +603,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Production",
+      "Album: Part III",
+      "Member: Daron Jones",
+      "Producer: Daron Jones",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
     ],
     "dailyEligible": true
@@ -548,6 +630,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Charts",
+      "Album: Part III",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
     ],
     "dailyEligible": true
@@ -571,6 +657,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Charts",
+      "Album: Part III",
+      "Song: It's Over Now",
+      "US R&B chart",
+      "Number-one singles",
+      "Chart milestones",
       "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
     ],
     "dailyEligible": true
@@ -594,6 +685,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Samples",
+      "Song: It's Over Now",
+      "Related song: White Lines",
+      "Songwriter: Melvin Glover",
+      "Songwriter: Sylvia Robinson",
+      "Interpolations",
       "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
     ],
     "dailyEligible": true
@@ -617,6 +713,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Charts",
+      "Song: It's Over Now",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
     ],
     "dailyEligible": true
@@ -640,6 +740,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Charts",
+      "Song: Peaches & Cream",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/songs/112-peaches-cream/"
     ],
     "dailyEligible": true
@@ -663,6 +766,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Awards",
+      "Song: Peaches & Cream",
+      "Grammy Awards",
+      "Best R&B Performance by a Duo or Group with Vocal",
+      "Award nominations",
+      "2002",
       "Source: https://www.grammy.com/songs/peaches-cream/"
     ],
     "dailyEligible": true
@@ -686,6 +794,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Charts",
+      "Song: Dance with Me",
+      "ARIA singles chart",
+      "Australian singles chart",
+      "Chart positions",
+      "2002",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -709,6 +822,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Remixes",
+      "Song: Dance with Me",
+      "Album: Part III",
+      "Gold Remix Edition",
+      "Guest rapper: Beanie Sigel",
+      "Club mixes",
       "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
     ],
     "dailyEligible": true
@@ -732,6 +850,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Certifications",
+      "Album: Part III",
+      "UK certifications",
+      "Silver certification",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -755,6 +876,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Albums",
+      "Album: Hot & Wet",
+      "Studio albums",
+      "Release order",
       "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
     ],
     "dailyEligible": true
@@ -778,6 +902,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: Na Na Na Na",
+      "Guest artist: Super Cat",
+      "Dancehall collaborations",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -801,6 +928,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Album: Hot & Wet",
+      "Song: Hot & Wet",
+      "Guest rapper: Ludacris",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -824,6 +954,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Singles",
+      "Album: Hot & Wet",
+      "Song: Right Here for U",
+      "US R&B chart",
+      "2004",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -847,6 +982,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "History",
+      "Album: Pleasure & Pain",
+      "Record label: Def Soul",
+      "2005",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -870,6 +1009,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Charts",
+      "Album: Pleasure & Pain",
+      "Song: U Already Know",
+      "US R&B chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -893,6 +1036,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Charts",
+      "Album: Pleasure & Pain",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -916,6 +1063,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Albums",
+      "Album: Q, Mike, Slim, Daron",
+      "Studio albums",
+      "2017",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -939,6 +1090,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "History",
+      "Album: Q, Mike, Slim, Daron",
+      "Record label: eOne Music",
+      "2017",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -962,6 +1117,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: Both of Us",
+      "Co-subject: Jagged Edge",
+      "Recording collaborations",
       "Source: https://en.wikipedia.org/wiki/Q,_Mike,_Slim,_Daron"
     ],
     "dailyEligible": true
@@ -985,6 +1143,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "History",
+      "Album: Pleasure & Pain",
+      "Album: Q, Mike, Slim, Daron",
+      "Release intervals",
+      "Studio albums",
       "Source: https://parlemag.com/2017/10/112-q-mike-slim-daron-tracklist/"
     ],
     "dailyEligible": true
@@ -1008,6 +1170,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Singles",
+      "Song: One More Try",
+      "Non-album singles",
+      "2015",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -1031,6 +1197,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Singles",
+      "Song: Strawberry",
+      "Song titles",
+      "2017",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -1054,6 +1224,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "EPs",
+      "EP: Forever",
+      "2020",
+      "2020s",
       "Source: https://music.apple.com/us/album/forever/1530292822"
     ],
     "dailyEligible": true
@@ -1077,6 +1250,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Members",
+      "EP: Forever",
+      "Member: Slim",
+      "Member: Michael Keith",
+      "Recording line-up",
       "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
     ],
     "dailyEligible": true
@@ -1100,6 +1277,12 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Singles",
+      "Song: Spend It All",
+      "Missing Title",
+      "Missing words",
+      "Song titles",
+      "2020",
+      "2020s",
       "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
     ],
     "dailyEligible": true
@@ -1123,6 +1306,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: Hey Luv (Anything)",
+      "Co-subject: Mobb Deep",
+      "Recording collaborations",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -1146,6 +1332,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Song: Callin' Me",
+      "Co-subject: Lil' Zane",
+      "Guest appearances",
       "Source: https://en.wikipedia.org/wiki/112_discography"
     ],
     "dailyEligible": true
@@ -1169,6 +1358,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Production",
+      "Album: 112",
+      "Producer: Stevie J",
+      "Opening tracks",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/112_(album)"
     ],
     "dailyEligible": true
@@ -1192,6 +1385,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Solo",
+      "Member: Michael Keith",
+      "Related artist: Dangerus",
+      "Related song: She's My Superstar",
+      "Related song: Sexy",
+      "Solo releases",
       "Source: https://wbssmedia.com/artists/detail/3182"
     ],
     "dailyEligible": true
@@ -1215,6 +1413,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Solo",
+      "Member: Slim",
+      "Related album: Love's Crazy",
+      "Debut solo albums",
+      "2008",
+      "2000s",
       "Source: https://www.allmusic.com/artist/slim-mn0000023160"
     ],
     "dailyEligible": true
@@ -1238,6 +1441,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Solo",
+      "Member: Slim",
+      "Related song: So Fly",
+      "Debut solo singles",
       "Source: https://www.allmusic.com/artist/slim-mn0000023160"
     ],
     "dailyEligible": true
@@ -1261,6 +1467,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Tours",
+      "Tour: Room 112 Tour",
+      "2025",
+      "2026",
+      "2020s",
       "Source: https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour"
     ],
     "dailyEligible": true
@@ -1284,6 +1494,10 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Tours",
+      "Tour: Room 112 Tour",
+      "Related act: Total",
+      "Related artist: Case",
+      "Joint tours",
       "Source: https://ratedrnb.com/2025/08/112-announces-room-112-tour-dates-with-total-and-case/"
     ],
     "dailyEligible": true
@@ -1307,6 +1521,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Collaborations",
+      "Album: Room 112",
+      "Song: The Only One",
+      "Guest rapper: Lil' Kim",
       "Source: https://en.wikipedia.org/wiki/Room_112"
     ],
     "dailyEligible": true
@@ -1330,6 +1547,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Production",
+      "Album: Room 112",
+      "Song: So Much Love",
+      "Producer: Stevie J",
+      "Interludes",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/Room_112"
     ],
     "dailyEligible": true
@@ -1353,6 +1575,11 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Production",
+      "Album: Room 112",
+      "Song: Be with You",
+      "Producer: Sean Combs",
+      "Producer: Younglord",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/Room_112"
     ],
     "dailyEligible": true
@@ -1376,6 +1603,9 @@ const questions = [
       "Artist: 112",
       "R&B",
       "Production",
+      "Song: Love Me",
+      "Producer: Leslie Brathwaite",
+      "Recording credits",
       "Source: https://music.apple.com/us/song/79039095"
     ],
     "dailyEligible": true
