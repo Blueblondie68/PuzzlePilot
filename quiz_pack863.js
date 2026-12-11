@@ -1561,6 +1561,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Singles",
+      "Album: 5SOS5",
+      "Song: Complete Mess",
+      "Lead singles",
+      "2022",
+      "2020s",
       "Source: https://www.allmusic.com/artist/5-seconds-of-summer-mn0003185359/biography"
     ],
     "dailyEligible": true
@@ -1583,6 +1588,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "UK albums chart",
+      "Number-one albums",
+      "Chart records",
+      "2025",
+      "2020s",
       "Source: https://www.officialcharts.com/chart-news/5-seconds-of-summer-everyones-a-star-number-1-album/"
     ],
     "dailyEligible": true
@@ -1605,6 +1615,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Song: Good Girls",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
     ],
     "dailyEligible": true
@@ -1627,6 +1640,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Song: She's Kinda Hot",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
     ],
     "dailyEligible": true
@@ -1649,6 +1665,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "Album: Everyone's a Star!",
+      "ARIA Awards",
+      "Best Group",
+      "Award nominations",
+      "2026",
+      "2020s",
       "Source: https://www.aria.com.au/awards/news/tame-impala-tops-the-40th-aria-awards"
     ],
     "dailyEligible": true
@@ -1671,6 +1693,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "ARIA Awards",
+      "Best Group",
+      "Related act: DMA'S",
+      "Award nominations",
+      "2026",
+      "2020s",
       "Source: https://www.aria.com.au/awards/news/tame-impala-tops-the-40th-aria-awards"
     ],
     "dailyEligible": true
@@ -1693,6 +1721,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "American Music Awards",
+      "New Artist of the Year",
+      "Award winners",
+      "2014",
+      "2010s",
       "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
     ],
     "dailyEligible": true
@@ -1715,6 +1748,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "Song: She Looks So Perfect",
+      "MTV Video Music Awards",
+      "Artist to Watch",
+      "Award nominations",
+      "2014",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -1737,6 +1776,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Production",
+      "Album: Youngblood",
+      "Producer: Carl and Rami",
+      "Songwriting",
+      "Recording credits",
       "Source: https://5sos.com/products/youngblood-cd"
     ],
     "dailyEligible": true
@@ -1759,6 +1802,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Production",
+      "Album: Calm",
+      "Producer: Andrew Watt",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/Calm_(album)"
     ],
     "dailyEligible": true
@@ -1781,6 +1827,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Releases",
+      "Album: Calm",
+      "Record label: Interscope Records",
+      "Recording contracts",
       "Source: https://5sos.com/products/calm-vinyl"
     ],
     "dailyEligible": true
@@ -1803,6 +1852,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Collaborations",
+      "Album: 5SOS5",
+      "Song: Older",
+      "Member: Luke Hemmings",
+      "Guest vocalist: Sierra Deaton",
+      "Duets",
       "Source: https://music.apple.com/us/album/5sos5/1620992558"
     ],
     "dailyEligible": true
@@ -1825,6 +1879,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Albums",
+      "Album: 5SOS5",
+      "Song: Best Friends",
+      "Album tracks",
       "Source: https://music.apple.com/us/album/5sos5/1620992558"
     ],
     "dailyEligible": true
@@ -1847,6 +1904,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Albums",
+      "Album: Calm",
+      "Song: No Shame",
+      "Song: Old Me",
+      "Album tracks",
       "Source: https://5sos.com/products/calm-vinyl"
     ],
     "dailyEligible": true
@@ -1869,6 +1930,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Albums",
+      "Album: Youngblood",
+      "Song: Valentine",
+      "Song: Talk Fast",
+      "Album tracks",
       "Source: https://5sos.com/products/youngblood-cd"
     ],
     "dailyEligible": true
@@ -1891,6 +1956,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Collaborations",
+      "Album: 5 Seconds of Summer",
+      "Related act: Good Charlotte",
+      "Songwriter: Madden brothers",
+      "Debut albums",
       "Source: https://www.capitalfm.com/artists/5-seconds-of-summer/news/album-release/"
     ],
     "dailyEligible": true
@@ -1913,6 +1982,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: English Love Affair",
+      "Missing words",
+      "Song titles",
       "Source: https://www.capitalfm.com/artists/5-seconds-of-summer/news/album-release/"
     ],
     "dailyEligible": true
@@ -1935,6 +2007,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: If Walls Could Talk",
+      "Missing words",
+      "Song titles",
       "Source: https://music.apple.com/us/album/youngblood/1369109843"
     ],
     "dailyEligible": true
@@ -1957,6 +2032,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: Woke Up in Japan",
+      "Missing words",
+      "Song titles",
       "Source: https://5sos.com/products/youngblood-cd"
     ],
     "dailyEligible": true
@@ -1979,6 +2057,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "EPs",
+      "EP: Somewhere New",
+      "Song: Out of My Limit",
+      "Track listings",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
     ],
     "dailyEligible": true
@@ -2001,6 +2082,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "EPs",
+      "EP: Unplugged",
+      "Acoustic recordings",
+      "Early releases",
+      "2012",
+      "2010s",
       "Source: https://music.apple.com/us/album/unplugged-ep/1440899778"
     ],
     "dailyEligible": true
@@ -2023,6 +2109,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Collaborations",
+      "Song: Take What You Want",
+      "Co-subject: One OK Rock",
+      "Joint recordings",
+      "Japanese rock",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -2045,6 +2135,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Charts",
+      "Album: Youngblood",
+      "Billboard 200",
+      "US albums chart",
+      "Number-one albums",
+      "Chart records",
       "Source: https://5sos.com/products/calm-vinyl"
     ],
     "dailyEligible": true
@@ -2067,6 +2162,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Singles",
+      "Album: 5 Seconds of Summer",
+      "Song: Don't Stop",
+      "Single releases",
+      "Release order",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)"
     ],
     "dailyEligible": true
@@ -2089,6 +2188,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "BRIT Awards",
+      "International Group",
+      "Related act: Foo Fighters",
+      "Award nominations",
+      "2015",
+      "2010s",
       "Source: https://www.brits.co.uk/news/2015/foo-fighters-win-international-group-at-the-brit-awards-2015/"
     ],
     "dailyEligible": true
@@ -2111,6 +2216,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "Song: She's Kinda Hot",
+      "MTV Video Music Awards",
+      "Song of the Summer",
+      "Award winners",
+      "2015",
+      "2010s",
       "Source: https://www.universalmusic.ca/2015/11/02/5sos-claim-1-album-this-week-w-sounds-good-feels-good/"
     ],
     "dailyEligible": true
@@ -2133,6 +2244,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "Song: Don't Stop",
+      "MTV Video Music Awards",
+      "Best Lyric Video",
+      "Award winners",
+      "2014",
+      "2010s",
       "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
     ],
     "dailyEligible": true
@@ -2155,6 +2272,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "People's Choice Awards",
+      "Favourite Breakthrough Artist",
+      "Award winners",
+      "2015",
+      "2010s",
       "Source: https://www.universalmusic.ca/2015/11/02/5sos-claim-1-album-this-week-w-sounds-good-feels-good/"
     ],
     "dailyEligible": true
@@ -2177,6 +2299,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "Kerrang! Awards",
+      "Best International Newcomer",
+      "Music magazines",
+      "Award winners",
+      "2014",
+      "2010s",
       "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
     ],
     "dailyEligible": true
@@ -2199,6 +2327,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Live releases",
+      "Video release: How Did We End Up Here?",
+      "Venue: Wembley Arena",
+      "London",
+      "Concert DVDs",
       "Source: https://tv.apple.com/gb/movie/how-did-we-end-up-here-live-at-wembley-arena/umc.cmc.5mj2v2gkihhjxc1x6882gljb7"
     ],
     "dailyEligible": true
@@ -2221,6 +2353,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Tours",
+      "Tour: Rock Out with Your Socks Out",
+      "Headlining tours",
+      "2015",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/Rock_Out_with_Your_Socks_Out_Tour"
     ],
     "dailyEligible": true
@@ -2243,6 +2379,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Tours",
+      "Album: Sounds Good Feels Good",
+      "Tour: Sounds Live Feels Live",
+      "World tours",
+      "2016",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/Sounds_Live_Feels_Live_World_Tour"
     ],
     "dailyEligible": true
@@ -2265,6 +2406,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Tours",
+      "Tour: Meet You There",
+      "Live album: Meet You There",
+      "World tours",
+      "2018",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/Meet_You_There_Tour"
     ],
     "dailyEligible": true
@@ -2287,6 +2433,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Tours",
+      "Tour: Take My Hand World Tour",
+      "Tour: No Shame Tour",
+      "Alternative tour names",
       "Source: https://en.wikipedia.org/wiki/Take_My_Hand_World_Tour"
     ],
     "dailyEligible": true
@@ -2309,6 +2458,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Tours",
+      "Tour: Take My Hand World Tour",
+      "Dublin",
+      "Ireland",
+      "Tour opening shows",
+      "2022",
+      "2020s",
       "Source: https://en.wikipedia.org/wiki/Take_My_Hand_World_Tour"
     ],
     "dailyEligible": true
@@ -2331,6 +2486,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Tours",
+      "Tour: The 5 Seconds of Summer Show",
+      "World tours",
+      "2023",
+      "2020s",
       "Source: https://www.bmg.com/news/5-seconds-of-summer-live-album-the-feeling-of-falling-upwards"
     ],
     "dailyEligible": true
@@ -2353,6 +2512,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Ashton Irwin",
+      "Related album: Blood on the Drums",
+      "Solo albums",
+      "2024",
+      "2020s",
       "Source: https://www.bmg.com/news/Ashton-Irwin-of-5-Seconds-of-Summer-announces-second-studio-album-"
     ],
     "dailyEligible": true
@@ -2375,6 +2539,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Ashton Irwin",
+      "Related album: Blood on the Drums",
+      "The Thorns",
+      "The Roses",
+      "Album structure",
+      "Solo albums",
       "Source: https://www.bmg.com/news/Ashton-Irwin-of-5-Seconds-of-Summer-announces-second-studio-album-"
     ],
     "dailyEligible": true
@@ -2397,6 +2567,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Luke Hemmings",
+      "Related EP: Boy",
+      "Solo releases",
+      "2024",
+      "2020s",
       "Source: https://www.sonymusic.ca/press_release/luke-hemmings-releases-ep-boy"
     ],
     "dailyEligible": true
@@ -2419,6 +2594,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Production",
+      "Member: Luke Hemmings",
+      "Related EP: Boy",
+      "Producer: Sammy Witte",
+      "Solo recording credits",
       "Source: https://www.sonymusic.ca/press_release/luke-hemmings-releases-ep-boy"
     ],
     "dailyEligible": true
@@ -2441,6 +2620,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Member: Luke Hemmings",
+      "Related EP: Boy",
+      "UK albums chart",
+      "Chart positions",
+      "Solo releases",
       "Source: https://www.officialcharts.com/artist/60854/luke-hemmings/"
     ],
     "dailyEligible": true
@@ -2463,6 +2647,13 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Luke Hemmings",
+      "Related album: When Facing the Things We Turn Away From",
+      "Australian albums chart",
+      "Number-one albums",
+      "Solo albums",
+      "2021",
+      "2020s",
       "Source: https://www.aria.com.au/charts/news/5sos-luke-hemmings-claims-debut-solo-aria-1-album"
     ],
     "dailyEligible": true
@@ -2485,6 +2676,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "2026 releases",
+      "Album: Everyone's a Star!",
+      "Song: Evolve",
+      "EP: CLUBSOS VOL. 1",
+      "Dance remixes",
+      "2026",
+      "2020s",
       "Source: https://www.qobuz.com/dk-en/album/evolve-5-seconds-of-summer/keh4dbtrr9k8o"
     ],
     "dailyEligible": true
@@ -2507,6 +2704,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "2026 releases",
+      "EP: CLUBSOS VOL. 1",
+      "Track counts",
+      "Dance remixes",
+      "2026",
+      "2020s",
       "Source: https://music.apple.com/us/album/clubsos-vol-1-ep/6820274859"
     ],
     "dailyEligible": true
@@ -2529,6 +2731,13 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Charts",
+      "Album: Youngblood",
+      "Song: Youngblood",
+      "Australian singles chart",
+      "Year-end charts",
+      "Bestselling singles",
+      "2018",
+      "2010s",
       "Source: https://www.aria.com.au/charts/news/aria-announces-2018-end-of-year-charts"
     ],
     "dailyEligible": true
@@ -2551,6 +2760,12 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "Album: Youngblood",
+      "ARIA Awards",
+      "Best Group",
+      "Award winners",
+      "2018",
+      "2010s",
       "Source: https://www.aria.com.au/awards/news/and-the-aria-award-goes-to"
     ],
     "dailyEligible": true
@@ -2573,6 +2788,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Cover versions",
+      "Album: LIVESOS",
+      "Song: What I Like About You",
+      "Related act: The Romantics",
+      "Live recordings",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -2595,6 +2814,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Song: Want You Back",
+      "UK singles chart",
+      "Chart positions",
+      "2018",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
     ],
     "dailyEligible": true
@@ -2617,6 +2841,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Song: Easier",
+      "UK singles chart",
+      "Chart positions",
+      "2019",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
     ],
     "dailyEligible": true
@@ -2639,6 +2868,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Album: LIVESOS",
+      "UK albums chart",
+      "Chart positions",
+      "Live albums",
       "Source: https://www.officialcharts.com/artist/27225/5-seconds-of-summer/"
     ],
     "dailyEligible": true
@@ -2661,6 +2894,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Releases",
+      "Album: 5SOS5",
+      "Record label: BMG",
+      "Release history",
       "Source: https://www.bmg.com/news/5-seconds-of-summer-live-album-the-feeling-of-falling-upwards"
     ],
     "dailyEligible": true
@@ -2683,6 +2919,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Singles",
+      "Album: 5 Seconds of Summer",
+      "Song: Don't Stop",
+      "Song: Amnesia",
+      "Release order",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)"
     ],
     "dailyEligible": true
@@ -2705,6 +2945,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: Out of My Limit",
+      "Missing words",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
     ],
     "dailyEligible": true
@@ -2727,6 +2970,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: Heartbreak Girl",
+      "Missing words",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_(album)"
     ],
     "dailyEligible": true
@@ -2749,6 +2995,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Live performances",
+      "Song: Youngblood",
+      "ARIA Awards",
+      "Opening performances",
+      "2018",
+      "2010s",
       "Source: https://www.theguardian.com/music/live/2018/nov/28/aria-awards-2018-red-carpet-5-seconds-of-summer-amy-shark-courtney-barnett-all-winners-live?filterKeyEvents=false&page=with%3Ablock-5bfe58efe4b0de80e896e094"
     ],
     "dailyEligible": true
@@ -2767,11 +3018,15 @@ const questions = [
     "correctAnswer": "5 Seconds of Summer",
     "difficulty": "Medium",
     "tags": [
-      "5 Seconds of Summer",
       "Music",
       "Picture Identification",
-      "Artist: 5 Seconds of Summer",
-      "Picture Round"
+      "Picture Round",
+      "Depicted act: 5 Seconds of Summer",
+      "Venue: The Forum",
+      "Concert photography",
+      "Live performances",
+      "2014",
+      "2010s"
     ],
     "picture": {
       "file": "pp_ffe33cf9ec44.jpg"
