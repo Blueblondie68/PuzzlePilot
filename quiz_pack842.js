@@ -13044,6 +13044,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Rain",
+      "Song: Open Your Heart",
+      "Album: True Blue",
+      "UK releases",
+      "CD singles",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13066,6 +13071,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Secret",
+      "Song: Let Down Your Guard",
+      "Remix: Rough Mix Edit",
+      "Non-album tracks",
+      "UK releases",
+      "CD singles",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13088,6 +13099,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Secret",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/bedtime-stories"
     ],
     "dailyEligible": true
@@ -13110,6 +13125,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Bedtime Story",
+      "Remixer: Orbital",
+      "UK releases",
+      "CD singles",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13132,6 +13151,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Human Nature",
+      "Remix: Runaway Club Mix",
+      "UK releases",
+      "CD singles",
+      "1995",
+      "1990s",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13154,6 +13179,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live recordings",
+      "Song: Oh Father",
+      "Song: Why's It So Hard",
+      "Tour: The Girlie Show",
+      "UK releases",
+      "CD singles",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13176,6 +13206,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Evita",
+      "Song: You Must Love Me",
+      "Song: Rainbow High",
+      "UK releases",
+      "CD singles",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13198,6 +13233,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Frozen",
+      "Remixer: Stereo MC's",
+      "UK releases",
+      "CD singles",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13220,6 +13259,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Album: Ray of Light",
+      "Song: Sky Fits Heaven",
+      "Song: Drowned World/Substitute for Love",
+      "Remixer: Sasha",
+      "Remixer: Victor Calderone",
+      "UK releases",
+      "CD singles",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13242,6 +13288,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Nothing Really Matters",
+      "Remixer: Kruder & Dorfmeister",
+      "Electronic music",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13264,6 +13313,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Don't Tell Me",
+      "Song: Cyber-Raga",
+      "UK releases",
+      "CD singles",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13286,6 +13339,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Music",
+      "Remix: BA 12 Mix",
+      "Remixer: Groove Armada",
+      "Dance music",
       "Source: https://www.45cat.com/cdsingle/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -13308,6 +13365,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Finally Enough Love",
+      "Engineer: Mike Dean",
+      "Audio mastering",
+      "Compilation albums",
+      "2022",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today"
     ],
     "dailyEligible": true
@@ -13330,6 +13393,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Album: Finally Enough Love",
+      "Song: Medellín",
+      "Remix: Madame X in the Sphinx Mix",
       "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today"
     ],
     "dailyEligible": true
@@ -13352,6 +13418,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remix albums",
+      "Album: Veronica Electronica",
+      "Track counts",
+      "Remix projects",
+      "2025",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today"
     ],
     "dailyEligible": true
@@ -13374,6 +13445,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Rock & Roll Hall of Fame",
+      "Inductions",
+      "Career milestones",
+      "2008",
+      "2000s",
       "Source: https://rockhall.com/inductees/madonna/"
     ],
     "dailyEligible": true
@@ -13396,6 +13472,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Rock & Roll Hall of Fame",
+      "Related artist: Justin Timberlake",
+      "Induction ceremonies",
       "Source: https://www.madonna.com/blogs/news/madonna-and-her-rockandroll-hall-of-fame-induction",
       "Source: https://rockhall.com/inductees/madonna/"
     ],
@@ -13419,6 +13498,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Rock & Roll Hall of Fame",
+      "Related act: Iggy Pop and the Stooges",
+      "Song: Burning Up",
+      "Song: Ray of Light",
+      "Tribute performances",
       "Source: https://www.cbsnews.com/news/madonna-has-her-say-at-rock-hall-ceremony/"
     ],
     "dailyEligible": true
@@ -13441,6 +13525,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Live Aid",
+      "Philadelphia",
+      "United States",
+      "Benefit concerts",
+      "1985",
+      "1980s",
       "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html"
     ],
     "dailyEligible": true
@@ -13463,6 +13553,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Live Aid",
+      "Song: Love Makes the World Go Round",
+      "Closing songs",
+      "Benefit concerts",
+      "1985",
+      "1980s",
       "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html"
     ],
     "dailyEligible": true
@@ -13485,6 +13581,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Live Aid",
+      "Related artist: Bette Midler",
+      "Philadelphia",
+      "Benefit concerts",
       "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html"
     ],
     "dailyEligible": true
@@ -13507,6 +13607,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Live 8",
+      "Song: Like a Prayer",
+      "Venue: Hyde Park",
+      "London",
+      "Opening songs",
+      "2005",
+      "2000s",
       "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
       "Source: https://www.mad-eyes.net/tours/live-8/",
       "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html"
@@ -13531,6 +13638,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Live performances",
+      "Live 8",
+      "London",
+      "Guest act: London Community Gospel Choir",
+      "Benefit concerts",
+      "Gospel",
       "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
       "Source: https://www.mad-eyes.net/tours/live-8/",
       "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html"
@@ -13555,6 +13667,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Books",
+      "Book: The English Roses",
+      "Children's books",
+      "Writing career",
+      "2003",
+      "2000s",
       "Source: https://www.theguardian.com/books/2003/mar/03/news.madonna",
       "Source: https://www.madonna.com/blogs/news/the-adventures-of-abdi-press-release"
     ],
@@ -13578,6 +13695,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Books",
+      "Book: Lotsa de Casha",
+      "Children's books",
+      "Writing career",
+      "2005",
+      "2000s",
       "Source: https://www.mad-eyes.net/news/2004/04_11.htm",
       "Source: https://www.madonna.com/blogs/news/madonnas-lotsa-de-casha-goes-on-sale-june-7th"
     ],
@@ -13601,6 +13723,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Beautiful Stranger",
+      "Co-subject: William Orbit",
+      "Grammy Awards",
+      "Award winners",
+      "Film songs",
+      "2000",
+      "2000s",
       "Source: https://www.madonna.com/products/beautiful-stranger",
       "Source: https://www.grammy.com/awards/categories/best-song-written-for-a-motion-picture-television-or-other-visual-media/2000/"
     ],
@@ -13624,6 +13753,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Me Against the Music",
+      "Co-subject: Britney Spears",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
     ],
     "dailyEligible": true
@@ -13646,6 +13779,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Popular",
+      "UK singles chart",
+      "Top 10 singles",
+      "Chart records",
+      "2023",
+      "2024",
+      "2020s",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/"
     ],
     "dailyEligible": true
@@ -13668,6 +13808,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Song: Popular",
+      "TV programme: The Idol",
+      "Co-subject: The Weeknd",
+      "Co-subject: Playboi Carti",
+      "Television soundtracks",
       "Source: https://www.officialcharts.com/chart-news/the-weeknd-madonna-playboi-carti-top-official-trending-chart-with-popular/"
     ],
     "dailyEligible": true
@@ -13690,6 +13835,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Levitating",
+      "Co-subject: Dua Lipa",
+      "Co-subject: Missy Elliott",
+      "Remixes",
+      "2020",
+      "2020s",
       "Source: https://www.officialcharts.com/chart-news/dua-lipa-announces-levitating-remix-featuring-madonna-and-missy-elliott__30336/"
     ],
     "dailyEligible": true
@@ -13712,6 +13863,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Levitating",
+      "Album: Club Future Nostalgia",
+      "Co-subject: Dua Lipa",
+      "Co-subject: Missy Elliott",
+      "Remix albums",
       "Source: https://www.thelineofbestfit.com/news/latest-news/dua-lipa-missy-elliott-madonna-the-blessed-madonna-remix-levitating",
       "Source: https://store.warnermusic.com.au/products/future-nostalgia-2cd"
     ],
@@ -13735,6 +13891,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
+      "Song: Love Don't Live Here Anymore",
+      "Missing words",
+      "Song titles",
       "Source: https://www.madonna.com/products/something-to-remember"
     ],
     "dailyEligible": true
@@ -13757,6 +13916,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
+      "Album: American Life",
+      "Song: Nobody Knows Me",
+      "Missing words",
+      "Song titles",
       "Source: https://www.madonna.com/products/american-life"
     ],
     "dailyEligible": true
@@ -13779,6 +13942,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
+      "Album: American Life",
+      "Song: Love Profusion",
+      "Missing words",
+      "Song titles",
       "Source: https://www.madonna.com/products/american-life"
     ],
     "dailyEligible": true
@@ -13801,6 +13968,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
+      "Album: MDNA",
+      "Song: Beautiful Killer",
+      "Missing words",
+      "Song titles",
       "Source: https://www.madonna.com/products/mdna"
     ],
     "dailyEligible": true
@@ -13823,6 +13994,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
+      "Album: Rebel Heart",
+      "Song: Borrowed Time",
+      "Missing words",
+      "Song titles",
       "Source: https://www.madonna.com/products/rebel-heart"
     ],
     "dailyEligible": true
@@ -13845,6 +14020,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Missing-word titles",
+      "Album: Rebel Heart",
+      "Song: Graffiti Heart",
+      "Deluxe editions",
+      "Missing words",
+      "Song titles",
       "Source: https://www.madonna.com/products/rebel-heart"
     ],
     "dailyEligible": true
@@ -13867,6 +14047,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Album: MDNA",
+      "Song: Give Me All Your Luvin'",
+      "Remix: Party Rock Remix",
+      "Co-subject: LMFAO",
+      "Deluxe editions",
       "Source: https://www.madonna.com/products/mdna",
       "Source: https://open.spotify.com/album/10Yq0ZAIq7QWclNqD6ZV3m"
     ],
@@ -13890,6 +14075,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Frozen",
+      "Remixer: Sickick",
+      "TikTok",
+      "Viral recordings",
+      "2021",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
       "Source: https://www.thefader.com/2022/03/03/fireboy-dml-sickick-remix-madonna-frozen"
     ],
@@ -13913,6 +14104,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Frozen",
+      "Co-subject: Sickick",
+      "Co-subject: Fireboy DML",
+      "Remixes",
+      "2022",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
       "Source: https://pitchfork.com/news/madonna-teams-with-sickick-and-fireboy-dml-for-new-frozen-remix/"
     ],
@@ -13936,6 +14133,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Frozen",
+      "Co-subject: Sickick",
+      "Co-subject: 070 Shake",
+      "Remixes",
+      "2022",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
       "Source: https://music.apple.com/us/song/1616198217",
       "Source: https://musicbrainz.org/release/154ff325-e451-4f9c-b1c5-e05dc4a05184"
@@ -13960,6 +14163,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Material Gworrllllllll",
+      "Co-subject: Saucy Santana",
+      "2022",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news?page=5",
       "Source: https://www.madonna.com/blogs/news/madonna-saucy-santana-release-material-gworrlllllll"
     ],
@@ -13983,6 +14190,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: Hung Up",
+      "Co-subject: Tokischa",
+      "Remixes",
+      "2022",
+      "2020s",
       "Source: https://www.madonna.com/blogs/news/madonna-releases-new-hung-up-remix-featuring-tokischa"
     ],
     "dailyEligible": true
@@ -14005,6 +14217,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Album: Confessions II",
+      "Grammy Awards",
+      "Best Dance/Electronic Album",
+      "Award nominations",
+      "2027",
+      "2026",
+      "2020s",
       "Source: https://www.grammy.com/albums/confessions-ii/"
     ],
     "dailyEligible": true
@@ -14027,6 +14246,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Bring Your Love",
+      "Grammy Awards",
+      "Best Pop Duo/Group Performance",
+      "Award nominations",
+      "2027",
+      "2026",
+      "2020s",
       "Source: https://www.grammy.com/songs/bring-your-love/",
       "Source: https://www.grammy.com/albums/confessions-ii/",
       "Source: https://www.grammy.com/artists/madonna/5068/"
@@ -14051,6 +14277,14 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Album: Confessions II",
+      "Song: I Feel So Free",
+      "Grammy Awards",
+      "Best Dance/Electronic Recording",
+      "Award nominations",
+      "2027",
+      "2026",
+      "2020s",
       "Source: https://www.grammy.com/songs/i-feel-so-free/",
       "Source: https://www.grammy.com/albums/confessions-ii/",
       "Source: https://www.grammy.com/artists/madonna/5068/"
@@ -14075,6 +14309,14 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Album: Confessions II",
+      "Song: Danceteria",
+      "Grammy Awards",
+      "Best Dance Pop Recording",
+      "Award nominations",
+      "2027",
+      "2026",
+      "2020s",
       "Source: https://www.grammy.com/songs/danceteria/"
     ],
     "dailyEligible": true
@@ -14097,6 +14339,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Danceteria",
+      "Producer: Jacques Lu Cont",
+      "Producer: Cirkut",
+      "Producer: Andrew Watt",
+      "Recording credits",
       "Source: https://www.grammy.com/songs/danceteria/"
     ],
     "dailyEligible": true
@@ -14115,11 +14362,17 @@ const questions = [
     "correctAnswer": "Madonna",
     "difficulty": "Easy",
     "tags": [
-      "Madonna",
       "Music",
       "Picture Identification",
       "Picture Round",
-      "Artist: Madonna"
+      "Depicted person: Madonna",
+      "Tour: Celebration Tour",
+      "Venue: The O2",
+      "London",
+      "Acoustic guitar",
+      "Concert photography",
+      "2023",
+      "2020s"
     ],
     "picture": {
       "file": "pp_664d473f142b.jpg"
