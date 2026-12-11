@@ -19,6 +19,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Origins",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Member: Mike Score",
+      "Early career",
+      "Previous occupations",
+      "Hairdressing",
       "Source: https://www.aflockofseagulls.org/biography.php"
     ],
     "dailyEligible": true
@@ -42,6 +49,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Line-up",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Member: Mike Score",
+      "Member: Ali Score",
+      "Band members",
+      "Drums",
+      "Family relationships",
       "Source: https://www.aflockofseagulls.org/biography.php"
     ],
     "dailyEligible": true
@@ -65,6 +80,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Line-up",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Member: Frank Maudsley",
+      "Band members",
+      "Bass guitar",
+      "Classic line-up",
       "Source: https://www.aflockofseagulls.org/biography.php"
     ],
     "dailyEligible": true
@@ -88,6 +110,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Line-up",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Member: Paul Reynolds",
+      "Band members",
+      "Guitar",
+      "Classic line-up",
       "Source: https://www.aflockofseagulls.org/biography.php"
     ],
     "dailyEligible": true
@@ -111,6 +140,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Early releases",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: (It's Not Me) Talking",
+      "Debut singles",
+      "Record producers",
+      "Producer: Bill Nelson",
       "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -134,6 +170,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Early releases",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1981",
+      "1980s",
+      "Debut singles",
+      "Song: (It's Not Me) Talking",
+      "Record labels",
+      "Cocteau",
       "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -157,6 +202,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Early releases",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Singles",
+      "Record labels",
+      "Jive",
+      "Song: Telecommunication",
       "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -180,6 +232,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: I Ran (So Far Away)",
+      "Record producers",
+      "Producer: Mike Howlett",
       "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -203,6 +261,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: I Ran (So Far Away)",
+      "Recording engineer: Mike Shipley",
+      "Member: Mike Score",
       "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -226,6 +290,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1982",
+      "1980s",
+      "Song: I Ran (So Far Away)",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -249,6 +321,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: Space Age Love Song",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -272,6 +350,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: Wishing (If I Had a Photograph of You)",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -295,6 +379,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1983",
+      "1980s",
+      "Song: Nightmares",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -318,6 +410,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: Transfer Affection",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -341,6 +439,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1983",
+      "1980s",
+      "Song: (It's Not Me) Talking",
+      "UK Singles Chart",
+      "Chart positions",
+      "Reissues",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -364,6 +471,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: The More You Live, the More You Love",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -386,7 +499,15 @@ const questions = [
       "A Flock of Seagulls",
       "Artist: A Flock of Seagulls",
       "UK music",
-      "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1985",
+      "1980s",
+      "Singles",
+      "Missing words",
+      "Song titles",
+      "Song: Who's That Girl (She's Got It)",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -410,6 +531,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: A Flock of Seagulls (1982)",
+      "Debut albums",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -433,6 +561,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Listen",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -456,6 +590,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Story of a Young Heart",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -479,6 +619,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "US charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: I Ran (So Far Away)",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/167/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -502,6 +648,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "US charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: Space Age Love Song",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/167/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -525,6 +677,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "US charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: Wishing (If I Had a Photograph of You)",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/167/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -548,6 +706,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "US charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: The More You Live, the More You Love",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/167/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -571,6 +735,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "US charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: A Flock of Seagulls (1982)",
+      "Debut albums",
+      "Billboard 200",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/167/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -594,6 +765,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "US charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Story of a Young Heart",
+      "Billboard 200",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/167/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -617,6 +794,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Awards",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1983",
+      "1980s",
+      "Grammy Awards",
+      "Award winners",
+      "Instrumental tracks",
+      "Song: D.N.A.",
       "Source: https://www.grammy.com/artists/flock-seagulls/15809/"
     ],
     "dailyEligible": true
@@ -640,6 +826,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Awards",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1984",
+      "1980s",
+      "Grammy Awards",
+      "Award nominations",
+      "Music videos",
       "Source: https://www.grammy.com/artists/flock-seagulls/15809/"
     ],
     "dailyEligible": true
@@ -663,6 +857,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Albums",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: A Flock of Seagulls (1982)",
+      "Album: Listen",
+      "Studio albums",
+      "Discography",
       "Source: https://www.cherryred.co.uk/genres/pop/listen"
     ],
     "dailyEligible": true
@@ -686,6 +887,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Albums",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1984",
+      "1980s",
+      "Album: The Story of a Young Heart",
+      "Song: The More You Live, the More You Love",
+      "Album tracks",
       "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
     ],
     "dailyEligible": true
@@ -709,6 +918,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Albums",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1986",
+      "1980s",
+      "Album: Dream Come True",
+      "Studio albums",
+      "Departures",
+      "Member: Paul Reynolds",
       "Source: https://www.aflockofseagulls.org/biography.php"
     ],
     "dailyEligible": true
@@ -732,6 +950,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Albums",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1995",
+      "1990s",
+      "Album: The Light at the End of the World",
+      "Studio albums",
+      "Missing words",
+      "Album titles",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -755,6 +982,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reunions",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2003",
+      "2000s",
+      "TV programme: Bands Reunited",
+      "VH1",
+      "Live performances",
+      "Classic line-up",
       "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
@@ -778,6 +1014,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Orchestral releases",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2018",
+      "2010s",
+      "Album: Ascension",
+      "Orchestral recordings",
+      "Related act: Prague Philharmonic Orchestra",
       "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
@@ -801,6 +1045,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Orchestral releases",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2021",
+      "2020s",
+      "Album: Ascension",
+      "Album: String Theory",
+      "Orchestral recordings",
       "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
     ],
     "dailyEligible": true
@@ -824,6 +1076,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Albums",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2024",
+      "2020s",
+      "Album: Some Dreams",
+      "Release dates",
+      "Digital releases",
+      "Bandcamp",
       "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
     ],
     "dailyEligible": true
@@ -847,6 +1108,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Albums",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Some Dreams",
+      "Digital editions",
+      "Track listings",
+      "Closing tracks",
+      "Song: Perfect",
       "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
     ],
     "dailyEligible": true
@@ -870,6 +1139,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Missing title words",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2024",
+      "2020s",
+      "Album: Some Dreams",
+      "Missing words",
+      "Song titles",
+      "Song: Valley of the Broken Dreams",
       "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
     ],
     "dailyEligible": true
@@ -893,6 +1171,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Solo career",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2014",
+      "2010s",
+      "Member: Mike Score",
+      "Solo careers",
+      "Related album: Zeebratta",
       "Source: https://www.allmusic.com/artist/a-flock-of-seagulls-mn0000567862/biography"
     ],
     "dailyEligible": true
@@ -916,6 +1202,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Later line-up",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Band members",
+      "Lead guitar",
+      "Member: Gordon Deppe",
+      "Related act: Spoons",
       "Source: https://shows.acast.com/get-to-know-them/episodes/get-to-know-them-gordon-deppe"
     ],
     "dailyEligible": true
@@ -939,6 +1232,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Song inspiration",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: I Ran (So Far Away)",
+      "Musical influences",
+      "Songwriting",
+      "Photography",
+      "UFOs",
+      "Member: Mike Score",
       "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -962,6 +1264,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Cover versions",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2000",
+      "2000s",
+      "Tribute albums",
+      "Related artist: Madonna",
+      "Song: This Used to Be My Playground",
       "Source: https://www.qobuz.com/us-en/album/virgin-voices-a-tribute-to-madonna-volume-two-various-artists/ekr3frzzx229a"
     ],
     "dailyEligible": true
@@ -985,6 +1295,16 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recent chart history",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2026",
+      "2020s",
+      "Compilation albums",
+      "Album: The Best Of (2026)",
+      "UK Independent Albums Chart",
+      "Chart positions",
+      "UK charts",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -1008,6 +1328,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: A Flock of Seagulls (1982)",
+      "Debut albums",
+      "Track listings",
+      "Opening tracks",
+      "Song: Modern Love Is Automatic",
       "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -1031,6 +1359,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: A Flock of Seagulls (1982)",
+      "Debut albums",
+      "Track listings",
+      "Closing tracks",
+      "Song: Man Made",
       "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -1054,6 +1390,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Missing title words",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: A Flock of Seagulls (1982)",
+      "Missing words",
+      "Song titles",
+      "Song: Standing in the Doorway",
       "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -1077,6 +1420,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "B-sides",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: A Flock of Seagulls (1982)",
+      "Reissues",
+      "Cherry Pop",
+      "Song: I Ran (So Far Away)",
+      "Song: Pick Me Up",
       "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -1100,6 +1451,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "B-sides",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Singles",
+      "Song: Space Age Love Song",
+      "Song: Windows",
       "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -1123,6 +1480,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "B-sides",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Singles",
+      "Song: Telecommunication",
+      "Song: Tanglimara",
       "Source: https://www.cherryred.co.uk/format/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -1146,6 +1509,16 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Early releases",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Debut singles",
+      "UK singles",
+      "7-inch singles",
+      "B-sides",
+      "Cocteau",
+      "Song: (It's Not Me) Talking",
+      "Song: Factory Music",
       "Source: https://portuguesecharts.com/showitem.asp?cat=s&interpret=A+Flock+Of+Seagulls&titel=%28It%27s+Not+Me%29+Talking"
     ],
     "dailyEligible": true
@@ -1169,6 +1542,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Listen",
+      "Song: Electrics",
+      "Song: The Traveller",
+      "Track listings",
       "Source: https://www.cherryred.co.uk/genres/pop/listen"
     ],
     "dailyEligible": true
@@ -1192,6 +1572,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Missing title words",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Listen",
+      "Missing words",
+      "Song titles",
+      "Song: Over the Border",
       "Source: https://www.cherryred.co.uk/genres/pop/listen"
     ],
     "dailyEligible": true
@@ -1215,6 +1602,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Listen",
+      "Song titles",
+      "Song: 2:30",
       "Source: https://www.cherryred.co.uk/genres/pop/listen"
     ],
     "dailyEligible": true
@@ -1238,6 +1631,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reissues",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Listen",
+      "Bonus tracks",
+      "Cherry Pop",
+      "Song: Quicksand",
       "Source: https://www.cherryred.co.uk/genres/pop/listen"
     ],
     "dailyEligible": true
@@ -1261,6 +1661,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1984",
+      "1980s",
+      "Singles",
+      "Missing words",
+      "Song titles",
+      "Song: Never Again (The Dancer)",
       "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
     ],
     "dailyEligible": true
@@ -1284,6 +1693,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Story of a Young Heart",
+      "Song: European (I Wish I Was)",
+      "Song: Over My Head",
+      "Track listings",
       "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
     ],
     "dailyEligible": true
@@ -1307,6 +1723,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Missing title words",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1984",
+      "1980s",
+      "Album: The Story of a Young Heart",
+      "Missing words",
+      "Song titles",
+      "Song: Heart of Steel",
       "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
     ],
     "dailyEligible": true
@@ -1330,6 +1755,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Remixes",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: The More You Live, the More You Love",
+      "Full Moon Mix",
+      "Reissues",
+      "Cherry Pop",
       "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
     ],
     "dailyEligible": true
@@ -1353,6 +1785,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reissues",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Story of a Young Heart",
+      "Bonus tracks",
+      "Cherry Pop",
+      "Song: Lost Control (Totally)",
       "Source: https://www.cherryred.co.uk/label/cherry-pop/the-story-of-a-young-heart"
     ],
     "dailyEligible": true
@@ -1376,6 +1815,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Dream Come True",
+      "Opening tracks",
+      "Track listings",
+      "Song: Better & Better",
       "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
     ],
     "dailyEligible": true
@@ -1399,6 +1845,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Dream Come True",
+      "Song: Heartbeat Like a Drum",
+      "Song: Hot Tonight",
+      "Track listings",
       "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
     ],
     "dailyEligible": true
@@ -1422,6 +1875,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Missing title words",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Dream Come True",
+      "Missing words",
+      "Song titles",
+      "Song: Love on Your Knees",
       "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
     ],
     "dailyEligible": true
@@ -1445,6 +1905,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reissues",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Dream Come True",
+      "Bonus tracks",
+      "Missing words",
+      "Song titles",
+      "Song: (Cosmos) The Effect of the Sun",
       "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
     ],
     "dailyEligible": true
@@ -1468,6 +1936,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Dream Come True",
+      "Record producers",
+      "Producer: Wayne Brathwaite",
+      "Member: Mike Score",
       "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
     ],
     "dailyEligible": true
@@ -1491,6 +1966,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: Heartbeat Like a Drum",
+      "Backing vocals",
+      "Guest vocalist: Beverley Skeete",
       "Source: https://www.qobuz.com/us-en/album/dream-come-true-a-flock-of-seagulls/nvro3iu5n2u58"
     ],
     "dailyEligible": true
@@ -1514,6 +1995,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Light at the End of the World",
+      "Opening tracks",
+      "Track listings",
+      "Song: Burnin' Up",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -1537,6 +2025,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Light at the End of the World",
+      "Song: Ordinary Man",
+      "Song: Walking in the Garden",
+      "Track listings",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -1560,6 +2055,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording history",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Light at the End of the World",
+      "Recording locations",
+      "Pennsylvania",
+      "United States",
+      "Member: Mike Score",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -1583,6 +2086,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reissues",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2025",
+      "2020s",
+      "Album: The Light at the End of the World",
+      "Expanded editions",
+      "Bandcamp",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -1606,6 +2117,17 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Remixes",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1995",
+      "1990s",
+      "2025",
+      "2020s",
+      "Album: The Light at the End of the World",
+      "Extended versions",
+      "Song: Hearts on Fire",
+      "Song: Say You Love Me",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -1629,6 +2151,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Album tracks",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Some Dreams",
+      "Song: Him",
+      "Song: Lovers",
+      "Track listings",
       "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
     ],
     "dailyEligible": true
@@ -1652,6 +2181,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Missing title words",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Some Dreams",
+      "Missing words",
+      "Song titles",
+      "Song: We Want It Back Again",
       "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
     ],
     "dailyEligible": true
@@ -1675,6 +2211,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Special editions",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Some Dreams",
+      "Limited editions",
+      "CD editions",
+      "Disc counts",
+      "Bandcamp",
       "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
     ],
     "dailyEligible": true
@@ -1698,6 +2242,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Special editions",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Some Dreams",
+      "Limited editions",
+      "CD editions",
+      "Instrumental tracks",
       "Source: https://aflockofseagulls.bandcamp.com/album/some-dreams-2"
     ],
     "dailyEligible": true
@@ -1721,6 +2272,17 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Archival recordings",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2023",
+      "2020s",
+      "Album: A Flock of Seagulls (1982)",
+      "Deluxe editions",
+      "BBC",
+      "Concert recordings",
+      "London",
+      "Venue: Paris Theatre",
       "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
@@ -1744,6 +2306,16 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Archival recordings",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2023",
+      "2020s",
+      "Album: A Flock of Seagulls (1982)",
+      "Deluxe editions",
+      "BBC",
+      "Radio sessions",
+      "Presenter: Janice Long",
       "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
@@ -1767,6 +2339,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reissues",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2023",
+      "2020s",
+      "Album: A Flock of Seagulls (1982)",
+      "Deluxe editions",
+      "Liner notes",
+      "Writer: John Earls",
       "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
@@ -1790,6 +2371,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Compilations",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2026",
+      "2020s",
+      "Album: The Best Of (2026)",
+      "Release dates",
       "Source: https://www.roanrecords.co.uk/product/the-best-of-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -1813,6 +2401,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Compilations",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2026",
+      "2020s",
+      "Album: The Best Of (2026)",
+      "Expanded editions",
+      "CD editions",
+      "Disc counts",
       "Source: https://www.roanrecords.co.uk/product/the-best-of-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -1836,6 +2433,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2023",
+      "2020s",
+      "Album: A Flock of Seagulls (1982)",
+      "UK Independent Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -1859,6 +2464,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2017",
+      "2010s",
+      "Album: Remixes & Rarities",
+      "Compilation albums",
+      "UK Independent Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19502/a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -1882,6 +2496,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "New Zealand charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1982",
+      "1980s",
+      "Song: I Ran (So Far Away)",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
     ],
     "dailyEligible": true
@@ -1905,6 +2527,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "New Zealand charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: Space Age Love Song",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
     ],
     "dailyEligible": true
@@ -1928,6 +2556,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "New Zealand charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1983",
+      "1980s",
+      "Song: Wishing (If I Had a Photograph of You)",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
     ],
     "dailyEligible": true
@@ -1951,6 +2587,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "New Zealand charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1984",
+      "1985",
+      "1980s",
+      "Song: The More You Live, the More You Love",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
     ],
     "dailyEligible": true
@@ -1974,6 +2619,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "New Zealand charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1983",
+      "1980s",
+      "Album: Listen",
+      "New Zealand Albums Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
     ],
     "dailyEligible": true
@@ -1997,6 +2650,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "New Zealand charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: A Flock of Seagulls (1982)",
+      "Debut albums",
+      "New Zealand Albums Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
     ],
     "dailyEligible": true
@@ -2020,6 +2680,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Certifications",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1982",
+      "1980s",
+      "Album: A Flock of Seagulls (1982)",
+      "Canadian certifications",
+      "Music Canada",
+      "Gold certifications",
       "Source: https://musiccanada.com/gold-platinum/?_gp_search=flock+of+seagulls"
     ],
     "dailyEligible": true
@@ -2043,6 +2712,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Certifications",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1984",
+      "1980s",
+      "Album: A Flock of Seagulls (1982)",
+      "Canadian certifications",
+      "Music Canada",
+      "Platinum certifications",
       "Source: https://musiccanada.com/gold-platinum/?_gp_search=flock+of+seagulls"
     ],
     "dailyEligible": true
@@ -2066,6 +2744,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Certifications",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1984",
+      "1980s",
+      "Album: Listen",
+      "Canadian certifications",
+      "Music Canada",
+      "Gold certifications",
       "Source: https://musiccanada.com/gold-platinum/?_gp_search=flock+of+seagulls"
     ],
     "dailyEligible": true
@@ -2089,6 +2776,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Orchestral recordings",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Ascension",
+      "Digital editions",
+      "Opening tracks",
+      "Song: I Ran (So Far Away)",
       "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
@@ -2112,6 +2806,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Ascension",
+      "Orchestral recordings",
+      "Related act: Prague Philharmonic Orchestra",
+      "Orchestral supervisor: James Fitzpatrick",
       "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
@@ -2135,6 +2836,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Artwork",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2018",
+      "2010s",
+      "Album: Ascension",
+      "Album artwork",
+      "Designer: Peter Reynolds",
       "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
@@ -2158,6 +2867,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Release dates",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2018",
+      "2010s",
+      "Album: Ascension",
+      "Orchestral recordings",
       "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
@@ -2181,6 +2897,11 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Orchestral recordings",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: String Theory",
+      "Related act: Slovenian Symphonic Film Orchestra",
       "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
     ],
     "dailyEligible": true
@@ -2204,6 +2925,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Ascension",
+      "Album: String Theory",
+      "Orchestral recordings",
+      "Record producers",
+      "Producer: John Bryan",
+      "Producer: Sare Havlicek",
       "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
     ],
     "dailyEligible": true
@@ -2227,6 +2957,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Orchestral recordings",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: String Theory",
+      "Digital editions",
+      "Closing tracks",
+      "Track listings",
+      "Song: Rainfall",
       "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
     ],
     "dailyEligible": true
@@ -2250,6 +2988,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Orchestral recordings",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: String Theory",
+      "Instrumental tracks",
+      "Opening tracks",
+      "Song: Loves Overture",
       "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
     ],
     "dailyEligible": true
@@ -2273,6 +3018,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Record labels",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2021",
+      "2020s",
+      "Album: String Theory",
+      "August Day Recordings",
+      "Orchestral recordings",
       "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
     ],
     "dailyEligible": true
@@ -2296,6 +3049,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Special editions",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: String Theory",
+      "Box sets",
+      "Limited editions",
+      "CD editions",
+      "Disc counts",
+      "Bandcamp",
       "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
     ],
     "dailyEligible": true
@@ -2319,6 +3081,16 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Awards",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1984",
+      "1980s",
+      "Grammy Awards",
+      "Best Video, Short Form",
+      "Award nominations",
+      "Award winners",
+      "Related act: Duran Duran",
       "Source: https://www.grammy.com/awards/categories/best-video-short-form/1984/"
     ],
     "dailyEligible": true
@@ -2342,6 +3114,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Reunions",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2004",
+      "2000s",
+      "Classic line-up",
+      "Touring",
+      "US concerts",
       "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
@@ -2365,6 +3145,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "US charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: Listen",
+      "Billboard 200",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/167/a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -2388,6 +3174,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Light at the End of the World",
+      "Guitar",
+      "Member: Ed Berner",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -2411,6 +3203,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Light at the End of the World",
+      "Bass guitar",
+      "Member: Dean Pichette",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -2434,6 +3232,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Light at the End of the World",
+      "Drums",
+      "Member: A. J. Mazzetti",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -2457,6 +3261,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Light at the End of the World",
+      "Mastering",
+      "Mastering engineer: George Marino",
+      "Sterling Sound",
       "Source: https://aflockofseagulls.bandcamp.com/album/the-light-at-the-end-of-the-world-special-edition"
     ],
     "dailyEligible": true
@@ -2480,6 +3291,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2018",
+      "2010s",
+      "Album: Ascension",
+      "Orchestral recordings",
+      "Mastering",
+      "Mastering engineer: Yuri Dent",
       "Source: https://aflockofseagulls.bandcamp.com/album/ascension"
     ],
     "dailyEligible": true
@@ -2503,6 +3323,13 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Recording credits",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: String Theory",
+      "Drums",
+      "Member: Ali Score",
+      "Guest musician: Charlie Pine",
       "Source: https://aflockofseagulls.bandcamp.com/album/string-theory"
     ],
     "dailyEligible": true
@@ -2526,6 +3353,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Compilations",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2019",
+      "2010s",
+      "Album: Inflight",
+      "Extended versions",
+      "Remixes",
       "Source: https://www.electricityclub.co.uk/a-short-conversation-with-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -2549,6 +3384,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Origins",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Band names",
+      "Name origins",
+      "Musical influences",
+      "Member: Mike Score",
+      "Related act: The Stranglers",
+      "Related song: Toiler on the Sea",
       "Source: https://www.cavernclub.com/latest-news/cavern-spotlight-mike-score-from-a-flock-of-seagulls/"
     ],
     "dailyEligible": true
@@ -2572,6 +3416,14 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Australian charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1982",
+      "1980s",
+      "Song: I Ran (So Far Away)",
+      "Australian Singles Chart",
+      "Number-one singles",
       "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
@@ -2595,6 +3447,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Awards",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "1983",
+      "1980s",
+      "Grammy Awards",
+      "Award winners",
+      "Best Rock Instrumental Performance",
+      "Song: D.N.A.",
       "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
@@ -2618,6 +3479,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "UK charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: Who's That Girl (She's Got It)",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/songs/a-flock-of-seagulls-whos-that-girl-shes-got-it/"
     ],
     "dailyEligible": true
@@ -2641,6 +3508,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "New Zealand charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Song: Transfer Affection",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
     ],
     "dailyEligible": true
@@ -2664,6 +3537,12 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "New Zealand charts",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "Album: The Story of a Young Heart",
+      "New Zealand Albums Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/a-flock-of-seagulls-4117"
     ],
     "dailyEligible": true
@@ -2687,6 +3566,15 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Compilations",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2026",
+      "2020s",
+      "Album: The Best Of (2026)",
+      "CD editions",
+      "Track counts",
+      "Track listings",
       "Source: https://www.roughtrade.com/product/a-flock-of-seagulls/the-best-of-a-flock-of-seagulls"
     ],
     "dailyEligible": true
@@ -2710,6 +3598,16 @@ const questions = [
       "Artist: A Flock of Seagulls",
       "UK music",
       "Archival recordings",
+      "New wave",
+      "Synth-pop",
+      "Bands",
+      "2023",
+      "2020s",
+      "Album: A Flock of Seagulls (1982)",
+      "Deluxe editions",
+      "BBC",
+      "Radio sessions",
+      "Presenter: John Peel",
       "Source: https://themusicuniverse.com/flock-seagulls-announce-40th-anniversary-deluxe-box-set/"
     ],
     "dailyEligible": true
