@@ -5679,7 +5679,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Lodger",
+      "Mixing",
+      "Recording studios",
+      "Record Plant",
+      "New York",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger",
       "Source: https://bsiderecords.co/david-bowie-lodger-cd-record.html"
     ],
@@ -5704,6 +5710,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album history",
+      "UK music",
+      "Album: Lodger",
+      "Working titles",
+      "Planned Accidents",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -5727,6 +5737,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Lodger",
+      "Song: Move On",
+      "Song: All the Young Dudes",
+      "Song inspiration",
+      "Recording techniques",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -5750,6 +5766,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1979",
+      "1970s",
+      "Song: Boys Keep Swinging",
+      "Song: Fantastic Voyage",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -5773,6 +5795,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: D.J.",
+      "Song: Repetition",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -5795,7 +5821,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional singles",
+      "International releases",
+      "UK music",
+      "Album: Lodger",
+      "Song: Yassassin",
+      "Turkish releases",
+      "Dutch releases",
+      "B-sides",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -5819,6 +5851,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Song titles",
+      "UK music",
+      "Album: Lodger",
+      "Song: Yassassin",
+      "Turkish language",
+      "Title meanings",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -5841,7 +5878,16 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Archival releases",
+      "Archive releases",
+      "UK music",
+      "1979",
+      "1991",
+      "1970s",
+      "1990s",
+      "Album: Lodger",
+      "Song: I Pray, Olé",
+      "Reissues",
+      "Bonus tracks",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
@@ -5865,6 +5911,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Song: Red Money",
+      "Song: Sister Midnight",
+      "Co-subject: Iggy Pop",
+      "Reused recordings",
       "Source: https://www.davidbowie.com/2004/2004/12/05/iggy-pop-south-bank-show-special-tonight"
     ],
     "dailyEligible": true
@@ -5888,6 +5939,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "1977",
+      "1970s",
+      "Album: The Idiot",
+      "Album: Low",
+      "Co-subject: Iggy Pop",
+      "Release history",
       "Source: https://www.davidbowie.com/blog/2017/3/18/iggys-the-idiot-is-forty-today"
     ],
     "dailyEligible": true
@@ -5909,8 +5967,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "Album: The Idiot",
+      "Related artist: Iggy Pop",
+      "Mixing",
+      "Producer: Tony Visconti",
       "Source: https://www.davidbowie.com/blog/2017/3/18/iggys-the-idiot-is-forty-today"
     ],
     "dailyEligible": true
@@ -5932,8 +5993,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Lust for Life",
+      "Co-subject: Iggy Pop",
+      "Producer: Colin Thurston",
+      "Production pseudonyms",
+      "Alias: Bewlay Bros.",
       "Source: https://www.davidbowie.com/blog?offset=1506458340184"
     ],
     "dailyEligible": true
@@ -5955,8 +6021,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Lust for Life",
+      "Co-subject: Iggy Pop",
+      "Ukulele",
+      "Musical instruments",
       "Source: https://www.davidbowie.com/blog?offset=1506458340184"
     ],
     "dailyEligible": true
@@ -5980,6 +6050,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Song: The Passenger",
+      "Album: Low",
+      "Related artist: Iggy Pop",
+      "Songwriter: Ricky Gardiner",
+      "Guitar",
       "Source: https://www.davidbowie.com/blog/2022/5/18/farwell-to-ricky-gardiner-listen-to-him-now",
       "Source: https://www.musicradar.com/news/iggy-pop-david-bowie-ricky-gardiner-the-passenger-interview"
     ],
@@ -6003,7 +6079,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "1977",
+      "1970s",
+      "Co-subject: Iggy Pop",
+      "Live musician: Tony Sales",
+      "Live musician: Hunt Sales",
+      "Related act: Tin Machine",
       "Source: https://www.davidbowie.com/2006/2006/03/09/new-iggy-book-plus-best-live-with-db-1977-cds"
     ],
     "dailyEligible": true
@@ -6027,6 +6110,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "1978",
+      "1970s",
+      "Album: Stage",
+      "Double albums",
+      "Vinyl editions",
       "Source: https://www.davidbowie.com/blog/2017/9/6/anciant-album-focus-stage"
     ],
     "dailyEligible": true
@@ -6050,6 +6139,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "Album: Welcome to the Blackout",
+      "Venue: Earls Court",
+      "London",
       "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
     ],
     "dailyEligible": true
@@ -6072,7 +6165,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "Album: Welcome to the Blackout",
+      "Lead guitar",
+      "Live musician: Adrian Belew",
       "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
     ],
     "dailyEligible": true
@@ -6095,7 +6192,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "1978",
+      "1970s",
+      "Album: Welcome to the Blackout",
+      "Electric violin",
+      "Live musician: Simon House",
       "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
     ],
     "dailyEligible": true
@@ -6118,7 +6221,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "Album: Welcome to the Blackout",
+      "Piano",
+      "String ensemble",
+      "Live musician: Sean Mayes",
       "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
     ],
     "dailyEligible": true
@@ -6141,7 +6249,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "Album: Welcome to the Blackout",
+      "Keyboards",
+      "Live musician: Roger Powell",
+      "Live musician: Sean Mayes",
       "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018"
     ],
     "dailyEligible": true
@@ -6165,6 +6278,16 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Compilations",
+      "UK music",
+      "1977",
+      "2018",
+      "1970s",
+      "2010s",
+      "Album: Bowie Now",
+      "Album: Low",
+      "Album: Heroes",
+      "Record Store Day",
+      "Promotional releases",
       "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018",
       "Source: https://media.rhino.com/press-release/david-bowie-three-record-store-day-exclusives-available-april-21"
     ],
@@ -6189,6 +6312,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Box sets",
+      "UK music",
+      "2017",
+      "2010s",
+      "Album: Low",
+      "Song: A New Career in a New Town",
+      "Box set: A New Career in a New Town (1977–1982)",
       "Source: https://www.davidbowie.com/blog/2017/7/12/a-new-career-in-a-new-town-1977-1982"
     ],
     "dailyEligible": true
@@ -6212,6 +6341,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "Album: Scary Monsters (And Super Creeps)",
+      "Recording studios",
+      "The Power Station",
+      "New York",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
@@ -6235,6 +6369,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "Album: Scary Monsters (And Super Creeps)",
+      "Recording studios",
+      "Good Earth Studios",
+      "London",
+      "Producer: Tony Visconti",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
@@ -6258,6 +6398,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Scary Monsters (And Super Creeps)",
+      "Song: Kingdom Come",
+      "Songwriter: Tom Verlaine",
+      "Related act: Television",
+      "Cover versions",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
       "Source: https://www.theguardian.com/music/2023/jan/28/tom-verlaine-frontman-and-guitarist-of-us-band-television-dies-at-73"
     ],
@@ -6282,6 +6428,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Scary Monsters (And Super Creeps)",
+      "Song: Teenage Wildlife",
+      "Vinyl editions",
+      "Track listings",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
@@ -6305,6 +6456,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Scary Monsters (And Super Creeps)",
+      "Song: It's No Game",
+      "Opening tracks",
+      "Closing tracks",
+      "Alternate versions",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
@@ -6328,6 +6485,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Album: Lodger",
+      "Song: Ashes to Ashes",
+      "Song: Move On",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
       "Source: https://www.davidbowie.com/lodger"
     ],
@@ -6352,6 +6514,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Fashion",
+      "Song: Scream Like a Baby",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
@@ -6375,6 +6541,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1981",
+      "1980s",
+      "Song: Scary Monsters (And Super Creeps)",
+      "Song: Because You're Young",
+      "UK releases",
       "Source: https://www.davidbowie.com/2011/2011/01/02/scary-monsters-single-released-thirty-years-ago",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
@@ -6399,6 +6571,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Up the Hill Backwards",
+      "Song: Crystal Japan",
+      "Instrumentals",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
       "Source: https://www.davidbowie.com/2016/2016/12/05/limited-edition-japanese-picture-disc-details"
     ],
@@ -6423,6 +6600,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: Scary Monsters (And Super Creeps)",
+      "Song: Fashion",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters",
       "Source: https://www.officialcharts.com/songs/david-bowie-fashion/"
     ],
@@ -6447,6 +6629,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Formats",
+      "UK music",
+      "Song: Scary Monsters (And Super Creeps)",
+      "Cassette singles",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/9/24/anciant-album-focus-scary-monsters"
     ],
     "dailyEligible": true
@@ -6468,8 +6654,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Theatre",
+      "UK music",
+      "EP: Baal",
+      "Play: Baal",
+      "Playwright: Bertolt Brecht",
+      "Theatre music",
       "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
     ],
     "dailyEligible": true
@@ -6491,8 +6681,14 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "1981",
+      "1980s",
+      "EP: Baal",
+      "Recording studios",
+      "Hansa Studios",
+      "Re-recordings",
       "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
     ],
     "dailyEligible": true
@@ -6514,8 +6710,10 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "EPs",
+      "UK music",
+      "EP: Baal",
+      "Track counts",
       "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
     ],
     "dailyEligible": true
@@ -6537,8 +6735,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Music credits",
+      "UK music",
+      "EP: Baal",
+      "Composer: Dominic Muldowney",
+      "Theatre music",
       "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
     ],
     "dailyEligible": true
@@ -6560,8 +6761,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Music credits",
+      "UK music",
+      "EP: Baal",
+      "Song: The Drowned Girl",
+      "Composer: Kurt Weill",
       "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
     ],
     "dailyEligible": true
@@ -6585,6 +6789,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Music videos",
+      "UK music",
+      "Song: The Drowned Girl",
+      "Director: David Mallet",
+      "Promotional videos",
       "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
     ],
     "dailyEligible": true
@@ -6608,6 +6816,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Compilations",
+      "UK music",
+      "1981",
+      "1980s",
+      "Album: Changestwobowie",
+      "Song: Wild Is the Wind",
+      "Promotional releases",
       "Source: https://www.davidbowie.com/2013/2013/02/13/baal-ep-released-on-this-day-in-1982"
     ],
     "dailyEligible": true
@@ -6631,6 +6845,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "1983",
+      "1980s",
+      "Album: Let's Dance",
+      "EMI",
       "Source: https://www.davidbowie.com/lets-dance"
     ],
     "dailyEligible": true
@@ -6653,7 +6872,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Let's Dance",
+      "Photography",
+      "Photographer: Greg Gorman",
       "Source: https://www.davidbowie.com/lets-dance"
     ],
     "dailyEligible": true
@@ -6676,7 +6899,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Let's Dance",
+      "Illustration",
+      "Illustrator: Derek Boshier",
       "Source: https://www.davidbowie.com/lets-dance"
     ],
     "dailyEligible": true
@@ -6699,7 +6926,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Let's Dance",
+      "Design credits",
+      "Designer: Mick Haggerty",
       "Source: https://www.davidbowie.com/lets-dance"
     ],
     "dailyEligible": true
@@ -6723,6 +6954,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Let's Dance",
+      "Song: Shake It",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/lets-dance"
     ],
     "dailyEligible": true
@@ -6746,6 +6981,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Let's Dance",
+      "Song: Criminal World",
+      "Songwriter: Peter Godwin",
+      "Songwriter: Duncan Browne",
+      "Songwriter: Sean Lyons",
       "Source: https://www.davidbowie.com/lets-dance"
     ],
     "dailyEligible": true
@@ -6768,7 +7009,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "1982",
+      "1980s",
+      "Song: Let's Dance",
+      "Demos",
+      "Producer: Nile Rodgers",
+      "Guitar",
       "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
     ],
     "dailyEligible": true
@@ -6792,6 +7040,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "1982",
+      "1980s",
+      "Song: Let's Dance",
+      "Demos",
+      "Recording studios",
+      "Mountain Studios",
+      "Switzerland",
       "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
     ],
     "dailyEligible": true
@@ -6814,7 +7070,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "1982",
+      "1980s",
+      "Song: Let's Dance",
+      "Demos",
+      "Bass guitar",
+      "Guest musician: Erdal Kızılçay",
       "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now",
       "Source: https://www.rhino.com/article/david-bowie-lets-dance-demo-available-now-for-first-time-in-celebration-of-his-birthday"
     ],
@@ -6839,6 +7102,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborators",
+      "UK music",
+      "Song: Let's Dance",
+      "Demos",
+      "Related person: Claude Nobs",
+      "Montreux Jazz Festival",
+      "Session recruitment",
       "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
     ],
     "dailyEligible": true
@@ -6861,7 +7130,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "1982",
+      "1980s",
+      "Song: Let's Dance",
+      "Demos",
+      "Engineer: David Richards",
       "Source: https://www.davidbowie.com/blog/2018/1/8/lets-dance-demo-available-now"
     ],
     "dailyEligible": true
@@ -6884,7 +7159,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Song: Let's Dance",
+      "Guitar solos",
+      "Guest musician: Stevie Ray Vaughan",
       "Source: https://www.davidbowie.com/blog/2018/3/18/bowie-said-lets-dance-on-this-day-in-1983"
     ],
     "dailyEligible": true
@@ -6908,6 +7187,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Let's Dance",
+      "Song: Cat People (Putting Out Fire)",
+      "Film soundtracks",
+      "Re-recordings",
       "Source: https://www.davidbowie.com/blog/2018/3/18/bowie-said-lets-dance-on-this-day-in-1983"
     ],
     "dailyEligible": true
@@ -6931,6 +7215,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1983",
+      "1980s",
+      "Song: Let's Dance",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.davidbowie.com/blog/2018/3/18/bowie-said-lets-dance-on-this-day-in-1983",
       "Source: https://www.officialcharts.com/songs/david-bowie-lets-dance/"
     ],
@@ -6955,6 +7246,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "2015",
+      "2010s",
+      "Song: Let's Dance",
+      "Australian releases",
+      "Vancouver",
+      "Exhibition releases",
       "Source: https://www.davidbowie.com/2015/2015/05/18/lets-dance-limited-edition-yellow-vinyl-7-for-acmi"
     ],
     "dailyEligible": true
@@ -6977,7 +7275,17 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "1983",
+      "2018",
+      "1980s",
+      "2010s",
+      "Song: Let's Dance",
+      "Vancouver",
+      "Record Store Day",
+      "Mixing",
+      "Engineer: Bob Clearmountain",
       "Source: https://www.davidbowie.com/blog/2018/2/28/three-bowie-discs-for-rsd-2018",
       "Source: https://recordstoreday.com/SpecialRelease/10070"
     ],
@@ -7001,7 +7309,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Tonight",
+      "Producer: Derek Bramble",
+      "Producer: Hugh Padgham",
+      "Co-production",
       "Source: https://www.davidbowie.com/tonight"
     ],
     "dailyEligible": true
@@ -7025,6 +7338,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "1984",
+      "1980s",
+      "Album: Tonight",
+      "Song: Loving the Alien",
+      "Opening tracks",
       "Source: https://www.davidbowie.com/tonight"
     ],
     "dailyEligible": true
@@ -7048,6 +7367,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Tonight",
+      "Song: Dancing with the Big Boys",
+      "Co-subject: Iggy Pop",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/tonight"
     ],
     "dailyEligible": true
@@ -7071,6 +7395,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Dancing with the Big Boys",
+      "Co-subject: Iggy Pop",
+      "Songwriter: Carlos Alomar",
+      "Guitar",
       "Source: https://www.davidbowie.com/tonight"
     ],
     "dailyEligible": true
@@ -7093,7 +7422,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Tonight",
+      "Illustration",
+      "Designer: Mick Haggerty",
       "Source: https://www.davidbowie.com/tonight"
     ],
     "dailyEligible": true
@@ -7117,6 +7450,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Tonight",
+      "Song: I Keep Forgettin'",
+      "Songwriter: Jerry Leiber",
+      "Songwriter: Mike Stoller",
       "Source: https://www.davidbowie.com/tonight"
     ],
     "dailyEligible": true
@@ -7140,6 +7478,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Concert films",
+      "UK music",
+      "1983",
+      "1980s",
+      "Film: Serious Moonlight",
+      "Tour: Serious Moonlight",
+      "Director: David Mallet",
+      "Vancouver",
       "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
     ],
     "dailyEligible": true
@@ -7161,8 +7506,15 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Tour documentaries",
+      "UK music",
+      "1983",
+      "1980s",
+      "Film: Ricochet",
+      "Tour: Serious Moonlight",
+      "Singapore",
+      "Bangkok",
+      "Hong Kong",
       "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
     ],
     "dailyEligible": true
@@ -7186,6 +7538,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "Film: Serious Moonlight",
+      "Song: Look Back in Anger",
+      "Concert DVDs",
+      "Opening tracks",
       "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
     ],
     "dailyEligible": true
@@ -7209,6 +7566,15 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "2018",
+      "2006",
+      "2010s",
+      "2000s",
+      "Album: Serious Moonlight (Live '83)",
+      "Song: Modern Love",
+      "Concert DVDs",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october",
       "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
     ],
@@ -7232,7 +7598,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "2018",
+      "2010s",
+      "Album: Serious Moonlight (Live '83)",
+      "Photography",
+      "Photographer: Denis O'Regan",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7256,6 +7628,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Tour venues",
+      "UK music",
+      "1983",
+      "1980s",
+      "Film: Serious Moonlight",
+      "Venue: Pacific National Exhibition Coliseum",
+      "Vancouver",
       "Source: https://www.davidbowie.com/2005/2005/11/05/serious-moonlight-dvd-details-and-downloads"
     ],
     "dailyEligible": true
@@ -7279,6 +7657,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live Aid",
+      "UK music",
+      "1985",
+      "1980s",
+      "Song: TVC 15",
+      "Wembley Stadium",
+      "Charity concerts",
+      "Setlists",
       "Source: https://www.davidbowie.com/blog/2025/7/13/live-aid-at-wembley-40th-anniversary"
     ],
     "dailyEligible": true
@@ -7300,8 +7685,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Live Aid",
+      "Related act: The Cars",
+      "Related song: Drive",
+      "Charity films",
+      "Ethiopia",
       "Source: https://www.davidbowie.com/blog/2025/7/13/live-aid-at-wembley-40th-anniversary"
     ],
     "dailyEligible": true
@@ -7323,8 +7711,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "Film: Labyrinth",
+      "Song: Chilly Down",
+      "Characters: Fireys",
+      "Guest vocals",
       "Source: https://www.davidbowie.com/blog/tag/2017%2BJune",
       "Source: https://sessiondays.com/2018/04/28/1986-soundtrack-labyrinth/"
     ],
@@ -7347,8 +7739,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "Film: Labyrinth",
+      "Song: Chilly Down",
+      "Guest vocalist: Danny John-Jules",
+      "Related TV programme: Red Dwarf",
       "Source: https://www.davidbowie.com/blog/tag/2017%2BJune",
       "Source: https://www.dannyjohnjules.com/labyrinth-30th-anniversary-were-back/"
     ],
@@ -7371,8 +7766,14 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1986",
+      "1980s",
+      "Film: Labyrinth",
+      "Film soundtracks",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/albums/trevor-jones-and-david-bowie-labyrinth-ost/",
       "Source: https://www.officialcharts.com/charts/albums-chart/19860706/7502/"
     ],
@@ -7396,7 +7797,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "1987",
+      "1980s",
+      "Album: Never Let Me Down",
+      "Producer: David Richards",
       "Source: https://www.davidbowie.com/never-let-me-down"
     ],
     "dailyEligible": true
@@ -7419,7 +7825,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Never Let Me Down",
+      "Photography",
+      "Photographer: Greg Gorman",
       "Source: https://www.davidbowie.com/never-let-me-down"
     ],
     "dailyEligible": true
@@ -7443,6 +7853,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Never Let Me Down",
+      "Song: Too Dizzy",
+      "Songwriter: Erdal Kızılçay",
       "Source: https://www.davidbowie.com/never-let-me-down"
     ],
     "dailyEligible": true
@@ -7466,6 +7880,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Never Let Me Down",
+      "Song: Bang Bang",
+      "Songwriter: Iggy Pop",
+      "Songwriter: Ivan Kral",
       "Source: https://www.davidbowie.com/never-let-me-down"
     ],
     "dailyEligible": true
@@ -7488,7 +7907,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "2018",
+      "2010s",
+      "Album: Never Let Me Down",
+      "Album reconstruction",
+      "Producer: Mario McNulty",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7512,6 +7937,15 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Compilations",
+      "UK music",
+      "2008",
+      "2018",
+      "2000s",
+      "2010s",
+      "Album: iSelect",
+      "Song: Time Will Crawl",
+      "Album: Never Let Me Down",
+      "Re-recordings",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7535,6 +7969,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "2018",
+      "2010s",
+      "Album: Never Let Me Down",
+      "Album reconstruction",
+      "Recording studios",
+      "Electric Lady Studios",
+      "New York",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7558,6 +8000,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Arrangements",
+      "UK music",
+      "2018",
+      "2010s",
+      "Album: Never Let Me Down",
+      "String arrangements",
+      "Arranger: Nico Muhly",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7581,6 +8029,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "2018",
+      "2010s",
+      "Album: Never Let Me Down",
+      "Song: Shining Star (Makin' My Love)",
+      "Co-subject: Laurie Anderson",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7603,7 +8057,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "2018",
+      "2010s",
+      "Album: Never Let Me Down",
+      "Album: Blackstar",
+      "Bass guitar",
+      "Guest musician: Tim Lefebvre",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7626,7 +8087,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "2018",
+      "2010s",
+      "Album: Never Let Me Down",
+      "Drums",
+      "Percussion",
+      "Guest musician: Sterling Campbell",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7650,6 +8118,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Box sets",
+      "UK music",
+      "2018",
+      "2010s",
+      "Box set: Loving the Alien (1983–1988)",
+      "Album: Never Let Me Down",
+      "Album reconstruction",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7673,6 +8147,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "1987",
+      "1980s",
+      "Album: Glass Spider",
+      "Montreal",
+      "Canadian concerts",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7696,6 +8176,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "Album: Dance",
+      "Song: Day-In Day-Out",
+      "Groucho Mix",
       "Source: https://www.davidbowie.com/blog/2018/7/18/david-bowie-loving-the-alien-1983-1988-due-october"
     ],
     "dailyEligible": true
@@ -7718,7 +8202,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional releases",
+      "International releases",
+      "UK music",
+      "2007",
+      "2000s",
+      "Song: Day-In Day-Out",
+      "Song: Al Alba",
+      "Spanish-language recordings",
+      "Digital releases",
       "Source: https://www.davidbowie.com/2007/2007/03/30/emi-to-issue-17-db-digital-eps-plus-tm-vids-and-more"
     ],
     "dailyEligible": true
@@ -7742,6 +8233,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live Aid",
+      "UK music",
+      "Song: Do They Know It's Christmas?",
+      "Charity singles",
+      "Wembley Stadium",
+      "Group performances",
       "Source: https://www.davidbowie.com/2004",
       "Source: https://www.illustrated-db-discography.nl/SongDF.htm"
     ],
@@ -7765,7 +8261,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine",
+      "Producer: Tim Palmer",
+      "Debut albums",
       "Source: https://www.davidbowie.com/tin-machine"
     ],
     "dailyEligible": true
@@ -7788,7 +8289,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine",
+      "Photography",
+      "Photographer: Masayoshi Sukita",
+      "Release formats",
       "Source: https://www.davidbowie.com/tin-machine"
     ],
     "dailyEligible": true
@@ -7811,7 +8318,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional editions",
+      "International editions",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine",
+      "Song: Run",
+      "Song: Sacrifice Yourself",
+      "Vinyl editions",
+      "Track listings",
       "Source: https://www.davidbowie.com/tin-machine"
     ],
     "dailyEligible": true
@@ -7835,6 +8349,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine",
+      "Song: Working Class Hero",
+      "Songwriter: John Lennon",
       "Source: https://www.davidbowie.com/tin-machine"
     ],
     "dailyEligible": true
@@ -7857,7 +8376,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "1989",
+      "1980s",
+      "Co-subject: Tin Machine",
+      "Venue: La Cigale",
+      "Guitar",
+      "Live musician: Kevin Armstrong",
       "Source: https://www.davidbowie.com/blog/2019/8/30/tin-machine-at-la-cigale-in-paris-1989"
     ],
     "dailyEligible": true
@@ -7881,6 +8407,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "2019",
+      "2010s",
+      "Co-subject: Tin Machine",
+      "Venue: La Cigale",
+      "Song: Maggie's Farm",
+      "Songwriter: Bob Dylan",
       "Source: https://www.davidbowie.com/blog/2019/8/30/tin-machine-at-la-cigale-in-paris-1989"
     ],
     "dailyEligible": true
@@ -7903,7 +8436,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring",
+      "Tours",
+      "UK music",
+      "1989",
+      "1980s",
+      "Co-subject: Tin Machine",
+      "Venue: La Cigale",
+      "Paris",
+      "French concerts",
       "Source: https://www.davidbowie.com/blog/2019/8/30/tin-machine-at-la-cigale-in-paris-1989"
     ],
     "dailyEligible": true
@@ -7926,7 +8466,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine II",
+      "Illustration",
+      "Illustrator: Edward Bell",
       "Source: https://www.davidbowie.com/tin-machine-ii"
     ],
     "dailyEligible": true
@@ -7949,7 +8494,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine II",
+      "Photography",
+      "Photographer: Sally Hershberger",
       "Source: https://www.davidbowie.com/tin-machine-ii"
     ],
     "dailyEligible": true
@@ -7973,6 +8523,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "1991",
+      "1990s",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine II",
+      "Victory Music",
+      "US releases",
       "Source: https://www.davidbowie.com/blog/2020/6/5/tin-machine-ii-due-on-mov-next-month"
     ],
     "dailyEligible": true
