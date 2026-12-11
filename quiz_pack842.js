@@ -19,6 +19,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Early career",
+      "Related act: Breakfast Club",
+      "Related person: Dan Gilroy",
+      "Early bands",
+      "Pre-solo career",
       "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography"
     ],
     "dailyEligible": true
@@ -41,6 +45,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Early career",
+      "Related act: Emmy",
+      "Co-subject: Stephen Bray",
+      "Early bands",
+      "Drums",
+      "1980",
+      "1980s",
       "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography"
     ],
     "dailyEligible": true
@@ -63,6 +73,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Early career",
+      "Record label: Sire",
+      "Recording contracts",
+      "1982",
+      "1980s",
       "Source: https://www.allmusic.com/artist/madonna-mn0000237205/biography"
     ],
     "dailyEligible": true
@@ -85,6 +99,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Singles",
+      "Song: Everybody",
+      "Debut singles",
+      "Dance-pop",
+      "Early releases",
       "Source: https://www.madonna.com/products/everybody",
       "Source: https://www.madonna.com/products/madonna"
     ],
@@ -108,6 +126,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Everybody",
+      "Producer: Mark Kamins",
+      "Debut singles",
+      "Recording credits",
       "Source: https://www.madonna.com/products/madonna"
     ],
     "dailyEligible": true
@@ -130,6 +152,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Albums",
+      "Album: Madonna (1983)",
+      "Debut albums",
+      "Studio albums",
+      "1983",
+      "1980s",
       "Source: https://www.madonna.com/products/madonna"
     ],
     "dailyEligible": true
@@ -152,6 +179,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Madonna (1983)",
+      "Producer: Reggie Lucas",
+      "Debut albums",
+      "Recording credits",
       "Source: https://www.madonna.com/products/madonna"
     ],
     "dailyEligible": true
@@ -174,6 +205,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Singles",
+      "Song: Burning Up",
+      "Song: Physical Attraction",
+      "Double A-sides",
+      "12-inch singles",
+      "US releases",
       "Source: https://www.madonna.com/products/madonna"
     ],
     "dailyEligible": true
@@ -196,6 +232,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Holiday",
+      "Billboard Hot 100",
+      "Chart debuts",
+      "US singles chart",
       "Source: https://www.madonna.com/products/holiday",
       "Source: https://www.madonna.com/products/madonna"
     ],
@@ -219,6 +259,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Holiday",
+      "Producer: John 'Jellybean' Benitez",
+      "Recording credits",
       "Source: https://www.madonna.com/products/holiday",
       "Source: https://music.apple.com/us/album/madonna/80815644"
     ],
@@ -242,6 +285,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Everybody",
+      "Related person: Christopher Ciccone",
+      "Dancers",
+      "Family",
+      "Music video credits",
       "Source: https://www.madonna.com/products/everybody"
     ],
     "dailyEligible": true
@@ -264,6 +312,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Borderline",
+      "Director: Mary Lambert",
+      "Music video directors",
       "Source: https://www.madonna.com/products/borderline"
     ],
     "dailyEligible": true
@@ -286,6 +337,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Reissues",
+      "Album: Madonna (1983)",
+      "Album: The First Album",
+      "Alternative titles",
+      "International editions",
+      "Debut albums",
       "Source: https://musicbrainz.org/release/b9072913-2f3f-4865-8581-9722d7d50219",
       "Source: https://musicbrainz.org/release/2ecd3a7f-e987-3faf-99f3-aa5161592818/details"
     ],
@@ -309,6 +365,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Holiday",
+      "UK singles chart",
+      "Chart positions",
+      "1984",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/28948/madonna/"
     ],
     "dailyEligible": true
@@ -331,6 +392,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Lucky Star",
+      "UK singles chart",
+      "Chart positions",
+      "1984",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/28948/madonna/"
     ],
     "dailyEligible": true
@@ -353,6 +419,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Borderline",
+      "UK singles chart",
+      "Chart positions",
+      "Reissues",
+      "1986",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/28948/madonna/"
     ],
     "dailyEligible": true
@@ -375,6 +447,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Like a Virgin",
+      "Producer: Nile Rodgers",
+      "Studio albums",
+      "Recording credits",
       "Source: https://www.madonna.com/products/like-a-virgin",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
@@ -398,6 +474,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Like a Virgin",
+      "Songwriter: Billy Steinberg",
+      "Songwriter: Tom Kelly",
+      "Songwriting partnerships",
       "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
@@ -421,6 +501,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Like a Virgin",
+      "Venice",
+      "Italy",
+      "Filming locations",
       "Source: https://www.madonna.com/products/single-like-a-virgin",
       "Source: https://www.northcountrypublicradio.org/news/npr/639633766/like-a-virgin-lives-on-a-winking-anthem-for-women-getting-married"
     ],
@@ -444,6 +528,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Material Girl",
+      "Film: Gentlemen Prefer Blondes",
+      "Music video inspiration",
+      "Film references",
       "Source: https://www.madonna.com/products/material-girl",
       "Source: https://www.madonna.com/products/single-material-girl"
     ],
@@ -467,6 +555,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Material Girl",
+      "Related song: Diamonds Are a Girl's Best Friend",
+      "Music video inspiration",
+      "Film references",
       "Source: https://www.madonna.com/products/material-girl",
       "Source: https://www.madonna.com/products/single-material-girl"
     ],
@@ -490,6 +582,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Like a Virgin",
+      "Album: Madonna (1983)",
+      "Song: Shoo-Bee-Doo",
+      "Studio albums",
       "Source: https://www.madonna.com/products/like-a-virgin",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
@@ -513,6 +609,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Into the Groove",
+      "UK singles chart",
+      "Number-one singles",
+      "Chart milestones",
       "Source: https://www.officialcharts.com/artist/28948/madonna/",
       "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
     ],
@@ -536,6 +636,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Gambler",
+      "UK singles chart",
+      "Chart positions",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/28948/madonna/",
       "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
     ],
@@ -559,6 +664,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Crazy for You",
+      "UK singles chart",
+      "Chart positions",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/28948/madonna/",
       "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
     ],
@@ -582,6 +692,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Borderline",
+      "Song: Physical Attraction",
+      "Album: Madonna (1983)",
+      "Songwriter: Reggie Lucas",
+      "Recording credits",
       "Source: https://albumlinernotes.com/Madonna__1983_.html"
     ],
     "dailyEligible": true
@@ -604,6 +719,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Holiday",
+      "Songwriter: Curtis Hudson",
+      "Songwriter: Lisa Stevens",
+      "Songwriting partnerships",
       "Source: https://albumlinernotes.com/Madonna__1983_.html",
       "Source: https://www.youtube.com/watch?v=uGdMBRZDEAY"
     ],
@@ -627,6 +746,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: Madonna (1983)",
+      "Debut albums",
+      "Writing credits",
+      "Album tracks",
       "Source: https://www.madonna.com/products/madonna"
     ],
     "dailyEligible": true
@@ -649,6 +772,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Album: Madonna (1983)",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/madonna"
     ],
     "dailyEligible": true
@@ -671,6 +798,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Holiday",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/madonna"
     ],
     "dailyEligible": true
@@ -693,6 +824,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Lucky Star",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/madonna"
     ],
     "dailyEligible": true
@@ -715,6 +850,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Borderline",
+      "MTV Video Music Awards",
+      "Award nominations",
+      "Best New Artist in a Video",
+      "1984",
+      "1980s",
       "Source: https://www.madonna.com/products/borderline"
     ],
     "dailyEligible": true
@@ -737,6 +878,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Material Girl",
+      "Songwriter: Peter Brown",
+      "Songwriter: Robert Rans",
+      "Songwriting partnerships",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
     "dailyEligible": true
@@ -759,6 +904,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Dress You Up",
+      "Songwriter: Andrea LaRusso",
+      "Songwriter: Peggy Stanziale",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
@@ -782,6 +931,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Angel",
+      "Song: Over and Over",
+      "Song: Pretender",
+      "Song: Stay",
+      "Co-subject: Stephen Bray",
+      "Songwriting partnerships",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
     "dailyEligible": true
@@ -804,6 +959,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Material Girl",
+      "Musician: Bernard Edwards",
+      "Bass guitar",
+      "Recording credits",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
     "dailyEligible": true
@@ -826,6 +985,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Like a Virgin",
+      "Musician: Tony Thompson",
+      "Related act: Chic",
+      "Drums",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/9b30c4a2-92f9-42b0-bc0a-d1f694bfa10d",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
@@ -849,6 +1013,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Shoo-Bee-Doo",
+      "Musician: Lenny Pickett",
+      "Saxophone",
+      "Recording credits",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
     "dailyEligible": true
@@ -871,6 +1039,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Dress You Up",
+      "Musician: Jimmy Bralower",
+      "Drum machines",
+      "Recording credits",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
     "dailyEligible": true
@@ -893,6 +1065,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Like a Virgin",
+      "Engineer: Jason Corsaro",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
     "dailyEligible": true
@@ -915,6 +1091,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
+      "Album: Like a Virgin",
+      "Photographer: Steven Meisel",
+      "Album artwork",
+      "Photography",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
     "dailyEligible": true
@@ -937,6 +1117,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Like a Virgin",
+      "Song: Stay",
+      "Track sequencing",
+      "Vinyl albums",
       "Source: https://albumlinernotes.com/Like_A_Virgin.html"
     ],
     "dailyEligible": true
@@ -959,6 +1143,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Crazy for You",
+      "Grammy Awards",
+      "Award nominations",
+      "Career milestones",
       "Source: https://www.madonna.com/products/crazy-for-you",
       "Source: https://www.grammy.com/news/madonna-albums-songs-celebration-tour-queen-of-pop-legacy-40th-anniversary/"
     ],
@@ -982,6 +1170,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Vision Quest",
+      "Song: Crazy for You",
+      "Song: Gambler",
+      "Film soundtracks",
+      "1985",
+      "1980s",
       "Source: https://www.madonna.com/products/gambler",
       "Source: https://drownedmadonna.com/singles/gambler"
     ],
@@ -1005,6 +1199,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Gambler",
+      "Producer: John 'Jellybean' Benitez",
+      "Recording credits",
+      "1985",
+      "1980s",
       "Source: https://www.madonna.com/products/gambler",
       "Source: https://drownedmadonna.com/singles/gambler"
     ],
@@ -1028,6 +1227,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Desperately Seeking Susan",
+      "Director: Susan Seidelman",
+      "Film directors",
+      "Acting career",
       "Source: https://www.bfi.org.uk/film/762b8fa4-a376-5524-9724-465c9348e960/desperately-seeking-susan",
       "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN"
     ],
@@ -1051,6 +1254,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Desperately Seeking Susan",
+      "Related actor: Rosanna Arquette",
+      "Character: Roberta Glass",
+      "Film casts",
+      "Acting career",
       "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
       "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN"
     ],
@@ -1074,6 +1282,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Desperately Seeking Susan",
+      "Related actor: Aidan Quinn",
+      "Character: Dez",
+      "Film casts",
+      "Acting career",
       "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
       "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN"
     ],
@@ -1097,6 +1310,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Virgin Tour",
+      "Related act: Beastie Boys",
+      "Support acts",
+      "1985",
+      "1980s",
       "Source: https://www.seattlemet.com/arts-and-culture/2012/09/before-they-were-stars-madonnas-virgin-tour-in-seattle-october-2012",
       "Source: https://www.kiro7.com/news/seattleinsider/246269409/"
     ],
@@ -1120,6 +1338,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Virgin Tour",
+      "Seattle",
+      "United States",
+      "Tour opening shows",
       "Source: https://www.kiro7.com/news/seattleinsider/246269409/"
     ],
     "dailyEligible": true
@@ -1142,6 +1364,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Virgin Tour",
+      "Song: Dress You Up",
+      "Setlists",
+      "Opening songs",
       "Source: https://www.kiro7.com/news/seattleinsider/246269409/"
     ],
     "dailyEligible": true
@@ -1164,6 +1390,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Film: Madonna Live: The Virgin Tour",
+      "Tour: The Virgin Tour",
+      "Detroit",
+      "United States",
+      "Filming locations",
       "Source: https://drownedmadonna.com/home-videos/the-virgin-tour",
       "Source: https://drownedmadonna.com/videos/dress-you-up"
     ],
@@ -1187,6 +1418,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Dress You Up",
+      "Director: Danny Kleinman",
+      "Live performances",
+      "Music video directors",
       "Source: https://www.madonna.com/products/single-dress-you-up",
       "Source: https://drownedmadonna.com/videos/dress-you-up"
     ],
@@ -1210,6 +1445,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Virgin Tour",
+      "Musician: Patrick Leonard",
+      "Musical directors",
+      "Live performances",
       "Source: https://en.wikipedia.org/wiki/The_Virgin_Tour",
       "Source: https://www.musicradar.com/artists/i-hired-all-the-musicians-and-the-engineers-and-pretty-much-made-the-record-songwriter-and-producer-patrick-leonard-discusses-his-role-on-madonnas-like-a-prayer-and-says-that-he-hasnt-listened-to-any-of-her-later-albums"
     ],
@@ -1233,6 +1472,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Into the Groove",
+      "Song: Everybody",
+      "Song: Shoo-Bee-Doo",
+      "12-inch singles",
+      "UK releases",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -1255,6 +1499,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Holiday",
+      "Song: Think of Me",
+      "12-inch singles",
+      "UK releases",
+      "Reissues",
+      "1985",
+      "1980s",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -1277,6 +1528,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Angel",
+      "Song: Burning Up",
+      "12-inch singles",
+      "UK releases",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -1299,6 +1554,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Dress You Up",
+      "Remix: The 12-inch Formal Mix",
+      "12-inch singles",
+      "UK releases",
+      "Extended mixes",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -1321,6 +1581,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Dress You Up",
+      "Song: I Know It",
+      "12-inch singles",
+      "UK releases",
+      "Instrumental mixes",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -1343,6 +1608,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Gambler",
+      "Related song: Nature of the Beach",
+      "Related act: Black 'N Blue",
+      "12-inch singles",
+      "UK releases",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
