@@ -1663,6 +1663,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Catalogue",
+      "Album: Get Rich or Die Tryin' (soundtrack)",
+      "Film: Get Rich or Die Tryin'",
+      "Mastering engineer: Brian Gardner",
+      "Film soundtracks",
+      "2005",
+      "2000s",
       "Source: https://www.allmusic.com/album/get-rich-or-die-tryin-music-from-and-inspired-by-the-motion-picture-mw0002087155"
     ],
     "dailyEligible": true
@@ -1686,6 +1692,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Catalogue",
+      "Song: No Dejemos Que Se Apague",
+      "Co-subject: Wisin & Yandel",
+      "Co-subject: T-Pain",
+      "Latin music collaborations",
       "Source: https://www.allmusic.com/album/mw0002093291"
     ],
     "dailyEligible": true
@@ -1709,6 +1719,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Early career",
+      "Song: How to Rob",
+      "Film: In Too Deep",
+      "Film soundtracks",
+      "1999",
+      "1990s",
       "Source: https://www.youtube.com/watch?v=0mYmdD7Wq3o"
     ],
     "dailyEligible": true
@@ -1732,6 +1747,9 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Early career",
+      "Song: How to Rob",
+      "Guest rapper: The Madd Rapper",
+      "Recording collaborations",
       "Source: https://www.youtube.com/watch?v=0mYmdD7Wq3o"
     ],
     "dailyEligible": true
@@ -1755,6 +1773,9 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Early career",
+      "Song: How to Rob",
+      "Producer: Poke and Tone",
+      "Recording credits",
       "Source: https://www.youtube.com/watch?v=0mYmdD7Wq3o"
     ],
     "dailyEligible": true
@@ -1778,6 +1799,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Early career",
+      "Song: Thug Love",
+      "Guest act: Destiny's Child",
+      "Early singles",
+      "R&B collaborations",
       "Source: https://musicbrainz.org/release-group/6015740b-cc20-48e3-a783-b89019f8e93d"
     ],
     "dailyEligible": true
@@ -1801,6 +1826,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Early career",
+      "Song: Thug Love",
+      "Record label: Columbia",
+      "Track Masters",
+      "US releases",
       "Source: https://musicbrainz.org/release-group/6015740b-cc20-48e3-a783-b89019f8e93d"
     ],
     "dailyEligible": true
@@ -1824,6 +1853,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: The Big 10",
+      "Mixtape titles",
+      "2011",
+      "2010s",
       "Source: https://www.albumoftheyear.org/artist/684-50-cent/?type=mixtape"
     ],
     "dailyEligible": true
@@ -1847,6 +1880,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: The Lost Tape",
+      "DJ: DJ Drama",
+      "Mixtape hosts",
+      "2012",
+      "2010s",
       "Source: https://www.xxlmag.com/50-cent-drops-new-mixtape-the-lost-tape-hosted-by-dj-drama-download-now/"
     ],
     "dailyEligible": true
@@ -1870,6 +1908,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: 5 (Murder by Numbers)",
+      "Mixtape subtitles",
+      "2012",
+      "2010s",
       "Source: https://www.albumoftheyear.org/artist/684-50-cent/?type=mixtape"
     ],
     "dailyEligible": true
@@ -1893,6 +1935,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: War Angel LP",
+      "Mixtape titles",
+      "2009",
+      "2000s",
       "Source: https://www.albumoftheyear.org/artist/684-50-cent/?type=mixtape"
     ],
     "dailyEligible": true
@@ -1916,6 +1962,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: The Kanan Tape",
+      "TV programme: Power",
+      "Character: Kanan",
+      "2015",
+      "2010s",
       "Source: https://livemixtapes.com/mixtape/50-cent-the-kanan-tape"
     ],
     "dailyEligible": true
@@ -1939,6 +1990,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: The Kanan Tape",
+      "Song: Body Bags",
+      "Producer: The Alchemist",
+      "Recording credits",
       "Source: https://livemixtapes.com/mixtape/50-cent-the-kanan-tape"
     ],
     "dailyEligible": true
@@ -1962,6 +2017,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: The Kanan Tape",
+      "Song: I'm the Man",
+      "Guest rapper: Sonny Digital",
+      "Recording collaborations",
       "Source: https://livemixtapes.com/mixtape/50-cent-the-kanan-tape"
     ],
     "dailyEligible": true
@@ -1985,6 +2044,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Mixtape: The Kanan Tape",
+      "Song: On Everything",
+      "Producer: Illmind",
+      "Recording credits",
       "Source: https://livemixtapes.com/mixtape/50-cent-the-kanan-tape"
     ],
     "dailyEligible": true
@@ -2008,6 +2071,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: In Da Club",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
     ],
     "dailyEligible": true
@@ -2031,6 +2099,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: 21 Questions",
+      "Guest vocalist: Nate Dogg",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Number-one singles",
       "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
     ],
     "dailyEligible": true
@@ -2054,6 +2127,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: Magic Stick",
+      "Co-subject: Lil' Kim",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
     ],
     "dailyEligible": true
@@ -2077,6 +2155,13 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: Hate It or Love It",
+      "Co-subject: The Game",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "2005",
+      "2000s",
       "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
     ],
     "dailyEligible": true
@@ -2100,6 +2185,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: Wanksta",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
     ],
     "dailyEligible": true
@@ -2123,6 +2212,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: Remember the Name",
+      "Co-subject: Ed Sheeran",
+      "Co-subject: Eminem",
+      "Featured artists",
       "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
     ],
     "dailyEligible": true
@@ -2146,6 +2239,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: New Day",
+      "Co-subject: Alicia Keys",
+      "Co-subject: Dr. Dre",
+      "Recording collaborations",
       "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
     ],
     "dailyEligible": true
@@ -2169,6 +2266,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Charts",
+      "Song: Can't Leave 'Em Alone",
+      "Co-subject: Ciara",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.billboard.com/artist/50-cent/chart-history/hsi/"
     ],
     "dailyEligible": true
@@ -2192,6 +2294,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Grammy Awards",
+      "Best New Artist",
+      "Award nominations",
+      "2004",
+      "2000s",
       "Source: https://www.grammy.com/artists/50-cent/2468/"
     ],
     "dailyEligible": true
@@ -2215,6 +2322,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Album: The Massacre",
+      "Grammy Awards",
+      "Best Rap Album",
+      "Award nominations",
+      "2006",
+      "2000s",
       "Source: https://www.grammy.com/artists/50-cent/2468/"
     ],
     "dailyEligible": true
@@ -2238,6 +2351,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Song: Disco Inferno",
+      "Grammy Awards",
+      "Best Rap Solo Performance",
+      "Award nominations",
+      "2006",
+      "2000s",
       "Source: https://www.grammy.com/artists/50-cent/2468/"
     ],
     "dailyEligible": true
@@ -2261,6 +2380,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Song: Ayo Technology",
+      "Grammy Awards",
+      "Best Rap Song",
+      "Award nominations",
+      "2008",
+      "2000s",
       "Source: https://www.grammy.com/artists/50-cent/2468/"
     ],
     "dailyEligible": true
@@ -2284,6 +2409,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "MOBO Awards",
+      "Award winners",
+      "Award totals",
+      "2003",
+      "2000s",
       "Source: https://mobo.com/history/2003"
     ],
     "dailyEligible": true
@@ -2307,6 +2437,13 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Song: Encore",
+      "Co-subject: Eminem",
+      "Co-subject: Dr. Dre",
+      "Grammy Awards",
+      "Best Rap Performance by a Duo or Group",
+      "Award nominations",
+      "2006",
       "Source: https://www.grammy.com/artists/50-cent/2468/"
     ],
     "dailyEligible": true
@@ -2330,6 +2467,13 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Song: Hate It or Love It",
+      "Co-subject: The Game",
+      "Grammy Awards",
+      "Best Rap Song",
+      "Best Rap Performance by a Duo or Group",
+      "Award nominations",
+      "2006",
       "Source: https://www.grammy.com/artists/50-cent/2468/"
     ],
     "dailyEligible": true
@@ -2353,6 +2497,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Album: Get Rich or Die Tryin'",
+      "Debut albums",
+      "Grammy Awards",
+      "Best Rap Album",
+      "Award nominations",
+      "2004",
       "Source: https://www.grammy.com/artists/50-cent/2468/"
     ],
     "dailyEligible": true
@@ -2376,6 +2526,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Song: In Da Club",
+      "Grammy Awards",
+      "Best Male Rap Solo Performance",
+      "Best Rap Song",
+      "Award nominations",
+      "2004",
       "Source: https://www.grammy.com/artists/50-cent/2468/"
     ],
     "dailyEligible": true
@@ -2399,6 +2555,13 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Emmy Awards",
+      "Super Bowl LVI",
+      "Halftime shows",
+      "Outstanding Variety Special (Live)",
+      "Award winners",
+      "2022",
+      "2020s",
       "Source: https://www.televisionacademy.com/bios/50-cent"
     ],
     "dailyEligible": true
@@ -2422,6 +2585,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Hollywood Walk of Fame",
+      "Career honours",
+      "2020",
+      "2020s",
       "Source: https://walkoffame.com/curtis-50-cent-jackson/"
     ],
     "dailyEligible": true
@@ -2445,6 +2612,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "BET Awards",
+      "Best Male Hip-Hop Artist",
+      "Award winners",
+      "2003",
+      "2000s",
       "Source: https://www.bet.com/bet-awards/articles/eg5thp/the-top-5-illustrious-artists-debut-performances-at-the-bet-awards"
     ],
     "dailyEligible": true
@@ -2468,6 +2640,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Touring",
+      "Tour: The Final Lap Tour",
+      "Album: Get Rich or Die Tryin'",
+      "Anniversary tours",
+      "2023",
+      "2020s",
       "Source: https://www.publicnow.com/view/D28893280D67018633629D1F3B087B384EC37D62"
     ],
     "dailyEligible": true
@@ -2491,6 +2668,9 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Touring",
+      "Tour: The Final Lap Tour",
+      "Related artist: Busta Rhymes",
+      "Guest performers",
       "Source: https://www.publicnow.com/view/D28893280D67018633629D1F3B087B384EC37D62"
     ],
     "dailyEligible": true
@@ -2514,6 +2694,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Touring",
+      "Tour: The Final Lap Tour",
+      "Related artist: Jeremih",
+      "Support acts",
+      "North America",
       "Source: https://www.publicnow.com/view/D28893280D67018633629D1F3B087B384EC37D62"
     ],
     "dailyEligible": true
@@ -2537,6 +2721,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "G-Unit",
+      "Related act: G-Unit",
+      "Related EP: The Beauty of Independence",
+      "Related song: Watch Me",
+      "Related song: Digital Scale",
+      "2014",
+      "2010s",
       "Source: https://www.gunitbrands.com/products/g-unit-the-beauty-of-independence-ep"
     ],
     "dailyEligible": true
@@ -2560,6 +2750,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "G-Unit",
+      "Related act: G-Unit",
+      "Related EP: The Beast Is G Unit",
+      "2015",
+      "2010s",
       "Source: https://hiphop-n-more.com/2015/01/g-unit-the-beast-is-g-unit-track-list-release-date/"
     ],
     "dailyEligible": true
@@ -2583,6 +2777,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "G-Unit",
+      "Related act: G-Unit",
+      "Related EP: The Beast Is G Unit",
+      "Related song: Bring My Bottles",
+      "Producer: Swiff D",
+      "Recording credits",
       "Source: https://hiphop-n-more.com/2015/01/g-unit-the-beast-is-g-unit-track-list-release-date/"
     ],
     "dailyEligible": true
@@ -2606,6 +2805,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "G-Unit",
+      "Related act: G-Unit",
+      "Related EP: The Beast Is G Unit",
+      "Related song: Ballin'",
+      "Opening tracks",
       "Source: https://hiphop-n-more.com/2015/01/g-unit-the-beast-is-g-unit-track-list-release-date/"
     ],
     "dailyEligible": true
@@ -2629,6 +2832,9 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Film and television",
+      "Film series: Escape Plan",
+      "Character: Hush",
+      "Acting roles",
       "Source: https://watch.plex.tv/en-GB/person/50-cent"
     ],
     "dailyEligible": true
@@ -2652,6 +2858,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Film and television",
+      "Film: Den of Thieves",
+      "Character: Enson Levoux",
+      "Acting roles",
+      "2018",
+      "2010s",
       "Source: https://watch.plex.tv/en-GB/person/50-cent"
     ],
     "dailyEligible": true
@@ -2675,6 +2886,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Film and television",
+      "Film: Southpaw",
+      "Character: Jordan Mains",
+      "Acting roles",
+      "2015",
+      "2010s",
       "Source: https://watch.plex.tv/en-GB/person/50-cent"
     ],
     "dailyEligible": true
@@ -2698,6 +2914,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Film and television",
+      "Film: All Things Fall Apart",
+      "Character: Deon",
+      "Acting roles",
+      "2011",
+      "2010s",
       "Source: https://watch.plex.tv/en-GB/person/50-cent"
     ],
     "dailyEligible": true
@@ -2721,6 +2942,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Film and television",
+      "Film: Righteous Kill",
+      "Character: Spider",
+      "Crime films",
+      "Acting roles",
+      "2008",
+      "2000s",
       "Source: https://watch.plex.tv/en-GB/person/50-cent"
     ],
     "dailyEligible": true
@@ -2744,6 +2971,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Film and television",
+      "TV programme: For Life",
+      "Legal dramas",
+      "Executive producers",
+      "2020",
+      "2020s",
       "Source: https://abc7.com/post/50-cent-given-star-on-hollywood-walk-of-fame/5893011/"
     ],
     "dailyEligible": true
@@ -2767,6 +2999,9 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Film and television",
+      "TV programme: For Life",
+      "Character: Cassius Dawkins",
+      "Acting roles",
       "Source: https://watch.plex.tv/en-GB/person/50-cent"
     ],
     "dailyEligible": true
@@ -2790,6 +3025,11 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Film and television",
+      "Song: Part of the Game",
+      "Guest rapper: NLE Choppa",
+      "Guest vocalist: Rileyy Lanez",
+      "TV programme: Power Book III: Raising Kanan",
+      "Television theme songs",
       "Source: https://www.youtube.com/watch?v=AjaR9tpIkLM"
     ],
     "dailyEligible": true
@@ -2813,6 +3053,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "G-Unit",
+      "Related act: G-Unit",
+      "Member: Lloyd Banks",
+      "Member: Tony Yayo",
+      "Group formation",
       "Source: https://www.allmusic.com/artist/mn0000192537"
     ],
     "dailyEligible": true
@@ -2836,6 +3080,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "G-Unit",
+      "Related act: G-Unit",
+      "Member: Young Buck",
+      "Member: Tony Yayo",
+      "Line-up changes",
       "Source: https://www.allmusic.com/artist/mn0000192537"
     ],
     "dailyEligible": true
@@ -2859,6 +3107,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Collaborations",
+      "Song: P.I.M.P.",
+      "Related act: G-Unit",
+      "Guest rapper: Snoop Dogg",
+      "Remixes",
       "Source: https://www.allmusic.com/artist/mn0000192537"
     ],
     "dailyEligible": true
@@ -2882,6 +3134,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Singles",
+      "Related act: G-Unit",
+      "Related album: Beg for Mercy",
+      "Related song: Stunt 101",
+      "Lead singles",
       "Source: https://www.allmusic.com/artist/mn0000192537"
     ],
     "dailyEligible": true
@@ -2905,6 +3161,10 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Mixtapes",
+      "Song: Wanksta",
+      "Related act: G-Unit",
+      "Related mixtape: No Mercy, No Fear",
+      "Original releases",
       "Source: https://www.allmusic.com/artist/cent-mn0000919805"
     ],
     "dailyEligible": true
@@ -2928,6 +3188,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Song: In Da Club",
+      "MOBO Awards",
+      "Best Single",
+      "Award winners",
+      "2003",
+      "2000s",
       "Source: https://mobo.com/history/2003"
     ],
     "dailyEligible": true
@@ -2951,6 +3217,12 @@ const questions = [
       "Artist: 50 Cent",
       "Hip-hop",
       "Awards",
+      "Album: Get Rich or Die Tryin'",
+      "MOBO Awards",
+      "Best Album",
+      "Award winners",
+      "2003",
+      "2000s",
       "Source: https://mobo.com/history/2003"
     ],
     "dailyEligible": true
@@ -2973,7 +3245,13 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
-      "Missing title",
+      "Missing Title",
+      "Song: Hustler's Ambition",
+      "Missing words",
+      "Song titles",
+      "UK singles chart",
+      "2006",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -2996,7 +3274,14 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
-      "Missing title",
+      "Missing Title",
+      "Song: So Seductive",
+      "Co-subject: Tony Yayo",
+      "Missing words",
+      "Song titles",
+      "UK singles chart",
+      "2005",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
@@ -3019,7 +3304,14 @@ const questions = [
       "50 Cent",
       "Artist: 50 Cent",
       "Hip-hop",
-      "Missing title",
+      "Missing Title",
+      "Song: You Don't Know",
+      "Co-subject: Eminem",
+      "Co-subject: Lloyd Banks",
+      "Missing words",
+      "Song titles",
+      "UK singles chart",
+      "2007",
       "Source: https://www.officialcharts.com/artist/12550/50-cent/"
     ],
     "dailyEligible": true
