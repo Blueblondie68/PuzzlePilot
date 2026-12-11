@@ -6529,8 +6529,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
-      "Source: https://a-ha-live.com/magne-furuholmen-singles/",
-      "christmas"
+      "Christmas music",
+      "Member: Magne Furuholmen",
+      "Related song: A Punch-Up on Boxing Day",
+      "Solo releases",
+      "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
   },
@@ -6552,6 +6555,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Missing Title",
+      "Member: Magne Furuholmen",
+      "Related song: This Is Now America",
+      "Solo releases",
+      "Missing words",
+      "Song titles",
+      "2019",
+      "2010s",
       "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
@@ -6574,8 +6584,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
-      "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/",
-      "christmas"
+      "Christmas music",
+      "Related act: Savoy",
+      "Related song: Xmas Time (Blows My Mind)",
+      "Promotional singles",
+      "1997",
+      "1990s",
+      "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
     ],
     "dailyEligible": true
   },
@@ -6597,6 +6612,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Related act: Savoy",
+      "Related song: Star",
+      "Song subtitles",
+      "Single releases",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
     ],
     "dailyEligible": true
@@ -6619,6 +6638,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Related act: Savoy",
+      "Related song: You Won't Come to the Party",
+      "Promotional singles",
+      "2001",
+      "2000s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
     ],
     "dailyEligible": true
@@ -6641,6 +6665,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Paul Waaktaar-Savoy",
+      "Related song: Manmade Lake",
+      "Solo releases",
+      "Digital singles",
+      "2014",
+      "2010s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
     ],
     "dailyEligible": true
@@ -6663,6 +6693,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Related act: Waaktaar & Zoe",
+      "Related song: Beautiful Burnout",
+      "Digital singles",
+      "Vinyl releases",
+      "2016",
+      "2010s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
     ],
     "dailyEligible": true
@@ -6685,6 +6721,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Related act: Savoy",
+      "Related song: January Thaw",
+      "Related song: Night Watch",
+      "Release order",
+      "2018",
+      "2010s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
     ],
     "dailyEligible": true
@@ -6707,6 +6749,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Related act: Savoy",
+      "Related song: Digital River",
+      "Related song: Lonely Surfer",
+      "Release order",
+      "2023",
+      "2020s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
     ],
     "dailyEligible": true
@@ -6729,6 +6777,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: I'm the One",
+      "UK releases",
+      "Promotional singles",
+      "2012",
+      "2010s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -6751,6 +6805,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Morten Harket",
+      "Related song: Kamilla og Tyven",
+      "Film songs",
+      "Remixes",
+      "Promotional singles",
+      "2005",
+      "2000s",
       "Source: https://a-ha-live.com/morten-harket-singles/"
     ],
     "dailyEligible": true
@@ -6773,6 +6834,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: East of the Sun, West of the Moon",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6795,6 +6859,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: Memorial Beach",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6817,6 +6884,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: Minor Earth Major Sky",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6839,6 +6909,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: Lifelines",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6861,6 +6934,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: Analogue",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6883,6 +6959,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: Cast in Steel",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6905,6 +6984,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: The Definitive Singles Collection",
+      "UK albums chart",
+      "Chart positions",
+      "Compilation albums",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6927,6 +7010,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: Headlines and Deadlines",
+      "UK albums chart",
+      "Chart positions",
+      "Compilation albums",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6949,6 +7036,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: 25",
+      "UK albums chart",
+      "Chart positions",
+      "Compilation albums",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6971,6 +7062,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: Ending on a High Note – The Final Concert",
+      "UK albums chart",
+      "Chart positions",
+      "Live albums",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -6993,6 +7088,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: Time and Again: The Ultimate a-ha",
+      "UK albums chart",
+      "Chart positions",
+      "Compilation albums",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -7014,7 +7113,12 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Side Projects",
+      "Side projects",
+      "Related act: Apparatjik",
+      "Related album: Square Peg in a Round Hole",
+      "Studio albums",
+      "2012",
+      "2010s",
       "Source: https://magnefuruholmen.com/biography/"
     ],
     "dailyEligible": true
@@ -7037,6 +7141,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Soundtracks",
+      "Member: Magne Furuholmen",
+      "Related artist: Kjetil Bjerkestrand",
+      "Related act: Timbersound",
+      "Film music",
+      "Television music",
       "Source: https://www.dagbladet.no/nyheter/laget-lydmaleri-til-tv-serie/65407494"
     ],
     "dailyEligible": true
@@ -7059,6 +7168,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Soundtracks",
+      "Related act: Timbersound",
+      "TV programme: Hotel Oslo",
+      "Television soundtracks",
+      "Norway",
+      "1997",
+      "1990s",
       "Source: https://www.imdb.com/name/nm0299176/"
     ],
     "dailyEligible": true
@@ -7081,6 +7196,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Soundtracks",
+      "Member: Morten Harket",
+      "Related song: Can't Take My Eyes Off You",
+      "Film: Coneheads",
+      "Solo recordings",
+      "1993",
+      "1990s",
       "Source: https://catalog.afi.com/Film/59494-CONEHEADS"
     ],
     "dailyEligible": true
@@ -7103,6 +7224,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Soundtracks",
+      "Member: Magne Furuholmen",
+      "Film: Beatles",
+      "Film soundtracks",
+      "Norway",
+      "2014",
+      "2010s",
       "Source: https://a-ha-live.com/magne-furuholmen-albums/"
     ],
     "dailyEligible": true
@@ -7124,7 +7251,12 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "eurovision",
+      "Eurovision Song Contest",
+      "Member: Morten Harket",
+      "Television presenters",
+      "Related person: Ingvild Bryn",
+      "1996",
+      "1990s",
       "Source: https://www.eurovision.com/eurovision-song-contest/oslo-1996/"
     ],
     "dailyEligible": true
@@ -7147,6 +7279,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Soundtracks",
+      "Member: Magne Furuholmen",
+      "Related artist: Kjetil Bjerkestrand",
+      "Film: Ti kniver i hjertet",
+      "Film scores",
+      "Norway",
+      "1994",
+      "1990s",
       "Source: https://magnefuruholmen.com/biography/"
     ],
     "dailyEligible": true
@@ -7169,6 +7308,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Member: Morten Harket",
+      "Peer Gynt Prize",
+      "Award recipients",
+      "Norway",
+      "1987",
+      "1980s",
       "Source: https://staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -7191,6 +7336,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Soundtracks",
+      "Member: Magne Furuholmen",
+      "Related artist: Kjetil Bjerkestrand",
+      "Related artist: Freddie Wadling",
+      "Related album: Hermetic",
+      "Film: 1732 Høtten",
+      "Film soundtracks",
       "Source: https://vinterfestspill.no/kjetil-bjerkestrand-2026/"
     ],
     "dailyEligible": true
@@ -7213,6 +7364,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Soundtracks",
+      "Member: Magne Furuholmen",
+      "Related artist: Kjetil Bjerkestrand",
+      "Related artist: Freddie Wadling",
+      "Related album: Hermetic",
+      "Soundtrack collaborations",
       "Source: https://vinterfestspill.no/kjetil-bjerkestrand-2026/"
     ],
     "dailyEligible": true
@@ -7235,6 +7391,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Related act: Timbersound",
+      "TV programme: Hotel Oslo",
+      "Edvard Prize",
+      "Award winners",
+      "1998",
+      "1990s",
       "Source: https://vinterfestspill.no/kjetil-bjerkestrand-2026/"
     ],
     "dailyEligible": true
@@ -7257,6 +7419,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Related album: Hermetic",
+      "Spellemannprisen",
+      "Open category",
+      "Award nominations",
+      "1999",
+      "1990s",
       "Source: https://spellemann.no/arkiv/?order=klasse&pg=24"
     ],
     "dailyEligible": true
@@ -7279,6 +7447,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Soundtracks",
+      "Member: Magne Furuholmen",
+      "Related artist: Kjetil Bjerkestrand",
+      "Film: Øyenstikker",
+      "Related album: Dragonfly",
+      "Film soundtracks",
+      "2001",
+      "2000s",
       "Source: https://a-ha-live.com/magne-furuholmen-albums/"
     ],
     "dailyEligible": true
@@ -7301,6 +7476,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Angel in the Snow",
+      "UK singles chart",
+      "Chart positions",
+      "1993",
+      "1990s",
       "Source: https://www.officialcharts.com/songs/a-ha-angel/"
     ],
     "dailyEligible": true
@@ -7323,6 +7503,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Butterfly, Butterfly (The Last Hurrah)",
+      "UK singles chart",
+      "Chart positions",
+      "2010",
+      "2010s",
       "Source: https://hitstory.app/artist/a-ha"
     ],
     "dailyEligible": true
@@ -7345,6 +7530,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Rolf Gammleng Prize",
+      "Pop category",
+      "Award winners",
+      "Norway",
+      "2008",
+      "2000s",
       "Source: https://www.ffuk.no/gammleng-prisvinnere-alfabetisk.6615108-596794.html"
     ],
     "dailyEligible": true
@@ -7367,6 +7558,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "German Radio Awards",
+      "Special award",
+      "Award winners",
+      "Germany",
+      "2015",
+      "2010s",
       "Source: https://www.ndr.de/der_ndr/presse/mitteilungen/Deutscher-Radiopreis-2015-die-Sieger%2Cpressemeldungndr16204.html"
     ],
     "dailyEligible": true
@@ -7389,6 +7586,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Radio Regenbogen Awards",
+      "Comeback of the Year",
+      "Award winners",
+      "Germany",
+      "2016",
+      "2010s",
       "Source: https://archiv.speyer-kurier.de/medien-kurier.html"
     ],
     "dailyEligible": true
@@ -7411,6 +7614,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Album: Foot of the Mountain",
+      "Fonogram Awards",
+      "Award nominations",
+      "Hungary",
+      "2010",
+      "2010s",
       "Source: https://www.fonogram.hu/jeloltek-2010"
     ],
     "dailyEligible": true
@@ -7433,6 +7642,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Song: Dark Is the Night",
+      "World Music Awards",
+      "Monaco",
+      "Live performances",
+      "1993",
+      "1990s",
       "Source: https://staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -7454,7 +7669,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "sport",
+      "Sport",
+      "Song: Foot of the Mountain",
+      "World Championships in Athletics",
+      "Berlin",
+      "Germany",
+      "Official event songs",
+      "2009",
+      "2000s",
       "Source: https://worldathletics.org/news/news/monumental-welcome-night-at-brandenburg-gate"
     ],
     "dailyEligible": true
@@ -7477,6 +7699,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Compilations",
+      "Album: The Singles 1984–2004",
+      "Compilation albums",
+      "Title details",
+      "2004",
+      "2000s",
       "Source: https://media.rhino.com/press-release/ha-singles-1984-2004"
     ],
     "dailyEligible": true
@@ -7499,6 +7726,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Live releases",
+      "Video release: Live in South America",
+      "Concert videos",
+      "VHS releases",
+      "1993",
+      "1990s",
       "Source: https://staging.a-ha.com/de/music/live-in-south-america-vhs"
     ],
     "dailyEligible": true
@@ -7521,6 +7753,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Music videos",
+      "Song: The Sun Always Shines on T.V.",
+      "Director: Lauren Savoy",
+      "Live singles",
+      "Video direction",
+      "2003",
+      "2000s",
       "Source: https://a-hadiscography.com/video.htm"
     ],
     "dailyEligible": true
@@ -7543,6 +7781,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Song: The Blood That Moves the Body",
+      "Remix: The Gun Mix",
+      "1992",
+      "1990s",
       "Source: https://lescharts.com/showinterpret.asp?interpret=a-ha&order=year"
     ],
     "dailyEligible": true
@@ -7565,6 +7807,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Song: Take On Me",
+      "Golden Europa Awards",
+      "Best Video",
+      "Award winners",
+      "Germany",
+      "1986",
+      "1980s",
       "Source: https://staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -7587,6 +7836,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Tours",
+      "Venue: Oslo Spektrum",
+      "Oslo",
+      "Norway",
+      "Venue opening performances",
+      "1991",
+      "1990s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -7609,6 +7864,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Song: Take On Me",
+      "Acoustic recordings",
+      "Re-recordings",
+      "2017",
+      "2010s",
       "Source: https://staging.a-ha.com/de/neuigkeiten/single-news-take-on-me-2017-acoustic-out-on-1st-december"
     ],
     "dailyEligible": true
@@ -7631,6 +7891,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Remixes",
+      "Song: Take On Me",
+      "Remixer: Kygo",
+      "Album: Time and Again: The Ultimate a-ha",
+      "Compilation albums",
+      "2016",
+      "2010s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -7653,6 +7919,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Tours",
+      "Tour: Electric Summer",
+      "Canterbury",
+      "United Kingdom",
+      "Tour opening shows",
+      "2018",
+      "2010s",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -7674,7 +7946,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "charity",
+      "Charity",
+      "Song: Take On Me",
+      "Children in Need Rocks the 80s",
+      "BBC",
+      "Charity concerts",
+      "Acoustic performances",
+      "2017",
+      "2010s",
       "Source: https://www.staging.a-ha.com/de/neuigkeiten/watch-bbc-children-in-need-rock-the-80s-on-bbc1-on-monday-13th-november"
     ],
     "dailyEligible": true
@@ -7697,6 +7976,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Song: Take On Me",
+      "Orchestral recordings",
+      "Orchestra size",
+      "Re-recordings",
+      "2018",
+      "2010s",
       "Source: https://staging.a-ha.com/news/new-release-symphonic-version-of-take-on-me"
     ],
     "dailyEligible": true
@@ -7719,7 +8004,12 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: a-ha",
-      "Picture Round"
+      "Picture Round",
+      "Depicted person: Morten Harket",
+      "Band members",
+      "Concert photography",
+      "Lead vocals",
+      "Live performances"
     ],
     "picture": {
       "file": "pp_cd46b49a46c8.jpg"
@@ -7743,7 +8033,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Member: Morten Harket",
+      "Related artist: Silje Nergaard",
+      "Related song: Where You Are",
+      "Solo collaborations",
+      "Duets",
+      "1991",
+      "1990s",
       "Source: https://a-ha-live.com/morten-harket-side-projects/"
     ],
     "dailyEligible": true
@@ -7765,7 +8062,13 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Member: Morten Harket",
+      "Related act: Junoon",
+      "Related artist: Ali Azmat",
+      "Related song: Piya",
+      "Solo collaborations",
+      "Shared vocals",
       "Source: https://a-ha-live.com/morten-harket-side-projects/"
     ],
     "dailyEligible": true
@@ -7787,7 +8090,15 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Member: Morten Harket",
+      "Related act: Scorpions",
+      "Related song: Wind of Change",
+      "MTV Unplugged",
+      "Athens",
+      "Solo collaborations",
+      "2013",
+      "2010s",
       "Source: https://a-ha-live.com/2013/09/12/morten-joins-scorpions-at-mtv-unplugged-shows-in-athens/"
     ],
     "dailyEligible": true
@@ -7809,7 +8120,13 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Member: Morten Harket",
+      "Related artist: Bob Dylan",
+      "Related song: Forever Young",
+      "Related song: Evig Ung",
+      "Norwegian-language recordings",
+      "Cover versions",
       "Source: https://a-ha-live.com/morten-harket-side-projects/"
     ],
     "dailyEligible": true
@@ -7831,7 +8148,13 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Member: Morten Harket",
+      "Musical: Sophie's World",
+      "Related song: A Jester in Our Town",
+      "Musical theatre recordings",
+      "1998",
+      "1990s",
       "Source: https://a-ha-live.com/morten-harket-side-projects/"
     ],
     "dailyEligible": true
@@ -7853,7 +8176,12 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Related act: Apparatjik",
+      "Related song: Ferreting",
+      "TV programme: Amazon with Bruce Parry",
+      "BBC",
+      "Television soundtracks",
       "Source: https://www.runoutgrooves.com/apparatjik/",
       "Source: https://www.survivalinternational.org/about/amazonalbum"
     ],
@@ -7876,7 +8204,13 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Related act: Apparatjik",
+      "Related song: Datascroller",
+      "Related album: We Are Here",
+      "Digital singles",
+      "2010",
+      "2010s",
       "Source: https://a-hadiscography.com/magne/magstracks.htm"
     ],
     "dailyEligible": true
@@ -7898,7 +8232,13 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Related act: Apparatjik",
+      "Related song: Combat Disco Music",
+      "Related album: Square Peg in a Round Hole",
+      "Single releases",
+      "2011",
+      "2010s",
       "Source: https://a-hadiscography.com/magne/magstracks.htm"
     ],
     "dailyEligible": true
@@ -7920,7 +8260,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Member: Magne Furuholmen",
+      "Related album: White Xmas Lies",
+      "Related song: The Light We Lost",
+      "Related song: This Is Now America",
+      "Christmas music",
+      "Release order",
+      "2019",
       "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
@@ -7942,7 +8289,13 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Related act: Savoy",
+      "Related song: Foreign Film",
+      "Norwegian releases",
+      "Promotional singles",
+      "1997",
+      "1990s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
     ],
     "dailyEligible": true
@@ -7964,7 +8317,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
+      "Related act: Savoy",
+      "Related song: I Still Cry",
+      "Related album: Lackluster Me",
+      "Norwegian releases",
+      "Radio promotion",
+      "1998",
+      "1990s",
       "Source: https://a-hadiscography.com/savoy/isc.htm"
     ],
     "dailyEligible": true
@@ -7986,8 +8346,15 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "Songwriters",
+      "Member: Morten Harket",
+      "Related act: Pet Shop Boys",
+      "Related song: Listening",
+      "Related album: Out of My Hands",
+      "Solo recordings",
+      "2012",
+      "2010s",
       "Source: https://www.petshopboys.co.uk/pet-texts/2012-02-20/morten-harket"
     ],
     "dailyEligible": true
@@ -8009,8 +8376,13 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "UK Charts",
+      "Member: Morten Harket",
+      "Related album: Wild Seed",
+      "UK albums chart",
+      "Chart positions",
+      "Solo albums",
       "Source: https://www.officialcharts.com/artist/31907/morten-harket/"
     ],
     "dailyEligible": true
@@ -8032,8 +8404,13 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "UK Charts",
+      "Member: Morten Harket",
+      "Related album: Out of My Hands",
+      "UK albums chart",
+      "Chart positions",
+      "Solo albums",
       "Source: https://www.officialcharts.com/artist/31907/morten-harket/"
     ],
     "dailyEligible": true
@@ -8055,8 +8432,13 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "UK Charts",
+      "Member: Morten Harket",
+      "Related album: Brother",
+      "UK albums chart",
+      "Chart positions",
+      "Solo albums",
       "Source: https://www.officialcharts.com/artist/31907/morten-harket/",
       "Source: https://www.officialcharts.com/albums/morten-harket-brother/"
     ],
@@ -8079,8 +8461,15 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "Norwegian Charts",
+      "Member: Morten Harket",
+      "Related song: A Kind of Christmas Card",
+      "Norwegian singles chart",
+      "Number-one singles",
+      "Chart duration",
+      "Christmas music",
+      "1995",
       "Source: https://norwegiancharts.com/number-ones"
     ],
     "dailyEligible": true
@@ -8102,8 +8491,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "Singles",
+      "Member: Morten Harket",
+      "Related album: Vogts Villa",
+      "Related song: Tilbake Til Livet",
+      "Norwegian-language recordings",
+      "Promotional singles",
+      "Release order",
       "Source: https://a-hadiscography.com/mharket/ttl.htm"
     ],
     "dailyEligible": true
@@ -8125,8 +8520,15 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "Singles",
+      "Member: Morten Harket",
+      "Related album: Vogts Villa",
+      "Related song: Herre I Drømmen",
+      "Related song: Tilbake Til Livet",
+      "Norwegian-language recordings",
+      "Promotional singles",
+      "Release order",
       "Source: https://www.electricity-club.co.uk/lifelines-the-side-projects-of-a-ha-2/"
     ],
     "dailyEligible": true
@@ -8148,10 +8550,15 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
-      "Christmas",
-      "Source: https://a-ha-live.com/morten-harket-side-projects/",
-      "christmas"
+      "Solo projects",
+      "Christmas music",
+      "Member: Morten Harket",
+      "Related artist: Elvira Nikolaisen",
+      "Related song: I Look to You This Time of Year",
+      "Solo collaborations",
+      "Duets",
+      "2019",
+      "Source: https://a-ha-live.com/morten-harket-side-projects/"
     ],
     "dailyEligible": true
   },
@@ -8172,8 +8579,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "Singles",
+      "Related act: Savoy",
+      "Related song: Grind You Down",
+      "Norwegian releases",
+      "Promotional singles",
+      "1999",
+      "1990s",
       "Source: https://a-ha-live.com/paul-waaktaar-savoy-singles/"
     ],
     "dailyEligible": true
@@ -8195,10 +8608,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
-      "Christmas",
-      "Source: https://a-ha-live.com/magne-furuholmen-singles/",
-      "christmas"
+      "Solo projects",
+      "Christmas music",
+      "Member: Magne Furuholmen",
+      "Related song: Father Christmas",
+      "Solo releases",
+      "2019",
+      "2010s",
+      "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
   },
@@ -8219,8 +8636,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "Singles",
+      "Member: Magne Furuholmen",
+      "Related song: Troubled Times",
+      "Digital singles",
+      "Solo releases",
+      "2020",
+      "2020s",
       "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
@@ -8242,8 +8665,14 @@ const questions = [
       "Music",
       "a-ha",
       "Artist: a-ha",
-      "Solo Projects",
+      "Solo projects",
       "Singles",
+      "Related act: Apparatjik",
+      "Related song: Julia",
+      "Digital singles",
+      "Song titles",
+      "2020",
+      "2020s",
       "Source: https://a-ha-live.com/magne-furuholmen-singles/"
     ],
     "dailyEligible": true
