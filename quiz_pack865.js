@@ -3233,6 +3233,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Magne Furuholmen",
+      "Related album: Past Perfect Future Tense",
+      "Related act: Coldplay",
+      "Guest musician: Guy Berryman",
+      "Guest musician: Will Champion",
+      "Solo recording credits",
       "Source: https://www.staging.a-ha.com/news/celebrating-20-years-of-magne-furuholmens-past-perfect-future-tense"
     ],
     "dailyEligible": true
@@ -3255,6 +3261,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
+      "Member: Magne Furuholmen",
+      "Related album: Past Perfect Future Tense",
+      "Related act: Travis",
+      "Guest musician: Andy Dunlop",
+      "Guitar",
+      "Solo recording credits",
       "Source: https://www.staging.a-ha.com/news/celebrating-20-years-of-magne-furuholmens-past-perfect-future-tense"
     ],
     "dailyEligible": true
@@ -3277,6 +3289,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Missing Title",
+      "Song: Halfway Through the Tour",
+      "Missing words",
+      "Song titles",
       "Source: https://www.staging.a-ha.com/de/music/analogue"
     ],
     "dailyEligible": true
@@ -3299,6 +3314,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Missing Title",
+      "Song: Oranges on Appletrees",
+      "Missing words",
+      "Song titles",
       "Source: https://staging.a-ha.com/de/music/lifelines"
     ],
     "dailyEligible": true
@@ -3321,6 +3339,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Take On Me",
+      "UK singles chart",
+      "Chart duration",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/songs/a-ha-take-on-me/"
     ],
     "dailyEligible": true
@@ -3343,6 +3366,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Take On Me",
+      "UK singles chart",
+      "Year-end charts",
+      "Bestselling singles",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1985__32861/"
     ],
     "dailyEligible": true
@@ -3365,6 +3394,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Song: Take On Me",
+      "American Music Awards",
+      "Favourite Pop/Rock Video",
+      "Award nominations",
+      "1986",
+      "1980s",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_A-ha"
     ],
     "dailyEligible": true
@@ -3387,6 +3422,14 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Song: The Living Daylights",
+      "Film: The Living Daylights",
+      "James Bond themes",
+      "Ivor Novello Awards",
+      "Best Film Score Theme or Song",
+      "Award nominations",
+      "1988",
+      "1980s",
       "Source: https://en.wikipedia.org/wiki/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s%E2%80%931980s)"
     ],
     "dailyEligible": true
@@ -3409,6 +3452,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Album: Stay on These Roads",
+      "Japan Gold Disc Awards",
+      "Album of the Year",
+      "International pop groups",
+      "Award winners",
+      "1989",
+      "1980s",
       "Source: https://golddisc.jp/award/03/"
     ],
     "dailyEligible": true
@@ -3431,6 +3481,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Q Awards",
+      "Inspiration Award",
+      "Music magazines",
+      "Award winners",
+      "2006",
+      "2000s",
       "Source: https://www.theguardian.com/media/2006/oct/31/pressandpublishing.musicnews"
     ],
     "dailyEligible": true
@@ -3453,6 +3509,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Honours",
+      "Rockheim",
+      "Norwegian Music Hall of Fame",
+      "Hall of fame inductions",
+      "Norway",
+      "2011",
+      "2010s",
       "Source: https://rockheim.no/aha"
     ],
     "dailyEligible": true
@@ -3475,6 +3537,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Countdown Awards",
+      "Most Popular International Act",
+      "Australia",
+      "Music television",
+      "Award winners",
       "Source: https://www.staging.a-ha.com/story"
     ],
     "dailyEligible": true
@@ -3497,6 +3564,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Song: Take On Me",
+      "BMI London Awards",
+      "US broadcast performances",
+      "Airplay milestones",
+      "2026",
+      "2020s",
       "Source: https://www.bmi.com/award-show/london-2026"
     ],
     "dailyEligible": true
@@ -3519,6 +3592,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Song: Summer Moved On",
+      "Spellemannprisen",
+      "Song of the Year",
+      "Award nominations",
+      "2000",
+      "2000s",
       "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
     ],
     "dailyEligible": true
@@ -3541,6 +3620,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Song: Lifelines",
+      "Spellemannprisen",
+      "Music video awards",
+      "Award nominations",
+      "2002",
+      "2000s",
       "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
     ],
     "dailyEligible": true
@@ -3563,6 +3648,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Album: Memorial Beach",
+      "Spellemannprisen",
+      "Pop album",
+      "Award nominations",
+      "1993",
+      "1990s",
       "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
     ],
     "dailyEligible": true
@@ -3585,6 +3676,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Collaborations",
+      "Song: Take On Me",
+      "Related song: Feel This Moment",
+      "Related artist: Pitbull",
+      "Related artist: Christina Aguilera",
+      "Sampling",
+      "Synthesiser riffs",
       "Source: https://www.capitalfm.com/artists/pitbull/videos/feel-this-moment/"
     ],
     "dailyEligible": true
@@ -3607,6 +3704,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Live performances",
+      "Member: Morten Harket",
+      "Co-subject: Pitbull",
+      "Co-subject: Christina Aguilera",
+      "Billboard Music Awards",
+      "Guest performances",
+      "2013",
+      "2010s",
       "Source: https://a-ha-live.com/2013/05/20/morten-appears-at-billboard-music-awards/"
     ],
     "dailyEligible": true
@@ -3629,6 +3733,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Side projects",
+      "Member: Magne Furuholmen",
+      "Related act: Apparatjik",
+      "Musician: Guy Berryman",
+      "Musician: Jonas Bjerre",
+      "Musician: Martin Terefe",
+      "Supergroups",
       "Source: https://pitchfork.com/news/38920-new-release-apparatjik-we-are-here/"
     ],
     "dailyEligible": true
@@ -3651,6 +3761,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Side projects",
+      "Related act: Apparatjik",
+      "Related album: We Are Here",
+      "Debut albums",
+      "2010",
+      "2010s",
       "Source: https://pitchfork.com/news/38920-new-release-apparatjik-we-are-here/"
     ],
     "dailyEligible": true
@@ -3673,6 +3788,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Side projects",
+      "Related act: Apparatjik",
+      "Related act: Mew",
+      "Musician: Jonas Bjerre",
+      "Supergroups",
+      "Band members",
       "Source: https://pitchfork.com/news/38920-new-release-apparatjik-we-are-here/"
     ],
     "dailyEligible": true
@@ -3695,8 +3815,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
-      "Source: https://www.staging.a-ha.com/news/wxl-live-concert-available-online-now",
-      "christmas"
+      "Member: Magne Furuholmen",
+      "Related album: White Xmas Lies",
+      "Solo albums",
+      "Christmas music",
+      "2019",
+      "2010s",
+      "Source: https://www.staging.a-ha.com/news/wxl-live-concert-available-online-now"
     ],
     "dailyEligible": true
   },
@@ -3718,8 +3843,14 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Solo careers",
-      "Source: https://www.staging.a-ha.com/news/there-goes-another-year-live-video",
-      "christmas"
+      "Member: Magne Furuholmen",
+      "Related song: There Goes Another Year",
+      "Related organisation: Salvation Army",
+      "Christmas music",
+      "Charity songs",
+      "2019",
+      "2010s",
+      "Source: https://www.staging.a-ha.com/news/there-goes-another-year-live-video"
     ],
     "dailyEligible": true
   },
@@ -3741,6 +3872,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Side projects",
+      "Related act: Savoy",
+      "Related album: See the Beauty in Your Drab Hometown",
+      "Studio albums",
+      "2018",
+      "2010s",
       "Source: https://www.staging.a-ha.com/news/savoy-album-release-week"
     ],
     "dailyEligible": true
@@ -3763,6 +3899,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Side projects",
+      "Related act: Savoy",
+      "Related song: Night Watch",
+      "Related album: See the Beauty in Your Drab Hometown",
+      "Comeback singles",
       "Source: https://www.staging.a-ha.com/news/night-watch-out-now"
     ],
     "dailyEligible": true
@@ -3785,6 +3925,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Side projects",
+      "Related act: Savoy",
+      "Related album: Under",
+      "Studio albums",
+      "2024",
+      "2020s",
       "Source: https://www.staging.a-ha.com/news/questions-and-answers-1"
     ],
     "dailyEligible": true
@@ -3807,6 +3952,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Side projects",
+      "Related act: Savoy",
+      "Related song: Lonely Surfer",
+      "Record label: Eleventeen Records",
+      "2023",
+      "2020s",
       "Source: https://www.staging.a-ha.com/news/savoy-are-back-with-new-single-lonely-surfer"
     ],
     "dailyEligible": true
@@ -3829,6 +3979,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Film",
+      "Film: a-ha: The Movie",
+      "Director: Thomas Robsahm",
+      "Director: Aslaug Holm",
+      "Music documentaries",
+      "2021",
+      "2020s",
       "Source: https://ica.art/films/a-ha-the-movie"
     ],
     "dailyEligible": true
@@ -3851,6 +4007,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Film",
+      "Film: a-ha: The Movie",
+      "Tribeca Film Festival",
+      "Film premieres",
+      "2021",
+      "2020s",
       "Source: https://nordiskfilmogtvfond.com/news/stories/thomas-robsahm-about-a-ha-the-movie"
     ],
     "dailyEligible": true
@@ -3873,6 +4034,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Album: Scoundrel Days",
+      "Song: Hunting High and Low",
+      "Spellemannprisen",
+      "Jury honorary award",
+      "1986",
+      "1980s",
       "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
     ],
     "dailyEligible": true
@@ -3895,6 +4062,13 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Spellemannprisen",
+      "Honorary Award",
+      "Award winners",
+      "2000",
+      "2010",
+      "2000s",
+      "2010s",
       "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
     ],
     "dailyEligible": true
@@ -3917,6 +4091,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Album: Minor Earth Major Sky",
+      "Spellemannprisen",
+      "Pop group",
+      "Award nominations",
+      "2000",
+      "2000s",
       "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
     ],
     "dailyEligible": true
@@ -3939,6 +4119,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Awards",
+      "Song: Take On Me",
+      "Spellemannprisen",
+      "Norwegian hit of all time",
+      "Award nominations",
+      "2001",
+      "2000s",
       "Source: https://spellemann.no/arkiv/?aar=&artist-tittel=a-ha&klasse="
     ],
     "dailyEligible": true
@@ -3961,6 +4147,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Rarities",
+      "EP: Hits South America",
+      "Record Store Day",
+      "Live recordings",
+      "Track counts",
+      "2016",
+      "2010s",
       "Source: https://recordstoreday.com/SpecialRelease/8334"
     ],
     "dailyEligible": true
@@ -3983,6 +4175,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: Summer Solstice",
+      "MTV Unplugged",
+      "UK albums chart",
+      "Chart positions",
+      "2017",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4005,6 +4203,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Album: True North",
+      "UK albums chart",
+      "Chart positions",
+      "2022",
+      "2020s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4027,6 +4230,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Compilations",
+      "Album: 25",
+      "Anniversary compilations",
+      "2010",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4049,6 +4256,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "2026 releases",
+      "Member: Morten Harket",
+      "Related album: Human Grace",
+      "Solo albums",
+      "2026",
+      "2020s",
       "Source: https://a-ha-live.com/2026/11/27/new-album-human-grace-out-now/"
     ],
     "dailyEligible": true
@@ -4071,6 +4283,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Collaborations",
+      "Member: Morten Harket",
+      "Related album: Human Grace",
+      "Related song: Hold Me",
+      "Guest vocalist: Tomine Harket",
+      "Duets",
+      "Family collaborations",
       "Source: https://a-ha-live.com/2026/11/27/new-album-human-grace-out-now/"
     ],
     "dailyEligible": true
@@ -4093,6 +4311,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Collaborations",
+      "Member: Morten Harket",
+      "Related album: Human Grace",
+      "Related song: Falling Down",
+      "Guest musician: Karmen Harket",
+      "Family collaborations",
       "Source: https://a-ha-live.com/2026/11/27/new-album-human-grace-out-now/"
     ],
     "dailyEligible": true
@@ -4115,6 +4338,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "2026 releases",
+      "Member: Morten Harket",
+      "Related album: Human Grace",
+      "Record label: Warner Records Germany",
+      "Solo releases",
+      "2026",
+      "2020s",
       "Source: https://shop.warnermusic.de/products/human-grace-cd"
     ],
     "dailyEligible": true
@@ -4137,6 +4366,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: Cast in Steel",
+      "Song: Under the Makeup",
+      "Lead singles",
+      "2015",
+      "2010s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -4159,6 +4393,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: Summer Solstice",
+      "Song: This Is Our Home",
+      "MTV Unplugged",
+      "2017",
+      "2010s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -4181,6 +4420,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Production",
+      "Album: Foot of the Mountain",
+      "Engineer: Steve Osborne",
+      "Recording studio: Real World Studios",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://www.staging.a-ha.com/music/foot-of-the-mountain"
     ],
     "dailyEligible": true
@@ -4203,6 +4447,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Album tracks",
+      "Album: Foot of the Mountain",
+      "Song: The Bandstand",
+      "Opening tracks",
       "Source: https://www.staging.a-ha.com/music/foot-of-the-mountain"
     ],
     "dailyEligible": true
@@ -4225,6 +4472,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Album tracks",
+      "Album: Cast in Steel",
+      "Song: Door Ajar",
+      "Song: Goodbye Thompson",
+      "Track listings",
       "Source: https://www.staging.a-ha.com/music/cast-in-steel"
     ],
     "dailyEligible": true
@@ -4247,6 +4498,10 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Album tracks",
+      "Album: Minor Earth Major Sky",
+      "Song: Little Black Heart",
+      "Song: The Company Man",
+      "Track listings",
       "Source: https://staging.a-ha.com/music/minor-earth-major-sky"
     ],
     "dailyEligible": true
@@ -4269,6 +4524,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Recordings",
+      "Song: Summer Moved On",
+      "Member: Morten Harket",
+      "Lead vocals",
+      "Sustained notes",
+      "Vocal performances",
       "Source: https://www.guinnessworldrecords.com/world-records/636448-longest-held-vocal-note-in-a-uk-hit-single"
     ],
     "dailyEligible": true
@@ -4291,6 +4551,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Rarities",
+      "Song: Waiting for Her",
+      "Japan",
+      "International releases",
+      "1991",
+      "1990s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -4313,6 +4578,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: I've Been Losing You",
+      "UK singles chart",
+      "Chart positions",
+      "1986",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4335,6 +4605,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: The Blood That Moves the Body",
+      "UK singles chart",
+      "Chart positions",
+      "1988",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4357,6 +4632,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: You Are the One",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4379,6 +4657,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: I Call Your Name",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4401,6 +4682,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Early Morning",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4423,6 +4707,9 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Move to Memphis",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4445,6 +4732,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Dark Is the Night",
+      "UK singles chart",
+      "Chart positions",
+      "1993",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4467,6 +4759,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Lifelines",
+      "UK singles chart",
+      "Chart positions",
+      "2002",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4489,6 +4786,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "UK Charts",
+      "Song: Foot of the Mountain",
+      "UK singles chart",
+      "Chart positions",
+      "2009",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/26315/a-ha/"
     ],
     "dailyEligible": true
@@ -4511,6 +4813,12 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Album: Memorial Beach",
+      "Song: Lie Down in Darkness",
+      "Promotional singles",
+      "US releases",
+      "1993",
+      "1990s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
@@ -4533,6 +4841,11 @@ const questions = [
       "a-ha",
       "Artist: a-ha",
       "Singles",
+      "Song: The Sun Never Shone That Day",
+      "Promotional singles",
+      "German releases",
+      "2001",
+      "2000s",
       "Source: https://a-ha-live.com/a-ha-singles/"
     ],
     "dailyEligible": true
