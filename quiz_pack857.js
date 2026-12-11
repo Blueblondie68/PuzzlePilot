@@ -1597,6 +1597,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Missing Title",
+      "Song: Tuning Into Something Wild",
+      "Missing words",
+      "Song titles",
       "Source: https://2unlimited.bandcamp.com/album/real-things"
     ],
     "dailyEligible": true
@@ -1619,6 +1622,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Missing Title",
+      "Song: Escape in Music",
+      "Missing words",
+      "Song titles",
       "Source: https://2unlimited.bandcamp.com/album/real-things"
     ],
     "dailyEligible": true
@@ -1641,6 +1647,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Missing Title",
+      "Song: Info Superhighway",
+      "Missing words",
+      "Song titles",
       "Source: https://2unlimited.bandcamp.com/album/real-things"
     ],
     "dailyEligible": true
@@ -1663,6 +1672,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Missing Title",
+      "Song: The Edge of Heaven",
+      "Missing words",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/II_(2_Unlimited_album)"
     ],
     "dailyEligible": true
@@ -1685,6 +1697,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Missing Title",
+      "Song: Back into the Groove",
+      "Missing words",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/II_(2_Unlimited_album)"
     ],
     "dailyEligible": true
@@ -1707,6 +1722,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Missing Title",
+      "Song: Be Free Tonight",
+      "Missing words",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/II_(2_Unlimited_album)"
     ],
     "dailyEligible": true
@@ -1729,6 +1747,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Albums",
+      "Album: Get Ready!",
+      "Song: Contrast",
+      "Album tracks",
+      "Debut albums",
       "Source: https://2unlimited.bandcamp.com/album/get-ready"
     ],
     "dailyEligible": true
@@ -1751,6 +1773,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Albums",
+      "Album: No Limits!",
+      "Song: Mysterious",
+      "Album tracks",
       "Source: https://2unlimited.bandcamp.com/album/no-limits"
     ],
     "dailyEligible": true
@@ -1773,6 +1798,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Albums",
+      "Album: No Limits!",
+      "Song: R.U.O.K.?",
+      "Album tracks",
       "Source: https://2unlimited.bandcamp.com/album/no-limits"
     ],
     "dailyEligible": true
@@ -1795,6 +1823,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Albums",
+      "Album: Real Things",
+      "Song: Hypnotised",
+      "Song: Sensuality",
+      "Album tracks",
       "Source: https://2unlimited.bandcamp.com/album/real-things"
     ],
     "dailyEligible": true
@@ -1817,6 +1849,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Albums",
+      "Album: II",
+      "Song: Closer 2U",
+      "Song: Move On Up",
+      "Album tracks",
       "Source: https://en.wikipedia.org/wiki/II_(2_Unlimited_album)"
     ],
     "dailyEligible": true
@@ -1839,6 +1875,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Albums",
+      "Album: II",
+      "Song: Be Free Tonight",
+      "Closing tracks",
+      "Track sequencing",
       "Source: https://en.wikipedia.org/wiki/II_(2_Unlimited_album)"
     ],
     "dailyEligible": true
@@ -1861,6 +1901,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Production",
+      "Album: II",
+      "Recording studio: Soundsational Studios",
+      "Recording locations",
       "Source: https://musicbrainz.org/release/213cca76-75ba-376d-b854-77c68b33b94f"
     ],
     "dailyEligible": true
@@ -1883,6 +1926,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Production",
+      "Album: II",
+      "Musician: Eric Melaerts",
+      "Guitar",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/II_(2_Unlimited_album)"
     ],
     "dailyEligible": true
@@ -1905,6 +1952,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Production",
+      "Album: II",
+      "Arranger: Phil Wilde",
+      "Programming",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/213cca76-75ba-376d-b854-77c68b33b94f"
     ],
     "dailyEligible": true
@@ -1927,6 +1978,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Production",
+      "Album: II",
+      "Engineer: Peter Bulkens",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/213cca76-75ba-376d-b854-77c68b33b94f"
     ],
     "dailyEligible": true
@@ -1949,6 +2004,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Production",
+      "Album: II",
+      "Producer: Peter Bauwens",
+      "Vocal production",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/II_(2_Unlimited_album)"
     ],
     "dailyEligible": true
@@ -1971,6 +2030,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Let the Beat Control Your Body",
+      "Remix: Get Ready for No Limits (Murphy's Megamix Part 2)",
+      "Megamixes",
+      "Single releases",
       "Source: https://musicbrainz.org/release/777c1c5b-3596-40f0-a593-0342849ad3a9"
     ],
     "dailyEligible": true
@@ -1993,6 +2056,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: The Real Thing",
+      "Remix: Trance Thing",
+      "Remix: Tribal Thing",
+      "UK releases",
+      "CD singles",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=163925"
     ],
     "dailyEligible": true
@@ -2015,6 +2083,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Wanna Get Up",
+      "Remixer: Sash!",
+      "Dance music",
       "Source: https://www.chartsurfer.de/artist/2-unlimited/wanna-get-up-song_fchev.html"
     ],
     "dailyEligible": true
@@ -2037,6 +2108,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Never Surrender",
+      "Remixer: Milk Inc.",
+      "Dance music",
       "Source: https://www.hitparade.ch/song/2-Unlimited/Never-Surrender-13986"
     ],
     "dailyEligible": true
@@ -2059,6 +2133,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Workaholic",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2081,6 +2158,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: The Magic Friend",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2103,6 +2183,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Tribal Dance",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2125,6 +2208,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Faces",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2147,6 +2233,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Maximum Overdrive",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2169,6 +2258,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Let the Beat Control Your Body",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2191,6 +2283,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: The Real Thing",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2213,6 +2308,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: No One",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2235,6 +2333,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Here I Go",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2257,6 +2358,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Do What's Good for Me",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2279,6 +2383,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Wanna Get Up",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2301,6 +2408,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Wanna Get Up",
+      "UK Independent Singles Chart",
+      "Chart positions",
+      "Specialist charts",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2323,6 +2434,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Awards",
+      "MTV Europe Music Awards",
+      "Best Dance",
+      "Award nominations",
+      "1994",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/1994_MTV_Europe_Music_Awards"
     ],
     "dailyEligible": true
@@ -2345,6 +2461,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Awards",
+      "MTV Europe Music Awards",
+      "Best Dance",
+      "Related act: The Prodigy",
+      "Award nominations",
+      "1994",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/1994_MTV_Europe_Music_Awards"
     ],
     "dailyEligible": true
@@ -2367,6 +2489,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Albums",
+      "Album: Hits Unlimited",
+      "Compilation albums",
+      "New recordings",
+      "1995",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/Hits_Unlimited"
     ],
     "dailyEligible": true
@@ -2389,6 +2516,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Career",
+      "Member: Michèle Karamat Ali",
+      "Line-up changes",
+      "YouTube",
+      "2022",
+      "2020s",
       "Source: https://www.youtube.com/watch?v=I79z24mmbA4"
     ],
     "dailyEligible": true
@@ -2411,6 +2543,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Career",
+      "Related act: Bizz Nizz",
+      "Related song: Don't Miss the Party Line",
+      "UK singles chart",
+      "Earlier projects",
+      "Top 10 singles",
       "Source: https://en.wikipedia.org/wiki/2_Unlimited"
     ],
     "dailyEligible": true
@@ -2433,6 +2570,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Career",
+      "Related act: Bizz Nizz",
+      "Related song: Money Money",
+      "Member: Ray Slijngaard",
+      "Unreleased recordings",
+      "Earlier projects",
       "Source: https://en.wikipedia.org/wiki/2_Unlimited"
     ],
     "dailyEligible": true
@@ -2454,6 +2596,11 @@ const questions = [
       "Music",
       "2 Unlimited",
       "Artist: 2 Unlimited",
+      "Song: The Real Thing",
+      "Related composer: Johann Sebastian Bach",
+      "Related composition: Toccata and Fugue in D minor",
+      "Classical music influences",
+      "Musical inspiration",
       "Source: https://partyflock.nl/artist/51242/archive"
     ],
     "dailyEligible": true
@@ -2476,6 +2623,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Singles",
+      "Song: Let the Beat Control Your Body",
+      "French releases",
+      "Alternative song titles",
+      "International editions",
       "Source: https://partyflock.nl/artist/51242/archive"
     ],
     "dailyEligible": true
@@ -2498,6 +2649,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Career",
+      "Album: Real Things",
+      "Venue: Disneyland Paris",
+      "Release parties",
+      "1994",
+      "1990s",
       "Source: https://partyflock.nl/artist/51242/archive"
     ],
     "dailyEligible": true
@@ -2520,6 +2676,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Music Videos",
+      "Song: No One",
+      "Low Island",
+      "Australia",
+      "Filming locations",
+      "Music videos",
       "Source: https://partyflock.nl/artist/51242/archive"
     ],
     "dailyEligible": true
@@ -2542,6 +2703,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Multimedia",
+      "Video release: Beyond Limits",
+      "CD-i",
+      "Interactive media",
+      "Music videos",
       "Source: https://partyflock.nl/artist/51242/archive"
     ],
     "dailyEligible": true
@@ -2564,6 +2729,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Charity",
+      "Popprijs",
+      "Related organisation: UNICEF",
+      "Award prize money",
+      "Charitable donations",
+      "1994",
+      "1990s",
       "Source: https://partyflock.nl/artist/51242/archive"
     ],
     "dailyEligible": true
@@ -2586,6 +2757,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Charity",
+      "Song: Do What's Good for Me",
+      "Song: Kids Like You and Me",
+      "Promotional singles",
+      "Re-recordings",
+      "1995",
+      "1990s",
       "Source: https://partyflock.nl/artist/51242/archive"
     ],
     "dailyEligible": true
@@ -2608,6 +2785,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "TV",
+      "TV programme: Absolutely Fabulous",
+      "Sitcoms",
+      "Television appearances",
+      "1990s",
       "Source: https://partyflock.nl/artist/51242/archive"
     ],
     "dailyEligible": true
@@ -2630,6 +2811,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Music Videos",
+      "Song: The Magic Friend",
+      "Pinnacle Desert",
+      "Wave Rock",
+      "Australia",
+      "Filming locations",
       "Source: https://partyflock.nl/artist/51242/archive"
     ],
     "dailyEligible": true
@@ -2652,6 +2838,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Maximum Overdrive",
+      "Remix: Speedaumatic",
+      "Remix titles",
       "Source: https://musicbrainz.org/cdtoc/iLTUob64R5.9Kigi5TYw5M4_uxc-"
     ],
     "dailyEligible": true
@@ -2674,6 +2863,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: The Magic Friend",
+      "Remix: Murphy's Megamix",
+      "Remix: Automatic Megamix",
+      "Megamixes",
       "Source: https://www.musik-sammler.de/release/2-unlimited-the-magic-friend-12-235327/"
     ],
     "dailyEligible": true
@@ -2696,6 +2889,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: No One",
+      "Remix: Doc Baron Mix",
+      "Remix titles",
       "Source: https://www.chartsurfer.de/artist/2-unlimited/no-one-song_fffhc.html"
     ],
     "dailyEligible": true
@@ -2718,6 +2914,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Jump for Joy",
+      "Remix: MTV Partyzone Megamix",
+      "Megamixes",
       "Source: https://www.chartsurfer.de/artist/2-unlimited/jump-for-joy-song_feffh.html"
     ],
     "dailyEligible": true
@@ -2740,6 +2939,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: The Edge of Heaven",
+      "Remixer: Fiocco",
+      "1998",
+      "1990s",
       "Source: https://www.chartsurfer.de/artist/2-unlimited/edge-of-heaven-song_ggfnf.html"
     ],
     "dailyEligible": true
@@ -2762,6 +2965,9 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Do What's Good for Me",
+      "Remix: Aural Pleasure Mix",
+      "Remix titles",
       "Source: https://www.chartsurfer.de/artist/2-unlimited/do-what-s-good-for-me-song_funhf.html"
     ],
     "dailyEligible": true
@@ -2784,6 +2990,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Compilations",
+      "Album: The Complete History",
+      "CD editions",
+      "DVD releases",
+      "Retrospectives",
+      "2004",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/2_Unlimited"
     ],
     "dailyEligible": true
@@ -2806,6 +3018,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Tribal Dance",
+      "Song: Tribal Dance 2.4",
+      "Re-recordings",
+      "2004",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
     ],
     "dailyEligible": true
@@ -2828,6 +3045,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Compilations",
+      "Album: Unlimited Hits & Remixes",
+      "Digital releases",
+      "2014",
+      "2010s",
       "Source: https://www.qobuz.com/ie-en/album/unlimited-hits-remixes-2-unlimited/ixordn48f1ukc"
     ],
     "dailyEligible": true
@@ -2850,6 +3071,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Album: No Limits!",
+      "UK albums chart",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/27208/2-unlimited/"
     ],
     "dailyEligible": true
@@ -2872,6 +3097,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "International Charts",
+      "Song: The Real Thing",
+      "Dutch Top 40",
+      "Number-one singles",
+      "1994",
+      "1990s",
       "Source: https://www.top40.nl/top40-artiesten/2-unlimited"
     ],
     "dailyEligible": true
@@ -2894,6 +3124,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "International Charts",
+      "Song: Wanna Get Up",
+      "Spain",
+      "Spanish singles chart",
+      "Chart positions",
+      "1998",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
     ],
     "dailyEligible": true
@@ -2916,6 +3152,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "International Charts",
+      "Song: Tribal Dance",
+      "Spanish singles chart",
+      "Number-one singles",
+      "1993",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
     ],
     "dailyEligible": true
@@ -2938,6 +3179,13 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Awards",
+      "World Music Awards",
+      "Award winners",
+      "Consecutive awards",
+      "1993",
+      "1994",
+      "1995",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/2_Unlimited"
     ],
     "dailyEligible": true
@@ -2960,6 +3208,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Awards",
+      "World Music Awards",
+      "Monte Carlo",
+      "Monaco",
+      "Award ceremonies",
+      "1995",
+      "1990s",
       "Source: https://3voor12.vpro.nl/artikelen/voorpublicatie-mary-go-wild-over-de-grootste-dance-hits-van-de-90s"
     ],
     "dailyEligible": true
@@ -2982,6 +3236,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Career",
+      "Member: Anita Doth",
+      "Related act: Trouble Sisters",
+      "Early career",
+      "Previous groups",
       "Source: https://www.encyclopedia.com/education/news-wires-white-papers-and-books/2-unlimited"
     ],
     "dailyEligible": true
@@ -3004,6 +3262,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "International Charts",
+      "Song: Twilight Zone",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.chartvault.fm/artist/1140/2-unlimited"
     ],
     "dailyEligible": true
@@ -3026,6 +3288,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Song: Get Ready for This",
+      "UK singles chart",
+      "Year-end charts",
+      "Bestselling singles",
+      "1991",
+      "1990s",
       "Source: https://www.officialcharts.com/chart-news/official-top-40-best-selling-songs-of-1991__33179/"
     ],
     "dailyEligible": true
@@ -3048,6 +3316,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Awards",
+      "World Music Awards",
+      "Netherlands",
+      "Award winners",
+      "1993",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/2_Unlimited"
     ],
     "dailyEligible": true
@@ -3070,6 +3343,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Video Games",
+      "Video game: BioMetal",
+      "Album: Get Ready!",
+      "Super Nintendo",
+      "Game soundtracks",
+      "US releases",
       "Source: https://en.wikipedia.org/wiki/2_Unlimited_discography"
     ],
     "dailyEligible": true
@@ -3092,6 +3370,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "UK Charts",
+      "Album: Real Things",
+      "UK albums chart",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.officialcharts.com/albums/2-unlimited-real-things/"
     ],
     "dailyEligible": true
@@ -3114,6 +3396,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Releases",
+      "Song: Control Your Body",
+      "Co-subject: Nifra",
+      "Remixer: Hardwell",
+      "Dance music",
+      "2024",
+      "2020s",
       "Source: https://www.beatport.com/release/control-your-body-hardwell-edit/4541056"
     ],
     "dailyEligible": true
@@ -3136,6 +3424,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Control Your Body",
+      "Co-subject: Nifra",
+      "Remixer: Hardwell",
+      "Remix: Hardwell Edit",
+      "2024",
+      "2020s",
       "Source: https://www.beatport.com/release/control-your-body-hardwell-edit/4541056"
     ],
     "dailyEligible": true
@@ -3158,6 +3452,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Get Ready for This",
+      "Remixer: Yves Deruyter",
+      "2001",
+      "2000s",
       "Source: https://musicbrainz.org/artist/515b236c-cce1-4dc2-aedd-50de7b1736e2"
     ],
     "dailyEligible": true
@@ -3180,6 +3478,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: Twilight Zone",
+      "Record label: Byte Records",
+      "Remix releases",
+      "2022",
+      "2020s",
       "Source: https://www.beatport.com/release/twilight-zone-remixes-pt-1/3609370"
     ],
     "dailyEligible": true
@@ -3202,6 +3505,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Remixes",
+      "Song: No Limit",
+      "Record label: Byte Records",
+      "Remix releases",
+      "2023",
+      "2020s",
       "Source: https://www.beatport.com/release/no-limit-remixes-pt-1/3983480"
     ],
     "dailyEligible": true
@@ -3224,6 +3532,10 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Singles",
+      "Album: II",
+      "Song: Never Surrender",
+      "Single releases",
+      "Release order",
       "Source: https://en.wikipedia.org/wiki/Never_Surrender_(2_Unlimited_song)"
     ],
     "dailyEligible": true
@@ -3246,6 +3558,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Live",
+      "Festival: Parkpop",
+      "Netherlands",
+      "Festival appearances",
+      "1994",
+      "1990s",
       "Source: https://40jaar.parkpop.nl/1994"
     ],
     "dailyEligible": true
@@ -3268,6 +3585,12 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Albums",
+      "Album: Hits Unlimited",
+      "Song: Do What's Good for Me",
+      "Song: Jump for Joy",
+      "Song: Spread Your Love",
+      "New recordings",
+      "Compilation albums",
       "Source: https://en.wikipedia.org/wiki/Hits_Unlimited"
     ],
     "dailyEligible": true
@@ -3290,6 +3613,11 @@ const questions = [
       "2 Unlimited",
       "Artist: 2 Unlimited",
       "Albums",
+      "Album: Greatest Remix Hits",
+      "Remix albums",
+      "Compilation albums",
+      "2006",
+      "2000s",
       "Source: https://www.allmusic.com/album/greatest-remix-hits-mw0000542366"
     ],
     "dailyEligible": true
@@ -3308,11 +3636,15 @@ const questions = [
     "correctAnswer": "2 Unlimited",
     "difficulty": "Medium",
     "tags": [
-      "2 Unlimited",
       "Music",
       "Picture Identification",
-      "Artist: 2 Unlimited",
-      "Picture Round"
+      "Picture Round",
+      "Depicted act: 2 Unlimited",
+      "Eurodance",
+      "Concert photography",
+      "Live performances",
+      "1994",
+      "1990s"
     ],
     "picture": {
       "file": "pp_b5819c6a711e.jpg"
