@@ -8553,6 +8553,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine II",
+      "Song: Sorry",
+      "Songwriter: Hunt Sales",
       "Source: https://www.davidbowie.com/tin-machine-ii"
     ],
     "dailyEligible": true
@@ -8576,6 +8581,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine II",
+      "Song: Hammerhead",
+      "Hidden tracks",
       "Source: https://www.davidbowie.com/tin-machine-ii"
     ],
     "dailyEligible": true
@@ -8599,6 +8609,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine II",
+      "Album: Oy Vey, Baby",
+      "Song: If There Is Something",
+      "Related act: Roxy Music",
       "Source: https://www.davidbowie.com/2004/2004/11/10/guide-to-the-music-of-db-book-winners"
     ],
     "dailyEligible": true
@@ -8622,6 +8638,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Television",
+      "UK music",
+      "Co-subject: Tin Machine",
+      "Album: Tin Machine II",
+      "Song: Baby Universal",
+      "TV programme: Saturday Night Live",
+      "US television",
       "Source: https://www.davidbowie.com/blog/2020/1/30/baby-universal-97-available-for-streaming-now"
     ],
     "dailyEligible": true
@@ -8644,7 +8666,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "1990",
+      "1990s",
+      "Tour: Sound+Vision",
+      "Lead guitar",
+      "Live musician: Adrian Belew",
       "Source: https://www.davidbowie.com/about"
     ],
     "dailyEligible": true
@@ -8666,8 +8694,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Tour production",
+      "UK music",
+      "Tour: Sound+Vision",
+      "Art direction",
+      "Choreographer: Édouard Lock",
       "Source: https://www.davidbowie.com/about"
     ],
     "dailyEligible": true
@@ -8690,7 +8721,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring",
+      "Tours",
+      "UK music",
+      "1990",
+      "1990s",
+      "Tour: Sound+Vision",
+      "Tour opening dates",
+      "Quebec City",
+      "Canadian concerts",
       "Source: https://www.davidbowie.com/blog/2020/3/31/changesbowie-at-1-in-the-uk-30-years-ago-today",
       "Source: https://www.journaldequebec.com/2016/01/11/le-promoteur-michel-brazeau-a-deja-recu-bowie-chez-lui-a-quebec"
     ],
@@ -8715,6 +8753,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1990",
+      "1990s",
+      "Tour: Sound+Vision",
+      "Album: Changesbowie",
+      "Compilations",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.davidbowie.com/blog/2020/3/31/changesbowie-at-1-in-the-uk-30-years-ago-today",
       "Source: https://www.officialcharts.com/albums/david-bowie-changes-bowie/"
     ],
@@ -8738,7 +8784,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Black Tie White Noise",
+      "Photography",
+      "Photographer: Nick Knight",
       "Source: https://www.davidbowie.com/black-tie-white-noise"
     ],
     "dailyEligible": true
@@ -8761,7 +8811,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Tin Machine II",
+      "Album: Black Tie White Noise",
+      "Graphic design",
+      "Reiner Design Consultants",
       "Source: https://www.davidbowie.com/black-tie-white-noise",
       "Source: https://www.davidbowie.com/tin-machine-ii"
     ],
@@ -8784,8 +8839,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Black Tie White Noise",
+      "Trumpet",
+      "Guest musician: Lester Bowie",
+      "Jazz",
       "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set",
       "Source: https://www.allmusic.com/album/black-tie-white-noise-mw0000095581/credits"
     ],
@@ -8810,6 +8869,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Black Tie White Noise",
+      "Song: I Know It's Gonna Happen Someday",
+      "Related artist: Morrissey",
+      "Related album: Your Arsenal",
       "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
     ],
     "dailyEligible": true
@@ -8833,6 +8897,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Formats",
+      "UK music",
+      "Album: Black Tie White Noise",
+      "Song: Looking for Lester",
+      "Vinyl editions",
+      "Track listings",
       "Source: https://www.davidbowie.com/black-tie-white-noise"
     ],
     "dailyEligible": true
@@ -8856,6 +8925,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Formats",
+      "UK music",
+      "Album: Black Tie White Noise",
+      "Song: Lucy Can't Dance",
+      "CD editions",
+      "Bonus tracks",
       "Source: https://www.davidbowie.com/black-tie-white-noise",
       "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
     ],
@@ -8879,7 +8953,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional releases",
+      "International releases",
+      "UK music",
+      "2003",
+      "2000s",
+      "Song: Don't Let Me Down and Down",
+      "Indonesian-language recordings",
+      "Reissues",
+      "Alternate versions",
       "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set"
     ],
     "dailyEligible": true
@@ -8903,6 +8984,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "Song: Jump They Say",
+      "Dub Oddity mix",
+      "Remix producer: Leftfield",
       "Source: https://www.davidbowie.com/2003/2003/06/19/emi-catalogue-are-proud-to-release-david-bowies-black-tie-white-noise-on-4th-august-2003-as-a-special-edition-three-disc-set",
       "Source: https://musicbrainz.org/release/74e81b8b-fee1-4b63-a6cd-9d18080fc98f"
     ],
@@ -8926,7 +9011,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: The Buddha of Suburbia",
+      "Producer: David Richards",
+      "Co-production",
       "Source: https://www.davidbowie.com/the-buddha-of-suburbia"
     ],
     "dailyEligible": true
@@ -8950,6 +9039,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Buddha of Suburbia",
+      "Song: The Buddha of Suburbia",
+      "Guitar",
+      "Guest musician: Lenny Kravitz",
       "Source: https://www.davidbowie.com/the-buddha-of-suburbia"
     ],
     "dailyEligible": true
@@ -8971,8 +9065,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Television",
+      "TV programme: The Buddha of Suburbia",
+      "BBC",
+      "Literary adaptations",
+      "Author: Hanif Kureishi",
       "Source: https://www.davidbowie.com/2007/2007/06/19/the-buddha-of-suburbia-press-release"
     ],
     "dailyEligible": true
@@ -8995,7 +9092,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: The Buddha of Suburbia",
+      "US editions",
+      "Photography",
+      "Photographer: Frank Ockenfels 3",
       "Source: https://www.davidbowie.com/the-buddha-of-suburbia"
     ],
     "dailyEligible": true
@@ -9019,6 +9121,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording history",
+      "UK music",
+      "Album: The Buddha of Suburbia",
+      "Recording duration",
+      "Songwriting",
       "Source: https://www.davidbowie.com/2007/2007/06/19/the-buddha-of-suburbia-press-release"
     ],
     "dailyEligible": true
@@ -9040,8 +9146,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: 1. Outside",
+      "Self-portraits",
+      "Painting",
       "Source: https://www.davidbowie.com/1-outside"
     ],
     "dailyEligible": true
@@ -9064,7 +9173,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: 1. Outside",
+      "Photography",
+      "Photographer: John Scarisbrick",
       "Source: https://www.davidbowie.com/1-outside"
     ],
     "dailyEligible": true
@@ -9086,8 +9199,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: 1. Outside",
+      "Graphic design",
+      "Denovo",
       "Source: https://www.davidbowie.com/1-outside"
     ],
     "dailyEligible": true
@@ -9110,7 +9226,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: 1. Outside",
+      "Producer: David Richards",
+      "Producer: Brian Eno",
+      "Co-production",
       "Source: https://www.davidbowie.com/1-outside"
     ],
     "dailyEligible": true
@@ -9134,6 +9255,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: 1. Outside",
+      "Song: Outside",
+      "Songwriter: Kevin Armstrong",
+      "Guitar",
       "Source: https://www.davidbowie.com/1-outside"
     ],
     "dailyEligible": true
@@ -9157,6 +9283,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Formats",
+      "UK music",
+      "Album: 1. Outside",
+      "Album: Excerpts from Outside",
+      "Vinyl editions",
+      "Alternative album titles",
       "Source: https://www.davidbowie.com/1-outside",
       "Source: https://www.davidbowie.com/2015/2015/09/18/friday-music-to-issue-outside-for-black-friday"
     ],
@@ -9180,7 +9311,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional editions",
+      "International editions",
+      "UK music",
+      "Album: 1. Outside",
+      "Song: Get Real",
+      "Japanese editions",
+      "Bonus tracks",
       "Source: https://www.davidbowie.com/1-outside"
     ],
     "dailyEligible": true
@@ -9204,6 +9340,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1995",
+      "1990s",
+      "Album: 1. Outside",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.davidbowie.com/2015/2015/09/18/friday-music-to-issue-outside-for-black-friday",
       "Source: https://www.officialcharts.com/albums/david-bowie-outside/"
     ],
@@ -9227,7 +9369,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "Song: The Heart's Filthy Lesson",
+      "Film: Seven",
+      "Director: David Fincher",
+      "Closing credits",
       "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
     ],
     "dailyEligible": true
@@ -9250,7 +9397,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "Song: I'm Deranged",
+      "Film: Lost Highway",
+      "Director: David Lynch",
       "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
     ],
     "dailyEligible": true
@@ -9274,6 +9425,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "Album: 1. Outside",
+      "Song: The Heart's Filthy Lesson",
+      "Good Karma mix",
+      "Remix producer: Tim Simenon",
       "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
     ],
     "dailyEligible": true
@@ -9295,8 +9451,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Touring",
+      "Tours",
+      "UK music",
+      "1995",
+      "1990s",
+      "Co-subject: Nine Inch Nails",
+      "Industrial rock",
+      "Joint tours",
       "Source: https://www.davidbowie.com/about/"
     ],
     "dailyEligible": true
@@ -9320,6 +9481,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "Album: Ouvrez Le Chien",
+      "Venue: Starplex Amphitheater",
+      "Dallas",
       "Source: https://shop.davidbowie.com/products/ouvrez-le-chien-live-dallas-95-double-lp"
     ],
     "dailyEligible": true
@@ -9343,6 +9508,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "1995",
+      "1990s",
+      "Album: No Trendy Réchauffé",
+      "Venue: Birmingham NEC",
       "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
     ],
     "dailyEligible": true
@@ -9365,7 +9535,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "1995",
+      "1990s",
+      "Album: No Trendy Réchauffé",
+      "Bass guitar",
+      "Live musician: Gail Ann Dorsey",
       "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
     ],
     "dailyEligible": true
@@ -9388,7 +9564,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "1995",
+      "1990s",
+      "Venue: Birmingham NEC",
+      "Drums",
+      "Live musician: Zachary Alford",
       "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
     ],
     "dailyEligible": true
@@ -9411,7 +9593,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "1995",
+      "1990s",
+      "Venue: Birmingham NEC",
+      "Keyboards",
+      "Musical director: Peter Schwartz",
       "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
     ],
     "dailyEligible": true
@@ -9435,6 +9623,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "Album: No Trendy Réchauffé",
+      "Song: Hallo Spaceboy",
+      "Promotional videos",
+      "Alternate performances",
       "Source: https://www.davidbowie.com/blog/2020/11/9/bla-part-2-no-trendy-rchauff-live-birmingham-95"
     ],
     "dailyEligible": true
@@ -9457,7 +9650,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Earthling",
+      "Producer: Mark Plati",
+      "Producer: Reeves Gabrels",
+      "Co-production",
       "Source: https://www.davidbowie.com/earthling"
     ],
     "dailyEligible": true
@@ -9479,8 +9677,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "Album: Earthling",
+      "Fashion",
+      "Union Jack jacket",
+      "Designer: Alexander McQueen",
       "Source: https://www.davidbowie.com/earthling"
     ],
     "dailyEligible": true
@@ -9502,8 +9703,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Earthling",
+      "Digital artwork",
+      "Designer: David De Angelis",
       "Source: https://www.davidbowie.com/earthling"
     ],
     "dailyEligible": true
@@ -9527,6 +9731,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Earthling",
+      "Song: Telling Lies",
+      "Solo songwriting",
       "Source: https://www.davidbowie.com/earthling"
     ],
     "dailyEligible": true
@@ -9550,6 +9758,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: Earthling",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.davidbowie.com/blog/2022/2/5/earthling-released-25-years-ago-today"
     ],
     "dailyEligible": true
@@ -9572,7 +9784,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional releases",
+      "International releases",
+      "UK music",
+      "Album: Earthling",
+      "Song: Seven Years in Tibet",
+      "Mandarin-language recordings",
+      "Alternate versions",
       "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
     ],
     "dailyEligible": true
@@ -9596,6 +9813,9 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "Song: Dead Man Walking",
+      "Remix producer: Moby",
       "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box",
       "Source: https://www.illustrated-db-discography.nl/cdsingle/dmw.htm"
     ],
@@ -9619,7 +9839,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "1995",
+      "1990s",
+      "Film: Showgirls",
+      "Song: I'm Afraid of Americans",
+      "Early versions",
       "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
     ],
     "dailyEligible": true
@@ -9641,8 +9867,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Video games",
+      "UK music",
+      "Album: hours…",
+      "Video game: Omikron: The Nomad Soul",
+      "Video game soundtracks",
       "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
     ],
     "dailyEligible": true
@@ -9666,6 +9895,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: What's Really Happening?",
+      "BowieNet",
+      "Lyric writing",
+      "Competitions",
+      "Songwriter: Alex Grant",
       "Source: https://www.davidbowie.com/1999/1999/06/17/david-bowie-to-include-whats-really-happening-the-track-written-in-the-cyber-song-bowienet-contest-on-forthcoming-album-titled-hours-due-out-october-5-on-virgin-records"
     ],
     "dailyEligible": true
@@ -9689,6 +9924,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Digital releases",
+      "UK music",
+      "1999",
+      "1990s",
+      "Album: hours…",
+      "Digital downloads",
+      "Release history",
       "Source: https://www.davidbowie.com/blog/2019/10/4/hours-gets-physical-twenty-years-ago-today"
     ],
     "dailyEligible": true
@@ -9712,6 +9953,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "Album: hours…",
+      "Song: Seven",
+      "Remix producer: Beck",
       "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box"
     ],
     "dailyEligible": true
@@ -9734,7 +9979,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "1999",
+      "1990s",
+      "Album: hours…",
+      "Song: The Pretty Things Are Going to Hell",
+      "Film: Stigmata",
+      "Alternate versions",
       "Source: https://www.davidbowie.com/2007/2007/12/01/the-david-bowie-box",
       "Source: https://www.davidbowie.com/1999/1999/05/14/stigmata-track"
     ],
@@ -9759,6 +10011,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Box sets",
+      "UK music",
+      "Album: hours…",
+      "Song: Brilliant Adventure",
+      "Box set: Brilliant Adventure (1992–2001)",
       "Source: https://www.davidbowie.com/hours",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
@@ -9782,7 +10038,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "2000",
+      "2000s",
+      "Album: Toy",
+      "Producer: Mark Plati",
+      "Co-production",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -9805,7 +10067,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Toy",
+      "Engineer: Pete Keppler",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -9829,6 +10094,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "Album: Toy",
+      "Recording studios",
+      "New York",
+      "Sear Sound",
+      "The Looking Glass",
+      "Alice's Restaurant",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -9852,6 +10124,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Box sets",
+      "UK music",
+      "2021",
+      "2020s",
+      "Album: Toy",
+      "Box set: Brilliant Adventure (1992–2001)",
+      "Archive releases",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -9874,7 +10152,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Archival releases",
+      "Archive releases",
+      "UK music",
+      "Box set: Toy:Box",
+      "Disc subtitles",
+      "Acoustic recordings",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -9898,6 +10180,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Alternative recordings",
+      "UK music",
+      "Box set: Toy:Box",
+      "Song: Silly Boy Blue",
+      "Tibet version",
+      "Re-recordings",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -9921,6 +10208,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "2021",
+      "2020s",
+      "Album: Toy",
+      "Song: Toy (Your Turn to Drive)",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -9944,6 +10237,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "2000",
+      "2000s",
+      "Glastonbury Festival",
+      "Song: Greensleeves",
+      "Piano",
+      "Live musician: Mike Garson",
       "Source: https://store.davidbowie.com/products/glastonbury-2000-3-lp",
       "Source: https://www.mikegarson.com/2024/06/25/glastonbury-2000-with-davidbowie/",
       "Source: https://www.rhino.com/product/glastonbury-2000"
@@ -9969,6 +10269,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "2000",
+      "2000s",
+      "Glastonbury Festival",
+      "Song: Wild Is the Wind",
+      "Setlists",
       "Source: https://www.davidbowie.com/blog/2018/10/2/bowies-glastonbury-2000-performance-due-november"
     ],
     "dailyEligible": true
@@ -9990,8 +10296,15 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Live albums",
+      "2018",
+      "2000",
+      "2010s",
+      "2000s",
+      "Album: Glastonbury 2000",
+      "Sleeve notes",
+      "Journalist: Caitlin Moran",
+      "The Times",
       "Source: https://www.davidbowie.com/blog/2018/10/2/bowies-glastonbury-2000-performance-due-november"
     ],
     "dailyEligible": true
@@ -10013,8 +10326,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Publications",
+      "2000",
+      "2000s",
+      "Glastonbury Festival",
+      "Tour diaries",
+      "Time Out",
       "Source: https://www.davidbowie.com/blog/2018/10/2/bowies-glastonbury-2000-performance-due-november"
     ],
     "dailyEligible": true
@@ -10038,6 +10355,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "2018",
+      "2010s",
+      "Album: Glastonbury 2000",
+      "CD editions",
+      "Concert DVDs",
+      "Archive releases",
       "Source: https://www.davidbowie.com/blog/2018/10/2/bowies-glastonbury-2000-performance-due-november"
     ],
     "dailyEligible": true
@@ -10061,6 +10385,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "2000",
+      "2000s",
+      "Venue: BBC Radio Theatre",
+      "London",
+      "Box set: Brilliant Adventure (1992–2001)",
+      "BBC sessions",
       "Source: https://www.davidbowie.com/blog/2021/9/29/brilliant-adventure-and-toy-press-release"
     ],
     "dailyEligible": true
@@ -10084,6 +10415,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "2002",
+      "2000s",
+      "Album: Heathen",
+      "ISO Records",
+      "Columbia Records",
       "Source: https://www.davidbowie.com/heathen"
     ],
     "dailyEligible": true
@@ -10107,6 +10444,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "Album: Heathen",
+      "Recording studios",
+      "Allaire Studios",
+      "New York",
       "Source: https://www.davidbowie.com/about/"
     ],
     "dailyEligible": true
@@ -10129,7 +10471,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Heathen",
+      "Song: Slow Burn",
+      "Lead guitar",
+      "Guest musician: Pete Townshend",
+      "Related act: The Who",
       "Source: https://www.davidbowie.com/about/"
     ],
     "dailyEligible": true
@@ -10152,7 +10500,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Heathen",
+      "Song: I've Been Waiting for You",
+      "Lead guitar",
+      "Guest musician: Dave Grohl",
+      "Related act: Foo Fighters",
       "Source: https://www.davidbowie.com/about/"
     ],
     "dailyEligible": true
@@ -10176,6 +10530,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Heathen",
+      "Song: Cactus",
+      "Related act: Pixies",
       "Source: https://www.davidbowie.com/about/",
       "Source: https://www.davidbowie.com/2002/2002/05/15/david-on-the-ledge"
     ],
@@ -10200,6 +10558,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Heathen",
+      "Song: I Took a Trip on a Gemini Spaceship",
+      "Original recordings",
+      "Related artist: The Legendary Stardust Cowboy",
       "Source: https://www.davidbowie.com/2002/2002/05/15/david-on-the-ledge"
     ],
     "dailyEligible": true
@@ -10221,8 +10584,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Festivals",
+      "UK music",
+      "2002",
+      "2000s",
+      "Meltdown Festival",
+      "London",
+      "Festival curators",
       "Source: https://www.davidbowie.com/about/",
       "Source: https://www.southbankcentre.co.uk/magazine/david-bowies-meltdown-revisited/"
     ],
@@ -10247,6 +10615,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "Album: Heathen",
+      "Song: Sunday",
+      "Bonus tracks",
+      "Remix producer: Moby",
       "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
     ],
     "dailyEligible": true
@@ -10270,6 +10643,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "Album: Heathen",
+      "Song: A Better Future",
+      "Remix producer: Air",
       "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
     ],
     "dailyEligible": true
@@ -10291,8 +10668,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Reality",
+      "Graphic design",
+      "Artist: Rex Ray",
+      "Designer: Jonathan Barnbrook",
       "Source: https://www.davidbowie.com/2003/2003/07/08/bowies-new-album-is-now-a-reality"
     ],
     "dailyEligible": true
@@ -10316,6 +10697,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Reality",
+      "Song: Pablo Picasso",
+      "Songwriter: Jonathan Richman",
       "Source: https://www.davidbowie.com/2003/2003/07/08/bowies-new-album-is-now-a-reality"
     ],
     "dailyEligible": true
@@ -10339,6 +10724,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Reality",
+      "Song: Try Some, Buy Some",
+      "Songwriter: George Harrison",
       "Source: https://www.davidbowie.com/2003/2003/07/08/bowies-new-album-is-now-a-reality"
     ],
     "dailyEligible": true
@@ -10362,6 +10751,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Reality",
+      "Song: Bring Me the Disco King",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/reality",
       "Source: https://www.davidbowie.com/2003/2003/07/08/bowies-new-album-is-now-a-reality"
     ],
@@ -10385,7 +10778,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring",
+      "Tours",
+      "UK music",
+      "2003",
+      "2000s",
+      "Tour: A Reality Tour",
+      "Tour opening dates",
+      "Copenhagen",
+      "Denmark",
       "Source: https://www.davidbowie.com/2003/2003/10/08/a-reality-tour-reports-pix-and-press-release"
     ],
     "dailyEligible": true
@@ -10409,6 +10809,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "2003",
+      "2000s",
+      "Tour: A Reality Tour",
+      "Venue: The Point Depot",
+      "Dublin",
       "Source: https://www.davidbowie.com/2009/2009/09/24/a-reality-tour-33-track-double-cd-due-in-january"
     ],
     "dailyEligible": true
@@ -10432,6 +10838,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "2010",
+      "2010s",
+      "Album: A Reality Tour",
+      "Song: Rebel Rebel",
+      "Opening tracks",
+      "CD editions",
       "Source: https://www.davidbowie.com/2009/2009/09/24/a-reality-tour-33-track-double-cd-due-in-january"
     ],
     "dailyEligible": true
@@ -10455,6 +10868,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "2010",
+      "2010s",
+      "Album: A Reality Tour",
+      "Song: China Girl",
+      "Song: Fall Dog Bombs the Moon",
+      "Song: Breaking Glass",
+      "Bonus tracks",
       "Source: https://www.davidbowie.com/2009/2009/09/24/a-reality-tour-33-track-double-cd-due-in-january"
     ],
     "dailyEligible": true
@@ -10477,7 +10898,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "Song: Bring Me the Disco King",
+      "Film: Underworld",
+      "Remixes",
+      "Co-subject: Maynard James Keenan",
+      "Co-subject: John Frusciante",
       "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
     ],
     "dailyEligible": true
@@ -10500,7 +10927,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Soundtracks",
+      "Film soundtracks",
+      "UK music",
+      "2003",
+      "2000s",
+      "Film: Charlie's Angels: Full Throttle",
+      "Song: Rebel Rebel",
+      "Re-recordings",
       "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
     ],
     "dailyEligible": true
@@ -10523,7 +10956,15 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Archival releases",
+      "Archive releases",
+      "UK music",
+      "2002",
+      "2025",
+      "2000s",
+      "2020s",
+      "Montreux Jazz Festival",
+      "Box set: I Can't Give Everything Away",
+      "Concert recordings",
       "Source: https://www.davidbowie.com/blog/2025/7/8/david-bowie-6-i-cant-give-everything-away-2002-2016-press-release"
     ],
     "dailyEligible": true
@@ -10547,6 +10988,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "2005",
+      "2000s",
+      "Song: Wake Up",
+      "Co-subject: Arcade Fire",
+      "Fashion Rocks",
+      "Central Park",
       "Source: https://www.davidbowie.com/2005/2005/09/16/bowie-joins-arcade-fire-in-central-park",
       "Source: https://www.davidbowie.com/2005/2005/09/07/bowie-steals-the-show-at-fashion-rocks"
     ],
@@ -10571,6 +11019,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live performances",
+      "UK music",
+      "2005",
+      "2000s",
+      "Song: Life on Mars?",
+      "Fashion Rocks",
+      "Piano",
+      "Live musician: Mike Garson",
       "Source: https://www.davidbowie.com/2005/2005/09/07/bowie-steals-the-show-at-fashion-rocks"
     ],
     "dailyEligible": true
@@ -10594,6 +11049,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live performances",
+      "UK music",
+      "2006",
+      "2000s",
+      "Venue: Royal Albert Hall",
+      "Co-subject: David Gilmour",
+      "Final UK performances",
       "Source: https://www.davidbowie.com/2016/2016/05/29/bowie-surprise-guest-at-gilmour-gig"
     ],
     "dailyEligible": true
@@ -10617,6 +11078,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "2006",
+      "2000s",
+      "Song: Arnold Layne",
+      "Venue: Royal Albert Hall",
+      "Co-subject: David Gilmour",
+      "Related act: Pink Floyd",
       "Source: https://www.davidbowie.com/2006/2006/05/31/more-exclusive-bowie-pix-from-rah-and-reviews"
     ],
     "dailyEligible": true
@@ -10640,6 +11108,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "2006",
+      "2000s",
+      "Song: Comfortably Numb",
+      "Co-subject: David Gilmour",
+      "Related act: Pink Floyd",
+      "Related album: The Wall",
       "Source: https://www.davidbowie.com/2006/2006/05/31/more-exclusive-bowie-pix-from-rah-and-reviews"
     ],
     "dailyEligible": true
@@ -10663,6 +11138,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Singles",
+      "UK music",
+      "Song: Where Are We Now?",
+      "Comeback singles",
+      "Birthday releases",
       "Source: https://www.davidbowie.com/2013/2013/01/08/new-website-album-single-and-video-for-the-birthday-boy"
     ],
     "dailyEligible": true
@@ -10686,6 +11165,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: The Next Day",
+      "Song: Heat",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/the-next-day"
     ],
     "dailyEligible": true
@@ -10709,6 +11192,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Deluxe editions",
+      "UK music",
+      "Album: The Next Day",
+      "Song: So She",
+      "Bonus tracks",
       "Source: https://www.davidbowie.com/the-next-day"
     ],
     "dailyEligible": true
@@ -10732,6 +11219,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Music videos",
+      "UK music",
+      "Song: The Stars (Are Out Tonight)",
+      "Music video casting",
+      "Related actor: Tilda Swinton",
       "Source: https://www.davidbowie.com/blog/2023/2/26/the-stars-are-out-tonight-video-is-ten"
     ],
     "dailyEligible": true
@@ -10755,6 +11246,9 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Music videos",
+      "UK music",
+      "Song: The Stars (Are Out Tonight)",
+      "Director: Floria Sigismondi",
       "Source: https://www.davidbowie.com/blog/2023/2/26/the-stars-are-out-tonight-video-is-ten"
     ],
     "dailyEligible": true
@@ -10778,6 +11272,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "Song: Love Is Lost",
+      "Release: The Next Day Extra",
+      "Remix producer: James Murphy",
+      "Related act: LCD Soundsystem",
       "Source: https://www.davidbowie.com/about",
       "Source: https://www.davidbowie.com/2013/2013/11/05/new-tracks-on-tnd-extra-digital-only-ep"
     ],
@@ -10802,6 +11301,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "Song: Love Is Lost",
+      "Remix producer: James Murphy",
+      "Related composer: Steve Reich",
+      "Remix subtitles",
       "Source: https://www.davidbowie.com/2013/2013/11/05/new-tracks-on-tnd-extra-digital-only-ep"
     ],
     "dailyEligible": true
@@ -10825,6 +11329,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "2013",
+      "2010s",
+      "Album: The Next Day",
+      "Mercury Prize",
+      "Award nominations",
       "Source: https://www.davidbowie.com/about",
       "Source: https://www.theguardian.com/music/2013/sep/11/david-bowie-mercury-prize-2013-shortlist"
     ],
@@ -10847,8 +11357,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Blackstar",
+      "Tenor saxophone",
+      "Flute",
+      "Guest musician: Donny McCaslin",
       "Source: https://www.davidbowie.com/blackstar/"
     ],
     "dailyEligible": true
