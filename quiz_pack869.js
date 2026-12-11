@@ -3492,6 +3492,11 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: Muscle Memory",
+      "Song: Bulletholes in the Sky",
+      "Closing tracks",
+      "2020",
+      "2020s",
       "Source: https://www.kevin-godley.com/news"
     ],
     "dailyEligible": true
@@ -3516,6 +3521,11 @@ const questions = [
       "British music",
       "Rock",
       "Personnel",
+      "Album: ...Meanwhile",
+      "Song: The Stars Didn't Show",
+      "Member: Kevin Godley",
+      "Lead vocals",
+      "Reunion recordings",
       "Source: https://www.allmusic.com/artist/p4378"
     ],
     "dailyEligible": true
@@ -3540,6 +3550,13 @@ const questions = [
       "British music",
       "Rock",
       "Collaborations",
+      "Related act: Art of Noise",
+      "Related album: The Seduction of Claude Debussy",
+      "Musician: Anne Dudley",
+      "Musician: Trevor Horn",
+      "Musician: Paul Morley",
+      "1999",
+      "1990s",
       "Source: https://musicbrainz.org/release/11a16eeb-7c89-39a1-a7e5-00e37e639c99"
     ],
     "dailyEligible": true
@@ -3564,6 +3581,10 @@ const questions = [
       "British music",
       "Rock",
       "Solo releases",
+      "Album: Girls",
+      "Debut solo albums",
+      "1980",
+      "1980s",
       "Source: https://www.allmusic.com/artist/eric-stewart-mn0000157299"
     ],
     "dailyEligible": true
@@ -3588,6 +3609,10 @@ const questions = [
       "British music",
       "Rock",
       "Solo releases",
+      "Album: Frooty Rooties",
+      "Solo albums",
+      "1982",
+      "1980s",
       "Source: https://www.allmusic.com/artist/eric-stewart-mn0000157299"
     ],
     "dailyEligible": true
@@ -3612,6 +3637,10 @@ const questions = [
       "British music",
       "Rock",
       "Solo releases",
+      "Album: Viva la Difference",
+      "Solo albums",
+      "2009",
+      "2000s",
       "Source: https://www.allmusic.com/artist/eric-stewart-mn0000157299"
     ],
     "dailyEligible": true
@@ -3636,6 +3665,10 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: Frooty Rooties",
+      "Song: Doris the Florist",
+      "Song: Strictly Business",
+      "Track listings",
       "Source: https://burningshed.com/eric-stewart_10cc_anthology_2cd"
     ],
     "dailyEligible": true
@@ -3660,6 +3693,10 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: Do Not Bend",
+      "Song: A Human, Being",
+      "Song: A Friend in Need",
+      "Track listings",
       "Source: https://burningshed.com/eric-stewart_10cc_anthology_2cd"
     ],
     "dailyEligible": true
@@ -3684,6 +3721,11 @@ const questions = [
       "British music",
       "Rock",
       "Collaborations",
+      "Related artist: Paul McCartney",
+      "Related album: Press to Play",
+      "Recording collaborations",
+      "1986",
+      "1980s",
       "Source: https://www.paulmccartney.com/discography/albums/press-to-play"
     ],
     "dailyEligible": true
@@ -3708,6 +3750,9 @@ const questions = [
       "British music",
       "Rock",
       "Record labels",
+      "Record label: RCA",
+      "Studio albums",
+      "Recording contracts",
       "Source: https://www.andrewgold.com/discography"
     ],
     "dailyEligible": true
@@ -3732,6 +3777,11 @@ const questions = [
       "British music",
       "Rock",
       "Production",
+      "Album: Magnetic Heaven",
+      "Producer: Phil Thornalley",
+      "Debut albums",
+      "1986",
+      "1980s",
       "Source: https://www.andrewgold.com/discography"
     ],
     "dailyEligible": true
@@ -3756,6 +3806,11 @@ const questions = [
       "British music",
       "Rock",
       "Production",
+      "Album: American English",
+      "Producer: Christopher Neil",
+      "Recording credits",
+      "1987",
+      "1980s",
       "Source: https://www.andrewgold.com/discography"
     ],
     "dailyEligible": true
@@ -3780,6 +3835,11 @@ const questions = [
       "British music",
       "Rock",
       "Production",
+      "Album: A Hundred Thousand in Fresh Notes",
+      "Producer: Peter Collins",
+      "Recording credits",
+      "1989",
+      "1980s",
       "Source: https://www.andrewgold.com/discography"
     ],
     "dailyEligible": true
@@ -3804,6 +3864,10 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: Magnetic Heaven",
+      "Song: Shadows of Love",
+      "Song: Marie Claire",
+      "Track listings",
       "Source: https://www.andrewgold.com/discography"
     ],
     "dailyEligible": true
@@ -3828,6 +3892,10 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: American English",
+      "Song: Share the Glory",
+      "Song: Bug in the Machine",
+      "Track listings",
       "Source: https://www.andrewgold.com/discography"
     ],
     "dailyEligible": true
@@ -3852,6 +3920,10 @@ const questions = [
       "British music",
       "Rock",
       "Album tracks",
+      "Album: A Hundred Thousand in Fresh Notes",
+      "Song: Railroad to Heaven",
+      "Song: Pictures of Paris",
+      "Track listings",
       "Source: https://www.andrewgold.com/discography"
     ],
     "dailyEligible": true
@@ -3876,6 +3948,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: The Wall Street Shuffle",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -3900,6 +3975,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: The Things We Do for Love",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -3924,6 +4002,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Good Morning Judge",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -3948,6 +4029,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Run Away",
+      "UK singles chart",
+      "Chart positions",
+      "1982",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -3972,6 +4058,12 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: 10cc",
+      "Debut albums",
+      "UK albums chart",
+      "Chart positions",
+      "1973",
+      "1970s",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -3996,6 +4088,12 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: The Things We Do for Love – The Ultimate",
+      "Compilation albums",
+      "UK Progressive Albums Chart",
+      "Number-one albums",
+      "2022",
+      "2020s",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -4020,6 +4118,12 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: I'm Not in Love",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "1975",
+      "1970s",
       "Source: https://www.chartreign.com/artist/10cc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -4044,6 +4148,12 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: The Things We Do for Love",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
+      "1977",
+      "1970s",
       "Source: https://www.chartreign.com/artist/10cc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -4068,6 +4178,10 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Dreadlock Holiday",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.chartreign.com/artist/10cc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -4092,6 +4206,12 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: The Things We Do for Love",
+      "RPM",
+      "Canadian singles chart",
+      "Number-one singles",
+      "1977",
+      "1970s",
       "Source: https://en.wikipedia.org/wiki/The_Things_We_Do_for_Love_(song)"
     ],
     "dailyEligible": true
@@ -4115,7 +4235,13 @@ const questions = [
       "Artist: 10cc",
       "British music",
       "Rock",
-      "Awards",
+      "B-sides",
+      "Song: Run Away",
+      "Song: Action Man in a Motown Suit",
+      "UK releases",
+      "Single pairings",
+      "1982",
+      "1980s",
       "Source: https://progrography.com/10cc/10cc-discography/"
     ],
     "dailyEligible": true
@@ -4140,6 +4266,12 @@ const questions = [
       "British music",
       "Rock",
       "Honours",
+      "Member: Graham Gouldman",
+      "MBE",
+      "King's Birthday Honours",
+      "Services to music",
+      "2025",
+      "2020s",
       "Source: https://www.gov.uk/csv-preview/684af225f7c9feb9b0413813/Birthday_Honours_List_2025_PM_List_Transparency_Data.csv"
     ],
     "dailyEligible": true
@@ -4164,6 +4296,12 @@ const questions = [
       "British music",
       "Rock",
       "Line-ups",
+      "Member: Paul Burgess",
+      "Member: Ben Stone",
+      "Drums",
+      "Line-up changes",
+      "2025",
+      "2020s",
       "Source: https://www.10cc.world/paul-burgess-steps-back"
     ],
     "dailyEligible": true
@@ -4188,6 +4326,13 @@ const questions = [
       "British music",
       "Rock",
       "Live",
+      "Member: Paul Burgess",
+      "Alexandria",
+      "Virginia",
+      "United States",
+      "Farewell performances",
+      "2025",
+      "2020s",
       "Source: https://www.10cc.world/paul-burgess-steps-back"
     ],
     "dailyEligible": true
@@ -4212,6 +4357,11 @@ const questions = [
       "British music",
       "Rock",
       "Line-ups",
+      "Member: Paul Burgess",
+      "Related act: The Guilty Men",
+      "Departures",
+      "2025",
+      "2020s",
       "Source: https://www.10cc.world/paul-burgess-steps-back"
     ],
     "dailyEligible": true
@@ -4236,6 +4386,10 @@ const questions = [
       "British music",
       "Rock",
       "Tours",
+      "Tour: And Another Bloody Greatest Hits Tour",
+      "UK tours",
+      "2026",
+      "2020s",
       "Source: https://www.10cc.world/10cc-announce-2026-tour"
     ],
     "dailyEligible": true
@@ -4260,6 +4414,14 @@ const questions = [
       "British music",
       "Rock",
       "Live",
+      "Member: Graham Gouldman",
+      "Member: Kevin Godley",
+      "BBC Radio 2",
+      "Piano Room",
+      "Album: The Original Soundtrack",
+      "Anniversary performances",
+      "2025",
+      "2020s",
       "Source: https://www.10cc.world/10cc-announce-2026-tour"
     ],
     "dailyEligible": true
@@ -4284,6 +4446,11 @@ const questions = [
       "British music",
       "Rock",
       "Tours",
+      "Related artist: Andrew Park",
+      "Support acts",
+      "UK tours",
+      "2026",
+      "2020s",
       "Source: https://www.10cc.world/"
     ],
     "dailyEligible": true
@@ -4308,6 +4475,12 @@ const questions = [
       "British music",
       "Rock",
       "Live albums",
+      "Album: Flying Junk – Live 1975",
+      "Santa Monica",
+      "California",
+      "Concert recordings",
+      "1975",
+      "2026",
       "Source: https://propermusic.com/products/10cc-flyingjunklive1975"
     ],
     "dailyEligible": true
@@ -4332,6 +4505,11 @@ const questions = [
       "British music",
       "Rock",
       "Instruments",
+      "Member: Iain Hornal",
+      "Mandolin",
+      "Touring line-ups",
+      "2026",
+      "2020s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -4356,6 +4534,10 @@ const questions = [
       "British music",
       "Rock",
       "Recording",
+      "Song: I'm Not in Love",
+      "Guest performer: Kathy Redfern",
+      "Spoken word",
+      "Recording credits",
       "Source: https://www.soundonsound.com/techniques/classic-tracks-10cc-not-love"
     ],
     "dailyEligible": true
@@ -4380,6 +4562,10 @@ const questions = [
       "British music",
       "Rock",
       "Recording",
+      "Song: I'm Not in Love",
+      "Music box",
+      "Recording techniques",
+      "Fade-outs",
       "Source: https://www.soundonsound.com/techniques/classic-tracks-10cc-not-love"
     ],
     "dailyEligible": true
@@ -4404,6 +4590,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: Look Hear?",
+      "UK albums chart",
+      "Chart positions",
+      "1980",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -4428,6 +4619,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: Windows in the Jungle",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -4452,6 +4646,10 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: Greatest Hits 1972–1978",
+      "Compilation albums",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -4475,7 +4673,11 @@ const questions = [
       "Artist: 10cc",
       "British music",
       "Rock",
-      "Missing title",
+      "Missing Title",
+      "Album: Sheet Music",
+      "Song: Somewhere in Hollywood",
+      "Missing words",
+      "Song titles",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -4499,7 +4701,11 @@ const questions = [
       "Artist: 10cc",
       "British music",
       "Rock",
-      "Missing title",
+      "Missing Title",
+      "Album: Sheet Music",
+      "Song: Baron Samedi",
+      "Missing words",
+      "Song titles",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -4523,7 +4729,11 @@ const questions = [
       "Artist: 10cc",
       "British music",
       "Rock",
-      "Missing title",
+      "Missing Title",
+      "Album: How Dare You!",
+      "Song: Rock 'n' Roll Lullaby",
+      "Missing words",
+      "Song titles",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -4547,7 +4757,11 @@ const questions = [
       "Artist: 10cc",
       "British music",
       "Rock",
-      "Missing title",
+      "Missing Title",
+      "Album: Deceptive Bends",
+      "Song: Honeymoon with B Troop",
+      "Missing words",
+      "Song titles",
       "Source: https://progrography.com/10cc/10cc-discography/"
     ],
     "dailyEligible": true
@@ -4571,7 +4785,11 @@ const questions = [
       "Artist: 10cc",
       "British music",
       "Rock",
-      "Missing title",
+      "Missing Title",
+      "Album: Bloody Tourists",
+      "Song: Reds in My Bed",
+      "Missing words",
+      "Song titles",
       "Source: https://progrography.com/10cc/10cc-discography/"
     ],
     "dailyEligible": true
@@ -4595,7 +4813,11 @@ const questions = [
       "Artist: 10cc",
       "British music",
       "Rock",
-      "Missing title",
+      "Missing Title",
+      "Album: Look Hear?",
+      "Song: Lovers Anonymous",
+      "Missing words",
+      "Song titles",
       "Source: https://progrography.com/10cc/10cc-discography/"
     ],
     "dailyEligible": true
@@ -4620,6 +4842,11 @@ const questions = [
       "British music",
       "Rock",
       "Recording",
+      "Album: Sheet Music",
+      "Recording studio: Strawberry Studios",
+      "Related artist: Paul McCartney",
+      "Related artist: Mike McGear",
+      "Recording sessions",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -4644,6 +4871,12 @@ const questions = [
       "British music",
       "Rock",
       "Production",
+      "Member: Graham Gouldman",
+      "Related act: Ramones",
+      "Related album: Pleasant Dreams",
+      "Production credits",
+      "1981",
+      "1980s",
       "Source: https://www.10cc.world/graham-gouldman"
     ],
     "dailyEligible": true
@@ -4668,6 +4901,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Silly Love",
+      "Song: The Sacro-Iliac",
+      "UK releases",
+      "Single pairings",
       "Source: https://progrography.com/10cc/10cc-discography/"
     ],
     "dailyEligible": true
@@ -4692,6 +4929,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: I'm Mandy Fly Me",
+      "Song: How Dare You",
+      "UK releases",
+      "Single pairings",
       "Source: https://progrography.com/10cc/10cc-discography/"
     ],
     "dailyEligible": true
@@ -4713,7 +4954,11 @@ const questions = [
       "Music",
       "10cc",
       "Artist: 10cc",
-      "Box Sets",
+      "Box sets",
+      "Box set: Tenology",
+      "Anniversary editions",
+      "2012",
+      "2010s",
       "Source: https://superdeluxeedition.com/news/10cc-tenology-40th-anniversary-career-spanning-five-disc-box-set/"
     ],
     "dailyEligible": true
@@ -4735,7 +4980,12 @@ const questions = [
       "Music",
       "10cc",
       "Artist: 10cc",
-      "Box Sets",
+      "Box sets",
+      "Box set: Tenology",
+      "Writer: Paul Lester",
+      "Liner notes",
+      "2012",
+      "2010s",
       "Source: https://superdeluxeedition.com/news/10cc-tenology-40th-anniversary-career-spanning-five-disc-box-set/"
     ],
     "dailyEligible": true
@@ -4757,7 +5007,12 @@ const questions = [
       "Music",
       "10cc",
       "Artist: 10cc",
-      "Box Sets",
+      "Box sets",
+      "Box set: Before, During, After: The Story of 10cc",
+      "Career retrospectives",
+      "Side projects",
+      "2017",
+      "2010s",
       "Source: https://theseconddisc.com/2017/06/27/art-for-arts-sake-eric-stewart-collection-10cc-godley-creme-box-sets-forthcoming/"
     ],
     "dailyEligible": true
@@ -4780,6 +5035,12 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Collaborations",
+      "Related artist: Justin Hayward",
+      "Related artist: John Lodge",
+      "Related song: Blue Guitar",
+      "Recording collaborations",
+      "1975",
+      "1970s",
       "Source: https://justinhayward.com/pages/bio",
       "Source: https://progrography.com/justin-hayward/justin-hayward-discography/"
     ],
@@ -4803,6 +5064,13 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Concerts",
+      "Video release: On Air",
+      "Tour: Ultimate Greatest Hits Tour",
+      "Venue: New Theatre",
+      "Oxford",
+      "Concert films",
+      "2022",
+      "2020s",
       "Source: https://www.10cc.world/10cc-partner-with-on-air-to-stream-their-ultimate-greatest-hits-tour-2022"
     ],
     "dailyEligible": true
@@ -4825,6 +5093,11 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Television",
+      "Song: I'm Not in Love",
+      "BBC Four",
+      "Music documentaries",
+      "2015",
+      "2010s",
       "Source: https://www.charlie-thomas.com/film"
     ],
     "dailyEligible": true
@@ -4847,6 +5120,13 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Film Soundtracks",
+      "Song: I'm Not in Love",
+      "Related act: The Pretenders",
+      "Film: Indecent Proposal",
+      "Cover versions",
+      "Film soundtracks",
+      "1993",
+      "1990s",
       "Source: https://catalog.afi.com/Film/67156-INDECENT-PROPOSAL"
     ],
     "dailyEligible": true
@@ -4869,6 +5149,12 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Charts",
+      "Album: The Essential",
+      "Compilation albums",
+      "UK Official Albums Sales Chart",
+      "Chart positions",
+      "2021",
+      "2020s",
       "Source: https://www.officialcharts.com/albums/10-cc-the-essential/"
     ],
     "dailyEligible": true
@@ -4891,6 +5177,13 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Concerts",
+      "Related act: Godley & Creme",
+      "Related song: Cry",
+      "Venue: Royal Albert Hall",
+      "London",
+      "Live debuts",
+      "2024",
+      "2020s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -4913,6 +5206,14 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Television and Radio",
+      "Member: Graham Gouldman",
+      "Member: Kevin Godley",
+      "Related act: The Everly Brothers",
+      "Related song: All I Have to Do Is Dream",
+      "BBC Radio 2",
+      "Piano Room",
+      "Cover versions",
+      "2025",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -4935,6 +5236,14 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Television and Radio",
+      "Member: Graham Gouldman",
+      "Member: Kevin Godley",
+      "Related song: Don't Want to Go to Heaven",
+      "BBC Radio 2",
+      "Piano Room",
+      "Songwriting",
+      "2025",
+      "2020s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -4957,6 +5266,11 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Touring",
+      "Member: Graham Gouldman",
+      "Related act: Ringo Starr's All-Starr Band",
+      "Touring collaborations",
+      "2018",
+      "2010s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -4979,8 +5293,14 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Film Soundtracks",
-      "Source: https://www.10cc.world/biography",
-      "halloween"
+      "halloween",
+      "Song: The Things We Do for Love",
+      "Film: Halloween II",
+      "Horror films",
+      "Film soundtracks",
+      "2009",
+      "2000s",
+      "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
   },
@@ -5002,6 +5322,10 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Television",
+      "Song: The Things We Do for Love",
+      "TV programme: After Life",
+      "Television soundtracks",
+      "Related person: Ricky Gervais",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -5024,6 +5348,12 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Awards",
+      "Song: I'm Not in Love",
+      "Ivor Novello Awards",
+      "Most Performed British Work",
+      "Award winners",
+      "1976",
+      "1970s",
       "Source: https://hansonsauctioneers.co.uk/best-love-song-ever-ivor-novello-award-honouring-10ccs-uk-number-one-hit-could-be-yours/"
     ],
     "dailyEligible": true
@@ -5046,6 +5376,13 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Collaborations",
+      "Member: Rick Fenn",
+      "Related artist: Nick Mason",
+      "Related act: Pink Floyd",
+      "Related album: Profiles",
+      "Side projects",
+      "1985",
+      "1980s",
       "Source: https://www.10cc.world/graham-gouldman"
     ],
     "dailyEligible": true
@@ -5068,6 +5405,11 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Line-up",
+      "Member: Keith Hayman",
+      "Keyboards",
+      "Line-up changes",
+      "2006",
+      "2000s",
       "Source: https://www.10cc.world/graham-gouldman"
     ],
     "dailyEligible": true
@@ -5089,7 +5431,13 @@ const questions = [
       "Music",
       "10cc",
       "Artist: 10cc",
-      "Box Sets",
+      "Box sets",
+      "Related act: Godley & Creme",
+      "Related box set: Parts of the Process",
+      "CD box sets",
+      "Disc counts",
+      "2025",
+      "2020s",
       "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/godley-creme-parts-of-the-process-11cd/"
     ],
     "dailyEligible": true
@@ -5112,6 +5460,11 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Collaborations",
+      "Related act: Godley & Creme",
+      "Related song: Get Well Soon",
+      "Related artist: Paul McCartney",
+      "Backing vocals",
+      "Recording credits",
       "Source: https://www.loudersound.com/features/the-godley-and-creme-story"
     ],
     "dailyEligible": true
@@ -5134,6 +5487,11 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Albums",
+      "Related act: Godley & Creme",
+      "Related album: Birds of Prey",
+      "Related song: My Body the Car",
+      "Related song: Save a Mountain for Me",
+      "Track listings",
       "Source: https://theseconddisc.com/2025/02/24/godley-creme-edsel-box/"
     ],
     "dailyEligible": true
@@ -5156,6 +5514,11 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Albums",
+      "Related act: Godley & Creme",
+      "Related album: Goodbye Blue Sky",
+      "Final albums",
+      "1988",
+      "1980s",
       "Source: https://www.demonmusicgroup.co.uk/catalogue/releases/godley-creme-parts-of-the-process-11cd/"
     ],
     "dailyEligible": true
@@ -5178,6 +5541,11 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "B-sides",
+      "Related act: Godley & Creme",
+      "Related song: Under Your Thumb",
+      "Related song: Power Behind the Throne",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2025/02/24/godley-creme-edsel-box/"
     ],
     "dailyEligible": true
@@ -5200,6 +5568,11 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "B-sides",
+      "Related act: Godley & Creme",
+      "Related song: Wedding Bells",
+      "Related song: Babies",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2025/02/24/godley-creme-edsel-box/"
     ],
     "dailyEligible": true
@@ -5222,6 +5595,10 @@ const questions = [
       "10cc",
       "Artist: 10cc",
       "Touring",
+      "Related act: The Beach Boys",
+      "Related album: Pet Sounds",
+      "Anniversary tours",
+      "Support acts",
       "Source: https://www.10cc.world/10cc-join-the-beach-boys-to-celebrate-60-years-of-pet-sounds"
     ],
     "dailyEligible": true
@@ -5240,11 +5617,12 @@ const questions = [
     "correctAnswer": "10cc",
     "difficulty": "Medium",
     "tags": [
-      "10cc",
       "Music",
       "Picture Identification",
-      "Artist: 10cc",
-      "Picture Round"
+      "Picture Round",
+      "Founding members",
+      "Band identification",
+      "Depicted member of 10cc"
     ],
     "picture": {
       "file": "pp_98fd1cfa0160.jpg"
