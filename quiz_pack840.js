@@ -5716,6 +5716,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: The Fox",
+      "Arranger: James Newton Howard",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/discography/the-fox%60"
     ],
     "dailyEligible": true
@@ -5739,6 +5743,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "1981",
+      "1980s",
+      "Album: The Fox",
+      "Song: Fascist Faces",
+      "Album tracks",
       "Source: https://www.eltonjohn.com/discography/the-fox%60"
     ],
     "dailyEligible": true
@@ -5761,7 +5771,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Just Like Belgium",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/the-fox%60"
     ],
     "dailyEligible": true
@@ -5785,6 +5798,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: The Fox",
+      "Superbear Studios",
+      "Recording studios",
+      "France",
       "Source: https://www.eltonjohn.com/discography/the-fox%60",
       "Source: https://www.redsharknews.com/audio/item/4178-studio-profile-super-bear-studios"
     ],
@@ -5809,6 +5827,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: The Fox",
+      "Song: Breaking Down Barriers",
+      "Opening tracks",
       "Source: https://www.eltonjohn.com/discography/the-fox%60"
     ],
     "dailyEligible": true
@@ -5832,6 +5854,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Jump Up!",
+      "Montserrat",
+      "Recording locations",
       "Source: https://www.eltonjohn.com/discography/jump-up"
     ],
     "dailyEligible": true
@@ -5855,6 +5881,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Jump Up!",
+      "Song: Empty Garden (Hey Hey Johnny)",
+      "Related artist: John Lennon",
+      "Tribute songs",
       "Source: https://www.eltonjohn.com/discography/jump-up"
     ],
     "dailyEligible": true
@@ -5878,6 +5909,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Jump Up!",
+      "Song: All Quiet on the Western Front",
+      "Closing tracks",
       "Source: https://www.eltonjohn.com/discography/jump-up"
     ],
     "dailyEligible": true
@@ -5900,7 +5935,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: Jump Up!",
+      "Song: Blue Eyes",
+      "Billboard Adult Contemporary",
+      "US charts",
+      "Number-one singles",
       "Source: https://www.eltonjohn.com/discography/jump-up"
     ],
     "dailyEligible": true
@@ -5923,7 +5964,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: Jump Up!",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/jump-up",
       "Source: https://www.officialcharts.com/albums/elton-john-jump-up/"
     ],
@@ -5947,7 +5992,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: I Am Your Robot",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/jump-up"
     ],
     "dailyEligible": true
@@ -5971,6 +6019,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "1982",
+      "1980s",
+      "Album: Jump Up!",
+      "Song: Legal Boys",
+      "Songwriter: Tim Rice",
       "Source: https://www.eltonjohn.com/discography/jump-up",
       "Source: https://www.qobuz.com/gb-en/album/jump-up-elton-john/0004400771122"
     ],
@@ -5995,6 +6049,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "1983",
+      "1980s",
+      "Album: Too Low for Zero",
+      "Producer: Chris Thomas",
+      "Recording credits",
       "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
     ],
     "dailyEligible": true
@@ -6018,6 +6078,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Too Low for Zero",
+      "Song: One More Arrow",
+      "Closing tracks",
       "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
     ],
     "dailyEligible": true
@@ -6040,7 +6104,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: Too Low for Zero",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
     ],
     "dailyEligible": true
@@ -6064,6 +6132,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Too Low for Zero",
+      "Song: Dreamboat",
+      "Bonus tracks",
+      "Expanded editions",
       "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
     ],
     "dailyEligible": true
@@ -6087,6 +6160,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Too Low for Zero",
+      "Song: Cold as Christmas (In the Middle of the Year)",
+      "Opening tracks",
       "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
     ],
     "dailyEligible": true
@@ -6109,7 +6186,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Kiss the Bride",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
     ],
     "dailyEligible": true
@@ -6132,7 +6212,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Song: I Guess That's Why They Call It the Blues",
+      "Billboard Hot 100",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/too-low-for-zero"
     ],
     "dailyEligible": true
@@ -6156,6 +6241,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Song: I Guess That's Why They Call It the Blues",
+      "Co-subject: Stevie Wonder",
+      "Harmonica",
       "Source: https://www.eltonjohn.com/stories/elton-john-and-stevie-wonder-a-history"
     ],
     "dailyEligible": true
@@ -6178,7 +6267,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: Breaking Hearts",
+      "Working titles",
+      "Restless",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6201,7 +6294,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: Breaking Hearts",
+      "Sydney",
+      "Overdubbing",
+      "Recording locations",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6224,7 +6322,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: Breaking Hearts",
+      "Recording techniques",
+      "Single-take recordings",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6247,7 +6349,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Charts",
+      "UK music",
+      "Album: Breaking Hearts",
+      "Song: Passengers",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6270,7 +6377,15 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "1977",
+      "1970s",
+      "Song: I Heard It Through the Grapevine",
+      "Venue: Empire Pool, Wembley",
+      "Live recordings",
+      "B-sides",
+      "Motown",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6292,8 +6407,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Recording",
+      "Advertising",
+      "1984",
+      "1980s",
+      "Song: Sad Songs (Say So Much)",
+      "Related brand: Sasson",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6316,7 +6434,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Music videos",
+      "UK music",
+      "Song: In Neon",
+      "Director: Bernie Taupin",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6339,7 +6460,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Song inspiration",
+      "UK music",
+      "Song: Passengers",
+      "South Africa",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6362,7 +6486,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Song inspiration",
+      "UK music",
+      "Album: Breaking Hearts",
+      "Song: Passengers",
+      "Related song: Isonto Lezayone",
+      "Related artist: Phineas MkHize",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6385,7 +6514,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Charts",
+      "UK music",
+      "Album: Breaking Hearts",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts"
     ],
     "dailyEligible": true
@@ -6408,7 +6541,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Charts",
+      "UK music",
+      "Song: Who Wears These Shoes?",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/breaking-down-breaking-hearts",
       "Source: https://www.officialcharts.com/songs/elton-john-who-wears-these-shoes/"
     ],
@@ -6432,7 +6569,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Slow Down Georgie (She's Poison)",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/breaking-hearts"
     ],
     "dailyEligible": true
@@ -6455,7 +6595,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Burning Buildings",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/breaking-hearts"
     ],
     "dailyEligible": true
@@ -6479,6 +6622,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Ice on Fire",
+      "Producer: Gus Dudgeon",
+      "Recording credits",
       "Source: https://www.eltonjohn.com/discography/ice-on-fire",
       "Source: https://www.eltonjohn.com/discography/blue-moves",
       "Source: https://sessiondays.com/2022/06/24/1976-elton-john-blue-moves/"
@@ -6504,6 +6651,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Ice on Fire",
+      "Song: Nikita",
+      "Song: Wrap Her Up",
+      "Co-subject: George Michael",
+      "Vocal credits",
       "Source: https://www.eltonjohn.com/discography/ice-on-fire",
       "Source: https://www.eltonjohn.com/stories/in-honour-of-george-michael-1963-2016"
     ],
@@ -6527,7 +6680,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Song: Nikita",
+      "Billboard Hot 100",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/ice-on-fire"
     ],
     "dailyEligible": true
@@ -6550,7 +6708,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: Ice on Fire",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/ice-on-fire"
     ],
     "dailyEligible": true
@@ -6574,6 +6736,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Ice on Fire",
+      "Song: Shoot Down the Moon",
+      "Closing tracks",
       "Source: https://www.eltonjohn.com/discography/ice-on-fire"
     ],
     "dailyEligible": true
@@ -6596,7 +6762,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Tell Me What the Papers Say",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/ice-on-fire"
     ],
     "dailyEligible": true
@@ -6620,6 +6789,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Ice on Fire",
+      "Song: The Man Who Never Died",
+      "Instrumentals",
+      "Remixes",
+      "Producer: Gus Dudgeon",
       "Source: https://www.eltonjohn.com/discography/ice-on-fire",
       "Source: https://www.albumlinernotes.com/EJ_BT_Interview_1990.html"
     ],
@@ -6644,6 +6819,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Leather Jackets",
+      "Song: Slow Rivers",
+      "Co-subject: Cliff Richard",
+      "Duets",
       "Source: https://www.eltonjohn.com/discography/leather-jackets"
     ],
     "dailyEligible": true
@@ -6667,6 +6847,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Leather Jackets",
+      "Song: Don't Trust That Woman",
+      "Co-subject: Cher",
+      "Joint songwriting",
       "Source: https://www.eltonjohn.com/discography/leather-jackets"
     ],
     "dailyEligible": true
@@ -6690,6 +6875,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Leather Jackets",
+      "Wisseloord Studios",
+      "Recording studios",
+      "Netherlands",
       "Source: https://www.eltonjohn.com/discography/leather-jackets"
     ],
     "dailyEligible": true
@@ -6712,7 +6902,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "1986",
+      "1980s",
+      "Song: Heartache All Over the World",
+      "Australian charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/leather-jackets"
     ],
     "dailyEligible": true
@@ -6736,6 +6932,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Leather Jackets",
+      "Song: I Fall Apart",
+      "Closing tracks",
       "Source: https://www.eltonjohn.com/discography/leather-jackets"
     ],
     "dailyEligible": true
@@ -6758,7 +6958,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Hoop of Fire",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/leather-jackets"
     ],
     "dailyEligible": true
@@ -6782,6 +6985,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Leather Jackets",
+      "Song: Angeline",
+      "Guest musician: John Deacon",
+      "Guest musician: Roger Taylor",
+      "Related act: Queen",
       "Source: https://www.universalmusic.it/popular-music/album/leather-jackets_36124150794/",
       "Source: https://www.allmusic.com/album/leather-jackets-mw0000194370"
     ],
@@ -6806,6 +7015,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Don't Trust That Woman",
+      "Songwriter: Cher",
+      "Alias: Lady Choc Ice",
+      "Pseudonyms",
       "Source: https://www.allmusic.com/album/leather-jackets-mw0000194370/credits"
     ],
     "dailyEligible": true
@@ -6829,6 +7043,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "1988",
+      "1980s",
+      "Album: Reg Strikes Back",
+      "Career",
       "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
     ],
     "dailyEligible": true
@@ -6852,6 +7071,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Song: Town of Plenty",
+      "Guest musician: Pete Townshend",
+      "Related act: The Who",
+      "Guitar",
       "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
     ],
     "dailyEligible": true
@@ -6874,7 +7098,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Song: I Don't Wanna Go On With You Like That",
+      "Billboard Hot 100",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
     ],
     "dailyEligible": true
@@ -6897,7 +7126,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: Reg Strikes Back",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
     ],
     "dailyEligible": true
@@ -6921,6 +7154,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Reg Strikes Back",
+      "Album: Honky Château",
+      "Song: Mona Lisas and Mad Hatters (Part Two)",
+      "Song sequels",
       "Source: https://www.eltonjohn.com/discography/reg-strikes-back",
       "Source: https://www.eltonjohn.com/discography/honky-chateau-2"
     ],
@@ -6943,8 +7181,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Albums",
+      "Album: Reg Strikes Back",
+      "Song: Goodbye Marlon Brando",
+      "Related actor: Marlon Brando",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
     ],
     "dailyEligible": true
@@ -6968,6 +7209,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Reg Strikes Back",
+      "Song: I Don't Wanna Go On With You Like That",
+      "Remixer: Shep Pettibone",
+      "Remixes",
       "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
     ],
     "dailyEligible": true
@@ -6991,6 +7237,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Reg Strikes Back",
+      "Song: Rope Around a Fool",
+      "Bonus tracks",
+      "Non-album tracks",
       "Source: https://www.eltonjohn.com/discography/reg-strikes-back"
     ],
     "dailyEligible": true
@@ -7012,8 +7263,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "History",
+      "Career",
+      "1988",
+      "1980s",
+      "Auctions",
+      "Stage costumes",
+      "Sotheby's",
       "Source: https://www.upi.com/Archives/1988/09/06/Rock-star-Elton-John-cleaning-up-his-cluttered-house/3767589521600/",
       "Source: https://www.christies.com/en/lot/lot-4348093",
       "Source: https://www.latimes.com/archives/la-xpm-1988-09-06-mn-1788-story.html"
@@ -7038,7 +7293,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Sleeping with the Past",
+      "Denmark",
+      "Recording locations",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7060,8 +7319,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "Album: Sleeping with the Past",
+      "Puk Studios",
+      "Related artist: George Michael",
+      "Related album: Faith",
+      "Recording studios",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7084,7 +7347,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Sleeping with the Past",
+      "Songwriter: Bernie Taupin",
+      "Album dedications",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7107,7 +7374,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Sleeping with the Past",
+      "Song: Durban Deep",
+      "Related artist: Lee Dorsey",
+      "Related song: Working in the Coal Mine",
+      "Song inspiration",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7130,7 +7403,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1989",
+      "1980s",
+      "Song: Healing Hands",
+      "Song: Dancing in the End Zone",
+      "B-sides",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7153,7 +7432,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1989",
+      "1980s",
+      "Song: Sacrifice",
+      "Song: Love Is a Cannibal",
+      "B-sides",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7176,7 +7461,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Club at the End of the Street",
+      "Related act: The Drifters",
+      "Song inspiration",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7199,7 +7488,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Sleeping with the Past",
+      "Song: Amazes Me",
+      "Related artist: Ray Charles",
+      "Songwriter: Bernie Taupin",
+      "Song inspiration",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7222,7 +7517,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Sleeping with the Past",
+      "Song: Blue Avenue",
+      "Related artist: Joni Mitchell",
+      "Musical influences",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7245,7 +7545,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Charts",
+      "UK music",
+      "1990",
+      "1990s",
+      "Song: Club at the End of the Street",
+      "Danish charts",
+      "Number-one singles",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7268,7 +7574,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Charts",
+      "UK music",
+      "Album: Sleeping with the Past",
+      "UK Albums Chart",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-30"
     ],
     "dailyEligible": true
@@ -7292,6 +7603,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "1986",
+      "1980s",
+      "Tour: Tour de Force",
+      "Australian tours",
+      "Orchestral concerts",
       "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact",
       "Source: https://www.eltonjohn.com/timelines/1980s"
     ],
@@ -7316,6 +7633,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "1986",
+      "1980s",
+      "Tour: Tour de Force",
+      "Melbourne Symphony Orchestra",
+      "Conductor: James Newton Howard",
+      "Australian tours",
       "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
     ],
     "dailyEligible": true
@@ -7339,6 +7663,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "1987",
+      "1980s",
+      "Album: Live in Australia",
+      "Venue: Sydney Entertainment Centre",
+      "Concert recordings",
       "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
     ],
     "dailyEligible": true
@@ -7362,6 +7692,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "1986",
+      "1980s",
+      "Tour: Tour de Force",
+      "Australian tours",
+      "Show counts",
       "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
     ],
     "dailyEligible": true
@@ -7385,6 +7721,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: Live in Australia",
+      "Song: Candle in the Wind",
+      "Live singles",
       "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
     ],
     "dailyEligible": true
@@ -7408,6 +7748,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "1986",
+      "1980s",
+      "Song: Candle in the Wind",
+      "Melbourne Symphony Orchestra",
+      "Sydney",
+      "Concert traditions",
       "Source: https://www.eltonjohn.com/stories/hereandthere-liveinaus-fact"
     ],
     "dailyEligible": true
@@ -7429,8 +7776,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Concerts",
+      "1985",
+      "1980s",
+      "Live Aid",
+      "Related person: Billy Connolly",
+      "Concert introductions",
       "Source: https://www.eltonjohn.com/timelines/1980s"
     ],
     "dailyEligible": true
@@ -7452,8 +7803,13 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Concerts",
+      "1986",
+      "1980s",
+      "Tour: Tour de Force",
+      "Related composer: Mozart",
+      "Stage costumes",
+      "Australian tours",
       "Source: https://www.eltonjohn.com/timelines/1980s"
     ],
     "dailyEligible": true
@@ -7477,6 +7833,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Concerts",
+      "UK music",
+      "1985",
+      "1980s",
+      "Live Aid",
+      "Song: Don't Let the Sun Go Down on Me",
+      "Co-subject: George Michael",
       "Source: https://www.radiox.co.uk/features/live-aid-1985-line-up-setlist-headliners-bill/",
       "Source: https://www.eltonjohn.com/stories/in-honour-of-george-michael-1963-2016",
       "Source: https://www.eltonjohn.com/stories/diamond-moments%3A-dont-let-the-sun-go-down-on-me"
@@ -7502,6 +7864,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Concerts",
+      "UK music",
+      "1985",
+      "1980s",
+      "Live Aid",
+      "Song: I'm Still Standing",
+      "Opening songs",
+      "Setlists",
       "Source: https://www.radiox.co.uk/features/live-aid-1985-line-up-setlist-headliners-bill/"
     ],
     "dailyEligible": true
@@ -7525,6 +7894,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Compilations",
+      "UK music",
+      "Box set: To Be Continued…",
+      "Song: Come Back Baby",
+      "Related act: Bluesology",
+      "Opening tracks",
       "Source: https://www.eltonjohn.com/discography/to-be-continued"
     ],
     "dailyEligible": true
@@ -7548,6 +7922,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Compilations",
+      "UK music",
+      "Box set: To Be Continued…",
+      "Producer: Don Was",
+      "Exclusive recordings",
       "Source: https://www.eltonjohn.com/discography/to-be-continued"
     ],
     "dailyEligible": true
@@ -7571,6 +7949,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Compilations",
+      "UK music",
+      "1991",
+      "1990s",
+      "Box set: To Be Continued…",
+      "UK releases",
       "Source: https://www.eltonjohn.com/discography/to-be-continued"
     ],
     "dailyEligible": true
@@ -7593,7 +7976,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Singles and awards",
+      "Singles",
+      "UK music",
+      "1990",
+      "1990s",
+      "Song: Sacrifice",
+      "BBC Radio",
+      "Radio presenter: Steve Wright",
+      "Radio airplay",
       "Source: https://www.eltonjohn.com/stories/diamond-moments-sacrifice"
     ],
     "dailyEligible": true
@@ -7615,8 +8005,14 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Singles and awards",
+      "Singles",
+      "1990",
+      "1990s",
+      "Song: Sacrifice",
+      "Song: Healing Hands",
+      "Double A-sides",
+      "Charity singles",
+      "Terrence Higgins Trust",
       "Source: https://www.eltonjohn.com/stories/diamond-moments-sacrifice"
     ],
     "dailyEligible": true
@@ -7639,7 +8035,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Singles and awards",
+      "Singles",
+      "UK music",
+      "1990",
+      "1991",
+      "1990s",
+      "Song: Sacrifice",
+      "Ivor Novello Awards",
+      "Best Song Musically and Lyrically",
       "Source: https://www.eltonjohn.com/stories/diamond-moments-sacrifice"
     ],
     "dailyEligible": true
@@ -7662,7 +8065,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Song titles",
+      "UK music",
+      "Song: The Last Song",
+      "Working titles",
+      "Song for ’92",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7685,7 +8092,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Runaway Train",
+      "Songwriter: Olle Romo",
+      "Related act: Eurythmics",
+      "Joint songwriting",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7708,7 +8120,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: The One",
+      "Studio Guillaume Tell",
+      "Paris",
+      "Recording studios",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7730,8 +8147,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Recording and history",
+      "Album artwork",
+      "1992",
+      "1990s",
+      "Album: The One",
+      "Designer: Gianni Versace",
+      "Album packaging",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7754,7 +8175,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Album artwork",
+      "UK music",
+      "Album: The One",
+      "Photographer: Patrick Demarchelier",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7776,8 +8200,9 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Recording and history",
+      "Album dedications",
+      "Album: The One",
+      "Related person: Vance Buck",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7800,7 +8225,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: The One",
+      "Song: The North",
+      "Related musician: Dee Murray",
+      "Benefit concerts",
+      "Nashville",
+      "Live premieres",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7823,7 +8255,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: The One",
+      "Song: Fat Boys and Ugly Girls",
+      "CD singles",
+      "Outtakes",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7846,7 +8283,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Box set: To Be Continued…",
+      "Album: The One",
+      "Song: Understanding Women",
+      "UK releases",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7869,7 +8311,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Runaway Train",
+      "Organ",
+      "Instrumental solos",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7892,7 +8338,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Tours",
+      "UK music",
+      "1992",
+      "1990s",
+      "Tour: The One Tour",
+      "Oslo",
+      "Tour opening dates",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7915,7 +8367,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Tours",
+      "UK music",
+      "1993",
+      "1990s",
+      "Tour: The One Tour",
+      "Istanbul",
+      "Tour closing dates",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7937,8 +8395,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Recording and history",
+      "Charity concerts",
+      "1992",
+      "1990s",
+      "Venue: Madison Square Garden",
+      "Benefit concerts",
+      "Elizabeth Taylor AIDS Foundation",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7961,7 +8423,15 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "1992",
+      "1990s",
+      "Venue: Madison Square Garden",
+      "Song: Imagine",
+      "Co-subject: Lionel Richie",
+      "Songwriter: John Lennon",
+      "Benefit concerts",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -7984,7 +8454,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Charts",
+      "UK music",
+      "Album: The One",
+      "Song: Simple Life",
+      "Billboard Hot 100",
+      "US charts",
+      "Chart records",
       "Source: https://www.eltonjohn.com/stories/the-one-30-facts-for-30-years"
     ],
     "dailyEligible": true
@@ -8007,7 +8483,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums and charts",
+      "Recording credits",
+      "UK music",
+      "Song: Understanding Women",
+      "Guest musician: David Gilmour",
+      "Related act: Pink Floyd",
+      "Guitar",
       "Source: https://www.eltonjohn.com/discography/the-one"
     ],
     "dailyEligible": true
