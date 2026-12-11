@@ -18,6 +18,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "History",
+      "Sydney",
+      "Australia",
+      "Group formation",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -40,6 +43,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "History",
+      "Group formation",
+      "2011",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -62,6 +68,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Line-up",
+      "Member: Luke Hemmings",
+      "Lead vocals",
+      "Rhythm guitar",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -84,6 +93,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Line-up",
+      "Member: Michael Clifford",
+      "Lead guitar",
+      "Band members",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -106,6 +118,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Line-up",
+      "Member: Calum Hood",
+      "Bass guitar",
+      "Band members",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -128,6 +143,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Line-up",
+      "Member: Ashton Irwin",
+      "Drums",
+      "Band members",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -150,6 +168,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "History",
+      "YouTube",
+      "Early career",
+      "Online following",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -172,6 +193,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Tours",
+      "Related act: One Direction",
+      "Tour: Take Me Home Tour",
+      "Support acts",
+      "Early career",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
@@ -194,6 +219,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Albums",
+      "Album: 5 Seconds of Summer",
+      "Debut albums",
+      "2014",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
     ],
     "dailyEligible": true
@@ -216,6 +245,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Albums",
+      "Album: Sounds Good Feels Good",
+      "Studio albums",
+      "Release order",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
     ],
     "dailyEligible": true
@@ -238,6 +270,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Albums",
+      "Album: Youngblood",
+      "Studio albums",
+      "2018",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
     ],
     "dailyEligible": true
@@ -260,6 +296,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Albums",
+      "Album: Calm",
+      "Studio albums",
+      "2020",
+      "2020s",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
     ],
     "dailyEligible": true
@@ -282,6 +322,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Albums",
+      "Album: 5SOS5",
+      "Studio albums",
+      "Release order",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
     ],
     "dailyEligible": true
@@ -304,6 +347,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Albums",
+      "Album: Everyone's a Star!",
+      "Studio albums",
+      "2025",
+      "2020s",
       "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
     ],
     "dailyEligible": true
@@ -326,6 +373,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Releases",
+      "Album: Everyone's a Star!",
+      "Record label: Republic Records",
+      "Recording contracts",
       "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
     ],
     "dailyEligible": true
@@ -348,6 +398,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Singles",
+      "Album: Everyone's a Star!",
+      "Song: NOT OK",
+      "Lead singles",
       "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
     ],
     "dailyEligible": true
@@ -370,6 +423,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Music videos",
+      "Song: Telephone Busy",
+      "Director: Frank Borin",
+      "Video direction",
       "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
     ],
     "dailyEligible": true
@@ -392,6 +448,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Collaborations",
+      "Song: Teeth",
+      "Guest musician: Tom Morello",
+      "Guitar",
       "Source: https://www.universalmusic.ca/2019/08/21/5-seconds-of-summer-release-teeth-new-single-video-out-today/"
     ],
     "dailyEligible": true
@@ -414,6 +473,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "TV",
+      "Song: Teeth",
+      "TV programme: 13 Reasons Why",
+      "Netflix",
+      "Television soundtracks",
       "Source: https://www.universalmusic.ca/2019/08/21/5-seconds-of-summer-release-teeth-new-single-video-out-today/"
     ],
     "dailyEligible": true
@@ -436,6 +499,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Music videos",
+      "Song: Teeth",
+      "Director: Thibaut Duverneix",
+      "Video direction",
       "Source: https://www.universalmusic.ca/2019/08/21/5-seconds-of-summer-release-teeth-new-single-video-out-today/"
     ],
     "dailyEligible": true
@@ -458,6 +524,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Song: She Looks So Perfect",
+      "UK singles chart",
+      "Number-one singles",
+      "2014",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -480,6 +551,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Song: Amnesia",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -502,6 +576,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Song: Youngblood",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -524,6 +601,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Song: Teeth",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -546,6 +626,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Album: Sounds Good Feels Good",
+      "UK albums chart",
+      "Number-one albums",
+      "Career milestones",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -568,6 +652,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Album: 5 Seconds of Summer",
+      "UK albums chart",
+      "Debut albums",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -590,6 +678,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Album: Youngblood",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -612,6 +703,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Live albums",
+      "Album: LIVESOS",
+      "UK albums chart",
+      "2014",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -634,6 +729,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Collaborations",
+      "Song: Who Do You Love",
+      "Co-subject: The Chainsmokers",
+      "Joint recordings",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -656,6 +754,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Collaborations",
+      "Song: Lighter",
+      "Co-subject: Galantis",
+      "Co-subject: David Guetta",
+      "2024",
+      "2020s",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -678,6 +781,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "Song: She Looks So Perfect",
+      "ARIA Awards",
+      "Song of the Year",
+      "Award winners",
       "Source: https://www.aria.com.au/awards/news/aria-award-winners-5-seconds-of-summer-will-join-the-aria-awards-live-from-la"
     ],
     "dailyEligible": true
@@ -700,6 +807,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Album: Sounds Good Feels Good",
+      "Missing words",
+      "Album titles",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer_discography"
     ],
     "dailyEligible": true
@@ -722,6 +832,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: Jet Black Heart",
+      "Missing words",
+      "Song titles",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -744,6 +857,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: She's Kinda Hot",
+      "Missing words",
+      "Song titles",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -766,6 +882,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: Telephone Busy",
+      "Missing words",
+      "Song titles",
       "Source: https://www.universalmusic.ca/2025/11/14/5-seconds-of-summer-release-new-album-everyones-a-star-out-now/"
     ],
     "dailyEligible": true
@@ -788,6 +907,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: Girls Talk Boys",
+      "Missing words",
+      "Song titles",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -810,6 +932,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Missing Title",
+      "Song: Who Do You Love",
+      "Missing words",
+      "Song titles",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -832,6 +957,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Song: Don't Stop",
+      "UK singles chart",
+      "Chart positions",
+      "2014",
+      "2010s",
       "Source: https://www.officialcharts.com/songs/5-seconds-of-summer-dont-stop/"
     ],
     "dailyEligible": true
@@ -854,6 +984,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "UK Charts",
+      "Album: Calm",
+      "Album: 5SOS5",
+      "UK albums chart",
+      "Number-one albums",
+      "2022",
       "Source: https://www.officialcharts.com/artist/27225/5-SECONDS-OF-SUMMER/"
     ],
     "dailyEligible": true
@@ -876,6 +1011,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "Song: Youngblood",
+      "ARIA Awards",
+      "Song of the Year",
+      "2018",
+      "Award winners",
       "Source: https://www.aria.com.au/charts/news/aria-announces-2018-end-of-year-charts"
     ],
     "dailyEligible": true
@@ -898,6 +1038,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "ARIA Awards",
+      "Best Australian Live Act",
+      "2018",
+      "Award winners",
       "Source: https://www.aria.com.au/charts/news/aria-announces-2018-end-of-year-charts"
     ],
     "dailyEligible": true
@@ -920,6 +1064,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Awards",
+      "Song: Teeth",
+      "ARIA Awards",
+      "Song of the Year",
+      "2020",
+      "Award winners",
       "Source: https://www.aria.com.au/awards/news/heres-what-happened-at-the-2020-aria-awards"
     ],
     "dailyEligible": true
@@ -942,6 +1091,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Charts",
+      "Related act: Silverchair",
+      "Australian albums chart",
+      "Number-one albums",
+      "Chart records",
+      "2020",
       "Source: https://www.aria.com.au/charts/news/calm-gives-5sos-fourth-1-album"
     ],
     "dailyEligible": true
@@ -964,6 +1118,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Live albums",
+      "Album: The Feeling of Falling Upwards",
+      "Venue: Royal Albert Hall",
+      "London",
+      "Concert recordings",
       "Source: https://www.bmg.com/news/5-Seconds-of-Summer-live-album-The-Feeling-of-Falling-Upwards"
     ],
     "dailyEligible": true
@@ -986,6 +1144,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Live albums",
+      "Album: The Feeling of Falling Upwards",
+      "2023",
+      "2020s",
       "Source: https://www.bmg.com/news/5-Seconds-of-Summer-live-album-The-Feeling-of-Falling-Upwards"
     ],
     "dailyEligible": true
@@ -1008,6 +1169,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Live performances",
+      "Venue: Royal Albert Hall",
+      "Gospel choir",
+      "London",
+      "2022",
+      "2020s",
       "Source: https://www.bmg.com/news/5-Seconds-of-Summer-live-album-The-Feeling-of-Falling-Upwards"
     ],
     "dailyEligible": true
@@ -1030,6 +1196,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Ashton Irwin",
+      "Solo albums",
+      "Career milestones",
       "Source: https://www.allmusic.com/artist/5-seconds-of-summer-mn0003185359/biography"
     ],
     "dailyEligible": true
@@ -1052,6 +1221,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Ashton Irwin",
+      "Related album: Superbloom",
+      "Debut solo albums",
+      "2020",
+      "2020s",
       "Source: https://au.rollingstone.com/music/music-features/calum-hood-order-chaos-order-5sos-interview-79342/"
     ],
     "dailyEligible": true
@@ -1074,6 +1248,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Luke Hemmings",
+      "Related album: When Facing the Things We Turn Away From",
+      "Debut solo albums",
+      "2021",
+      "2020s",
       "Source: https://au.rollingstone.com/music/music-features/calum-hood-order-chaos-order-5sos-interview-79342/"
     ],
     "dailyEligible": true
@@ -1096,6 +1275,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Michael Clifford",
+      "Related album: Sidequest",
+      "Debut solo albums",
+      "2025",
+      "2020s",
       "Source: https://www.hopelessmerch.com/products/miclside00-cd"
     ],
     "dailyEligible": true
@@ -1118,6 +1302,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Michael Clifford",
+      "Related album: Sidequest",
+      "Record label: Hopeless Records",
       "Source: https://michael-clifford.bandcamp.com/album/sidequest"
     ],
     "dailyEligible": true
@@ -1140,6 +1327,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Solo careers",
+      "Member: Calum Hood",
+      "Related album: Order Chaos Order",
+      "Debut solo albums",
+      "2025",
+      "2020s",
       "Source: https://au.rollingstone.com/music/music-features/calum-hood-order-chaos-order-5sos-interview-79342/"
     ],
     "dailyEligible": true
@@ -1162,6 +1354,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Film",
+      "Song: Girls Talk Boys",
+      "Film: Ghostbusters",
+      "Film soundtracks",
+      "2016",
+      "2010s",
       "Source: https://www.universalmusic.ca/2016/07/15/5-seconds-summer-release-new-single-girls-talk-boys/"
     ],
     "dailyEligible": true
@@ -1184,6 +1381,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "EPs",
+      "EP: Somewhere New",
+      "Early releases",
+      "2012",
+      "2010s",
       "Source: https://en.wikipedia.org/wiki/Somewhere_New_(EP)"
     ],
     "dailyEligible": true
@@ -1206,6 +1407,11 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Rarities",
+      "Album: 5 Seconds of Summer",
+      "Song: Voodoo Doll",
+      "Song: Disconnected",
+      "Anniversary editions",
+      "Picture discs",
       "Source: https://www.umusic.ca/products/5-seconds-of-summer-10th-anniversary-picture-disc-2-bonus-tracks-voodoo-doll-and-disconnected"
     ],
     "dailyEligible": true
@@ -1228,6 +1434,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "B-sides",
+      "Song: Don't Stop",
+      "Member: Calum Hood",
+      "Demo recordings",
+      "Alternate vocals",
       "Source: https://open.spotify.com/album/2ejUtBlylCqiRtKVNqbxeS"
     ],
     "dailyEligible": true
@@ -1250,6 +1460,10 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "2026 releases",
+      "EP: CLUBSOS VOL. 1",
+      "Dance remixes",
+      "2026",
+      "2020s",
       "Source: https://billboardphilippines.com/music/news/5sos-clubsos-vol-1-new-ep/"
     ],
     "dailyEligible": true
@@ -1272,6 +1486,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Music videos",
+      "Song: NOT OK",
+      "Director: Hannah Lux Davis",
+      "Video direction",
       "Source: https://climatepledgearena.com/5-seconds-of-summer-announce-everyones-a-star-world-tour-kicking-off-in-march/"
     ],
     "dailyEligible": true
@@ -1294,6 +1511,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "Music videos",
+      "Song: Valentine",
+      "Member: Ashton Irwin",
+      "Video direction",
       "Source: https://www.aria.com.au/awards/news/5-seconds-of-summer-return-to-australia-to-perform-at-the-aria-awards-2018-with-apple-music"
     ],
     "dailyEligible": true
@@ -1316,6 +1536,9 @@ const questions = [
       "5 Seconds of Summer",
       "Artist: 5 Seconds of Summer",
       "History",
+      "Record label: Hi or Hey Records",
+      "Record label: Capitol Records",
+      "Artist-owned labels",
       "Source: https://en.wikipedia.org/wiki/5_Seconds_of_Summer"
     ],
     "dailyEligible": true
