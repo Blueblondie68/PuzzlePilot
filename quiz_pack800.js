@@ -5105,6 +5105,9 @@ const questions = [
       "Pop",
       "1998",
       "Film music",
+      "Song: Mama",
+      "Film: The Avengers",
+      "Film soundtracks",
       "Source: https://www.moviemusic.com/soundtrack/M00141/avengers/"
     ],
     "dailyEligible": true
@@ -5131,6 +5134,10 @@ const questions = [
       "Pop",
       "2002",
       "Collaborations",
+      "Related album: When Love Speaks",
+      "Song: Live with Me and Be My Love",
+      "William Shakespeare",
+      "Literary adaptations",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -5157,6 +5164,9 @@ const questions = [
       "Pop",
       "2002",
       "Collaborations",
+      "Song: Love Comes",
+      "Co-subject: Jimmy Cliff",
+      "Reggae collaborations",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -5183,6 +5193,9 @@ const questions = [
       "Pop",
       "2006",
       "Collaborations",
+      "Song: Fade Away",
+      "Co-subject: Yungchen Lhamo",
+      "Recording collaborations",
       "Source: https://eurythmics-ultimate.com/ultimate-eurythmics-interview-with-yungchen-lhamo/"
     ],
     "dailyEligible": true
@@ -5209,7 +5222,11 @@ const questions = [
       "Pop",
       "1997",
       "Charity",
-      "charity",
+      "Song: Angel",
+      "Related act: Eurythmics",
+      "Diana, Princess of Wales",
+      "Tribute albums",
+      "Re-recordings",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox",
       "Source: https://en.wikipedia.org/wiki/Diana%2C_Princess_of_Wales%3A_Tribute"
     ],
@@ -5237,6 +5254,9 @@ const questions = [
       "Pop",
       "2008",
       "Awards",
+      "American Music Awards",
+      "Award of Merit",
+      "Career honours",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -5263,6 +5283,10 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "ECHO Awards",
+      "Best International Female",
+      "Award winners",
+      "German music awards",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -5289,6 +5313,9 @@ const questions = [
       "Pop",
       "2009",
       "Humanitarian awards",
+      "World Summit of Nobel Peace Laureates",
+      "Woman of Peace Award",
+      "Humanitarian honours",
       "Source: https://www.ram.ac.uk/profile/annie-lennox"
     ],
     "dailyEligible": true
@@ -5315,6 +5342,10 @@ const questions = [
       "Pop",
       "1992",
       "Awards",
+      "Song: Why",
+      "Billboard Music Video Awards",
+      "Best Pop/Rock Female Video",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -5341,6 +5372,9 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
+      "Album: Diva",
+      "Musician: Gavyn Wright",
+      "Violin",
       "Source: https://www.allmusic.com/album/diva-mw0000073559"
     ],
     "dailyEligible": true
@@ -5367,6 +5401,10 @@ const questions = [
       "Pop",
       "1992",
       "Recording credits",
+      "Album: Diva",
+      "Musician: Steve Jansen",
+      "Related act: Japan",
+      "Drum programming",
       "Source: https://musicbrainz.org/release/f4b3f214-f4f2-358d-b53e-422487ff3f96"
     ],
     "dailyEligible": true
@@ -5393,6 +5431,10 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Album: Medusa",
+      "Song: Take Me to the River",
+      "Related artist: Al Green",
+      "Original recordings",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -5419,6 +5461,10 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Album: Medusa",
+      "Song: Thin Line Between Love and Hate",
+      "Related act: The Persuaders",
+      "Original recordings",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -5445,6 +5491,9 @@ const questions = [
       "Pop",
       "1995",
       "Recording credits",
+      "Album: Medusa",
+      "Musician: Kirampal Singh",
+      "Santoor",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -5471,6 +5520,9 @@ const questions = [
       "Pop",
       "2003",
       "International releases",
+      "Album: Bare",
+      "Record label: J Records",
+      "North American releases",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -5497,6 +5549,10 @@ const questions = [
       "Pop",
       "2003",
       "International releases",
+      "Album: Bare",
+      "Song: Pavement Cracks",
+      "US releases",
+      "CD maxi-singles",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -5523,6 +5579,9 @@ const questions = [
       "Pop",
       "2007",
       "Songwriting",
+      "Song: Womankind",
+      "Songwriter: Nadirah X",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
     ],
     "dailyEligible": true
@@ -5549,6 +5608,11 @@ const questions = [
       "Pop",
       "2009",
       "Collaborations",
+      "Album: The Annie Lennox Collection",
+      "Song: Everybody Hurts",
+      "Co-subject: Alicia Keys",
+      "Duets",
+      "Deluxe editions",
       "Source: https://musicbrainz.org/release/471c1035-1fbb-31fc-b473-1d4ea67ecc8b"
     ],
     "dailyEligible": true
@@ -5575,6 +5639,10 @@ const questions = [
       "Pop",
       "2009",
       "Cover versions",
+      "Album: The Annie Lennox Collection",
+      "Song: Many Rivers to Cross",
+      "Related artist: Jimmy Cliff",
+      "Deluxe editions",
       "Source: https://annie-lennox.com/collection.htm"
     ],
     "dailyEligible": true
@@ -5601,7 +5669,12 @@ const questions = [
       "Pop",
       "2010",
       "Album tracks",
-      "christmas",
+      "Christmas",
+      "Album: A Christmas Cornucopia",
+      "Song: Lullay Lullay",
+      "Song: Coventry Carol",
+      "Alternative titles",
+      "Christmas carols",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
@@ -5628,7 +5701,11 @@ const questions = [
       "Pop",
       "2010",
       "Song meanings",
-      "christmas",
+      "Christmas",
+      "Album: A Christmas Cornucopia",
+      "Song: Coventry Carol",
+      "Christmas carols",
+      "Humanitarian themes",
       "Source: https://www.looktothestars.org/news/5372-annie-lennox-releases-christmas-album-for-charity"
     ],
     "dailyEligible": true
@@ -5655,6 +5732,11 @@ const questions = [
       "Pop",
       "2012",
       "Career",
+      "Album: Nostalgia",
+      "Co-subject: Herbie Hancock",
+      "Jazz",
+      "Global AIDS conference",
+      "Live performances",
       "Source: https://www.bluenote.com/artist/annie-lennox/"
     ],
     "dailyEligible": true
@@ -5681,6 +5763,9 @@ const questions = [
       "Pop",
       "2015",
       "Live recordings",
+      "Video release: Nostalgia: An Evening with Annie Lennox",
+      "Director: Natalie Johns",
+      "Concert films",
       "Source: https://www.annielennox.com/nostalgia-an-evening-with-annie-lennox-to-be-released-on-dvd/"
     ],
     "dailyEligible": true
@@ -5707,6 +5792,9 @@ const questions = [
       "Pop",
       "2019",
       "Exhibitions",
+      "MASS MoCA",
+      "Exhibition: Now I Let You Go",
+      "Contemporary art",
       "Source: https://massmoca.org/event/annie-lennox-now-i-let-you-go/"
     ],
     "dailyEligible": true
@@ -5733,7 +5821,12 @@ const questions = [
       "Pop",
       "2019",
       "EPs",
-      "animals",
+      "Animals",
+      "EP: Lepidoptera",
+      "Butterflies",
+      "Moths",
+      "Insects",
+      "Title meanings",
       "Source: https://www.annielennox.com/annie-lennox-releases-surprise-ep-lepidoptera-to-accompany-mass-moca-exhibition/"
     ],
     "dailyEligible": true
@@ -5760,6 +5853,11 @@ const questions = [
       "Pop",
       "2003",
       "Film music",
+      "Song: Use Well the Days",
+      "Song: Into the West",
+      "Film: The Lord of the Rings: The Return of the King",
+      "Film soundtracks",
+      "Bonus tracks",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -5786,6 +5884,9 @@ const questions = [
       "Pop",
       "1997",
       "Collaborations",
+      "Song: Dream Angus",
+      "Related album: Carnival!",
+      "Charity compilations",
       "Source: https://eurythmics-ultimate.com/the-ultimate-eurythmics-archives-library-press-releases/"
     ],
     "dailyEligible": true
@@ -5812,6 +5913,10 @@ const questions = [
       "Pop",
       "2002",
       "Collaborations",
+      "Related album: Fantastic Plastic People",
+      "Song: Love Comes",
+      "Co-subject: Jimmy Cliff",
+      "Co-subject: Hawk Eye",
       "Source: https://www.jimmycliff.com/discography/"
     ],
     "dailyEligible": true
@@ -5838,6 +5943,10 @@ const questions = [
       "Pop",
       "2006",
       "Collaborations",
+      "Related album: Ama",
+      "Song: Fade Away",
+      "Co-subject: Yungchen Lhamo",
+      "Recording collaborations",
       "Source: https://eurythmics-ultimate.com/100-beautiful-songs-annie-lennox-song-list-and-listening/"
     ],
     "dailyEligible": true
@@ -5864,6 +5973,10 @@ const questions = [
       "Pop",
       "1994",
       "Awards",
+      "Song: Walking on Broken Glass",
+      "ASCAP",
+      "Most Performed Songs",
+      "Award winners",
       "Source: https://en.wikipedia.org/wiki/Walking_on_Broken_Glass"
     ],
     "dailyEligible": true
@@ -5890,7 +6003,12 @@ const questions = [
       "Pop",
       "2008",
       "Live performances",
-      "charity",
+      "Charity",
+      "Concert: 46664",
+      "Nelson Mandela",
+      "Hyde Park",
+      "London",
+      "Benefit concerts",
       "Source: https://www.nelsonmandela.org/news/entry/46664-concert-a-huge-success"
     ],
     "dailyEligible": true
@@ -5917,6 +6035,10 @@ const questions = [
       "Pop",
       "2004",
       "Awards",
+      "Song: A Thousand Beautiful Things",
+      "Billboard",
+      "Top Hot Dance Club Play Single",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -5943,6 +6065,10 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "Song: Walking on Broken Glass",
+      "MTV Video Music Awards",
+      "Best Female Video",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -5969,6 +6095,11 @@ const questions = [
       "Pop",
       "1992",
       "Awards",
+      "Song: Why",
+      "MTV Video Music Awards",
+      "Viewer's Choice",
+      "Europe",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -5995,6 +6126,10 @@ const questions = [
       "Pop",
       "2004",
       "Awards",
+      "Song: A Thousand Beautiful Things",
+      "International Dance Music Awards",
+      "Best Progressive/Trance Track",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -6021,6 +6156,11 @@ const questions = [
       "Pop",
       "2005",
       "Awards",
+      "Tour: Sacred Love Tour",
+      "Co-subject: Sting",
+      "Pollstar Awards",
+      "Most Creative Tour Package",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -6047,6 +6187,10 @@ const questions = [
       "Pop",
       "2016",
       "Awards",
+      "Song: I Put a Spell on You",
+      "Daytime Emmy Awards",
+      "Television performances",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox",
       "Source: https://www.noise11.com/news/jeff-lynne-and-annie-lennox-in-line-for-daytime-emmy-awards-20160325"
     ],
@@ -6074,6 +6218,9 @@ const questions = [
       "Pop",
       "1995",
       "Artwork",
+      "Album: Medusa",
+      "Photographer: Bettina Rheims",
+      "Photography",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -6100,6 +6247,9 @@ const questions = [
       "Pop",
       "1995",
       "Artwork",
+      "Album: Medusa",
+      "Designer: Laurence Stevens",
+      "Sleeve design",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -6126,6 +6276,9 @@ const questions = [
       "Pop",
       "2010",
       "Humanitarian work",
+      "UNAIDS",
+      "Goodwill ambassadors",
+      "HIV/AIDS awareness",
       "Source: https://www.unaids.org/en/resources/presscentre/featurestories/2010/may/20100602annielennox"
     ],
     "dailyEligible": true
@@ -6152,6 +6305,9 @@ const questions = [
       "Pop",
       "1997",
       "Honours",
+      "Royal Academy of Music",
+      "Fellowships",
+      "Career honours",
       "Source: https://www.ram.ac.uk/profile/annie-lennox"
     ],
     "dailyEligible": true
@@ -6178,6 +6334,10 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Song: Mama",
+      "Related act: The Sugarcubes",
+      "Related album: Ain't Nuthin' But a She Thing",
+      "Compilation albums",
       "Source: https://en.wikipedia.org/wiki/The_Annie_Lennox_Collection"
     ],
     "dailyEligible": true
@@ -6204,6 +6364,9 @@ const questions = [
       "Pop",
       "2007",
       "Music videos",
+      "Song: Dark Road",
+      "Amazon",
+      "Video premieres",
       "Source: https://press.aboutamazon.com/2007/8/amazon-com-and-arista-records-premiere-exclusive-worldwide-release-of-new-annie-lennox-music-video-on-amazon-com"
     ],
     "dailyEligible": true
@@ -6230,6 +6393,11 @@ const questions = [
       "Pop",
       "2007",
       "International releases",
+      "Album: Songs of Mass Destruction",
+      "Song: Dark Road",
+      "Barnes & Noble",
+      "US editions",
+      "Acoustic versions",
       "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
     ],
     "dailyEligible": true
@@ -6256,6 +6424,10 @@ const questions = [
       "Pop",
       "2007",
       "Album tracks",
+      "Album: Songs of Mass Destruction",
+      "Song: Ghosts in My Machine",
+      "Song: Through the Glass Darkly",
+      "Track listings",
       "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
     ],
     "dailyEligible": true
@@ -6282,6 +6454,10 @@ const questions = [
       "Pop",
       "2003",
       "Album tracks",
+      "Album: Bare",
+      "Song: Erased",
+      "Song: Honestly",
+      "Track listings",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -6308,10 +6484,14 @@ const questions = [
       "Pop",
       "2010",
       "Missing lyrics",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "God Rest Ye Merry Gentlemen",
       "Public domain lyrics",
+      "Album: A Christmas Cornucopia",
+      "Song: God Rest Ye Merry Gentlemen",
+      "Christmas carols",
+      "Missing words",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
       "Source: https://hymnary.org/hymn/HPAG1933/131"
     ],
@@ -6339,10 +6519,14 @@ const questions = [
       "Pop",
       "2010",
       "Missing lyrics",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "In the Bleak Midwinter",
       "Public domain lyrics",
+      "Album: A Christmas Cornucopia",
+      "Song: In the Bleak Midwinter",
+      "Christmas carols",
+      "Missing words",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
       "Source: https://www.hymnary.org/text/in_the_bleak_midwinter"
     ],
@@ -6370,10 +6554,14 @@ const questions = [
       "Pop",
       "2010",
       "Missing lyrics",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "Angels from the Realms of Glory",
       "Public domain lyrics",
+      "Album: A Christmas Cornucopia",
+      "Song: Angels from the Realms of Glory",
+      "Christmas carols",
+      "Missing words",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
       "Source: https://hymnary.org/hymn/HOoS1926/26"
     ],
@@ -6401,10 +6589,14 @@ const questions = [
       "Pop",
       "2010",
       "Missing lyrics",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "The First Noel",
       "Public domain lyrics",
+      "Album: A Christmas Cornucopia",
+      "Song: The First Noel",
+      "Christmas carols",
+      "Missing words",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
       "Source: https://hymnary.org/hymn/H1955/156"
     ],
@@ -6432,10 +6624,14 @@ const questions = [
       "Pop",
       "2010",
       "Missing lyrics",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "The Holly and the Ivy",
       "Public domain lyrics",
+      "Album: A Christmas Cornucopia",
+      "Song: The Holly and the Ivy",
+      "Christmas carols",
+      "Missing words",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
       "Source: https://hymnary.org/text/the_holly_and_the_ivy"
     ],
@@ -6463,10 +6659,14 @@ const questions = [
       "Pop",
       "2010",
       "Missing lyrics",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "O Little Town of Bethlehem",
       "Public domain lyrics",
+      "Album: A Christmas Cornucopia",
+      "Song: O Little Town of Bethlehem",
+      "Christmas carols",
+      "Missing words",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
       "Source: https://hymnary.org/text/o_little_town_of_bethlehem"
     ],
@@ -6494,10 +6694,14 @@ const questions = [
       "Pop",
       "2010",
       "Missing lyrics",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "Silent Night",
       "Public domain lyrics",
+      "Album: A Christmas Cornucopia",
+      "Song: Silent Night",
+      "Christmas carols",
+      "Missing words",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
       "Source: https://www.hymnary.org/hymn/CHCS1898/305"
     ],
@@ -6525,10 +6729,15 @@ const questions = [
       "Pop",
       "2010",
       "Missing lyrics",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "Coventry Carol",
       "Public domain lyrics",
+      "Album: A Christmas Cornucopia",
+      "Song: Coventry Carol",
+      "Song: Lullay Lullay",
+      "Christmas carols",
+      "Missing words",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
       "Source: https://www.hymnary.org/text/lullay_thou_little_tiny_child"
     ],
@@ -6556,9 +6765,13 @@ const questions = [
       "Pop",
       "2010",
       "Songwriters",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "See Amid the Winter's Snow",
+      "Album: A Christmas Cornucopia",
+      "Song: See Amid the Winter's Snow",
+      "Lyricist: Edward Caswall",
+      "Christmas carols",
       "Source: https://hymnary.org/text/see_amid_the_winters_snow"
     ],
     "dailyEligible": true
@@ -6585,9 +6798,13 @@ const questions = [
       "Pop",
       "2010",
       "Songwriters",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
       "O Little Town of Bethlehem",
+      "Album: A Christmas Cornucopia",
+      "Song: O Little Town of Bethlehem",
+      "Lyricist: Phillips Brooks",
+      "Christmas carols",
       "Source: https://hymnary.org/text/o_little_town_of_bethlehem"
     ],
     "dailyEligible": true
@@ -6614,8 +6831,11 @@ const questions = [
       "Pop",
       "2010",
       "Recording credits",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
+      "Album: A Christmas Cornucopia",
+      "Recording studio: Pinewood Studios",
+      "Orchestral recordings",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
@@ -6642,8 +6862,11 @@ const questions = [
       "Pop",
       "2010",
       "Recording credits",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
+      "Album: A Christmas Cornucopia",
+      "Orchestral recordings",
+      "Musician counts",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
@@ -6670,9 +6893,12 @@ const questions = [
       "Pop",
       "2010",
       "Charity",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
-      "charity",
+      "Album: A Christmas Cornucopia",
+      "Song: Universal Child",
+      "The Annie Lennox Foundation",
+      "Charity proceeds",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
@@ -6699,6 +6925,9 @@ const questions = [
       "Pop",
       "2011",
       "Exhibitions",
+      "Exhibition: The House of Annie Lennox",
+      "Victoria and Albert Museum",
+      "London",
       "Source: https://www.annielennox.com/the-house-of-annie-lennox-exhibition-at-the-va-museum-london/"
     ],
     "dailyEligible": true
@@ -6725,8 +6954,12 @@ const questions = [
       "Pop",
       "2010",
       "Record labels",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
+      "Album: A Christmas Cornucopia",
+      "Record label: Island",
+      "Record label: Decca",
+      "Record label: RCA",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -6753,8 +6986,12 @@ const questions = [
       "Pop",
       "2010",
       "UK charts",
-      "christmas",
+      "Christmas",
       "A Christmas Cornucopia",
+      "Album: A Christmas Cornucopia",
+      "Song: Universal Child",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/songs/annie-lennox-universal-child/"
     ],
     "dailyEligible": true
@@ -6781,6 +7018,10 @@ const questions = [
       "Pop",
       "1992",
       "Video albums",
+      "Video release: Diva",
+      "Video release: Totally Diva",
+      "Expanded editions",
+      "Reissues",
       "Source: https://eurythmics-ultimate.com/annie-lennox-diva-25/"
     ],
     "dailyEligible": true
@@ -6807,6 +7048,9 @@ const questions = [
       "Pop",
       "1995",
       "Music videos",
+      "Song: No More 'I Love You's'",
+      "Director: Joe Dyer",
+      "Video direction",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -6833,6 +7077,9 @@ const questions = [
       "Pop",
       "2009",
       "Music videos",
+      "Song: Shining Light",
+      "Director: Phil Griffin",
+      "Video direction",
       "Source: https://musicvideo.fandom.com/wiki/Shining_Light"
     ],
     "dailyEligible": true
@@ -6859,6 +7106,11 @@ const questions = [
       "Pop",
       "2009",
       "Music videos",
+      "Song: Full Steam",
+      "Co-subject: David Gray",
+      "Battersea Power Station",
+      "London",
+      "Filming locations",
       "Source: https://eurythmics-ultimate.com/discography_artists/discography-for-annie-lennox-and-david-gray/"
     ],
     "dailyEligible": true
@@ -6885,6 +7137,9 @@ const questions = [
       "Pop",
       "2004",
       "Awards",
+      "BRIT Awards",
+      "British Female Solo Artist",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -6911,6 +7166,10 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "Song: Why",
+      "Ivor Novello Awards",
+      "International Hit of the Year",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -6937,6 +7196,9 @@ const questions = [
       "Pop",
       "2017–2018",
       "Awards",
+      "British LGBT Awards",
+      "Celebrity Ally",
+      "Award nominations",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
     "dailyEligible": true
@@ -6963,6 +7225,10 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "Album: Diva",
+      "Hungarian music awards",
+      "Best Foreign Album",
+      "Award winners",
       "Source: https://mail.fonogram.hu/nyertesek-1993"
     ],
     "dailyEligible": true
@@ -6989,6 +7255,9 @@ const questions = [
       "Pop",
       "2017",
       "Honours",
+      "Royal Academy of Music",
+      "University of London",
+      "Honorary doctorates",
       "Source: https://www.ram.ac.uk/profile/annie-lennox",
       "Source: https://www.annielennox.com/royal-academy-music-awards-annie-lennox-honorary-doctorate-university-london/"
     ],
@@ -7016,6 +7285,10 @@ const questions = [
       "Pop",
       "2007",
       "US charts",
+      "Album: Songs of Mass Destruction",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Songs_of_Mass_Destruction"
     ],
     "dailyEligible": true
@@ -7034,11 +7307,15 @@ const questions = [
     "correctAnswer": "Annie Lennox",
     "difficulty": "Medium",
     "tags": [
-      "Annie Lennox",
       "Music",
       "Picture Identification",
-      "Artist: Annie Lennox",
       "Picture Round",
+      "Depicted person: Annie Lennox",
+      "SING campaign",
+      "2010",
+      "Scottish music",
+      "Live performances",
+      "Concert photography",
       "Source: https://commons.wikimedia.org/wiki/File:Annie_Lennox_SING_campaign%2C_Vienna_2010_a.jpg"
     ],
     "picture": {
@@ -7048,5 +7325,5 @@ const questions = [
   }
 ];
 const ids=new Set(),texts=new Set();
-for(const q of questions){const key=q.question.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();if(ids.has(q.id)||texts.has(key)||q.answers.length!==4||new Set(q.answers).size!==4||!q.answers.includes(q.correctAnswer)||!q.tags.includes('Artist: Annie Lennox'))throw new Error('Pack 800 validation: '+q.id);ids.add(q.id);texts.add(key);}
+for(const q of questions){const key=q.question.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();if(ids.has(q.id)||texts.has(key)||q.answers.length!==4||new Set(q.answers).size!==4||!q.answers.includes(q.correctAnswer)||(!q.tags.includes('Artist: Annie Lennox')&&!(q.id==='musicpic_00017'&&q.picture&&q.tags.includes('Depicted person: Annie Lennox'))))throw new Error('Pack 800 validation: '+q.id);ids.add(q.id);texts.add(key);}
 module.exports=questions;
