@@ -19,6 +19,8 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Biography",
+      "Birth names",
+      "Personal history",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -42,6 +44,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Biography",
+      "1983",
+      "1980s",
+      "Birth dates",
+      "Personal history",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -64,7 +70,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Debut albums",
+      "Record labels",
+      "Island Records",
       "Source: https://www.abbeyroad.com/news/amy-winehouses-debut-frank-half-speed-mastered-by-miles-showell-at-abbey-road-2788"
     ],
     "dailyEligible": true
@@ -87,7 +97,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "2003",
+      "2000s",
+      "Debut albums",
+      "Release dates",
+      "UK releases",
       "Source: https://www.abbeyroad.com/news/amy-winehouses-debut-frank-half-speed-mastered-by-miles-showell-at-abbey-road-2788"
     ],
     "dailyEligible": true
@@ -110,7 +126,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Album titles",
+      "Musical influences",
+      "Related artist: Frank Sinatra",
+      "Jazz",
       "Source: https://www.pauldunoyer.com/amy-winehouse-interview-2004/"
     ],
     "dailyEligible": true
@@ -134,6 +155,11 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Early career",
+      "Soul music",
+      "Jazz",
+      "Early performances",
+      "Vocals",
+      "Related act: National Youth Jazz Orchestra",
       "Source: https://www.npg.org.uk/collections/search/person/mp88025/amy-jade-winehouse"
     ],
     "dailyEligible": true
@@ -157,6 +183,9 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Early career",
+      "Related artist: Tyler James",
+      "Artist management",
+      "Manager: Nick Shymansky",
       "Source: https://www.theguardian.com/music/2015/jun/14/amy-winehouse-manager-nick-shymansky-interview"
     ],
     "dailyEligible": true
@@ -180,6 +209,9 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Early career",
+      "Artist management",
+      "19 Management",
+      "Manager: Simon Fuller",
       "Source: https://www.musicweek.com/interviews/read/beese-here-now-darcus-beese-the-music-week-interview/076172"
     ],
     "dailyEligible": true
@@ -203,6 +235,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Early career",
+      "Record contracts",
+      "Island Records",
+      "A&R",
+      "Darcus Beese",
       "Source: https://www.musicweek.com/interviews/read/beese-here-now-darcus-beese-the-music-week-interview/076172"
     ],
     "dailyEligible": true
@@ -225,7 +261,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Album: Back to Black",
+      "Record producers",
+      "Producer: Salaam Remi",
       "Source: https://www.abbeyroad.com/news/amy-winehouses-debut-frank-half-speed-mastered-by-miles-showell-at-abbey-road-2788",
       "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
@@ -249,7 +289,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "2003",
+      "2000s",
+      "Lead singles",
+      "Song: Stronger Than Me",
       "Source: https://www.officialcharts.com/artist/812/amy-winehouse/"
     ],
     "dailyEligible": true
@@ -272,7 +317,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "2004",
+      "2000s",
+      "Double A-sides",
+      "Song: In My Bed",
+      "Song: You Sent Me Flying",
       "Source: https://www.officialcharts.com/artist/812/amy-winehouse/"
     ],
     "dailyEligible": true
@@ -295,7 +346,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Double A-sides",
+      "UK singles",
+      "Song: Pumps",
+      "Song: Help Yourself",
       "Source: https://www.officialcharts.com/artist/812/amy-winehouse/"
     ],
     "dailyEligible": true
@@ -319,6 +375,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Stronger Than Me",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -342,6 +402,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Take the Box",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -365,6 +429,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: In My Bed",
+      "Song: You Sent Me Flying",
+      "Double A-sides",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -388,6 +458,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Pumps",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -411,6 +485,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Rehab",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -434,6 +512,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: You Know I'm No Good",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -457,6 +539,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Back to Black",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -480,6 +566,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Tears Dry on Their Own",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -503,6 +593,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Valerie",
+      "UK Singles Chart",
+      "Chart positions",
+      "Co-subject: Mark Ronson",
+      "Cover versions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -526,6 +622,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Valerie",
+      "UK Singles Chart",
+      "Chart positions",
+      "Solo recordings",
+      "Cover versions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -549,6 +651,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Love Is a Losing Game",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -572,6 +678,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Body and Soul",
+      "UK Singles Chart",
+      "Chart positions",
+      "Duets",
+      "Co-subject: Tony Bennett",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -595,6 +707,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Song: Our Day Will Come",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -618,6 +734,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Album: Frank",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -641,6 +761,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "2011",
+      "2010s",
+      "Album: Lioness: Hidden Treasures",
+      "Posthumous releases",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -664,6 +791,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "2012",
+      "2010s",
+      "Album: At the BBC",
+      "UK Albums Chart",
+      "Chart positions",
+      "Archival recordings",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -687,6 +821,14 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "2015",
+      "2010s",
+      "Soundtracks",
+      "Film: Amy",
+      "Album: Amy (soundtrack)",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -710,6 +852,11 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "2008",
+      "2000s",
+      "Award winners",
+      "Award counts",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -733,6 +880,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "2008",
+      "2000s",
+      "Song: Rehab",
+      "Award winners",
+      "Record of the Year",
+      "Song of the Year",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -756,6 +910,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "2008",
+      "2000s",
+      "Album: Back to Black",
+      "Award winners",
+      "Best Pop Vocal Album",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -779,6 +939,14 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "2012",
+      "2010s",
+      "Song: Body and Soul",
+      "Duets",
+      "Co-subject: Tony Bennett",
+      "Award winners",
+      "Best Pop Duo/Group Performance",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -802,6 +970,11 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "Song: Cherry Wine",
+      "Co-subject: Nas",
+      "Rap",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -825,6 +998,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "Award winners",
+      "Posthumous awards",
+      "Award counts",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -848,6 +1025,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "2008",
+      "2000s",
+      "Live performances",
+      "Satellite broadcasts",
+      "London",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -871,6 +1054,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Touring",
+      "Soul music",
+      "Album: Back to Black",
+      "Backing bands",
+      "Related act: The Dap-Kings",
+      "Related artist: Sharon Jones",
+      "Live performances",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -893,7 +1082,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Back to Black",
+      "Songwriting",
+      "Songwriter: Mark Ronson",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -916,7 +1109,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Tears Dry on Their Own",
+      "Motown",
+      "Interpolation",
+      "Related song: Ain't No Mountain High Enough",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -939,7 +1137,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Back to Black",
+      "Musical instruments",
+      "Tambourine",
+      "Guest musician: Mark Ronson",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -962,7 +1165,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Back to Black",
+      "Drums",
+      "Guest musician: Homer Steinweiss",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -985,7 +1192,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Back to Black",
+      "Song: Wake Up Alone",
+      "Bass guitar",
+      "Guest musician: Nick Movshon",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1008,7 +1220,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Love Is a Losing Game",
+      "Harp",
+      "Guest musician: Helen Tunstall",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1031,7 +1247,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Back to Black",
+      "Mixing",
+      "Engineer: Tom Elmhirst",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1054,7 +1274,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Just Friends",
+      "Recording studios",
+      "Miami",
+      "Instrument Zoo",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1077,7 +1302,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: He Can Only Hold Her",
+      "Demos",
+      "Record producers",
+      "Producer: P*Nut",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1100,7 +1330,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: He Can Only Hold Her",
+      "Interpolation",
+      "Related song: She's a Fox Now",
+      "Related songwriters: Poindexter brothers",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1123,7 +1358,10 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Liner notes",
+      "Dedications",
+      "Family history",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1146,7 +1384,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Album artwork",
+      "Photography",
+      "Photographer: Phil Griffin",
+      "Photographer: Harry Benson",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1169,7 +1412,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Song: Take the Box",
+      "Songwriting",
+      "Songwriter: Luke Smith",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1192,7 +1439,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Song: Take the Box",
+      "Record producers",
+      "Producer: Jony Rockstar",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1215,7 +1466,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Song: (There Is) No Greater Love",
+      "Piano",
+      "Guest musician: Lenny Underwood",
+      "Jazz standards",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1238,7 +1494,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Song: (There Is) No Greater Love",
+      "Jazz standards",
+      "Songwriting",
+      "Songwriter: Isham Jones",
+      "Lyricist: Marty Symes",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1261,7 +1523,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Song: October Song",
+      "Record producers",
+      "Producer: Commissioner Gordon",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1284,7 +1550,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Deluxe editions",
+      "Song: October Song",
+      "Song: What Is It About Men",
+      "Guitar",
+      "Guest musician: Earl 'Chinna' Smith",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1307,7 +1579,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank",
+      "Album: Frank",
+      "Soul music",
+      "Song: In My Bed",
+      "Song: Take the Box",
+      "Mixing",
+      "Engineer: Tom Elmhirst",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1330,7 +1607,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank deluxe edition",
+      "Deluxe editions",
+      "Soul music",
+      "Album: Frank",
+      "Demos",
+      "Jazz standards",
+      "Song: Someone to Watch Over Me",
+      "Related songwriters: Gershwin brothers",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1353,7 +1636,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank deluxe edition",
+      "Deluxe editions",
+      "Soul music",
+      "Album: Frank",
+      "Demos",
+      "Song: Someone to Watch Over Me",
+      "Piano",
+      "Guest musician: Jason Rebello",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1376,7 +1665,14 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank deluxe edition",
+      "Deluxe editions",
+      "Soul music",
+      "2004",
+      "2000s",
+      "Album: Frank",
+      "TV programme: Jools' Annual Hootenanny",
+      "Live recordings",
+      "Song: Teach Me Tonight",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1399,7 +1695,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank deluxe edition",
+      "Deluxe editions",
+      "Soul music",
+      "Album: Frank",
+      "TV programme: Jools' Annual Hootenanny",
+      "Song: Teach Me Tonight",
+      "Piano",
+      "Guest musician: Jools Holland",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1422,7 +1724,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank deluxe edition",
+      "Deluxe editions",
+      "Soul music",
+      "Album: Frank",
+      "Jazz standards",
+      "Song: 'Round Midnight",
+      "Songwriter: Thelonious Monk",
+      "Songwriter: Cootie Williams",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1445,7 +1753,14 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank deluxe edition",
+      "Deluxe editions",
+      "Soul music",
+      "Album: Frank",
+      "Live recordings",
+      "Song: Take the Box",
+      "Song: In My Bed",
+      "Brighton",
+      "Venue: Concorde",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1468,7 +1783,15 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank deluxe edition",
+      "Deluxe editions",
+      "Soul music",
+      "Album: Frank",
+      "Live recordings",
+      "Song: Take the Box",
+      "Song: In My Bed",
+      "Bass guitar",
+      "Musician: Dale Davis",
+      "Venue: Concorde",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1491,7 +1814,14 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank deluxe edition",
+      "Deluxe editions",
+      "Soul music",
+      "Album: Frank",
+      "BBC",
+      "Radio sessions",
+      "Presenter: Janice Long",
+      "Song: Mr Magic",
+      "Song: (There Is) No Greater Love",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1514,7 +1844,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Frank deluxe edition",
+      "Deluxe editions",
+      "Soul music",
+      "Album: Frank",
+      "TV programme: Jools' Annual Hootenanny",
+      "Song: Teach Me Tonight",
+      "Drums",
+      "Guest musician: Gilson Lavis",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1537,7 +1873,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Soul music",
+      "Album: Frank",
+      "Song titles",
+      "Song: I Heard Love Is Blind",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1560,7 +1900,10 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Soul music",
+      "Song titles",
+      "Song: You Sent Me Flying",
       "Source: https://www.qobuz.com/us-en/album/frank-amy-winehouse/tofjsvm88vkya"
     ],
     "dailyEligible": true
@@ -1584,6 +1927,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "2011",
+      "2010s",
+      "Song: Will You Still Love Me Tomorrow",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -1607,6 +1956,11 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "Album: Back to Black",
+      "UK Albums Chart",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.officialcharts.com/chart-news/amy-winehouse-s-back-to-black-in-numbers__10090/"
     ],
     "dailyEligible": true
@@ -1630,6 +1984,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "UK charts",
+      "Soul music",
+      "2008",
+      "2000s",
+      "Album: Frank",
+      "Super deluxe editions",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/812/Amy-Winehouse/"
     ],
     "dailyEligible": true
@@ -1653,6 +2014,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "Award nominations",
+      "Posthumous nominations",
+      "Award counts",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -1676,6 +2041,12 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Grammy Awards",
+      "Soul music",
+      "2008",
+      "2000s",
+      "Album: Back to Black",
+      "Award nominations",
+      "Album of the Year",
       "Source: https://www.grammy.com/artists/amy-winehouse/15694/"
     ],
     "dailyEligible": true
@@ -1698,7 +2069,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Back to Black",
+      "Piano",
+      "Guest musician: Victor Axelrod",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1721,7 +2096,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Back to Black",
+      "Album: Back to Black",
+      "Soul music",
+      "Song: Love Is a Losing Game",
+      "Orchestral arrangements",
+      "Conductors",
+      "Arranger: Chris Elliott",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -1744,7 +2124,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "2026 anniversary",
+      "Anniversary editions",
+      "Soul music",
+      "2026",
+      "2020s",
+      "Album: Back to Black",
+      "CD editions",
+      "Release dates",
       "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
@@ -1767,7 +2153,16 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "2026 anniversary",
+      "Anniversary editions",
+      "Soul music",
+      "2007",
+      "2000s",
+      "2026",
+      "2020s",
+      "Album: Back to Black",
+      "Concert recordings",
+      "Amsterdam",
+      "Venue: Paradiso",
       "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
@@ -1790,7 +2185,14 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "2026 anniversary",
+      "Anniversary editions",
+      "Soul music",
+      "2007",
+      "2000s",
+      "Album: Back to Black",
+      "Concert recordings",
+      "Venue: Paradiso",
+      "Recording dates",
       "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
@@ -1813,7 +2215,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "2026 anniversary",
+      "Anniversary editions",
+      "Soul music",
+      "Album: Back to Black",
+      "Demos",
+      "Alternate titles",
+      "Song: You Know I'm No Good",
       "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
@@ -1836,7 +2243,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "2026 anniversary",
+      "Anniversary editions",
+      "Soul music",
+      "Album: Back to Black",
+      "Alternate recordings",
+      "Song: Just Friends",
+      "Song: I've Been Drinkin'",
       "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
@@ -1859,7 +2271,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "2026 anniversary",
+      "Anniversary editions",
+      "Soul music",
+      "Album: Back to Black",
+      "Concert recordings",
+      "Opening tracks",
+      "Song: Addicted",
       "Source: https://store.amywinehouse.com/products/back-to-black-20-deluxe-3cd"
     ],
     "dailyEligible": true
@@ -1882,7 +2299,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "2026 anniversary",
+      "Anniversary editions",
+      "Soul music",
+      "Album: Back to Black",
+      "Liner notes",
+      "Producer: Mark Ronson",
+      "Producer: Salaam Remi",
       "Source: https://www.universalmusic.ca/2026/08/25/amy-winehouse-celebrating-20th-anniversary-of-seminal-back-to-black-album-brand-new-3lp-3cd-digital-deluxe-reissue-with-alternative-artwork-plus-limited-edition-studio-album-variants/"
     ],
     "dailyEligible": true
@@ -1905,7 +2327,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Deluxe releases",
+      "Deluxe editions",
+      "Soul music",
+      "2007",
+      "2000s",
+      "Album: Back to Black",
+      "CD editions",
+      "Release dates",
       "Source: https://store.amywinehouse.com/products/back-to-black-deluxe-edition-half-speed-master-vinyl-2lp"
     ],
     "dailyEligible": true
@@ -1928,7 +2356,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "B-sides and covers",
+      "Cover versions",
+      "Soul music",
+      "Album: Back to Black",
+      "Deluxe editions",
+      "Song: Cupid",
+      "Songwriter: Sam Cooke",
       "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
@@ -1951,7 +2384,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "B-sides and covers",
+      "Cover versions",
+      "Soul music",
+      "Song: Monkey Man",
+      "Songwriter: Frederick Hibbert",
+      "Alias: Toots Hibbert",
+      "Reggae",
       "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
@@ -1974,7 +2412,10 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "B-sides and covers",
+      "Cover versions",
+      "Soul music",
+      "Song: Hey Little Rich Girl",
+      "Songwriter: Roddy Byers",
       "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
@@ -1997,7 +2438,10 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "B-sides and covers",
+      "Cover versions",
+      "Soul music",
+      "Song: To Know Him Is to Love Him",
+      "Songwriter: Phil Spector",
       "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
@@ -2020,7 +2464,15 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "B-sides and covers",
+      "Cover versions",
+      "Soul music",
+      "2006",
+      "2000s",
+      "Album: Back to Black",
+      "Deluxe editions",
+      "Live recordings",
+      "Song: To Know Him Is to Love Him",
+      "NapsterLive",
       "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
@@ -2044,6 +2496,10 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Recording credits",
+      "Soul music",
+      "Song: Wake Up Alone",
+      "Songwriting",
+      "Songwriter: Paul O'Duffy",
       "Source: https://www.qobuz.com/us-en/album/back-to-black-amy-winehouse/0060254745670"
     ],
     "dailyEligible": true
@@ -2067,6 +2523,11 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Recording credits",
+      "Soul music",
+      "Song: Me & Mr Jones",
+      "Song: Just Friends",
+      "Mixing",
+      "Engineer: Gary Noble",
       "Source: https://albumlinernotes.com/Back_To_Black.html"
     ],
     "dailyEligible": true
@@ -2090,6 +2551,13 @@ const questions = [
       "Artist: Amy Winehouse",
       "UK music",
       "Recording credits",
+      "Soul music",
+      "Album: Back to Black",
+      "Deluxe editions",
+      "Song: Cupid",
+      "Song: Monkey Man",
+      "Musical directors",
+      "Musician: Dale Davis",
       "Source: https://www.qobuz.com/gb-en/album/back-to-black-amy-winehouse/0060253756771"
     ],
     "dailyEligible": true
@@ -2112,7 +2580,13 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Lioness",
+      "Album: Lioness: Hidden Treasures",
+      "Soul music",
+      "2011",
+      "2010s",
+      "Posthumous releases",
+      "Release announcements",
+      "UK releases",
       "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
     ],
     "dailyEligible": true
@@ -2135,7 +2609,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Lioness",
+      "Album: Lioness: Hidden Treasures",
+      "Soul music",
+      "Opening tracks",
+      "Track listings",
+      "Song: Our Day Will Come",
       "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
     ],
     "dailyEligible": true
@@ -2158,7 +2636,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Lioness",
+      "Album: Lioness: Hidden Treasures",
+      "Soul music",
+      "Closing tracks",
+      "Track listings",
+      "Song: A Song for You",
+      "Songwriter: Leon Russell",
       "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
     ],
     "dailyEligible": true
@@ -2181,7 +2664,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Lioness",
+      "Album: Lioness: Hidden Treasures",
+      "Soul music",
+      "Song: Will You Still Love Me Tomorrow",
+      "Arrangements",
+      "Producer: Mark Ronson",
       "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
     ],
     "dailyEligible": true
@@ -2204,7 +2691,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Lioness",
+      "Album: Lioness: Hidden Treasures",
+      "Soul music",
+      "Song: Will You Still Love Me Tomorrow",
+      "Songwriting",
+      "Songwriter: Gerry Goffin",
+      "Songwriter: Carole King",
       "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
     ],
     "dailyEligible": true
@@ -2227,7 +2719,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Lioness",
+      "Album: Lioness: Hidden Treasures",
+      "Soul music",
+      "Song: The Girl from Ipanema",
+      "Bossa nova",
+      "Songwriting",
+      "Composer: Antônio Carlos Jobim",
       "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
     ],
     "dailyEligible": true
@@ -2250,7 +2747,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Lioness",
+      "Album: Lioness: Hidden Treasures",
+      "Soul music",
+      "Song: Half Time",
+      "Songwriting",
+      "Songwriter: Fin Greenall",
       "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
     ],
     "dailyEligible": true
@@ -2273,7 +2774,12 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Lioness",
+      "Album: Lioness: Hidden Treasures",
+      "Soul music",
+      "Song: Wake Up Alone",
+      "Original recordings",
+      "Record producers",
+      "Producer: Paul O'Duffy",
       "Source: https://amywinehousefoundation.org/2011/10/31/lioness-hidden-treasures-announcement/"
     ],
     "dailyEligible": true
@@ -2296,7 +2802,11 @@ const questions = [
       "Amy Winehouse",
       "Artist: Amy Winehouse",
       "UK music",
-      "Lioness",
+      "Album: Lioness: Hidden Treasures",
+      "Soul music",
+      "Song: Like Smoke",
+      "Rap",
+      "Co-subject: Nas",
       "Source: https://www.qobuz.com/us-en/album/lioness-hidden-treasures-amy-winehouse/0060252790333"
     ],
     "dailyEligible": true
