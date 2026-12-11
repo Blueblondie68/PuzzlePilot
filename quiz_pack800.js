@@ -1514,6 +1514,9 @@ const questions = [
       "Pop",
       "2007",
       "Albums",
+      "Album: Songs of Mass Destruction",
+      "Studio albums",
+      "2000s",
       "Source: https://music.apple.com/us/album/songs-of-mass-destruction/1302133880"
     ],
     "dailyEligible": true
@@ -1540,6 +1543,9 @@ const questions = [
       "Pop",
       "2007",
       "Production",
+      "Album: Songs of Mass Destruction",
+      "Producer: Glen Ballard",
+      "Recording credits",
       "Source: https://music.apple.com/us/album/songs-of-mass-destruction/1302133880"
     ],
     "dailyEligible": true
@@ -1566,6 +1572,10 @@ const questions = [
       "Pop",
       "2007",
       "UK charts",
+      "Album: Songs of Mass Destruction",
+      "Song: Dark Road",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -1592,7 +1602,10 @@ const questions = [
       "Pop",
       "2007",
       "Charity",
-      "charity",
+      "Song: Sing",
+      "SING campaign",
+      "HIV/AIDS awareness",
+      "Charity singles",
       "Source: https://musicbrainz.org/release/03382da8-8976-421c-9fbd-7cca39554d2d"
     ],
     "dailyEligible": true
@@ -1619,7 +1632,13 @@ const questions = [
       "Pop",
       "2007",
       "Collaborations",
-      "charity",
+      "Charity",
+      "Song: Sing",
+      "Guest vocalist: Madonna",
+      "Guest vocalist: Dido",
+      "Guest vocalist: Céline Dion",
+      "SING campaign",
+      "Charity collaborations",
       "Source: https://musicbrainz.org/release/03382da8-8976-421c-9fbd-7cca39554d2d"
     ],
     "dailyEligible": true
@@ -1646,6 +1665,10 @@ const questions = [
       "Pop",
       "2009",
       "Cover versions",
+      "Album: The Annie Lennox Collection",
+      "Song: Shining Light",
+      "Related act: Ash",
+      "Original recordings",
       "Source: https://hmv.com/store/music/vinyl/the-annie-lennox-collection"
     ],
     "dailyEligible": true
@@ -1672,6 +1695,11 @@ const questions = [
       "Pop",
       "2009",
       "Cover versions",
+      "Album: The Annie Lennox Collection",
+      "Song: Pattern of My Life",
+      "Related song: Closer Now",
+      "Related act: Keane",
+      "Retitled covers",
       "Source: https://hmv.com/store/music/vinyl/the-annie-lennox-collection"
     ],
     "dailyEligible": true
@@ -1698,6 +1726,9 @@ const questions = [
       "Pop",
       "2009",
       "Collaborations",
+      "Song: Full Steam",
+      "Co-subject: David Gray",
+      "Duets",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -1724,7 +1755,10 @@ const questions = [
       "Pop",
       "2010",
       "Albums",
-      "christmas",
+      "Christmas",
+      "Album: A Christmas Cornucopia",
+      "Christmas albums",
+      "2010s",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
@@ -1751,7 +1785,10 @@ const questions = [
       "Pop",
       "2010",
       "Album tracks",
-      "christmas",
+      "Christmas",
+      "Album: A Christmas Cornucopia",
+      "Song: Universal Child",
+      "Original compositions",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
@@ -1778,7 +1815,10 @@ const questions = [
       "Pop",
       "2010",
       "Production",
-      "christmas",
+      "Christmas",
+      "Album: A Christmas Cornucopia",
+      "Producer: Mike Stevens",
+      "Recording credits",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
@@ -1805,8 +1845,13 @@ const questions = [
       "Pop",
       "2020",
       "Reissues",
-      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/",
-      "christmas"
+      "Christmas",
+      "Album: A Christmas Cornucopia",
+      "Song: Dido's Lament",
+      "Composer: Henry Purcell",
+      "Anniversary editions",
+      "Classical music",
+      "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
   },
@@ -1832,6 +1877,10 @@ const questions = [
       "Pop",
       "2020",
       "Classical music",
+      "Song: Dido's Lament",
+      "Related literary work: The Aeneid",
+      "Opera",
+      "Literary influences",
       "Source: https://www.annielennox.com/a-christmas-cornucopia-20th-november/"
     ],
     "dailyEligible": true
@@ -1858,6 +1907,10 @@ const questions = [
       "Pop",
       "2014",
       "Albums",
+      "Album: Nostalgia",
+      "American standards",
+      "Cover versions",
+      "2010s",
       "Source: https://www.annielennox.com/annie-lennox-confirms-release-new-album-nostalgia/"
     ],
     "dailyEligible": true
@@ -1884,6 +1937,9 @@ const questions = [
       "Pop",
       "2014",
       "Record labels",
+      "Album: Nostalgia",
+      "Record label: Blue Note",
+      "US releases",
       "Source: https://www.bluenote.com/annie-lennox-to-release-nostalgia-this-fall/"
     ],
     "dailyEligible": true
@@ -1910,6 +1966,10 @@ const questions = [
       "Pop",
       "2014",
       "Cover versions",
+      "Album: Nostalgia",
+      "Song: Strange Fruit",
+      "Related artist: Billie Holiday",
+      "Original recordings",
       "Source: https://www.bluenote.com/artist/annie-lennox/"
     ],
     "dailyEligible": true
@@ -1936,7 +1996,11 @@ const questions = [
       "Pop",
       "2014",
       "Cover versions",
-      "halloween",
+      "Halloween",
+      "Album: Nostalgia",
+      "Song: I Put a Spell on You",
+      "Related artist: Screamin' Jay Hawkins",
+      "Original recordings",
       "Source: https://www.bluenote.com/annie-lennox-to-release-nostalgia-this-fall/"
     ],
     "dailyEligible": true
@@ -1963,7 +2027,12 @@ const questions = [
       "Pop",
       "2014",
       "Cover versions",
-      "summer",
+      "Summer",
+      "Album: Nostalgia",
+      "Song: Summertime",
+      "Opera: Porgy and Bess",
+      "Composer: George Gershwin",
+      "American standards",
       "Source: https://www.bluenote.com/artist/annie-lennox/"
     ],
     "dailyEligible": true
@@ -1990,6 +2059,9 @@ const questions = [
       "Pop",
       "2015",
       "Film music",
+      "Song: I Put a Spell on You",
+      "Film: Fifty Shades of Grey",
+      "Film soundtracks",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -2016,6 +2088,10 @@ const questions = [
       "Pop",
       "2015",
       "Awards",
+      "Album: Nostalgia",
+      "Grammy Awards",
+      "Best Traditional Pop Vocal Album",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -2042,6 +2118,10 @@ const questions = [
       "Pop",
       "2015",
       "Live recordings",
+      "Video release: An Evening of Nostalgia",
+      "American standards",
+      "Concert films",
+      "Live performances",
       "Source: https://store.bluenote.com/collections/cds/products/annie-lennox-an-evening-of-nostalgia"
     ],
     "dailyEligible": true
@@ -2068,6 +2148,9 @@ const questions = [
       "Pop",
       "2018",
       "Film music",
+      "Song: Requiem for a Private War",
+      "Film: A Private War",
+      "Film soundtracks",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -2094,6 +2177,9 @@ const questions = [
       "Pop",
       "2019",
       "EPs",
+      "EP: Lepidoptera",
+      "Instrumental music",
+      "2010s",
       "Source: https://www.annielennox.com/annie-lennox-releases-surprise-ep-lepidoptera-to-accompany-mass-moca-exhibition/"
     ],
     "dailyEligible": true
@@ -2120,6 +2206,9 @@ const questions = [
       "Pop",
       "2019",
       "Instruments",
+      "EP: Lepidoptera",
+      "Piano",
+      "Instrumental music",
       "Source: https://www.annielennox.com/annie-lennox-releases-surprise-ep-lepidoptera-to-accompany-mass-moca-exhibition/"
     ],
     "dailyEligible": true
@@ -2146,6 +2235,10 @@ const questions = [
       "Pop",
       "2019",
       "Art",
+      "EP: Lepidoptera",
+      "MASS MoCA",
+      "Contemporary art",
+      "Art exhibitions",
       "Source: https://www.annielennox.com/annie-lennox-releases-surprise-ep-lepidoptera-to-accompany-mass-moca-exhibition/"
     ],
     "dailyEligible": true
@@ -2172,6 +2265,9 @@ const questions = [
       "Pop",
       "2011",
       "Honours",
+      "OBE",
+      "Humanitarian work",
+      "British honours",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -2198,7 +2294,10 @@ const questions = [
       "Pop",
       "2008",
       "Charity",
-      "charity",
+      "The Circle",
+      "Charity founders",
+      "Women's rights",
+      "Humanitarian work",
       "Source: https://www.thecircle.ngo/about-us/"
     ],
     "dailyEligible": true
@@ -2225,7 +2324,10 @@ const questions = [
       "Pop",
       "2025",
       "Charity",
-      "charity",
+      "Concert: SISTERS: Annie Lennox and Friends",
+      "Venue: Royal Albert Hall",
+      "London",
+      "Benefit concerts",
       "Source: https://www.thecircle.ngo/about-us/"
     ],
     "dailyEligible": true
@@ -2252,6 +2354,9 @@ const questions = [
       "Pop",
       "2025",
       "Books",
+      "Book: Annie Lennox: Retrospective",
+      "Memoirs",
+      "Illustrated books",
       "Source: https://www.annielennox.com/annie-lennox-retrospective-pre-order-now/"
     ],
     "dailyEligible": true
@@ -2278,6 +2383,9 @@ const questions = [
       "Pop",
       "2026",
       "Television music",
+      "Song: The Skye Boat Song",
+      "TV programme: Outlander",
+      "Television soundtracks",
       "Source: https://www.scifinow.co.uk/news/outlander-final-sequence-performed-by-annie-lennox-watch-now/"
     ],
     "dailyEligible": true
@@ -2304,6 +2412,10 @@ const questions = [
       "Pop",
       "2026",
       "Live releases",
+      "Album: Live in Central Park",
+      "Record Store Day",
+      "Vinyl editions",
+      "Live albums",
       "Source: https://www.recordstoreday.co.uk/release/annie-lennox-live-in-central-park"
     ],
     "dailyEligible": true
@@ -2330,6 +2442,10 @@ const questions = [
       "Pop",
       "2026",
       "Live releases",
+      "Album: Live in Central Park",
+      "Record Store Day",
+      "Vinyl editions",
+      "Track counts",
       "Source: https://www.recordstoreday.co.uk/release/annie-lennox-live-in-central-park"
     ],
     "dailyEligible": true
@@ -2356,7 +2472,10 @@ const questions = [
       "Pop",
       "2012",
       "Live performances",
-      "sport",
+      "Sport",
+      "Song: Little Bird",
+      "London 2012 Olympics",
+      "Closing ceremonies",
       "Source: https://www.annielennox.com/annie-lennox-performs-at-the-2012-olympic-closing-ceremony/"
     ],
     "dailyEligible": true
@@ -2382,7 +2501,10 @@ const questions = [
       "Scottish music",
       "Pop",
       "1992",
-      "Missing word",
+      "Missing words",
+      "Song: Money Can't Buy It",
+      "Missing Title",
+      "Song titles",
       "Source: https://musicchartsarchive.com/albums/annie-lennox/diva"
     ],
     "dailyEligible": true
@@ -2408,7 +2530,10 @@ const questions = [
       "Scottish music",
       "Pop",
       "1992",
-      "Missing word",
+      "Missing words",
+      "Song: Legend in My Living Room",
+      "Missing Title",
+      "Song titles",
       "Source: https://musicchartsarchive.com/albums/annie-lennox/diva"
     ],
     "dailyEligible": true
@@ -2434,7 +2559,10 @@ const questions = [
       "Scottish music",
       "Pop",
       "2003",
-      "Missing word",
+      "Missing words",
+      "Song: A Thousand Beautiful Things",
+      "Missing Title",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -2460,7 +2588,10 @@ const questions = [
       "Scottish music",
       "Pop",
       "2003",
-      "Missing word",
+      "Missing words",
+      "Song: The Hurting Time",
+      "Missing Title",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -2486,7 +2617,10 @@ const questions = [
       "Scottish music",
       "Pop",
       "2003",
-      "Missing word",
+      "Missing words",
+      "Song: The Saddest Song I've Got",
+      "Missing Title",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -2512,7 +2646,10 @@ const questions = [
       "Scottish music",
       "Pop",
       "2007",
-      "Missing word",
+      "Missing words",
+      "Song: Fingernail Moon",
+      "Missing Title",
+      "Song titles",
       "Source: https://music.apple.com/us/album/songs-of-mass-destruction/1302133880"
     ],
     "dailyEligible": true
@@ -2538,6 +2675,9 @@ const questions = [
       "Scottish music",
       "Pop",
       "Biography",
+      "Real names",
+      "Given names",
+      "Artist biographies",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -2564,6 +2704,10 @@ const questions = [
       "Pop",
       "1988",
       "UK charts",
+      "Song: Put a Little Love in Your Heart",
+      "Co-subject: Al Green",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2590,6 +2734,9 @@ const questions = [
       "Pop",
       "1992",
       "UK charts",
+      "Song: Precious",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2616,6 +2763,9 @@ const questions = [
       "Pop",
       "1992",
       "UK charts",
+      "Song: Cold",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2642,6 +2792,11 @@ const questions = [
       "Pop",
       "1993",
       "UK charts",
+      "Song: Little Bird",
+      "Song: Love Song for a Vampire",
+      "Double A-sides",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2668,6 +2823,10 @@ const questions = [
       "Pop",
       "1995",
       "UK charts",
+      "Song: A Whiter Shade of Pale",
+      "UK singles chart",
+      "Chart positions",
+      "Cover versions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2694,6 +2853,10 @@ const questions = [
       "Pop",
       "1995",
       "UK charts",
+      "Song: Waiting in Vain",
+      "UK singles chart",
+      "Chart positions",
+      "Cover versions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2720,6 +2883,10 @@ const questions = [
       "Pop",
       "1995",
       "UK charts",
+      "Song: Something So Right",
+      "Co-subject: Paul Simon",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2746,6 +2913,9 @@ const questions = [
       "Pop",
       "2009",
       "UK charts",
+      "Song: Shining Light",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2772,6 +2942,10 @@ const questions = [
       "Pop",
       "2015",
       "UK charts",
+      "Song: I Put a Spell on You",
+      "UK singles chart",
+      "Chart positions",
+      "Cover versions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2798,6 +2972,10 @@ const questions = [
       "Pop",
       "1992",
       "UK charts",
+      "Album: Diva",
+      "UK albums chart",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2824,6 +3002,10 @@ const questions = [
       "Pop",
       "1995",
       "International charts",
+      "Album: Medusa",
+      "UK albums chart",
+      "Canadian albums chart",
+      "Number-one albums",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -2850,6 +3032,10 @@ const questions = [
       "Pop",
       "2003",
       "US charts",
+      "Album: Bare",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -2876,6 +3062,9 @@ const questions = [
       "Pop",
       "2007",
       "UK charts",
+      "Album: Songs of Mass Destruction",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2902,6 +3091,10 @@ const questions = [
       "Pop",
       "2009",
       "UK charts",
+      "Album: The Annie Lennox Collection",
+      "UK albums chart",
+      "Chart positions",
+      "Compilation albums",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2928,7 +3121,11 @@ const questions = [
       "Pop",
       "2010",
       "UK charts",
-      "christmas",
+      "Christmas",
+      "Album: A Christmas Cornucopia",
+      "UK albums chart",
+      "Chart positions",
+      "Christmas albums",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2955,6 +3152,9 @@ const questions = [
       "Pop",
       "2014",
       "UK charts",
+      "Album: Nostalgia",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -2980,6 +3180,9 @@ const questions = [
       "Scottish music",
       "Pop",
       "Certifications",
+      "Album: Diva",
+      "UK certifications",
+      "Multi-platinum certification",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -3006,6 +3209,10 @@ const questions = [
       "Pop",
       "1996",
       "Awards",
+      "Album: Medusa",
+      "Grammy Awards",
+      "Best Pop Album",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -3032,6 +3239,10 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "Album: Diva",
+      "Grammy Awards",
+      "Best Pop Vocal Performance, Female",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -3058,6 +3269,10 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "Album: Diva",
+      "BRIT Awards",
+      "British Album of the Year",
+      "Award winners",
       "Source: https://www.sonymusic.ca/press_release/annie-lennoxs-diva-and-medusa-albums-to-be-re-released-on-vinyl-on-march-2-2018",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Annie_Lennox"
     ],
