@@ -2886,7 +2886,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Aladdin Sane",
+      "Song: Aladdin Sane",
+      "Song: Lady Grinning Soul",
+      "Piano",
+      "Guest musician: Mike Garson",
       "Source: https://www.davidbowie.com/blog/2023/1/9/aladdin-sane-50th-anniversary-picture-disc-and-half-speed-mastered-lps"
     ],
     "dailyEligible": true
@@ -2910,6 +2916,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Single versions",
+      "UK music",
+      "2003",
+      "2000s",
+      "Album: Aladdin Sane",
+      "Song: Time",
+      "Anniversary editions",
+      "Single edits",
       "Source: https://www.davidbowie.com/2003/2003/05/19/virgin-records-to-release-30th-anniversary-edition-of-classic-david-bowie-album-aladdin-sane"
     ],
     "dailyEligible": true
@@ -2933,6 +2946,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "1972",
+      "1970s",
+      "Album: Aladdin Sane",
+      "Song: Drive-In Saturday",
+      "Anniversary editions",
+      "Cleveland",
       "Source: https://www.davidbowie.com/2003/2003/05/19/virgin-records-to-release-30th-anniversary-edition-of-classic-david-bowie-album-aladdin-sane"
     ],
     "dailyEligible": true
@@ -2955,7 +2975,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring",
+      "Tours",
+      "UK music",
+      "1973",
+      "1970s",
+      "Ziggy Stardust era",
+      "Venue: Hammersmith Odeon",
+      "London",
+      "Final concerts",
       "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
     ],
     "dailyEligible": true
@@ -2977,8 +3004,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Concert films",
+      "UK music",
+      "Ziggy Stardust era",
+      "Film: Ziggy Stardust and the Spiders from Mars",
+      "Director: D. A. Pennebaker",
+      "Documentaries",
       "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
     ],
     "dailyEligible": true
@@ -3000,8 +3031,14 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Remixes",
+      "UK music",
+      "2003",
+      "2000s",
+      "Film: Ziggy Stardust and the Spiders from Mars",
+      "Film soundtracks",
+      "Producer: Tony Visconti",
+      "Reissues",
       "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
     ],
     "dailyEligible": true
@@ -3024,7 +3061,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring",
+      "Tours",
+      "UK music",
+      "Ziggy Stardust era",
+      "Song: Rock 'n' Roll Suicide",
+      "Final concerts",
+      "Setlists",
       "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
     ],
     "dailyEligible": true
@@ -3048,6 +3090,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "1983",
+      "1980s",
+      "Album: Ziggy Stardust – The Motion Picture",
+      "Film soundtracks",
+      "Release years",
       "Source: https://www.davidbowie.com/2015/2015/08/28/five-years-box-album-6-ziggy-motion-picture-2"
     ],
     "dailyEligible": true
@@ -3071,6 +3119,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Guest musicians",
+      "UK music",
+      "Ziggy Stardust era",
+      "Song: The Jean Genie",
+      "Song: Love Me Do",
+      "Medleys",
+      "Guest musician: Jeff Beck",
       "Source: https://www.davidbowie.com/blog/2023/1/11/farewell-to-jeff-beck"
     ],
     "dailyEligible": true
@@ -3093,7 +3147,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional editions",
+      "International editions",
+      "UK music",
+      "1976",
+      "1970s",
+      "Album: Changesonebowie",
+      "Song: John, I'm Only Dancing",
+      "Alternate recordings",
+      "Pressing variations",
       "Source: https://www.davidbowie.com/2016/2016/05/20/changesonebowie-random-vinyl-out-now"
     ],
     "dailyEligible": true
@@ -3117,6 +3178,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "1972",
+      "1970s",
+      "Album: Transformer",
+      "Co-subject: Lou Reed",
+      "Producer: Mick Ronson",
+      "Co-production",
       "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history",
       "Source: https://www.qobuz.com/gb-en/album/transformer-lou-reed/0886445151930"
     ],
@@ -3139,8 +3207,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Collaborations",
+      "Album: Transformer",
+      "Related artist: Lou Reed",
+      "Engineer: Ken Scott",
+      "Engineer: Mike Stone",
       "Source: https://www.qobuz.com/gb-en/album/transformer-lou-reed/0886445151930"
     ],
     "dailyEligible": true
@@ -3164,6 +3235,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "1973",
+      "1970s",
+      "Album: Raw Power",
+      "Co-subject: Iggy and the Stooges",
+      "Mixing",
       "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history",
       "Source: https://www.iggyandthestoogesmusic.com/"
     ],
@@ -3186,8 +3263,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Management",
+      "Ziggy Stardust era",
+      "Music management",
+      "MainMan",
+      "Related artist: Lou Reed",
+      "Related act: Mott the Hoople",
+      "Related act: Iggy and the Stooges",
       "Source: https://www.loudersound.com/features/david-bowie-ziggy-stardust-album-story-oral-history",
       "Source: https://mainmanlabel.com/about-mainman/"
     ],
@@ -3211,7 +3293,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Pin Ups",
+      "Photography",
+      "Photographer: Justin de Villeneuve",
       "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
     ],
     "dailyEligible": true
@@ -3233,8 +3319,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "Album: Pin Ups",
+      "Photography",
+      "Fashion magazines",
+      "Vogue",
       "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
     ],
     "dailyEligible": true
@@ -3256,8 +3345,10 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork locations",
+      "Album artwork",
+      "Album: Pin Ups",
+      "Photography locations",
+      "Paris",
       "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
     ],
     "dailyEligible": true
@@ -3279,8 +3370,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "Album: Pin Ups",
+      "Make-up",
+      "Make-up artist: Pierre Laroche",
+      "Related person: Twiggy",
       "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
     ],
     "dailyEligible": true
@@ -3303,7 +3397,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Pin Ups",
+      "Photography",
+      "Designer: Mick Rock",
       "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
     ],
     "dailyEligible": true
@@ -3326,7 +3424,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Pin Ups",
+      "Typography",
+      "Designer: Ray Campbell",
       "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
     ],
     "dailyEligible": true
@@ -3350,6 +3452,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1973",
+      "1970s",
+      "Song: Sorrow",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
     ],
     "dailyEligible": true
@@ -3372,7 +3480,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Pin Ups",
+      "Drums",
+      "Guest musician: Aynsley Dunbar",
       "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
     ],
     "dailyEligible": true
@@ -3395,7 +3507,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Pin Ups",
+      "Baritone saxophone",
+      "Guest musician: Ken Fordham",
       "Source: https://www.davidbowie.com/blog/2018/10/19/pin-ups-album-is-45-today"
     ],
     "dailyEligible": true
@@ -3419,6 +3535,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Pin Ups",
+      "Song: See Emily Play",
+      "Songwriter: Syd Barrett",
       "Source: https://www.davidbowie.com/pin-ups"
     ],
     "dailyEligible": true
@@ -3442,6 +3562,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Pin Ups",
+      "Song: Friday on My Mind",
+      "Songwriter: Harry Vanda",
+      "Songwriter: George Young",
       "Source: https://www.davidbowie.com/pin-ups"
     ],
     "dailyEligible": true
@@ -3465,6 +3590,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Pin Ups",
+      "Song: Anyway, Anyhow, Anywhere",
+      "Songwriter: Roger Daltrey",
+      "Songwriter: Pete Townshend",
       "Source: https://www.davidbowie.com/pin-ups"
     ],
     "dailyEligible": true
@@ -3488,6 +3618,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Album: Pin Ups",
+      "Song: Where Have All the Good Times Gone?",
+      "Closing tracks",
+      "Songwriter: Ray Davies",
       "Source: https://www.davidbowie.com/pin-ups"
     ],
     "dailyEligible": true
@@ -3511,6 +3646,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "1973",
+      "1970s",
+      "Album: Pin Ups",
+      "Guest musician: Mick Ronson",
+      "Producer: Ken Scott",
+      "Final collaborations",
       "Source: https://www.davidbowie.com/2008/2008/10/18/pin-ups-released-thirty-five-years-ago-today"
     ],
     "dailyEligible": true
@@ -3533,7 +3675,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Diamond Dogs",
+      "Illustration",
+      "Illustrator: Guy Peellaert",
       "Source: https://www.davidbowie.com/diamond-dogs"
     ],
     "dailyEligible": true
@@ -3556,7 +3702,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Diamond Dogs",
+      "Photography",
+      "Photographer: Terry O'Neill",
+      "Illustrator: Guy Peellaert",
       "Source: https://www.davidbowie.com/diamond-dogs"
     ],
     "dailyEligible": true
@@ -3579,7 +3730,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Diamond Dogs",
+      "Gatefold sleeves",
+      "Photomontage",
+      "Artist: Lee Black Childers",
       "Source: https://www.davidbowie.com/diamond-dogs"
     ],
     "dailyEligible": true
@@ -3603,6 +3759,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Diamond Dogs",
+      "Song: Future Legend",
+      "Opening tracks",
+      "Concept albums",
       "Source: https://www.davidbowie.com/diamond-dogs"
     ],
     "dailyEligible": true
@@ -3626,6 +3787,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Diamond Dogs",
+      "Song: Sweet Thing",
+      "Song: Candidate",
+      "Track listings",
       "Source: https://www.davidbowie.com/diamond-dogs"
     ],
     "dailyEligible": true
@@ -3649,6 +3815,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Diamond Dogs",
+      "Song: Rock 'n' Roll With Me",
+      "Vinyl editions",
+      "Track listings",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -3672,6 +3843,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Diamond Dogs",
+      "Song: Chant of the Ever-Circling Skeletal Family",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/diamond-dogs"
     ],
     "dailyEligible": true
@@ -3694,7 +3869,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional singles",
+      "International releases",
+      "UK music",
+      "Song: Diamond Dogs",
+      "Album: Re:Call 2",
+      "Australian releases",
+      "Single edits",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -3718,6 +3898,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: David Live",
+      "Venue: Tower Theatre",
+      "Concert recordings",
       "Source: https://www.davidbowie.com/2014/2014/10/30/david-live-released-40-years-ago-today-probably"
     ],
     "dailyEligible": true
@@ -3741,6 +3927,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: David Live",
+      "Song: 1984",
+      "Opening tracks",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -3764,6 +3954,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: David Live",
+      "Concert recordings",
+      "First live albums",
       "Source: https://www.davidbowie.com/2014/2014/10/30/david-live-released-40-years-ago-today-probably"
     ],
     "dailyEligible": true
@@ -3785,8 +3981,14 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Television",
+      "UK music",
+      "1974",
+      "1970s",
+      "Film: Cracked Actor",
+      "BBC",
+      "Documentaries",
+      "Director: Alan Yentob",
       "Source: https://www.davidbowie.com/2013/2013/01/27/bbcs-cracked-actor-first-aired-this-day-in-1975"
     ],
     "dailyEligible": true
@@ -3810,6 +4012,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: Cracked Actor (Live Los Angeles '74)",
+      "Venue: Universal Amphitheatre",
+      "Los Angeles",
       "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
     ],
     "dailyEligible": true
@@ -3831,8 +4039,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: Cracked Actor (Live Los Angeles '74)",
+      "Backing vocals",
+      "Live musician: Luther Vandross",
       "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary",
       "Source: https://luthervandross.com/luther-vandross-featured-david-bowie-live-album-cracked-actor/"
     ],
@@ -3855,8 +4068,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: Cracked Actor (Live Los Angeles '74)",
+      "Saxophone",
+      "Live musician: David Sanborn",
       "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary",
       "Source: https://www.qobuz.com/gb-en/album/cracked-actor-david-bowie/0190295869304"
     ],
@@ -3879,8 +4097,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "Album: Cracked Actor (Live Los Angeles '74)",
+      "Bass guitar",
+      "Live musician: Doug Rauch",
       "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary",
       "Source: https://www.qobuz.com/gb-en/album/cracked-actor-david-bowie/0190295869304"
     ],
@@ -3903,8 +4124,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Touring personnel",
+      "Live musicians",
+      "UK music",
+      "Album: Cracked Actor (Live Los Angeles '74)",
+      "Drums",
+      "Live musician: Greg Errico",
       "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary",
       "Source: https://www.qobuz.com/gb-en/album/cracked-actor-david-bowie/0190295869304"
     ],
@@ -3928,7 +4152,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Archival releases",
+      "Archive releases",
+      "UK music",
+      "2017",
+      "2010s",
+      "Album: Cracked Actor (Live Los Angeles '74)",
+      "Release years",
       "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
     ],
     "dailyEligible": true
@@ -3951,7 +4180,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Young Americans",
+      "Photography",
+      "Photographer: Eric Stephen Jacobs",
       "Source: https://www.davidbowie.com/young-americans"
     ],
     "dailyEligible": true
@@ -3973,8 +4206,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Young Americans",
+      "Producer: Tony Visconti",
+      "Co-subject: John Lennon",
       "Source: https://www.davidbowie.com/young-americans"
     ],
     "dailyEligible": true
@@ -3996,8 +4232,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Young Americans",
+      "Song: Fame",
+      "Song: Across the Universe",
+      "Producer: Harry Maslin",
       "Source: https://www.davidbowie.com/young-americans"
     ],
     "dailyEligible": true
@@ -4019,8 +4259,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "Album: Young Americans",
+      "Recording studios",
+      "Sigma Sound",
+      "Philadelphia",
       "Source: https://www.davidbowie.com/2016/2016/08/25/30-page-bowie-feature-in-wax-poetics"
     ],
     "dailyEligible": true
@@ -4042,8 +4286,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "Song: Fame",
+      "Co-subject: John Lennon",
+      "Recording studios",
+      "Electric Lady Studios",
+      "New York",
       "Source: https://www.davidbowie.com/blog/2025/3/7/young-americans-at-50-a-track-by-track-guide"
     ],
     "dailyEligible": true
@@ -4065,8 +4314,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Fame",
+      "Co-subject: John Lennon",
+      "Songwriter: Carlos Alomar",
+      "Guitar",
       "Source: https://www.davidbowie.com/2015/2015/04/27/fame-is-next-40th-anniversary-picture-disc"
     ],
     "dailyEligible": true
@@ -4088,8 +4341,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Young Americans",
+      "Song: Fascination",
+      "Songwriter: Luther Vandross",
       "Source: https://www.davidbowie.com/young-americans"
     ],
     "dailyEligible": true
@@ -4111,8 +4367,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Fascination",
+      "Related song: Funky Music (Is a Part of Me)",
+      "Songwriter: Luther Vandross",
+      "Song adaptations",
       "Source: https://www.davidbowie.com/2005/2005/07/02/luther-vandross-dies-aged-54"
     ],
     "dailyEligible": true
@@ -4136,6 +4396,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Album: Young Americans",
+      "Song: Fame",
+      "Song: Right",
       "Source: https://www.davidbowie.com/2015/2015/04/27/fame-is-next-40th-anniversary-picture-disc"
     ],
     "dailyEligible": true
@@ -4159,6 +4423,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Television",
+      "UK music",
+      "1975",
+      "1970s",
+      "Song: Golden Years",
+      "TV programme: Soul Train",
+      "Music television",
+      "US television",
       "Source: https://www.davidbowie.com/2015/2015/04/27/fame-is-next-40th-anniversary-picture-disc"
     ],
     "dailyEligible": true
@@ -4180,8 +4451,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Song: Fame",
+      "Bass guitar",
+      "Guest musician: Emir Ksasan",
       "Source: https://www.davidbowie.com/blog/2020/9/20/fame-1-on-billboard-hot-100-45-years-ago-today"
     ],
     "dailyEligible": true
@@ -4203,8 +4477,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Song: Fame",
+      "Co-subject: John Lennon",
+      "Drums",
+      "Guest musician: Dennis Davis",
       "Source: https://www.davidbowie.com/blog/2020/9/20/fame-1-on-billboard-hot-100-45-years-ago-today"
     ],
     "dailyEligible": true
@@ -4226,8 +4504,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Young Americans",
+      "Backing vocals",
+      "Guest vocalist: Ava Cherry",
+      "Guest vocalist: Luther Vandross",
+      "Guest vocalist: Robin Clark",
       "Source: https://www.davidbowie.com/blog/2025/3/7/young-americans-at-50-a-track-by-track-guide"
     ],
     "dailyEligible": true
@@ -4249,8 +4532,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Young Americans",
+      "Song: Somebody Up There Likes Me",
+      "Vinyl editions",
+      "Track listings",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -4272,8 +4559,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Unreleased albums",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: The Gouster",
+      "Album: Young Americans",
+      "Album development",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -4295,8 +4587,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Box sets",
+      "UK music",
+      "2016",
+      "2010s",
+      "Box set: Who Can I Be Now? (1974–1976)",
+      "Album: The Gouster",
+      "Archive releases",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -4318,8 +4615,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Singles",
+      "UK music",
+      "1979",
+      "1970s",
+      "Album: The Gouster",
+      "Song: John, I'm Only Dancing (Again)",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -4341,8 +4642,17 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Archival releases",
+      "Archive releases",
+      "UK music",
+      "1990",
+      "2007",
+      "1990s",
+      "2000s",
+      "Album: The Gouster",
+      "Album: Young Americans",
+      "Song: It's Gonna Be Me",
+      "Reissues",
+      "Alternate mixes",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -4365,7 +4675,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "2016",
+      "2010s",
+      "Album: Re:Call 2",
+      "Album: Station to Station",
+      "Photography",
+      "Photographer: Geoff MacCormack",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -4389,6 +4706,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborators",
+      "UK music",
+      "Backing vocals",
+      "Guest vocalist: Geoff MacCormack",
+      "Alias: Warren Peace",
       "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
     ],
     "dailyEligible": true
@@ -4411,7 +4732,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Station to Station",
+      "Producer: Harry Maslin",
+      "Co-production",
       "Source: https://www.davidbowie.com/station-to-station"
     ],
     "dailyEligible": true
@@ -4435,6 +4760,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "1975",
+      "1970s",
+      "Album: Station to Station",
+      "Recording studios",
+      "Cherokee Studios",
+      "Los Angeles",
       "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
     ],
     "dailyEligible": true
@@ -4457,7 +4789,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Station to Station",
+      "Photography",
+      "Photographer: Steve Schapiro",
       "Source: https://www.davidbowie.com/station-to-station"
     ],
     "dailyEligible": true
@@ -4480,7 +4816,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Station to Station",
+      "Keyboards",
+      "Guest musician: Roy Bittan",
+      "Related act: E Street Band",
       "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
     ],
     "dailyEligible": true
@@ -4503,7 +4844,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Station to Station",
+      "Bass guitar",
+      "Guest musician: George Murray",
       "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
     ],
     "dailyEligible": true
@@ -4526,7 +4871,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Station to Station",
+      "Guitar",
+      "Guest musician: Earl Slick",
+      "Guest musician: Carlos Alomar",
       "Source: https://store.davidbowie.com/products/station-to-station-50th-anniversary-half-speed-master-lp"
     ],
     "dailyEligible": true
@@ -4550,6 +4900,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Station to Station",
+      "Song: TVC 15",
+      "Vinyl editions",
+      "Track listings",
       "Source: https://www.davidbowie.com/2016/2016/07/22/who-can-i-be-now-1974-1976-details"
     ],
     "dailyEligible": true
@@ -4571,8 +4926,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Wild Is the Wind",
+      "Composer: Dimitri Tiomkin",
+      "Lyricist: Ned Washington",
       "Source: https://www.davidbowie.com/station-to-station"
     ],
     "dailyEligible": true
@@ -4596,6 +4954,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Singles",
+      "UK music",
+      "Album: Station to Station",
+      "Song: Golden Years",
+      "Song: TVC 15",
+      "UK releases",
       "Source: https://www.davidbowie.com/2016/2016/03/07/tvc-15-rsd-40th-anniversary-picture-disc"
     ],
     "dailyEligible": true
@@ -4618,7 +4981,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring",
+      "Tours",
+      "UK music",
+      "1976",
+      "1970s",
+      "Album: Station to Station",
+      "Tour: Isolar",
+      "Tour names",
       "Source: https://www.davidbowie.com/2016/2016/09/13/wcibn-album-focus-live-nassau-coliseum-76-2"
     ],
     "dailyEligible": true
@@ -4642,6 +5011,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "1976",
+      "1970s",
+      "Album: Live Nassau Coliseum '76",
+      "Uniondale",
+      "New York",
       "Source: https://www.davidbowie.com/2016/2016/09/13/wcibn-album-focus-live-nassau-coliseum-76-2"
     ],
     "dailyEligible": true
@@ -4663,8 +5038,14 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Archival releases",
+      "Archive releases",
+      "UK music",
+      "2010",
+      "2010s",
+      "Album: Station to Station",
+      "Special editions",
+      "Sleeve notes",
+      "Writer: Cameron Crowe",
       "Source: https://www.davidbowie.com/2010/2010/07/01/s2s-special-and-deluxe-edition-boxes-due-in-september"
     ],
     "dailyEligible": true
@@ -4688,6 +5069,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "2010",
+      "2010s",
+      "Album: Live Nassau Coliseum '76",
+      "Song: Panic in Detroit",
+      "Digital editions",
+      "Alternate mixes",
       "Source: https://www.davidbowie.com/2010/2010/07/01/s2s-special-and-deluxe-edition-boxes-due-in-september"
     ],
     "dailyEligible": true
@@ -4710,7 +5098,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "2010",
+      "2010s",
+      "Album: Station to Station",
+      "Deluxe editions",
+      "Photography",
+      "Photographer: Andrew Kent",
       "Source: https://www.davidbowie.com/2010/2010/07/01/s2s-special-and-deluxe-edition-boxes-due-in-september"
     ],
     "dailyEligible": true
@@ -4734,6 +5129,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Anniversary releases",
+      "UK music",
+      "2026",
+      "2020s",
+      "Album: Station to Station",
+      "50th anniversary",
+      "Half-speed mastering",
+      "Vinyl editions",
       "Source: https://www.davidbowie.com/blog/2026/1/23/station-to-station-50th-anniversary-vinyl-out-now"
     ],
     "dailyEligible": true
@@ -4755,8 +5157,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Album history",
+      "UK music",
+      "Album: Low",
+      "Working titles",
+      "New Music: Night and Day",
       "Source: https://www.davidbowie.com/blog/2017/8/23/anciant-album-focus-low"
     ],
     "dailyEligible": true
@@ -4778,8 +5183,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Low",
+      "Photography",
+      "Photographer: Steve Schapiro",
       "Source: https://www.davidbowie.com/low"
     ],
     "dailyEligible": true
@@ -4801,8 +5209,14 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "1976",
+      "1970s",
+      "Album: Low",
+      "Recording studios",
+      "Château d'Hérouville",
+      "France",
       "Source: https://www.davidbowie.com/blog/2017/8/23/anciant-album-focus-low"
     ],
     "dailyEligible": true
@@ -4824,8 +5238,13 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Low",
+      "Eventide Harmonizer",
+      "Drum sounds",
+      "Producer: Tony Visconti",
+      "Recording technology",
       "Source: https://www.davidbowie.com/blog/2017/8/23/anciant-album-focus-low"
     ],
     "dailyEligible": true
@@ -4847,8 +5266,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Low",
+      "Song: Speed of Life",
+      "Opening tracks",
+      "Instrumentals",
       "Source: https://www.davidbowie.com/low"
     ],
     "dailyEligible": true
@@ -4870,8 +5293,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Low",
+      "Song: Subterraneans",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/low"
     ],
     "dailyEligible": true
@@ -4893,8 +5319,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Low",
+      "Song: Warszawa",
+      "Songwriter: Brian Eno",
       "Source: https://www.davidbowie.com/low"
     ],
     "dailyEligible": true
@@ -4918,6 +5347,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Singles",
+      "UK music",
+      "Album: Low",
+      "Song: Sound and Vision",
+      "Song: Be My Wife",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/8/23/anciant-album-focus-low"
     ],
     "dailyEligible": true
@@ -4939,8 +5373,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Heroes",
+      "Photography",
+      "Photographer: Masayoshi Sukita",
       "Source: https://www.davidbowie.com/heroes"
     ],
     "dailyEligible": true
@@ -4962,8 +5399,14 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "1977",
+      "1970s",
+      "Album: Heroes",
+      "Recording studios",
+      "Hansa by the Wall",
+      "Berlin",
       "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
     ],
     "dailyEligible": true
@@ -4985,8 +5428,12 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Heroes",
+      "Lead guitar",
+      "Guest musician: Robert Fripp",
+      "Related act: King Crimson",
       "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
     ],
     "dailyEligible": true
@@ -5008,8 +5455,11 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Heroes",
+      "Engineer: Colin Thurston",
+      "Producer: Tony Visconti",
       "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
     ],
     "dailyEligible": true
@@ -5033,6 +5483,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Heroes",
+      "Song: Beauty and the Beast",
+      "Opening tracks",
       "Source: https://www.davidbowie.com/heroes"
     ],
     "dailyEligible": true
@@ -5056,6 +5510,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Heroes",
+      "Song: V-2 Schneider",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
     ],
     "dailyEligible": true
@@ -5079,6 +5537,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1978",
+      "1970s",
+      "Song: Beauty and the Beast",
+      "Song: Sense of Doubt",
+      "UK releases",
       "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
     ],
     "dailyEligible": true
@@ -5102,6 +5566,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1977",
+      "1970s",
+      "Song: Heroes",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
     ],
     "dailyEligible": true
@@ -5123,8 +5593,15 @@ const questions = [
       "Music",
       "David Bowie",
       "Artist: David Bowie",
-      "Pop/Rock",
-      "Archival releases",
+      "Archive releases",
+      "UK music",
+      "1991",
+      "1990s",
+      "Album: Heroes",
+      "Song: Abdulmajid",
+      "Rykodisc",
+      "Reissues",
+      "Instrumentals",
       "Source: https://www.davidbowie.com/blog/2017/8/30/anciant-album-focus-heroes"
     ],
     "dailyEligible": true
@@ -5147,7 +5624,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Lodger",
+      "Photography",
+      "Photographer: Brian Duffy",
       "Source: https://www.davidbowie.com/lodger"
     ],
     "dailyEligible": true
@@ -5171,6 +5652,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "Album: Lodger",
+      "Recording studios",
+      "Mountain Studios",
+      "Switzerland",
       "Source: https://www.davidbowie.com/blog/2017/9/13/anciant-album-focus-lodger"
     ],
     "dailyEligible": true
