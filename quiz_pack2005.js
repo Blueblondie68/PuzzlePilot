@@ -18,8 +18,12 @@ const questions = [
       "Music",
       "Benson Boone",
       "Artist: Benson Boone",
-      "Pop/Rock",
       "Career",
+      "2021",
+      "2020s",
+      "TV programme: American Idol",
+      "Talent competitions",
+      "US television",
       "Source: https://www.grammy.com/news/benson-boone-beautiful-things-singer-bio-tour-american-idol/",
       "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
@@ -42,8 +46,10 @@ const questions = [
       "Music",
       "Benson Boone",
       "Artist: Benson Boone",
-      "Pop/Rock",
       "Biography",
+      "Personal history",
+      "Washington",
+      "Monroe",
       "Source: https://music.apple.com/us/album/american-heart/1807490612",
       "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
@@ -66,8 +72,11 @@ const questions = [
       "Music",
       "Benson Boone",
       "Artist: Benson Boone",
-      "Pop/Rock",
       "Career",
+      "Record contracts",
+      "Related artist: Dan Reynolds",
+      "Related act: Imagine Dragons",
+      "Night Street Records",
       "Source: https://www.warnermusicanz.com/artist/benson-boone",
       "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
@@ -90,8 +99,10 @@ const questions = [
       "Music",
       "Benson Boone",
       "Artist: Benson Boone",
-      "Pop/Rock",
       "Career",
+      "Record labels",
+      "Night Street Records",
+      "Related artist: Dan Reynolds",
       "Source: https://www.warnermusicanz.com/artist/benson-boone",
       "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
@@ -116,6 +127,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "US charts",
+      "US music",
+      "2021",
+      "2020s",
+      "Song: Ghost Town",
+      "Billboard Hot 100",
+      "Chart debuts",
       "Source: https://www.warnermusicanz.com/artist/benson-boone",
       "Source: https://www.allmusic.com/artist/benson-boone-mn0004148173"
     ],
@@ -139,7 +156,13 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "2022",
+      "2020s",
+      "EP: Walk Me Home",
+      "Debut EPs",
+      "EP titles",
       "Source: https://www.warnermusicanz.com/artist/benson-boone"
     ],
     "dailyEligible": true
@@ -163,6 +186,11 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "EPs",
+      "US music",
+      "2023",
+      "2020s",
+      "EP: PULSE",
+      "Release dates",
       "Source: https://music.apple.com/us/album/pulse-ep/1678602256"
     ],
     "dailyEligible": true
@@ -186,6 +214,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "EPs",
+      "US music",
+      "2023",
+      "2020s",
+      "EP: PULSE",
+      "Track counts",
+      "Digital editions",
       "Source: https://music.apple.com/us/album/pulse-ep/1678602256"
     ],
     "dailyEligible": true
@@ -208,7 +242,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "EP: PULSE",
+      "Song: Lovely Darling",
+      "Song titles",
       "Source: https://musicbrainz.org/release/9b1a4a2b-e217-43f3-a60c-213fc4a81252"
     ],
     "dailyEligible": true
@@ -231,7 +269,13 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "2024",
+      "2020s",
+      "Album: Fireworks & Rollerblades",
+      "Debut albums",
+      "Release dates",
       "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
@@ -255,7 +299,10 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "Album: Fireworks & Rollerblades",
+      "Debut albums",
       "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
@@ -279,7 +326,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "Album: Fireworks & Rollerblades",
+      "Track counts",
+      "Track listings",
       "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
@@ -304,6 +355,11 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Album tracks",
+      "US music",
+      "Album: Fireworks & Rollerblades",
+      "Song: Intro",
+      "Song: Be Someone",
+      "Track listings",
       "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
@@ -328,6 +384,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Album tracks",
+      "US music",
+      "Album: Fireworks & Rollerblades",
+      "Song: What Do You Want",
+      "Closing tracks",
       "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
@@ -351,7 +411,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "Album: Fireworks & Rollerblades",
+      "Song: My Greatest Fear",
+      "Song titles",
       "Source: https://www.hellorayo.co.uk/news/music/pop/benson-boone-fireworks-and-rollerblades",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a"
     ],
@@ -375,7 +439,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Beautiful Things",
+      "Songwriting",
+      "Producer: Evan Blair",
+      "Songwriter: Jack LaFrantz",
       "Source: https://www.officialcharts.com/songs/benson-boone-beautiful-things/"
     ],
     "dailyEligible": true
@@ -399,6 +468,13 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Beautiful Things",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart dates",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/",
       "Source: https://www.officialcharts.com/songs/benson-boone-beautiful-things/"
     ],
@@ -423,6 +499,11 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Beautiful Things",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -446,6 +527,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Ghost Town",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -469,6 +554,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: In the Stars",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -492,6 +581,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Slow It Down",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -515,6 +608,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Pretty Slowly",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -538,6 +635,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Album: Fireworks & Rollerblades",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -561,6 +662,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "US charts",
+      "US music",
+      "Song: Beautiful Things",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.bmi.com/news/benson-boone-to-receive-the-bmi-champion-award-at-the-2025-bmi-pop-awards"
     ],
     "dailyEligible": true
@@ -584,6 +689,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "Grammy Awards",
+      "Award nominations",
+      "Best New Artist",
       "Source: https://www.grammy.com/artists/benson-boone/57823/"
     ],
     "dailyEligible": true
@@ -607,6 +718,13 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Beautiful Things",
+      "IFPI",
+      "Global Single Award",
+      "Award winners",
       "Source: https://www.ifpi.org/benson-boones-beautiful-things-confirmed-by-ifpi-as-biggest-selling-global-single-of-the-year/"
     ],
     "dailyEligible": true
@@ -630,6 +748,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2024",
+      "2020s",
+      "MTV Europe Music Awards",
+      "Award winners",
+      "Best New Artist",
       "Source: https://www.ifpi.org/benson-boones-beautiful-things-confirmed-by-ifpi-as-biggest-selling-global-single-of-the-year/"
     ],
     "dailyEligible": true
@@ -653,6 +777,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "BMI Pop Awards",
+      "BMI Champion Award",
+      "Award winners",
       "Source: https://www.bmi.com/news/benson-boone-to-receive-the-bmi-champion-award-at-the-2025-bmi-pop-awards"
     ],
     "dailyEligible": true
@@ -675,7 +805,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "2025",
+      "2020s",
+      "Album: American Heart",
+      "Release dates",
       "Source: https://music.apple.com/us/album/american-heart/1807490612"
     ],
     "dailyEligible": true
@@ -698,7 +833,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "Album: American Heart",
+      "Track counts",
+      "Track listings",
       "Source: https://music.apple.com/us/album/american-heart/1807490612"
     ],
     "dailyEligible": true
@@ -722,6 +861,9 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Songwriting",
+      "US music",
+      "Album: American Heart",
+      "Songwriter: Jack LaFrantz",
       "Source: https://music.apple.com/us/album/american-heart/1807490612"
     ],
     "dailyEligible": true
@@ -745,6 +887,11 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Album tracks",
+      "US music",
+      "Album: American Heart",
+      "Song: Mr Electric Blue",
+      "Song inspiration",
+      "Family",
       "Source: https://music.apple.com/us/album/american-heart/1807490612"
     ],
     "dailyEligible": true
@@ -768,6 +915,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Album: American Heart",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -791,6 +942,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Mystical Magical",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -814,6 +969,11 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "International charts",
+      "US music",
+      "Album: American Heart",
+      "Australian Albums Chart",
+      "New Zealand Albums Chart",
+      "Number-one albums",
       "Source: https://newsroom.mgmresorts.com/press-releases?item=122852",
       "Source: https://www.aria.com.au/charts/news/a-boone-for-benson",
       "Source: https://www.charts.nz/showitem.asp?cat=a&interpret=Benson+Boone&titel=American+Heart"
@@ -839,6 +999,11 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2026",
+      "2020s",
+      "Tour: Wanted Man Tour",
+      "Tour: American Heart World Tour",
       "Source: https://newsroom.mgmresorts.com/press-releases?item=122852"
     ],
     "dailyEligible": true
@@ -862,6 +1027,11 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Singles",
+      "US music",
+      "2026",
+      "2020s",
+      "Song: The Time of My Life",
+      "Release dates",
       "Source: https://music.apple.com/us/album/the-time-of-my-life-single/6779410286",
       "Source: https://www.deseret.com/entertainment/2026/06/25/benson-boone-announces-utah-show-releases-the-time-of-my-life-song/"
     ],
@@ -886,6 +1056,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "2026",
+      "2020s",
+      "Song: The Time of My Life",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/",
       "Source: https://www.officialcharts.com/songs/benson-boone-the-time-of-my-life/"
     ],
@@ -910,6 +1086,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "EPs",
+      "US music",
+      "EP: Walk Me Home",
+      "Track counts",
+      "Track listings",
       "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
     ],
     "dailyEligible": true
@@ -932,7 +1112,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "US music",
+      "EP: Walk Me Home",
+      "Song: Empty Heart Shaped Box",
+      "Song titles",
       "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
     ],
     "dailyEligible": true
@@ -956,6 +1140,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "EPs",
+      "US music",
+      "EP: Walk Me Home",
+      "Song: Work of Art",
+      "Closing tracks",
       "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
     ],
     "dailyEligible": true
@@ -978,7 +1166,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Ghost Town",
+      "Debut singles",
+      "Record producers",
+      "Producer: JT Daly",
       "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
     ],
     "dailyEligible": true
@@ -1001,7 +1194,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: In the Stars",
+      "Keyboards",
+      "Record producers",
+      "Producer: Michael Pollack",
       "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
     ],
     "dailyEligible": true
@@ -1024,7 +1222,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "EP: Walk Me Home",
+      "Song: Room for 2",
+      "Record producers",
+      "Producer: Jorgen Odegard",
       "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
     ],
     "dailyEligible": true
@@ -1047,7 +1250,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Empty Heart Shaped Box",
+      "String arrangements",
+      "Guest musician: Isaiah Gage",
       "Source: https://www.qobuz.com/us-en/album/walk-me-home-benson-boone/tk8r4l978ryoa"
     ],
     "dailyEligible": true
@@ -1071,6 +1278,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "EPs",
+      "US music",
+      "EP: PULSE",
+      "Song: Coffee Cake",
+      "Opening tracks",
       "Source: https://www.qobuz.com/gb-en/album/pulse-benson-boone/xxyp6ouzhb52a"
     ],
     "dailyEligible": true
@@ -1093,7 +1304,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Lovely Darling",
+      "Record producers",
+      "Producer: Devin Workman",
+      "Producer: Jason Suwito",
       "Source: https://www.qobuz.com/gb-en/album/pulse-benson-boone/xxyp6ouzhb52a"
     ],
     "dailyEligible": true
@@ -1116,7 +1332,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Sugar Sweet",
+      "Hammond organ",
+      "Guest musician: Kurt Thum",
       "Source: https://www.qobuz.com/gb-en/album/pulse-benson-boone/xxyp6ouzhb52a"
     ],
     "dailyEligible": true
@@ -1139,7 +1359,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Little Runaway",
+      "Guitar",
+      "Guest musician: Todd Lombardo",
       "Source: https://www.qobuz.com/gb-en/album/pulse-benson-boone/xxyp6ouzhb52a"
     ],
     "dailyEligible": true
@@ -1162,7 +1386,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "US music",
+      "Album: Fireworks & Rollerblades",
+      "Song: Pretty Slowly",
+      "Expanded editions",
+      "Digital editions",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/bqexzyruqy65a",
       "Source: https://musicbrainz.org/release/20d98b93-a4eb-434e-a680-1b61690da200"
@@ -1187,7 +1416,13 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Slow It Down",
+      "Record producers",
+      "Producer: Jason Evigan",
+      "Producer: Connor McDonough",
+      "Producer: Riley McDonough",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
     ],
     "dailyEligible": true
@@ -1210,7 +1445,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: Fireworks & Rollerblades",
+      "Song: Cry",
+      "Drums",
+      "Guest musician: Aaron Steele",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
     ],
     "dailyEligible": true
@@ -1233,7 +1473,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: There She Goes",
+      "Record producers",
+      "Producer: Captain Cuts",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
     ],
     "dailyEligible": true
@@ -1256,7 +1500,13 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Hello Love",
+      "Cello",
+      "Viola",
+      "String arrangements",
+      "Guest musician: Dave Eggar",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
     ],
     "dailyEligible": true
@@ -1279,7 +1529,13 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Song: Love of Mine",
+      "Record producers",
+      "Producer: David Hodges",
+      "Producer: Steven Solomon",
+      "Related act: Evanescence",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb",
       "Source: https://www.geffenplayhouse.org/people/david-hodges/"
     ],
@@ -1303,7 +1559,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: Fireworks & Rollerblades",
+      "Song: Friend",
+      "Mixing",
+      "Engineer: Rob Kinelski",
       "Source: https://www.qobuz.com/gb-en/album/fireworks-rollerblades-benson-boone/xip9abq6olrgb"
     ],
     "dailyEligible": true
@@ -1327,6 +1588,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Album tracks",
+      "US music",
+      "Album: American Heart",
+      "Song: Sorry I'm Here for Someone Else",
+      "Opening tracks",
       "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
     ],
     "dailyEligible": true
@@ -1350,6 +1615,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Album tracks",
+      "US music",
+      "Album: American Heart",
+      "Song: Young American Heart",
+      "Closing tracks",
       "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
     ],
     "dailyEligible": true
@@ -1372,7 +1641,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Man in Me",
+      "Keyboards",
+      "Rhodes piano",
       "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
     ],
     "dailyEligible": true
@@ -1395,7 +1668,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: Momma Song",
+      "Strings",
+      "Guest musician: Rob Moose",
       "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
     ],
     "dailyEligible": true
@@ -1418,7 +1695,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: American Heart",
+      "Song: Momma Song",
+      "Mixing",
+      "Engineer: Tom Elmhirst",
       "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
     ],
     "dailyEligible": true
@@ -1441,7 +1723,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Song: I Wanna Be the One You Call",
+      "Drums",
+      "Guest musician: McKenzie Smith",
       "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
     ],
     "dailyEligible": true
@@ -1464,7 +1750,12 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "US music",
+      "Album: American Heart",
+      "Song: Wanted Man",
+      "Record producers",
+      "Producer: Jason Suwito",
       "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
     ],
     "dailyEligible": true
@@ -1487,7 +1778,11 @@ const questions = [
       "Benson Boone",
       "Artist: Benson Boone",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "US music",
+      "Album: American Heart",
+      "Mastering",
+      "Mastering engineer: Dale Becker",
       "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb"
     ],
     "dailyEligible": true
@@ -1511,6 +1806,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Songwriting",
+      "US music",
+      "Song: Mystical Magical",
+      "Interpolation",
+      "Related song: Physical",
+      "Songwriter: Steve Kipner",
+      "Songwriter: Terry Shaddick",
       "Source: https://www.qobuz.com/gb-en/album/american-heart-benson-boone/oqchiiv1yxvvb",
       "Source: https://music.apple.com/us/song/1807490820",
       "Source: https://en.wikipedia.org/wiki/Mystical_Magical"
@@ -1534,8 +1835,10 @@ const questions = [
       "Music",
       "Benson Boone",
       "Artist: Benson Boone",
-      "Pop/Rock",
       "Music videos",
+      "Song: The Time of My Life",
+      "Guest appearances",
+      "Related person: Alix Earle",
       "Source: https://www.iheart.com/content/2026-06-25-benson-boone-having-the-time-of-my-life-in-dramatic-video-with-alix-earle/",
       "Source: https://people.com/benson-boone-alix-earle-the-time-of-my-life-video-12007053"
     ],
@@ -1560,6 +1863,14 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2024",
+      "2020s",
+      "Support acts",
+      "Venue: Wembley Stadium",
+      "London",
+      "Related artist: Taylor Swift",
+      "Related tour: The Eras Tour",
       "Source: https://www.nme.com/news/music/taylor-swift-announces-extra-support-acts-for-london-eras-tour-dates-3759835"
     ],
     "dailyEligible": true
@@ -1583,6 +1894,13 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2024",
+      "2020s",
+      "Support acts",
+      "Venue: Wembley Stadium",
+      "Related act: Paramore",
+      "Related tour: The Eras Tour",
       "Source: https://wembleypark.com/things-to-do/ultimate-guide-to-taylor-swift-at-wembley-stadium/"
     ],
     "dailyEligible": true
@@ -1606,6 +1924,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Film music",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Death Wish Love",
+      "Film: Twisters",
+      "Film soundtracks",
       "Source: https://www.youtube.com/watch?v=sChzF9X8zNY"
     ],
     "dailyEligible": true
@@ -1629,6 +1953,13 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Live performances",
+      "US music",
+      "2025",
+      "2020s",
+      "Coachella",
+      "Guest appearances",
+      "Co-subject: Brian May",
+      "Related act: Queen",
       "Source: https://abcnews.com/news/story/benson-boone-brings-queens-brian-surprise-performance-coachella-120749641",
       "Source: https://www.kerrang.com/benson-boone-feat-brian-may-bohemian-rhapsody-live-at-coachella-2025-beautiful-things"
     ],
@@ -1653,6 +1984,14 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Live performances",
+      "US music",
+      "2025",
+      "2020s",
+      "Coachella",
+      "Song: Bohemian Rhapsody",
+      "Cover versions",
+      "Co-subject: Brian May",
+      "Related act: Queen",
       "Source: https://abcnews.com/news/story/benson-boone-brings-queens-brian-surprise-performance-coachella-120749641",
       "Source: https://www.youtube.com/watch?v=hxD10j0t9t4"
     ],
@@ -1675,8 +2014,13 @@ const questions = [
       "Music",
       "Benson Boone",
       "Artist: Benson Boone",
-      "Pop/Rock",
       "Television",
+      "2025",
+      "2020s",
+      "TV programme: Saturday Night Live",
+      "Music television",
+      "Guest hosts",
+      "Related person: Quinta Brunson",
       "Source: https://www.peacocktv.com/blog/snl-season-50-hosts-and-musical-guests"
     ],
     "dailyEligible": true
@@ -1700,6 +2044,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Music videos",
+      "US music",
+      "Song: Beautiful Things",
+      "Music video directors",
+      "Director: Matt Eastin",
       "Source: https://matteastin.squarespace.com/beautiful-things/"
     ],
     "dailyEligible": true
@@ -1723,6 +2071,13 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Beautiful Things",
+      "MTV Video Music Awards",
+      "Award winners",
+      "Best Alternative",
       "Source: https://www.axs.com/artists/1113221/benson-boone-tickets?staticDetails=staticDetails",
       "Source: https://press.mtvema.com/news/benson-boone%2C-raye%2C-shawn-mendes%2C-teddy-swims--and--the-warning-to-perform-at-2024-mtv-emas"
     ],
@@ -1747,6 +2102,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Music videos",
+      "US music",
+      "2026",
+      "2020s",
+      "Song: Mr Electric Blue",
+      "Tribeca Festival",
+      "Film festivals",
       "Source: https://tribecafilm.com/festival/archive/mr-electric-blue-benson-boone-2026"
     ],
     "dailyEligible": true
@@ -1770,6 +2131,13 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Beautiful Things",
+      "BRIT Awards",
+      "Award nominations",
+      "International Song of the Year",
       "Source: https://www.bmi.com/news/bmi-congratulates-its-2025-brit-award-nominees"
     ],
     "dailyEligible": true
@@ -1793,6 +2161,13 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2026",
+      "2020s",
+      "Tour: American Heart World Tour",
+      "Pollstar Awards",
+      "Award winners",
+      "Pop Tour of the Year",
       "Source: https://news.pollstar.com/2026/04/15/oasis-caa-metallica-olivia-dean-eagles-bad-bunny-among-2026-pollstar-award-winners/"
     ],
     "dailyEligible": true
@@ -1816,6 +2191,14 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "International charts",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Beautiful Things",
+      "IFPI",
+      "Global singles chart",
+      "Year-end charts",
+      "Chart positions",
       "Source: https://www.ifpi.org/rose-and-bruno-mars-apt-crowned-ifpis-biggest-selling-global-single-of-the-year-2025/"
     ],
     "dailyEligible": true
@@ -1839,6 +2222,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Live performances",
+      "US music",
+      "2025",
+      "2020s",
+      "American Music Awards",
+      "Song: Mystical Magical",
+      "Award performances",
       "Source: https://preludepress.com/news/2025/06/20/benson-boone-american-heart/"
     ],
     "dailyEligible": true
@@ -1860,8 +2249,9 @@ const questions = [
       "Music",
       "Benson Boone",
       "Artist: Benson Boone",
-      "Pop/Rock",
       "Music videos",
+      "Song: Mr Electric Blue",
+      "Music video storylines",
       "Source: https://keyt.com/news/2025/06/20/benson-boone-still-rocking-that-skintight-jumpsuit-drops-new-mr-electric-blue-music-video/"
     ],
     "dailyEligible": true
@@ -1885,6 +2275,13 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Beautiful Things",
+      "iHeartRadio Music Awards",
+      "Award winners",
+      "Song of the Year",
       "Source: https://www.bmi.com/news/benson-boone-to-receive-the-bmi-champion-award-at-the-2025-bmi-pop-awards"
     ],
     "dailyEligible": true
@@ -1908,6 +2305,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2026",
+      "2020s",
+      "Tour: Wanted Man Tour",
+      "Tour opening dates",
+      "Pittsburgh",
       "Source: https://www.setlist.fm/news/07-26/benson-boone-kicks-off-wanted-man-tour-with-live-debuts-6bd6a2e6",
       "Source: https://www.setlist.fm/setlist/benson-boone/2026/ppg-paints-arena-pittsburgh-pa-2b76b87e.html"
     ],
@@ -1932,6 +2335,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Live performances",
+      "US music",
+      "Tour: Wanted Man Tour",
+      "Song: Love You Again",
+      "Live debuts",
+      "Unreleased songs",
+      "Piano",
       "Source: https://www.setlist.fm/news/07-26/benson-boone-kicks-off-wanted-man-tour-with-live-debuts-6bd6a2e6"
     ],
     "dailyEligible": true
@@ -1955,6 +2364,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2026",
+      "2020s",
+      "Australian concerts",
+      "Support acts",
+      "Related artist: Ruel",
       "Source: https://www.frontiertouring.com/news/benson-boone-confirms-aussie-pop-star-ruel-as-special-guest-on-wanted-man-tour-november-2026"
     ],
     "dailyEligible": true
@@ -1978,6 +2393,14 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Tours",
+      "US music",
+      "2026",
+      "2020s",
+      "Tour: Wanted Man Tour",
+      "Support acts",
+      "Related artist: Luna Li",
+      "Kansas City",
+      "Venue: T-Mobile Center",
       "Source: https://www.t-mobilecenter.com/events/detail/benson-boone-2026"
     ],
     "dailyEligible": true
@@ -2001,6 +2424,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2024",
+      "2020s",
+      "Billboard Music Awards",
+      "Award winners",
+      "Award counts",
       "Source: https://www.billboardmusicawards.com/2024/12/2024-billboard-music-awards-winners-announced/",
       "Source: https://www.billboardmusicawards.com/2024-winners/"
     ],
@@ -2025,6 +2454,14 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2024",
+      "2020s",
+      "Song: Beautiful Things",
+      "Billboard Music Awards",
+      "Award winners",
+      "Global 200",
+      "Global Excl. US",
       "Source: https://www.billboardmusicawards.com/2024/12/2024-billboard-music-awards-winners-announced/",
       "Source: https://www.billboardmusicawards.com/2024-winners/"
     ],
@@ -2049,6 +2486,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Awards",
+      "US music",
+      "2024",
+      "2020s",
+      "Billboard Music Awards",
+      "Award nominations",
+      "Award counts",
       "Source: https://www.billboardmusicawards.com/2024/11/2024-billboard-music-awards-to-air-on-december-12/",
       "Source: https://www.billboardmusicawards.com/2024-finalists/"
     ],
@@ -2073,6 +2516,12 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Advertising",
+      "US music",
+      "2025",
+      "2020s",
+      "Song: Mystical Magical",
+      "Christmas adverts",
+      "Target",
       "Source: https://newsroom.mgmresorts.com/press-releases?item=122852"
     ],
     "dailyEligible": true
@@ -2096,6 +2545,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Cry",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -2119,6 +2572,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Sorry I'm Here for Someone Else",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -2142,6 +2599,10 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "UK charts",
+      "US music",
+      "Song: Mr Electric Blue",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/61326/benson-boone/"
     ],
     "dailyEligible": true
@@ -2165,6 +2626,11 @@ const questions = [
       "Artist: Benson Boone",
       "Pop/Rock",
       "Music videos",
+      "US music",
+      "Song: The Time of My Life",
+      "Filming locations",
+      "Hollywood",
+      "Venue: El Capitan Theatre",
       "Source: https://www.setlist.fm/news/07-26/benson-boone-kicks-off-wanted-man-tour-with-live-debuts-6bd6a2e6"
     ],
     "dailyEligible": true
