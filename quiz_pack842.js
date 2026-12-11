@@ -4864,6 +4864,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Justify My Love",
+      "Related act: Public Enemy",
+      "Related song: Security of the First World",
+      "Sampling",
+      "Hip hop",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
       "Source: https://drownedmadonna.com/singles/justify-my-love"
     ],
@@ -4887,6 +4892,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Justify My Love",
+      "Director: Jean-Baptiste Mondino",
+      "Music video directors",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
       "Source: https://drownedmadonna.com/singles/justify-my-love"
     ],
@@ -4910,6 +4918,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Rescue Me",
+      "Co-subject: Shep Pettibone",
+      "Co-production",
+      "Recording credits",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
     ],
     "dailyEligible": true
@@ -4932,6 +4944,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: The Immaculate Collection",
+      "Engineer: Ted Jensen",
+      "Recording studio: Sterling Sound",
+      "Audio mastering",
+      "1990",
+      "1990s",
       "Source: https://drownedmadonna.com/albums/the-immaculate-collection"
     ],
     "dailyEligible": true
@@ -4954,6 +4972,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Justify My Love",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
       "Source: https://www.officialcharts.com/songs/madonna-justify-my-love/"
     ],
@@ -4977,6 +4998,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Rescue Me",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
       "Source: https://www.officialcharts.com/songs/madonna-rescue-me/"
     ],
@@ -5000,6 +5024,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Record labels",
+      "Album: Erotica",
+      "Record label: Maverick",
+      "Studio albums",
+      "Label history",
       "Source: https://www.madonna.com/products/erotica"
     ],
     "dailyEligible": true
@@ -5022,6 +5050,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Erotica",
+      "Producer: Andre Betts",
+      "Co-subject: Shep Pettibone",
+      "Co-production",
+      "Recording credits",
       "Source: https://www.madonna.com/products/erotica"
     ],
     "dailyEligible": true
@@ -5044,6 +5077,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Erotica",
+      "Song: Secret Garden",
+      "Track sequencing",
+      "Closing tracks",
+      "Album editions",
       "Source: https://www.madonna.com/products/erotica"
     ],
     "dailyEligible": true
@@ -5066,6 +5104,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Album: Erotica",
+      "Song: Fever",
+      "UK singles chart",
+      "Chart debuts",
+      "1993",
+      "1990s",
       "Source: https://www.madonna.com/products/erotica",
       "Source: https://www.officialcharts.com/songs/madonna-fever/"
     ],
@@ -5089,6 +5133,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Album: Erotica",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/erotica"
     ],
     "dailyEligible": true
@@ -5111,6 +5159,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Deeper and Deeper",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/erotica"
     ],
     "dailyEligible": true
@@ -5133,6 +5185,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Bad Girl",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/erotica"
     ],
     "dailyEligible": true
@@ -5155,6 +5211,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Bad Girl",
+      "UK singles chart",
+      "Chart positions",
+      "1993",
+      "1990s",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
       "Source: https://www.madonna.com/products/bad-girl"
     ],
@@ -5178,6 +5239,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Rain",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/erotica"
     ],
     "dailyEligible": true
@@ -5200,6 +5265,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Erotica",
+      "Director: Fabien Baron",
+      "Music video directors",
       "Source: https://www.madonna.com/products/single-erotica"
     ],
     "dailyEligible": true
@@ -5222,6 +5290,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Deeper and Deeper",
+      "Director: Bobby Woods",
+      "Music video directors",
       "Source: https://www.madonna.com/products/deeper-and-deeper",
       "Source: https://www.madonna.com/products/single-deeper-and-deeper"
     ],
@@ -5245,6 +5316,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Deeper and Deeper",
+      "Related actor: Debi Mazar",
+      "Music video casts",
       "Source: https://www.madonna.com/products/deeper-and-deeper",
       "Source: https://www.madonna.com/products/single-deeper-and-deeper"
     ],
@@ -5268,6 +5342,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Bad Girl",
+      "Director: David Fincher",
+      "Music video directors",
       "Source: https://www.madonna.com/products/bad-girl"
     ],
     "dailyEligible": true
@@ -5290,6 +5367,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Bad Girl",
+      "Song: Fever",
+      "US releases",
+      "Single releases",
       "Source: https://www.madonna.com/products/bad-girl"
     ],
     "dailyEligible": true
@@ -5312,6 +5393,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Rain",
+      "Director: Mark Romanek",
+      "Music video directors",
       "Source: https://www.madonna.com/products/rain"
     ],
     "dailyEligible": true
@@ -5334,6 +5418,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Rain",
+      "MTV Video Music Awards",
+      "Award winners",
+      "Art direction",
+      "Cinematography",
+      "1993",
+      "1990s",
       "Source: https://www.madonna.com/products/rain"
     ],
     "dailyEligible": true
@@ -5356,6 +5447,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Girlie Show",
+      "Venue: Wembley Stadium",
+      "London",
+      "Tour opening shows",
+      "1993",
+      "1990s",
       "Source: https://www.latimes.com/archives/la-xpm-1993-09-27-ca-39494-story.html",
       "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
     ],
@@ -5379,6 +5476,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Girlie Show",
+      "Related artist: Edward Hopper",
+      "Painting",
+      "Tour name inspiration",
       "Source: https://www.mad-eyes.net/tours/girlie-show/",
       "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
     ],
@@ -5402,6 +5503,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Costumes",
+      "Tour: The Girlie Show",
+      "Costume designer: Dolce & Gabbana",
+      "Stage costumes",
+      "Fashion",
       "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
     ],
     "dailyEligible": true
@@ -5424,6 +5529,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Girlie Show",
+      "Director: Christopher Ciccone",
+      "Family",
+      "Tour production",
+      "1993",
+      "1990s",
       "Source: https://mlvc.co.uk/performance-live/the-girlie-show/"
     ],
     "dailyEligible": true
@@ -5446,6 +5557,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: The Girlie Show: Live Down Under",
+      "Tour: The Girlie Show",
+      "Venue: Sydney Cricket Ground",
+      "Australia",
+      "Filming locations",
       "Source: https://en.wikipedia.org/wiki/The_Girlie_Show%3A_Live_Down_Under",
       "Source: https://drownedmadonna.com/tours/girlie-show"
     ],
@@ -5469,6 +5585,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: The Girlie Show: Live Down Under",
+      "Director: Mark Aldo Miceli",
+      "Concert film directors",
       "Source: https://www.mad-eyes.net/tours/girlie-show/"
     ],
     "dailyEligible": true
@@ -5491,6 +5610,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Tour: The Girlie Show",
+      "Fukuoka",
+      "Japan",
+      "Television specials",
+      "1993",
+      "1990s",
       "Source: https://www.mad-eyes.net/tours/girlie-show/"
     ],
     "dailyEligible": true
@@ -5513,6 +5638,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Video release: The Girlie Show: Live Down Under",
+      "Grammy Awards",
+      "Award nominations",
+      "Best Music Video, Long Form",
+      "1995",
+      "1990s",
       "Source: https://www.mad-eyes.net/tours/girlie-show/",
       "Source: https://www.grammy.com/songs/the-girlie-show-live-down-under-video/"
     ],
@@ -5536,6 +5667,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Deeper and Deeper",
+      "Songwriter: Tony Shimkin",
+      "Co-subject: Shep Pettibone",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
       "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
     ],
@@ -5559,6 +5694,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Deeper and Deeper",
+      "Song: Vogue",
+      "Song references",
+      "Interpolations",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
       "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
       "Source: https://mlvc.co.uk/tracks/deeper-and-deeper/"
@@ -5583,6 +5722,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Where Life Begins",
+      "Musician: Danny Wilensky",
+      "Alto saxophone",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
       "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
     ],
@@ -5606,6 +5749,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Where Life Begins",
+      "Musician: James Preston",
+      "Piano",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
       "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
     ],
@@ -5629,6 +5776,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Where Life Begins",
+      "Engineer: George Karras",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
       "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt"
     ],
@@ -5652,6 +5803,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Deeper and Deeper",
+      "Musician: Paul Pesco",
+      "Guitar",
+      "Recording credits",
       "Source: https://www.youtube.com/watch?v=MvWVvA7Zmk8",
       "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
       "Source: https://www.qobuz.com/us-en/album/erotica-madonna/0093624503163"
@@ -5676,6 +5831,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Girlie Show",
+      "Song: Everybody",
+      "Setlists",
+      "Closing songs",
       "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm"
     ],
     "dailyEligible": true
@@ -5698,6 +5857,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: The Girlie Show",
+      "Album: Erotica",
+      "Song: Erotica",
+      "Setlists",
+      "Opening songs",
       "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm"
     ],
     "dailyEligible": true
@@ -5720,6 +5884,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: This Used to Be My Playground",
+      "Co-subject: Shep Pettibone",
+      "Songwriting partnerships",
       "Source: https://www.madonna.com/products/single-this-used-to-be-my-playground",
       "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground"
     ],
@@ -5743,6 +5910,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: This Used to Be My Playground",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Number-one singles",
       "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground"
     ],
     "dailyEligible": true
@@ -5765,6 +5936,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: This Used to Be My Playground",
+      "Golden Globe Awards",
+      "Best Original Song",
+      "Award nominations",
       "Source: https://goldenglobes.com/person/madonna/",
       "Source: https://goldenglobes.com/film/league-of-their-own-a/"
     ],
@@ -5788,6 +5963,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: A League of Their Own",
+      "Character: Mae Mordabito",
+      "Acting career",
+      "Film roles",
+      "1992",
+      "1990s",
       "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
       "Source: https://catalog.afi.com/Person/184567-Madonna"
     ],
@@ -5811,6 +5992,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: A League of Their Own",
+      "Director: Penny Marshall",
+      "Film directors",
+      "Acting career",
       "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
       "Source: https://goldenglobes.com/film/league-of-their-own-a/"
     ],
@@ -5834,6 +6019,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Body of Evidence",
+      "Character: Rebecca Carlson",
+      "Acting career",
+      "Film roles",
       "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE"
     ],
     "dailyEligible": true
@@ -5856,6 +6045,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Body of Evidence",
+      "Director: Uli Edel",
+      "Film directors",
+      "Acting career",
       "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE"
     ],
     "dailyEligible": true
@@ -5878,6 +6071,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film production",
+      "Film: Body of Evidence",
+      "Screenwriter: Brad Mirman",
+      "Screenplays",
+      "Film credits",
       "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE"
     ],
     "dailyEligible": true
@@ -5900,6 +6097,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Dangerous Game",
+      "Director: Abel Ferrara",
+      "Character: Sarah Jennings",
+      "Film directors",
+      "Acting career",
       "Source: https://www.moma.org/calendar/events/5491",
       "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME"
     ],
@@ -5923,6 +6125,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Dangerous Game",
+      "Character: Sarah Jennings",
+      "Acting career",
+      "Film roles",
       "Source: https://www.moma.org/calendar/events/5491",
       "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME"
     ],
@@ -5946,6 +6152,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Song: I'll Remember",
+      "Film: With Honors",
+      "Film songs",
+      "1994",
+      "1990s",
       "Source: https://www.madonna.com/products/ill-remember"
     ],
     "dailyEligible": true
@@ -5968,6 +6179,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: I'll Remember",
+      "Songwriter: Richard Page",
+      "Co-subject: Patrick Leonard",
+      "Related act: Mr. Mister",
+      "Songwriting partnerships",
       "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
       "Source: https://www.madonna.com/products/ill-remember"
     ],
@@ -5991,6 +6207,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: I'll Remember",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/ill-remember",
       "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/"
     ],
@@ -6014,6 +6234,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: I'll Remember",
+      "Grammy Awards",
+      "Award nominations",
+      "Film soundtracks",
+      "1995",
+      "1990s",
       "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/"
     ],
     "dailyEligible": true
@@ -6036,6 +6262,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Bedtime Stories",
+      "Song: Survival",
+      "Track sequencing",
+      "Opening tracks",
       "Source: https://www.madonna.com/products/bedtime-stories"
     ],
     "dailyEligible": true
@@ -6058,6 +6288,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Albums",
+      "Album: Bedtime Stories",
+      "Track counts",
+      "Studio albums",
+      "1994",
+      "1990s",
       "Source: https://www.madonna.com/products/bedtime-stories"
     ],
     "dailyEligible": true
@@ -6080,6 +6315,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Bedtime Stories",
+      "Producer: Dallas Austin",
+      "Related act: TLC",
+      "Recording credits",
       "Source: https://www.madonna.com/products/bedtime-stories",
       "Source: https://www.thehistorymakers.org/biography/dallas-austin"
     ],
@@ -6103,6 +6342,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Bedtime Story",
+      "Songwriter: Björk",
+      "Songwriting partnerships",
+      "1994",
+      "1990s",
       "Source: https://tidal.com/album/379049/credits"
     ],
     "dailyEligible": true
@@ -6125,6 +6369,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Bedtime Story",
+      "Songwriter: Björk",
+      "Songwriter: Nellee Hooper",
+      "Songwriter: Marius de Vries",
+      "Writing credits",
       "Source: https://tidal.com/album/379049/credits"
     ],
     "dailyEligible": true
@@ -6147,6 +6396,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Album: Bedtime Stories",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/bedtime-stories"
     ],
     "dailyEligible": true
@@ -6169,6 +6422,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Take a Bow",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://www.madonna.com/products/bedtime-stories"
     ],
     "dailyEligible": true
@@ -6191,6 +6449,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Bedtime Story",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/bedtime-stories",
       "Source: https://www.officialcharts.com/songs/madonna-bedtime-story/"
     ],
