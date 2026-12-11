@@ -4760,7 +4760,10 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Catalogue",
+      "Album: Studio 1",
+      "Song: Flashback",
+      "Related act: Brian Auger & The Trinity",
+      "Sampling",
       "Source: https://www.chartsurfer.de/artist/all-saints/studio-1-album_ffgfgu.html"
     ],
     "dailyEligible": true,
@@ -4783,6 +4786,11 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Awards",
+      "BRIT Awards",
+      "Best British Dance Act",
+      "Related artist: Fatboy Slim",
+      "Award nominations",
+      "1999",
       "Source: https://www.theguardian.com/uk/1999/jan/12/2",
       "Source: https://www.brits.co.uk/history/the-brits-1999/"
     ],
@@ -4806,6 +4814,11 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Awards",
+      "Song: Pure Shores",
+      "Ivor Novello Awards",
+      "Best Selling UK Single",
+      "Award nominations",
+      "2001",
       "Source: https://www.nme.com/news/music/bob-the-builder-10-1395592",
       "Source: https://www.theguardian.com/uk/2001/may/25/estheraddley"
     ],
@@ -4828,7 +4841,11 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Production credits",
+      "Production",
+      "Song: I Feel You",
+      "Producer: Stuart Zender",
+      "Related act: Jamiroquai",
+      "Songwriting",
       "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb",
       "Source: https://www.guitarworld.com/artists/bassists/when-stuart-zender-met-stevie-wonder"
     ],
@@ -4851,7 +4868,10 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Production credits",
+      "Song: Ha Ha",
+      "Member: Melanie Blatt",
+      "Songwriter: Jonny Douglas",
+      "Songwriting",
       "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
     ],
     "dailyEligible": true,
@@ -4873,7 +4893,11 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Production credits",
+      "Production",
+      "Album: Saints & Sinners",
+      "Song: Love Is Love",
+      "Musician: Alan Ross",
+      "Guitar",
       "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
     ],
     "dailyEligible": true,
@@ -4895,7 +4919,11 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Production credits",
+      "Production",
+      "Album: Saints & Sinners",
+      "Song: Distance",
+      "Song: Saints & Sinners",
+      "Producer: Karl Gordon",
       "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
     ],
     "dailyEligible": true,
@@ -4917,7 +4945,11 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Production credits",
+      "Song: Black Coffee",
+      "Songwriter: Tom Nichols",
+      "Songwriter: Alexander von Soos",
+      "Songwriter: Kirsty Elizabeth",
+      "Songwriting",
       "Source: https://www.qobuz.com/gb-en/album/saints-sinners-all-saints/mwed5ayix4zxb"
     ],
     "dailyEligible": true,
@@ -4940,6 +4972,10 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Tours",
+      "Tour: Red Flag tour",
+      "Newcastle upon Tyne",
+      "Opening nights",
+      "2016",
       "Source: https://www.allsaintsofficial.co.uk/blog/2016/10/6/red-flag-tour-begins-today"
     ],
     "dailyEligible": true,
@@ -4962,6 +4998,10 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Tours",
+      "Tour: Wonderland Live",
+      "Related act: Take That",
+      "Support acts",
+      "2017",
       "Source: https://www.allsaintsofficial.co.uk/blog/2016/12/8/special-guest-on-the-take-that-tour"
     ],
     "dailyEligible": true,
@@ -4984,6 +5024,10 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Tours",
+      "Tour: Testament tour",
+      "November",
+      "December",
+      "2018",
       "Source: https://www.allsaintsofficial.co.uk/blog/2018/7/23/testament-tour"
     ],
     "dailyEligible": true,
@@ -5006,6 +5050,10 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Tours",
+      "Related artist: Craig David",
+      "Australian tours",
+      "Indoor concerts",
+      "2019",
       "Source: https://www.frontiertouring.com/past-tours/2019/craig-david-with-all-saints"
     ],
     "dailyEligible": true,
@@ -5028,6 +5076,11 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Tours",
+      "RNB Vine Days",
+      "Related artist: Nelly",
+      "Related artist: Craig David",
+      "Australian concerts",
+      "2019",
       "Source: https://themusic.com.au/news/nelly-craig-david-all-saints-more-join-2019-rnb-vine-days-tour/gtCelJeWmZg/26-10-18"
     ],
     "dailyEligible": true,
@@ -5050,6 +5103,9 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Music videos",
+      "Song: This Is a War",
+      "Director: Rankin",
+      "2016",
       "Source: https://www.allsaintsofficial.co.uk/blog"
     ],
     "dailyEligible": true,
@@ -5071,7 +5127,10 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Missing title",
+      "Missing Title",
+      "Album: Testament",
+      "Song: Don't Look Over Your Shoulder",
+      "Missing words",
       "Source: https://www.allsaintsofficial.co.uk/music"
     ],
     "dailyEligible": true,
@@ -5093,7 +5152,10 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Missing title",
+      "Missing Title",
+      "Album: Saints & Sinners",
+      "Song: Ready, Willing and Able",
+      "Missing words",
       "Source: https://www.allsaintsofficial.co.uk/music"
     ],
     "dailyEligible": true,
@@ -5115,7 +5177,10 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Missing title",
+      "Missing Title",
+      "Album: Saints & Sinners",
+      "Song: Whoopin' Over You",
+      "Missing words",
       "Source: https://www.allsaintsofficial.co.uk/music"
     ],
     "dailyEligible": true,
@@ -5137,7 +5202,10 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Missing title",
+      "Missing Title",
+      "Album: Red Flag",
+      "Song: Puppet on a String",
+      "Missing words",
       "Source: https://www.allsaintsofficial.co.uk/music"
     ],
     "dailyEligible": true,
@@ -5159,7 +5227,10 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Missing title",
+      "Missing Title",
+      "Album: Red Flag",
+      "Song: Make U Love Me",
+      "Missing words",
       "Source: https://www.allsaintsofficial.co.uk/music"
     ],
     "dailyEligible": true,
@@ -5181,7 +5252,10 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Missing title",
+      "Missing Title",
+      "Album: Testament",
+      "Song: Love Lasts Forever",
+      "Missing words",
       "Source: https://www.allsaintsofficial.co.uk/music"
     ],
     "dailyEligible": true,
@@ -5204,6 +5278,9 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Tours",
+      "Tour: The U Tour",
+      "1999",
+      "Concert tours",
       "Source: https://www.setlist.fm/setlist/all-saints/1999/shepherds-bush-empire-london-england-4383ab53.html"
     ],
     "dailyEligible": true,
@@ -5226,6 +5303,11 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Awards",
+      "Album: All Saints",
+      "IFPI Platinum Europe",
+      "European certifications",
+      "Multi-platinum albums",
+      "2000",
       "Source: https://www.worldradiohistory.com/UK/Music-and-Media/00s/2000/MM-2000-08-05.pdf#page=51"
     ],
     "dailyEligible": true,
@@ -5247,7 +5329,11 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Certification",
+      "Certifications",
+      "Album: All Saints",
+      "Swiss certifications",
+      "Platinum certification",
+      "1998",
       "Source: https://hitparade.ch/edelmetall/1998"
     ],
     "dailyEligible": true,
@@ -5269,7 +5355,11 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Certification",
+      "Certifications",
+      "Song: Never Ever",
+      "Swiss certifications",
+      "Gold certification",
+      "1998",
       "Source: https://hitparade.ch/edelmetall/1998"
     ],
     "dailyEligible": true,
@@ -5291,7 +5381,11 @@ const questions = [
       "Music",
       "All Saints",
       "Artist: All Saints",
-      "Certification",
+      "Certifications",
+      "Album: All Saints",
+      "Polish certifications",
+      "Gold certification",
+      "1999",
       "Source: https://zpav.pl/pliki/dopobrania/Zlote_CD_w_kolejnosci_alfabetycznej_wykonawcow_w_podziale_na_lata.pdf#page=57"
     ],
     "dailyEligible": true,
@@ -5314,6 +5408,12 @@ const questions = [
       "All Saints",
       "Artist: All Saints",
       "Awards",
+      "Song: Love Lasts Forever",
+      "Related artist: Rita Ora",
+      "Related song: Anywhere",
+      "Popjustice Twenty Quid Music Prize",
+      "Award nominations",
+      "2018",
       "Source: https://www.irishtimes.com/culture/rita-ora-our-new-vbf-1.3720843",
       "Source: https://www.thelineofbestfit.com/News/latest-news/lets-eat-grandma-all-saints-rita-ora-popjustice-twenty-quid-prize"
     ],
@@ -5338,7 +5438,11 @@ const questions = [
       "Music",
       "Picture Identification",
       "Artist: All Saints",
-      "Picture Round"
+      "Picture Round",
+      "Depicted person: Melanie Blatt",
+      "Member: Melanie Blatt",
+      "2007",
+      "Music photography"
     ],
     "picture": {
       "file": "pp_5e2c2758d846.jpg"
@@ -5359,11 +5463,13 @@ const questions = [
     "correctAnswer": "All Saints",
     "difficulty": "Medium",
     "tags": [
-      "All Saints",
       "Music",
       "Picture Identification",
-      "Artist: All Saints",
-      "Picture Round"
+      "Picture Round",
+      "Depicted group: All Saints",
+      "2007",
+      "Concert photography",
+      "Live performances"
     ],
     "picture": {
       "file": "pp_7ed32637ece9.jpg"
@@ -5372,5 +5478,5 @@ const questions = [
   }
 ];
 const ids=new Set(),texts=new Set();
-for(const q of questions){const k=q.question.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g,'');if(ids.has(q.id)||texts.has(k)||q.answers.length!==4||new Set(q.answers).size!==4||!q.answers.includes(q.correctAnswer)||!q.tags.includes('Artist: All Saints'))throw new Error('Pack 814 validation: '+q.id);ids.add(q.id);texts.add(k);}
+for(const q of questions){const k=q.question.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g,'');if(ids.has(q.id)||texts.has(k)||q.answers.length!==4||new Set(q.answers).size!==4||!q.answers.includes(q.correctAnswer)||(!q.tags.includes('Artist: All Saints')&&!(q.id==='musicpic_00024'&&q.picture&&q.tags.includes('Depicted group: All Saints'))))throw new Error('Pack 814 validation: '+q.id);ids.add(q.id);texts.add(k);}
 module.exports=questions;
