@@ -1635,6 +1635,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Record labels",
+      "Song: Gambler",
+      "Record label: Geffen",
+      "UK releases",
+      "Singles",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -1657,6 +1661,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Singles",
+      "Song: Live to Tell",
+      "Album: True Blue",
+      "Lead singles",
+      "Studio albums",
       "Source: https://www.madonna.com/products/true-blue"
     ],
     "dailyEligible": true
@@ -1679,6 +1687,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Live to Tell",
+      "Co-subject: Patrick Leonard",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
@@ -1702,6 +1713,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Live to Tell",
+      "Musician: Jonathan Moffett",
+      "Drums",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
@@ -1725,6 +1740,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Live to Tell",
+      "Musician: Bruce Gaitsch",
+      "Guitar",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
@@ -1748,6 +1767,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Live to Tell",
+      "Engineer: Michael Verdick",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
@@ -1771,6 +1794,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: True Blue",
+      "Song: Where's the Party",
+      "Co-subject: Patrick Leonard",
+      "Co-subject: Stephen Bray",
+      "Co-production",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
@@ -1794,6 +1822,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: True Blue",
+      "Song: Love Makes the World Go Round",
+      "Track sequencing",
+      "Studio albums",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
       "Source: https://www.madonna.com/products/true-blue"
     ],
@@ -1817,6 +1849,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: True Blue",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/true-blue"
     ],
     "dailyEligible": true
@@ -1839,6 +1875,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Live to Tell",
+      "UK singles chart",
+      "Chart positions",
+      "1986",
+      "1980s",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
       "Source: https://www.officialcharts.com/artist/28948/madonna/"
     ],
@@ -1862,6 +1903,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Open Your Heart",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
       "Source: https://www.officialcharts.com/artist/28948/madonna/"
     ],
@@ -1885,6 +1929,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Papa Don't Preach",
+      "Song: Ain't No Big Deal",
+      "12-inch singles",
+      "UK releases",
+      "Extended mixes",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -1907,6 +1956,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: True Blue",
+      "Song: Holiday",
+      "12-inch singles",
+      "UK releases",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -1929,6 +1982,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "B-sides",
+      "Song: Open Your Heart",
+      "Song: Lucky Star",
+      "12-inch singles",
+      "UK releases",
       "Source: https://www.45cat.com/12single/artist/madonna/uk"
     ],
     "dailyEligible": true
@@ -1951,6 +2008,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Open Your Heart",
+      "Director: Jean-Baptiste Mondino",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=snsTmi9N9Gs"
     ],
     "dailyEligible": true
@@ -1973,6 +2033,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: True Blue",
+      "Remix: The Color Mix",
+      "Remixer: Shep Pettibone",
+      "Extended mixes",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
       "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3"
     ],
@@ -1996,6 +2060,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: La Isla Bonita",
+      "Album: True Blue",
+      "Remixer: Chris Lord-Alge",
+      "Reissues",
+      "2001",
+      "2000s",
       "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
       "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3"
     ],
@@ -2019,6 +2089,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: La Isla Bonita",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/true-blue"
     ],
     "dailyEligible": true
@@ -2041,6 +2115,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
+      "Album: True Blue",
+      "Photographer: Herb Ritts",
+      "Album artwork",
+      "Photography",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2063,6 +2141,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Papa Don't Preach",
+      "Songwriter: Brian Elliot",
+      "Writing credits",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2085,6 +2166,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Open Your Heart",
+      "Songwriter: Gardner Cole",
+      "Songwriter: Peter Rafelson",
+      "Songwriting partnerships",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2107,6 +2192,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: True Blue",
+      "Song: White Heat",
+      "Related actor: James Cagney",
+      "Dedications",
+      "Liner notes",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2129,6 +2219,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: White Heat",
+      "Guest vocalist: Jackie Jackson",
+      "Backing vocals",
+      "Recording credits",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2151,6 +2245,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: White Heat",
+      "Guest vocalist: Richard Marx",
+      "Related song: Right Here Waiting",
+      "Backing vocals",
+      "Recording credits",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2173,6 +2272,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: La Isla Bonita",
+      "Co-subject: Patrick Leonard",
+      "Songwriter: Bruce Gaitsch",
+      "Guitar",
+      "Songwriting partnerships",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2195,6 +2299,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: La Isla Bonita",
+      "Song: Open Your Heart",
+      "Musician: Paulinho da Costa",
+      "Percussion",
+      "Recording credits",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2217,6 +2326,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Papa Don't Preach",
+      "Album: True Blue",
+      "Arranger: Billy Meyers",
+      "String arrangements",
+      "Recording credits",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2239,6 +2353,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording studios",
+      "Album: True Blue",
+      "Recording studio: Channel Recording",
+      "Recording sessions",
+      "Liner notes",
       "Source: https://albumlinernotes.com/True_Blue.html"
     ],
     "dailyEligible": true
@@ -2261,6 +2379,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Papa Don't Preach",
+      "Related actor: Danny Aiello",
+      "Music video casts",
+      "Acting",
       "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
     ],
     "dailyEligible": true
@@ -2283,6 +2405,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Who's That Girl",
+      "Working titles",
+      "Acting career",
+      "1987",
+      "1980s",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
       "Source: https://catalog.afi.com/Catalog/MovieDetails/57884"
     ],
@@ -2306,6 +2433,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Who's That Girl",
+      "Director: James Foley",
+      "Film directors",
+      "Acting career",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
     ],
     "dailyEligible": true
@@ -2328,6 +2459,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Who's That Girl",
+      "Related actor: Griffin Dunne",
+      "Character: Loudon Trott",
+      "Character: Nikki Finn",
+      "Film casts",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
     ],
     "dailyEligible": true
@@ -2350,6 +2486,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film production",
+      "Film: Who's That Girl",
+      "Cinematographer: Jan de Bont",
+      "Cinematography",
+      "Film credits",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
     ],
     "dailyEligible": true
@@ -2372,6 +2512,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Who's That Girl",
+      "Character: Nikki Finn",
+      "Acting career",
+      "Film roles",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
     ],
     "dailyEligible": true
@@ -2394,6 +2538,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Who's That Girl",
+      "Film: Who's That Girl",
+      "Grammy Awards",
+      "Award nominations",
+      "Film soundtracks",
       "Source: https://www.madonna.com/products/whos-that-girl"
     ],
     "dailyEligible": true
@@ -2416,6 +2565,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: The Look of Love",
+      "Film: Who's That Girl",
+      "UK singles chart",
+      "Chart positions",
+      "Film soundtracks",
       "Source: https://www.madonna.com/products/whos-that-girl"
     ],
     "dailyEligible": true
@@ -2438,6 +2592,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Causing a Commotion",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/songs/madonna-causing-a-commotion/"
     ],
     "dailyEligible": true
@@ -2460,6 +2617,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Causing a Commotion",
+      "Song: Can't Stop",
+      "Co-subject: Stephen Bray",
+      "Songwriting partnerships",
+      "Co-production",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
     ],
     "dailyEligible": true
@@ -2482,6 +2644,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Who's That Girl",
+      "Related song: Best Thing Ever",
+      "Related act: Scritti Politti",
+      "Film soundtracks",
       "Source: https://www.allmusic.com/album/whos-that-girl-original-motion-picture-soundtrack--mw0000196749/credits",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
     ],
@@ -2505,6 +2671,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Who's That Girl",
+      "Related song: 24 Hours",
+      "Related artist: Duncan Faure",
+      "Film soundtracks",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
     ],
     "dailyEligible": true
@@ -2527,6 +2697,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Film: Who's That Girl",
+      "Related song: Turn It Up",
+      "Related artist: Michael Davidson",
+      "Producer: Stock Aitken Waterman",
+      "Film soundtracks",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
     ],
     "dailyEligible": true
@@ -2549,6 +2724,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film and music",
+      "Film: Who's That Girl",
+      "Related artist: Coati Mundi",
+      "Character: Raoul",
+      "Related song: El Coco Loco",
+      "Film soundtracks",
+      "Film casts",
       "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL"
     ],
     "dailyEligible": true
@@ -2571,6 +2752,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remix albums",
+      "Album: You Can Dance",
+      "Song: Spotlight",
+      "Previously unreleased songs",
+      "1987",
+      "1980s",
       "Source: https://www.madonna.com/products/you-can-dance"
     ],
     "dailyEligible": true
@@ -2593,6 +2779,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Shanghai Surprise",
+      "Character: Gloria Tatlock",
+      "Acting career",
+      "Film roles",
       "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
     ],
     "dailyEligible": true
@@ -2615,6 +2805,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Shanghai Surprise",
+      "Director: Jim Goddard",
+      "Film directors",
+      "Film credits",
       "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
     ],
     "dailyEligible": true
@@ -2637,6 +2831,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Shanghai Surprise",
+      "Book: Faraday's Flowers",
+      "Author: Tony Kenrick",
+      "Literary adaptations",
       "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE"
     ],
     "dailyEligible": true
@@ -2659,6 +2857,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Shanghai Surprise",
+      "Related song: Shanghai Surprise",
+      "Related artist: George Harrison",
+      "Related artist: Vicki Brown",
+      "Duets",
+      "Film soundtracks",
       "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
       "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise"
     ],
@@ -2682,6 +2886,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Shanghai Surprise",
+      "Related composer: Michael Kamen",
+      "Related artist: George Harrison",
+      "Film scores",
+      "Film soundtracks",
       "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise"
     ],
     "dailyEligible": true
@@ -2704,6 +2913,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Who's That Girl World Tour",
+      "Japan",
+      "Tour opening shows",
+      "1987",
+      "1980s",
       "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
     ],
     "dailyEligible": true
@@ -2726,6 +2940,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Who's That Girl World Tour",
+      "Venue: Roundhay Park",
+      "UK concerts",
+      "1987",
+      "1980s",
       "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
     ],
     "dailyEligible": true
@@ -2748,6 +2967,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Who's That Girl World Tour",
+      "Venue: Wembley Stadium",
+      "London",
+      "UK concerts",
+      "1987",
+      "1980s",
       "Source: https://mlvc.co.uk/performance-live/whos-that-girl-tour/",
       "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
     ],
@@ -2771,6 +2996,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Who's That Girl World Tour",
+      "Song: Open Your Heart",
+      "Setlists",
+      "Opening songs",
       "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
     ],
     "dailyEligible": true
@@ -2793,6 +3022,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Who's That Girl World Tour",
+      "Song: Holiday",
+      "Setlists",
+      "Closing songs",
+      "1987",
+      "1980s",
       "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
     ],
     "dailyEligible": true
@@ -2815,6 +3050,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: Ciao Italia: Live from Italy",
+      "Tour: Who's That Girl World Tour",
+      "Italy",
+      "Live performances",
+      "1988",
+      "1980s",
       "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
     ],
     "dailyEligible": true
@@ -2837,6 +3078,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: Who's That Girl: Live in Japan",
+      "Tour: Who's That Girl World Tour",
+      "Tokyo",
+      "Japan",
+      "Filming locations",
       "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
     ],
     "dailyEligible": true
@@ -2859,6 +3105,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Video release: Ciao Italia: Live from Italy",
+      "Tour: Who's That Girl World Tour",
+      "Turin",
+      "Florence",
+      "Italy",
+      "Filming locations",
       "Source: https://drownedmadonna.com/tours/whos-that-girl-tour"
     ],
     "dailyEligible": true
@@ -2881,6 +3133,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Album: You Can Dance",
+      "Song: Everybody",
+      "Remixer: Bruce Forest",
+      "Remixer: Frank Heller",
+      "Recording credits",
       "Source: https://drownedmadonna.com/albums/you-can-dance"
     ],
     "dailyEligible": true
@@ -2903,6 +3160,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Album: You Can Dance",
+      "Song: Over and Over",
+      "Remixer: Steve Thompson",
+      "Remixer: Michael Barbiero",
+      "Audio mixing",
       "Source: https://drownedmadonna.com/albums/you-can-dance"
     ],
     "dailyEligible": true
@@ -2925,6 +3187,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Album: You Can Dance",
+      "Song: Physical Attraction",
+      "12-inch singles",
+      "Extended mixes",
       "Source: https://drownedmadonna.com/albums/you-can-dance"
     ],
     "dailyEligible": true
@@ -2947,6 +3213,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Everybody",
+      "Album: You Can Dance",
+      "Musician: David Cole",
+      "Keyboards",
+      "Recording credits",
+      "1987",
+      "1980s",
       "Source: https://drownedmadonna.com/albums/you-can-dance"
     ],
     "dailyEligible": true
