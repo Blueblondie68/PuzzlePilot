@@ -1669,6 +1669,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: Soul",
+      "Song: A Change Is Gonna Come",
+      "Related artist: Sam Cooke",
+      "Cover versions",
+      "Opening tracks",
       "Source: https://www.qobuz.com/us-en/album/soul-seal/0093624982456"
     ],
     "dailyEligible": true
@@ -1691,6 +1696,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Cover versions",
+      "Album: Soul",
+      "Song: I Can't Stand the Rain",
+      "Related artist: Ann Peebles",
+      "Soul music",
       "Source: https://www.qobuz.com/us-en/album/soul-seal/0093624982456"
     ],
     "dailyEligible": true
@@ -1713,6 +1722,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Cover versions",
+      "Album: Soul",
+      "Song: It's a Man's Man's Man's World",
+      "Related artist: James Brown",
+      "Soul music",
       "Source: https://www.qobuz.com/us-en/album/soul-seal/0093624982456"
     ],
     "dailyEligible": true
@@ -1735,6 +1748,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Album: 6: Commitment",
+      "Producer: David Foster",
+      "Recording credits",
+      "2010",
+      "2010s",
       "Source: https://www.qobuz.com/ca-en/album/6-commitment-seal/0093624964353"
     ],
     "dailyEligible": true
@@ -1757,6 +1775,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Songwriting",
+      "Album: 6: Commitment",
+      "Song: You Get Me",
+      "Songwriter: Pam Sheyne",
+      "Songwriter: Teitur Lassen",
+      "Writing credits",
+      "2010",
+      "2010s",
       "Source: https://www.qobuz.com/ca-en/album/6-commitment-seal/0093624964353"
     ],
     "dailyEligible": true
@@ -1779,6 +1804,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Musicians",
+      "Album: 6: Commitment",
+      "Song: You Get Me",
+      "Musician: Steve Sidelnyk",
+      "Drums",
+      "Recording credits",
       "Source: https://www.qobuz.com/ca-en/album/6-commitment-seal/0093624964353"
     ],
     "dailyEligible": true
@@ -1801,6 +1831,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: Soul 2",
+      "Album: 6: Commitment",
+      "Studio albums",
+      "Release order",
+      "2011",
+      "2010s",
       "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
     ],
     "dailyEligible": true
@@ -1823,6 +1859,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Album: Soul 2",
+      "Producer: Trevor Horn",
+      "Producer: David Foster",
+      "Producer: Jochem van der Saag",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
     ],
     "dailyEligible": true
@@ -1845,6 +1886,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Cover versions",
+      "Album: Soul 2",
+      "Song: Lean on Me",
+      "Related artist: Bill Withers",
+      "Soul music",
       "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
     ],
     "dailyEligible": true
@@ -1867,6 +1912,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Musicians",
+      "Album: Soul 2",
+      "Song: Love Won't Let Me Wait",
+      "Musician: Dan Higgins",
+      "Saxophone",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
     ],
     "dailyEligible": true
@@ -1889,6 +1939,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: Soul 2",
+      "Track counts",
+      "Studio albums",
+      "2011",
+      "2010s",
       "Source: https://www.qobuz.com/gb-en/album/soul-2-seal/0093624954705"
     ],
     "dailyEligible": true
@@ -1911,6 +1966,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: Soul 2",
+      "UK physical albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -1933,6 +1991,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: 7",
+      "Producer: Trevor Horn",
+      "Studio albums",
+      "2015",
+      "2010s",
       "Source: https://wmg.jp/seal/discography/16213"
     ],
     "dailyEligible": true
@@ -1955,6 +2018,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: 7",
+      "Song: Daylight Saving",
+      "Opening tracks",
+      "Track sequencing",
+      "2015",
+      "2010s",
       "Source: https://wmg.jp/seal/discography/16213"
     ],
     "dailyEligible": true
@@ -1977,6 +2046,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: 7",
+      "Song: Love",
+      "Closing tracks",
+      "Track sequencing",
       "Source: https://wmg.jp/seal/discography/16213"
     ],
     "dailyEligible": true
@@ -1999,6 +2072,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: 7",
+      "UK Hip Hop and R&B Albums Chart",
+      "Number-one albums",
+      "Specialist charts",
       "Source: https://www.officialcharts.com/albums/seal-7/",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
@@ -2022,6 +2099,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Record labels",
+      "Album: Standards",
+      "Record label: Decca",
+      "UK releases",
+      "2017",
+      "2010s",
       "Source: https://www.officialcharts.com/albums/seal-standards/"
     ],
     "dailyEligible": true
@@ -2044,6 +2126,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Album: Standards",
+      "Producer: Nick Patrick",
+      "Recording credits",
       "Source: https://www.qobuz.com/us-en/album/standards-seal/0060256700868"
     ],
     "dailyEligible": true
@@ -2066,6 +2151,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Recording studios",
+      "Album: Standards",
+      "Recording studio: Capitol Studios",
+      "Los Angeles",
+      "United States",
+      "Recording sessions",
       "Source: https://www.qobuz.com/us-en/album/standards-seal/0060256702251"
     ],
     "dailyEligible": true
@@ -2088,6 +2178,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Musicians",
+      "Album: Standards",
+      "Musician: Chuck Berghofer",
+      "Related artist: Ella Fitzgerald",
+      "Bass",
+      "Recording credits",
       "Source: https://music.apple.com/us/album/standards/1440908131"
     ],
     "dailyEligible": true
@@ -2110,6 +2205,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Musicians",
+      "Album: Standards",
+      "Musician: Randy Waldman",
+      "Related artist: Frank Sinatra",
+      "Piano",
+      "Recording credits",
       "Source: https://music.apple.com/us/album/standards/1440908131"
     ],
     "dailyEligible": true
@@ -2132,6 +2232,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: Standards",
+      "Song: Luck Be a Lady",
+      "Opening tracks",
+      "Track sequencing",
       "Source: https://shop.decca.com/products/standards-deluxe-edition-cd"
     ],
     "dailyEligible": true
@@ -2154,6 +2258,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Christmas music",
+      "Album: Standards",
+      "Song: Let It Snow, Let It Snow, Let It Snow",
+      "Deluxe editions",
+      "Christmas songs",
       "Source: https://shop.decca.com/products/standards-deluxe-edition-cd"
     ],
     "dailyEligible": true
@@ -2176,6 +2284,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Reissues",
+      "Album: Standards",
+      "Record label: Decca",
+      "Deluxe editions",
+      "CD editions",
+      "Track counts",
+      "2017",
+      "2010s",
       "Source: https://shop.decca.com/products/standards-deluxe-edition-cd"
     ],
     "dailyEligible": true
@@ -2198,6 +2313,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Singles",
+      "Song: All I Know Is Now",
+      "Song: Kiss from a Rose (Seal's Version)",
+      "Single releases",
+      "Re-recordings",
+      "2025",
+      "2020s",
       "Source: https://www.qobuz.com/gb-en/album/all-i-know-is-now-kiss-from-a-rose-seals-version-seal/eqlvzh52un3jc",
       "Source: https://stereogum.com/2297087/seal-shares-first-new-song-in-a-decade-all-i-know-is-now-and-a-new-version-of-kiss-from-a-rose/music"
     ],
@@ -2221,6 +2342,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Song: All I Know Is Now",
+      "Producer: Trevor Horn",
+      "Recording credits",
+      "2025",
+      "2020s",
       "Source: https://www.qobuz.com/gb-en/album/all-i-know-is-now-kiss-from-a-rose-seals-version-seal/eqlvzh52un3jc"
     ],
     "dailyEligible": true
@@ -2243,6 +2369,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Concert films",
+      "Video release: Purpose",
+      "Anniversary concerts",
+      "Concert film releases",
+      "2026",
+      "2020s",
       "Source: https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd"
     ],
     "dailyEligible": true
@@ -2265,6 +2396,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Tours",
+      "Video release: Purpose",
+      "Venue: The Venetian Theatre",
+      "Las Vegas",
+      "United States",
+      "Filming locations",
+      "2026",
+      "2020s",
       "Source: https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd"
     ],
     "dailyEligible": true
@@ -2287,6 +2425,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Concert films",
+      "Video release: Purpose",
+      "Filming dates",
+      "Concert recordings",
+      "2024",
+      "2020s",
       "Source: https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd"
     ],
     "dailyEligible": true
@@ -2309,6 +2452,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Live recordings",
+      "Video release: Purpose",
+      "Song: Love's Divine",
+      "Setlists",
+      "Closing songs",
       "Source: https://storeuk.mercurystudios.co/products/purpose-celebrating-30-years-of-the-classic-albums-seal-i-and-seal-ii-blu-ray-cd"
     ],
     "dailyEligible": true
@@ -2331,6 +2478,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Collaborations",
+      "Song: Les Mots",
+      "Co-subject: Mylène Farmer",
+      "Duets",
+      "2001",
+      "2000s",
       "Source: https://musicbrainz.org/release/9546e908-438d-475a-a295-1bde3ae9ccfa/disc/1"
     ],
     "dailyEligible": true
@@ -2353,6 +2505,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Collaborations",
+      "Album: Shaman",
+      "Song: You Are My Kind",
+      "Co-subject: Santana",
+      "Featured vocals",
       "Source: https://santana.com/news/official-album-tracks-for-shaman/"
     ],
     "dailyEligible": true
@@ -2375,6 +2531,14 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "Song: Imagine",
+      "Co-subject: Herbie Hancock",
+      "Related artist: John Lennon",
+      "Cover versions",
+      "Grammy Awards",
+      "Award winners",
+      "2011",
+      "2010s",
       "Source: https://www.grammy.com/songs/imagine/",
       "Source: https://www.grammy.com/artists/seal/6331/"
     ],
@@ -2398,6 +2562,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "Song: Imagine",
+      "Co-subject: Herbie Hancock",
+      "Grammy Awards",
+      "Best Pop Collaboration With Vocals",
+      "Award winners",
+      "2010",
+      "2010s",
       "Source: https://www.grammy.com/awards/categories/best-pop-collaboration-with-vocals/",
       "Source: https://www.grammy.com/artists/seal/6331/"
     ],
@@ -2421,6 +2592,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "Song: Walk On By",
+      "Grammy Awards",
+      "Best Male Pop Vocal Performance",
+      "Award nominations",
+      "2006",
+      "2000s",
       "Source: https://www.grammy.com/artists/seal/6331/"
     ],
     "dailyEligible": true
@@ -2443,6 +2620,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "Song: If You Don't Know Me By Now",
+      "Grammy Awards",
+      "Best Male Pop Vocal Performance",
+      "Award nominations",
+      "2010",
+      "2010s",
       "Source: https://www.grammy.com/artists/seal/6331/"
     ],
     "dailyEligible": true
@@ -2465,6 +2648,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "Album: Standards",
+      "Grammy Awards",
+      "Best Traditional Pop Vocal Album",
+      "Deluxe editions",
+      "Award nominations",
+      "2019",
+      "2010s",
       "Source: https://www.grammy.com/artists/seal/6331/"
     ],
     "dailyEligible": true
@@ -2487,6 +2677,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Television",
+      "TV programme: The Voice Australia",
+      "Related artist: Karise Eden",
+      "Talent shows",
+      "Coaches",
+      "Series 1",
+      "Contestant winners",
       "Source: https://www.nine.com.au/entertainment/celebrity/karise-eden-the-voice-australia-return-season-1-winner-performance-20190624-p5p7al.html",
       "Source: https://www.nineforbrands.com.au/media-release/seal-returns-to-defend-his-crown-on-the-voice/"
     ],
@@ -2510,6 +2706,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Television",
+      "TV programme: The Voice Australia",
+      "Related artist: Harrison Craig",
+      "Talent shows",
+      "Coaches",
+      "Series 2",
+      "Contestant winners",
       "Source: https://ew.com/the-voice-singers-who-have-been-international-coaches-8785203",
       "Source: https://www.nineforbrands.com.au/media-release/seal-returns-to-defend-his-crown-on-the-voice/"
     ],
@@ -2533,6 +2735,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Television",
+      "TV programme: The Voice Australia",
+      "Related artist: will.i.am",
+      "Talent shows",
+      "Coaches",
+      "Series 3",
       "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/"
     ],
     "dailyEligible": true
@@ -2555,6 +2762,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Television",
+      "TV programme: The Voice Australia",
+      "Talent shows",
+      "Coaches",
+      "Series 6",
       "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/",
       "Source: https://www.nineforbrands.com.au/media-release/seal-returns-to-defend-his-crown-on-the-voice/"
     ],
@@ -2578,6 +2789,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Television",
+      "TV programme: The Voice Australia",
+      "Related artist: Joe Jonas",
+      "Talent shows",
+      "Coaches",
+      "Series 7",
       "Source: https://www.nowtolove.com.au/entertainment/reality-tv/the-voice-australia-coaches-history-55862/",
       "Source: https://www.mediaweek.com.au/joe-jonas-the-voice-australia"
     ],
@@ -2601,6 +2817,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Television",
+      "TV programme: The Masked Singer",
+      "Costume: Leopard",
+      "United States",
+      "Talent shows",
+      "Series 2",
       "Source: https://www.youtube.com/watch?v=AoBA5yPQfLY"
     ],
     "dailyEligible": true
@@ -2623,6 +2844,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: 7",
+      "UK albums chart",
+      "Chart positions",
+      "2015",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -2645,6 +2871,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: Standards",
+      "UK albums chart",
+      "Chart positions",
+      "2017",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -2667,6 +2898,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: Best: 1991–2004",
+      "UK albums chart",
+      "Chart positions",
+      "Compilation albums",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -2689,6 +2924,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: System",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -2711,6 +2949,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: Soul",
+      "UK albums chart",
+      "Chart positions",
+      "2008",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -2733,6 +2976,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: 6: Commitment",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -2755,6 +3001,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Amazing",
+      "UK singles chart",
+      "Chart positions",
+      "2007",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -2777,6 +3028,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Secret",
+      "UK singles chart",
+      "Chart positions",
+      "2010",
+      "2010s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -2799,6 +3055,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Concert films",
+      "Video release: One Night to Remember",
+      "Düsseldorf",
+      "Germany",
+      "Filming locations",
+      "2005",
+      "2000s",
       "Source: https://wmg.jp/seal/discography/3183"
     ],
     "dailyEligible": true
@@ -2821,6 +3083,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Concert films",
+      "Video release: One Night to Remember",
+      "Guest act: Vox Artis",
+      "Orchestras",
+      "Live performances",
       "Source: https://wmg.jp/seal/discography/3183",
       "Source: https://www.setlist.fm/setlist/seal/2005/altes-kesselhaus-dusseldorf-germany-1388b921.html"
     ],
@@ -2844,6 +3110,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Cover versions",
+      "Video release: One Night to Remember",
+      "Song: Don't Let It Bring You Down",
+      "Related artist: Neil Young",
+      "Live performances",
       "Source: https://wmg.jp/seal/discography/3183"
     ],
     "dailyEligible": true
@@ -2866,6 +3136,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Cover versions",
+      "Video release: One Night to Remember",
+      "Song: Let Me Sleep Beside You",
+      "Related artist: David Bowie",
+      "DVD releases",
       "Source: https://wmg.jp/seal/discography/3183"
     ],
     "dailyEligible": true
@@ -2888,6 +3162,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Cover versions",
+      "Video release: One Night to Remember",
+      "Song: Everything Will Be Alright",
+      "Related act: The Killers",
+      "Live performances",
       "Source: https://wmg.jp/seal/discography/3183"
     ],
     "dailyEligible": true
@@ -2910,6 +3188,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Compilations",
+      "Album: Hits",
+      "Song: I Am Your Man",
+      "Songwriter: Nickolas Ashford",
+      "Songwriter: Valerie Simpson",
+      "Opening tracks",
+      "2009",
+      "2000s",
       "Source: https://www.allmusic.com/album/hits-mw0001802846",
       "Source: https://www.qobuz.com/us-en/album/hits-seal/0093624969648"
     ],
@@ -2933,6 +3218,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Compilations",
+      "Album: Hits",
+      "Song: Thank You",
+      "Songwriter: Sylvester Stewart",
+      "Closing tracks",
+      "2009",
+      "2000s",
       "Source: https://www.allmusic.com/album/hits-mw0001802846",
       "Source: https://www.qobuz.com/us-en/album/hits-seal/0093624969648"
     ],
@@ -2956,6 +3247,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Songwriting",
+      "Song: Crazy",
+      "Songwriter: Guy Sigsworth",
+      "Writing credits",
       "Source: https://www.allmusic.com/album/hits-mw0001802846",
       "Source: https://www.allmusic.com/album/crazy-mw0000377072"
     ],
@@ -2975,11 +3269,16 @@ const questions = [
     "correctAnswer": "Seal",
     "difficulty": "Easy",
     "tags": [
-      "Seal",
       "Music",
       "Picture Identification",
       "Picture Round",
-      "Artist: Seal"
+      "Depicted person: Seal",
+      "Toronto International Film Festival",
+      "Toronto",
+      "Canada",
+      "Event photography",
+      "2025",
+      "2020s"
     ],
     "picture": {
       "file": "pp_6afe142ae2b6.jpg"
