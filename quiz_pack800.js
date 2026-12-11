@@ -22,6 +22,9 @@ const questions = [
       "Pop",
       "1954",
       "Biography",
+      "Aberdeen",
+      "Scotland",
+      "Birthplaces",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -48,8 +51,9 @@ const questions = [
       "Pop",
       "1954",
       "Biography",
-      "christmas",
-      "birthday",
+      "Christmas",
+      "Birthdays",
+      "Christmas Day",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -76,6 +80,9 @@ const questions = [
       "Pop",
       "1970s",
       "Education",
+      "Royal Academy of Music",
+      "London",
+      "Music education",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox"
     ],
     "dailyEligible": true
@@ -102,6 +109,9 @@ const questions = [
       "Pop",
       "1988",
       "Collaborations",
+      "Song: Put a Little Love in Your Heart",
+      "Co-subject: Al Green",
+      "Duets",
       "Source: https://secondhandsongs.com/performance/2144"
     ],
     "dailyEligible": true
@@ -128,7 +138,12 @@ const questions = [
       "Pop",
       "1988",
       "Film music",
-      "christmas",
+      "Christmas",
+      "Song: Put a Little Love in Your Heart",
+      "Co-subject: Al Green",
+      "Film: Scrooged",
+      "Film soundtracks",
+      "Christmas films",
       "Source: https://secondhandsongs.com/performance/2144"
     ],
     "dailyEligible": true
@@ -155,6 +170,11 @@ const questions = [
       "Pop",
       "1988",
       "US charts",
+      "Song: Put a Little Love in Your Heart",
+      "Co-subject: Al Green",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -181,6 +201,8 @@ const questions = [
       "Pop",
       "1992",
       "Albums",
+      "Album: Diva",
+      "Debut solo albums",
       "Source: https://musicchartsarchive.com/albums/annie-lennox/diva"
     ],
     "dailyEligible": true
@@ -207,6 +229,10 @@ const questions = [
       "Pop",
       "1992",
       "Production",
+      "Album: Diva",
+      "Producer: Stephen Lipson",
+      "Debut solo albums",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/13856621-72e0-4a14-b519-69513aae579f"
     ],
     "dailyEligible": true
@@ -233,6 +259,9 @@ const questions = [
       "Pop",
       "1992",
       "Album tracks",
+      "Album: Diva",
+      "Song: Why",
+      "Opening tracks",
       "Source: https://musicchartsarchive.com/albums/annie-lennox/diva"
     ],
     "dailyEligible": true
@@ -259,6 +288,9 @@ const questions = [
       "Pop",
       "1992",
       "UK charts",
+      "Song: Why",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -285,6 +317,10 @@ const questions = [
       "Pop",
       "1992",
       "Awards",
+      "Song: Why",
+      "MTV Video Music Awards",
+      "Best Female Video",
+      "Award winners",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox"
     ],
     "dailyEligible": true
@@ -311,6 +347,9 @@ const questions = [
       "Pop",
       "1992",
       "B-sides",
+      "Song: Why",
+      "Song: Primitive",
+      "Single pairings",
       "Source: https://www.umdmusic.com/default.asp?Lang=English&Umd=E6185"
     ],
     "dailyEligible": true
@@ -337,6 +376,9 @@ const questions = [
       "Pop",
       "1992",
       "B-sides",
+      "Song: Precious",
+      "Song: Step by Step",
+      "Single pairings",
       "Source: https://en.wikipedia.org/wiki/Precious_(Annie_Lennox_song)"
     ],
     "dailyEligible": true
@@ -363,7 +405,12 @@ const questions = [
       "Pop",
       "1996",
       "Cover versions",
-      "film_music",
+      "Film music",
+      "Song: Step by Step",
+      "Related artist: Whitney Houston",
+      "Film: The Preacher's Wife",
+      "Film soundtracks",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox"
     ],
     "dailyEligible": true
@@ -390,6 +437,9 @@ const questions = [
       "Pop",
       "1992",
       "UK charts",
+      "Song: Walking on Broken Glass",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -416,6 +466,10 @@ const questions = [
       "Pop",
       "1992",
       "B-sides",
+      "Song: Walking on Broken Glass",
+      "Song: Legend in My Living Room",
+      "UK releases",
+      "Vinyl singles",
       "Source: https://atlasrecords.co.uk/products/annie-lennox-walking-on-broken-glass-7-inch-vinyl-051482"
     ],
     "dailyEligible": true
@@ -442,6 +496,10 @@ const questions = [
       "Pop",
       "1992",
       "Music videos",
+      "Song: Walking on Broken Glass",
+      "Actor: Hugh Laurie",
+      "Actor: John Malkovich",
+      "Video appearances",
       "Source: https://en.wikipedia.org/wiki/Walking_on_Broken_Glass"
     ],
     "dailyEligible": true
@@ -468,6 +526,10 @@ const questions = [
       "Pop",
       "1992",
       "Music videos",
+      "Song: Walking on Broken Glass",
+      "Director: Sophie Muller",
+      "Period costumes",
+      "Video direction",
       "Source: https://en.wikipedia.org/wiki/Walking_on_Broken_Glass"
     ],
     "dailyEligible": true
@@ -494,6 +556,10 @@ const questions = [
       "Pop",
       "1992",
       "Music videos",
+      "Song: Walking on Broken Glass",
+      "Related film: Dangerous Liaisons",
+      "Visual influences",
+      "Period costumes",
       "Source: https://en.wikipedia.org/wiki/Walking_on_Broken_Glass"
     ],
     "dailyEligible": true
@@ -520,6 +586,10 @@ const questions = [
       "Pop",
       "1992",
       "Singles",
+      "Song: Cold",
+      "CD singles",
+      "Multi-part singles",
+      "Special editions",
       "Source: https://annie-lennox.com/cold2.htm"
     ],
     "dailyEligible": true
@@ -546,6 +616,10 @@ const questions = [
       "Pop",
       "1992",
       "Live recordings",
+      "Song: Cold",
+      "TV programme: MTV Unplugged",
+      "Live performances",
+      "Acoustic recordings",
       "Source: https://annie-lennox.com/cold2.htm"
     ],
     "dailyEligible": true
@@ -572,6 +646,11 @@ const questions = [
       "Pop",
       "1992",
       "Live recordings",
+      "Song: Cold",
+      "Song: Don't Let Me Down",
+      "Related act: The Beatles",
+      "Cover versions",
+      "CD singles",
       "Source: https://annie-lennox.com/cold2.htm"
     ],
     "dailyEligible": true
@@ -598,6 +677,10 @@ const questions = [
       "Pop",
       "1993",
       "Singles",
+      "Song: Little Bird",
+      "Song: Love Song for a Vampire",
+      "UK releases",
+      "Double A-sides",
       "Source: https://en.wikipedia.org/wiki/Love_Song_for_a_Vampire"
     ],
     "dailyEligible": true
@@ -625,6 +708,10 @@ const questions = [
       "1992",
       "Film music",
       "halloween",
+      "Song: Love Song for a Vampire",
+      "Film: Bram Stoker's Dracula",
+      "Film soundtracks",
+      "Horror films",
       "Source: https://en.wikipedia.org/wiki/Love_Song_for_a_Vampire"
     ],
     "dailyEligible": true
@@ -651,6 +738,10 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "Video release: Diva",
+      "Grammy Awards",
+      "Best Music Video, Long Form",
+      "Award winners",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -677,6 +768,10 @@ const questions = [
       "Pop",
       "1993",
       "Awards",
+      "Album: Diva",
+      "Grammy Awards",
+      "Album of the Year",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -703,6 +798,9 @@ const questions = [
       "Pop",
       "1995",
       "Albums",
+      "Album: Medusa",
+      "Studio albums",
+      "Release order",
       "Source: https://www.legacyrecordings.com/releases/medusa/"
     ],
     "dailyEligible": true
@@ -729,6 +827,9 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Song: No More 'I Love You's'",
+      "Related act: The Lover Speaks",
+      "Original recordings",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -755,6 +856,9 @@ const questions = [
       "Pop",
       "1995",
       "UK charts",
+      "Song: No More 'I Love You's'",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -780,7 +884,11 @@ const questions = [
       "Scottish music",
       "Pop",
       "1995",
-      "near_miss_no_1",
+      "Number-one near misses",
+      "Song: No More 'I Love You's'",
+      "Related artist: Céline Dion",
+      "Related song: Think Twice",
+      "UK singles chart",
       "Source: https://www.officialcharts.com/chart-news/today-in-1995-celine-dion-s-think-twice-finally-reaches-number-1__8100/"
     ],
     "dailyEligible": true
@@ -807,6 +915,11 @@ const questions = [
       "Pop",
       "1995",
       "UK charts",
+      "Song: No More 'I Love You's'",
+      "Related song: Think Twice",
+      "UK singles chart",
+      "Chart duration",
+      "Number-one near misses",
       "Source: https://www.officialcharts.com/chart-news/today-in-1995-celine-dion-s-think-twice-finally-reaches-number-1__8100/"
     ],
     "dailyEligible": true
@@ -833,6 +946,10 @@ const questions = [
       "Pop",
       "1996",
       "Awards",
+      "Song: No More 'I Love You's'",
+      "Grammy Awards",
+      "Best Female Pop Vocal Performance",
+      "Award winners",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -859,6 +976,10 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Album: Medusa",
+      "Song: A Whiter Shade of Pale",
+      "Related act: Procol Harum",
+      "Original recordings",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -885,6 +1006,10 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Album: Medusa",
+      "Song: Waiting in Vain",
+      "Related artist: Bob Marley",
+      "Original recordings",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -911,6 +1036,10 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Album: Medusa",
+      "Song: Train in Vain",
+      "Related act: The Clash",
+      "Original recordings",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -937,6 +1066,10 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Album: Medusa",
+      "Song: Don't Let It Bring You Down",
+      "Related artist: Neil Young",
+      "Writing credits",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -963,6 +1096,10 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Album: Medusa",
+      "Song: The Downtown Lights",
+      "Related act: The Blue Nile",
+      "Original recordings",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -989,6 +1126,10 @@ const questions = [
       "Pop",
       "1995",
       "Cover versions",
+      "Album: Medusa",
+      "Song: Can't Get Next to You",
+      "Related act: The Temptations",
+      "Original recordings",
       "Source: https://en.wikipedia.org/wiki/Medusa_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -1015,6 +1156,10 @@ const questions = [
       "Pop",
       "1995",
       "Collaborations",
+      "Song: Something So Right",
+      "Co-subject: Paul Simon",
+      "Duets",
+      "Single versions",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -1041,6 +1186,9 @@ const questions = [
       "Pop",
       "2003",
       "Albums",
+      "Album: Bare",
+      "Album: Medusa",
+      "Release order",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -1067,6 +1215,9 @@ const questions = [
       "Pop",
       "2003",
       "UK charts",
+      "Album: Bare",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/27445/annie-lennox/"
     ],
     "dailyEligible": true
@@ -1093,6 +1244,9 @@ const questions = [
       "Pop",
       "2003",
       "Album tracks",
+      "Album: Bare",
+      "Song: A Thousand Beautiful Things",
+      "Opening tracks",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -1119,6 +1273,9 @@ const questions = [
       "Pop",
       "2003",
       "Album tracks",
+      "Album: Bare",
+      "Song: Pavement Cracks",
+      "Track listings",
       "Source: https://en.wikipedia.org/wiki/Bare_(Annie_Lennox_album)"
     ],
     "dailyEligible": true
@@ -1145,6 +1302,10 @@ const questions = [
       "Pop",
       "2004",
       "Awards",
+      "Album: Bare",
+      "Grammy Awards",
+      "Best Pop Vocal Album",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -1171,6 +1332,10 @@ const questions = [
       "Pop",
       "2004",
       "Awards",
+      "Song: Into the West",
+      "Academy Awards",
+      "Best Original Song",
+      "Award winners",
       "Source: https://www.oscars.org/oscars/ceremonies/2004"
     ],
     "dailyEligible": true
@@ -1197,6 +1362,9 @@ const questions = [
       "Pop",
       "2003",
       "Film music",
+      "Song: Into the West",
+      "Film: The Lord of the Rings: The Return of the King",
+      "Film soundtracks",
       "Source: https://www.oscars.org/oscars/ceremonies/2004"
     ],
     "dailyEligible": true
@@ -1223,6 +1391,12 @@ const questions = [
       "Pop",
       "2004",
       "Songwriting",
+      "Song: Into the West",
+      "Composer: Howard Shore",
+      "Songwriter: Fran Walsh",
+      "Academy Awards",
+      "Best Original Song",
+      "Award winners",
       "Source: https://www.oscars.org/oscars/ceremonies/2004"
     ],
     "dailyEligible": true
@@ -1249,6 +1423,10 @@ const questions = [
       "Pop",
       "2005",
       "Awards",
+      "Song: Into the West",
+      "Grammy Awards",
+      "Film soundtracks",
+      "Award winners",
       "Source: https://www.grammy.com/artists/annie-lennox/10037/"
     ],
     "dailyEligible": true
@@ -1275,6 +1453,11 @@ const questions = [
       "Pop",
       "2004",
       "Film music",
+      "Song: We'll Be Together",
+      "Co-subject: Sting",
+      "Film: Bridget Jones: The Edge of Reason",
+      "Duets",
+      "Film soundtracks",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
@@ -1301,6 +1484,10 @@ const questions = [
       "Pop",
       "2005",
       "Collaborations",
+      "Song: Hush, Hush, Hush",
+      "Co-subject: Herbie Hancock",
+      "Related album: Possibilities",
+      "Jazz collaborations",
       "Source: https://en.wikipedia.org/wiki/Annie_Lennox_discography"
     ],
     "dailyEligible": true
