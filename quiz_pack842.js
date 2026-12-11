@@ -8116,6 +8116,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Ray of Light",
+      "Engineer: Ted Jensen",
+      "Audio mastering",
+      "Recording credits",
       "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
     ],
     "dailyEligible": true
@@ -8138,6 +8142,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Drowned World/Substitute for Love",
+      "Director: Walter Stern",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=6rsdGjNWiIw",
       "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/"
     ],
@@ -8161,6 +8168,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Drowned World/Substitute for Love",
+      "Related act: The San Sebastian Strings",
+      "Related song: Why I Follow the Tigers",
+      "Sampling",
       "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
       "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493"
     ],
@@ -8184,6 +8195,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Drowned World/Substitute for Love",
+      "Songwriter: Rod McKuen",
+      "Songwriter: Anita Kerr",
+      "Related act: The San Sebastian Strings",
+      "Sampling",
       "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
       "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493"
     ],
@@ -8207,6 +8223,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Regional releases",
+      "Album: Ray of Light",
+      "Song: Has to Be",
+      "Japan",
+      "Bonus tracks",
+      "International editions",
       "Source: https://en.wikipedia.org/wiki/Ray_of_Light",
       "Source: https://store.warnermusic.com.au/ms/products/ray-of-light-cd-2026-japanese-edition"
     ],
@@ -8230,6 +8251,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: The Power of Good-Bye",
+      "Director: Matthew Rolston",
+      "Music video directors",
       "Source: https://www.madonna.com/products/the-power-of-goodbye"
     ],
     "dailyEligible": true
@@ -8252,6 +8276,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: The Power of Good-Bye",
+      "Related actor: Goran Višnjić",
+      "Music video casts",
       "Source: https://www.madonna.com/products/the-power-of-goodbye"
     ],
     "dailyEligible": true
@@ -8274,6 +8301,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: The Power of Good-Bye",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/the-power-of-goodbye"
     ],
     "dailyEligible": true
@@ -8296,6 +8327,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Nothing Really Matters",
+      "Director: Johan Renck",
+      "Music video directors",
       "Source: https://www.madonna.com/products/nothing-really-matters"
     ],
     "dailyEligible": true
@@ -8318,6 +8352,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Nothing Really Matters",
+      "MTV Video Music Awards",
+      "Award nominations",
+      "Special effects",
+      "1999",
+      "1990s",
       "Source: https://www.madonna.com/products/nothing-really-matters"
     ],
     "dailyEligible": true
@@ -8340,6 +8380,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Nothing Really Matters",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/nothing-really-matters"
     ],
     "dailyEligible": true
@@ -8362,6 +8406,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Song: Beautiful Stranger",
+      "Film: Austin Powers: The Spy Who Shagged Me",
+      "Film soundtracks",
+      "1999",
+      "1990s",
       "Source: https://www.madonna.com/products/beautiful-stranger"
     ],
     "dailyEligible": true
@@ -8384,6 +8433,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Beautiful Stranger",
+      "Co-subject: William Orbit",
+      "Songwriting partnerships",
       "Source: https://www.madonna.com/products/beautiful-stranger"
     ],
     "dailyEligible": true
@@ -8406,6 +8458,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Beautiful Stranger",
+      "Director: Brett Ratner",
+      "Music video directors",
       "Source: https://www.madonna.com/products/beautiful-stranger"
     ],
     "dailyEligible": true
@@ -8428,6 +8483,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Beautiful Stranger",
+      "MTV Video Music Awards",
+      "Best Video from a Film",
+      "Award winners",
+      "1999",
+      "1990s",
       "Source: https://www.madonna.com/products/beautiful-stranger"
     ],
     "dailyEligible": true
@@ -8450,6 +8511,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: The Next Best Thing",
+      "Related actor: Rupert Everett",
+      "Film casts",
+      "Acting career",
+      "2000",
+      "2000s",
       "Source: https://www.madonna.com/products/the-next-best-thing",
       "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/"
     ],
@@ -8473,6 +8540,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: The Next Best Thing",
+      "Director: John Schlesinger",
+      "Film directors",
+      "Acting career",
       "Source: https://www.mad-eyes.net/music/the-next-best-thing/",
       "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/"
     ],
@@ -8496,6 +8567,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: The Next Best Thing",
+      "Song: Time Stood Still",
+      "Song: American Pie",
+      "Co-subject: William Orbit",
+      "Film songs",
       "Source: https://www.madonna.com/products/the-next-best-thing",
       "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/"
     ],
@@ -8519,6 +8595,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Film: The Next Best Thing",
+      "Film soundtracks",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://www.mad-eyes.net/music/the-next-best-thing/",
       "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
       "Source: https://www.madonna.com/products/the-next-best-thing"
@@ -8543,6 +8624,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: American Pie",
+      "UK singles chart",
+      "Number-one singles",
+      "Cover versions",
       "Source: https://en.wikipedia.org/wiki/Madonna_singles_discography",
       "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
     ],
@@ -8566,6 +8651,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Music",
+      "Producer: Mirwais Ahmadzaï",
+      "Recording credits",
+      "2000",
+      "2000s",
       "Source: https://www.madonna.com/products/music"
     ],
     "dailyEligible": true
@@ -8588,6 +8678,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "BRIT Awards",
+      "International Female Solo Artist",
+      "Award winners",
+      "Career milestones",
+      "2001",
+      "2000s",
       "Source: https://www.madonna.com/products/music",
       "Source: https://www.madonna.com/blogs/news/tagged/february_2001"
     ],
@@ -8611,6 +8707,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Don't Tell Me",
+      "Songwriter: Joe Henry",
+      "Family",
+      "Song adaptations",
       "Source: https://www.madonna.com/products/dont-tell-me"
     ],
     "dailyEligible": true
@@ -8633,6 +8733,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Don't Tell Me",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/dont-tell-me",
       "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/"
     ],
@@ -8656,6 +8759,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Don't Tell Me",
+      "Director: Jean-Baptiste Mondino",
+      "Cowboys",
+      "Music video directors",
       "Source: https://www.madonna.com/products/dont-tell-me"
     ],
     "dailyEligible": true
@@ -8678,6 +8785,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Music",
+      "Engineer: Tim Young",
+      "Audio mastering",
+      "2000",
+      "2000s",
       "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566"
     ],
     "dailyEligible": true
@@ -8700,6 +8812,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Music",
+      "Engineer: Mark Stent",
+      "Alias: Spike",
+      "Audio mixing",
       "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566"
     ],
     "dailyEligible": true
@@ -8722,6 +8838,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: What It Feels Like for a Girl",
+      "Director: Guy Ritchie",
+      "Music video directors",
       "Source: https://www.madonna.com/products/what-it-feels-like-for-a-girl"
     ],
     "dailyEligible": true
@@ -8744,6 +8863,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Video releases",
+      "Song: Music",
+      "DVD singles",
+      "Music videos",
+      "Career milestones",
       "Source: https://www.madonna.com/products/single-music"
     ],
     "dailyEligible": true
@@ -8766,6 +8889,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Drowned World Tour",
+      "Barcelona",
+      "Spain",
+      "Tour opening shows",
+      "2001",
+      "2000s",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
       "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html"
     ],
@@ -8789,6 +8918,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Drowned World Tour",
+      "Venue: Palau Sant Jordi",
+      "Tour opening shows",
+      "2001",
+      "2000s",
       "Source: https://drownedmadonna.com/tours/drowned-world-tour",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
       "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html"
@@ -8813,6 +8947,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Tour: Drowned World Tour",
+      "Venue: The Palace of Auburn Hills",
+      "TV programme: HBO concert special",
+      "Filming locations",
       "Source: https://drownedmadonna.com/tours/drowned-world-tour",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
     ],
@@ -8836,6 +8974,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Concert films",
+      "Tour: Drowned World Tour",
+      "TV network: HBO",
+      "Concert broadcasts",
+      "2001",
+      "2000s",
       "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
     ],
@@ -8859,6 +9002,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Drowned World Tour",
+      "Song: Holiday",
+      "Song: La Isla Bonita",
+      "Setlists",
+      "Early singles",
       "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
       "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html"
@@ -8883,6 +9031,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Drowned World Tour",
+      "Los Angeles",
+      "United States",
+      "Tour closing shows",
+      "2001",
+      "2000s",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
     ],
     "dailyEligible": true
@@ -8905,6 +9059,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Tours",
+      "Tour: Drowned World Tour",
+      "Album: Ray of Light",
+      "Album: Music",
+      "Setlists",
       "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
       "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/"
     ],
@@ -8928,6 +9086,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Music",
+      "Song: Gone",
+      "US releases",
+      "Closing tracks",
+      "Track sequencing",
       "Source: https://www.madonna.com/products/music"
     ],
     "dailyEligible": true
@@ -8950,6 +9113,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Music",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Number-one singles",
+      "Chart duration",
+      "2000",
+      "2000s",
       "Source: https://www.madonna.com/products/music",
       "Source: https://chartiversary.com/songs/music--madonna/"
     ],
@@ -8973,6 +9143,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: What It Feels Like for a Girl",
+      "Related actor: Charlotte Gainsbourg",
+      "Sampling",
+      "Spoken dialogue",
       "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
       "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)"
     ],
@@ -8996,6 +9170,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: What It Feels Like for a Girl",
+      "Film: The Cement Garden",
+      "Sampling",
+      "Spoken dialogue",
+      "1993",
+      "1990s",
       "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
       "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)"
     ],
@@ -9019,6 +9199,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: What It Feels Like for a Girl",
+      "Songwriter: David Torn",
+      "Sampling",
+      "Writing credits",
       "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
       "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
       "Source: https://musicbrainz.org/release/2bf6f4ba-92dc-3794-985e-48bedce2f30f"
@@ -9043,6 +9227,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Album: GHV2",
+      "Compilation albums",
+      "UK albums chart",
+      "Chart positions",
+      "2001",
+      "2000s",
       "Source: https://www.madonna.com/products/ghv2"
     ],
     "dailyEligible": true
@@ -9065,6 +9255,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Compilations",
+      "Album: GHV2",
+      "Song: Take a Bow",
+      "UK singles chart",
+      "Top 10 singles",
+      "Compilation albums",
       "Source: https://www.madonna.com/products/ghv2",
       "Source: https://www.officialcharts.com/songs/madonna-take-a-bow/"
     ],
@@ -9088,6 +9283,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Compilations",
+      "Album: GHV2",
+      "Compilation albums",
+      "Track selection",
+      "Previously released recordings",
       "Source: https://www.madonna.com/products/ghv2"
     ],
     "dailyEligible": true
@@ -9110,6 +9309,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Die Another Day",
+      "Director: Traktor",
+      "Music video directors",
       "Source: https://www.madonna.com/products/die-another-day"
     ],
     "dailyEligible": true
@@ -9132,6 +9334,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Die Another Day",
+      "Co-subject: Mirwais Ahmadzaï",
+      "Songwriting partnerships",
+      "Film songs",
       "Source: https://www.mi6-hq.com/sections/movies/dad_music",
       "Source: https://www.madonna.com/products/die-another-day"
     ],
@@ -9155,6 +9361,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Die Another Day",
+      "Arranger: Michel Colombier",
+      "String arrangements",
+      "Recording credits",
       "Source: https://www.mad-eyes.net/news/2002/02_10.htm",
       "Source: https://www.madonna.com/products/die-another-day"
     ],
@@ -9178,6 +9388,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Die Another Day",
+      "UK singles chart",
+      "Chart positions",
+      "Film songs",
       "Source: https://www.officialcharts.com/songs/madonna-die-another-day/"
     ],
     "dailyEligible": true
@@ -9200,6 +9414,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Swept Away",
+      "Director: Guy Ritchie",
+      "Film remakes",
+      "Acting career",
+      "2002",
+      "2000s",
       "Source: https://goldenglobes.com/person/madonna/",
       "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography"
     ],
@@ -9223,6 +9443,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Swept Away",
+      "Related director: Lina Wertmüller",
+      "Film remakes",
+      "Original films",
+      "1974",
+      "1970s",
       "Source: https://goldenglobes.com/person/madonna/",
       "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
       "Source: https://silver.afi.com/movies/detail/0100001489/"
@@ -9247,6 +9473,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Swept Away",
+      "Related actor: Adriano Giannini",
+      "Film casts",
+      "Acting career",
+      "2002",
+      "2000s",
       "Source: https://www.mad-eyes.net/news/2002/02_09.htm",
       "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography"
     ],
@@ -9270,6 +9502,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Album: American Life",
+      "Song: Nothing Fails",
+      "Songwriter: Guy Sigsworth",
+      "Songwriter: Jem Griffiths",
+      "Writing credits",
       "Source: https://www.madonna.com/products/american-life"
     ],
     "dailyEligible": true
@@ -9292,6 +9529,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: X-Static Process",
+      "Co-subject: Stuart Price",
+      "Songwriting partnerships",
       "Source: https://www.madonna.com/products/american-life"
     ],
     "dailyEligible": true
@@ -9314,6 +9554,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Easy Ride",
+      "Co-subject: Monte Pittman",
+      "Guitar",
+      "Songwriting partnerships",
       "Source: https://www.madonna.com/products/american-life"
     ],
     "dailyEligible": true
@@ -9336,6 +9580,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: American Life",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/songs/madonna-american-life/"
     ],
     "dailyEligible": true
@@ -9358,6 +9605,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Hollywood",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/songs/madonna-hollywood/"
     ],
     "dailyEligible": true
@@ -9380,6 +9630,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Love Profusion",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/songs/madonna-love-profusion/"
     ],
     "dailyEligible": true
@@ -9402,6 +9655,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: American Life",
+      "Director: Jonas Åkerlund",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=LYduJw5LyFM"
     ],
     "dailyEligible": true
@@ -9424,6 +9680,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Hollywood",
+      "Photographer: Guy Bourdin",
+      "Music video inspiration",
+      "Photography",
       "Source: https://drownedmadonna.com/videos/hollywood"
     ],
     "dailyEligible": true
@@ -9446,6 +9706,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Love Profusion",
+      "Director: Luc Besson",
+      "Music video directors",
       "Source: https://www.imdb.com/title/tt6674032/",
       "Source: https://en.wikipedia.org/wiki/Love_Profusion"
     ],
