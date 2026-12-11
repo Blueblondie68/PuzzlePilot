@@ -17001,6 +17001,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Song: Believe",
+      "Album: Made in England",
+      "Grammy Awards",
+      "Award nominations",
+      "1996",
+      "1990s",
+      "Best Male Pop Vocal Performance",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -17024,6 +17031,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Song: Philadelphia Freedom",
+      "Co-subject: Backstreet Boys",
+      "Grammy Awards",
+      "Live performances",
+      "2000",
+      "2000s",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -17047,6 +17060,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Album: Songs from the West Coast",
+      "Grammy Awards",
+      "Award nominations",
+      "Best Pop Vocal Album",
+      "2001",
+      "2002",
+      "2000s",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -17070,6 +17090,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Song: Original Sin",
+      "Grammy Awards",
+      "Award nominations",
+      "Best Male Pop Vocal Performance",
+      "2003",
+      "2000s",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -17093,6 +17119,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Song: Sorry Seems to Be the Hardest Word",
+      "Co-subject: Ray Charles",
+      "Grammy Awards",
+      "Award nominations",
+      "Duets",
+      "2005",
+      "2000s",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -17116,6 +17149,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Album: Montero",
+      "Related artist: Lil Nas X",
+      "Grammy Awards",
+      "Award nominations",
+      "Album of the Year",
+      "2022",
+      "2020s",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -17139,6 +17179,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Album: Who Believes in Angels?",
+      "Co-subject: Brandi Carlile",
+      "Grammy Awards",
+      "Award nominations",
+      "Best Traditional Pop Vocal Album",
+      "2026",
+      "2020s",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -17162,6 +17209,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Song: Never Too Late",
+      "Film: Elton John: Never Too Late",
+      "Grammy Awards",
+      "Award nominations",
+      "Film soundtracks",
+      "Best Song Written for Visual Media",
+      "2026",
+      "2020s",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -17185,6 +17240,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Song: The Heart of Every Girl",
+      "Film: Mona Lisa Smile",
+      "Co-subject: Bernie Taupin",
+      "Golden Globe Awards",
+      "Award nominations",
+      "Film soundtracks",
+      "2004",
+      "2000s",
       "Source: https://goldenglobes.com/person/elton-john/"
     ],
     "dailyEligible": true
@@ -17208,6 +17271,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "Song: Hello Hello",
+      "Film: Gnomeo & Juliet",
+      "Golden Globe Awards",
+      "Award nominations",
+      "Film soundtracks",
+      "2012",
+      "2010s",
       "Source: https://goldenglobes.com/person/elton-john/"
     ],
     "dailyEligible": true
@@ -17231,6 +17301,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "UK music",
+      "UK singles chart",
+      "Official Charts",
+      "Chart records",
+      "Top 10 singles",
+      "2021",
+      "2020s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17254,6 +17331,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Music videos",
+      "Song: Ghetto Gospel",
+      "Related artist: 2Pac",
+      "Director: Nzingha Stewart",
+      "Music video directors",
+      "Sampling",
+      "2005",
+      "2000s",
       "Source: https://www.dailymotion.com/video/x5ih55x",
       "Source: https://www.imdb.com/title/tt11891008/fullcredits/",
       "Source: https://mubi.com/en/us/films/2pac-ghetto-gospel-mv"
@@ -17279,6 +17363,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Tiny Dancer",
+      "Related artist: Ironik",
+      "Related artist: Chipmunk",
+      "UK singles chart",
+      "Cover versions",
+      "2009",
+      "2000s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17302,6 +17393,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Production",
+      "Song: Sorry Seems to Be the Hardest Word",
+      "Co-subject: Blue",
+      "Producer: StarGate",
+      "Cover versions",
+      "2002",
+      "2000s",
       "Source: https://www.youtube.com/watch?v=hTRXTOmFMtg",
       "Source: https://www.qobuz.com/fr-fr/album/one-love-blue/0724354394355"
     ],
@@ -17326,6 +17423,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Live Like Horses",
+      "Co-subject: Luciano Pavarotti",
+      "Duets",
+      "UK singles chart",
+      "1996",
+      "1990s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17349,6 +17452,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Sad Songs (Say So Much)",
+      "UK singles chart",
+      "Chart positions",
+      "UK music",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17372,6 +17479,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Blue Eyes",
+      "UK singles chart",
+      "Chart positions",
+      "UK music",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17395,6 +17506,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Pinball Wizard",
+      "UK singles chart",
+      "Chart positions",
+      "Cover versions",
+      "UK music",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17418,6 +17534,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Sausage Rolls for Everyone",
+      "Co-subject: LadBaby",
+      "Co-subject: Ed Sheeran",
+      "UK singles chart",
+      "Christmas number ones",
+      "Charity singles",
+      "2021",
+      "2020s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/",
       "Source: https://www.officialcharts.com/songs/ladbaby-ft-sheeranelton-john-sausage-rolls-for-everyone/"
     ],
@@ -17442,6 +17566,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Hold Me Closer",
+      "UK singles chart",
+      "Chart debuts",
+      "Chart positions",
+      "2022",
+      "2020s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-and-britney-spears-hold-me-closer-earns-uks-highest-new-entry-of-the-week-as-eltons-diamonds-crosses-1-million-milestone__37323/",
       "Source: https://www.officialcharts.com/songs/elton-john-britney-spears-hold-me-closer/"
     ],
@@ -17466,6 +17596,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Album: Diamonds",
+      "Compilation albums",
+      "UK albums chart",
+      "Number-one albums",
+      "2017",
+      "2025",
+      "2020s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-diamonds-number-1-album/"
     ],
     "dailyEligible": true
@@ -17489,6 +17626,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musical theatre",
+      "Musical: Billy Elliot",
+      "Tony Awards",
+      "Award winners",
+      "Related person: David Alvarez",
+      "Related person: Trent Kowalik",
+      "Related person: Kiril Kulish",
+      "2009",
+      "2000s",
       "Source: https://www.tonyawards.com/history/year-by-year/2009/"
     ],
     "dailyEligible": true
@@ -17512,6 +17657,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musical theatre",
+      "Musical: Tammy Faye",
+      "Co-subject: Jake Shears",
+      "Lyricists",
+      "Related act: Scissor Sisters",
+      "Songwriting partnerships",
       "Source: https://almeida.co.uk/whats-on/tammy-faye/"
     ],
     "dailyEligible": true
@@ -17535,6 +17685,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musical theatre",
+      "Musical: Tammy Faye",
+      "Co-subject: James Graham",
+      "Musical theatre book writers",
       "Source: https://almeida.co.uk/whats-on/tammy-faye/"
     ],
     "dailyEligible": true
@@ -17558,6 +17711,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musical theatre",
+      "Musical: Tammy Faye",
+      "Venue: Almeida Theatre",
+      "World premieres",
+      "London theatre",
+      "2022",
+      "2020s",
       "Source: https://almeida.co.uk/whats-on/tammy-faye/"
     ],
     "dailyEligible": true
@@ -17581,6 +17740,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musical theatre",
+      "Musical: Tammy Faye",
+      "Director: Rupert Goold",
+      "Stage directors",
+      "Original productions",
       "Source: https://almeida.co.uk/whats-on/tammy-faye/"
     ],
     "dailyEligible": true
@@ -17604,6 +17767,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musical theatre",
+      "Musical: Tammy Faye",
+      "Related person: Katie Brayben",
+      "Original casts",
+      "Stage actors",
       "Source: https://almeida.co.uk/whats-on/tammy-faye/",
       "Source: https://www.whatsonstage.com/news/lead-casting-and-details-confirmed-for-tammy-faye-on-broadway_1586631/"
     ],
@@ -17628,6 +17795,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musical theatre",
+      "Musical: Tammy Faye",
+      "Related person: Andrew Rannells",
+      "Character: Jim Bakker",
+      "London theatre",
+      "Original casts",
+      "2022",
+      "2020s",
       "Source: https://almeida.co.uk/whats-on/tammy-faye/",
       "Source: https://www.whatsonstage.com/news/lead-casting-and-details-confirmed-for-tammy-faye-on-broadway_1586631/"
     ],
@@ -17652,6 +17826,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Musical theatre",
+      "Musical: Tammy Faye",
+      "Related person: Christian Borle",
+      "Character: Jim Bakker",
+      "Broadway",
+      "Stage actors",
       "Source: https://almeida.co.uk/whats-on/tammy-faye-broadway/",
       "Source: https://broadwaydirect.com/tammy-faye-announces-full-broadway-cast/"
     ],
@@ -17676,6 +17855,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Honours",
+      "Songwriters Hall of Fame",
+      "Johnny Mercer Award",
+      "Co-subject: Bernie Taupin",
+      "Award winners",
+      "2013",
+      "2010s",
       "Source: https://www.ram.ac.uk/profile/elton-john"
     ],
     "dailyEligible": true
@@ -17699,6 +17884,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Honours",
+      "France",
+      "Order of Arts and Letters",
+      "Cultural honours",
+      "1993",
+      "1990s",
       "Source: https://www.ram.ac.uk/profile/elton-john"
     ],
     "dailyEligible": true
@@ -17722,6 +17912,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "Song: Cold Heart",
+      "Song: Where's the Shoorah?",
+      "Album: Blue Moves",
+      "Co-subject: Dua Lipa",
+      "Sampling",
       "Source: https://www.eltonjohn.com/stories/cold-heart-pnau-remix-ten-facts"
     ],
     "dailyEligible": true
@@ -17745,6 +17940,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "Song: Cold Heart",
+      "Director: Raman Djafari",
+      "Music videos",
+      "Animation",
+      "Music video directors",
       "Source: https://www.eltonjohn.com/stories/cold-heart-pnau-remix-ten-facts"
     ],
     "dailyEligible": true
@@ -17768,6 +17968,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "Song: Whenever",
+      "Co-subject: Nick Littlemore",
+      "Related act: Cirque du Soleil",
+      "Production: Zarkana",
+      "Songwriting partnerships",
       "Source: https://www.eltonjohn.com/stories/cold-heart-pnau-remix-ten-facts"
     ],
     "dailyEligible": true
@@ -17791,6 +17996,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "Song: Love Again",
+      "Co-subject: Dua Lipa",
+      "Elton John AIDS Foundation",
+      "Live performances",
+      "Charity events",
+      "2021",
+      "2020s",
       "Source: https://www.eltonjohn.com/stories/cold-heart-pnau-remix-ten-facts"
     ],
     "dailyEligible": true
@@ -17814,6 +18026,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Cold Heart",
+      "UK singles chart",
+      "Chart debuts",
+      "Chart positions",
+      "2021",
+      "2020s",
       "Source: https://www.officialcharts.com/songs/elton-john-dua-lipa-cold-heart/"
     ],
     "dailyEligible": true
@@ -17837,6 +18055,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Merry Christmas",
+      "Co-subject: Ed Sheeran",
+      "UK singles chart",
+      "Number-one singles",
+      "Christmas songs",
+      "2021",
+      "2020s",
       "Source: https://www.officialcharts.com/artist/21478/elton-john/",
       "Source: https://www.eltonjohn.com/stories/10-things-about-diamonds"
     ],
@@ -17861,6 +18086,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Your Song",
+      "UK singles chart",
+      "Chart positions",
+      "1971",
+      "1970s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17884,6 +18114,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Rocket Man",
+      "UK singles chart",
+      "Chart positions",
+      "1972",
+      "1970s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17907,6 +18142,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Crocodile Rock",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17930,6 +18168,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Daniel",
+      "UK singles chart",
+      "Chart positions",
+      "1973",
+      "1970s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17953,6 +18196,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: I'm Still Standing",
+      "UK singles chart",
+      "Chart positions",
+      "1983",
+      "1980s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17976,6 +18224,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Nikita",
+      "UK singles chart",
+      "Chart positions",
+      "1985",
+      "1980s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -17999,6 +18252,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Candle in the Wind",
+      "UK singles chart",
+      "Chart positions",
+      "Live recordings",
+      "1987",
+      "1980s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -18022,6 +18281,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: The One",
+      "UK singles chart",
+      "Chart positions",
+      "1992",
+      "1990s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -18045,6 +18309,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: Don't Go Breaking My Heart",
+      "Co-subject: RuPaul",
+      "Duets",
+      "UK singles chart",
+      "Chart positions",
+      "1994",
+      "1990s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -18068,6 +18339,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charts",
+      "Song: I Want Love",
+      "UK singles chart",
+      "Chart positions",
+      "2001",
+      "2000s",
       "Source: https://www.officialcharts.com/chart-news/elton-john-sets-new-official-uk-chart-record-as-the-first-artist-to-score-a-top-10-single-in-six-different-decades__34213/"
     ],
     "dailyEligible": true
@@ -18091,6 +18367,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: Honky Château",
+      "Billboard 200",
+      "US charts",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.eltonjohn.com/discography/honky-chateau-2",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
@@ -18115,6 +18396,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: Honky Château",
+      "Song: Hercules",
+      "Album tracks",
+      "Track sequencing",
       "Source: https://www.eltonjohn.com/discography/honky-chateau-2",
       "Source: https://www.eltonjohn.com/stories/the-making-of-honky-chateau"
     ],
@@ -18139,6 +18424,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: Captain Fantastic and the Brown Dirt Cowboy",
+      "Billboard 200",
+      "US charts",
+      "Chart records",
+      "Number-one albums",
+      "Chart debuts",
       "Source: https://www.eltonjohn.com/discography/captain-fantastic-and-the-brown-dirt-cowboy"
     ],
     "dailyEligible": true
@@ -18162,6 +18453,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: Captain Fantastic and the Brown Dirt Cowboy",
+      "Arranger: Gene Page",
+      "Orchestral arrangements",
+      "Recording credits",
       "Source: https://www.eltonjohn.com/discography/captain-fantastic-and-the-brown-dirt-cowboy"
     ],
     "dailyEligible": true
@@ -18185,6 +18480,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Missing title",
+      "Song: Tell Me When the Whistle Blows",
+      "Missing words",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/captain-fantastic-and-the-brown-dirt-cowboy"
     ],
     "dailyEligible": true
@@ -18208,6 +18506,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Missing title",
+      "Song: Tower of Babel",
+      "Missing words",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/captain-fantastic-and-the-brown-dirt-cowboy"
     ],
     "dailyEligible": true
@@ -18230,7 +18531,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Charts",
+      "Song: Sorry Seems to Be the Hardest Word",
+      "Billboard Hot 100",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/blue-moves"
     ],
     "dailyEligible": true
@@ -18254,6 +18559,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: Blue Moves",
+      "Recording studio: Eastern Sound",
+      "Toronto",
+      "Canada",
+      "Recording sessions",
       "Source: https://www.eltonjohn.com/discography/blue-moves",
       "Source: https://www.eltonjohn.com/stories/blue-moves-celebrates-an-anniversary"
     ],
@@ -18278,6 +18588,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Missing title",
+      "Song: Between Seventeen and Twenty",
+      "Missing words",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/blue-moves"
     ],
     "dailyEligible": true
@@ -18301,6 +18614,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Missing title",
+      "Song: Shoulder Holster",
+      "Missing words",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/blue-moves"
     ],
     "dailyEligible": true
@@ -18324,6 +18640,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: The Fox",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/the-fox",
       "Source: https://www.officialcharts.com/albums/elton-john-the-fox/"
     ],
@@ -18348,6 +18667,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Missing title",
+      "Song: Heels of the Wind",
+      "Missing words",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/the-fox"
     ],
     "dailyEligible": true
@@ -18371,6 +18693,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: Jump Up!",
+      "Producer: Chris Thomas",
+      "Recording credits",
+      "Music production",
       "Source: https://www.eltonjohn.com/discography/jump-up"
     ],
     "dailyEligible": true
@@ -18394,6 +18720,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: Jump Up!",
+      "Billboard 200",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/jump-up"
     ],
     "dailyEligible": true
@@ -18417,6 +18747,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Missing title",
+      "Song: Spiteful Child",
+      "Missing words",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/jump-up"
     ],
     "dailyEligible": true
@@ -18440,6 +18773,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: Breaking Hearts",
+      "Recording studio: 301 Studios",
+      "Sydney",
+      "Australia",
+      "Overdubs",
+      "Recording sessions",
       "Source: https://www.eltonjohn.com/discography/breaking-hearts"
     ],
     "dailyEligible": true
@@ -18463,6 +18802,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "Album: Breaking Hearts",
+      "Billboard 200",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/breaking-hearts"
     ],
     "dailyEligible": true
@@ -18486,6 +18829,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "Album: The Lockdown Sessions",
+      "Song: Chosen Family",
+      "Co-subject: Rina Sawayama",
+      "Duets",
       "Source: https://thelockdownsessions.eltonjohn.com/",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
@@ -18510,6 +18857,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "Album: The Lockdown Sessions",
+      "Song: One of Me",
+      "Co-subject: Lil Nas X",
+      "Album tracks",
       "Source: https://thelockdownsessions.eltonjohn.com/",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
@@ -18534,6 +18885,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "Album: The Lockdown Sessions",
+      "Song: Finish Line",
+      "Co-subject: Stevie Wonder",
+      "Duets",
       "Source: https://thelockdownsessions.eltonjohn.com/",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
@@ -18558,6 +18913,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "Album: The Lockdown Sessions",
+      "Song: Simple Things",
+      "Co-subject: Brandi Carlile",
+      "Duets",
       "Source: https://thelockdownsessions.eltonjohn.com/",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
@@ -18577,11 +18936,15 @@ const questions = [
     "correctAnswer": "Elton John",
     "difficulty": "Easy",
     "tags": [
-      "Elton John",
       "Music",
       "Picture Identification",
       "Picture Round",
-      "Artist: Elton John"
+      "Depicted person: Elton John",
+      "Portraits",
+      "Piano",
+      "Netherlands",
+      "1971",
+      "1970s"
     ],
     "picture": {
       "file": "pp_944e45ed6f7b.jpg"
@@ -18602,11 +18965,17 @@ const questions = [
     "correctAnswer": "Bernie Taupin",
     "difficulty": "Medium",
     "tags": [
-      "Bernie Taupin",
       "Music",
       "Picture Identification",
       "Picture Round",
-      "Artist: Bernie Taupin"
+      "Depicted person: Bernie Taupin",
+      "Related artist: Elton John",
+      "Lyricists",
+      "Songwriting partnerships",
+      "Film: The Union",
+      "Tribeca Film Festival",
+      "2011",
+      "2010s"
     ],
     "picture": {
       "file": "pp_90087bb74dbf.jpg"
@@ -18627,11 +18996,16 @@ const questions = [
     "correctAnswer": "Davey Johnstone",
     "difficulty": "Hard",
     "tags": [
-      "Davey Johnstone",
       "Music",
       "Picture Identification",
       "Picture Round",
-      "Artist: Davey Johnstone"
+      "Depicted person: Davey Johnstone",
+      "Related artist: Elton John",
+      "Touring musicians",
+      "Guitar",
+      "Les Paul",
+      "2008",
+      "2000s"
     ],
     "picture": {
       "file": "pp_4e68ca5eb781.jpg"
@@ -18652,11 +19026,17 @@ const questions = [
     "correctAnswer": "Nigel Olsson",
     "difficulty": "Hard",
     "tags": [
-      "Nigel Olsson",
       "Music",
       "Picture Identification",
       "Picture Round",
-      "Artist: Nigel Olsson"
+      "Depicted person: Nigel Olsson",
+      "Related artist: Elton John",
+      "Touring musicians",
+      "Drums",
+      "Concert photography",
+      "Birmingham, Alabama",
+      "2007",
+      "2000s"
     ],
     "picture": {
       "file": "pp_18ac690a6097.jpg"
@@ -18677,11 +19057,18 @@ const questions = [
     "correctAnswer": "Ray Cooper",
     "difficulty": "Hard",
     "tags": [
-      "Ray Cooper",
       "Music",
       "Picture Identification",
       "Picture Round",
-      "Artist: Ray Cooper"
+      "Depicted person: Ray Cooper",
+      "Related artist: Elton John",
+      "Touring musicians",
+      "Percussion",
+      "Congas",
+      "Concert photography",
+      "Hawaii",
+      "2010",
+      "2010s"
     ],
     "picture": {
       "file": "pp_2bd9e7d96a22.jpg"
