@@ -19,6 +19,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Biography",
+      "London",
+      "United Kingdom",
+      "Birthplaces",
+      "Early life",
       "Source: https://www.rhino.com/aod/seal-1991-seal",
       "Source: https://www.allmusic.com/artist/seal-mn0000576718"
     ],
@@ -42,6 +46,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Record labels",
+      "Record label: ZTT",
+      "Song: Killer",
+      "Recording contracts",
+      "Career milestones",
       "Source: https://www.rhino.com/article/may-1991-seal-debuts-at-1-on-the-uk-charts-with-seal"
     ],
     "dailyEligible": true
@@ -64,6 +72,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Album: Seal (1991)",
+      "Producer: Trevor Horn",
+      "Debut albums",
+      "Recording credits",
+      "1991",
+      "1990s",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://media.rhino.com/press-release/debut-deluxe-edition-4cd2lp"
     ],
@@ -87,6 +101,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Crazy",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -109,6 +126,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "US charts",
+      "Song: Crazy",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.allmusic.com/artist/seal-mn0000576718",
       "Source: https://www.chartreign.com/artist/seal?chart=billboard-hot-100"
     ],
@@ -132,6 +153,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: Seal (1991)",
+      "UK albums chart",
+      "Number-one albums",
+      "Chart debuts",
+      "Debut albums",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
@@ -155,6 +181,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: Seal (1991)",
+      "Song: The Beginning",
+      "Opening tracks",
+      "Track sequencing",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://media.rhino.com/press-release/debut-deluxe-edition-4cd2lp"
     ],
@@ -178,6 +208,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: Seal (1991)",
+      "Song: Violet",
+      "Closing tracks",
+      "Track sequencing",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://media.rhino.com/press-release/debut-deluxe-edition-4cd2lp"
     ],
@@ -201,6 +235,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Singles",
+      "Album: Seal (1991)",
+      "Song: Future Love Paradise",
+      "Single releases",
+      "Release order",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://media.rhino.com/press-release/debut-deluxe-edition-4cd2lp"
     ],
@@ -224,6 +262,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "EP: Future Love EP",
+      "UK singles chart",
+      "Chart positions",
+      "1991",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -246,6 +289,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "EP: Killer",
+      "Song: Killer",
+      "UK singles chart",
+      "Chart positions",
+      "1991",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -268,6 +317,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Remixes",
+      "Album: Seal (1991)",
+      "Song: Killer",
+      "Remixer: William Orbit",
+      "Deluxe editions",
+      "Dub mixes",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://media.rhino.com/press-release/debut-deluxe-edition-4cd2lp"
     ],
@@ -291,6 +345,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Remixes",
+      "Song: The Beginning",
+      "Remix: Giro E Giro Mix",
+      "Remix titles",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://media.rhino.com/press-release/debut-deluxe-edition-4cd2lp"
     ],
@@ -314,6 +371,14 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Tours",
+      "Album: Seal (1991)",
+      "Venue: The Point Theatre",
+      "Dublin",
+      "Ireland",
+      "Live recordings",
+      "Deluxe editions",
+      "1991",
+      "1990s",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://media.rhino.com/press-release/debut-deluxe-edition-4cd2lp"
     ],
@@ -337,6 +402,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Live recordings",
+      "Album: Seal (1991)",
+      "Song: Hey Joe",
+      "Dublin",
+      "Cover versions",
+      "Deluxe editions",
+      "1991",
+      "1990s",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://media.rhino.com/press-release/debut-deluxe-edition-4cd2lp"
     ],
@@ -360,6 +432,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "B-sides and rarities",
+      "Album: Seal (1991)",
+      "Song: A Minor Groove",
+      "Dublin",
+      "Live performances",
+      "Deluxe editions",
+      "1991",
+      "1990s",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-1991-debut-album-seal",
       "Source: https://media.rhino.com/press-release/debut-deluxe-edition-4cd2lp"
     ],
@@ -383,6 +462,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "BRIT Awards",
+      "British Album",
+      "Award winners",
+      "Related artist: Cilla Black",
+      "Award presenters",
+      "1992",
+      "1990s",
       "Source: https://www.youtube.com/watch?v=bS8m1x-Dtrc"
     ],
     "dailyEligible": true
@@ -405,6 +491,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "BRIT Awards",
+      "British Male",
+      "Award winners",
+      "Related artist: Mike Rutherford",
+      "Award presenters",
+      "1992",
+      "1990s",
       "Source: https://www.youtube.com/watch?v=TMKFxvg2FHw"
     ],
     "dailyEligible": true
@@ -427,6 +520,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "Song: Killer",
+      "BRIT Awards",
+      "British Video",
+      "Award winners",
+      "1992",
+      "1990s",
       "Source: https://www.imdb.com/event/ev0000122/1992/1/",
       "Source: https://www.brits.co.uk/history/the-brits-1992/",
       "Source: https://findatwiki.com/Seal_%28musician%29"
@@ -451,6 +550,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Prayer for the Dying",
+      "UK singles chart",
+      "Chart positions",
+      "1994",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -473,6 +577,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Kiss from a Rose",
+      "Song: I'm Alive",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -495,6 +603,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "Song: Kiss from a Rose",
+      "Grammy Awards",
+      "Record of the Year",
+      "Award winners",
+      "1996",
+      "1990s",
       "Source: https://www.grammy.com/awards/38th-annual-grammy-awards/",
       "Source: https://www.grammy.com/artists/seal/6331/"
     ],
@@ -518,6 +632,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Film soundtracks",
+      "Song: Kiss from a Rose",
+      "Film: Batman Forever",
+      "Film songs",
+      "1995",
+      "1990s",
       "Source: https://www.youtube.com/watch?v=hDd2G_V1rzc",
       "Source: https://store.rhino.com/products/seal-deluxe-edition-2cd-blu-ray"
     ],
@@ -541,6 +660,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Album: Seal (1994)",
+      "Producer: Trevor Horn",
+      "Recording credits",
+      "1994",
+      "1990s",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
     "dailyEligible": true
@@ -563,6 +687,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Collaborations",
+      "Album: Seal (1994)",
+      "Song: If I Could",
+      "Co-subject: Joni Mitchell",
+      "Duets",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
     "dailyEligible": true
@@ -585,6 +713,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Collaborations",
+      "Album: Seal (1994)",
+      "Song: Bring It On",
+      "Guest act: Wendy and Lisa",
+      "Related artist: Prince",
+      "Recording credits",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
     "dailyEligible": true
@@ -607,6 +740,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: Seal (1994)",
+      "Track counts",
+      "Studio albums",
+      "1994",
+      "1990s",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
     "dailyEligible": true
@@ -629,6 +767,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Reissues",
+      "Album: Seal (1994)",
+      "Anniversary editions",
+      "Deluxe editions",
+      "2024",
+      "2020s",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
     "dailyEligible": true
@@ -651,6 +794,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Rarities",
+      "Album: Seal (1994)",
+      "Song: Dreaming in Metaphors",
+      "Piano versions",
+      "Deluxe editions",
+      "2024",
+      "2020s",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
     "dailyEligible": true
@@ -673,6 +822,14 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Rarities",
+      "Album: Seal (1994)",
+      "Song: Bring It On",
+      "Song: Reality",
+      "Previously unreleased songs",
+      "Track sequencing",
+      "Deluxe editions",
+      "2024",
+      "2020s",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
     "dailyEligible": true
@@ -695,6 +852,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Collaborations",
+      "Song: Manic Depression",
+      "Co-subject: Jeff Beck",
+      "Guitar",
+      "Cover versions",
       "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
@@ -718,6 +879,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Tribute albums",
+      "Song: Manic Depression",
+      "Album: Stone Free",
+      "Related artist: Jimi Hendrix",
+      "Cover versions",
+      "1993",
+      "1990s",
       "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
@@ -741,6 +908,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "B-sides",
+      "Song: Kiss from a Rose",
+      "Song: Blues in E",
+      "Song: The Wind Cries Mary",
+      "UK releases",
+      "CD singles",
+      "1994",
+      "1990s",
       "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
       "Source: https://musicbrainz.org/release/05e176a1-9543-4045-bf2a-6c4f019b9d86"
     ],
@@ -764,6 +938,13 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Singles",
+      "Album: Seal (1994)",
+      "Song: Love Is Powerful",
+      "Japan",
+      "Non-album singles",
+      "Deluxe editions",
+      "2024",
+      "2020s",
       "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
       "Source: https://superdeluxeedition.com/news/seal-seal-ii-deluxe-edition/"
     ],
@@ -787,6 +968,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Soundtracks",
+      "Song: Fly Like an Eagle",
+      "Film: Space Jam",
+      "Cover versions",
+      "Film songs",
+      "1996",
+      "1990s",
       "Source: https://theseconddisc.com/2024/04/17/seal-ii-deluxe-edition-rhino-june-14/",
       "Source: https://www.rhino.com/article/seal-details-deluxe-edition-of-second-album-seal"
     ],
@@ -810,6 +997,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Awards",
+      "Song: Kiss from a Rose",
+      "Grammy Awards",
+      "Award winners",
+      "1996",
+      "1990s",
       "Source: https://www.grammy.com/awards/38th-annual-grammy-awards/",
       "Source: https://www.grammy.com/artists/seal/6331/"
     ],
@@ -833,6 +1025,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Newborn Friend",
+      "UK singles chart",
+      "Chart positions",
+      "1994",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -855,6 +1052,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Don't Cry",
+      "Song: Prayer for the Dying",
+      "UK singles chart",
+      "Chart positions",
+      "1995",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -877,6 +1080,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Fly Like an Eagle",
+      "UK singles chart",
+      "Chart positions",
+      "1997",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -899,6 +1107,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Albums",
+      "Album: Human Being",
+      "Studio albums",
+      "Release history",
+      "1998",
+      "1990s",
       "Source: https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
     ],
     "dailyEligible": true
@@ -921,6 +1134,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Album: Human Being",
+      "Producer: Trevor Horn",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
     ],
     "dailyEligible": true
@@ -943,6 +1159,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: Human Being",
+      "UK albums chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -965,6 +1184,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Human Beings",
+      "UK singles chart",
+      "Chart positions",
+      "1998",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -987,6 +1211,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Musicians",
+      "Album: Human Being",
+      "Musician: Alex Acuña",
+      "Percussion",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
     ],
     "dailyEligible": true
@@ -1009,6 +1237,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Album: Human Being",
+      "Arranger: Anne Dudley",
+      "Related act: Art of Noise",
+      "String arrangements",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/human-being-seal/0093624682868"
     ],
     "dailyEligible": true
@@ -1031,6 +1264,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Collaborations",
+      "Song: My Vision",
+      "Co-subject: Jakatta",
+      "Alias: Dave Lee",
+      "Featured vocals",
+      "2002",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/26652/seal/",
       "Source: https://www.officialcharts.com/artist/12784/jakatta-feat--seal/",
       "Source: https://zrecords.bandcamp.com/album/jakatta-feat-seal-my-vision-the-vision-remix"
@@ -1055,6 +1294,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: My Vision",
+      "Co-subject: Jakatta",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -1077,6 +1320,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Album: Seal IV",
+      "UK albums chart",
+      "Chart positions",
+      "2003",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -1099,6 +1347,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Get It Together",
+      "UK singles chart",
+      "Chart positions",
+      "2003",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -1121,6 +1374,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "UK charts",
+      "Song: Love's Divine",
+      "UK singles chart",
+      "Chart positions",
+      "2003",
+      "2000s",
       "Source: https://www.officialcharts.com/artist/26652/seal/"
     ],
     "dailyEligible": true
@@ -1143,6 +1401,9 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Songwriting",
+      "Song: Love's Divine",
+      "Songwriter: Mark Batson",
+      "Writing credits",
       "Source: https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964"
     ],
     "dailyEligible": true
@@ -1165,6 +1426,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Musicians",
+      "Song: Love's Divine",
+      "Musician: Ian Thomas",
+      "Drums",
+      "Recording credits",
+      "2003",
+      "2000s",
       "Source: https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964"
     ],
     "dailyEligible": true
@@ -1187,6 +1454,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Song: Love's Divine",
+      "Arranger: Nick Ingman",
+      "Choir arrangements",
+      "String arrangements",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964"
     ],
     "dailyEligible": true
@@ -1209,6 +1481,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Musicians",
+      "Song: Waiting for You",
+      "Musician: Tim Pierce",
+      "Musician: Chris Bruce",
+      "Guitar",
+      "Recording credits",
       "Source: https://www.qobuz.com/gb-en/album/seal-iv-seal/0093624865964"
     ],
     "dailyEligible": true
@@ -1231,6 +1508,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Album: System",
+      "Producer: Stuart Price",
+      "Recording credits",
+      "2007",
+      "2000s",
       "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448"
     ],
     "dailyEligible": true
@@ -1253,6 +1535,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Collaborations",
+      "Album: System",
+      "Song: Wedding Day",
+      "Co-subject: Heidi Klum",
+      "Duets",
       "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448",
       "Source: https://www.allmusic.com/album/release/system-mr0004078687"
     ],
@@ -1276,6 +1562,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Songwriting",
+      "Album: System",
+      "Song: System",
+      "Songwriter: Eric Schermerhorn",
+      "Writing credits",
       "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448"
     ],
     "dailyEligible": true
@@ -1298,6 +1588,11 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Remixes",
+      "Album: System",
+      "Song: The Right Life",
+      "Remixer: Eddie Amador",
+      "Remix: Back Room Stripped Mix",
+      "Digital editions",
       "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448"
     ],
     "dailyEligible": true
@@ -1320,6 +1615,10 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Remixes",
+      "Album: System",
+      "Song: Amazing",
+      "Remixer: Bill Hamel",
+      "Remix: Bill Hamel Vocal Edit",
       "Source: https://www.qobuz.com/gb-en/album/system-seal/0093624989448"
     ],
     "dailyEligible": true
@@ -1342,6 +1641,12 @@ const questions = [
       "Seal",
       "Artist: Seal",
       "Production",
+      "Album: Soul",
+      "Producer: David Foster",
+      "Cover versions",
+      "Recording credits",
+      "2008",
+      "2000s",
       "Source: https://www.qobuz.com/us-en/album/soul-seal/0093624982456"
     ],
     "dailyEligible": true
