@@ -2835,6 +2835,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Me and My Shadows",
+      "Song: I Love You So",
+      "Songwriter: Jet Harris",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
     ],
     "dailyEligible": true
@@ -2858,6 +2862,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Me and My Shadows",
+      "Song: You're Just the One to Do It",
+      "Songwriter: Otis Blackwell",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
     ],
     "dailyEligible": true
@@ -2880,7 +2888,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Album: Me and My Shadows",
+      "Song: Evergreen Tree",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
     ],
     "dailyEligible": true
@@ -2904,6 +2916,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "EPs",
+      "UK music",
+      "Album: Me and My Shadows",
+      "EP series",
+      "Release formats",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
     ],
     "dailyEligible": true
@@ -2927,6 +2943,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: Me and My Shadows",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows",
       "Source: https://hitstory.app/artist/cliff-richard",
       "Source: https://www.officialcharts.com/albums/cliff-richard-and-the-shadows-me-and-my-shadows/"
@@ -2952,6 +2972,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Song: Gee Whizz It's You",
+      "UK Singles Chart",
+      "Chart positions",
+      "Import singles",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
     ],
     "dailyEligible": true
@@ -2974,7 +2999,14 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "UK music",
+      "1961",
+      "1960s",
+      "Album: Listen to Cliff!",
+      "Song: What'd I Say",
+      "Opening tracks",
+      "Co-subject: The Shadows",
       "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
     ],
     "dailyEligible": true
@@ -2998,6 +3030,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Listen to Cliff!",
+      "Song: Blue Moon",
+      "Songwriter: Richard Rodgers",
+      "Songwriter: Lorenz Hart",
       "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
     ],
     "dailyEligible": true
@@ -3021,6 +3058,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Listen to Cliff!",
+      "Song: Unchained Melody",
+      "Songwriter: Alex North",
+      "Songwriter: Hy Zaret",
       "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
     ],
     "dailyEligible": true
@@ -3044,6 +3086,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Musicals",
+      "UK music",
+      "Album: Listen to Cliff!",
+      "Song: Almost Like Being in Love",
+      "Songwriter: Alan Jay Lerner",
+      "Songwriter: Frederick Loewe",
       "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
     ],
     "dailyEligible": true
@@ -3067,6 +3114,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: First Lesson in Love",
+      "Songwriter: Bruce Welch",
+      "Songwriter: Pete Chester",
       "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
     ],
     "dailyEligible": true
@@ -3090,6 +3141,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "EPs",
+      "UK music",
+      "Album: Listen to Cliff!",
+      "EP series",
+      "Release formats",
       "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!"
     ],
     "dailyEligible": true
@@ -3113,6 +3168,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: Listen to Cliff!",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Listen_to_Cliff!",
       "Source: https://hitstory.app/artist/cliff-richard",
       "Source: https://www.officialcharts.com/albums/cliff-richard-listen-to-cliff/"
@@ -3138,6 +3197,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: 21 Today",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://en.wikipedia.org/wiki/21_Today",
       "Source: https://www.cliffrichard.org/career/",
       "Source: https://www.officialcharts.com/albums/cliff-richard-21-today/"
@@ -3163,6 +3226,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: 21 Today",
+      "Song: Happy Birthday to You",
+      "Opening tracks",
+      "Birthday songs",
       "Source: https://en.wikipedia.org/wiki/21_Today"
     ],
     "dailyEligible": true
@@ -3186,6 +3254,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: 21 Today",
+      "Song: Forty Days (To Come Back Home)",
+      "Songwriter: Chuck Berry",
       "Source: https://en.wikipedia.org/wiki/21_Today"
     ],
     "dailyEligible": true
@@ -3209,6 +3281,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: 21 Today",
+      "Song: Tough Enough",
+      "Songwriter: Johnny Otis",
       "Source: https://en.wikipedia.org/wiki/21_Today"
     ],
     "dailyEligible": true
@@ -3232,6 +3308,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: 21 Today",
+      "Song: Without You",
+      "Songwriter: Hank Marvin",
+      "Songwriter: Bruce Welch",
       "Source: https://en.wikipedia.org/wiki/21_Today"
     ],
     "dailyEligible": true
@@ -3255,6 +3336,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "1961",
+      "1960s",
+      "Album: 21 Today",
+      "Song: Tea for Two",
       "Source: https://en.wikipedia.org/wiki/21_Today"
     ],
     "dailyEligible": true
@@ -3277,7 +3363,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Album: 21 Today",
+      "Song: Fifty Years for Every Kiss",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/21_Today"
     ],
     "dailyEligible": true
@@ -3300,7 +3390,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "UK music",
+      "1962",
+      "1960s",
+      "Album: 32 Minutes and 17 Seconds with Cliff Richard",
+      "Album titles",
       "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard",
       "Source: https://www.cliffrichard.org/discography/"
     ],
@@ -3325,6 +3420,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: 32 Minutes and 17 Seconds with Cliff Richard",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard",
       "Source: https://hitstory.app/artist/cliff-richard",
       "Source: https://www.officialcharts.com/albums/cliff-richard-32-minutes-and-17-seconds/"
@@ -3350,6 +3449,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: 32 Minutes and 17 Seconds with Cliff Richard",
+      "Song: It'll Be Me",
+      "Opening tracks",
+      "Songwriter: Jack Clement",
       "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard"
     ],
     "dailyEligible": true
@@ -3373,6 +3477,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: 32 Minutes and 17 Seconds with Cliff Richard",
+      "Song: So I've Been Told",
+      "Songwriter: Bruce Welch",
       "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard"
     ],
     "dailyEligible": true
@@ -3396,6 +3504,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "International releases",
+      "UK music",
+      "Album: 32 Minutes and 17 Seconds with Cliff Richard",
+      "Canadian editions",
+      "Alternative album titles",
+      "Album: On Your Marks...Get Set...Lets Go!",
       "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard"
     ],
     "dailyEligible": true
@@ -3418,7 +3531,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "UK music",
+      "1962",
+      "1960s",
+      "Album: 32 Minutes and 17 Seconds with Cliff Richard",
+      "Song: Spanish Harlem",
       "Source: https://en.wikipedia.org/wiki/32_Minutes_and_17_Seconds_with_Cliff_Richard",
       "Source: https://www.lpdiscography.com/?interpret=667&page=discography"
     ],
@@ -3442,7 +3560,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Album: 32 Minutes and 17 Seconds with Cliff Richard",
+      "Song: When My Dream Boat Comes Home",
+      "Song titles",
       "Source: https://www.lpdiscography.com/?interpret=667&page=discography"
     ],
     "dailyEligible": true
@@ -3466,6 +3588,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1964",
+      "1960s",
+      "Song: I'm the Lonely One",
+      "Song: Watch What You Do with My Baby",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3489,6 +3616,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1964",
+      "1960s",
+      "Song: The Twelfth of Never",
+      "Song: I'm Afraid to Go Home",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3512,6 +3644,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1965",
+      "1960s",
+      "Song: On My Word",
+      "Song: Just a Little Bit Too Late",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3535,6 +3672,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1965",
+      "1960s",
+      "Song: The Time in Between",
+      "Song: Look Before You Love",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3558,6 +3700,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1966",
+      "1960s",
+      "Song: Blue Turns to Grey",
+      "Song: Somebody Loses",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3581,6 +3728,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1966",
+      "1960s",
+      "Song: Visions",
+      "Song: What Would I Do (For the Love of a Girl)",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3604,6 +3756,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1966",
+      "1960s",
+      "Song: Time Drags By",
+      "Song: La La La Song",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3627,6 +3784,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1966",
+      "1960s",
+      "Song: In the Country",
+      "Song: Finders Keepers",
+      "Film: Finders Keepers",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3650,6 +3813,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1967",
+      "1960s",
+      "Song: It's All Over",
+      "Song: Why Wasn't I Born Rich",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3673,6 +3841,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1967",
+      "1960s",
+      "Song: I'll Come Runnin'",
+      "Song: I Get the Feelin'",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3696,6 +3869,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1967",
+      "1960s",
+      "Song: The Day I Met Marie",
+      "Song: Our Story Book",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3719,6 +3897,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1968",
+      "1960s",
+      "Song: Congratulations",
+      "Song: High 'n' Dry",
+      "Eurovision Song Contest",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3742,6 +3926,13 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "1968",
+      "1960s",
+      "Eurovision Song Contest",
+      "Song: Congratulations",
+      "Songwriter: Bill Martin",
+      "Songwriter: Phil Coulter",
       "Source: https://www.eurovision.com/eurovision-song-contest/london-1968/participants/cliff-richard/"
     ],
     "dailyEligible": true
@@ -3765,6 +3956,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1968",
+      "1960s",
+      "Song: Marianne",
+      "Song: Mr Nice",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3787,7 +3983,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1968",
+      "1960s",
+      "Song: Don't Forget to Catch Me",
+      "Song titles",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3811,6 +4012,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Don't Forget to Catch Me",
+      "Song: What's More (I Don't Need Her)",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3834,6 +4038,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1969",
+      "1960s",
+      "Song: Good Times",
+      "Song: Occasional Rain",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3857,6 +4066,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1969",
+      "1960s",
+      "Song: Big Ship",
+      "Song: She's Leaving You",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3880,6 +4094,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Song: Throw Down a Line",
+      "Co-subject: Hank Marvin",
+      "Related act: The Shadows",
+      "Joint artist credits",
       "Source: https://en.wikipedia.org/wiki/Throw_Down_a_Line"
     ],
     "dailyEligible": true
@@ -3903,6 +4122,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1969",
+      "1960s",
+      "Song: Throw Down a Line",
+      "Song: Reflections",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3926,6 +4150,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1969",
+      "1960s",
+      "Song: With the Eyes of a Child",
+      "Song: So Long",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -3947,8 +4176,13 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Television",
+      "1969",
+      "1960s",
+      "Documentaries",
+      "Holy Land",
+      "Filming locations",
+      "Israel",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -3972,6 +4206,13 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "1970",
+      "1970s",
+      "London",
+      "Venue: Talk of the Town",
+      "Concert recordings",
+      "Album: Cliff Live at the Talk of the Town",
       "Source: https://www.cliffrichard.org/discography/",
       "Source: https://www.cliffrichard.org/discography/detail/?collection_id=28"
     ],
@@ -3995,7 +4236,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1970",
+      "1970s",
+      "Song: Goodbye Sam, Hello Samantha",
+      "Song titles",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -4019,6 +4265,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1970",
+      "1970s",
+      "Song: I Ain't Got Time Anymore",
+      "Song: Monday Comes Too Soon",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -4041,7 +4292,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1970",
+      "1970s",
+      "Album: Tracks 'n' Grooves",
+      "Album titles",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -4065,6 +4321,13 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "1971",
+      "1970s",
+      "Song: Sunny Honey Girl",
+      "Song: Don't Move Away",
+      "Duets",
+      "Co-subject: Olivia Newton-John",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -4088,6 +4351,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "1971",
+      "1970s",
+      "Song: Silvery Rain",
+      "Songwriter: Hank Marvin",
       "Source: https://en.wikipedia.org/wiki/Silvery_Rain"
     ],
     "dailyEligible": true
@@ -4111,6 +4379,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1971",
+      "1970s",
+      "Song: Silvery Rain",
+      "Song: Annabella Umbrella",
+      "Song: Time Flies",
       "Source: https://www.cliffrichard.org/discography/",
       "Source: https://en.wikipedia.org/wiki/Silvery_Rain",
       "Source: https://www.charts.nz/showitem.asp?cat=s&interpret=Cliff+Richard&titel=Silvery+Rain"
@@ -4135,7 +4409,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Song: Silvery Rain",
+      "Guitar",
+      "Guest musician: Big Jim Sullivan",
       "Source: https://en.wikipedia.org/wiki/Silvery_Rain"
     ],
     "dailyEligible": true
@@ -4158,7 +4436,10 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "Song: Silvery Rain",
+      "Related artist: Olivia Newton-John",
+      "Related album: Physical",
       "Source: https://en.wikipedia.org/wiki/Silvery_Rain"
     ],
     "dailyEligible": true
@@ -4182,6 +4463,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1971",
+      "1970s",
+      "Song: Flying Machine",
+      "Song: Pigeon",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -4205,6 +4491,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Sing a Song of Freedom",
+      "Song: A Thousand Conversations",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -4228,6 +4517,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1972",
+      "1970s",
+      "Song: Living in Harmony",
+      "Song: Empty Chairs",
       "Source: https://www.cliffrichard.org/discography/",
       "Source: https://en.wikipedia.org/wiki/Living_in_Harmony_(song)"
     ],
@@ -4252,6 +4546,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1972",
+      "1970s",
+      "Song: Jesus",
+      "Song: Mr Cloud",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -4275,6 +4574,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1973",
+      "1970s",
+      "Song: Power to All Our Friends",
+      "Song: Come Back Billie Joe",
+      "Eurovision Song Contest",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -4298,6 +4603,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1973",
+      "1970s",
+      "Song: Take Me High",
+      "Song: Celestial Houses",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -4319,8 +4629,12 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "1973",
+      "1970s",
+      "Film: Take Me High",
+      "Acting career",
+      "Character: Tim Matthews",
       "Source: https://www.comedy.co.uk/film/take_me_high/cast_crew/"
     ],
     "dailyEligible": true
@@ -4342,8 +4656,10 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "Film: Take Me High",
+      "Film storylines",
+      "Birmingham",
       "Source: https://british-film-database.org.uk/films/take-me-high-1973/"
     ],
     "dailyEligible": true
@@ -4365,8 +4681,10 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "Film: Take Me High",
+      "Film storylines",
+      "Brumburger",
       "Source: https://british-film-database.org.uk/films/take-me-high-1973/"
     ],
     "dailyEligible": true
@@ -4389,7 +4707,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "UK music",
+      "Album: Don't Stop Me Now",
+      "Song: Homeward Bound",
+      "Songwriter: Paul Simon",
       "Source: https://www.cliffrichard.org/discography/detail/?collection_id=20",
       "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm",
       "Source: https://music.apple.com/us/album/cliff-richard-1965-dont-stop-me-now-1967/697201908"
@@ -4414,7 +4736,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "UK music",
+      "Album: Don't Stop Me Now",
+      "Song: I Saw Her Standing There",
+      "Related act: The Beatles",
+      "Related album: Please Please Me",
       "Source: https://www.cliffrichard.org/discography/detail/?collection_id=20",
       "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm",
       "Source: https://music.apple.com/us/album/cliff-richard-1965-dont-stop-me-now-1967/697201908"
@@ -4438,8 +4765,13 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
-      "Gospel",
+      "Gospel music",
+      "UK music",
+      "1967",
+      "1960s",
+      "Album: Good News",
+      "Song: What a Friend We Have in Jesus",
+      "Gospel albums",
       "Source: https://rocky-52.net/chanteursr/richard_cliff_albums.htm",
       "Source: https://www.allmusic.com/album/good-news-mw0000850939"
     ],
@@ -4463,7 +4795,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1974",
+      "1970s",
+      "Album: The 31st of February Street",
+      "Album titles",
       "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782",
       "Source: https://www.cliffrichard.org/discography/",
       "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=35"
@@ -4489,6 +4826,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: The 31st of February Street",
+      "Song: Travellin' Light",
+      "Re-recordings",
+      "String arrangements",
       "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782"
     ],
     "dailyEligible": true
@@ -4511,7 +4853,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Personnel",
+      "Recording credits",
+      "UK music",
+      "Album: The 31st of February Street",
+      "Saxophone",
+      "Guest musician: Mel Collins",
       "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782"
     ],
     "dailyEligible": true
@@ -4535,6 +4881,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: The 31st of February Street",
+      "Song: Going Away",
+      "Song: The Singer",
+      "Songwriter: Raymond Froggatt",
       "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782"
     ],
     "dailyEligible": true
@@ -4558,6 +4909,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: The 31st of February Street",
+      "Song: Our Love Could Be So Real",
+      "Solo songwriting",
       "Source: https://www.allmusic.com/album/the-31st-of-february-street-mw0000743782"
     ],
     "dailyEligible": true
@@ -4580,7 +4935,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: I'm Nearly Famous",
+      "Record producers",
+      "Producer: Bruce Welch",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4603,7 +4962,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: I'm Nearly Famous",
+      "Recording studios",
+      "Abbey Road Studios",
+      "London",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4627,6 +4991,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Miss You Nights",
+      "Ballads",
+      "Songwriter: Dave Townsend",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4650,6 +5018,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Devil Woman",
+      "Songwriter: Terry Britten",
+      "Songwriter: Christine Holmes",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous",
       "Source: https://www.allmusic.com/song/devil-woman-mt0026847223"
     ],
@@ -4674,6 +5046,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "US charts",
+      "UK music",
+      "Song: Devil Woman",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous",
       "Source: https://www.chartvault.fm/song/33564/devil-woman-cliff-richard"
     ],
@@ -4698,6 +5074,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Song: Miss You Nights",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4721,6 +5101,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: I'm Nearly Famous",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4744,6 +5128,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1976",
+      "1970s",
+      "Song: I Can't Ask for Anymore Than You",
+      "Song: Junior Cowboy",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous",
       "Source: https://www.cliffrichard.org/discography/"
     ],
@@ -4768,6 +5157,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Arrangements",
+      "UK music",
+      "Album: I'm Nearly Famous",
+      "Song: Miss You Nights",
+      "Arranger: Andrew Powell",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4791,6 +5184,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: I'm Nearly Famous",
+      "Song: Lovers",
+      "Songwriter: Mickey Newbury",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4814,6 +5211,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: I'm Nearly Famous",
+      "Song: If You Walked Away",
+      "Songwriter: David Pomeranz",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4836,7 +5237,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Album: I'm Nearly Famous",
+      "Song: Junior Cowboy",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4860,6 +5265,14 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Rarities",
+      "UK music",
+      "2001",
+      "2000s",
+      "Album: I'm Nearly Famous",
+      "Song: Wouldn't You Know It",
+      "Reissues",
+      "Songwriter: Alan Tarney",
+      "Songwriter: Trevor Spencer",
       "Source: https://en.wikipedia.org/wiki/I'm_Nearly_Famous"
     ],
     "dailyEligible": true
@@ -4883,6 +5296,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Every Face Tells a Story",
+      "Song: My Kinda Life",
+      "Opening tracks",
+      "Songwriter: Chris East",
       "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
     ],
     "dailyEligible": true
@@ -4905,7 +5323,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "UK music",
+      "Album: Every Face Tells a Story",
+      "Song: Up in the World",
+      "Songwriter: Clifford T. Ward",
       "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
     ],
     "dailyEligible": true
@@ -4928,7 +5350,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Personnel",
+      "Recording credits",
+      "UK music",
+      "Song: My Kinda Life",
+      "Drums",
+      "Guest musician: Roger Pope",
       "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
     ],
     "dailyEligible": true
@@ -4951,7 +5377,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Personnel",
+      "Recording credits",
+      "UK music",
+      "Song: My Kinda Life",
+      "Keyboards",
+      "Guest musician: Alan Hawkshaw",
       "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
     ],
     "dailyEligible": true
@@ -4975,6 +5405,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album artwork",
+      "UK music",
+      "Album: Every Face Tells a Story",
+      "Photography",
+      "Photographer: Gered Mankowitz",
       "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
     ],
     "dailyEligible": true
@@ -4998,6 +5432,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Every Face Tells a Story",
+      "Song: It'll Be Me Babe",
+      "Songwriter: Hank Marvin",
+      "Songwriter: John Farrar",
       "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
     ],
     "dailyEligible": true
@@ -5020,7 +5459,13 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "1976",
+      "1977",
+      "1970s",
+      "Album: Every Face Tells a Story",
+      "Song: Every Face Tells a Story",
+      "Related artist: Olivia Newton-John",
       "Source: https://jazzrocksoul.com/albums/cliff-richard-every-face-tells-a-story-1977/",
       "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story_(song)"
     ],
@@ -5044,7 +5489,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1977",
+      "1970s",
+      "Song: When Two Worlds Drift Apart",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Every_Face_Tells_a_Story"
     ],
     "dailyEligible": true
@@ -5066,8 +5516,14 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
-      "Gospel",
+      "Gospel music",
+      "UK music",
+      "1978",
+      "1970s",
+      "Album: Small Corners",
+      "Christian music",
+      "Self-production",
+      "Gospel albums",
       "Source: https://en.wikipedia.org/wiki/Small_Corners"
     ],
     "dailyEligible": true
@@ -5089,8 +5545,12 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
-      "Gospel",
+      "Gospel music",
+      "UK music",
+      "Album: Small Corners",
+      "Song: Why Should the Devil Have All the Good Music",
+      "Songwriter: Larry Norman",
+      "Opening tracks",
       "Source: https://en.wikipedia.org/wiki/Small_Corners"
     ],
     "dailyEligible": true
@@ -5112,8 +5572,12 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "UK music",
+      "Album: Small Corners",
+      "Song: Why Me",
+      "Related artist: Kris Kristofferson",
+      "Gospel music",
       "Source: https://en.wikipedia.org/wiki/Small_Corners"
     ],
     "dailyEligible": true
@@ -5135,8 +5599,13 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
-      "Personnel",
+      "Recording credits",
+      "UK music",
+      "Album: Small Corners",
+      "Guitar",
+      "Guest musician: Bryn Haworth",
+      "Guest musician: Terry Britten",
+      "Gospel music",
       "Source: https://en.wikipedia.org/wiki/Small_Corners"
     ],
     "dailyEligible": true
