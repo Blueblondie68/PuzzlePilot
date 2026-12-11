@@ -20,6 +20,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early singles",
+      "UK music",
+      "1964",
+      "1960s",
+      "Song: Liza Jane",
+      "Debut singles",
       "Source: https://www.davidbowie.com/blog/2019/6/5/little-liza-jane-hits-fifty-five"
     ],
     "dailyEligible": true
@@ -43,6 +48,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early bands",
+      "UK music",
+      "Song: Liza Jane",
+      "Co-subject: The King-Bees",
+      "Alias: Davie Jones",
       "Source: https://www.davidbowie.com/blog/2019/6/5/little-liza-jane-hits-fifty-five"
     ],
     "dailyEligible": true
@@ -66,6 +75,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1964",
+      "1960s",
+      "Song: Liza Jane",
+      "Song: Louie, Louie Go Home",
       "Source: https://www.davidbowie.com/blog/2019/6/5/little-liza-jane-hits-fifty-five"
     ],
     "dailyEligible": true
@@ -89,6 +103,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "1964",
+      "1960s",
+      "Song: Liza Jane",
+      "Vocalion Pop",
       "Source: https://www.davidbowie.com/blog/2019/6/5/little-liza-jane-hits-fifty-five"
     ],
     "dailyEligible": true
@@ -112,6 +131,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early singles",
+      "UK music",
+      "1965",
+      "1960s",
+      "Song: I Pity the Fool",
+      "Co-subject: The Manish Boys",
       "Source: https://www.davidbowie.com/blog/2020/3/9/18-year-old-manish-boy-is-55"
     ],
     "dailyEligible": true
@@ -135,6 +159,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Take My Tip",
+      "Co-subject: The Manish Boys",
+      "B-sides",
+      "First released compositions",
       "Source: https://www.davidbowie.com/blog/2020/3/9/18-year-old-manish-boy-is-55"
     ],
     "dailyEligible": true
@@ -157,7 +186,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Song: I Pity the Fool",
+      "Co-subject: The Manish Boys",
+      "Lead guitar",
+      "Guest musician: Jimmy Page",
+      "Related act: Led Zeppelin",
       "Source: https://www.davidbowie.com/blog/2020/3/9/18-year-old-manish-boy-is-55"
     ],
     "dailyEligible": true
@@ -181,6 +216,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Television appearances",
+      "UK music",
+      "1965",
+      "1960s",
+      "TV programme: Gadzooks!",
+      "BBC",
+      "Music television",
+      "Co-subject: The Manish Boys",
+      "Alias: Davie Jones",
       "Source: https://www.davidbowie.com/blog/2020/3/9/18-year-old-manish-boy-is-55"
     ],
     "dailyEligible": true
@@ -204,6 +247,9 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early singles",
+      "UK music",
+      "Song: Can't Help Thinking About Me",
+      "Stage names",
       "Source: https://www.davidbowie.com/2005/2005/09/16/happy-40th-birthday-david-bowie"
     ],
     "dailyEligible": true
@@ -227,6 +273,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early bands",
+      "UK music",
+      "Song: Can't Help Thinking About Me",
+      "Co-subject: The Lower Third",
+      "UK pressings",
+      "Joint artist credits",
       "Source: https://www.davidbowie.com/2006/2006/01/14/cant-help-thinking-about-me-40-today"
     ],
     "dailyEligible": true
@@ -250,6 +301,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early singles",
+      "UK music",
+      "1966",
+      "1960s",
+      "Song: Rubber Band",
+      "Deram Records",
       "Source: https://www.davidbowie.com/blog/2021/12/2/rubber-band-45-is-55-today"
     ],
     "dailyEligible": true
@@ -272,7 +328,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "B-sides and rerecordings",
+      "B-sides",
+      "UK music",
+      "Song: Rubber Band",
+      "Song: The London Boys",
+      "Album: Toy",
+      "Re-recordings",
       "Source: https://www.davidbowie.com/blog/2021/12/2/rubber-band-45-is-55-today"
     ],
     "dailyEligible": true
@@ -295,7 +356,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Debut album",
+      "Debut albums",
+      "UK music",
+      "1967",
+      "1960s",
+      "Album: David Bowie (1967)",
+      "Studio albums",
+      "Release years",
       "Source: https://www.davidbowie.com/david-bowie-1967"
     ],
     "dailyEligible": true
@@ -318,7 +385,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "1967",
+      "1960s",
+      "Album: David Bowie (1967)",
+      "Producer: Mike Vernon",
       "Source: https://www.davidbowie.com/david-bowie-1967"
     ],
     "dailyEligible": true
@@ -342,6 +414,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "Album: David Bowie (1967)",
+      "Deram Records",
+      "UK releases",
+      "US releases",
       "Source: https://www.davidbowie.com/david-bowie-1967"
     ],
     "dailyEligible": true
@@ -365,6 +442,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album artwork",
+      "UK music",
+      "1967",
+      "1960s",
+      "Album: David Bowie (1967)",
+      "Photography",
+      "Photographer: Gerald Fearnley",
       "Source: https://www.davidbowie.com/david-bowie-1967"
     ],
     "dailyEligible": true
@@ -388,6 +471,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "1967",
+      "1960s",
+      "Album: David Bowie (1967)",
+      "Song: Uncle Arthur",
+      "Opening tracks",
+      "UK editions",
       "Source: https://www.davidbowie.com/david-bowie-1967"
     ],
     "dailyEligible": true
@@ -410,7 +500,15 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional editions",
+      "International editions",
+      "UK music",
+      "1967",
+      "1960s",
+      "Album: David Bowie (1967)",
+      "Song: We Are Hungry Men",
+      "Song: Maid of Bond Street",
+      "US editions",
+      "Track listings",
       "Source: https://www.davidbowie.com/david-bowie-1967"
     ],
     "dailyEligible": true
@@ -434,6 +532,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: David Bowie (1967)",
+      "Song: Please Mr. Gravedigger",
+      "Closing tracks",
+      "UK editions",
       "Source: https://www.davidbowie.com/david-bowie-1967"
     ],
     "dailyEligible": true
@@ -456,7 +559,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Film and music",
+      "Film soundtracks",
+      "UK music",
+      "1969",
+      "1960s",
+      "Film: Love You Till Tuesday",
+      "Song: Space Oddity",
+      "Promotional films",
       "Source: https://www.davidbowie.com/blog/2019/2/6/space-oddity-filmed-fifty-years-ago-today"
     ],
     "dailyEligible": true
@@ -480,6 +589,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "1969",
+      "1960s",
+      "Film: Love You Till Tuesday",
+      "Song: Space Oddity",
+      "Recording studios",
+      "Morgan Studios",
+      "London",
       "Source: https://www.davidbowie.com/blog/2019/2/6/space-oddity-filmed-fifty-years-ago-today"
     ],
     "dailyEligible": true
@@ -503,6 +620,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborators",
+      "UK music",
+      "1969",
+      "1960s",
+      "Album: The Mercury Demos",
+      "Demos",
+      "Guitar",
+      "Co-subject: John Hutchinson",
       "Source: https://www.davidbowie.com/blog/2019/6/28/mercury-demos-lp-box-out-now"
     ],
     "dailyEligible": true
@@ -526,6 +650,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Television performances",
+      "UK music",
+      "1969",
+      "1960s",
+      "Song: Space Oddity",
+      "TV programme: Top of the Pops",
+      "Stylophone",
+      "Musical instruments",
       "Source: https://www.davidbowie.com/2001/2001/02/05/space-oddity-performance"
     ],
     "dailyEligible": true
@@ -549,6 +680,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1975",
+      "1970s",
+      "Song: Space Oddity",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Reissues",
       "Source: https://www.officialcharts.com/chart-news/david-bowie-s-official-top-40-biggest-selling-downloads-revealed-__2854/"
     ],
     "dailyEligible": true
@@ -571,7 +709,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "1969",
+      "1960s",
+      "Song: Space Oddity",
+      "Producer: Gus Dudgeon",
       "Source: https://www.davidbowie.com/david-bowie-1969"
     ],
     "dailyEligible": true
@@ -595,6 +738,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "1969",
+      "1960s",
+      "Album: David Bowie (1969)",
+      "Philips Records",
+      "UK releases",
       "Source: https://www.davidbowie.com/david-bowie-1969"
     ],
     "dailyEligible": true
@@ -617,7 +766,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional editions",
+      "International editions",
+      "UK music",
+      "1969",
+      "1960s",
+      "Album: David Bowie (1969)",
+      "Album: Man of Words/Man of Music",
+      "US editions",
+      "Alternative album titles",
       "Source: https://www.davidbowie.com/david-bowie-1969"
     ],
     "dailyEligible": true
@@ -640,7 +796,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "1969",
+      "1960s",
+      "Album: David Bowie (1969)",
+      "Producer: Tony Visconti",
       "Source: https://www.davidbowie.com/david-bowie-1969"
     ],
     "dailyEligible": true
@@ -664,6 +825,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album artwork",
+      "UK music",
+      "1969",
+      "1960s",
+      "Album: David Bowie (1969)",
+      "Photography",
+      "Photographer: Vernon Dewhurst",
       "Source: https://www.davidbowie.com/david-bowie-1969"
     ],
     "dailyEligible": true
@@ -687,6 +854,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album artwork",
+      "UK music",
+      "1969",
+      "1960s",
+      "Album: David Bowie (1969)",
+      "Illustration",
+      "Artist: George Underwood",
       "Source: https://www.davidbowie.com/david-bowie-1969"
     ],
     "dailyEligible": true
@@ -709,7 +882,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional editions",
+      "International editions",
+      "UK music",
+      "1969",
+      "1960s",
+      "Album: David Bowie (1969)",
+      "Song: Don't Sit Down",
+      "US editions",
+      "Track listings",
       "Source: https://www.davidbowie.com/david-bowie-1969"
     ],
     "dailyEligible": true
@@ -733,6 +913,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "1969",
+      "1960s",
+      "Album: David Bowie (1969)",
+      "Song: Memory of a Free Festival",
+      "Closing tracks",
+      "UK editions",
       "Source: https://www.davidbowie.com/david-bowie-1969"
     ],
     "dailyEligible": true
@@ -756,6 +943,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early bands",
+      "UK music",
+      "1969",
+      "1960s",
+      "Related act: Feathers",
+      "Co-subject: John Hutchinson",
       "Source: https://www.davidbowie.com/blog/2019/2/12/clareville-grove-demos-box-due"
     ],
     "dailyEligible": true
@@ -779,6 +971,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1965",
+      "1960s",
+      "Song: You've Got a Habit of Leaving",
+      "Song: Baby Loves That Way",
+      "Co-subject: The Lower Third",
+      "Alias: Davy Jones",
       "Source: https://www.davidbowie.com/blog/2020/8/20/youve-got-a-habit-of-leaving-is-55-today"
     ],
     "dailyEligible": true
@@ -802,6 +1001,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early singles",
+      "UK music",
+      "1966",
+      "1960s",
+      "Song: Do Anything You Say",
+      "Pye Records",
+      "Solo singles",
       "Source: https://www.davidbowie.com/blog/2021/4/1/bowies-first-solo-single-is-55-today"
     ],
     "dailyEligible": true
@@ -825,6 +1030,9 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Do Anything You Say",
+      "Song: Good Morning Girl",
       "Source: https://www.davidbowie.com/blog/2021/4/1/bowies-first-solo-single-is-55-today"
     ],
     "dailyEligible": true
@@ -848,6 +1056,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1966",
+      "1960s",
+      "Song: Can't Help Thinking About Me",
+      "Song: And I Say to Myself",
+      "Pye Records",
       "Source: https://www.davidbowie.com/2006/2006/01/14/cant-help-thinking-about-me-40-today"
     ],
     "dailyEligible": true
@@ -871,6 +1085,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1966",
+      "1960s",
+      "Song: I Dig Everything",
+      "Song: I'm Not Losing Sleep",
       "Source: https://www.bowie-singles.com/Early/I_Dig_Everything.html"
     ],
     "dailyEligible": true
@@ -894,6 +1113,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1970",
+      "1970s",
+      "Song: The Prettiest Star",
+      "Song: Conversation Piece",
       "Source: https://www.davidbowie.com/2014/2014/03/07/the-prettiest-star-and-the-world-of-david-bowie-are-44"
     ],
     "dailyEligible": true
@@ -917,6 +1141,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "1970",
+      "1970s",
+      "Song: The Prettiest Star",
+      "Lead guitar",
+      "Guest musician: Marc Bolan",
       "Source: https://www.davidbowie.com/2013/2013/03/06/the-prettiest-star-45-released-this-day-in-1970"
     ],
     "dailyEligible": true
@@ -939,7 +1169,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Rerecordings",
+      "Re-recordings",
+      "UK music",
+      "1973",
+      "1970s",
+      "Album: Aladdin Sane",
+      "Song: The Prettiest Star",
       "Source: https://www.davidbowie.com/2013/2013/03/06/the-prettiest-star-45-released-this-day-in-1970"
     ],
     "dailyEligible": true
@@ -963,6 +1198,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Compilations",
+      "UK music",
+      "1970",
+      "1970s",
+      "Album: The World of David Bowie",
+      "Song: The Prettiest Star",
+      "Deram Records",
       "Source: https://www.davidbowie.com/2014/2014/03/07/the-prettiest-star-and-the-world-of-david-bowie-are-44"
     ],
     "dailyEligible": true
@@ -985,7 +1226,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional releases",
+      "International releases",
+      "UK music",
+      "1970",
+      "1970s",
+      "Album: The Man Who Sold the World",
+      "US releases",
+      "Release dates",
       "Source: https://www.davidbowie.com/the-man-who-sold-the-world"
     ],
     "dailyEligible": true
@@ -1008,7 +1255,10 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: The Man Who Sold the World",
+      "Producer: Tony Visconti",
       "Source: https://www.davidbowie.com/the-man-who-sold-the-world"
     ],
     "dailyEligible": true
@@ -1032,6 +1282,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album artwork",
+      "UK music",
+      "Album: The Man Who Sold the World",
+      "US editions",
+      "Illustration",
+      "Illustrator: Mike Weller",
       "Source: https://www.davidbowie.com/the-man-who-sold-the-world"
     ],
     "dailyEligible": true
@@ -1055,6 +1310,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album artwork",
+      "UK music",
+      "Album: The Man Who Sold the World",
+      "UK editions",
+      "Photography",
+      "Photographer: Keith MacMillan",
       "Source: https://www.davidbowie.com/the-man-who-sold-the-world"
     ],
     "dailyEligible": true
@@ -1077,7 +1337,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Regional editions",
+      "International editions",
+      "UK music",
+      "Album: The Man Who Sold the World",
+      "German editions",
+      "Mercury Records",
+      "Album artwork",
       "Source: https://www.davidbowie.com/the-man-who-sold-the-world"
     ],
     "dailyEligible": true
@@ -1101,6 +1366,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album artwork",
+      "UK music",
+      "1972",
+      "1970s",
+      "Album: The Man Who Sold the World",
+      "RCA Records",
+      "Reissues",
+      "Photographer: Brian Ward",
       "Source: https://www.davidbowie.com/the-man-who-sold-the-world"
     ],
     "dailyEligible": true
@@ -1124,6 +1396,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: The Man Who Sold the World",
+      "Song: The Width of a Circle",
+      "Opening tracks",
       "Source: https://www.davidbowie.com/the-man-who-sold-the-world"
     ],
     "dailyEligible": true
@@ -1147,6 +1423,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: The Man Who Sold the World",
+      "Song: The Supermen",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/the-man-who-sold-the-world"
     ],
     "dailyEligible": true
@@ -1170,6 +1450,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Anniversary editions",
+      "UK music",
+      "2020",
+      "2020s",
+      "Album: The Man Who Sold the World",
+      "Album: Metrobolist",
+      "Reissues",
+      "Alternative album titles",
       "Source: https://www.davidbowie.com/blog/2020/9/4/metrobolist-aka-the-man-who-sold-the-world-50th-anniversary-edition"
     ],
     "dailyEligible": true
@@ -1193,6 +1480,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Remixes",
+      "UK music",
+      "2015",
+      "2020",
+      "2010s",
+      "2020s",
+      "Album: Metrobolist",
+      "Song: After All",
+      "Remasters",
       "Source: https://www.davidbowie.com/blog/2020/9/4/metrobolist-aka-the-man-who-sold-the-world-50th-anniversary-edition"
     ],
     "dailyEligible": true
@@ -1216,6 +1511,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Side projects",
+      "UK music",
+      "1971",
+      "1970s",
+      "Related act: Arnold Corns",
+      "Song: Moonage Daydream",
+      "Song: Hang On to Yourself",
+      "Early versions",
       "Source: https://www.davidbowie.com/2011/2011/05/06/life-begins-for-the-arnold-corns-forty-years-old-today"
     ],
     "dailyEligible": true
@@ -1239,6 +1541,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "Related act: Arnold Corns",
+      "Song: Moonage Daydream",
+      "B&C Records",
+      "UK releases",
       "Source: https://www.davidbowie.com/2011/2011/05/06/life-begins-for-the-arnold-corns-forty-years-old-today"
     ],
     "dailyEligible": true
@@ -1262,6 +1569,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Early singles",
+      "UK music",
+      "1971",
+      "1970s",
+      "Song: Holy Holy",
+      "Mercury Records",
       "Source: https://www.davidbowie.com/2011/2011/01/15/holy-holy-45-turns-forty"
     ],
     "dailyEligible": true
@@ -1285,6 +1597,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1974",
+      "1970s",
+      "Song: Holy Holy",
+      "Song: Diamond Dogs",
+      "Co-subject: The Spiders from Mars",
+      "Re-recordings",
       "Source: https://www.davidbowie.com/2011/2011/01/15/holy-holy-45-turns-forty"
     ],
     "dailyEligible": true
@@ -1308,6 +1627,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Box sets",
+      "UK music",
+      "2015",
+      "2010s",
+      "Box set: Five Years 1969–1973",
+      "Song: Holy Holy",
+      "Mercury Records",
+      "Archive releases",
       "Source: https://www.davidbowie.com/2015/2015/06/22/five-years-1969-1973-box-set-due-september"
     ],
     "dailyEligible": true
@@ -1331,6 +1657,9 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "Album: Hunky Dory",
+      "RCA Records",
       "Source: https://www.davidbowie.com/hunky-dory"
     ],
     "dailyEligible": true
@@ -1353,7 +1682,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: Hunky Dory",
+      "Producer: Ken Scott",
+      "Co-production",
       "Source: https://www.davidbowie.com/hunky-dory"
     ],
     "dailyEligible": true
@@ -1377,6 +1710,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album artwork",
+      "UK music",
+      "Album: Hunky Dory",
+      "Colourisation",
+      "Artist: Terry Pastor",
+      "Photographer: Brian Ward",
       "Source: https://www.davidbowie.com/hunky-dory"
     ],
     "dailyEligible": true
@@ -1400,6 +1738,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Hunky Dory",
+      "Song: Fill Your Heart",
+      "Songwriter: Biff Rose",
+      "Songwriter: Paul Williams",
+      "Cover versions",
       "Source: https://www.davidbowie.com/hunky-dory"
     ],
     "dailyEligible": true
@@ -1423,6 +1767,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Hunky Dory",
+      "Song: The Bewlay Brothers",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/hunky-dory"
     ],
     "dailyEligible": true
@@ -1445,7 +1793,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Session musicians",
+      "Recording credits",
+      "UK music",
+      "Album: Hunky Dory",
+      "Song: Kooks",
+      "Song: Life on Mars?",
+      "Piano",
+      "Guest musician: Rick Wakeman",
+      "Related act: Yes",
       "Source: https://www.davidbowie.com/blog/2017/4/12/rick-wakeman-first-play-of-kooks-on-radio-2"
     ],
     "dailyEligible": true
@@ -1469,6 +1824,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "1971",
+      "1970s",
+      "Album: Hunky Dory",
+      "Song: Kooks",
+      "Family history",
+      "Song inspiration",
       "Source: https://www.davidbowie.com/blog/2022/9/28/divine-symmetry-box-set-details"
     ],
     "dailyEligible": true
@@ -1492,6 +1854,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Arrangements",
+      "UK music",
+      "Song: Life on Mars?",
+      "String arrangements",
+      "Arranger: Mick Ronson",
       "Source: https://www.davidbowie.com/2014/2014/06/23/life-on-mars-yesterday-and-tomorrow"
     ],
     "dailyEligible": true
@@ -1515,6 +1881,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "BBC sessions",
+      "UK music",
+      "1971",
+      "1970s",
+      "Song: Andy Warhol",
+      "BBC In Concert",
+      "Guest vocalist: Dana Gillespie",
       "Source: https://www.davidbowie.com/blog/2022/9/28/divine-symmetry-box-set-details"
     ],
     "dailyEligible": true
@@ -1538,6 +1910,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live musicians",
+      "UK music",
+      "1971",
+      "1970s",
+      "Venue: Friars Aylesbury",
+      "Bass guitar",
+      "Live musician: Trevor Bolder",
       "Source: https://www.davidbowie.com/blog/2022/9/28/divine-symmetry-box-set-details"
     ],
     "dailyEligible": true
@@ -1561,6 +1939,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live musicians",
+      "UK music",
+      "1971",
+      "1970s",
+      "Venue: Friars Aylesbury",
+      "Piano",
+      "Live musician: Tom Parker",
       "Source: https://www.davidbowie.com/blog/2022/9/28/divine-symmetry-box-set-details"
     ],
     "dailyEligible": true
@@ -1584,6 +1968,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Box sets",
+      "UK music",
+      "2022",
+      "2020s",
+      "Album: Hunky Dory",
+      "Box set: Divine Symmetry",
+      "Archive releases",
       "Source: https://www.davidbowie.com/blog/2022/9/28/divine-symmetry-box-set-details"
     ],
     "dailyEligible": true
@@ -1607,6 +1997,15 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Promotional releases",
+      "UK music",
+      "1971",
+      "2017",
+      "1970s",
+      "2010s",
+      "Album: Hunky Dory",
+      "Release: BOWPROMO",
+      "Record Store Day",
+      "Alternate mixes",
       "Source: https://www.davidbowie.com/blog/2017/3/9/two-special-bowie-releases-for-rsd-anniversary"
     ],
     "dailyEligible": true
@@ -1630,6 +2029,15 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "BBC sessions",
+      "UK music",
+      "1970",
+      "2016",
+      "1970s",
+      "2010s",
+      "Album: Bowie at the Beeb",
+      "Song: The Supermen",
+      "Related act: The Hype",
+      "Vinyl editions",
       "Source: https://www.davidbowie.com/2015/2015/12/21/bowie-at-the-beeb-vinyl-box-due-february"
     ],
     "dailyEligible": true
@@ -1653,6 +2061,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: The Width of a Circle",
+      "Song inspiration",
+      "Artist: George Underwood",
       "Source: https://store.davidbowie.com/products/the-width-of-a-circle-2cd"
     ],
     "dailyEligible": true
@@ -1675,7 +2087,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "Album: The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "Producer: Ken Scott",
+      "Co-production",
       "Source: https://www.davidbowie.com/the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars"
     ],
     "dailyEligible": true
@@ -1698,7 +2114,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "Photography",
+      "Photographer: Brian Ward",
       "Source: https://www.davidbowie.com/the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars"
     ],
     "dailyEligible": true
@@ -1721,7 +2141,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "Colourisation",
+      "Artist: Terry Pastor",
+      "Photographer: Brian Ward",
       "Source: https://www.davidbowie.com/the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars"
     ],
     "dailyEligible": true
@@ -1744,7 +2169,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork locations",
+      "Album artwork",
+      "UK music",
+      "Album: The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "Photography locations",
+      "London",
+      "Heddon Street",
       "Source: https://www.davidbowie.com/2015/2015/08/05/alternative-ziggy-stardust-sleeve-revealed"
     ],
     "dailyEligible": true
@@ -1767,7 +2197,11 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "Cover details",
+      "K. West",
       "Source: https://www.davidbowie.com/blog?offset=1656726134960"
     ],
     "dailyEligible": true
@@ -1791,6 +2225,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Band personnel",
+      "UK music",
+      "Ziggy Stardust era",
+      "Co-subject: The Spiders from Mars",
+      "Drums",
+      "Member: Mick Woodmansey",
       "Source: https://www.davidbowie.com/2003/2003/01/21/ziggy-stardust-and-the-spiders-form-mars-the-motion-picture"
     ],
     "dailyEligible": true
@@ -1814,6 +2253,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "Song: It Ain't Easy",
+      "Songwriter: Ron Davies",
+      "Cover versions",
       "Source: https://www.davidbowie.com/blog?offset=1656726134960"
     ],
     "dailyEligible": true
@@ -1837,6 +2281,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "Song: Lady Stardust",
+      "Vinyl editions",
+      "Track listings",
       "Source: https://www.davidbowie.com/blog/2022/6/16/ziggy-stardust-is-fifty-today"
     ],
     "dailyEligible": true
@@ -1860,6 +2309,11 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1972",
+      "1970s",
+      "Song: Starman",
+      "Song: Suffragette City",
       "Source: https://www.davidbowie.com/2015/2015/08/13/five-years-box-album-4-ziggy-stardust-3"
     ],
     "dailyEligible": true
@@ -1882,7 +2336,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring",
+      "Tours",
+      "UK music",
+      "1972",
+      "1970s",
+      "Tour: Ziggy Stardust",
+      "Tour opening dates",
+      "Venue: The Toby Jug",
+      "Tolworth",
       "Source: https://www.davidbowie.com/2015/2015/02/13/ziggy-at-imperial-college-this-day-in-1972"
     ],
     "dailyEligible": true
@@ -1905,7 +2366,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Touring",
+      "Tours",
+      "UK music",
+      "1972",
+      "1970s",
+      "Ziggy Stardust era",
+      "Warm-up concerts",
+      "Aylesbury",
       "Source: https://www.davidbowie.com/2014/2014/01/29/aylesbury-friars-exhibition-launches-in-march"
     ],
     "dailyEligible": true
@@ -1929,6 +2396,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Television",
+      "UK music",
+      "1972",
+      "1970s",
+      "Co-subject: The Spiders from Mars",
+      "TV programme: The Old Grey Whistle Test",
+      "BBC",
+      "Music television",
+      "Television debuts",
       "Source: https://www.davidbowie.com/blog/2022/2/8/ziggy-and-the-spiders-tv-debut-this-day-in-1972"
     ],
     "dailyEligible": true
@@ -1952,6 +2427,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Television",
+      "UK music",
+      "1972",
+      "1970s",
+      "TV programme: The Old Grey Whistle Test",
+      "Song: Oh! You Pretty Things",
+      "Unaired recordings",
       "Source: https://www.davidbowie.com/blog/2022/2/8/ziggy-and-the-spiders-tv-debut-this-day-in-1972"
     ],
     "dailyEligible": true
@@ -1975,6 +2456,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Singles",
+      "UK music",
+      "1972",
+      "1970s",
+      "Song: Starman",
+      "Song: John, I'm Only Dancing",
+      "Non-album singles",
       "Source: https://www.davidbowie.com/2014/2014/09/01/when-ziggy-anchored-john-in-the-uk-chart"
     ],
     "dailyEligible": true
@@ -1998,6 +2485,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Song: John, I'm Only Dancing",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.davidbowie.com/2014/2014/09/01/when-ziggy-anchored-john-in-the-uk-chart"
     ],
     "dailyEligible": true
@@ -2020,7 +2511,14 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Archival releases",
+      "Archive releases",
+      "UK music",
+      "2024",
+      "2020s",
+      "Album: Waiting in the Sky (Before the Starman Came to Earth)",
+      "Ziggy Stardust era",
+      "Record Store Day",
+      "Vinyl editions",
       "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
     ],
     "dailyEligible": true
@@ -2044,6 +2542,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Recording locations",
+      "UK music",
+      "1971",
+      "1970s",
+      "Album: Waiting in the Sky (Before the Starman Came to Earth)",
+      "Recording studios",
+      "Trident Studios",
       "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
     ],
     "dailyEligible": true
@@ -2067,6 +2571,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Demos",
+      "UK music",
+      "1971",
+      "1970s",
+      "Song: Ziggy Stardust",
+      "Acoustic demos",
+      "Haddon Hall",
+      "Beckenham",
       "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
     ],
     "dailyEligible": true
@@ -2090,6 +2601,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "1972",
+      "2024",
+      "1970s",
+      "2020s",
+      "Box set: Rock 'n' Roll Star!",
+      "Boston",
+      "Venue: Music Hall",
       "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
     ],
     "dailyEligible": true
@@ -2113,6 +2632,12 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Cover versions",
+      "UK music",
+      "Box set: Rock 'n' Roll Star!",
+      "Album: Pin Ups",
+      "Song: I Can't Explain",
+      "Related act: The Who",
+      "Alternate versions",
       "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
     ],
     "dailyEligible": true
@@ -2136,6 +2661,14 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Box sets",
+      "UK music",
+      "2024",
+      "2020s",
+      "Box set: Rock 'n' Roll Star!",
+      "Ziggy Stardust era",
+      "Demos",
+      "Rehearsals",
+      "Alternate takes",
       "Source: https://www.davidbowie.com/blog/2024/3/21/david-bowie-rock-n-roll-star-box-coming-in-june"
     ],
     "dailyEligible": true
@@ -2159,6 +2692,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Live recordings",
+      "UK music",
+      "Album: Live Santa Monica '72",
+      "Venue: Santa Monica Civic Auditorium",
+      "Concert recordings",
       "Source: https://www.davidbowie.com/2008/2008/04/10/david-bowie-santa-monica-72-due-end-of-june"
     ],
     "dailyEligible": true
@@ -2182,6 +2719,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: Aladdin Sane",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.davidbowie.com/blog/2023/1/9/aladdin-sane-50th-anniversary-picture-disc-and-half-speed-mastered-lps"
     ],
     "dailyEligible": true
@@ -2205,6 +2746,13 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1973",
+      "1970s",
+      "Album: Aladdin Sane",
+      "Song: Drive-In Saturday",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/songs/david-bowie-drive-in-saturday/"
     ],
     "dailyEligible": true
@@ -2227,7 +2775,12 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Aladdin Sane",
+      "Photography",
+      "Photographer: Brian Duffy",
+      "Lightning bolt",
       "Source: https://www.davidbowie.com/aladdin-sane"
     ],
     "dailyEligible": true
@@ -2250,7 +2803,13 @@ const questions = [
       "David Bowie",
       "Artist: David Bowie",
       "Pop/Rock",
-      "Artwork",
+      "Album artwork",
+      "UK music",
+      "Album: Aladdin Sane",
+      "Design credits",
+      "Designer: Philip Castle",
+      "Designer: Celia Philo",
+      "Photographer: Brian Duffy",
       "Source: https://www.davidbowie.com/aladdin-sane"
     ],
     "dailyEligible": true
@@ -2274,6 +2833,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Aladdin Sane",
+      "Song: Watch That Man",
+      "Opening tracks",
       "Source: https://www.davidbowie.com/aladdin-sane"
     ],
     "dailyEligible": true
@@ -2297,6 +2860,10 @@ const questions = [
       "Artist: David Bowie",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Aladdin Sane",
+      "Song: Lady Grinning Soul",
+      "Closing tracks",
       "Source: https://www.davidbowie.com/aladdin-sane"
     ],
     "dailyEligible": true
