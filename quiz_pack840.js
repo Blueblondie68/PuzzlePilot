@@ -14141,7 +14141,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Film and charts",
+      "Chart achievements",
+      "UK music",
+      "2019",
+      "2010s",
+      "Film: Rocketman",
+      "Film soundtracks",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
     ],
     "dailyEligible": true
@@ -14164,7 +14171,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Film and charts",
+      "Film soundtracks",
+      "UK music",
+      "2019",
+      "2010s",
+      "Film: The Lion King",
+      "Song: Never Too Late",
+      "Remakes",
       "Source: https://www.eltonjohn.com/stories/happy-birthday-elton-a-decade-in-review"
     ],
     "dailyEligible": true
@@ -14186,8 +14199,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Books",
+      "2019",
+      "2010s",
+      "Book: Me",
+      "Autobiographies",
       "Source: https://www.eltonjohn.com/stories/me-out-now"
     ],
     "dailyEligible": true
@@ -14210,7 +14226,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "2020",
+      "2020s",
+      "Box set: Jewel Box",
+      "CD editions",
+      "Disc counts",
       "Source: https://store.eltonjohn.com/collections/bestsellers/products/jewel-box-8cd-boxset"
     ],
     "dailyEligible": true
@@ -14232,8 +14254,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "Box set: Jewel Box",
+      "Deep Cuts",
+      "Music journalism",
+      "Writer: Alexis Petridis",
+      "Sleeve notes",
       "Source: https://store.eltonjohn.com/collections/bestsellers/products/jewel-box-8cd-boxset"
     ],
     "dailyEligible": true
@@ -14255,8 +14281,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "Box set: Jewel Box",
+      "Music journalism",
+      "Writer: Daryl Easlea",
+      "Sleeve notes",
       "Source: https://store.eltonjohn.com/collections/bestsellers/products/jewel-box-8cd-boxset"
     ],
     "dailyEligible": true
@@ -14279,7 +14308,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "Box set: Jewel Box",
+      "1976–2005",
+      "B-sides",
+      "Compilation track listings",
       "Source: https://store.eltonjohn.com/collections/bestsellers/products/jewel-box-8cd-boxset"
     ],
     "dailyEligible": true
@@ -14302,7 +14336,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "Box set: Jewel Box",
+      "Related act: Bluesology",
+      "Song: Mr. Frantic",
+      "Archive releases",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -14325,7 +14364,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "Debut singles",
+      "Song: Here's to the Next Time",
+      "B-sides",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -14348,7 +14391,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "Early singles",
+      "Song: All Across the Havens",
+      "B-sides",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -14371,7 +14418,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "1969",
+      "1960s",
+      "Related act: Bread and Beer Band",
+      "Song: Dick Barton theme",
+      "Decca Records",
+      "Instrumentals",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -14393,8 +14447,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "1971",
+      "1970s",
+      "Related act: Mr. Bloe",
+      "Song: 71-75 New Oxford Street",
+      "Song: Get Out of This Town",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -14417,7 +14475,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "2020",
+      "2020s",
+      "Album: Tumbleweed Connection",
+      "Box set: Jewel Box",
+      "Song: Rolling Western Union",
+      "Archive releases",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -14440,7 +14505,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "Song: When the First Tear Shows",
+      "Song: Tartan Coloured Lady",
+      "Arranger: Zach Laurence",
+      "Orchestral arrangements",
+      "Demos",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt-zippo-in-detail"
     ],
@@ -14465,6 +14536,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: Always Love You",
+      "Co-subject: Young Thug",
+      "Co-subject: Nicki Minaj",
+      "Rap",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14488,6 +14565,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: Learn to Fly",
+      "Co-subject: Surfaces",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14511,6 +14592,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: After All",
+      "Co-subject: Charlie Puth",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14534,6 +14619,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: The Pink Phantom",
+      "Co-subject: Gorillaz",
+      "Co-subject: 6LACK",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14557,6 +14647,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: It's a Sin",
+      "Co-subject: Years & Years",
+      "Related act: Pet Shop Boys",
+      "Cover versions",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14580,6 +14676,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: Nothing Else Matters",
+      "Co-subject: Miley Cyrus",
+      "Related act: Metallica",
+      "Cover versions",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14603,6 +14705,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: Orbit",
+      "Co-subject: SG Lewis",
+      "Electronic music",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14626,6 +14733,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: Beauty in the Bones",
+      "Co-subject: Jimmie Allen",
+      "Country music",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14649,6 +14761,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: E-Ticket",
+      "Co-subject: Eddie Vedder",
+      "Related act: Pearl Jam",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14672,6 +14789,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: Stolen Car",
+      "Co-subject: Stevie Nicks",
+      "Related act: Fleetwood Mac",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14695,6 +14817,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: The Lockdown Sessions",
+      "Song: I'm Not Gonna Miss You",
+      "Co-subject: Glen Campbell",
+      "Country music",
+      "Duets",
+      "Closing tracks",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14717,7 +14846,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Collaborations",
+      "Release history",
+      "UK music",
+      "2021",
+      "2020s",
+      "Album: The Lockdown Sessions",
+      "UK releases",
+      "Release years",
       "Source: https://store.eltonjohn.com/products/the-lockdown-sessions-cd"
     ],
     "dailyEligible": true
@@ -14739,8 +14874,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "2020",
+      "2020s",
+      "Co-subject: Surfaces",
+      "Remote recording",
+      "Zoom",
       "Source: https://www.eltonjohn.com/stories/the-lockdown-sessions:-song-by-song"
     ],
     "dailyEligible": true
@@ -14763,7 +14902,15 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Live performances",
+      "UK music",
+      "2021",
+      "2020s",
+      "Song: After All",
+      "Co-subject: Charlie Puth",
+      "Global Citizen Live",
+      "Eiffel Tower",
+      "Paris",
       "Source: https://www.eltonjohn.com/stories/the-lockdown-sessions:-song-by-song"
     ],
     "dailyEligible": true
@@ -14786,7 +14933,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Songwriting",
+      "UK music",
+      "Song: After All",
+      "Co-subject: Charlie Puth",
+      "Fender Rhodes",
+      "Keyboards",
       "Source: https://www.eltonjohn.com/stories/the-lockdown-sessions:-song-by-song"
     ],
     "dailyEligible": true
@@ -14809,7 +14961,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Rarities",
+      "Rare recordings",
+      "UK music",
+      "2021",
+      "2020s",
+      "Album: Regimental Sgt. Zippo",
+      "Record Store Day",
+      "Archive releases",
       "Source: https://www.eltonjohn.com/stories/rsd-regimental-sgt-zippo"
     ],
     "dailyEligible": true
@@ -14832,7 +14990,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: Regimental Sgt. Zippo",
+      "Producer: Caleb Quaye",
+      "Early recordings",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -14855,7 +15017,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "1968",
+      "1960s",
+      "Song: Angel Tree",
+      "Song: I've Been Loving You",
+      "Backing vocals",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -14879,6 +15048,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Singles",
+      "UK music",
+      "2022",
+      "2020s",
+      "Song: Hold Me Closer",
+      "Co-subject: Britney Spears",
+      "Duets",
       "Source: https://www.officialcharts.com/songs/elton-john-britney-spears-hold-me-closer/"
     ],
     "dailyEligible": true
@@ -14902,6 +15077,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Concerts",
+      "UK music",
+      "2023",
+      "2020s",
+      "Glastonbury Festival",
+      "Song: Are You Ready for Love",
+      "Co-subject: Jacob Lusk",
+      "Related act: Gabriels",
       "Source: https://www.itv.com/news/westcountry/2023-06-25/elton-john-joined-by-special-guests-on-glastonburys-pyramid-stage"
     ],
     "dailyEligible": true
@@ -14925,6 +15107,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Concerts",
+      "UK music",
+      "2023",
+      "2020s",
+      "Glastonbury Festival",
+      "Song: Until I Found You",
+      "Co-subject: Stephen Sanchez",
+      "Guest performances",
       "Source: https://www.itv.com/news/westcountry/2023-06-25/elton-john-joined-by-special-guests-on-glastonburys-pyramid-stage"
     ],
     "dailyEligible": true
@@ -14948,6 +15137,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Concerts",
+      "UK music",
+      "2023",
+      "2020s",
+      "Glastonbury Festival",
+      "Song: Don't Go Breaking My Heart",
+      "Co-subject: Rina Sawayama",
+      "Duets",
       "Source: https://www.itv.com/news/westcountry/2023-06-25/elton-john-joined-by-special-guests-on-glastonburys-pyramid-stage"
     ],
     "dailyEligible": true
@@ -14971,6 +15167,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Concerts",
+      "UK music",
+      "2023",
+      "2020s",
+      "Glastonbury Festival",
+      "Song: Tiny Dancer",
+      "Co-subject: Brandon Flowers",
+      "Related act: The Killers",
       "Source: https://www.abc.net.au/news/2023-06-26/glastonbury-2023-elton-john-special-guests-cate-blanchett/102522698",
       "Source: https://www.itv.com/news/westcountry/2023-06-25/elton-john-joined-by-special-guests-on-glastonburys-pyramid-stage"
     ],
@@ -14994,7 +15197,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Concerts and collaborations",
+      "Collaborations",
+      "UK music",
+      "Tour: Farewell Yellow Brick Road",
+      "Venue: Tele2 Arena",
+      "Stockholm",
+      "Final concerts",
       "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
     ],
     "dailyEligible": true
@@ -15017,7 +15225,15 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Concerts and collaborations",
+      "Collaborations",
+      "UK music",
+      "2023",
+      "2020s",
+      "Co-subject: The Rolling Stones",
+      "Album: Hackney Diamonds",
+      "Song: Get Close",
+      "Song: Live by the Sword",
+      "Piano",
       "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
     ],
     "dailyEligible": true
@@ -15040,7 +15256,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Concerts and collaborations",
+      "Collaborations",
+      "UK music",
+      "2023",
+      "2020s",
+      "Song: Tiny Dancer",
+      "Songwriter: Bernie Taupin",
+      "Rock & Roll Hall of Fame",
+      "Award performances",
       "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
     ],
     "dailyEligible": true
@@ -15063,7 +15286,15 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Concerts and collaborations",
+      "Collaborations",
+      "UK music",
+      "2023",
+      "2020s",
+      "Song: Guiding Light",
+      "Co-subject: Foy Vance",
+      "Co-subject: Ed Sheeran",
+      "Co-subject: Keith Urban",
+      "Re-recordings",
       "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
     ],
     "dailyEligible": true
@@ -15086,7 +15317,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Concerts and collaborations",
+      "Collaborations",
+      "UK music",
+      "2023",
+      "2020s",
+      "Album: Rockstar",
+      "Song: Don't Let the Sun Go Down on Me",
+      "Co-subject: Dolly Parton",
+      "Duets",
       "Source: https://www.eltonjohn.com/stories/2023the-year-in-review"
     ],
     "dailyEligible": true
@@ -15110,6 +15348,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "2024",
+      "2020s",
+      "Concert special: Elton John Live: Farewell from Dodger Stadium",
+      "Emmy Awards",
+      "EGOT",
+      "Award winners",
       "Source: https://www.eltonjohn.com/stories/elton-reaches-milestone-egot-status-after-monumental-win-at-the-2024-emmy-awards"
     ],
     "dailyEligible": true
@@ -15131,8 +15376,9 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Books",
+      "Stage costumes",
+      "Tour: Farewell Yellow Brick Road",
+      "Designer: Gucci",
       "Source: https://www.eltonjohn.com/stories/farewell-yellow-brick-road-memories-of-my-life-on-tour-set-for-release"
     ],
     "dailyEligible": true
@@ -15154,8 +15400,10 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Books",
+      "Book: Farewell Yellow Brick Road: Memories of My Life on Tour",
+      "Related person: David Furnish",
+      "Forewords",
       "Source: https://www.eltonjohn.com/stories/farewell-yellow-brick-road-memories-of-my-life-on-tour-set-for-release"
     ],
     "dailyEligible": true
@@ -15179,6 +15427,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Who Believes in Angels?",
+      "Co-subject: Brandi Carlile",
+      "Producer: Andrew Watt",
       "Source: https://www.eltonjohn.com/stories/who-believes-in-angels-song-by-song"
     ],
     "dailyEligible": true
@@ -15202,6 +15454,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "2023",
+      "2020s",
+      "Album: Who Believes in Angels?",
+      "Sunset Sound",
+      "Recording studios",
+      "Los Angeles",
       "Source: https://www.eltonjohn.com/stories/who-believes-in-angels-song-by-song"
     ],
     "dailyEligible": true
@@ -15223,8 +15482,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Albums",
+      "Album: Who Believes in Angels?",
+      "Song: The Rose of Laura Nyro",
+      "Related artist: Laura Nyro",
+      "Song titles",
       "Source: https://www.eltonjohn.com/stories/who-believes-in-angels-song-by-song"
     ],
     "dailyEligible": true
@@ -15248,6 +15510,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Who Believes in Angels?",
+      "Song: The River Man",
+      "Related musician: Andrew Watt",
+      "Guitar riffs",
+      "Song inspiration",
       "Source: https://www.eltonjohn.com/stories/who-believes-in-angels-song-by-song"
     ],
     "dailyEligible": true
@@ -15270,7 +15538,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums and theatre",
+      "Chart achievements",
+      "UK music",
+      "Album: Who Believes in Angels?",
+      "UK Albums Chart",
+      "Number-one albums",
+      "Chart milestones",
       "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
     ],
     "dailyEligible": true
@@ -15292,8 +15565,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Albums and theatre",
+      "Musical theatre",
+      "2025",
+      "2020s",
+      "Musical: The Devil Wears Prada",
+      "Cast recordings",
+      "West End",
       "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
     ],
     "dailyEligible": true
@@ -15315,8 +15592,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Albums and theatre",
+      "Musical theatre",
+      "Musical: The Devil Wears Prada",
+      "Lyricist: Shaina Taub",
+      "Lyricist: Mark Sonnenblick",
+      "Songwriting",
       "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
     ],
     "dailyEligible": true
@@ -15339,7 +15619,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums and theatre",
+      "Live albums",
+      "UK music",
+      "2025",
+      "2020s",
+      "Album: Who Believes in Angels? Live",
+      "Venue: London Palladium",
+      "Concert recordings",
       "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
     ],
     "dailyEligible": true
@@ -15362,7 +15648,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums and theatre",
+      "Collaborations",
+      "UK music",
+      "2025",
+      "2020s",
+      "Album: The End Continues",
+      "Co-subject: Spinal Tap",
+      "Guest performances",
       "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
     ],
     "dailyEligible": true
@@ -15385,7 +15677,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums and theatre",
+      "Collaborations",
+      "UK music",
+      "Song: Talk to You",
+      "Album: People Watching",
+      "Co-subject: Sam Fender",
+      "Piano",
+      "Deluxe editions",
       "Source: https://www.eltonjohn.com/stories/six-elton-john-albums-in-2025-the-most-of-any-year"
     ],
     "dailyEligible": true
@@ -15407,8 +15705,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Awards",
+      "Honours",
+      "2026",
+      "2020s",
+      "The Ivors Academy",
+      "Songwriting organisations",
+      "Appointments",
       "Source: https://www.umusicpub.com/us/news/elton-john-rosalia-and-lily-allen-honoured-at-the-71st-ivor-novello-awards"
     ],
     "dailyEligible": true
@@ -15431,7 +15733,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Live albums",
+      "Concerts",
+      "UK music",
+      "2026",
+      "2020s",
+      "Venue: Apple Music Hall",
+      "London",
+      "Venue openings",
       "Source: https://music.apple.com/us/album/apple-music-live/6828442730"
     ],
     "dailyEligible": true
@@ -15455,6 +15763,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "2026",
+      "2020s",
+      "Album: Apple Music Live",
+      "Release dates",
       "Source: https://music.apple.com/us/album/apple-music-live/6828442730"
     ],
     "dailyEligible": true
@@ -15478,6 +15791,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Concerts",
+      "UK music",
+      "2026",
+      "2020s",
+      "Venue: Apple Music Hall",
+      "Battersea Power Station",
+      "London",
+      "Venue openings",
       "Source: https://www.nme.com/news/music/watch-elton-john-open-apple-music-hall-london-livestream-battersea-power-station-3971308",
       "Source: https://www.apple.com/newsroom/2026/09/apple-opens-apple-music-hall-a-state-of-the-art-live-music-venue-in-london/"
     ],
@@ -15502,6 +15822,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Singles",
+      "UK music",
+      "2026",
+      "2020s",
+      "Song: Step Into Christmas",
+      "Co-subject: CMAT",
+      "Christmas music",
+      "Alternate versions",
       "Source: https://www.the-independent.com/arts-entertainment/music/news/elton-john-christmas-song-cmat-amazon-charts-b3079562.html"
     ],
     "dailyEligible": true
@@ -15525,6 +15852,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Reissues",
+      "UK music",
+      "2026",
+      "2020s",
+      "Album: Rock of the Westies",
+      "Anniversary editions",
+      "Release dates",
       "Source: https://store.eltonjohn.com/collections/rock-of-the-westies/products/rock-of-the-westies-50th-anniversary-edition-2cd?currency=GBP"
     ],
     "dailyEligible": true
@@ -15548,6 +15881,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Reissues",
+      "UK music",
+      "2026",
+      "2020s",
+      "Album: Rock of the Westies",
+      "Anniversary editions",
+      "Bonus discs",
+      "Piano",
+      "Vocal recordings",
       "Source: https://store.eltonjohn.com/collections/rock-of-the-westies/products/rock-of-the-westies-50th-anniversary-edition-2cd?currency=GBP"
     ],
     "dailyEligible": true
@@ -15571,6 +15912,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Snow Queen",
+      "Song: Don't Go Breaking My Heart",
+      "Co-subject: Kiki Dee",
+      "Duets",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides",
       "Source: https://www.45cat.com/record/rokn512"
     ],
@@ -15593,8 +15939,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "B-sides",
+      "Song: Snow Queen",
+      "Co-subject: Kiki Dee",
+      "Related artist: Cher",
+      "Song inspiration",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15618,6 +15967,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Les Aveux",
+      "Song: Donner Pour Donner",
+      "Co-subject: France Gall",
+      "Duets",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15641,6 +15995,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Nobody Wins",
+      "Related song: J'veux d'la tendresse",
+      "Song adaptations",
+      "French-language songs",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15664,6 +16023,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Album: A Single Man",
+      "Song: Little Jeannie",
+      "Song: Conquer the Sun",
+      "Archive recordings",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15687,6 +16051,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Empty Garden (Hey Hey Johnny)",
+      "Song: Take Me Down to the Ocean",
+      "Film: Summer Lovers",
+      "Film soundtracks",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15710,6 +16079,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: The Retreat",
+      "Guest musician: Steve Lukather",
+      "Related act: Toto",
+      "Guitar",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15733,6 +16107,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: The Retreat",
+      "Guest musician: David Paich",
+      "Related act: Toto",
+      "Organ",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15756,6 +16135,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1990",
+      "1990s",
+      "Song: Medicine Man",
+      "Producer: James Newton Howard",
+      "Co-production",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15779,6 +16164,9 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Highlander",
+      "Instrumentals",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15802,6 +16190,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: I Know Why I'm in Love",
+      "Musician: Guy Babylon",
+      "Theremin",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15823,8 +16215,10 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "B-sides",
+      "Song: Big Man in a Little Suit",
+      "Related artist: Billy Joel",
+      "Unrealised recordings",
       "Source: https://www.eltonjohn.com/stories/jewel-box-b-sides"
     ],
     "dailyEligible": true
@@ -15847,7 +16241,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Early recordings",
+      "Album artwork",
+      "UK music",
+      "1970",
+      "1970s",
+      "Album: Elton John (1970)",
+      "Photographer: Roger Stowell",
       "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
     ],
     "dailyEligible": true
@@ -15869,8 +16268,13 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Early recordings",
+      "Album artwork",
+      "1970",
+      "1970s",
+      "Album: Elton John (1970)",
+      "Related album: Déjà Vu",
+      "Related act: Crosby, Stills, Nash & Young",
+      "Sleeve inspiration",
       "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
     ],
     "dailyEligible": true
@@ -15894,6 +16298,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "1970",
+      "1970s",
+      "Song: Border Song",
+      "Song: Bad Side of the Moon",
+      "B-sides",
+      "UK releases",
       "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
     ],
     "dailyEligible": true
@@ -15916,7 +16327,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Early recordings",
+      "Chart achievements",
+      "UK music",
+      "1970",
+      "1970s",
+      "Song: Border Song",
+      "Canadian charts",
+      "Chart debuts",
       "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
     ],
     "dailyEligible": true
@@ -15939,7 +16356,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Early recordings",
+      "Chart achievements",
+      "UK music",
+      "1970",
+      "1970s",
+      "Song: Border Song",
+      "Billboard Hot 100",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
     ],
     "dailyEligible": true
@@ -15962,7 +16386,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Early recordings",
+      "Record labels",
+      "UK music",
+      "1970",
+      "1970s",
+      "Album: Elton John (1970)",
+      "UNI Records",
+      "US releases",
       "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
     ],
     "dailyEligible": true
@@ -15985,7 +16415,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Early recordings",
+      "International editions",
+      "UK music",
+      "Album: Elton John (1970)",
+      "Song: I Need You to Turn To",
+      "Song: Rock and Roll Madonna",
+      "German editions",
+      "Track listings",
       "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
     ],
     "dailyEligible": true
@@ -16009,6 +16445,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "Song: Rock and Roll Madonna",
+      "Related artist: Jimi Hendrix",
+      "Venue: Royal Albert Hall",
+      "Sound effects",
+      "Concert recordings",
       "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
     ],
     "dailyEligible": true
@@ -16032,6 +16474,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "1970",
+      "1970s",
+      "Song: Grey Seal",
+      "Guest musician: Herbie Flowers",
+      "Bass guitar",
+      "Early versions",
       "Source: https://www.eltonjohn.com/stories/50-years-on-remembering-the-elton-john-album-part-3"
     ],
     "dailyEligible": true
@@ -16055,6 +16504,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "1967–1968",
+      "1960s",
+      "Album: Regimental Sgt. Zippo",
+      "Engineer: Frank Owen",
+      "Recording credits",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -16078,6 +16533,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "1967",
+      "1960s",
+      "Song: Delilah",
+      "Co-subject: Tom Jones",
+      "Backing vocals",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -16101,6 +16562,15 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "1968",
+      "2021",
+      "1960s",
+      "2020s",
+      "Album: Regimental Sgt. Zippo",
+      "Box set: Jewel Box",
+      "Song: You'll Be Sorry to See Me Go",
+      "Archive releases",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -16124,6 +16594,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "Song: Sitting Doing Nothing",
+      "Co-subject: Caleb Quaye",
+      "Joint songwriting",
+      "Lyrics",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -16147,6 +16622,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "1969",
+      "1960s",
+      "Song: Turn to Me",
+      "Songwriter: Bernie Taupin",
+      "Related act: Plastic Penny",
+      "Related musician: Nigel Olsson",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -16168,8 +16650,10 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Early recordings",
+      "Song: When I Was Tealby Abbey",
+      "Lincolnshire",
+      "Song inspiration",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -16193,6 +16677,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Early recordings",
+      "UK music",
+      "Album: Regimental Sgt. Zippo",
+      "Musician: Dave Hynes",
+      "Drums",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -16214,8 +16702,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Early recordings",
+      "Album: Regimental Sgt. Zippo",
+      "Related album: Sgt. Pepper's Lonely Hearts Club Band",
+      "Related act: The Beatles",
+      "Album title origins",
       "Source: https://www.eltonjohn.com/stories/regimental-sgt.-zippo-in-detail"
     ],
     "dailyEligible": true
@@ -16237,8 +16728,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Early history",
+      "Career",
+      "Liberty Records",
+      "New Musical Express",
+      "Advertising",
+      "Songwriter: Bernie Taupin",
+      "Songwriting partnerships",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -16261,7 +16756,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Early history",
+      "Recording credits",
+      "UK music",
+      "Related act: Bluesology",
+      "Song: Come Back Baby",
+      "Rickmansworth",
+      "Hertfordshire",
+      "Recording locations",
       "Source: https://www.eltonjohn.com/stories/jewel-box-rarities"
     ],
     "dailyEligible": true
@@ -16285,6 +16786,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1975",
+      "1970s",
+      "Album: Caribou",
+      "Grammy Awards",
+      "Album of the Year",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -16308,6 +16816,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1976",
+      "1970s",
+      "Album: Captain Fantastic and the Brown Dirt Cowboy",
+      "Grammy Awards",
+      "Album of the Year",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -16331,6 +16846,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1980",
+      "1980s",
+      "Song: Mama Can't Buy You Love",
+      "Grammy Awards",
+      "Best R&B Vocal Performance, Male",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -16354,6 +16876,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1983",
+      "1980s",
+      "Video release: Visions: Elton John",
+      "Grammy Awards",
+      "Video of the Year",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -16377,6 +16906,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1985",
+      "1980s",
+      "Album: Breaking Hearts",
+      "Song: Restless",
+      "Grammy Awards",
+      "Best Rock Vocal Performance, Male",
+      "Award nominations",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -16400,6 +16937,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1987",
+      "1980s",
+      "Song: That's What Friends Are For",
+      "Grammy Awards",
+      "Award winners",
+      "Charity singles",
+      "Collaborations",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
     "dailyEligible": true
@@ -16423,6 +16968,15 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1992",
+      "1990s",
+      "Song: Basque",
+      "Co-subject: James Galway",
+      "Grammy Awards",
+      "Best Instrumental Composition",
+      "Award winners",
+      "Instrumentals",
       "Source: https://www.grammy.com/artists/elton-john/12074/",
       "Source: https://www.grammy.com/awards/categories/best-instrumental-composition/1992/"
     ],
