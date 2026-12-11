@@ -8511,7 +8511,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums and charts",
+      "Chart achievements",
+      "UK music",
+      "Album: The One",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/the-one"
     ],
     "dailyEligible": true
@@ -8534,7 +8538,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums and charts",
+      "Chart achievements",
+      "UK music",
+      "Album: The One",
+      "Billboard 200",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/the-one"
     ],
     "dailyEligible": true
@@ -8558,6 +8567,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "1993",
+      "1990s",
+      "Album: Duets",
+      "Song: Teardrops",
+      "Co-subject: k.d. lang",
+      "Duets",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8581,6 +8597,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: When I Think About Love (I Think About You)",
+      "Co-subject: P.M. Dawn",
+      "Hip hop",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8604,6 +8625,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: The Power",
+      "Co-subject: Little Richard",
+      "Rock and roll",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8627,6 +8653,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: Shakey Ground",
+      "Co-subject: Don Henley",
+      "Related act: Eagles",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8650,6 +8681,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: If You Were Me",
+      "Co-subject: Chris Rea",
+      "Songwriting",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8673,6 +8709,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: A Woman's Needs",
+      "Co-subject: Tammy Wynette",
+      "Country music",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8696,6 +8737,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: Old Friend",
+      "Co-subject: Nik Kershaw",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8719,6 +8764,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: Go On and On",
+      "Co-subject: Gladys Knight",
+      "Soul music",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8742,6 +8792,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: Born to Lose",
+      "Co-subject: Leonard Cohen",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8765,6 +8819,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: Love Letters",
+      "Co-subject: Bonnie Raitt",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8788,6 +8846,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Album: Duets",
+      "Song: Duets for One",
+      "Closing tracks",
+      "Solo recordings",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8811,6 +8874,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Collaborations",
+      "UK music",
+      "Song: True Love",
+      "Co-subject: Kiki Dee",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/duets"
     ],
     "dailyEligible": true
@@ -8833,7 +8901,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Album history",
+      "UK music",
+      "Album: Made in England",
+      "Working titles",
+      "Believe",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -8856,7 +8928,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Made in England",
+      "AIR Lyndhurst",
+      "Recording studios",
+      "London",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -8879,7 +8956,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Song: Latitude",
+      "Arranger: George Martin",
+      "Related act: The Beatles",
+      "Orchestral arrangements",
+      "Horn arrangements",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -8902,7 +8985,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Recording credits",
+      "UK music",
+      "Album: Made in England",
+      "Song: Building a Bird",
+      "Related album: Move the Universe",
+      "Related artist: Nigel Olsson",
+      "Outtakes",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -8925,7 +9014,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Charity recordings",
+      "UK music",
+      "Album: Made in England",
+      "Song: Red",
+      "Album: Sol En Si",
+      "Charity albums",
+      "Outtakes",
+      "France",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -8948,7 +9044,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Release history",
+      "UK music",
+      "1995",
+      "1990s",
+      "Album: Made in England",
+      "Album: The Lion King",
+      "Film soundtracks",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -8971,7 +9073,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Music videos",
+      "UK music",
+      "1995",
+      "1990s",
+      "Song: Believe",
+      "Director: Marcus Nispel",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -8993,8 +9100,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Recording and history",
+      "Music videos",
+      "Song: Believe",
+      "Photographer: Scott Mutter",
+      "Photomontage",
+      "Visual inspiration",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -9017,7 +9127,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Music videos",
+      "UK music",
+      "Album: Made in England",
+      "Song: Please",
+      "Director: Howard Greenhalgh",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -9040,7 +9154,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Chart achievements",
+      "UK music",
+      "1995",
+      "1990s",
+      "Song: Believe",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -9063,7 +9183,13 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Recording and history",
+      "Chart achievements",
+      "UK music",
+      "Album: Made in England",
+      "Song: Blessed",
+      "Billboard Adult Contemporary",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/made-in-england-25-fun-facts-for-25-years"
     ],
     "dailyEligible": true
@@ -9086,7 +9212,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Recording credits",
+      "UK music",
+      "Album: Made in England",
+      "Producer: Greg Penny",
+      "Co-production",
       "Source: https://www.eltonjohn.com/discography/made-in-england"
     ],
     "dailyEligible": true
@@ -9109,7 +9239,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: Made in England",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/made-in-england"
     ],
     "dailyEligible": true
@@ -9133,6 +9267,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Charity",
+      "UK music",
+      "1992",
+      "1990s",
+      "Elton John AIDS Foundation",
+      "Charity foundations",
       "Source: https://www.eltonjohnaidsfoundation.org/about-us/our-history/"
     ],
     "dailyEligible": true
@@ -9156,6 +9295,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1992",
+      "1990s",
+      "Songwriter: Bernie Taupin",
+      "Songwriters Hall of Fame",
+      "Inductions",
       "Source: https://www.eltonjohn.com/elton-john",
       "Source: https://www.songhall.org/shof-gala/1992-award-and-induction-ceremony"
     ],
@@ -9180,6 +9325,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1995",
+      "1990s",
+      "Polar Music Prize",
+      "Award winners",
       "Source: https://www.eltonjohn.com/elton-john",
       "Source: https://www.polarmusicprize.org/laureates/elton-john/"
     ],
@@ -9204,6 +9354,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1991",
+      "1990s",
+      "BRIT Awards",
+      "Best British Male Artist",
+      "Award winners",
       "Source: https://www.eltonjohn.com/elton-john",
       "Source: https://www.brits.co.uk/history/the-brits-1991/"
     ],
@@ -9226,8 +9382,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Awards and film",
+      "Awards",
+      "1994",
+      "1990s",
+      "Rock & Roll Hall of Fame",
+      "Inductions",
+      "Related artist: Axl Rose",
       "Source: https://www.eltonjohn.com/timelines/1990s",
       "Source: https://rockhall.com/inductees/elton-john/?flavour=mobile"
     ],
@@ -9250,8 +9410,13 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Awards and film",
+      "Awards",
+      "1995",
+      "1990s",
+      "Academy Awards",
+      "Award dedications",
+      "Family",
+      "Related person: Ivy Sewell",
       "Source: https://www.eltonjohn.com/timelines/1990s",
       "Source: https://www.eltonjohn.com/stories/the-lion-king-reborn"
     ],
@@ -9275,7 +9440,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Awards and film",
+      "Awards",
+      "UK music",
+      "1995",
+      "1990s",
+      "Film: The Lion King",
+      "Academy Awards",
+      "Best Original Song",
+      "Award nominations",
       "Source: https://www.eltonjohn.com/timelines/1990s",
       "Source: https://www.oscars.org/oscars/ceremonies/1995"
     ],
@@ -9298,8 +9470,9 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Albums",
+      "Album dedications",
+      "Album: The Big Picture",
+      "Related designer: Gianni Versace",
       "Source: https://www.eltonjohn.com/discography/the-big-picture"
     ],
     "dailyEligible": true
@@ -9322,7 +9495,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Recording credits",
+      "UK music",
+      "1997",
+      "1990s",
+      "Album: The Big Picture",
+      "Producer: Chris Thomas",
       "Source: https://www.eltonjohn.com/discography/the-big-picture"
     ],
     "dailyEligible": true
@@ -9345,7 +9523,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: The Big Picture",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/the-big-picture"
     ],
     "dailyEligible": true
@@ -9368,7 +9550,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: The Big Picture",
+      "Billboard 200",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/the-big-picture"
     ],
     "dailyEligible": true
@@ -9391,7 +9578,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "1997",
+      "1990s",
+      "Song: Something About the Way You Look Tonight",
+      "Billboard Adult Contemporary",
+      "US charts",
+      "Number-one singles",
       "Source: https://www.eltonjohn.com/discography/the-big-picture"
     ],
     "dailyEligible": true
@@ -9414,7 +9608,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Recording credits",
+      "UK music",
+      "Album: The Big Picture",
+      "Arranger: Anne Dudley",
+      "Related act: Art of Noise",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/discography/the-big-picture",
       "Source: https://www.annedudley.co.uk/biography"
     ],
@@ -9439,6 +9638,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: The Big Picture",
+      "Song: Long Way from Happiness",
+      "Opening tracks",
       "Source: https://www.eltonjohn.com/discography/the-big-picture"
     ],
     "dailyEligible": true
@@ -9461,7 +9664,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Wicked Dreams",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/the-big-picture"
     ],
     "dailyEligible": true
@@ -9484,7 +9690,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Honours and charity",
+      "Honours",
+      "UK music",
+      "1997",
+      "1990s",
+      "Song: Candle in the Wind",
+      "Diana, Princess of Wales Memorial Fund",
+      "Charity singles",
+      "Memorials",
       "Source: https://www.eltonjohn.com/timelines/1990s"
     ],
     "dailyEligible": true
@@ -9506,8 +9719,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Honours and charity",
+      "Honours",
+      "1998",
+      "1990s",
+      "Buckingham Palace",
+      "Knighthoods",
       "Source: https://www.eltonjohn.com/timelines/1990s"
     ],
     "dailyEligible": true
@@ -9529,8 +9745,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "History",
+      "Career",
+      "1997",
+      "1990s",
+      "Venue: Hammersmith Palais",
+      "London",
+      "Birthday celebrations",
       "Source: https://www.eltonjohn.com/stories/eltons-birthday-celebrations-through-the-years"
     ],
     "dailyEligible": true
@@ -9552,8 +9772,15 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Musical theatre and collaborations",
+      "Musical theatre",
+      "UK music",
+      "1999",
+      "1990s",
+      "Musical: Aida",
+      "Concept albums",
+      "Song: Another Pyramid",
+      "Guest vocalist: Sting",
+      "Songwriter: Tim Rice",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
     ],
     "dailyEligible": true
@@ -9575,8 +9802,15 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Musical theatre and collaborations",
+      "Musical theatre",
+      "UK music",
+      "1999",
+      "1990s",
+      "Musical: Aida",
+      "Concept albums",
+      "Song: Easy as Life",
+      "Guest vocalist: Tina Turner",
+      "Guest vocalist: Angélique Kidjo",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
     ],
     "dailyEligible": true
@@ -9598,8 +9832,15 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Musical theatre and collaborations",
+      "Musical theatre",
+      "UK music",
+      "1999",
+      "1990s",
+      "Musical: Aida",
+      "Concept albums",
+      "Song: My Strongest Suit",
+      "Guest act: Spice Girls",
+      "Songwriter: Tim Rice",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
     ],
     "dailyEligible": true
@@ -9621,8 +9862,15 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Musical theatre and collaborations",
+      "Musical theatre",
+      "UK music",
+      "1999",
+      "1990s",
+      "Musical: Aida",
+      "Concept albums",
+      "Song: I Know the Truth",
+      "Co-subject: Janet Jackson",
+      "Duets",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
     ],
     "dailyEligible": true
@@ -9644,8 +9892,14 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Musical theatre and collaborations",
+      "Musical theatre",
+      "UK music",
+      "1999",
+      "1990s",
+      "Musical: Aida",
+      "Concept albums",
+      "Song: Not Me",
+      "Guest act: Boyz II Men",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
     ],
     "dailyEligible": true
@@ -9667,8 +9921,15 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Musical theatre and collaborations",
+      "Musical theatre",
+      "UK music",
+      "1999",
+      "1990s",
+      "Musical: Aida",
+      "Concept albums",
+      "Song: Amneris' Letter",
+      "Guest vocalist: Shania Twain",
+      "Country music",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
     ],
     "dailyEligible": true
@@ -9690,8 +9951,14 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Musical theatre and collaborations",
+      "Musical theatre",
+      "UK music",
+      "1999",
+      "1990s",
+      "Musical: Aida",
+      "Concept albums",
+      "Song: Like Father, Like Son",
+      "Guest vocalist: Lenny Kravitz",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
     ],
     "dailyEligible": true
@@ -9713,8 +9980,14 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Musical theatre and collaborations",
+      "Chart achievements",
+      "UK music",
+      "Musical: Aida",
+      "Song: Written in the Stars",
+      "Co-subject: LeAnn Rimes",
+      "Billboard Adult Contemporary",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
     ],
     "dailyEligible": true
@@ -9736,8 +10009,15 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Musical theatre and collaborations",
+      "Chart achievements",
+      "UK music",
+      "1999",
+      "1990s",
+      "Musical: Aida",
+      "Song: A Step Too Far",
+      "Billboard Adult Contemporary",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
     ],
     "dailyEligible": true
@@ -9759,8 +10039,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Musical theatre",
+      "Musical: Aida",
+      "Opera",
+      "Composer: Giuseppe Verdi",
+      "Songwriter: Tim Rice",
+      "Adaptations",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida"
     ],
     "dailyEligible": true
@@ -9782,8 +10066,15 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Musical theatre",
+      "UK music",
+      "2001",
+      "2000s",
+      "Musical: Aida",
+      "Cast recordings",
+      "Broadway",
+      "Grammy Awards",
+      "Best Musical Show Album",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida",
       "Source: https://www.grammy.com/awards/categories/best-musical-show-album/2001/"
     ],
@@ -9806,8 +10097,13 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Musical theatre",
+      "UK music",
+      "Musical: Aida",
+      "Song: Every Story Is a Love Story",
+      "Cast recordings",
+      "Broadway",
+      "Opening tracks",
       "Source: https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida"
     ],
     "dailyEligible": true
@@ -9829,8 +10125,14 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Awards",
+      "UK music",
+      "2000",
+      "2000s",
+      "Musical: Aida",
+      "Songwriter: Tim Rice",
+      "Tony Awards",
+      "Original Musical Score",
       "Source: https://www.tonyawards.com/winners/year/2000/category/any/show/any/"
     ],
     "dailyEligible": true
@@ -9852,8 +10154,13 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Awards",
+      "2000",
+      "2000s",
+      "Musical: Aida",
+      "Actor: Heather Headley",
+      "Tony Awards",
+      "Leading Actress in a Musical",
       "Source: https://www.tonyawards.com/winners/year/2000/category/any/show/any/"
     ],
     "dailyEligible": true
@@ -9875,8 +10182,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Film music",
+      "Film soundtracks",
+      "1999",
+      "1990s",
+      "Film: The Muse",
+      "Director: Albert Brooks",
       "Source: https://www.eltonjohn.com/discography/the-muse"
     ],
     "dailyEligible": true
@@ -9898,8 +10208,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Film music",
+      "Film soundtracks",
+      "UK music",
+      "Film: The Muse",
+      "Arranger: Guy Babylon",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/discography/the-muse"
     ],
     "dailyEligible": true
@@ -9921,8 +10234,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Film music",
+      "Film soundtracks",
+      "UK music",
+      "Film: The Muse",
+      "Song: The Muse",
+      "Remixer: Jermaine Dupri",
+      "Remixes",
       "Source: https://www.eltonjohn.com/discography/the-muse"
     ],
     "dailyEligible": true
@@ -9944,8 +10261,13 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Film music",
+      "Film soundtracks",
+      "UK music",
+      "Film: The Muse",
+      "Track: Driving to Universal",
+      "Track: The Cookie Factory",
+      "Instrumentals",
+      "Film scores",
       "Source: https://www.eltonjohn.com/discography/the-muse"
     ],
     "dailyEligible": true
@@ -9967,8 +10289,10 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Film music",
+      "Film soundtracks",
+      "UK music",
+      "Film: The Road to El Dorado",
+      "Producer: Patrick Leonard",
       "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
     ],
     "dailyEligible": true
@@ -9990,8 +10314,12 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Film music",
+      "Film soundtracks",
+      "UK music",
+      "Film: The Road to El Dorado",
+      "Song: It's Tough to Be a God",
+      "Co-subject: Randy Newman",
+      "Duets",
       "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
     ],
     "dailyEligible": true
@@ -10013,8 +10341,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Film music",
+      "Film soundtracks",
+      "UK music",
+      "Film: The Road to El Dorado",
+      "Arranger: Jeremy Lubbock",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
     ],
     "dailyEligible": true
@@ -10036,8 +10367,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Film music",
+      "Film soundtracks",
+      "UK music",
+      "Film: The Road to El Dorado",
+      "Song: Someday Out of the Blue",
+      "Song subtitles",
       "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
     ],
     "dailyEligible": true
@@ -10059,8 +10393,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Film: The Road to El Dorado",
+      "Song: The Trail We Blaze",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/the-road-to-el-dorado"
     ],
     "dailyEligible": true
@@ -10084,6 +10421,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: One Night Only",
+      "Photographer: David LaChapelle",
+      "Album artwork",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
     ],
     "dailyEligible": true
@@ -10107,6 +10448,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "2000",
+      "2000s",
+      "Album: One Night Only",
+      "Producer: Phil Ramone",
+      "Concert recordings",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues",
       "Source: https://www.qobuz.com/us-en/album/one-night-only-elton-john/0073145483342"
     ],
@@ -10131,6 +10478,12 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "2000",
+      "2000s",
+      "Album: One Night Only",
+      "Live musician: Nigel Olsson",
+      "Drums",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
     ],
     "dailyEligible": true
@@ -10154,6 +10507,13 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "2000",
+      "2000s",
+      "Album: One Night Only",
+      "Song: Your Song",
+      "Co-subject: Ronan Keating",
+      "Duets",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
     ],
     "dailyEligible": true
@@ -10177,6 +10537,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: One Night Only",
+      "Song: Saturday Night's Alright (For Fighting)",
+      "Co-subject: Anastacia",
+      "Duets",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
     ],
     "dailyEligible": true
@@ -10200,6 +10565,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: One Night Only",
+      "Song: I Guess That's Why They Call It the Blues",
+      "Co-subject: Mary J. Blige",
+      "Duets",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
     ],
     "dailyEligible": true
@@ -10223,6 +10593,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: One Night Only",
+      "Song: Sad Songs (Say So Much)",
+      "Co-subject: Bryan Adams",
+      "Duets",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
     ],
     "dailyEligible": true
@@ -10246,6 +10621,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Live albums",
+      "UK music",
+      "Album: One Night Only: The Greatest Hits",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/stories/sleeping-with-the-past-and-one-night-only-conclude-eltons-2017-vinyl-reissues"
     ],
     "dailyEligible": true
@@ -10269,6 +10648,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "2000",
+      "2000s",
+      "MusiCares Person of the Year",
+      "Award winners",
       "Source: https://www.eltonjohn.com/elton-john",
       "Source: https://www.grammy.com/artists/elton-john/12074/"
     ],
@@ -10293,6 +10677,11 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "2001",
+      "2000s",
+      "Album: Songs from the West Coast",
+      "Producer: Patrick Leonard",
       "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
     ],
     "dailyEligible": true
@@ -10316,6 +10705,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Songs from the West Coast",
+      "Arranger: Paul Buckmaster",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
     ],
     "dailyEligible": true
@@ -10338,7 +10731,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: Songs from the West Coast",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
     ],
     "dailyEligible": true
@@ -10362,6 +10759,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "2002",
+      "2000s",
+      "Album: Songs from the West Coast",
+      "Song: I Want Love",
+      "Grammy Awards",
+      "Best Male Pop Vocal Performance",
+      "Award nominations",
       "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast",
       "Source: https://www.grammy.com/songs/i-want-love/"
     ],
@@ -10386,6 +10791,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Songs from the West Coast",
+      "Song: The Emperor's New Clothes",
+      "Opening tracks",
       "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
     ],
     "dailyEligible": true
@@ -10408,7 +10817,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: Ballad of the Boy in the Red Shoes",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/songs-from-the-west-coast"
     ],
     "dailyEligible": true
@@ -10431,7 +10843,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Music videos and concerts",
+      "Music videos",
+      "UK music",
+      "Song: I Want Love",
+      "Director: Sam Taylor-Wood",
       "Source: https://www.eltonjohn.com/timelines/2000s"
     ],
     "dailyEligible": true
@@ -10454,7 +10869,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Music videos and concerts",
+      "Live performances",
+      "UK music",
+      "2001",
+      "2000s",
+      "Grammy Awards",
+      "Song: Stan",
+      "Co-subject: Eminem",
+      "Related artist: Dido",
       "Source: https://www.eltonjohn.com/timelines/2000s"
     ],
     "dailyEligible": true
@@ -10477,7 +10899,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Music videos and concerts",
+      "Concerts",
+      "UK music",
+      "Residency: The Red Piano",
+      "Director: David LaChapelle",
+      "Concert production",
       "Source: https://www.eltonjohn.com/timelines/2000s"
     ],
     "dailyEligible": true
@@ -10499,8 +10925,13 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
-      "Music videos and concerts",
+      "Musical theatre",
+      "2005",
+      "2000s",
+      "Musical: Billy Elliot",
+      "Venue: Victoria Palace Theatre",
+      "West End",
+      "Theatre premieres",
       "Source: https://www.eltonjohn.com/timelines/2000s"
     ],
     "dailyEligible": true
@@ -10522,8 +10953,10 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Music videos",
+      "Song: Original Sin",
+      "Actor: Mandy Moore",
+      "Music video casting",
       "Source: https://www.youtube.com/watch?v=8R6Qbq3sQeM",
       "Source: https://www.advocate.com/arts-entertainment/entertainment-news/2002/03/06/stunt-casting-continues-new-elton-john-video-3325"
     ],
@@ -10546,8 +10979,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Music videos",
+      "Song: Original Sin",
+      "Actor: Elizabeth Taylor",
+      "Actor: Mandy Moore",
+      "Music video casting",
       "Source: https://www.youtube.com/watch?v=8R6Qbq3sQeM",
       "Source: https://www.advocate.com/arts-entertainment/entertainment-news/2002/03/06/stunt-casting-continues-new-elton-john-video-3325"
     ],
@@ -10571,7 +11007,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Recording credits",
+      "UK music",
+      "2004",
+      "2000s",
+      "Album: Peachtree Road",
+      "Self-production",
       "Source: https://www.eltonjohn.com/discography/peachtree-road",
       "Source: https://store.eltonjohn.com/products/peachtree-road-cd",
       "Source: https://www.mixonline.com/recording/sir-elton-john-stops-tree-sound-375135"
@@ -10597,6 +11038,10 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "Album: Peachtree Road",
+      "Atlanta",
+      "Album title origins",
       "Source: https://www.eltonjohn.com/discography/peachtree-road"
     ],
     "dailyEligible": true
@@ -10619,7 +11064,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Recording credits",
+      "UK music",
+      "Album: Peachtree Road",
+      "Arranger: Andraé Crouch",
+      "Vocal arrangements",
       "Source: https://www.eltonjohn.com/discography/peachtree-road"
     ],
     "dailyEligible": true
@@ -10642,7 +11091,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Recording credits",
+      "UK music",
+      "Album: Peachtree Road",
+      "Arranger: Guy Babylon",
+      "Orchestral arrangements",
       "Source: https://www.eltonjohn.com/discography/peachtree-road"
     ],
     "dailyEligible": true
@@ -10665,7 +11118,12 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: Peachtree Road",
+      "Billboard 200",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/peachtree-road"
     ],
     "dailyEligible": true
@@ -10687,8 +11145,11 @@ const questions = [
       "Music",
       "Elton John",
       "Artist: Elton John",
-      "Pop/Rock",
       "Albums",
+      "Album: Peachtree Road",
+      "Song: Porch Swing in Tupelo",
+      "Tupelo",
+      "Related artist: Elvis Presley",
       "Source: https://www.eltonjohn.com/discography/peachtree-road",
       "Source: https://elvispresleybirthplace.com/"
     ],
@@ -10712,7 +11173,10 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Missing title",
+      "Missing words",
+      "UK music",
+      "Song: All That I'm Allowed (I'm Thankful)",
+      "Song titles",
       "Source: https://www.eltonjohn.com/discography/peachtree-road"
     ],
     "dailyEligible": true
@@ -10736,6 +11200,14 @@ const questions = [
       "Artist: Elton John",
       "Pop/Rock",
       "Albums",
+      "UK music",
+      "1975",
+      "2006",
+      "1970s",
+      "2000s",
+      "Album: Captain Fantastic and the Brown Dirt Cowboy",
+      "Album: The Captain & the Kid",
+      "Album sequels",
       "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
     ],
     "dailyEligible": true
@@ -10758,7 +11230,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Recording credits",
+      "UK music",
+      "Album: The Captain & the Kid",
+      "Producer: Matt Still",
+      "Co-production",
       "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
     ],
     "dailyEligible": true
@@ -10781,7 +11257,11 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Album artwork",
+      "UK music",
+      "Album: The Captain & the Kid",
+      "Related person: Bernie Taupin",
+      "Cover photography",
       "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
     ],
     "dailyEligible": true
@@ -10804,7 +11284,14 @@ const questions = [
       "Elton John",
       "Artist: Elton John",
       "Pop/Rock",
-      "Albums",
+      "Chart achievements",
+      "UK music",
+      "Album: The Captain & the Kid",
+      "Song: The Bridge",
+      "Radio singles",
+      "Billboard Adult Contemporary",
+      "US charts",
+      "Chart positions",
       "Source: https://www.eltonjohn.com/discography/the-captain-and-the-kid"
     ],
     "dailyEligible": true
