@@ -19,6 +19,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Origins",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Band formation",
+      "Sheffield",
+      "Yorkshire",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -42,6 +48,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Origins",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Band formation",
+      "Previous bands",
+      "Related act: Vice Versa",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -65,6 +77,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Origins",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Member: Martin Fry",
+      "Early career",
+      "Music journalism",
+      "Fanzines",
+      "Modern Drugs",
       "Source: https://www.classicpopmag.com/features/abc-martin-fry-interview/"
     ],
     "dailyEligible": true
@@ -88,6 +108,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Line-up",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Band members",
+      "Classic line-up",
+      "Lead vocals",
+      "Member: Martin Fry",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -111,6 +138,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Line-up",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Band members",
+      "Classic line-up",
+      "Guitar",
+      "Keyboards",
+      "Member: Mark White",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -134,6 +169,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Line-up",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Band members",
+      "Classic line-up",
+      "Saxophone",
+      "Member: Stephen Singleton",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -157,6 +199,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Line-up",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Band members",
+      "Classic line-up",
+      "Drums",
+      "Member: David Palmer",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -180,6 +229,10 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Origins",
+      "Member: Martin Fry",
+      "Birthplaces",
+      "Stretford",
+      "Lancashire",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -203,6 +256,10 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Origins",
+      "Member: Martin Fry",
+      "Birth dates",
+      "1958",
+      "1950s",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -226,6 +283,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Debut album",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Record producers",
+      "Producer: Trevor Horn",
       "Source: https://www.qobuz.com/es-es/album/the-lexicon-of-love-abc/0073145382502"
     ],
     "dailyEligible": true
@@ -249,6 +312,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Debut album",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Orchestral arrangements",
+      "Arranger: Anne Dudley",
       "Source: https://www.allmusic.com/album/lexicon-of-love-mw0000649803"
     ],
     "dailyEligible": true
@@ -272,6 +341,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Early singles",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1981",
+      "1980s",
+      "Song: Tears Are Not Enough",
+      "Singles",
+      "Record producers",
+      "Producer: Steve Brown",
       "Source: https://www.qobuz.com/es-es/album/the-lexicon-of-love-abc/0073145382502"
     ],
     "dailyEligible": true
@@ -295,6 +373,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Early singles",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Poison Arrow",
+      "Spoken vocals",
+      "Guest vocalist: Karen Clayton",
+      "Recording credits",
       "Source: https://www.qobuz.com/es-es/album/the-lexicon-of-love-abc/0073145382502"
     ],
     "dailyEligible": true
@@ -317,7 +402,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Tears Are Not Enough",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -340,7 +430,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Poison Arrow",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -363,7 +458,14 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1982",
+      "1980s",
+      "Song: The Look of Love",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -386,7 +488,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: All of My Heart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -409,7 +516,13 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK albums chart",
+      "UK Albums Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -433,6 +546,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Album: Beauty Stab",
+      "Discography",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -455,7 +574,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK albums chart",
+      "UK Albums Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Beauty Stab",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -478,7 +602,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: That Was Then but This Is Now",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -501,7 +630,14 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1984",
+      "1980s",
+      "Song: S.O.S.",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -525,6 +661,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1985",
+      "1980s",
+      "Album: How to Be a Zillionaire!",
+      "Missing words",
+      "Album titles",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -547,7 +691,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK albums chart",
+      "UK Albums Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: How to Be a Zillionaire!",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -571,6 +720,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: How to Be a Zillionaire!",
+      "Trumpet",
+      "Jazz",
+      "Guest musician: Guy Barker",
       "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
@@ -594,6 +750,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Ocean Blue",
+      "Backing vocals",
+      "Guest vocalist: P. P. Arnold",
+      "Soul music",
       "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
@@ -616,7 +779,13 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "US chart",
+      "US charts",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Be Near Me",
+      "Billboard Hot 100",
+      "Top 10 hits",
       "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -639,7 +808,13 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "US chart",
+      "US charts",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Be Near Me",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -662,7 +837,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: When Smokey Sings",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -686,6 +866,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Song inspiration",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: When Smokey Sings",
+      "Motown",
+      "Tribute songs",
+      "Related artist: Smokey Robinson",
       "Source: https://abcmartinfry.jimdofree.com/a/the-story/"
     ],
     "dailyEligible": true
@@ -709,6 +896,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Alphabet City",
+      "Record producers",
+      "Producer: Bernard Edwards",
+      "Related act: Chic",
       "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
@@ -732,6 +926,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album inspiration",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Alphabet City",
+      "Album titles",
+      "New York",
+      "Geographical influences",
       "Source: https://abcmartinfry.jimdofree.com/a/the-story/"
     ],
     "dailyEligible": true
@@ -754,7 +955,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK albums chart",
+      "UK Albums Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Alphabet City",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -777,7 +983,16 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1987",
+      "1980s",
+      "Song: The Night You Murdered Love",
+      "Missing words",
+      "Song titles",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -801,6 +1016,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1989",
+      "1980s",
+      "Album: Up",
+      "Discography",
+      "Release dates",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -824,6 +1047,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Line-up",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Up",
+      "Band members",
+      "Duos",
+      "Member: Martin Fry",
+      "Member: Mark White",
       "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
@@ -847,6 +1078,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Musical style",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Up",
+      "House music",
+      "Dance music",
+      "Musical influences",
       "Source: https://windycitytimes.com/2009/06/24/nunn-on-one-music-abcs-martin-fry-letter-perfect/"
     ],
     "dailyEligible": true
@@ -869,7 +1107,15 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK albums chart",
+      "UK Albums Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1990",
+      "1990s",
+      "Album: Absolutely",
+      "Compilation albums",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -893,6 +1139,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1991",
+      "1990s",
+      "Album: Abracadabra",
+      "Release dates",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -916,6 +1169,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Later career",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Skyscraping",
+      "Songwriting",
+      "Member: Martin Fry",
+      "Songwriter: Glenn Gregory",
+      "Related act: Heaven 17",
       "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
     ],
     "dailyEligible": true
@@ -939,6 +1200,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1997",
+      "1990s",
+      "Album: Skyscraping",
+      "Comebacks",
+      "Release dates",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -962,6 +1231,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Later career",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Traffic",
+      "Reunions",
+      "Drums",
+      "Member: David Palmer",
+      "Member: Martin Fry",
       "Source: https://abcmartinfry.jimdofree.com/b/abc/traffic/"
     ],
     "dailyEligible": true
@@ -985,6 +1262,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2008",
+      "2000s",
+      "Album: Traffic",
+      "Release dates",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1007,7 +1291,14 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK albums chart",
+      "UK Albums Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2016",
+      "2010s",
+      "Album: The Lexicon of Love II",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -1031,6 +1322,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love II",
+      "Record producers",
+      "Member: Martin Fry",
+      "Producer: Gary Stevenson",
       "Source: https://www.allmusic.com/album/mw0002938320"
     ],
     "dailyEligible": true
@@ -1054,6 +1352,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Live performances",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2009",
+      "2000s",
+      "Album: The Lexicon of Love II",
+      "London",
+      "Venue: Royal Albert Hall",
+      "Musical influences",
       "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
     ],
     "dailyEligible": true
@@ -1077,6 +1384,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Anniversary",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2022",
+      "2020s",
+      "Album: The Lexicon of Love",
+      "Anniversary tours",
+      "Orchestral performances",
+      "Touring",
       "Source: https://www.hellorayo.co.uk/absolute-radio/music/news/abc-the-lexicon-of-love-orchestral-tour"
     ],
     "dailyEligible": true
@@ -1100,6 +1416,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Film",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1983",
+      "1980s",
+      "Film: Mantrap",
+      "Musical films",
+      "Director: Julien Temple",
       "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
@@ -1123,6 +1447,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Anniversary edition",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Blu-ray editions",
+      "Dolby Atmos",
+      "Mixing",
+      "Engineer: Steven Wilson",
       "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
@@ -1146,6 +1478,9 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Autobiography",
+      "Member: Martin Fry",
+      "Autobiographies",
+      "Book: A Lexicon of Life",
       "Source: https://www.awaywithmedia.com/buy-books/entertainment/martin-fry-book"
     ],
     "dailyEligible": true
@@ -1169,6 +1504,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recent announcements",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2026",
+      "2027",
+      "2020s",
+      "Album: The Lexicon of Love",
+      "Touring",
+      "Announced tours",
       "Source: https://www.hellorayo.co.uk/absolute-radio/music/news/abc-lexicon-of-love-tour-2027"
     ],
     "dailyEligible": true
@@ -1192,6 +1536,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Engineer: Gary Langan",
+      "Producer: Trevor Horn",
       "Source: https://www.qobuz.com/es-es/album/the-lexicon-of-love-abc/0073145382502"
     ],
     "dailyEligible": true
@@ -1215,6 +1565,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Sampling",
+      "Programming",
+      "Guest musician: J. J. Jeczalik",
+      "Related act: Art of Noise",
       "Source: https://www.soundandvision.com/content/martin-fry-deep-affection-he-has-dolby-atmos-mix-abc-s-lexicon-love"
     ],
     "dailyEligible": true
@@ -1238,6 +1596,10 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Music videos",
+      "Film: Mantrap",
+      "Musical films",
+      "Related actor: Lisa Vanderpump",
+      "Related TV programme: Real Housewives",
       "Source: https://illinoisentertainer.com/2022/07/hello-my-name-is-martin-fry-of-abc/"
     ],
     "dailyEligible": true
@@ -1261,6 +1623,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Stage costumes",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Member: Martin Fry",
+      "Musical influences",
+      "Related artist: Elvis Presley",
       "Source: https://www.classicpopmag.com/features/classic-album/abc-lexicon-love-classic-album/"
     ],
     "dailyEligible": true
@@ -1284,6 +1652,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Poison Arrow",
+      "Song: The Theme from Mantrap",
+      "Film: Mantrap",
+      "UK singles",
+      "7-inch singles",
+      "Instrumental tracks",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -1307,6 +1684,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Track listings",
+      "Opening tracks",
+      "Song: Show Me",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1329,7 +1713,13 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Song titles",
+      "Song: Many Happy Returns",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1353,6 +1743,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Track listings",
+      "Song: Date Stamp",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1376,6 +1772,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Beauty Stab",
+      "Track listings",
+      "Closing tracks",
+      "Song: United Kingdom",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1398,7 +1801,13 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Beauty Stab",
+      "Song titles",
+      "Song: Power of Persuasion",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1422,6 +1831,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Beauty Stab",
+      "Track listings",
+      "Song: By Default by Design",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1445,6 +1860,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Line-up",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Band members",
+      "Artist names",
+      "Member: Eden",
+      "Fiona Russell Powell",
       "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
@@ -1468,6 +1890,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Line-up",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: How to Be a Zillionaire!",
+      "Band members",
+      "Member: David Yarritu",
+      "Member: Eden",
       "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
@@ -1491,6 +1920,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Ocean Blue",
+      "Song: Tower of London",
+      "UK singles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -1514,6 +1949,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: How to Be a Zillionaire!",
+      "Opening tracks",
+      "Track listings",
+      "Song: Fear of the World",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1536,7 +1978,13 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: How to Be a Zillionaire!",
+      "Song titles",
+      "Song: 15 Storey Halo",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1560,6 +2008,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Alphabet City",
+      "Opening tracks",
+      "Closing tracks",
+      "Track listings",
+      "Song: Avenue A",
+      "Song: Avenue Z",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1582,7 +2039,13 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Alphabet City",
+      "Song titles",
+      "Song: Rage and Then Regret",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1606,6 +2069,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Alphabet City",
+      "Track listings",
+      "Song: Jealous Lover",
+      "Song: Bad Blood",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1628,7 +2098,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Be Near Me",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -1651,7 +2126,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: (How to Be a) Millionaire",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -1674,7 +2154,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Vanity Kills",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -1697,7 +2182,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Ocean Blue",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -1720,7 +2210,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: King Without a Crown",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -1743,7 +2238,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: One Better World",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -1766,7 +2266,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: The Real Thing",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -1790,6 +2295,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Up",
+      "Opening tracks",
+      "Track listings",
+      "Song: Never More Than Now",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1813,6 +2325,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Up",
+      "Track listings",
+      "Song: North",
+      "Song: Paper Thin",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1835,7 +2354,13 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Abracadabra",
+      "Song titles",
+      "Song: Unlock the Secrets of Your Heart",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1859,6 +2384,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Abracadabra",
+      "Track listings",
+      "Song: Satori",
+      "Song: Answered Prayer",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1881,7 +2413,13 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Skyscraping",
+      "Song titles",
+      "Song: Rolling Sevens",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1905,6 +2443,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Skyscraping",
+      "Track listings",
+      "Song: Ask a Thousand Times",
+      "Song: Faraway",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1927,7 +2472,14 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Traffic",
+      "Opening tracks",
+      "Song titles",
+      "Song: Sixteen Seconds to Choose",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1951,6 +2503,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Traffic",
+      "Track listings",
+      "Song: Caroline",
+      "Song: Way Back When",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1974,6 +2533,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Album tracks",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love II",
+      "Opening tracks",
+      "Track listings",
+      "Song: The Flames of Desire",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -1996,7 +2562,15 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2016",
+      "2010s",
+      "Album: The Lexicon of Love II",
+      "Song titles",
+      "Song: The Ship of the Seasick Sailor",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -2020,6 +2594,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording locations",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love II",
+      "Recording studios",
+      "Angel Studios",
       "Source: https://www.allmusic.com/album/mw0002938320"
     ],
     "dailyEligible": true
@@ -2043,6 +2623,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Release dates",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2016",
+      "2010s",
+      "Album: The Lexicon of Love II",
+      "Studio albums",
       "Source: https://www.allmusic.com/album/mw0002938320"
     ],
     "dailyEligible": true
@@ -2066,6 +2653,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Studio albums",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2016",
+      "2010s",
+      "Discography",
+      "Album counts",
       "Source: https://www.discographien.de/alle_cds_von_ABC.htm"
     ],
     "dailyEligible": true
@@ -2089,6 +2683,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Live albums",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2023",
+      "2020s",
+      "Album: The Lexicon of Love",
+      "Anniversary releases",
+      "Release dates",
+      "Live recordings",
       "Source: https://www.hellorayo.co.uk/absolute-radio/music/news/abc-the-lexicon-of-love-orchestral-tour"
     ],
     "dailyEligible": true
@@ -2112,6 +2715,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Tour announcements",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2027",
+      "2020s",
+      "Touring",
+      "Announced tours",
+      "Album: The Lexicon of Love",
+      "Orchestral performances",
+      "The Lexicon Sinfonia",
       "Source: https://www.hellorayo.co.uk/absolute-radio/music/news/abc-lexicon-of-love-tour-2027"
     ],
     "dailyEligible": true
@@ -2135,6 +2748,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Tears Are Not Enough",
+      "Song: Alphabet Soup",
+      "UK singles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2158,6 +2777,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: All of My Heart",
+      "Song: Overture",
+      "UK singles",
+      "Instrumental tracks",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2181,6 +2807,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: That Was Then but This Is Now",
+      "Song: Vertigo",
+      "UK singles",
+      "7-inch singles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2204,6 +2837,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Beauty Stab",
+      "Song: S.O.S.",
+      "Song: United Kingdom",
+      "UK singles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2227,6 +2867,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: (How to Be a) Millionaire",
+      "Song: How to Be a Billionaire",
+      "UK singles",
+      "7-inch singles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2250,6 +2897,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Be Near Me",
+      "Song: A to Z",
+      "UK singles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2273,6 +2926,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Vanity Kills",
+      "Song: Judy's Jewels",
+      "UK singles",
+      "7-inch singles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2296,6 +2956,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: When Smokey Sings",
+      "Song: Chicago",
+      "UK singles",
+      "Song titles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2319,6 +2986,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: The Night You Murdered Love",
+      "Song: Minneapolis",
+      "UK singles",
+      "Song titles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2342,6 +3016,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Live recordings",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: King Without a Crown",
+      "Song: The Look of Love",
+      "UK singles",
+      "7-inch singles",
+      "Boston",
+      "US concerts",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2365,6 +3048,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Remixes",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: One Better World",
+      "Percapella Mix",
+      "B-sides",
+      "UK singles",
+      "7-inch singles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2388,6 +3079,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: The Real Thing",
+      "Song: The Greatest Love of All",
+      "UK singles",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2411,6 +3108,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Record labels",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Tears Are Not Enough",
+      "UK singles",
+      "7-inch singles",
+      "Neutron",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2434,6 +3138,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Remixes",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1990",
+      "1990s",
+      "Song: The Look of Love",
+      "Song: Ocean Blue",
+      "UK singles",
+      "7-inch singles",
+      "B-sides",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -2456,7 +3170,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Love Conquers All",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -2479,7 +3198,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Say It",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -2502,7 +3226,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Stranger Things",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -2525,7 +3254,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Skyscraping",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -2548,7 +3282,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK albums chart",
+      "UK Albums Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Up",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -2571,7 +3310,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK albums chart",
+      "UK Albums Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Abracadabra",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -2594,7 +3338,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK albums chart",
+      "UK Albums Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Skyscraping",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -2618,6 +3367,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "UK independent chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2008",
+      "2000s",
+      "Album: Traffic",
+      "UK Independent Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -2641,6 +3398,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Compilations",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2020",
+      "2020s",
+      "Album: The Essential",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -2664,6 +3429,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "US charts",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: When Smokey Sings",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -2687,6 +3458,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "US charts",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: The Look of Love",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -2710,6 +3487,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "US charts",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Poison Arrow",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -2733,6 +3516,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "US charts",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: (How to Be a) Millionaire",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -2756,6 +3545,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "US charts",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1986",
+      "1980s",
+      "Song: Vanity Kills",
+      "Billboard Hot 100",
+      "Chart positions",
       "Source: https://www.chartreign.com/artist/abc?chart=billboard-hot-100"
     ],
     "dailyEligible": true
@@ -2779,6 +3576,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Anniversary releases",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2023",
+      "2020s",
+      "Album: The Lexicon of Love",
+      "Box sets",
+      "Release dates",
       "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
@@ -2802,6 +3607,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Anniversary releases",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Half-speed mastering",
+      "Vinyl editions",
+      "Mastering engineer: Miles Showell",
       "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
@@ -2825,6 +3637,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Anniversary releases",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Half-speed mastering",
+      "Recording studios",
+      "Abbey Road Studios",
+      "London",
       "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
@@ -2848,6 +3668,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Anniversary releases",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1982",
+      "1980s",
+      "Album: The Lexicon of Love",
+      "Box sets",
+      "Concert recordings",
+      "London",
+      "Venue: Hammersmith Odeon",
       "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
@@ -2871,6 +3701,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Artwork",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Album artwork",
+      "Album covers",
+      "Photographer: Gered Mankowitz",
       "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
@@ -2894,6 +3731,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Film",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2023",
+      "2020s",
+      "Film: Mantrap",
+      "Blu-ray editions",
+      "Film duration",
       "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
@@ -2917,6 +3762,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Anniversary releases",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2023",
+      "2020s",
+      "Album: The Lexicon of Love",
+      "Digital releases",
+      "EPs",
+      "Song: Poison Arrow",
       "Source: https://www.udiscovermusic.com/news/abc-lexicon-of-love-expanded-reissues/"
     ],
     "dailyEligible": true
@@ -2940,6 +3794,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Guest recordings",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Member: Martin Fry",
+      "Guest vocals",
+      "Related act: M People",
+      "Related album: Northern Soul",
+      "Related song: Life",
       "Source: https://www.chilfest.co.uk/abc"
     ],
     "dailyEligible": true
@@ -2963,6 +3825,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Collaborations",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1988",
+      "1980s",
+      "Member: Martin Fry",
+      "Member: Mark White",
+      "Record producers",
+      "Related artist: Paul Rutherford",
+      "Related song: Get Real",
       "Source: https://www.allmusic.com/album/oh-world-mw0000838405"
     ],
     "dailyEligible": true
@@ -2986,6 +3858,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Collaborations",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Member: Martin Fry",
+      "Record producers",
+      "Songwriting",
+      "Related artist: Paul Rutherford",
+      "Related album: Oh World",
       "Source: https://www.allmusic.com/album/oh-world-mw0000838405"
     ],
     "dailyEligible": true
@@ -3009,6 +3889,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recent appearances",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2026",
+      "2020s",
+      "BBC Radio 2 in the Park",
+      "Music festivals",
+      "Live performances",
+      "Stirling",
+      "Scotland",
       "Source: https://www.youtube.com/watch?v=-BEpMDubY94"
     ],
     "dailyEligible": true
@@ -3032,6 +3922,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Certifications",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1983",
+      "1980s",
+      "Album: The Lexicon of Love",
+      "Canadian certifications",
+      "Music Canada",
+      "Platinum certifications",
       "Source: https://musiccanada.com/gold-platinum/?_gp_search=ABC"
     ],
     "dailyEligible": true
@@ -3055,6 +3954,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Certifications",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1987",
+      "1980s",
+      "Album: Alphabet City",
+      "Canadian certifications",
+      "Music Canada",
+      "Gold certifications",
       "Source: https://musiccanada.com/gold-platinum/?_gp_search=ABC"
     ],
     "dailyEligible": true
@@ -3078,6 +3986,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Certifications",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1982",
+      "1980s",
+      "Song: The Look of Love",
+      "Canadian certifications",
+      "Music Canada",
+      "Gold certifications",
+      "Physical singles",
       "Source: https://musiccanada.com/gold-platinum/?_gp_search=ABC"
     ],
     "dailyEligible": true
@@ -3101,6 +4019,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Canadian chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1982",
+      "1980s",
+      "Song: The Look of Love",
+      "Canadian charts",
+      "RPM Singles Chart",
+      "Number-one singles",
       "Source: https://www.chart2000.com/music/k3ur0p.htm"
     ],
     "dailyEligible": true
@@ -3124,6 +4051,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "New Zealand chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1982",
+      "1980s",
+      "Album: The Lexicon of Love",
+      "New Zealand charts",
+      "New Zealand Albums Chart",
+      "Number-one albums",
       "Source: https://charts.nz/artist/abc-46"
     ],
     "dailyEligible": true
@@ -3147,6 +4083,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "New Zealand chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1982",
+      "1980s",
+      "Song: Poison Arrow",
+      "Song: The Look of Love",
+      "New Zealand charts",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/abc-46"
     ],
     "dailyEligible": true
@@ -3170,6 +4116,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "New Zealand chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: All of My Heart",
+      "New Zealand charts",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/abc-46"
     ],
     "dailyEligible": true
@@ -3193,6 +4146,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "New Zealand chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: When Smokey Sings",
+      "New Zealand charts",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/abc-46"
     ],
     "dailyEligible": true
@@ -3216,6 +4176,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "New Zealand chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1987",
+      "1980s",
+      "Song: The Night You Murdered Love",
+      "New Zealand charts",
+      "New Zealand Singles Chart",
+      "Chart positions",
       "Source: https://charts.nz/artist/abc-46"
     ],
     "dailyEligible": true
@@ -3239,6 +4208,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Dutch chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1987",
+      "1980s",
+      "Song: The Night You Murdered Love",
+      "Dutch charts",
+      "Dutch Top 40",
+      "Chart positions",
       "Source: https://www.top40.nl/top40-artiesten/ABC"
     ],
     "dailyEligible": true
@@ -3262,6 +4240,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Early line-up",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Song: Poison Arrow",
+      "Song: The Look of Love",
+      "Bass guitar",
+      "Band members",
+      "Member: Mark Lickley",
       "Source: https://musicbrainz.org/release/e21bb831-c4af-3b45-a7b1-3ce2018de7ad"
     ],
     "dailyEligible": true
@@ -3285,6 +4272,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Early line-up",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Band members",
+      "Line-up changes",
+      "Drums",
+      "Member: David Robinson",
+      "Member: David Palmer",
       "Source: https://www.top40.nl/top40-artiesten/ABC"
     ],
     "dailyEligible": true
@@ -3308,6 +4303,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Honours",
+      "2012",
+      "2010s",
+      "Member: Martin Fry",
+      "Honorary degrees",
+      "University of Sheffield",
+      "Education",
       "Source: https://www.itv.com/news/calendar/update/2012-07-15/keep-it-in-the-family-abcs-martin-fry-and-daughter-graduate/"
     ],
     "dailyEligible": true
@@ -3331,6 +4332,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Songwriting",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2016",
+      "2010s",
+      "Album: The Lexicon of Love II",
+      "Song: The Love Inside the Love",
+      "Song: Brighter Than the Sun",
+      "Songwriter: Anne Dudley",
+      "Orchestral arrangements",
       "Source: https://www.allmusic.com/album/mw0002938320"
     ],
     "dailyEligible": true
@@ -3354,6 +4365,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Songwriting",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love II",
+      "Songwriter: Rob Fusari",
+      "Record producers",
+      "Related artist: Lady Gaga",
       "Source: https://www.universalmusic.ca/2016/04/13/abc-release-lexicon-love-ii-may-27/"
     ],
     "dailyEligible": true
@@ -3377,6 +4395,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: How to Be a Zillionaire!",
+      "Drums",
+      "Guest musician: Keith LeBlanc",
       "Source: https://jazzrocksoul.com/artists/abc/"
     ],
     "dailyEligible": true
@@ -3400,6 +4424,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Songwriting",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: Skyscraping",
+      "Member: Martin Fry",
+      "Songwriter: Glenn Gregory",
+      "Songwriter: Keith Lowndes",
+      "Record producers",
       "Source: https://www.classicpopmag.com/features/the-lowdown-abc-martin-fry/"
     ],
     "dailyEligible": true
@@ -3423,6 +4455,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Television",
+      "Pop",
+      "New wave",
+      "Bands",
+      "TV programme: Bands Reunited",
+      "VH1",
+      "Reunions",
+      "Classic line-up",
       "Source: https://epguides.com/BandsReunited/"
     ],
     "dailyEligible": true
@@ -3446,6 +4485,15 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Live performances",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2009",
+      "2000s",
+      "Venue: Royal Albert Hall",
+      "London",
+      "Orchestral performances",
+      "Related act: BBC Concert Orchestra",
       "Source: https://www.the-independent.com/arts-entertainment/music/reviews/abc-royal-albert-hall-london-1667707.html"
     ],
     "dailyEligible": true
@@ -3469,6 +4517,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Live performances",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2022",
+      "2020s",
+      "Album: The Lexicon of Love",
+      "Anniversary tours",
+      "UK concerts",
+      "Orchestral performances",
+      "Related act: Southbank Sinfonia",
       "Source: https://chaoscontrol.com/martin-fry-abc-interview/"
     ],
     "dailyEligible": true
@@ -3492,6 +4550,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Film",
+      "1983",
+      "1980s",
+      "Film: Mantrap",
+      "Musical films",
+      "Related actor: James Villiers",
+      "Character: Tony Walmsley",
       "Source: https://watch.plex.tv/en-GB/movie/abc-mantrap/credits"
     ],
     "dailyEligible": true
@@ -3515,6 +4579,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Recording credits",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2016",
+      "2010s",
+      "Album: The Lexicon of Love II",
+      "Drums",
+      "Guest musician: Richard Brook",
       "Source: https://www.drumdepot.co.uk/not-so-local-legend-richard-brook-2/"
     ],
     "dailyEligible": true
@@ -3537,7 +4609,15 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1990",
+      "1990s",
+      "Song: The Look of Love",
+      "Remixes",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -3561,6 +4641,13 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "B-sides",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: The Look of Love",
+      "UK singles",
+      "7-inch singles",
+      "Part Two",
       "Source: https://www.45cat.com/label/neutron"
     ],
     "dailyEligible": true
@@ -3584,6 +4671,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Live recordings",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2022",
+      "2020s",
+      "Album: The Lexicon of Love",
+      "Anniversary tours",
+      "Concert recordings",
+      "Sheffield",
+      "Venue: Sheffield City Hall",
       "Source: https://liveherenow.co.uk/products/abc-the-lexicon-of-love-live-at-sheffield-city-hall-2cd-deluxe"
     ],
     "dailyEligible": true
@@ -3607,6 +4704,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Awards",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1983",
+      "1980s",
+      "BRIT Awards",
+      "Award nominations",
+      "Award winners",
+      "Best British Group",
+      "Related act: Dire Straits",
       "Source: https://web.archive.org/web/20121021165209/http://www.brits.co.uk/history/shows/1983"
     ],
     "dailyEligible": true
@@ -3630,6 +4737,16 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Awards",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1983",
+      "1980s",
+      "BRIT Awards",
+      "Award nominations",
+      "Award winners",
+      "Best British Newcomer",
+      "Related act: Yazoo",
       "Source: https://web.archive.org/web/20121021165209/http://www.brits.co.uk/history/shows/1983"
     ],
     "dailyEligible": true
@@ -3653,6 +4770,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Origins",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1980",
+      "1980s",
+      "Band formation",
+      "Previous bands",
+      "Related act: Vice Versa",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -3675,7 +4800,12 @@ const questions = [
       "ABC",
       "Artist: ABC",
       "UK music",
-      "UK singles chart",
+      "UK Singles Chart",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Number-one singles",
+      "Chart records",
       "Source: https://www.officialcharts.com/artist/19344/abc/"
     ],
     "dailyEligible": true
@@ -3699,6 +4829,12 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "US charts",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Album: The Lexicon of Love",
+      "Billboard 200",
+      "Chart positions",
       "Source: https://www.chartvault.fm/album/10646/the-lexicon-of-love-abc"
     ],
     "dailyEligible": true
@@ -3722,6 +4858,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Release dates",
+      "Pop",
+      "New wave",
+      "Bands",
+      "1982",
+      "1980s",
+      "Album: The Lexicon of Love",
+      "UK releases",
+      "Studio albums",
       "Source: https://www.qobuz.com/gb-en/interpreter/abc/62454"
     ],
     "dailyEligible": true
@@ -3745,6 +4889,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Music videos",
+      "Pop",
+      "New wave",
+      "Bands",
+      "Song: Poison Arrow",
+      "Song: Viva Love",
+      "Filming locations",
+      "London",
+      "Venue: Theatre Royal Stratford East",
       "Source: https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/review-audio-chat-abcs-martin-fry-back-to-gold-lamac-best-with-lexicon-of-love-ii-and-uk-tour-62193"
     ],
     "dailyEligible": true
@@ -3768,6 +4920,14 @@ const questions = [
       "Artist: ABC",
       "UK music",
       "Music videos",
+      "Pop",
+      "New wave",
+      "Bands",
+      "2016",
+      "2010s",
+      "Song: Viva Love",
+      "Music video directors",
+      "Director: Julien Temple",
       "Source: https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/review-audio-chat-abcs-martin-fry-back-to-gold-lamac-best-with-lexicon-of-love-ii-and-uk-tour-62193"
     ],
     "dailyEligible": true
