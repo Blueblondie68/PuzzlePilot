@@ -6475,6 +6475,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Human Nature",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/bedtime-stories",
       "Source: https://www.officialcharts.com/songs/madonna-human-nature/"
     ],
@@ -6498,6 +6501,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Secret",
+      "Director: Melodie McDaniel",
+      "Music video directors",
       "Source: https://musicbrainz.org/release/f40797f7-7715-4fec-af04-bfca59633159"
     ],
     "dailyEligible": true
@@ -6520,6 +6526,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Take a Bow",
+      "Director: Michael Haussman",
+      "Music video directors",
       "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
       "Source: https://www.madonna.com/products/single-take-a-bow"
     ],
@@ -6543,6 +6552,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Take a Bow",
+      "Related person: Emilio Muñoz",
+      "Music video casts",
+      "Bullfighting",
       "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
       "Source: https://www.madonna.com/products/single-take-a-bow"
     ],
@@ -6566,6 +6579,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Bedtime Story",
+      "Director: Mark Romanek",
+      "Music video directors",
       "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/"
     ],
     "dailyEligible": true
@@ -6588,6 +6604,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Human Nature",
+      "Director: Jean-Baptiste Mondino",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=XPL_qGqSJxA",
       "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
     ],
@@ -6611,6 +6630,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Take a Bow",
+      "MTV Video Music Awards",
+      "Best Female Video",
+      "Award winners",
+      "1995",
+      "1990s",
       "Source: https://www.madonna.com/products/bedtime-stories"
     ],
     "dailyEligible": true
@@ -6633,6 +6658,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Inside of Me",
+      "Related artist: Aaliyah",
+      "Related song: Back & Forth",
+      "Sampling",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
       "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
@@ -6657,6 +6686,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Inside of Me",
+      "Related act: The Gap Band",
+      "Related song: Outstanding",
+      "Sampling",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
       "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
@@ -6681,6 +6714,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Human Nature",
+      "Related act: Main Source",
+      "Related song: What You Need",
+      "Sampling",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
       "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
@@ -6705,6 +6742,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Sanctuary",
+      "Related artist: Herbie Hancock",
+      "Related song: Watermelon Man",
+      "Sampling",
+      "Jazz",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
       "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
@@ -6729,6 +6771,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Samples",
+      "Song: Forbidden Love",
+      "Related artist: Grant Green",
+      "Related song: Down Here on the Ground",
+      "Sampling",
+      "Jazz",
+      "1994",
+      "1990s",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
       "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
@@ -6753,6 +6802,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: Human Nature",
+      "Producer: Dave Hall",
+      "Alias: Jam Hall",
+      "Co-production",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
       "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)"
@@ -6777,6 +6830,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Take a Bow",
+      "Co-subject: Babyface",
+      "Backing vocals",
+      "Songwriting partnerships",
       "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
       "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5"
     ],
@@ -6800,6 +6857,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Collaborations",
+      "Song: I Want You",
+      "Co-subject: Massive Attack",
+      "Cover versions",
+      "1995",
+      "1990s",
       "Source: https://www.madonna.com/products/something-to-remember",
       "Source: https://drownedmadonna.com/albums/something-to-remember"
     ],
@@ -6823,6 +6885,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Cover versions",
+      "Song: I Want You",
+      "Album: Something to Remember",
+      "Co-subject: Massive Attack",
+      "Related artist: Marvin Gaye",
       "Source: https://www.madonna.com/products/something-to-remember",
       "Source: https://drownedmadonna.com/albums/something-to-remember"
     ],
@@ -6846,6 +6912,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: You'll See",
+      "Song: One More Chance",
+      "Co-subject: David Foster",
+      "Songwriting partnerships",
       "Source: https://www.madonna.com/products/something-to-remember",
       "Source: https://drownedmadonna.com/albums/something-to-remember"
     ],
@@ -6869,6 +6939,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: One More Chance",
+      "Musician: Dean Parks",
+      "Acoustic guitar",
+      "Recording credits",
       "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
       "Source: https://drownedmadonna.com/albums/something-to-remember"
     ],
@@ -6892,6 +6966,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: One More Chance",
+      "Musician: Suzie Katayama",
+      "Cello",
+      "Recording credits",
       "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
       "Source: https://drownedmadonna.com/albums/something-to-remember"
     ],
@@ -6915,6 +6993,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Song: You'll See",
+      "Album: Something to Remember",
+      "Engineer: David Reitzas",
+      "Audio mixing",
+      "Recording credits",
       "Source: https://musicbrainz.org/release/16ab35a8-0d67-4b85-8bea-63ae6fcc51d0",
       "Source: https://drownedmadonna.com/albums/something-to-remember"
     ],
@@ -6938,6 +7021,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: You'll See",
+      "UK singles chart",
+      "Chart positions",
+      "1995",
+      "1990s",
       "Source: https://www.officialcharts.com/charts/singles-chart/19951231/7501/",
       "Source: https://www.officialcharts.com/songs/madonna-youll-see/"
     ],
@@ -6961,6 +7049,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: One More Chance",
+      "UK singles chart",
+      "Chart positions",
+      "1996",
+      "1990s",
       "Source: https://en.wikipedia.org/wiki/One_More_Chance_(Madonna_song)",
       "Source: https://www.officialcharts.com/songs/madonna-one-more-chance/"
     ],
@@ -6984,6 +7077,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Film: Evita",
+      "Film soundtracks",
+      "Billboard 200",
+      "US albums chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/evita"
     ],
     "dailyEligible": true
@@ -7006,6 +7104,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Soundtracks",
+      "Film: Evita",
+      "Song: You Must Love Me",
+      "Songwriter: Andrew Lloyd Webber",
+      "Songwriter: Tim Rice",
+      "Film songs",
+      "1996",
+      "1990s",
       "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
       "Source: https://www.andrewlloydwebber.com/news/the-album-that-started-it-all-50-years-of-evita"
     ],
@@ -7029,6 +7134,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Film: Evita",
+      "Golden Globe Awards",
+      "Award winners",
+      "Acting awards",
+      "Musical or comedy",
+      "Acting career",
       "Source: https://goldenglobes.com/film/evita/",
       "Source: https://goldenglobes.com/person/madonna/"
     ],
@@ -7052,6 +7163,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Film: Evita",
+      "Film soundtracks",
+      "UK albums chart",
+      "Number-one albums",
+      "1996",
+      "1990s",
       "Source: https://www.madonna.com/products/evita"
     ],
     "dailyEligible": true
@@ -7074,6 +7191,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: You Must Love Me",
+      "Film: Evita",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/evita",
       "Source: https://www.officialcharts.com/songs/madonna-you-must-love-me/"
     ],
@@ -7097,6 +7218,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: You Must Love Me",
+      "Film: Evita",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/evita"
     ],
     "dailyEligible": true
@@ -7119,6 +7245,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Don't Cry for Me Argentina",
+      "Film: Evita",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/evita",
       "Source: https://www.officialcharts.com/songs/madonna-dont-cry-for-me-argentina/"
     ],
@@ -7142,6 +7272,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Don't Cry for Me Argentina",
+      "Film: Evita",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/evita"
     ],
     "dailyEligible": true
@@ -7164,6 +7299,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Another Suitcase in Another Hall",
+      "Film: Evita",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/evita",
       "Source: https://www.officialcharts.com/songs/madonna-another-suitcase-in-another-hall/"
     ],
@@ -7187,6 +7326,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Remixes",
+      "Song: Don't Cry for Me Argentina",
+      "Remix: Miami Mix",
+      "Remixer: Pablo Flores",
+      "Remixer: Javier Garza",
       "Source: https://www.madonna.com/products/another-suitcase-in-another-hall",
       "Source: https://www.madonna.com/products/dont-cry-for-me-argentina"
     ],
@@ -7210,6 +7353,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Evita",
+      "Director: Alan Parker",
+      "Film directors",
+      "Acting career",
+      "1996",
+      "1990s",
       "Source: https://alanparker.com/film/evita/making"
     ],
     "dailyEligible": true
@@ -7232,6 +7381,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Evita",
+      "Related actor: Antonio Banderas",
+      "Character: Che",
+      "Film casts",
       "Source: https://mlvc.co.uk/evita-soundtrack-record/",
       "Source: https://alanparker.com/film/evita/making"
     ],
@@ -7255,6 +7408,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Film",
+      "Film: Evita",
+      "Related actor: Jonathan Pryce",
+      "Character: Juan Perón",
+      "Film casts",
       "Source: https://mlvc.co.uk/evita-soundtrack-record/",
       "Source: https://alanparker.com/film/evita/making"
     ],
@@ -7278,6 +7435,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording studios",
+      "Film: Evita",
+      "Recording studio: CTS Studios",
+      "Wembley",
+      "Film soundtracks",
+      "Recording sessions",
       "Source: https://alanparker.com/film/evita/making"
     ],
     "dailyEligible": true
@@ -7300,6 +7462,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Recording studios",
+      "Film: Evita",
+      "Recording studio: Whitfield Street Studios",
+      "London",
+      "Vocal recordings",
+      "Recording sessions",
       "Source: https://alanparker.com/film/evita/making"
     ],
     "dailyEligible": true
@@ -7322,6 +7489,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Film: Evita",
+      "Orchestrator: David Cullen",
+      "Related composer: Andrew Lloyd Webber",
+      "Orchestration",
+      "Film soundtracks",
       "Source: https://catalog.freelibrary.org/Record/764493/Details"
     ],
     "dailyEligible": true
@@ -7344,6 +7516,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Film: Evita",
+      "Conductor: John Mauceri",
+      "Conductor: David Caddick",
+      "Conductor: Mike Dixon",
+      "Orchestral conducting",
+      "Film soundtracks",
       "Source: https://catalog.freelibrary.org/Record/764493/Details"
     ],
     "dailyEligible": true
@@ -7366,6 +7544,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Reissues",
+      "Film: Evita",
+      "Film soundtracks",
+      "Vinyl releases",
+      "November 2026",
+      "2026",
+      "2020s",
       "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack"
     ],
     "dailyEligible": true
@@ -7388,6 +7572,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Reissues",
+      "Film: Evita",
+      "Record label: Rhino",
+      "Vinyl releases",
+      "Release dates",
+      "2026",
+      "2020s",
       "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
       "Source: https://www.madonna.com/blogs/news/evita-soundtrack-celebrates-30th-anniversary-with-vinyl-debut"
     ],
@@ -7411,6 +7601,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Album: Ray of Light",
+      "Film: Titanic",
+      "Film soundtracks",
+      "Billboard 200",
+      "US albums chart",
+      "Chart debuts",
       "Source: https://www.madonna.com/products/ray-of-light",
       "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light"
     ],
@@ -7434,6 +7630,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Production",
+      "Album: Ray of Light",
+      "Producer: William Orbit",
+      "Recording credits",
+      "1998",
+      "1990s",
       "Source: https://www.madonna.com/products/ray-of-light",
       "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light"
     ],
@@ -7457,6 +7658,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Ray of Light",
+      "Related act: Curtiss Maldoon",
+      "Related song: Sepheryn",
+      "Song adaptations",
       "Source: https://www.independent.co.uk/independentpremium/ray-light-song-madonna-b2249399.html"
     ],
     "dailyEligible": true
@@ -7479,6 +7684,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: Frozen",
+      "Co-subject: Patrick Leonard",
+      "Songwriting partnerships",
       "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
       "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
     ],
@@ -7502,6 +7710,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Frozen",
+      "Arranger: Craig Armstrong",
+      "String arrangements",
+      "Recording credits",
       "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
     ],
     "dailyEligible": true
@@ -7524,6 +7736,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Frozen",
+      "Director: Chris Cunningham",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=XS088Opj9o0",
       "Source: https://www.madonna.com/products/frozen"
     ],
@@ -7547,6 +7762,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Frozen",
+      "Mojave Desert",
+      "United States",
+      "Filming locations",
       "Source: https://mlvc.co.uk/tracks/frozen/",
       "Source: https://www.madonna.com/products/frozen",
       "Source: https://www.clipland.com/Summary/926778579/",
@@ -7572,6 +7791,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Music videos",
+      "Song: Ray of Light",
+      "Director: Jonas Åkerlund",
+      "Music video directors",
       "Source: https://www.youtube.com/watch?v=x3ov9USxVxY",
       "Source: https://www.madonna.com/products/single-ray-of-light-single"
     ],
@@ -7595,6 +7817,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "UK charts",
+      "Song: Ray of Light",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/ray-of-light",
       "Source: https://www.madonna.com/products/single-ray-of-light-single",
       "Source: https://www.officialcharts.com/songs/madonna-ray-of-light/"
@@ -7619,6 +7844,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "US charts",
+      "Song: Ray of Light",
+      "Billboard Hot 100",
+      "US singles chart",
+      "Chart positions",
       "Source: https://www.madonna.com/products/single-ray-of-light-single"
     ],
     "dailyEligible": true
@@ -7641,6 +7870,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Ray of Light",
+      "MTV Video Music Awards",
+      "Award winners",
+      "1998",
+      "1990s",
       "Source: https://www.madonna.com/products/single-ray-of-light-single"
     ],
     "dailyEligible": true
@@ -7663,6 +7897,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Album: Ray of Light",
+      "Grammy Awards",
+      "Best Pop Album",
+      "Award winners",
+      "1999",
+      "1990s",
       "Source: https://www.grammy.com/albums/ray-of-light/",
       "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
     ],
@@ -7686,6 +7926,12 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Awards",
+      "Song: Ray of Light",
+      "Grammy Awards",
+      "Best Dance Recording",
+      "Award winners",
+      "1999",
+      "1990s",
       "Source: https://www.madonna.com/products/ray-of-light",
       "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
     ],
@@ -7709,6 +7955,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Artwork",
+      "Album: Ray of Light",
+      "Designer: Kevin Reagan",
+      "Grammy Awards",
+      "Album packaging",
+      "Art direction",
       "Source: https://www.madonna.com/products/ray-of-light",
       "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/"
     ],
@@ -7732,6 +7983,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Album tracks",
+      "Album: Ray of Light",
+      "Song: Mer Girl",
+      "Closing tracks",
+      "Track sequencing",
       "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
     ],
     "dailyEligible": true
@@ -7754,6 +8009,13 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Album: Ray of Light",
+      "Song: Swim",
+      "Musician: Pablo Cook",
+      "Flute",
+      "Recording credits",
+      "1998",
+      "1990s",
       "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
     ],
     "dailyEligible": true
@@ -7776,6 +8038,11 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Album: Ray of Light",
+      "Song: Skin",
+      "Musician: Marc Moreau",
+      "Guitar",
+      "Recording credits",
       "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
     ],
     "dailyEligible": true
@@ -7798,6 +8065,9 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Songwriting",
+      "Song: The Power of Good-Bye",
+      "Songwriter: Rick Nowels",
+      "Songwriting partnerships",
       "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
     ],
     "dailyEligible": true
@@ -7820,6 +8090,10 @@ const questions = [
       "Madonna",
       "Artist: Madonna",
       "Musicians",
+      "Song: Mer Girl",
+      "Musician: Fergus Gerrand",
+      "Percussion",
+      "Recording credits",
       "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763"
     ],
     "dailyEligible": true
