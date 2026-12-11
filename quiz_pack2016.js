@@ -19,6 +19,14 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
+      "Pop",
+      "Singles",
+      "Debut singles",
+      "Song: I Breathe Again",
+      "UK Singles Chart",
+      "Chart positions",
+      "1999",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
@@ -42,6 +50,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
+      "Pop",
+      "Singles",
+      "Song: Everything My Heart Desires",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
@@ -65,6 +78,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
+      "Pop",
+      "2000",
+      "2000s",
+      "Singles",
+      "Song: The Best Thing",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
@@ -88,6 +108,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
+      "Pop",
+      "1999",
+      "1990s",
+      "Studio albums",
+      "Album: Good Times",
+      "UK Albums Chart",
+      "Chart entry",
       "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
@@ -111,6 +138,10 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
+      "Pop",
+      "Album: Good Times",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
@@ -134,6 +165,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
+      "Pop",
+      "UK Singles Chart",
+      "Top 40 hits",
+      "Chart records",
+      "Singles",
       "Source: https://www.officialcharts.com/artist/7930/ADAM-RICKITT/"
     ],
     "dailyEligible": true
@@ -157,6 +193,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Record labels",
+      "Pop",
+      "1999",
+      "1990s",
+      "Debut singles",
+      "Song: I Breathe Again",
+      "Polydor",
       "Source: https://en.wikipedia.org/wiki/I_Breathe_Again"
     ],
     "dailyEligible": true
@@ -180,6 +222,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Album tracks",
+      "Pop",
+      "Album: Good Times",
+      "Track listings",
+      "Closing tracks",
+      "Song: Take You High",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -203,6 +250,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Missing title words",
+      "Pop",
+      "Album: Good Times",
+      "Missing words",
+      "Song titles",
+      "Song: Time Is on Our Side",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -226,6 +278,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Missing title words",
+      "Pop",
+      "Album: Good Times",
+      "Missing words",
+      "Song titles",
+      "Song: You Make Me Believe in Love",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -249,6 +306,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Missing title words",
+      "Pop",
+      "Album: Good Times",
+      "Missing words",
+      "Song titles",
+      "Song: Give Me Your Heart",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -272,6 +334,10 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Album tracks",
+      "Pop",
+      "Album: Good Times",
+      "Track listings",
+      "Track counts",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -295,6 +361,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Songwriting",
+      "Pop",
+      "Album: Good Times",
+      "Song: Good Times",
+      "Songwriter: Howard Donald",
+      "Related act: Take That",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -318,6 +389,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Debut singles",
+      "Song: I Breathe Again",
+      "Songwriting",
+      "Record producers",
+      "Producer: Jewels & Stone",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -341,6 +418,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Song: Heart and Soul",
+      "Record producers",
+      "Producer: Ray Hedges",
+      "Nicknames",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -364,6 +446,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Song: Take You High",
+      "Record producers",
+      "Remixes",
+      "Remix artist: Todd Terry",
+      "DJing",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -387,6 +475,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Song: Time Is on Our Side",
+      "Record producers",
+      "Producer: Eliot Kennedy",
+      "Producer: Mike Percy",
+      "Producer: Tim Lever",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -410,6 +504,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Song: I Breathe Again",
+      "Album: Good Times",
+      "Guitar",
+      "Guest musician: James Nisbett",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -433,6 +532,10 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Song: I Can't Live Without Your Love",
+      "Record producers",
+      "Producer: The Groove Brothers",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -456,6 +559,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Album: Good Times",
+      "Song: Give Me Your Heart",
+      "Record producers",
+      "Arrangements",
+      "Producer: Dufflebag Boys",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -479,6 +588,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Song: The Best Thing",
+      "Backing vocals",
+      "Guest vocalist: Sylvia Mason-James",
+      "Guest vocalist: Gina Foster",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -502,6 +616,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Album: Good Times",
+      "Song: Good Times",
+      "Guitar",
+      "Guest musician: Paul Gendler",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -525,6 +644,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Remixes",
+      "Pop",
+      "Song: I Breathe Again",
+      "UK singles",
+      "CD editions",
+      "Amen Extended Mix",
+      "Sharp Boys Extended Remix",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=371401"
     ],
     "dailyEligible": true
@@ -548,6 +673,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Single editions",
+      "Pop",
+      "Song: I Breathe Again",
+      "UK singles",
+      "Enhanced CDs",
+      "Interviews",
+      "The True Confessions of Adam Rickitt",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=417355"
     ],
     "dailyEligible": true
@@ -571,6 +702,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "B-sides",
+      "Pop",
+      "Song: Everything My Heart Desires",
+      "Song: You Got Me Good",
+      "UK singles",
+      "CD editions",
+      "Megamixes",
       "Source: https://en.wikipedia.org/wiki/Everything_My_Heart_Desires"
     ],
     "dailyEligible": true
@@ -594,6 +731,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Remixes",
+      "Pop",
+      "Song: Everything My Heart Desires",
+      "UK singles",
+      "CD editions",
+      "My Heart Goes Bang Mix",
+      "Sharp Razor Club Mix",
       "Source: https://en.wikipedia.org/wiki/Everything_My_Heart_Desires"
     ],
     "dailyEligible": true
@@ -617,6 +760,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "B-sides",
+      "Pop",
+      "Song: The Best Thing",
+      "Song: Dreaming",
+      "UK singles",
+      "CD editions",
+      "Non-album tracks",
       "Source: https://en.wikipedia.org/wiki/The_Best_Thing_(Adam_Rickitt_song)"
     ],
     "dailyEligible": true
@@ -640,6 +789,14 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Remixes",
+      "Pop",
+      "2000",
+      "2000s",
+      "Song: The Best Thing",
+      "UK singles",
+      "CD editions",
+      "12-inch mixes",
+      "Remix artist: Phats & Small",
       "Source: https://en.wikipedia.org/wiki/The_Best_Thing_(Adam_Rickitt_song)"
     ],
     "dailyEligible": true
@@ -663,6 +820,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "International editions",
+      "Pop",
+      "Album: Good Times",
+      "Japanese editions",
+      "CD editions",
+      "Bonus tracks",
+      "Song: Dreaming",
+      "Song: Believe in Us",
       "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Adam-Rickitt"
     ],
     "dailyEligible": true
@@ -686,6 +850,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Cover versions",
+      "Pop",
+      "2000",
+      "2000s",
+      "Song: Everything My Heart Desires",
+      "Related artist: Mandy Moore",
+      "Related album: I Wanna Be with You",
       "Source: https://music.apple.com/us/song/157344159"
     ],
     "dailyEligible": true
@@ -709,6 +879,14 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music television",
+      "Pop",
+      "2014",
+      "2010s",
+      "TV programme: The Big Reunion",
+      "ITV2",
+      "Supergroups",
+      "Related act: 5th Story",
+      "Band formation",
       "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
     ],
     "dailyEligible": true
@@ -732,6 +910,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music television",
+      "Pop",
+      "Related act: 5th Story",
+      "Band members",
+      "Supergroups",
+      "Related artist: Gareth Gates",
+      "Related TV programme: Pop Idol",
       "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
     ],
     "dailyEligible": true
@@ -755,6 +939,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music television",
+      "Pop",
+      "Related act: 5th Story",
+      "Band members",
+      "Supergroups",
+      "Related artist: Dane Bowers",
+      "Related act: Another Level",
       "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
     ],
     "dailyEligible": true
@@ -778,6 +968,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music television",
+      "Pop",
+      "Related act: 5th Story",
+      "Band members",
+      "Supergroups",
+      "Related artist: Kenzie",
+      "Related act: Blazin' Squad",
       "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
     ],
     "dailyEligible": true
@@ -801,6 +997,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Live performances",
+      "Pop",
+      "2014",
+      "2010s",
+      "Related act: 5th Story",
+      "Concert debuts",
+      "Supergroups",
       "Source: https://www.femalefirst.co.uk/tv/news/5th-story-perform-first-time-big-reunion-gig-425495.html"
     ],
     "dailyEligible": true
@@ -824,6 +1026,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Musical theatre",
+      "Pop",
+      "2001",
+      "2000s",
+      "Musical: Rent",
+      "UK tours",
+      "Stage performances",
       "Source: https://wgmtalent.com/actors/adam-rickitt"
     ],
     "dailyEligible": true
@@ -847,6 +1055,10 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Musical theatre",
+      "Pop",
+      "Musical: Rent",
+      "Stage performances",
+      "Character: Mark Cohen",
       "Source: https://wgmtalent.com/actors/adam-rickitt"
     ],
     "dailyEligible": true
@@ -870,6 +1082,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Musical theatre",
+      "Pop",
+      "2005",
+      "2000s",
+      "Play: Telstar",
+      "Stage performances",
+      "Related artist: Heinz",
+      "Musicians portrayed",
       "Source: https://wgmtalent.com/actors/adam-rickitt"
     ],
     "dailyEligible": true
@@ -893,6 +1112,14 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recent releases",
+      "Pop",
+      "2026",
+      "2020s",
+      "Song: I Breathe Again",
+      "Acoustic recordings",
+      "Re-recordings",
+      "Singles",
+      "Release dates",
       "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
     ],
     "dailyEligible": true
@@ -916,6 +1143,10 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Early life",
+      "Personal history",
+      "Birthplaces",
+      "Crewe",
+      "Cheshire",
       "Source: https://www.qobuz.com/us-en/interpreter/adam-rickitt/71407"
     ],
     "dailyEligible": true
@@ -939,6 +1170,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Television",
+      "Acting career",
+      "TV programme: Shortland Street",
+      "New Zealand television",
+      "Soap operas",
+      "Character: Kieran Mitchell",
       "Source: https://wgmtalent.com/actors/adam-rickitt"
     ],
     "dailyEligible": true
@@ -962,6 +1198,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Television",
+      "2016",
+      "2010s",
+      "Acting career",
+      "TV programme: Doctors",
+      "BBC",
+      "Medical dramas",
+      "Character: Logan Flynn",
       "Source: https://wgmtalent.com/actors/adam-rickitt"
     ],
     "dailyEligible": true
@@ -985,6 +1228,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Television",
+      "Acting career",
+      "TV programme: Judge John Deed",
+      "BBC",
+      "Legal dramas",
+      "Character: Roy Storidge",
       "Source: https://wgmtalent.com/actors/adam-rickitt"
     ],
     "dailyEligible": true
@@ -1008,6 +1256,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Theatre",
+      "2016",
+      "2010s",
+      "Acting career",
+      "Play: Great Expectations",
+      "Stage performances",
+      "Character: Pip",
       "Source: https://wgmtalent.com/actors/adam-rickitt"
     ],
     "dailyEligible": true
@@ -1031,6 +1285,10 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Early life",
+      "1990s",
+      "Personal history",
+      "Education",
+      "Sedbergh School",
       "Source: https://association.sedberghschool.org/os-club/adam-rickitt-e-1991-96-reflects-on-the-rewards-and-challenges-of-his-extraordinary-acting-career/"
     ],
     "dailyEligible": true
@@ -1054,6 +1312,10 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Scottish charts",
+      "Pop",
+      "Album: Good Times",
+      "Official Scottish Albums Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
     ],
     "dailyEligible": true
@@ -1077,6 +1339,10 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "UK charts",
+      "Pop",
+      "Album: Good Times",
+      "UK Albums Chart",
+      "Chart duration",
       "Source: https://www.officialcharts.com/artist/7930/adam-rickitt/"
     ],
     "dailyEligible": true
@@ -1100,6 +1366,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Album: Good Times",
+      "Song: Hold On to Our Love",
+      "Songwriting",
+      "Songwriter: Richard Darbyshire",
+      "Related act: Living in a Box",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -1123,6 +1395,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Song: Take You High",
+      "Album: Good Times",
+      "Musical instruments",
+      "Guest musician: Tim Laws",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -1146,6 +1423,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Release dates",
+      "Pop",
+      "1999",
+      "1990s",
+      "Album: Good Times",
+      "Studio albums",
+      "UK releases",
+      "CD editions",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -1169,6 +1453,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "B-sides",
+      "Pop",
+      "Song: I Breathe Again",
+      "Song: Stars Are Falling",
+      "Non-album tracks",
+      "UK singles",
+      "CD editions",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=417355"
     ],
     "dailyEligible": true
@@ -1192,6 +1482,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music television",
+      "Pop",
+      "Related act: 5th Story",
+      "Band members",
+      "Supergroups",
+      "Related artist: Kavana",
+      "Related song: I Can Make You Feel Good",
       "Source: https://www.independent.co.uk/arts-entertainment/music/news/the-superband-to-rival-mcbusted-introducing-5th-story-ft-gareth-gates-and-dane-bowers-9112036.html"
     ],
     "dailyEligible": true
@@ -1215,6 +1511,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Awards",
+      "Pop",
+      "2000",
+      "2000s",
+      "BRIT Awards",
+      "Award nominations",
+      "Best British Newcomer",
       "Source: https://www.nme.com/news/music/adam-rickitt-1385224"
     ],
     "dailyEligible": true
@@ -1238,6 +1540,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Singles",
+      "Pop",
+      "2010",
+      "2010s",
+      "Song: Tonight",
+      "Comebacks",
+      "Music promotion",
       "Source: https://pop-smith.com/adam-rickitt/?_wpnonce=2982a1f545&like_comment=5"
     ],
     "dailyEligible": true
@@ -1261,6 +1569,10 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Music videos",
+      "Pop",
+      "Song: The Best Thing",
+      "Music video directors",
+      "Director: Tim Royes",
       "Source: https://en.wikipedia.org/wiki/The_Best_Thing_(Adam_Rickitt_song)"
     ],
     "dailyEligible": true
@@ -1284,6 +1596,12 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Irish charts",
+      "Pop",
+      "1999",
+      "1990s",
+      "Song: I Breathe Again",
+      "Irish Singles Chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/I_Breathe_Again"
     ],
     "dailyEligible": true
@@ -1307,6 +1625,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recent releases",
+      "Pop",
+      "2026",
+      "2020s",
+      "Song: I Breathe Again",
+      "Acoustic recordings",
+      "Record labels",
+      "Tristar Records",
       "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
     ],
     "dailyEligible": true
@@ -1330,6 +1655,14 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "2026",
+      "2020s",
+      "Song: I Breathe Again",
+      "Acoustic recordings",
+      "Record producers",
+      "Piano",
+      "Producer: Simon Dorey",
       "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
     ],
     "dailyEligible": true
@@ -1353,6 +1686,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "2026",
+      "2020s",
+      "Song: I Breathe Again",
+      "Acoustic recordings",
+      "Cello",
+      "Guest musician: Gareth Huw Davies",
       "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
     ],
     "dailyEligible": true
@@ -1376,6 +1716,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Early career",
+      "Pop",
+      "Record contracts",
+      "Record labels",
+      "Polydor",
+      "Albums",
       "Source: https://www.qobuz.com/us-en/interpreter/adam-rickitt/71407"
     ],
     "dailyEligible": true
@@ -1399,6 +1744,11 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Songwriting",
+      "Pop",
+      "Song: Everything My Heart Desires",
+      "Songwriter: Michael Jay",
+      "Songwriter: Delgado",
+      "Songwriter: Johnny Jam",
       "Source: https://www.bibleinmylanguage.com/adam-rickitt-good-times-polydor-audio-cd-1999-543-142-2/"
     ],
     "dailyEligible": true
@@ -1422,6 +1772,14 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Live performances",
+      "Pop",
+      "2014",
+      "2010s",
+      "Related act: 5th Story",
+      "TV programme: The Big Reunion",
+      "Concert debuts",
+      "London",
+      "Venue: Hammersmith Apollo",
       "Source: https://www.femalefirst.co.uk/tv/news/5th-story-perform-first-time-big-reunion-gig-425495.html"
     ],
     "dailyEligible": true
@@ -1445,6 +1803,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "2026",
+      "2020s",
+      "Song: I Breathe Again",
+      "Acoustic recordings",
+      "Guitar",
+      "Guest musician: Daniel Wheeler",
       "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
     ],
     "dailyEligible": true
@@ -1468,6 +1833,14 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "Recording credits",
+      "Pop",
+      "2026",
+      "2020s",
+      "Song: I Breathe Again",
+      "Acoustic recordings",
+      "Mixing",
+      "Mastering",
+      "Engineer: Jay Reynolds",
       "Source: https://www.qobuz.com/ca-en/album/i-breathe-again-adam-rickitt/ci9b7gny572sm"
     ],
     "dailyEligible": true
@@ -1491,6 +1864,13 @@ const questions = [
       "Artist: Adam Rickitt",
       "UK music",
       "International charts",
+      "Pop",
+      "1999",
+      "1990s",
+      "Song: I Breathe Again",
+      "Hungarian charts",
+      "Hungarian Singles Chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/I_Breathe_Again"
     ],
     "dailyEligible": true
