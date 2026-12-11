@@ -5783,6 +5783,15 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early singles",
+      "Pop",
+      "2008",
+      "2000s",
+      "Song: Hometown Glory",
+      "Song: Fool That I Am",
+      "B-sides",
+      "Reissues",
+      "Cover versions",
+      "Related artist: Etta James",
       "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=439126"
     ],
@@ -5807,6 +5816,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early singles",
+      "Pop",
+      "Song: Fool That I Am",
+      "B-sides",
+      "Live recordings",
+      "Cambridge",
       "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=439126"
     ],
@@ -5831,6 +5845,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Remixes",
+      "Pop",
+      "2008",
+      "2000s",
+      "Song: Hometown Glory",
+      "Remix artist: High Contrast",
+      "Drum and bass",
       "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
       "Source: https://www.banquetrecords.com/adele/hometown-glory-%28re-release%29/XLS374CD"
     ],
@@ -5855,6 +5875,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Remixes",
+      "Pop",
+      "Song: Cold Shoulder",
+      "Remix artist: Basement Jaxx",
+      "Classic Remix",
+      "Dub versions",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=806177"
     ],
     "dailyEligible": true
@@ -5878,6 +5903,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Remixes",
+      "Pop",
+      "2008",
+      "2000s",
+      "Song: Cold Shoulder",
+      "12-inch singles",
+      "Vinyl editions",
+      "Remix artist: Rusko",
+      "Dubstep",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=806177"
     ],
     "dailyEligible": true
@@ -5901,6 +5934,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Remixes",
+      "Pop",
+      "Song: Rolling in the Deep",
+      "Shuffle remix",
+      "Remix artist: Jamie xx",
+      "Related act: The xx",
       "Source: https://shop.xlrecordings.com/release/346640-adele-rolling-in-the-deep-jamie-xx-shuffle?lang=en_GB"
     ],
     "dailyEligible": true
@@ -5924,6 +5962,10 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Remixes",
+      "Pop",
+      "Song: Set Fire to the Rain",
+      "Remix artist: Thomas Gold",
+      "DJing",
       "Source: https://www.qobuz.com/gb-en/album/set-fire-to-the-rain-adele/0634904054168"
     ],
     "dailyEligible": true
@@ -5947,6 +5989,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Live recordings",
+      "Pop",
+      "2011",
+      "2010s",
+      "Song: Rolling in the Deep",
+      "US editions",
+      "10-inch singles",
+      "Vinyl editions",
+      "Radio programme: World Cafe",
       "Source: https://eil.com/shop/ExtSearch.asp?DiscArtist=Adele&page=3",
       "Source: https://www.phonicarecords.com/product/adele-rolling-in-the-deep-jamie-xx-remix-10-inch-us-xl-recordings/105577"
     ],
@@ -5971,6 +6021,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Collaborations",
+      "Pop",
+      "Song: My Yvonne",
+      "Related album: Matinée",
+      "Co-subject: Jack Peñate",
+      "Backing vocals",
       "Source: https://en.wikipedia.org/wiki/Matin%C3%A9e_%28album%29",
       "Source: https://www.musicomh.com/reviews/albums/jack-peate-matine"
     ],
@@ -5995,6 +6050,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Live recordings",
+      "Pop",
+      "2011",
+      "2010s",
+      "EP: iTunes Festival: London 2011",
+      "Live EPs",
+      "Track counts",
       "Source: https://www.allmusic.com/album/itunes-festival-london-2011-mw0002193557"
     ],
     "dailyEligible": true
@@ -6018,6 +6079,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Live recordings",
+      "Pop",
+      "2011",
+      "2010s",
+      "iTunes Festival",
+      "London",
+      "Venue: Roundhouse",
       "Source: https://www.setlist.fm/setlist/adele/2011/roundhouse-london-england-53d35fe9.html",
       "Source: https://musicbrainz.org/release/382fd749-87a0-432b-8953-f2655181c02a"
     ],
@@ -6042,6 +6109,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "2008",
+      "2000s",
+      "Song: Chasing Pavements",
+      "UK Singles Chart",
+      "Chart competition",
+      "Related artist: Basshunter",
+      "Related song: Now You're Gone",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
     "dailyEligible": true
@@ -6065,6 +6140,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "2010",
+      "2010s",
+      "Song: Make You Feel My Love",
+      "UK Singles Chart",
+      "Music television",
+      "TV programme: The X Factor",
+      "Chart resurgence",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
     "dailyEligible": true
@@ -6088,6 +6171,15 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "2011",
+      "2010s",
+      "Album: 21",
+      "UK Albums Chart",
+      "Number-one albums",
+      "Chart competition",
+      "Related act: Foo Fighters",
+      "Related album: Wasting Light",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/",
       "Source: https://www.officialcharts.com/albums/foo-fighters-wasting-light/",
       "Source: https://www.officialcharts.com/charts/albums-chart/20110417/7502/"
@@ -6113,6 +6205,15 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "2012",
+      "2010s",
+      "Song: Skyfall",
+      "UK Singles Chart",
+      "Chart competition",
+      "Related act: Swedish House Mafia",
+      "Related artist: John Martin",
+      "Related song: Don't You Worry Child",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
     "dailyEligible": true
@@ -6136,6 +6237,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "2015",
+      "2010s",
+      "Album: 25",
+      "UK sales",
+      "First-week sales",
+      "Related act: Oasis",
+      "Related album: Be Here Now",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
     "dailyEligible": true
@@ -6159,6 +6268,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "Album: 25",
+      "UK sales",
+      "Million-selling albums",
+      "Record sales",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
     "dailyEligible": true
@@ -6182,6 +6296,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "Album: 25",
+      "UK sales",
+      "Million-selling albums",
+      "Record sales",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
     "dailyEligible": true
@@ -6205,6 +6324,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "2015",
+      "2016",
+      "2010s",
+      "Album: 25",
+      "UK sales",
+      "Year-end charts",
+      "Record sales",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
     "dailyEligible": true
@@ -6228,6 +6355,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Grammy Awards",
+      "Pop",
+      "2017",
+      "2010s",
+      "Award winners",
+      "Award counts",
       "Source: https://www.grammy.com/news/adele-turns-25-record/",
       "Source: https://www.grammy.com/awards/59th-annual-grammy-awards/"
     ],
@@ -6252,6 +6384,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Song: Easy on Me",
+      "Recording studios",
+      "No Expectations Studios",
+      "Los Angeles",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -6275,6 +6412,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Recording credits",
+      "Pop",
+      "Song: All Night Parking",
+      "Trumpet",
+      "Violin",
+      "Guest musician: Joey Pecoraro",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -6297,7 +6439,13 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "MTV awards",
+      "MTV Video Music Awards",
+      "Pop",
+      "2011",
+      "2010s",
+      "Song: Rolling in the Deep",
+      "Award winners",
+      "Award counts",
       "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv"
     ],
     "dailyEligible": true
@@ -6320,7 +6468,15 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "MTV awards",
+      "MTV Video Music Awards",
+      "Pop",
+      "2011",
+      "2010s",
+      "Song: Rolling in the Deep",
+      "Award winners",
+      "Art direction",
+      "Cinematography",
+      "Editing",
       "Source: https://ir.paramount.com/news-releases/news-release-details/c-o-r-r-e-c-t-i-o-n-mtv"
     ],
     "dailyEligible": true
@@ -6344,6 +6500,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Ivor Novello Awards",
+      "Pop",
+      "2012",
+      "2010s",
+      "Award winners",
+      "Songwriter of the Year",
       "Source: https://www.rte.ie/entertainment/2012/0517/437462-novelloi/"
     ],
     "dailyEligible": true
@@ -6367,6 +6528,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BBC Music Awards",
+      "Pop",
+      "2015",
+      "2010s",
+      "TV programme: Adele at the BBC",
+      "Award winners",
+      "Live Performance of the Year",
       "Source: https://www.rte.ie/entertainment/2016/1212/838420-bbc-music-awards-adele/",
       "Source: https://www.officialcharts.com/chart-news/adele-wins-best-british-artist-at-the-bbc-music-awards-2015__13144/"
     ],
@@ -6391,6 +6558,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BBC Music Awards",
+      "Pop",
+      "2016",
+      "2010s",
+      "Album: 25",
+      "BBC Radio 2",
+      "Award winners",
+      "Album of the Year",
       "Source: https://www.rte.ie/entertainment/2016/1212/838420-bbc-music-awards-adele/"
     ],
     "dailyEligible": true
@@ -6414,6 +6588,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BBC Music Awards",
+      "Pop",
+      "2016",
+      "2010s",
+      "Song: Hello",
+      "Award winners",
+      "Song of the Year",
       "Source: https://www.rte.ie/entertainment/2016/1212/838420-bbc-music-awards-adele/"
     ],
     "dailyEligible": true
@@ -6437,6 +6617,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2008",
+      "2009",
+      "2000s",
+      "Tour: An Evening with Adele",
+      "Debut tours",
       "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
     ],
     "dailyEligible": true
@@ -6460,6 +6646,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2009",
+      "2000s",
+      "Tour: An Evening with Adele",
+      "Support acts",
+      "Related act: The Script",
+      "Cleveland",
+      "Venue: House of Blues",
       "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele",
       "Source: https://www.clevescene.com/music/concert-review-adele-at-house-of-blues-321-1536997/",
       "Source: https://top40-charts.com/news.php?nid=46118"
@@ -6485,6 +6679,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2008",
+      "2000s",
+      "Tour: An Evening with Adele",
+      "Support acts",
+      "Related artist: Sam Sparro",
+      "UK concerts",
       "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
     ],
     "dailyEligible": true
@@ -6508,6 +6709,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2009",
+      "2000s",
+      "Venue: Hollywood Bowl",
+      "Los Angeles",
+      "Related artist: Etta James",
+      "Related artist: Chaka Khan",
+      "Line-up changes",
       "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
     ],
     "dailyEligible": true
@@ -6531,6 +6740,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2009",
+      "2000s",
+      "Tour: An Evening with Adele",
+      "Music festivals",
+      "North Sea Jazz Festival",
+      "Rotterdam",
       "Source: https://en.wikipedia.org/wiki/An_Evening_with_Adele"
     ],
     "dailyEligible": true
@@ -6554,6 +6770,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2011",
+      "2010s",
+      "Tour: Adele Live",
+      "Support acts",
+      "Related act: The Civil Wars",
       "Source: https://en.wikipedia.org/wiki/Adele_Live",
       "Source: https://www.theguardian.com/music/2011/jun/03/new-band-civil-wars"
     ],
@@ -6578,6 +6800,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2011",
+      "2010s",
+      "Tour: Adele Live",
+      "Support acts",
+      "Related artist: Michael Kiwanuka",
+      "Dublin",
+      "Venue: Olympia Theatre",
       "Source: https://en.wikipedia.org/wiki/Adele_Live",
       "Source: https://www.rte.ie/entertainment/2012/0530/437776-kiwanukam/"
     ],
@@ -6602,6 +6832,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2011",
+      "2010s",
+      "Tour: Adele Live",
+      "Support acts",
+      "Related artist: Wanda Jackson",
+      "Rockabilly",
+      "North American concerts",
       "Source: https://en.wikipedia.org/wiki/Adele_Live",
       "Source: https://www.nonesuch.com/journal/wanda-jackson-tour-north-america-spring-summer-opening-adele-2011-04-21"
     ],
@@ -6626,6 +6864,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2016",
+      "2010s",
+      "Tour: Adele Live 2016",
+      "Tour opening dates",
+      "Belfast",
       "Source: https://www.nme.com/news/music/adele-65-1193069"
     ],
     "dailyEligible": true
@@ -6649,6 +6893,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2016",
+      "2010s",
+      "Tour: Adele Live 2016",
+      "Setlists",
+      "Opening songs",
+      "Song: Hello",
       "Source: https://www.nme.com/news/music/adele-65-1193069"
     ],
     "dailyEligible": true
@@ -6672,6 +6923,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2016",
+      "2010s",
+      "Tour: Adele Live 2016",
+      "Setlists",
+      "Closing songs",
+      "Song: Rolling in the Deep",
+      "Belfast",
       "Source: https://www.nme.com/news/music/adele-65-1193069"
     ],
     "dailyEligible": true
@@ -6695,6 +6954,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Festivals",
+      "Pop",
+      "2016",
+      "2010s",
+      "Glastonbury Festival",
+      "Festival stages",
+      "Pyramid Stage",
+      "Headline performances",
       "Source: https://www.glastonburyfestivals.co.uk/news/adele-to-headline-saturday-night-at-glastonbury-2016/",
       "Source: https://www.nme.com/news/music/adele-13-1195998"
     ],
@@ -6719,6 +6985,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Festivals",
+      "Pop",
+      "2016",
+      "2010s",
+      "Glastonbury Festival",
+      "Headline performances",
+      "Closing songs",
+      "Song: Someone Like You",
       "Source: https://www.nme.com/news/music/adele-13-1195998"
     ],
     "dailyEligible": true
@@ -6742,6 +7015,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Festivals",
+      "Pop",
+      "2022",
+      "2020s",
+      "British Summer Time",
+      "London",
+      "Hyde Park",
+      "Headline performances",
       "Source: https://www.officialcharts.com/chart-news/adeles-bst-at-hyde-park-setlist-in-full-what-songs-did-the-superstar-perform-live-in-london__36736/",
       "Source: https://www.nme.com/news/music/adele-british-summer-time-hyde-park-bst-shows-official-stage-times-3260175"
     ],
@@ -6766,6 +7046,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Festivals",
+      "Pop",
+      "2022",
+      "2020s",
+      "British Summer Time",
+      "Hyde Park",
+      "Support acts",
+      "Related artist: Gabrielle",
+      "Related artist: Kacey Musgraves",
       "Source: https://www.officialcharts.com/chart-news/adeles-bst-at-hyde-park-setlist-in-full-what-songs-did-the-superstar-perform-live-in-london__36736/",
       "Source: https://www.nme.com/news/music/adele-british-summer-time-hyde-park-bst-shows-official-stage-times-3260175"
     ],
@@ -6790,6 +7078,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "2015",
+      "2010s",
+      "TV programme: Adele Live in New York City",
+      "NBC",
+      "Director: Beth McCarthy-Miller",
+      "Concert specials",
       "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc",
       "Source: https://www.televisionacademy.com/shows/adele-live-new-york-city",
       "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752"
@@ -6815,6 +7110,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "TV programme: Adele Live in New York City",
+      "Executive producers",
+      "Producer: Lorne Michaels",
+      "Related TV programme: Saturday Night Live",
       "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc",
       "Source: https://www.televisionacademy.com/shows/adele-live-new-york-city",
       "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752"
@@ -6840,6 +7140,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "2015",
+      "2010s",
+      "TV programme: Adele at the BBC",
+      "Presenter: Graham Norton",
+      "BBC",
       "Source: https://en.wikipedia.org/wiki/Adele_at_the_BBC"
     ],
     "dailyEligible": true
@@ -6863,6 +7169,10 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "TV programme: Adele at the BBC",
+      "Impersonations",
+      "Comedy sketches",
+      "Aliases",
       "Source: https://en.wikipedia.org/wiki/Adele_at_the_BBC"
     ],
     "dailyEligible": true
@@ -6885,7 +7195,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "19",
+      "Album: 19",
+      "Pop",
+      "Album tracks",
+      "Track listings",
+      "Song: Best for Last",
       "Source: https://shop.xlrecordings.com/release/347006-adele-19?lang=en_US",
       "Source: https://albumlinernotes.com/19.html"
     ],
@@ -6910,6 +7224,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Q Awards",
+      "Pop",
+      "2011",
+      "2010s",
+      "Song: Rolling in the Deep",
+      "Award winners",
+      "Best Track",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Adele",
       "Source: https://www.stylist.co.uk/people/adele-storms-q-awards/13665"
     ],
@@ -6934,6 +7254,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "BET Awards",
+      "Pop",
+      "2016",
+      "2010s",
+      "Award nominations",
+      "Best Female R&B/Pop Artist",
       "Source: https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Adele",
       "Source: https://ir.paramount.com/news-releases/news-release-details/bet-networks-announces-official-nominees-2016-bet-awards"
     ],
@@ -6958,6 +7283,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Touring",
+      "Pop",
+      "2022",
+      "2020s",
+      "Album: 30",
+      "Song: Oh My God",
+      "Live debuts",
+      "British Summer Time",
+      "Hyde Park",
       "Source: https://www.radiox.co.uk/festivals/adele-bst-hyde-park-highlights-setlists/"
     ],
     "dailyEligible": true
@@ -6981,6 +7314,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "2015",
+      "2010s",
+      "TV programme: Adele Live in New York City",
+      "NBC",
+      "Venue: Radio City Music Hall",
+      "New York",
       "Source: https://corporate.comcast.com/news-information/news-feed/adele-live-in-new-york-city-airing-monday-night-on-nbc",
       "Source: https://pitchfork.com/news/61868-adele-announces-nbc-bbc-concert-specials/"
     ],
@@ -7005,6 +7345,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "2015",
+      "2010s",
+      "TV programme: Adele Live in New York City",
+      "Presenter: Jimmy Fallon",
       "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752/",
       "Source: https://www.tvguide.com/movies/adele-live-in-new-york-city/2000551752",
       "Source: https://wfuv.org/content/adele-radio-city-music-hall-2015-review"
@@ -7030,6 +7375,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "2015",
+      "2010s",
+      "TV programme: Adele at the BBC",
+      "Recording dates",
+      "Venue: The London Studios",
       "Source: https://en.wikipedia.org/wiki/Adele_at_the_BBC"
     ],
     "dailyEligible": true
@@ -7053,6 +7404,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Q Awards",
+      "Pop",
+      "2011",
+      "2010s",
+      "Song: Rolling in the Deep",
+      "Song: Someone Like You",
+      "Award nominations",
+      "Best Track",
       "Source: https://news.sky.com/story/adele-leads-awards-shortlist-10485889",
       "Source: https://www.stylist.co.uk/people/adele-storms-q-awards/13665"
     ],
@@ -7076,7 +7434,13 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "Sales records",
+      "Record sales",
+      "Pop",
+      "2015",
+      "2010s",
+      "Album: 25",
+      "UK sales",
+      "First-week sales",
       "Source: https://www.officialcharts.com/chart-news/adele-s-25-is-officially-the-uk-s-biggest-selling-number-1-album-ever__12416/",
       "Source: https://www.officialcharts.com/chart-news/adeles-record-breaking-week-with-25-explained__12437/"
     ],
@@ -7100,7 +7464,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "Sales records",
+      "Record sales",
+      "Pop",
+      "Album: 25",
+      "UK sales",
+      "First-week sales",
+      "Digital downloads",
       "Source: https://www.officialcharts.com/chart-news/adeles-record-breaking-week-with-25-explained__12437/"
     ],
     "dailyEligible": true
@@ -7123,7 +7492,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "Sales records",
+      "Record sales",
+      "Pop",
+      "Album: 19",
+      "UK sales",
+      "First-week sales",
+      "Debut albums",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/",
       "Source: https://www.officialcharts.com/chart-news/adeles-record-breaking-week-with-25-explained__12437/"
     ],
@@ -7147,7 +7521,13 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "Sales records",
+      "Record sales",
+      "Pop",
+      "2021",
+      "2020s",
+      "Album: 30",
+      "UK sales",
+      "First-week sales",
       "Source: https://www.officialcharts.com/chart-news/adele-scores-official-charts-double-as-30-makes-record-breaking-number-1-debut__34552/"
     ],
     "dailyEligible": true
@@ -7171,6 +7551,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "2021",
+      "2020s",
+      "Album: 30",
+      "UK sales",
+      "First-week sales",
+      "Related act: ABBA",
+      "Related album: Voyage",
       "Source: https://www.officialcharts.com/chart-news/adele-scores-official-charts-double-as-30-makes-record-breaking-number-1-debut__34552/"
     ],
     "dailyEligible": true
@@ -7194,6 +7582,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Emmy Awards",
+      "Pop",
+      "2022",
+      "2020s",
+      "TV programme: Adele One Night Only",
+      "Award winners",
+      "Award counts",
       "Source: https://www.televisionacademy.com/shows/adele-one-night-only"
     ],
     "dailyEligible": true
@@ -7217,6 +7611,10 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Emmy Awards",
+      "Pop",
+      "TV programme: Adele One Night Only",
+      "Award winners",
+      "Director: Paul Dugdale",
       "Source: https://www.televisionacademy.com/shows/adele-one-night-only"
     ],
     "dailyEligible": true
@@ -7240,6 +7638,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Emmy Awards",
+      "Pop",
+      "TV programme: Adele One Night Only",
+      "Award winners",
+      "Lighting design",
+      "Designer: Noah Mitz",
       "Source: https://www.televisionacademy.com/shows/adele-one-night-only"
     ],
     "dailyEligible": true
@@ -7263,6 +7666,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "TV programme: Adele One Night Only",
+      "Los Angeles",
+      "Venue: Griffith Observatory",
+      "Concert specials",
       "Source: https://www.televisionacademy.com/features/news/mix/noah-mitz"
     ],
     "dailyEligible": true
@@ -7286,6 +7694,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Certifications",
+      "Pop",
+      "2016",
+      "2010s",
+      "Album: 25",
+      "US certifications",
+      "RIAA",
+      "Diamond certifications",
       "Source: https://www.officialcharts.com/chart-news/adeles-25-certified-diamond-in-the-united-states__16479/"
     ],
     "dailyEligible": true
@@ -7309,6 +7724,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
+      "Pop",
+      "Album: 21",
+      "Billboard 200",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://musicnow.iprorecords.com/?p=2461",
       "Source: https://ca.billboard.com/music/chart-beat/taylor-swift-tortured-poets-department-number-one-anthology-target-billboard-200-1235847986/"
     ],
@@ -7333,6 +7753,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
+      "Pop",
+      "Album: 25",
+      "Billboard 200",
+      "Number-one albums",
+      "Chart duration",
       "Source: https://musicnow.iprorecords.com/?p=2461",
       "Source: https://pitchfork.com/news/szas-sos-spends-most-weeks-at-no-1-among-albums-by-women-in-7-years"
     ],
@@ -7357,6 +7782,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
+      "Pop",
+      "2015",
+      "2010s",
+      "Album: 25",
+      "US sales",
+      "First-week sales",
+      "Record sales",
       "Source: https://www.billboard.com/artist/adele/",
       "Source: https://headlineplanet.com/home/2015/11/29/adeles-25-leads-billboard-200-with-3-48-million-units-3-38-million-came-from-sales/"
     ],
@@ -7380,7 +7812,14 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "Sales records",
+      "Record sales",
+      "Pop",
+      "2015",
+      "2010s",
+      "Album: 25",
+      "US sales",
+      "First-week sales",
+      "Related act: NSYNC",
       "Source: https://www.officialcharts.com/chart-news/adele-breaks-starnsyncs-first-week-album-sales-record-in-america__12389/",
       "Source: https://headlineplanet.com/home/2015/11/29/adeles-25-leads-billboard-200-with-3-48-million-units-3-38-million-came-from-sales/"
     ],
@@ -7405,6 +7844,15 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "1970",
+      "1970s",
+      "Album: 21",
+      "UK Albums Chart",
+      "Number-one albums",
+      "Chart duration",
+      "Related act: Simon & Garfunkel",
+      "Related album: Bridge over Troubled Water",
       "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/"
     ],
     "dailyEligible": true
@@ -7428,6 +7876,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Remixes",
+      "Pop",
+      "Song: Hometown Glory",
+      "Club mixes",
+      "Remix artist: Axwell",
+      "Related act: Swedish House Mafia",
       "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
       "Source: https://www.chartsurfer.de/artist/adele/hometown-glory-song_uegnh.html"
     ],
@@ -7452,6 +7905,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "2008",
+      "2000s",
+      "Song: Hometown Glory",
+      "TV programme: Skins",
+      "Music in television",
+      "Chart resurgence",
       "Source: https://en.wikipedia.org/wiki/Hometown_Glory",
       "Source: https://www.virginradio.co.uk/music/80659/hometown-glory-revisiting-adeles-debut-single-15-years-on",
       "Source: https://www.officialcharts.com/songs/adele-hometown-glory/"
@@ -7477,6 +7937,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
+      "Pop",
+      "2008",
+      "2000s",
+      "Song: Hometown Glory",
+      "Reissues",
+      "Live videos",
+      "Director: Paul Dugdale",
       "Source: https://en.wikipedia.org/wiki/Hometown_Glory"
     ],
     "dailyEligible": true
@@ -7500,6 +7967,10 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
+      "Pop",
+      "Song: Hometown Glory",
+      "Songwriting",
+      "Early songwriting",
       "Source: https://en.wikipedia.org/wiki/Adele",
       "Source: https://www.irishtimes.com/culture/music/rock-pop/voice-of-experience-1.1277701"
     ],
@@ -7524,6 +7995,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
+      "Pop",
+      "2021",
+      "2020s",
+      "Song: Easy on Me",
+      "Song: Hello",
+      "Billboard Hot 100",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://digital.abcaudio.com/news/adeles-easy-me-joins-hello-her-longest-running-number-one",
       "Source: https://toptunetales.com/adele-on-the-billboard-hot-100/"
     ],
@@ -7548,6 +8027,10 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
+      "Pop",
+      "Song: Easy on Me",
+      "Billboard Hot 100",
+      "Number-one singles",
       "Source: https://digital.abcaudio.com/news/adele-makes-it-look-easy-easy-me-tops-billboard-hot-100"
     ],
     "dailyEligible": true
@@ -7571,6 +8054,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "US charts",
+      "Pop",
+      "2021",
+      "2020s",
+      "Song: Oh My God",
+      "Billboard Hot 100",
+      "Chart debuts",
+      "Chart positions",
       "Source: https://radiox.cms.socastsrm.com/2021/11/29/adeles-easy-on-me-rebounds-for-fifth-week-atop-billboard-hot-100-oh-my-god-debuts-at-no-5/"
     ],
     "dailyEligible": true
@@ -7593,7 +8083,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "30",
+      "Album: 30",
+      "Pop",
+      "Song: Hold On",
+      "Song: Love Is a Game",
+      "Record producers",
+      "Producer: Inflo",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -7616,7 +8111,13 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "30",
+      "Album: 30",
+      "Pop",
+      "Song: Cry Your Heart Out",
+      "Percussion",
+      "Bongos",
+      "Vibraslap",
+      "Guest musician: Chris Dave",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -7639,7 +8140,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "30",
+      "Album: 30",
+      "Pop",
+      "Song: To Be Loved",
+      "Piano",
+      "Guest musician: Tobias Jesso Jr.",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -7662,7 +8167,13 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "30",
+      "Album: 30",
+      "Pop",
+      "Song: Can I Get It",
+      "Recording studios",
+      "Källbacken Studios",
+      "Stockholm",
+      "Sweden",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -7686,6 +8197,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Grammy Awards",
+      "Pop",
+      "2023",
+      "2020s",
+      "Award winners",
+      "Best Pop Solo Performance",
+      "Award counts",
       "Source: https://www.grammy.com/artists/adele/528/"
     ],
     "dailyEligible": true
@@ -7708,7 +8225,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "19",
+      "Album: 19",
+      "Pop",
+      "Song: Make You Feel My Love",
+      "Song: Hometown Glory",
+      "Piano",
+      "Guest musician: Neil Cowley",
       "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
@@ -7731,7 +8253,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "19",
+      "Album: 19",
+      "Pop",
+      "Song: Crazy for You",
+      "Song: Make You Feel My Love",
+      "String arrangements",
+      "Related act: Wired Strings",
       "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
@@ -7754,7 +8281,13 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "21",
+      "Album: 21",
+      "Pop",
+      "Song: Don't You Remember",
+      "Song: He Won't Go",
+      "Recording studios",
+      "Shangri-La Studios",
+      "California",
       "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
@@ -7777,7 +8310,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "21",
+      "Album: 21",
+      "Pop",
+      "Song: I'll Be Waiting",
+      "Trumpet",
+      "Guest musician: Noel Langley",
       "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
@@ -7800,7 +8337,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "30",
+      "Album: 30",
+      "Pop",
+      "Song: To Be Loved",
+      "Recording locations",
+      "Will's Grandma's House",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -7824,6 +8365,10 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
+      "Pop",
+      "Song: Someone Like You",
+      "Music video directors",
+      "Director: Jake Nava",
       "Source: https://www.prnewswire.com/news-releases/adele-someone-like-you-video-premieres-this-week-130640488.html",
       "Source: https://www.filmfrance.net/en/once-upon-a-time/adele-someone-like-you-2/"
     ],
@@ -7848,6 +8393,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Music videos",
+      "Pop",
+      "Song: Someone Like You",
+      "Filming locations",
+      "Paris",
+      "River Seine",
       "Source: https://www.promonews.tv/videos/2011/09/30/adele-someone-you-jake-nava/10221",
       "Source: https://www.filmfrance.net/en/once-upon-a-time/adele-someone-like-you-2/"
     ],
@@ -7872,6 +8422,16 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Awards",
+      "Pop",
+      "2013",
+      "2010s",
+      "Song: Skyfall",
+      "James Bond",
+      "Film themes",
+      "Golden Globe Awards",
+      "Award winners",
+      "Best Original Song",
+      "Songwriter: Paul Epworth",
       "Source: https://goldenglobes.com/film/skyfall/"
     ],
     "dailyEligible": true
@@ -7895,6 +8455,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Honours",
+      "2013",
+      "2010s",
+      "MBE",
+      "British honours",
+      "Buckingham Palace",
+      "Related person: Prince Charles",
       "Source: https://www.itv.com/news/london/update/2013-12-19/adele-awarded-mbe-by-prince-charles-at-palace/"
     ],
     "dailyEligible": true
@@ -7918,6 +8484,14 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early singles",
+      "Pop",
+      "2007",
+      "2000s",
+      "Song: Hometown Glory",
+      "Song: Best for Last",
+      "B-sides",
+      "Vinyl editions",
+      "Pacemaker Recordings",
       "Source: https://eil.com/shop/moreinfo.asp?catalogid=428333"
     ],
     "dailyEligible": true
@@ -7941,6 +8515,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Q Awards",
+      "Pop",
+      "2011",
+      "2010s",
+      "Award winners",
+      "Best Female Artist",
       "Source: https://www.stylist.co.uk/people/adele-storms-q-awards/13665"
     ],
     "dailyEligible": true
@@ -7963,7 +8542,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "19",
+      "Album: 19",
+      "Pop",
+      "Album artwork",
+      "Album covers",
+      "Photographer: Hege Saebjornsen",
       "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
@@ -7986,7 +8569,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "19",
+      "Album: 19",
+      "Pop",
+      "Album artwork",
+      "Art direction",
+      "Packaging",
+      "Designer: Phil Lee",
       "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
@@ -8009,7 +8597,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "19",
+      "Album: 19",
+      "Pop",
+      "Song: Best for Last",
+      "Recording credits",
+      "Bass guitar",
+      "Vocals",
       "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
@@ -8032,7 +8625,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "19",
+      "Album: 19",
+      "Pop",
+      "Song: My Same",
+      "Drums",
+      "Guest musician: Seb Rochford",
       "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
@@ -8055,7 +8652,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "19",
+      "Album: 19",
+      "Pop",
+      "Song: Hometown Glory",
+      "String arrangements",
+      "Conductors",
+      "Arranger: Wil Malone",
       "Source: https://albumlinernotes.com/19.html"
     ],
     "dailyEligible": true
@@ -8078,7 +8680,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "30",
+      "Album: 30",
+      "Pop",
+      "Song: Strangers by Nature",
+      "Engineer: Riley Mackin",
+      "Elbo Studios",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -8101,7 +8707,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "30",
+      "Album: 30",
+      "Pop",
+      "Song: My Little Love",
+      "Steel guitar",
+      "Producer: Greg Kurstin",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -8124,7 +8734,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "30",
+      "Album: 30",
+      "Pop",
+      "Song: Love Is a Game",
+      "Vocals",
+      "Handclaps",
+      "Producer: Inflo",
       "Source: https://pitchfork.com/news/adele-releases-new-album-30-listen-and-read-the-full-credits/"
     ],
     "dailyEligible": true
@@ -8148,6 +8763,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "2021",
+      "2020s",
+      "TV programme: An Audience with Adele",
+      "Venue: London Palladium",
+      "London",
       "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
     ],
     "dailyEligible": true
@@ -8171,6 +8792,10 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "TV programme: An Audience with Adele",
+      "Related actor: Emma Thompson",
+      "Education",
+      "Musical influences",
       "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
     ],
     "dailyEligible": true
@@ -8194,6 +8819,10 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "TV programme: An Audience with Adele",
+      "Education",
+      "Teachers",
+      "Personal history",
       "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
     ],
     "dailyEligible": true
@@ -8217,6 +8846,10 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "TV programme: An Audience with Adele",
+      "Education",
+      "Chestnut Grove School",
+      "Balham",
       "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
     ],
     "dailyEligible": true
@@ -8240,6 +8873,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "Pop",
+      "2021",
+      "2020s",
+      "TV programme: An Audience with Adele",
+      "Song: Easy on Me",
+      "Live performances",
       "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
     ],
     "dailyEligible": true
@@ -8263,6 +8902,9 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Television",
+      "TV programme: An Audience with Adele",
+      "Interviews",
+      "Related actor: Daniel Kaluuya",
       "Source: https://www.itv.com/news/2021-11-22/adele-has-emotional-reunion-with-old-schoolteacher-during-special-concert"
     ],
     "dailyEligible": true
@@ -8286,6 +8928,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Grammy Awards",
+      "Pop",
+      "2023",
+      "2020s",
+      "Award nominations",
+      "Award counts",
       "Source: https://www.grammy.com/artists/adele/528/"
     ],
     "dailyEligible": true
@@ -8309,6 +8956,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
+      "Artist management",
+      "Manager: Jonathan Dickins",
+      "A&R",
+      "Nick Huggett",
+      "XL Recordings",
       "Source: https://www.musicbusinessworldwide.com/jonathan-dickins-on-adele-working-with-labels-and-what-makes-a-great-manager/"
     ],
     "dailyEligible": true
@@ -8332,6 +8984,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Early career",
+      "Pop",
+      "Demos",
+      "MySpace",
+      "Manager: Jonathan Dickins",
+      "Song: Hometown Glory",
+      "Song: Daydreamer",
+      "Song: My Same",
       "Source: https://www.musicbusinessworldwide.com/jonathan-dickins-on-adele-working-with-labels-and-what-makes-a-great-manager/"
     ],
     "dailyEligible": true
@@ -8354,7 +9013,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "21",
+      "Album: 21",
+      "Pop",
+      "Song: Someone Like You",
+      "Recording studios",
+      "Harmony Studios",
+      "West Hollywood",
       "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
@@ -8377,7 +9041,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "21",
+      "Album: 21",
+      "Pop",
+      "Banjo",
+      "Accordion",
+      "Guest musician: David Hidalgo",
+      "Producer: Rick Rubin",
       "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
@@ -8400,7 +9069,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "Album: 21",
+      "Song titles",
+      "Song: Turning Tables",
       "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
@@ -8423,7 +9096,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "Missing title words",
+      "Missing words",
+      "Pop",
+      "Album: 21",
+      "Song titles",
+      "Song: Take It All",
       "Source: https://albumlinernotes.com/21.html"
     ],
     "dailyEligible": true
@@ -8446,7 +9123,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "25",
+      "Album: 25",
+      "Pop",
+      "Song: Sweetest Devotion",
+      "Piano",
+      "Recording credits",
       "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
     ],
     "dailyEligible": true
@@ -8469,7 +9150,13 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "25",
+      "Album: 25",
+      "Pop",
+      "Song: Lay Me Down",
+      "Bonus tracks",
+      "Tambourine",
+      "Guest musician: Este Haim",
+      "Related act: Haim",
       "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
     ],
     "dailyEligible": true
@@ -8492,7 +9179,11 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "25",
+      "Album: 25",
+      "Pop",
+      "Song: Love in the Dark",
+      "String arrangements",
+      "Related act: FILMharmonic Orchestra",
       "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
     ],
     "dailyEligible": true
@@ -8515,7 +9206,12 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "25",
+      "Album: 25",
+      "Pop",
+      "Song: Lay Me Down",
+      "Bonus tracks",
+      "Songwriting",
+      "Songwriter: Tobias Jesso Jr.",
       "Source: https://en.wikipedia.org/wiki/25_(Adele_album)"
     ],
     "dailyEligible": true
@@ -8539,6 +9235,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Live recordings",
+      "Pop",
+      "Film: Live at the Royal Albert Hall",
+      "Concert films",
+      "Behind-the-scenes features",
+      "You, Me and Albert",
       "Source: https://www.grammy.com/news/adele-oral-history/"
     ],
     "dailyEligible": true
@@ -8562,6 +9263,11 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "Album: 21",
+      "UK sales",
+      "Record sales",
+      "Million-selling albums",
       "Source: https://www.officialcharts.com/chart-news/adeles-21-turns-10-how-the-singers-second-album-took-over-the-charts__32275/",
       "Source: https://www.officialcharts.com/chart-news/adele-33-chart-facts-to-celebrate-ten-years-since-the-release-of-her-debut-album-19__21602/"
     ],
@@ -8585,7 +9291,13 @@ const questions = [
       "Adele",
       "Artist: Adele",
       "UK music",
-      "Albums",
+      "Studio albums",
+      "Pop",
+      "2011",
+      "2010s",
+      "Album: 21",
+      "Release dates",
+      "UK releases",
       "Source: https://www.officialcharts.com/albums/adele-21/"
     ],
     "dailyEligible": true
@@ -8609,6 +9321,13 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "2011",
+      "2010s",
+      "UK Singles Chart",
+      "UK Albums Chart",
+      "Top 5 hits",
+      "Related act: The Beatles",
       "Source: https://www.theguardian.com/music/2011/feb/22/adele-matches-beatles-chart-success"
     ],
     "dailyEligible": true
@@ -8632,6 +9351,12 @@ const questions = [
       "Artist: Adele",
       "UK music",
       "Chart records",
+      "Pop",
+      "2010s",
+      "Album: 21",
+      "UK sales",
+      "Decade-end charts",
+      "Record sales",
       "Source: https://www.officialcharts.com/chart-news/the-uks-official-top-100-biggest-albums-of-the-decade-2010-2019__27937/"
     ],
     "dailyEligible": true
