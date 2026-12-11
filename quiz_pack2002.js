@@ -18,8 +18,9 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Biography",
+      "Birth names",
+      "Personal history",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -41,8 +42,11 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
-      "Backing group",
+      "Backing bands",
+      "UK music",
+      "Band names",
+      "Related act: The Shadows",
+      "Related act: The Drifters (British band)",
       "Source: https://www.cliffrichard.org/career/",
       "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
     ],
@@ -67,6 +71,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Record labels",
+      "UK music",
+      "1958",
+      "1950s",
+      "Record contracts",
+      "EMI",
+      "Columbia Records",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -90,6 +100,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Song: Move It",
+      "Debut singles",
+      "Songwriter: Ian Samwell",
       "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-behind-cliff-richards-move-it-when-uk-rock-n-roll-was-born-3018"
     ],
     "dailyEligible": true
@@ -113,6 +127,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1958",
+      "1950s",
+      "Debut singles",
+      "Song: Move It",
+      "Song: Schoolboy Crush",
       "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-behind-cliff-richards-move-it-when-uk-rock-n-roll-was-born-3018",
       "Source: https://www.cliffrichard.org/discography/"
     ],
@@ -137,6 +157,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Television",
+      "UK music",
+      "Song: Move It",
+      "Debut singles",
+      "Music television",
+      "Producer: Jack Good",
       "Source: https://www.abbeyroad.com/news/abbey-road-90-the-story-behind-cliff-richards-move-it-when-uk-rock-n-roll-was-born-3018",
       "Source: https://www.soundonsound.com/techniques/classic-tracks-cliff-richard-move-it"
     ],
@@ -161,6 +186,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1958",
+      "1950s",
+      "Song: Move It",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
     ],
     "dailyEligible": true
@@ -184,6 +215,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1958",
+      "1950s",
+      "Song: High Class Baby",
+      "Song: My Feet Hit the Ground",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -207,6 +243,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Song: High Class Baby",
+      "UK Singles Chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
     ],
     "dailyEligible": true
@@ -230,6 +270,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1959",
+      "1950s",
+      "Song: Livin' Lovin' Doll",
+      "Song: Steady with You",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -253,6 +298,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1959",
+      "1950s",
+      "Song: Mean Streak",
+      "Song: Never Mind",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -276,6 +326,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Song: Living Doll",
+      "UK Singles Chart",
+      "Number-one singles",
       "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
     ],
     "dailyEligible": true
@@ -299,6 +353,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1959",
+      "1950s",
+      "Song: Living Doll",
+      "Song: Apron Strings",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -321,7 +380,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Song: Travellin' Light",
+      "Song titles",
+      "UK Singles Chart",
+      "Number-one singles",
       "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
     ],
     "dailyEligible": true
@@ -345,6 +409,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1959",
+      "1950s",
+      "Song: Travellin' Light",
+      "Song: Dynamite",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -368,6 +437,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1959",
+      "1950s",
+      "NME Awards",
+      "Award winners",
+      "Best New Singer",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -389,8 +464,12 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "1960",
+      "1960s",
+      "Film: Expresso Bongo",
+      "US releases",
+      "Musical films",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -414,6 +493,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1960",
+      "1960s",
+      "Song: A Voice in the Wilderness",
+      "Song: Don't Be Mad at Me",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -437,6 +521,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1960",
+      "1960s",
+      "Song: Fall in Love with You",
+      "Song: Willie and the Hand Jive",
+      "UK releases",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -460,6 +550,9 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "Song: Please Don't Tease",
+      "Song: Where Is My Heart",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -482,7 +575,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1960",
+      "1960s",
+      "Song: Nine Times Out of Ten",
+      "Song titles",
       "Source: https://www.officialcharts.com/artist/19899/cliff-richard/"
     ],
     "dailyEligible": true
@@ -506,6 +604,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1960",
+      "1960s",
+      "Song: Nine Times Out of Ten",
+      "Song: Thinking of Our Love",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -528,7 +631,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "UK music",
+      "1960",
+      "1960s",
+      "Album: Me and My Shadows",
+      "Co-subject: The Shadows",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -552,6 +660,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1961",
+      "1960s",
+      "Song: Theme for a Dream",
+      "Song: Mumblin' Mosie",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -575,6 +688,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1961",
+      "1960s",
+      "Song: A Girl Like You",
+      "Song: Now's the Time to Fall in Love",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -598,6 +716,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1961",
+      "1960s",
+      "Song: Gee Whizz It's You",
+      "Song: I Cannot Find a True Love",
+      "Export singles",
       "Source: https://www.cliffrichard.org/discography/",
       "Source: https://austriancharts.at/song/cliff-richard-the-shadows/gee-whizz-it-s-you-94801"
     ],
@@ -622,6 +746,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1961",
+      "1960s",
+      "Song: When the Girl in Your Arms Is the Girl in Your Heart",
+      "Song: Got a Funny Feeling",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -644,7 +773,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "UK music",
+      "Album: 21 Today",
+      "Birth anniversaries",
+      "Release occasions",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -668,6 +801,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1961",
+      "1960s",
+      "Variety Club of Great Britain",
+      "Award winners",
+      "Show Business Personality of the Year",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -691,6 +830,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1962",
+      "1960s",
+      "Song: The Young Ones",
+      "Song: We Say Yeah",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -714,6 +858,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1962",
+      "1960s",
+      "Song: It'll Be Me",
+      "Song: Since I Lost You",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -737,6 +886,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Film: Summer Holiday",
+      "Album: Summer Holiday",
+      "Song: Bachelor Boy",
+      "Film soundtracks",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -760,6 +914,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1963",
+      "1960s",
+      "Song: Summer Holiday",
+      "Song: Dancing Shoes",
+      "Film soundtracks",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -783,6 +943,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1963",
+      "1960s",
+      "Song: Lucky Lips",
+      "Song: I Wonder",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -806,6 +971,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1963",
+      "1960s",
+      "Song: It's All in the Game",
+      "Song: Your Eyes Tell on You",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -829,6 +999,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1963",
+      "1960s",
+      "Song: Don't Talk to Him",
+      "Song: Say You're Mine",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -852,6 +1027,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Television",
+      "UK music",
+      "1963",
+      "1960s",
+      "US television",
+      "TV programme: The Ed Sullivan Show",
+      "Music television",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -874,7 +1055,13 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1963",
+      "1960s",
+      "Album: When in Spain",
+      "Album titles",
+      "Spanish-language recordings",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -898,6 +1085,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Film soundtracks",
+      "UK music",
+      "1964",
+      "1960s",
+      "Film: Wonderful Life",
+      "Album: Wonderful Life",
+      "Release dates",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -921,6 +1114,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1964",
+      "1960s",
+      "Song: On the Beach",
+      "Song: A Matter of Moments",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -944,6 +1142,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1964",
+      "1960s",
+      "Song: Constantly",
+      "Song: True, True Lovin'",
       "Source: https://www.cliffrichard.org/discography/",
       "Source: https://www.cliffrichard.org/shopping/collection/?collection_id=351",
       "Source: https://www.allmusic.com/album/rare-b-sides-1963-1989-mw0001282019"
@@ -967,8 +1170,12 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Stage",
+      "1964",
+      "1960s",
+      "Pantomimes",
+      "Stage performances",
+      "Production: Aladdin and His Wonderful Lamp",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -992,6 +1199,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1965",
+      "1960s",
+      "Song: The Minute You're Gone",
+      "Song: Just Another Guy",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -1015,6 +1227,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "B-sides",
+      "UK music",
+      "1965",
+      "1960s",
+      "Song: Wind Me Up (Let Me Go)",
+      "Song: The Night",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -1037,7 +1254,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "UK music",
+      "1965",
+      "1960s",
+      "Album: When in Rome",
+      "Album titles",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -1060,7 +1282,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1966",
+      "1960s",
+      "Album: Kinda Latin",
+      "Album titles",
       "Source: https://www.cliffrichard.org/discography/"
     ],
     "dailyEligible": true
@@ -1082,8 +1309,13 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Stage",
+      "1966",
+      "1960s",
+      "Pantomimes",
+      "Production: Cinderella",
+      "Venue: London Palladium",
+      "London",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -1105,8 +1337,12 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Television",
+      "1967",
+      "1960s",
+      "Acting career",
+      "TV programme: A Matter of Diamonds",
+      "Thrillers",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -1128,8 +1364,10 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "Film: Two a Penny",
+      "Film production",
+      "Billy Graham Evangelistic Association",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -1153,6 +1391,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Eurovision",
+      "UK music",
+      "1968",
+      "1960s",
+      "Eurovision Song Contest",
+      "Song: Congratulations",
+      "Competition results",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -1175,7 +1419,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Gospel",
+      "Gospel music",
+      "UK music",
+      "1968",
+      "1960s",
+      "Live performances",
+      "Venue: Coventry Cathedral",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -1198,7 +1447,14 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "1968",
+      "1960s",
+      "Album: Cliff in Japan",
+      "Live albums",
+      "Album titles",
+      "Japanese concerts",
       "Source: https://www.cliffrichard.org/discography/",
       "Source: https://www.allmusic.com/album/cliff-in-japan-mw0000845858"
     ],
@@ -1221,8 +1477,12 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Stage",
+      "1970",
+      "1970s",
+      "Acting career",
+      "Play: Five Finger Exercise",
+      "Playwright: Peter Shaffer",
       "Source: https://www.cliffrichard.org/career/",
       "Source: https://www.silversirens.co.uk/productions/bbc-play-of-the-month-1965-83/five-finger-exercise-1970/"
     ],
@@ -1247,6 +1507,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Awards",
+      "UK music",
+      "1971",
+      "1970s",
+      "Ivor Novello Awards",
+      "Award winners",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -1270,6 +1535,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "1972",
+      "1970s",
+      "Song: A Brand New Song",
+      "UK Singles Chart",
+      "Chart records",
       "Source: https://www.cliffrichard.org/career/",
       "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/",
       "Source: https://www.charts.nz/showitem.asp?cat=s&interpret=Cliff+Richard&titel=A+Brand+New+Song"
@@ -1295,6 +1566,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Eurovision",
+      "UK music",
+      "1973",
+      "1970s",
+      "Eurovision Song Contest",
+      "Song: Power to All Our Friends",
+      "Competition results",
       "Source: https://www.cliffrichard.org/career/",
       "Source: https://www.eurovision.com/eurovision-song-contest/luxembourg-1973/participants/cliff-richard/"
     ],
@@ -1317,8 +1594,13 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Stage",
+      "1973",
+      "1970s",
+      "Acting career",
+      "Play: A Midsummer Night's Dream",
+      "Character: Bottom",
+      "William Shakespeare",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -1340,8 +1622,13 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "UK music",
+      "1973",
+      "1970s",
+      "Film: Take Me High",
+      "Album: Take Me High",
+      "Film soundtracks",
       "Source: https://www.cliffrichard.org/career/",
       "Source: https://www.cliffrichard.org/discography/"
     ],
@@ -1366,6 +1653,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "2026",
+      "2020s",
+      "Album: Only Number Ones",
+      "UK Albums Chart",
+      "Number-one albums",
       "Source: https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
       "Source: https://www.officialcharts.com/chart-news/cliff-richard-only-number-ones-number-1-album/",
       "Source: https://www.officialcharts.com/charts/albums-chart/20261204/7502/"
@@ -1390,7 +1683,13 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: Cliff",
+      "Debut albums",
+      "Recording studios",
+      "Abbey Road Studios",
+      "Studio 2",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)",
       "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/",
       "Source: https://www.ohboy.org.uk/tv-series/diary/february"
@@ -1415,7 +1714,14 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Production",
+      "Recording credits",
+      "UK music",
+      "1959",
+      "1950s",
+      "Album: Cliff",
+      "Debut albums",
+      "Record producers",
+      "Producer: Norrie Paramor",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)",
       "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/"
     ],
@@ -1439,7 +1745,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Recording",
+      "Recording credits",
+      "UK music",
+      "Album: Cliff",
+      "Debut albums",
+      "Engineer: Malcolm Addey",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)",
       "Source: https://jazzrocksoul.com/articles/cliff-richard-the-first-15-years/"
     ],
@@ -1464,6 +1774,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: Cliff",
+      "Debut albums",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)",
       "Source: https://www.officialcharts.com/albums/cliff-richard-and-the-drifters-cliff/"
     ],
@@ -1488,6 +1803,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Cliff",
+      "Opening tracks",
+      "Song: Apron Strings",
+      "Track listings",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
     ],
     "dailyEligible": true
@@ -1511,6 +1831,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Cliff",
+      "Song: Jet Black",
+      "Instrumental tracks",
+      "Songwriter: Jet Harris",
+      "Related act: The Shadows",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
     ],
     "dailyEligible": true
@@ -1534,6 +1860,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Cliff",
+      "Song: Driftin'",
+      "Songwriter: Hank Marvin",
+      "Related act: The Shadows",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
     ],
     "dailyEligible": true
@@ -1556,7 +1887,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "UK music",
+      "Album: Cliff",
+      "Song: Donna",
+      "Related artist: Ritchie Valens",
+      "Debut albums",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
     ],
     "dailyEligible": true
@@ -1579,7 +1915,13 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "UK music",
+      "1959",
+      "1950s",
+      "Album: Cliff",
+      "Song: My Babe",
+      "Songwriter: Willie Dixon",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
     ],
     "dailyEligible": true
@@ -1603,6 +1945,14 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "1959",
+      "1950s",
+      "Album: Cliff",
+      "Song: Be-Bop-A-Lula",
+      "Related artist: Gene Vincent",
+      "Related act: The Drifters (British band)",
+      "Related act: The Shadows",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
     ],
     "dailyEligible": true
@@ -1626,6 +1976,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Backing vocals",
+      "UK music",
+      "Album: Cliff",
+      "Song: Donna",
+      "Song: Danny",
+      "Related act: Mike Sammes Singers",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
     ],
     "dailyEligible": true
@@ -1648,7 +2003,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Album: Cliff",
+      "French editions",
+      "Album titles",
+      "Album: Dance with Cliff Richard",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
     ],
     "dailyEligible": true
@@ -1672,6 +2032,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Rarities",
+      "UK music",
+      "Album: The Rock 'N' Roll Years 1958–1963",
+      "Song: One Night",
+      "Related artist: Elvis Presley",
+      "Cover versions",
+      "Archival recordings",
       "Source: https://en.wikipedia.org/wiki/Cliff_(album)"
     ],
     "dailyEligible": true
@@ -1694,7 +2060,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "UK music",
+      "Album: Cliff",
+      "Album: Cliff Sings",
+      "Discography",
       "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
     ],
     "dailyEligible": true
@@ -1718,6 +2088,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Album: Cliff Sings",
+      "UK Albums Chart",
+      "Chart positions",
       "Source: https://en.wikipedia.org/wiki/Cliff_Sings",
       "Source: https://www.officialcharts.com/albums/cliff-richard-cliff-sings/"
     ],
@@ -1742,6 +2116,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Personnel",
+      "UK music",
+      "Album: Cliff Sings",
+      "Drums",
+      "Guest musician: Tony Meehan",
+      "Related act: The Shadows",
+      "Orchestral recordings",
       "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
     ],
     "dailyEligible": true
@@ -1765,6 +2145,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Cliff Sings",
+      "Song: Blue Suede Shoes",
+      "Opening tracks",
+      "Cover versions",
+      "Related artist: Carl Perkins",
       "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
     ],
     "dailyEligible": true
@@ -1788,6 +2174,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Cliff Sings",
+      "Song: The Snake and the Bookworm",
+      "Songwriter: Doc Pomus",
+      "Songwriter: Mort Shuman",
       "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
     ],
     "dailyEligible": true
@@ -1811,6 +2202,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Cliff Sings",
+      "Song: Embraceable You",
+      "Orchestral recordings",
+      "Related act: Norrie Paramor's Orchestra",
+      "Related songwriters: Gershwin brothers",
       "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
     ],
     "dailyEligible": true
@@ -1833,7 +2230,11 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Missing Word",
+      "Missing words",
+      "UK music",
+      "Album: Cliff Sings",
+      "Song: The Touch of Your Lips",
+      "Song titles",
       "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
     ],
     "dailyEligible": true
@@ -1856,7 +2257,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Covers",
+      "Cover versions",
+      "UK music",
+      "Album: Cliff Sings",
+      "Song: I'm Walkin'",
+      "Songwriter: Fats Domino",
+      "Songwriter: Dave Bartholomew",
       "Source: https://en.wikipedia.org/wiki/Cliff_Sings"
     ],
     "dailyEligible": true
@@ -1878,8 +2284,11 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "Film: Expresso Bongo",
+      "Acting career",
+      "Character: Bert Rudge",
+      "Character: Bongo Herbert",
       "Source: https://player.bfi.org.uk/rentals/film/watch-expresso-bongo-1960-online"
     ],
     "dailyEligible": true
@@ -1901,8 +2310,11 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film production",
+      "Film: Expresso Bongo",
+      "Film directors",
+      "Director: Val Guest",
+      "Musical films",
       "Source: https://player.bfi.org.uk/rentals/film/watch-expresso-bongo-1960-online"
     ],
     "dailyEligible": true
@@ -1924,8 +2336,12 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "1961",
+      "1960s",
+      "Film: The Young Ones",
+      "Character: Nicky Black",
+      "Musical films",
       "Source: https://vintageclassicsfilm.co.uk/movies/the-young-ones/"
     ],
     "dailyEligible": true
@@ -1947,8 +2363,13 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film production",
+      "1961",
+      "1960s",
+      "Film: The Young Ones",
+      "Film directors",
+      "Director: Sidney J. Furie",
+      "Musical films",
       "Source: https://vintageclassicsfilm.co.uk/movies/the-young-ones/",
       "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us"
     ],
@@ -1971,8 +2392,11 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "Film: The Young Ones",
+      "Alternative film titles",
+      "US releases",
+      "Musical films",
       "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us"
     ],
     "dailyEligible": true
@@ -1996,6 +2420,12 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "UK charts",
+      "UK music",
+      "Song: The Young Ones",
+      "Film: The Young Ones",
+      "UK Singles Chart",
+      "Number-one singles",
+      "Chart duration",
       "Source: https://vintageclassicsfilm.co.uk/movies/the-young-ones/",
       "Source: https://www.bfi.org.uk/lists/history-1960s-british-cinema-10-songs"
     ],
@@ -2018,8 +2448,11 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film production",
+      "Film: Summer Holiday",
+      "Film directors",
+      "Director: Peter Yates",
+      "Musical films",
       "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us",
       "Source: https://www.tcm.com/articles/443066/summer-holiday-1963"
     ],
@@ -2042,8 +2475,10 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "Film: Summer Holiday",
+      "Character: Don",
+      "Musical films",
       "Source: https://www.tcm.com/articles/443066/summer-holiday-1963"
     ],
     "dailyEligible": true
@@ -2065,8 +2500,11 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "Film: Summer Holiday",
+      "Character: Barbara Winters",
+      "Related actor: Lauri Peters",
+      "Musical films",
       "Source: https://www.tcm.com/articles/443066/summer-holiday-1963"
     ],
     "dailyEligible": true
@@ -2088,8 +2526,10 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "Film: Wonderful Life",
+      "Alternative film titles",
+      "US releases",
       "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us"
     ],
     "dailyEligible": true
@@ -2111,8 +2551,10 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film",
+      "Film: Wonderful Life",
+      "Related actor: Susan Hampshire",
+      "Film casting",
       "Source: https://www.powerhousefilms.co.uk/collections/us/products/cliff-in-color-the-technicolor-musicals-of-cliff-richard-1961-1964-le-us"
     ],
     "dailyEligible": true
@@ -2134,8 +2576,12 @@ const questions = [
       "Music",
       "Cliff Richard",
       "Artist: Cliff Richard",
-      "Pop/Rock",
       "Film production",
+      "1966",
+      "1960s",
+      "Film: Finders Keepers",
+      "Film directors",
+      "Director: Sidney Hayers",
       "Source: https://www.bbfc.co.uk/release/finders-keepers-q29sbgvjdglvbjpwwc0yntc2mda"
     ],
     "dailyEligible": true
@@ -2158,7 +2604,13 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Film music",
+      "Film soundtracks",
+      "UK music",
+      "1966",
+      "1960s",
+      "Film: Thunderbirds Are Go",
+      "Song: Shooting Star",
+      "Co-subject: The Shadows",
       "Source: https://thestrangebrew.co.uk/cliff-richard-post-beatles/",
       "Source: https://gerryanderson.com/en-au/blogs/blog/thunderbirds-go-cliff-richard-and-the-shadows-test-footage"
     ],
@@ -2183,6 +2635,13 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Television",
+      "UK music",
+      "1964",
+      "1960s",
+      "ATV",
+      "Music television",
+      "Guest appearances",
+      "Co-subject: Liza Minnelli",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -2206,6 +2665,13 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Television",
+      "UK music",
+      "1969",
+      "1960s",
+      "Gospel music",
+      "ITV",
+      "Tyne Tees",
+      "Music television",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -2228,7 +2694,12 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Albums",
+      "Studio albums",
+      "UK music",
+      "1969",
+      "1960s",
+      "Album: The Best of Cliff",
+      "Compilation albums",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -2251,7 +2722,13 @@ const questions = [
       "Cliff Richard",
       "Artist: Cliff Richard",
       "Pop/Rock",
-      "Gospel",
+      "Gospel music",
+      "UK music",
+      "1973",
+      "1970s",
+      "Live performances",
+      "Venue: St Paul's Cathedral",
+      "London",
       "Source: https://www.cliffrichard.org/career/"
     ],
     "dailyEligible": true
@@ -2275,6 +2752,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Album tracks",
+      "UK music",
+      "Album: Me and My Shadows",
+      "Song: I'm Gonna Get You",
+      "Opening tracks",
+      "Co-subject: The Shadows",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
     ],
     "dailyEligible": true
@@ -2298,6 +2780,11 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Me and My Shadows",
+      "Song: I'm Gonna Get You",
+      "Songwriter: Jet Harris",
+      "Songwriter: Hank Marvin",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
     ],
     "dailyEligible": true
@@ -2321,6 +2808,10 @@ const questions = [
       "Artist: Cliff Richard",
       "Pop/Rock",
       "Songwriting",
+      "UK music",
+      "Album: Me and My Shadows",
+      "Song: Choppin' 'n' Changin'",
+      "Songwriter: Ian Samwell",
       "Source: https://en.wikipedia.org/wiki/Me_and_My_Shadows"
     ],
     "dailyEligible": true
