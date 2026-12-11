@@ -20,6 +20,10 @@ const questions = [
       "British music",
       "Rock",
       "History",
+      "Recording studio: Strawberry Studios",
+      "Stockport",
+      "Greater Manchester",
+      "Group formation",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -44,6 +48,13 @@ const questions = [
       "British music",
       "Rock",
       "History",
+      "Related act: Hotlegs",
+      "Related song: Neanderthal Man",
+      "Member: Eric Stewart",
+      "Member: Kevin Godley",
+      "Member: Lol Creme",
+      "1970",
+      "1970s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -68,6 +79,9 @@ const questions = [
       "British music",
       "Rock",
       "Line-ups",
+      "Member: Graham Gouldman",
+      "Related act: Hotlegs",
+      "Group formation",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -92,6 +106,10 @@ const questions = [
       "British music",
       "Rock",
       "History",
+      "Record label: UK Records",
+      "Recording contracts",
+      "1972",
+      "1970s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -116,6 +134,11 @@ const questions = [
       "British music",
       "Rock",
       "History",
+      "Record label: UK Records",
+      "Related person: Jonathan King",
+      "Recording contracts",
+      "1972",
+      "1970s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -140,6 +163,11 @@ const questions = [
       "British music",
       "Rock",
       "Line-ups",
+      "Member: Kevin Godley",
+      "Member: Lol Creme",
+      "Departures",
+      "1976",
+      "1970s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -164,6 +192,11 @@ const questions = [
       "British music",
       "Rock",
       "Instruments",
+      "Member: Kevin Godley",
+      "Member: Lol Creme",
+      "Gizmo",
+      "Guitar effects",
+      "Music technology",
       "Source: https://www.allmusic.com/artist/p50039/biography"
     ],
     "dailyEligible": true
@@ -188,6 +221,12 @@ const questions = [
       "British music",
       "Rock",
       "Personnel",
+      "Album: Deceptive Bends",
+      "Musician: Paul Burgess",
+      "Member: Eric Stewart",
+      "Member: Graham Gouldman",
+      "Drums",
+      "Recording credits",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -212,6 +251,11 @@ const questions = [
       "British music",
       "Rock",
       "Recording",
+      "Album: Deceptive Bends",
+      "Recording studio: Strawberry South",
+      "Dorking",
+      "Surrey",
+      "Recording locations",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -236,6 +280,11 @@ const questions = [
       "British music",
       "Rock",
       "Live",
+      "Festival: Knebworth",
+      "Related act: The Rolling Stones",
+      "Concert bills",
+      "1976",
+      "1970s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -260,6 +309,10 @@ const questions = [
       "British music",
       "Rock",
       "History",
+      "Member: Eric Stewart",
+      "Career interruptions",
+      "1979",
+      "1970s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -284,6 +337,9 @@ const questions = [
       "British music",
       "Rock",
       "Line-ups",
+      "Member: Graham Gouldman",
+      "Touring line-ups",
+      "2000s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -308,6 +364,12 @@ const questions = [
       "British music",
       "Rock",
       "Early career",
+      "Album: Deceptive Bends",
+      "Music Week",
+      "Album artwork",
+      "Award winners",
+      "1977",
+      "1970s",
       "Source: https://hansonsauctioneers.co.uk/music-fans-pay-thousands-for-10ccs-ivor-novello-award-and-mark-e-smiths-godlike-genius-award/"
     ],
     "dailyEligible": true
@@ -332,6 +394,10 @@ const questions = [
       "British music",
       "Rock",
       "Early career",
+      "Related act: The Mockingbirds",
+      "Member: Kevin Godley",
+      "Member: Graham Gouldman",
+      "Manchester",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -356,6 +422,11 @@ const questions = [
       "British music",
       "Rock",
       "Collaborations",
+      "Related artist: Neil Sedaka",
+      "Related album: Solitaire",
+      "Related album: The Tra-La Days Are Over",
+      "Early career",
+      "Recording collaborations",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -380,6 +451,11 @@ const questions = [
       "British music",
       "Rock",
       "Singles",
+      "Song: Waterfall",
+      "Song: Donna",
+      "Member: Eric Stewart",
+      "Member: Graham Gouldman",
+      "Single release decisions",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -404,6 +480,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Donna",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -428,6 +507,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Rubber Bullets",
+      "UK singles chart",
+      "Number-one singles",
+      "1973",
+      "1970s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -452,6 +536,12 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: I'm Not in Love",
+      "UK singles chart",
+      "Number-one singles",
+      "Chart duration",
+      "1975",
+      "1970s",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -476,6 +566,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: The Dean and I",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -500,6 +593,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Silly Love",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -524,6 +620,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Life Is a Minestrone",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -548,6 +647,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Art for Art's Sake",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -572,6 +674,9 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: I'm Mandy Fly Me",
+      "UK singles chart",
+      "Chart positions",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -596,6 +701,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: Dreadlock Holiday",
+      "UK singles chart",
+      "Number-one singles",
+      "1978",
+      "1970s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -620,6 +730,11 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Song: I'm Not in Love",
+      "UK singles chart",
+      "Chart positions",
+      "1995",
+      "1990s",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -644,6 +759,12 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: Sheet Music",
+      "Song: Clockwork Creep",
+      "Song: The Sacro-Iliac",
+      "Track listings",
+      "1974",
+      "1970s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -668,6 +789,12 @@ const questions = [
       "British music",
       "Rock",
       "Recording",
+      "Album: Sheet Music",
+      "Related artist: Paul McCartney",
+      "Member: Graham Gouldman",
+      "Mellotron",
+      "Drums",
+      "Recording equipment",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -692,6 +819,9 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: The Original Soundtrack",
+      "Song: One Night in Paris",
+      "Opening tracks",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -716,6 +846,9 @@ const questions = [
       "British music",
       "Rock",
       "Recording",
+      "Album: The Original Soundtrack",
+      "Record label: Phonogram",
+      "Recording contracts",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -740,6 +873,12 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: How Dare You!",
+      "Song: Lazy Ways",
+      "Song: Don't Hang Up",
+      "Track listings",
+      "1976",
+      "1970s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -764,6 +903,12 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: Deceptive Bends",
+      "Song: Feel the Benefit",
+      "Song: I Bought a Flat Guitar Tutor",
+      "Track listings",
+      "1977",
+      "1970s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -788,6 +933,12 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: Bloody Tourists",
+      "Song: The Anonymous Alcoholic",
+      "Song: From Rochdale to Ocho Rios",
+      "Track listings",
+      "1978",
+      "1970s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -812,6 +963,12 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: Look Hear?",
+      "Song: One-Two-Five",
+      "Song: L.A. Inflatable",
+      "Track listings",
+      "1980",
+      "1980s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -836,6 +993,9 @@ const questions = [
       "British music",
       "Rock",
       "Artwork",
+      "Album: Look Hear?",
+      "Design group: Hipgnosis",
+      "Album artwork",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -860,6 +1020,9 @@ const questions = [
       "British music",
       "Rock",
       "Collaborations",
+      "Album: Ten Out of 10",
+      "Guest musician: Andrew Gold",
+      "Recording collaborations",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -884,6 +1047,12 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: Windows in the Jungle",
+      "Song: Americana Panorama",
+      "Song: Taxi Taxi",
+      "Track listings",
+      "1983",
+      "1980s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -908,6 +1077,11 @@ const questions = [
       "British music",
       "Rock",
       "Personnel",
+      "Album: Windows in the Jungle",
+      "Guest musician: Steve Gadd",
+      "Guest musician: Simon Phillips",
+      "Drums",
+      "Recording credits",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -932,6 +1106,11 @@ const questions = [
       "British music",
       "Rock",
       "Production",
+      "Album: ...Meanwhile",
+      "Producer: Gary Katz",
+      "Reunion albums",
+      "1992",
+      "1990s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -956,6 +1135,11 @@ const questions = [
       "British music",
       "Rock",
       "Personnel",
+      "Album: ...Meanwhile",
+      "Guest musician: Jeff Porcaro",
+      "Related act: Toto",
+      "Drums",
+      "Recording credits",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -980,6 +1164,11 @@ const questions = [
       "British music",
       "Rock",
       "Production",
+      "Album: Mirror Mirror",
+      "Producer: Adrian Lee",
+      "Recording credits",
+      "1995",
+      "1990s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -1004,6 +1193,12 @@ const questions = [
       "British music",
       "Rock",
       "Albums",
+      "Album: Mirror Mirror",
+      "Song: Yvonne's the One",
+      "Song: Ready to Go Home",
+      "Track listings",
+      "1995",
+      "1990s",
       "Source: https://www.10cc.world/music"
     ],
     "dailyEligible": true
@@ -1028,6 +1223,13 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: Changing Faces: The Very Best of 10cc and Godley & Creme",
+      "Related act: Godley & Creme",
+      "Compilation albums",
+      "UK albums chart",
+      "Chart positions",
+      "1987",
+      "1980s",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -1052,6 +1254,12 @@ const questions = [
       "British music",
       "Rock",
       "Charts",
+      "Album: Live and Let Live",
+      "Live albums",
+      "UK albums chart",
+      "Chart positions",
+      "1977",
+      "1970s",
       "Source: https://www.officialcharts.com/artist/14703/10cc/"
     ],
     "dailyEligible": true
@@ -1076,6 +1284,10 @@ const questions = [
       "British music",
       "Rock",
       "Film",
+      "Song: I'm Not in Love",
+      "Film: Guardians of the Galaxy",
+      "Marvel",
+      "Film soundtracks",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -1100,6 +1312,11 @@ const questions = [
       "British music",
       "Rock",
       "Film",
+      "Song: I'm Not in Love",
+      "Film: Bridget Jones: The Edge of Reason",
+      "Film soundtracks",
+      "2004",
+      "2000s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -1124,6 +1341,11 @@ const questions = [
       "British music",
       "Rock",
       "Film",
+      "Song: Dreadlock Holiday",
+      "Film: The Social Network",
+      "Film soundtracks",
+      "2010",
+      "2010s",
       "Source: https://www.10cc.world/biography"
     ],
     "dailyEligible": true
@@ -1148,6 +1370,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Donna",
+      "Song: Hot Sun Rock",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
       "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
     ],
@@ -1173,6 +1399,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Johnny, Don't Do It!",
+      "Song: 4% of Something",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
       "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
     ],
@@ -1198,6 +1428,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: The Dean and I",
+      "Song: Bee in My Bonnet",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
       "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
     ],
@@ -1223,6 +1457,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Rubber Bullets",
+      "Song: Waterfall",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
       "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
     ],
@@ -1248,6 +1486,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: The Wall Street Shuffle",
+      "Song: Gismo My Way",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
       "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
     ],
@@ -1273,6 +1515,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: The Worst Band in the World",
+      "Song: 18 Carat Man of Means",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/",
       "Source: https://www.cherryred.co.uk/genres/10cc-the-stockport-shuffle-complete-uk-label-anthology-1972-1974-6cd-dvd-box-set-edition"
     ],
@@ -1298,6 +1544,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Life Is a Minestrone",
+      "Song: Channel Swimmer",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -1322,6 +1572,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: I'm Not in Love",
+      "Song: Good News",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -1346,6 +1600,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Art for Art's Sake",
+      "Song: Get It While You Can",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -1370,6 +1628,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: The Things We Do for Love",
+      "Song: Hot to Trot",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -1394,6 +1656,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Good Morning Judge",
+      "Song: Don't Squeeze Me Like Toothpaste",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -1418,6 +1684,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: People in Love",
+      "Song: I'm So Laid Back, I'm Laid Out",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
@@ -1442,6 +1712,10 @@ const questions = [
       "British music",
       "Rock",
       "B-sides",
+      "Song: Dreadlock Holiday",
+      "Song: Nothing Can Move Me",
+      "UK releases",
+      "Single pairings",
       "Source: https://theseconddisc.com/2024/01/12/look-hear-10cc-box-set-compiles-two-decades-of-albums-and-b-sides/"
     ],
     "dailyEligible": true
