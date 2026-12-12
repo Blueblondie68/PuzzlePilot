@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 207 questions · through 27 November |
+| 2012 | 3013 | 227 questions · through 28 December |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -757,6 +757,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 13 Nov | [S15E05 To Absent Friends](https://www.holby.tv/series-15-hc/) | tv_71209, tv_71210, tv_71211, tv_71212, tv_71213 | Hospital management, Patients, Family, Cast, Guest cast | Verify transplant outcome. |
 | 20 Nov | [S15E06 Hail Caesar](https://www.holby.tv/series-15-hc/) | tv_71214, tv_71215, tv_71216, tv_71217 | Cast, Medical research, Clinical supervision, Production | Verify Lilah’s case outcome. |
 | 27 Nov | [S15E07 After the Party](https://www.holby.tv/series-15-hc/) | tv_71218, tv_71219, tv_71220, tv_71221 | Medical cases, Medical training, Staff transfers, Production | Verify teenager’s outcome. |
+| 04 Dec | [S15E08 How Lo Can You Go](https://www.holby.tv/series-15-hc/) | tv_71222, tv_71223, tv_71224, tv_71225, tv_71226, tv_71227 | Guest cast, Patient deaths, Relationships, Christmas, Medical training | Verify Aisha’s clinical details and Stu’s storyline. |
+| 11 Dec | [S15E09 Fault Lines](https://www.holby.tv/series-15-hc/) | tv_71228, tv_71229, tv_71230, tv_71231, tv_71232 | Staff disputes, Patients, Christmas, Professional boundaries | Verify Albie’s wife’s credit and outcome. |
+| 18 Dec | [S15E10 Through The Darkness](https://www.holby.tv/series-15-hc/) | tv_71233, tv_71234, tv_71235, tv_71236 | Relationships, Professional boundaries, New Year’s Eve, Nursing | Verify writing credit discrepancy and patient actor. |
+| 28 Dec | [S15E11 And We Banish Shade](https://www.holby.tv/series-15-hc/) | tv_71237, tv_71238, tv_71239, tv_71240, tv_71241 | Career changes, Travel, Christmas, Production | Verify emergency case and festive production details. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -1221,10 +1225,37 @@ Holby City is the primary programme throughout. People, songs, places and linked
 | tv_71220 | Staff transfers | Serena Campbell | Programme and episode safe |
 | tv_71221 | Production | Lilah Birdwood, Emer Kenny | Keep answer-bearing names out of selection |
 
+### December 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71222 | Guest cast | Aisha Bose, Salma Hoque | Keep answer-bearing names out of selection |
+| tv_71223 | Patient deaths | Aisha Bose, Elliot Hope | Programme and episode safe |
+| tv_71224 | Relationships | Tara Lo, Oliver Valentine, Aisha Bose | Programme and episode safe |
+| tv_71225 | Christmas | Ramona Gomez, Michael Spence | Keep answer-bearing names out of selection |
+| tv_71226 | Guest cast | Stu Williams, David Ross | Keep answer-bearing names out of selection |
+| tv_71227 | Medical training | Lilah Birdwood, Ric Griffin, Imelda Cousins | Keep answer-bearing names out of selection |
+| tv_71228 | Staff disputes | Lilah Birdwood, Imelda Cousins, Ric Griffin | Programme and episode safe |
+| tv_71229 | Patients | Albie Cheshire, Mo Effanga | Programme and episode safe |
+| tv_71230 | Christmas | Chrissie Williams, Caribbean | Programme and episode safe |
+| tv_71231 | Christmas | Sacha Levy | Programme and episode safe |
+| tv_71232 | Professional boundaries | Jonny Maconie, Mo Effanga, Albie Cheshire | Keep answer-bearing names out of selection |
+| tv_71233 | Relationships | Oliver Valentine, Tara Lo | Programme and episode safe |
+| tv_71234 | Professional boundaries | Michael Spence, Ramona Gomez | Programme and episode safe |
+| tv_71235 | New Year’s Eve | Chantelle Lane, Rhys Hopkins | Programme and episode safe |
+| tv_71236 | Nursing | Chantelle Lane | Programme and episode safe |
+| tv_71237 | Career changes | Ric Griffin | Programme and episode safe |
+| tv_71238 | Travel | Ric Griffin, Las Vegas | Keep answer-bearing names out of selection |
+| tv_71239 | Christmas | Daniel, Chrissie Williams | Programme and episode safe |
+| tv_71240 | Christmas | Luc Hemingway, Daniel | Keep answer-bearing names out of selection |
+| tv_71241 | Production | Ric Griffin, Martha Hillier | Keep answer-bearing names out of selection |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S15E08 How Lo Can You Go, 4 December 2012. Next candidate ID is tv_71222.
+2013, Pack 3014. S15E12 Blood Ties, 2 January 2013. Next candidate ID is tv_71242.
