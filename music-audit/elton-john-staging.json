@@ -29617,8 +29617,8 @@
   },
   "legacyComprehensiveTaggingReview": {
     "date": "2026-12-12",
-    "scope": "First 14 of 26 identified original/related packs, individual content-level review from source. Targeted question, correct-answer and tag scan; distractor-only appearances excluded. Not exhaustive whole-bank or fresh factual verification.",
-    "reviewedCount": 33,
+    "scope": "All 26 identified original/related packs reviewed for direct aliases in question, correct answer and tags, excluding distractor-only mentions. Targeted content-level proposals; not an exhaustive alias or factual audit. Prior batch reconstructed records retained pending independent source reconciliation.",
+    "reviewedCount": 49,
     "reviewedPacks": [
       9,
       22,
@@ -29633,9 +29633,7 @@
       144,
       152,
       158,
-      160
-    ],
-    "remainingPacks": [
+      160,
       373,
       433,
       708,
@@ -29649,6 +29647,7 @@
       859,
       880
     ],
+    "remainingPacks": [],
     "sources": [
       {
         "pack": 9,
@@ -29719,6 +29718,66 @@
         "pack": 160,
         "sourceBlobSha": "73665e80b10b47fbb0857dbb84360e847e8ef944",
         "sourceRecordCount": 100
+      },
+      {
+        "pack": 373,
+        "sourceBlobSha": "42d429394be42a4b72cc10b3c4cebf0ecb5a3cce",
+        "sourceRecordCount": 192
+      },
+      {
+        "pack": 433,
+        "sourceBlobSha": "9a2531a4eb07d3f2dd5505380829473f71556ede",
+        "sourceRecordCount": 105
+      },
+      {
+        "pack": 708,
+        "sourceBlobSha": "1ab57e0c536b23da8d286b219c7af816d30f6b91",
+        "sourceRecordCount": 195
+      },
+      {
+        "pack": 762,
+        "sourceBlobSha": "d3b2b1f05d6c2531932626ad99c5fe337d26b2c0",
+        "sourceRecordCount": 276
+      },
+      {
+        "pack": 804,
+        "sourceBlobSha": "ddbdb54b8ec138c6844dde46fbaf8a6ea59daef6",
+        "sourceRecordCount": 161
+      },
+      {
+        "pack": 814,
+        "sourceBlobSha": "2509d6a205673a416f36120f0cefdc9e889a3179",
+        "sourceRecordCount": 208
+      },
+      {
+        "pack": 818,
+        "sourceBlobSha": "06f86815fda338764382e6df0f6d56257745e684",
+        "sourceRecordCount": 75
+      },
+      {
+        "pack": 819,
+        "sourceBlobSha": "2425b509867f32f35b4e6ba48c09cdb741c051c4",
+        "sourceRecordCount": 48
+      },
+      {
+        "pack": 822,
+        "sourceBlobSha": "8a8d59eb1f955e5024a952ae505f27a5d2097997",
+        "sourceRecordCount": 102
+      },
+      {
+        "pack": 855,
+        "sourceBlobSha": "b5d8315a68482579004f74d0201966119269f027",
+        "sourceRecordCount": 623
+      },
+      {
+        "pack": 859,
+        "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+        "sourceRecordCount": 164
+      },
+      {
+        "pack": 880,
+        "sourceBlobSha": "9ceb0738822e91faeedf84d23ef38a1cdb09f504",
+        "sourceRecordCount": 93
       }
     ],
     "records": [
@@ -31913,14 +31972,904 @@
         },
         "reason": "Joint recording; musical theatre and Disney connection, not film soundtrack.",
         "runtimeTest": "pending"
+      },
+      {
+        "pack": 373,
+        "id": "tv_19116",
+        "question": "In The Vicar of Dibley's Community Spirit, which pop star does Geraldine mistakenly believe Alice's cousin Reg Dwight to be?",
+        "answers": [
+          "Elton John",
+          "Rod Stewart",
+          "Cliff Richard",
+          "Mick Jagger"
+        ],
+        "correctAnswer": "Elton John",
+        "originalTags": [
+          "Television",
+          "British Television",
+          "British Sitcom",
+          "Comedy",
+          "Sitcom",
+          "The Vicar of Dibley",
+          "Programme: The Vicar of Dibley",
+          "1990s-2020s Television",
+          "BBC One",
+          "Television comedy series",
+          "Elton John",
+          "Community Spirit",
+          "Reg Dwight",
+          "Alice Tinker",
+          "Autumn Fayre",
+          "Celebrity Guest",
+          "Birth Name"
+        ],
+        "proposedTags": [
+          "Television",
+          "British Television",
+          "British Sitcom",
+          "Comedy",
+          "Sitcom",
+          "The Vicar of Dibley",
+          "Programme: The Vicar of Dibley",
+          "1990s-2020s Television",
+          "BBC One",
+          "Television comedy series",
+          "Elton John",
+          "Community Spirit",
+          "Reg Dwight",
+          "Alice Tinker",
+          "Autumn Fayre",
+          "Celebrity Guest",
+          "Birth Name",
+          "Primary subject: The Vicar of Dibley",
+          "Related artist: Elton John",
+          "Episode: Community Spirit",
+          "1994",
+          "1990s",
+          "Person: Elton John",
+          "Character: Geraldine Grainger",
+          "Character: Alice Tinker",
+          "Mistaken identity",
+          "Birth names",
+          "Music references"
+        ],
+        "sourceBlobSha": "42d429394be42a4b72cc10b3c4cebf0ecb5a3cce",
+        "sourceMethod": "Source rows reconstructed using inspected deterministic generator; no source execution.",
+        "primarySubject": "The Vicar of Dibley",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "Elton John": "exclude_answer_giveaway"
+        },
+        "reason": "Mistaken identity in fictional plot, not an actual Elton John appearance. Related only and answer giveaway.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 433,
+        "id": "tv_25461",
+        "question": "In Any Dream Will Do, which Elton John song did Lewis Bradley perform in Week 2?",
+        "answers": [
+          "Crocodile Rock",
+          "Your Song",
+          "I'm Still Standing",
+          "Sorry Seems to Be the Hardest Word"
+        ],
+        "correctAnswer": "Sorry Seems to Be the Hardest Word",
+        "originalTags": [
+          "Television",
+          "British Television",
+          "BBC One",
+          "Any Dream Will Do",
+          "Programme: Any Dream Will Do",
+          "2007",
+          "Reality Television",
+          "Talent Competition",
+          "Musical Theatre",
+          "Joseph and the Amazing Technicolor Dreamcoat",
+          "Sorry Seems To Be The Hardest Word",
+          "Lewis Bradley",
+          "Elton John",
+          "Week Two",
+          "Pop Classics",
+          "Solo Performance"
+        ],
+        "proposedTags": [
+          "Television",
+          "British Television",
+          "BBC One",
+          "Any Dream Will Do",
+          "Programme: Any Dream Will Do",
+          "2007",
+          "Reality Television",
+          "Talent Competition",
+          "Musical Theatre",
+          "Joseph and the Amazing Technicolor Dreamcoat",
+          "Sorry Seems To Be The Hardest Word",
+          "Lewis Bradley",
+          "Elton John",
+          "Week Two",
+          "Pop Classics",
+          "Solo Performance",
+          "Primary subject: Any Dream Will Do",
+          "Co-subject person: Lewis Bradley",
+          "Related artist: Elton John",
+          "2000s",
+          "Music",
+          "Cover versions",
+          "Song: Sorry Seems to Be the Hardest Word",
+          "Person: Lewis Bradley",
+          "Talent competitions",
+          "Live television"
+        ],
+        "sourceBlobSha": "9a2531a4eb07d3f2dd5505380829473f71556ede",
+        "sourceMethod": "Source rows reconstructed using inspected deterministic generator; no source execution.",
+        "primarySubject": "Any Dream Will Do",
+        "coSubjects": [
+          "Lewis Bradley"
+        ],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "Elton John": "hold_related_only",
+          "Lewis Bradley": "eligible_on_content_review"
+        },
+        "reason": "Contestant performance of an Elton John song, not a joint performance; programme knowledge required.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 708,
+        "id": "film_0355",
+        "question": "Which singer performs Runaway Train with Eric Clapton on the Lethal Weapon 3 soundtrack?",
+        "answers": [
+          "Rod Stewart",
+          "Phil Collins",
+          "Elton John",
+          "Billy Joel"
+        ],
+        "correctAnswer": "Elton John",
+        "originalTags": [
+          "Lethal Weapon franchise",
+          "Film: Lethal Weapon 3",
+          "1992",
+          "Action",
+          "Buddy cop",
+          "Music",
+          "Source: https://en.wikipedia.org/wiki/Lethal_Weapon_3"
+        ],
+        "proposedTags": [
+          "Lethal Weapon franchise",
+          "Film: Lethal Weapon 3",
+          "1992",
+          "Action",
+          "Buddy cop",
+          "Music",
+          "Source: https://en.wikipedia.org/wiki/Lethal_Weapon_3",
+          "Primary subject: Lethal Weapon 3",
+          "Co-subject artist: Elton John",
+          "Co-subject artist: Eric Clapton",
+          "Film",
+          "1990s",
+          "Film soundtracks",
+          "Song: Runaway Train",
+          "Duets",
+          "Collaborations",
+          "British music"
+        ],
+        "sourceBlobSha": "1ab57e0c536b23da8d286b219c7af816d30f6b91",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Lethal Weapon 3",
+        "coSubjects": [
+          "Elton John",
+          "Eric Clapton"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Elton John": "exclude_answer_giveaway",
+          "Eric Clapton": "eligible_on_content_review"
+        },
+        "reason": "Genuine joint soundtrack recording; Elton John is the answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 762,
+        "id": "film_2537",
+        "question": "Who performs 'The Measure of a Man' for Rocky V?",
+        "answers": [
+          "Elton John",
+          "Billy Joel",
+          "Joe Cocker",
+          "Rod Stewart"
+        ],
+        "correctAnswer": "Elton John",
+        "originalTags": [
+          "Rocky franchise",
+          "Film: Rocky V",
+          "1990",
+          "Sports Drama",
+          "Boxing",
+          "Music",
+          "Source: https://catalog.afi.com/Catalog/MovieDetails/58674",
+          "Source: https://en.wikipedia.org/wiki/Rocky_V"
+        ],
+        "proposedTags": [
+          "Rocky franchise",
+          "Film: Rocky V",
+          "1990",
+          "Sports Drama",
+          "Boxing",
+          "Music",
+          "Source: https://catalog.afi.com/Catalog/MovieDetails/58674",
+          "Source: https://en.wikipedia.org/wiki/Rocky_V",
+          "Primary subject: Rocky V",
+          "Co-subject artist: Elton John",
+          "Film",
+          "1990s",
+          "Film soundtracks",
+          "Song: The Measure of a Man",
+          "British music",
+          "Sports films"
+        ],
+        "sourceBlobSha": "d3b2b1f05d6c2531932626ad99c5fe337d26b2c0",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Rocky V",
+        "coSubjects": [
+          "Elton John"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Elton John": "exclude_answer_giveaway"
+        },
+        "reason": "Elton John performed soundtrack song; selected artist is the answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 804,
+        "id": "music_18422",
+        "question": "On which Elton John album did his collaboration with Marcella Detroit originally appear?",
+        "answers": [
+          "Duets",
+          "The One",
+          "Made in England",
+          "Sleeping with the Past"
+        ],
+        "correctAnswer": "Duets",
+        "originalTags": [
+          "Music",
+          "Marcella Detroit",
+          "Artist: Marcella Detroit",
+          "Marcy Levy",
+          "1993",
+          "Collaborations",
+          "Source: https://www.lanceastonmusicpublishing.com/bio",
+          "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)"
+        ],
+        "proposedTags": [
+          "Music",
+          "Marcella Detroit",
+          "Artist: Marcella Detroit",
+          "Marcy Levy",
+          "1993",
+          "Collaborations",
+          "Source: https://www.lanceastonmusicpublishing.com/bio",
+          "Source: https://en.wikipedia.org/wiki/Jewel_(Marcella_Detroit_album)",
+          "Primary subject: Marcella Detroit",
+          "Co-subject artist: Elton John",
+          "1990s",
+          "Album: Duets",
+          "Song: Ain't Nothing Like the Real Thing",
+          "Cover versions",
+          "Duets",
+          "British music",
+          "American music"
+        ],
+        "sourceBlobSha": "ddbdb54b8ec138c6844dde46fbaf8a6ea59daef6",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Marcella Detroit",
+        "coSubjects": [
+          "Elton John"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Marcella Detroit": "eligible_on_content_review",
+          "Elton John": "eligible_on_content_review"
+        },
+        "reason": "Genuine collaboration; album identification is appropriate to both subjects.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 804,
+        "id": "music_18429",
+        "question": "Which track by Marcella Detroit and Elton John appears in a Kenny Dope Extended Mix on the Jewel reissue?",
+        "answers": [
+          "I'm No Angel",
+          "Ain't Nothing Like the Real Thing",
+          "I Believe",
+          "Perfect World"
+        ],
+        "correctAnswer": "Ain't Nothing Like the Real Thing",
+        "originalTags": [
+          "Music",
+          "Marcella Detroit",
+          "Artist: Marcella Detroit",
+          "Marcy Levy",
+          "2024",
+          "Remixes",
+          "Source: https://recordstore.co.uk/products/jewel-2cd",
+          "Source: https://store.londonrecords.co.uk/product/jewel-1"
+        ],
+        "proposedTags": [
+          "Music",
+          "Marcella Detroit",
+          "Artist: Marcella Detroit",
+          "Marcy Levy",
+          "2024",
+          "Remixes",
+          "Source: https://recordstore.co.uk/products/jewel-2cd",
+          "Source: https://store.londonrecords.co.uk/product/jewel-1",
+          "Primary subject: Marcella Detroit",
+          "Co-subject artist: Elton John",
+          "Co-subject artist: Kenny Dope",
+          "1990s",
+          "2020s",
+          "1993",
+          "Album: Jewel",
+          "Song: Ain't Nothing Like the Real Thing",
+          "Remix artist: Kenny Dope",
+          "Reissues",
+          "Cover versions",
+          "Duets"
+        ],
+        "sourceBlobSha": "ddbdb54b8ec138c6844dde46fbaf8a6ea59daef6",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Marcella Detroit",
+        "coSubjects": [
+          "Elton John",
+          "Kenny Dope"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Marcella Detroit": "eligible_on_content_review",
+          "Elton John": "eligible_on_content_review",
+          "Kenny Dope": "hold_role_specific"
+        },
+        "reason": "Joint recording; distinguish later remixer from original vocal performers and reissue year from original recording.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 814,
+        "id": "music_17131",
+        "question": "Which songwriting partnership shares a credit on Don't Look Over Your Shoulder from Testament?",
+        "answers": [
+          "Mick Jagger and Keith Richards",
+          "Neil Tennant and Chris Lowe",
+          "Elton John and Bernie Taupin",
+          "Benny Andersson and Björn Ulvaeus"
+        ],
+        "correctAnswer": "Elton John and Bernie Taupin",
+        "originalTags": [
+          "Music",
+          "All Saints",
+          "Artist: All Saints",
+          "Songwriting",
+          "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
+        ],
+        "proposedTags": [
+          "Music",
+          "All Saints",
+          "Artist: All Saints",
+          "Songwriting",
+          "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a",
+          "Primary subject: All Saints",
+          "Co-subject artist: Elton John",
+          "Co-subject artist: Bernie Taupin",
+          "2010s",
+          "2018",
+          "Album: Testament",
+          "Song: Don't Look Over Your Shoulder",
+          "Songwriting credits",
+          "Songwriter: Elton John",
+          "Songwriter: Bernie Taupin",
+          "British music"
+        ],
+        "sourceBlobSha": "2509d6a205673a416f36120f0cefdc9e889a3179",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "All Saints",
+        "coSubjects": [
+          "Elton John",
+          "Bernie Taupin"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "All Saints": "eligible_on_content_review",
+          "Elton John": "exclude_answer_giveaway",
+          "Bernie Taupin": "exclude_answer_giveaway"
+        },
+        "reason": "Songwriting credit does not establish joint vocal recording; both writers occur in composite answer. Hold exact credit mechanism for factual corroboration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 818,
+        "id": "music_17360",
+        "question": "Which member of Elton John's band played bass on Headroom?",
+        "answers": [
+          "Davey Johnstone",
+          "Ray Cooper",
+          "Dee Murray",
+          "Nigel Olsson"
+        ],
+        "correctAnswer": "Dee Murray",
+        "originalTags": [
+          "Music",
+          "Allan Clarke",
+          "Artist: Allan Clarke",
+          "Personnel",
+          "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/"
+        ],
+        "proposedTags": [
+          "Music",
+          "Allan Clarke",
+          "Artist: Allan Clarke",
+          "Personnel",
+          "Source: https://theseconddisc.wordpress.com/2014/04/09/would-you-believe-three-records-from-the-hollies-allan-clarke-collected-by-rpm/",
+          "Primary subject: Allan Clarke",
+          "Co-subject artist: Dee Murray",
+          "Related artist: Elton John",
+          "1970s",
+          "1973",
+          "Album: Headroom",
+          "Instrument: Bass guitar",
+          "Person: Dee Murray",
+          "Session musicians",
+          "British music",
+          "The Hollies"
+        ],
+        "sourceBlobSha": "06f86815fda338764382e6df0f6d56257745e684",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Allan Clarke",
+        "coSubjects": [
+          "Dee Murray"
+        ],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "Allan Clarke": "eligible_on_content_review",
+          "Dee Murray": "exclude_answer_giveaway",
+          "Elton John": "hold_related_only"
+        },
+        "reason": "Bass contribution to Allan Clarke's album; Elton John is the band association, not a performer on this question's evidence.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 819,
+        "id": "tv_59706",
+        "question": "Which funk and acid jazz band was billed alongside Elton John and Mary J. Blige on Red Alert?",
+        "answers": [
+          "Jamiroquai",
+          "Incognito",
+          "Simply Red",
+          "Brand New Heavies"
+        ],
+        "correctAnswer": "Jamiroquai",
+        "originalTags": [
+          "Television",
+          "British Television",
+          "Quiz Shows",
+          "National Lottery",
+          "Red Alert",
+          "Programme: Red Alert",
+          "BBC One",
+          "1999–2000",
+          "Series 1 Episode 3",
+          "1999",
+          "Source: https://content.yudu.com/web/449tp/0A44cu2/25-11-1999/html/16.html"
+        ],
+        "proposedTags": [
+          "Television",
+          "British Television",
+          "Quiz Shows",
+          "National Lottery",
+          "Red Alert",
+          "Programme: Red Alert",
+          "BBC One",
+          "1999–2000",
+          "Series 1 Episode 3",
+          "1999",
+          "Source: https://content.yudu.com/web/449tp/0A44cu2/25-11-1999/html/16.html",
+          "Primary subject: Red Alert",
+          "Co-subject person: Jamiroquai",
+          "Related artist: Elton John",
+          "Related artist: Mary J. Blige",
+          "Music",
+          "1990s",
+          "Television music appearances",
+          "Acid jazz",
+          "Funk",
+          "Person: Mary J. Blige"
+        ],
+        "sourceBlobSha": "2425b509867f32f35b4e6ba48c09cdb741c051c4",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Red Alert",
+        "coSubjects": [
+          "Jamiroquai"
+        ],
+        "relatedConnections": [
+          "Related artist: Elton John",
+          "Related artist: Mary J. Blige"
+        ],
+        "namedArtistEligibility": {
+          "Jamiroquai": "exclude_answer_giveaway",
+          "Elton John": "hold_related_only",
+          "Mary J. Blige": "hold_related_only"
+        },
+        "reason": "Shared programme billing does not establish a musical collaboration; listing evidence only.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 822,
+        "id": "music_17414",
+        "question": "Which Elton John song inspired the chorus melody of Aloe Blacc's The Man?",
+        "answers": [
+          "Daniel",
+          "Tiny Dancer",
+          "Your Song",
+          "Rocket Man"
+        ],
+        "correctAnswer": "Your Song",
+        "originalTags": [
+          "Music",
+          "Aloe Blacc",
+          "Artist: Aloe Blacc",
+          "Songwriting",
+          "Source: https://www.officialcharts.com/chart-news/aloe-blacc-heading-for-debut-solo-number-1-with-the-man__3930/"
+        ],
+        "proposedTags": [
+          "Music",
+          "Aloe Blacc",
+          "Artist: Aloe Blacc",
+          "Songwriting",
+          "Source: https://www.officialcharts.com/chart-news/aloe-blacc-heading-for-debut-solo-number-1-with-the-man__3930/",
+          "Primary subject: Aloe Blacc",
+          "Related artist: Elton John",
+          "Related songwriter: Bernie Taupin",
+          "2010s",
+          "Song: The Man",
+          "Song: Your Song",
+          "Interpolation",
+          "American music",
+          "British music"
+        ],
+        "sourceBlobSha": "8a8d59eb1f955e5024a952ae505f27a5d2097997",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Aloe Blacc",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John",
+          "Related songwriter: Bernie Taupin"
+        ],
+        "namedArtistEligibility": {
+          "Aloe Blacc": "eligible_on_content_review",
+          "Elton John": "hold_related_only"
+        },
+        "reason": "Melodic borrowing/interpolation, not a joint vocal recording. Hold related-only under existing cover/related policy.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 855,
+        "id": "music_19251",
+        "question": "Which two guest singers performed Bohemian Rhapsody with Queen at the Freddie Mercury Tribute Concert?",
+        "answers": [
+          "George Michael and Seal",
+          "Roger Daltrey and Robert Plant",
+          "Elton John and Axl Rose",
+          "David Bowie and Joe Elliott"
+        ],
+        "correctAnswer": "Elton John and Axl Rose",
+        "originalTags": [
+          "Music",
+          "Queen",
+          "Artist: Queen",
+          "Tribute",
+          "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+        ],
+        "proposedTags": [
+          "Music",
+          "Queen",
+          "Artist: Queen",
+          "Tribute",
+          "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+          "Primary subject: Queen",
+          "Co-subject artist: Elton John",
+          "Co-subject artist: Axl Rose",
+          "Related artist: Freddie Mercury",
+          "1992",
+          "1990s",
+          "Concert: Freddie Mercury Tribute Concert",
+          "Song: Bohemian Rhapsody",
+          "Live performances",
+          "Wembley Stadium",
+          "Tribute concerts",
+          "Rock music"
+        ],
+        "sourceBlobSha": "b5d8315a68482579004f74d0201966119269f027",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Queen",
+        "coSubjects": [
+          "Elton John",
+          "Axl Rose"
+        ],
+        "relatedConnections": [
+          "Related artist: Freddie Mercury"
+        ],
+        "namedArtistEligibility": {
+          "Queen": "eligible_on_content_review",
+          "Elton John": "exclude_answer_giveaway",
+          "Axl Rose": "exclude_answer_giveaway"
+        },
+        "reason": "Both guest artists occur in the answer; genuine joint live performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 855,
+        "id": "music_19520",
+        "question": "Which singer performed The Show Must Go On with Queen in Paris in 1997, as featured on Greatest Hits III?",
+        "answers": [
+          "Elton John",
+          "George Michael",
+          "Paul Rodgers",
+          "Robbie Williams"
+        ],
+        "correctAnswer": "Elton John",
+        "originalTags": [
+          "Music",
+          "Queen",
+          "Artist: Queen",
+          "Collaborations",
+          "Source: https://brianmay.com/queen-news/2026/01/pre-order-the-platinum-collection-on-black-vinyl/"
+        ],
+        "proposedTags": [
+          "Music",
+          "Queen",
+          "Artist: Queen",
+          "Collaborations",
+          "Source: https://brianmay.com/queen-news/2026/01/pre-order-the-platinum-collection-on-black-vinyl/",
+          "Primary subject: Queen",
+          "Co-subject artist: Elton John",
+          "1997",
+          "1990s",
+          "Paris",
+          "Song: The Show Must Go On",
+          "Album: Greatest Hits III",
+          "Live performances",
+          "Rock music"
+        ],
+        "sourceBlobSha": "b5d8315a68482579004f74d0201966119269f027",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Queen",
+        "coSubjects": [
+          "Elton John"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Queen": "eligible_on_content_review",
+          "Elton John": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine 1997 live performance in Paris, distinct from the 1992 tribute performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 855,
+        "id": "music_19577",
+        "question": "Who sang The Show Must Go On with Queen and Tony Iommi at the Freddie Mercury Tribute Concert?",
+        "answers": [
+          "David Bowie",
+          "George Michael",
+          "Seal",
+          "Elton John"
+        ],
+        "correctAnswer": "Elton John",
+        "originalTags": [
+          "Music",
+          "Queen",
+          "Artist: Queen",
+          "Live",
+          "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+        ],
+        "proposedTags": [
+          "Music",
+          "Queen",
+          "Artist: Queen",
+          "Live",
+          "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+          "Primary subject: Queen",
+          "Co-subject artist: Elton John",
+          "Co-subject artist: Tony Iommi",
+          "Related artist: Freddie Mercury",
+          "1992",
+          "1990s",
+          "Concert: Freddie Mercury Tribute Concert",
+          "Song: The Show Must Go On",
+          "Wembley Stadium",
+          "Live performances",
+          "Tribute concerts",
+          "Rock music"
+        ],
+        "sourceBlobSha": "b5d8315a68482579004f74d0201966119269f027",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Queen",
+        "coSubjects": [
+          "Elton John",
+          "Tony Iommi"
+        ],
+        "relatedConnections": [
+          "Related artist: Freddie Mercury"
+        ],
+        "namedArtistEligibility": {
+          "Queen": "eligible_on_content_review",
+          "Elton John": "exclude_answer_giveaway",
+          "Tony Iommi": "eligible_on_content_review"
+        },
+        "reason": "1992 tribute performance distinct from 1997 Paris appearance; Elton John is the answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 859,
+        "id": "music_19731",
+        "question": "Which Elton John song was sampled on Ghetto Gospel?",
+        "answers": [
+          "Indian Sunset",
+          "Tiny Dancer",
+          "Rocket Man",
+          "Daniel"
+        ],
+        "correctAnswer": "Indian Sunset",
+        "originalTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "Samples",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+        ],
+        "proposedTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "Samples",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/",
+          "Primary subject: 2Pac",
+          "Related artist: Elton John",
+          "2005",
+          "2000s",
+          "1970s",
+          "Song: Ghetto Gospel",
+          "Song: Indian Sunset",
+          "Sampling",
+          "Posthumous releases",
+          "Hip hop",
+          "British music",
+          "American music"
+        ],
+        "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "2Pac",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "2Pac": "eligible_on_content_review",
+          "Elton John": "hold_related_only"
+        },
+        "reason": "Use of a sampled recording is not a direct joint performance; related-only hold, potential cross-artist eligibility subject to policy.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 880,
+        "id": "film_6784",
+        "question": "In Kingsman: The Golden Circle, which singer appears as himself and helps Harry at Poppy's compound?",
+        "answers": [
+          "Elton John",
+          "Billy Joel",
+          "Rod Stewart",
+          "George Michael"
+        ],
+        "correctAnswer": "Elton John",
+        "originalTags": [
+          "Kingsman franchise",
+          "Film: Kingsman: The Golden Circle",
+          "2017",
+          "Spy adventure",
+          "Cast",
+          "Source: https://en.wikipedia.org/wiki/Kingsman:_The_Golden_Circle"
+        ],
+        "proposedTags": [
+          "Kingsman franchise",
+          "Film: Kingsman: The Golden Circle",
+          "2017",
+          "Spy adventure",
+          "Cast",
+          "Source: https://en.wikipedia.org/wiki/Kingsman:_The_Golden_Circle",
+          "Primary subject: Kingsman: The Golden Circle",
+          "Co-subject artist: Elton John",
+          "Film",
+          "Music",
+          "2010s",
+          "Cameos",
+          "Acting",
+          "Playing oneself",
+          "British cinema"
+        ],
+        "sourceBlobSha": "9ceb0738822e91faeedf84d23ef38a1cdb09f504",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Kingsman: The Golden Circle",
+        "coSubjects": [
+          "Elton John"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Elton John": "exclude_answer_giveaway"
+        },
+        "reason": "Actual cameo as himself, not an incidental reference; selected artist is the answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 880,
+        "id": "film_9701",
+        "question": "In Kingsman: The Golden Circle, which Elton John song featured in the soundtrack is also heard in the film's action at Poppy's compound?",
+        "answers": [
+          "Saturday Night's Alright for Fighting",
+          "Tiny Dancer",
+          "Goodbye Yellow Brick Road",
+          "Rocket Man"
+        ],
+        "correctAnswer": "Saturday Night's Alright for Fighting",
+        "originalTags": [
+          "Kingsman franchise",
+          "Film: Kingsman: The Golden Circle",
+          "2017",
+          "Spy adventure",
+          "Music",
+          "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle_(soundtrack)"
+        ],
+        "proposedTags": [
+          "Kingsman franchise",
+          "Film: Kingsman: The Golden Circle",
+          "2017",
+          "Spy adventure",
+          "Music",
+          "Source: https://en.wikipedia.org/wiki/Kingsman%3A_The_Golden_Circle_(soundtrack)",
+          "Primary subject: Kingsman: The Golden Circle",
+          "Co-subject artist: Elton John",
+          "Film",
+          "2010s",
+          "1970s",
+          "Film soundtracks",
+          "Song: Saturday Night's Alright for Fighting",
+          "British music"
+        ],
+        "sourceBlobSha": "9ceb0738822e91faeedf84d23ef38a1cdb09f504",
+        "sourceMethod": "Direct JSON array parsed from current master source.",
+        "primarySubject": "Kingsman: The Golden Circle",
+        "coSubjects": [
+          "Elton John"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Elton John": "eligible_on_content_review"
+        },
+        "reason": "Song identification directly tied to Elton John's soundtrack appearance; eligible subject content with cross-category selection test pending.",
+        "runtimeTest": "pending"
       }
     ],
-    "status": "Partial content-level proposals, master unchanged.",
+    "status": "All identified packs reviewed at proposed content/tag level; final audit sign-off withheld.",
     "outstanding": [
-      "Continue with Pack 373; reconcile remaining original/related records against prior indexed count.",
-      "Independent factual/semantic, image/licence, integration and runtime verification pending.",
-      "Legacy source tags retained for traceability; do not use as runtime eligibility approvals. Check role-specific holds and context-only album tracks.",
-      "Cold Heart music_13898 wording clarification and recording-level repetition control pending."
+      "Reconcile original indexed count against the 49 recorded proposals; wider alias/title-only and post-archive searches still required.",
+      "Independently reconcile previous generator-derived records and proposed tags against master exports; factual/semantic, image/licence, integration and runtime checks pending.",
+      "Cold Heart wording and repetition control pending. Review role-specific eligibility, composition/cover/sample policies, and mixed-category selection. Original tags preserved for traceability, not runtime approval.",
+      "Confirm All Saints songwriting credit mechanism and Red Alert billed versus actual appearances before factual sign-off."
     ]
   }
 }
