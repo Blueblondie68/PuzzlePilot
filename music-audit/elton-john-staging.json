@@ -33563,7 +33563,7 @@
         "runtimeTest": "pending"
       }
     ],
-    "status": "Targeted title and duplicate screening recorded; final sign-off withheld.",
+    "status": "Targeted semantic shortlist and legacy pair decisions staged; final sign-off withheld.",
     "outstanding": [
       "Run wider title-only and related-person search and compare post-archive master additions.",
       "Independent factual/semantic, image/licence, integration and runtime checks pending.",
@@ -33571,7 +33571,8 @@
       "Confirm All Saints songwriting credit mechanism, Red Alert billed versus actual appearances, and recording-version wording of That's What Friends Are For before factual sign-off.",
       "Continue targeted title-only searches, including other John/Taupin compositions, covers and cross-category records; reconcile semantic duplicates before integration.",
       "Official Charts credits Ghetto Gospel to 2Pac featuring Elton John; distinguish a credited sampled performance from a new duet. Reconcile eligibility across all six records and Pack 840 before deployment. Common-title cases remain unscreened in this batch.",
-      "Complete semantic comparison of differently worded or reversed questions beyond same-answer shortlist; 236-candidate targeted title scan did not cover entire catalogue."
+      "Complete semantic comparison of differently worded or reversed questions beyond same-answer shortlist; 236-candidate targeted title scan did not cover entire catalogue.",
+      "Adjudicate remaining lexical cross-pair candidates and expand semantic search beyond legacy vs written; resolve original Written in the Stars credit and Goodbye Yellow Brick Road album/song wording. Implement and test recording-group rotation only after deployment is available."
     ],
     "sourceReconciliation": {
       "date": "2026-12-12",
@@ -33773,6 +33774,655 @@
       "remaining": [
         "Broader semantic similarity and inverse-fact comparisons; cross-category/common-title omissions; fresh factual checks; current master additions; runtime and visual testing."
       ]
+    },
+    "semanticReview": {
+      "date": "2026-12-12",
+      "scope": "Legacy 60 vs written Pack 840 668; within legacy 60. Token-containment candidate screen and targeted title groups, not whole-bank semantic certification.",
+      "comparisons": {
+        "cross": 40080,
+        "withinLegacy": 1770,
+        "crossCandidates": 101,
+        "withinLegacyCandidates": 9
+      },
+      "method": "NFKD lower-case normalization; token sets built from prompt and correct answer, ignoring listed general question/music terms and artist name; shortlist at least 2 shared tokens and >=60% containment of smaller token set. Supplemented with explicit recording-title searches. No automatic deletions or prompt changes.",
+      "stopWords": [
+        "which",
+        "who",
+        "what",
+        "where",
+        "when",
+        "how",
+        "did",
+        "does",
+        "was",
+        "were",
+        "is",
+        "are",
+        "the",
+        "a",
+        "an",
+        "of",
+        "in",
+        "on",
+        "by",
+        "to",
+        "for",
+        "and",
+        "with",
+        "at",
+        "from",
+        "s",
+        "elton",
+        "john",
+        "song",
+        "singer",
+        "artist",
+        "recorded",
+        "record",
+        "album",
+        "released",
+        "year",
+        "uk",
+        "music"
+      ],
+      "candidateIds": {
+        "cross": [
+          [
+            "music_0068",
+            "music_21660"
+          ],
+          [
+            "music_0068",
+            "music_21664"
+          ],
+          [
+            "music_0068",
+            "music_21665"
+          ],
+          [
+            "music_0068",
+            "music_21666"
+          ],
+          [
+            "music_0068",
+            "music_21667"
+          ],
+          [
+            "music_0068",
+            "music_21668"
+          ],
+          [
+            "music_0068",
+            "music_21669"
+          ],
+          [
+            "music_0068",
+            "music_21671"
+          ],
+          [
+            "music_0068",
+            "music_21672"
+          ],
+          [
+            "music_0068",
+            "music_21673"
+          ],
+          [
+            "music_0068",
+            "music_21782"
+          ],
+          [
+            "music_0068",
+            "music_22073"
+          ],
+          [
+            "music_0068",
+            "music_22085"
+          ],
+          [
+            "music_0068",
+            "music_22129"
+          ],
+          [
+            "music_0068",
+            "music_22135"
+          ],
+          [
+            "music_0068",
+            "music_22136"
+          ],
+          [
+            "music_0293",
+            "music_21652"
+          ],
+          [
+            "music_0293",
+            "music_22230"
+          ],
+          [
+            "music_0294",
+            "music_21660"
+          ],
+          [
+            "music_0294",
+            "music_21664"
+          ],
+          [
+            "music_0294",
+            "music_21665"
+          ],
+          [
+            "music_0294",
+            "music_21666"
+          ],
+          [
+            "music_0294",
+            "music_21667"
+          ],
+          [
+            "music_0294",
+            "music_21668"
+          ],
+          [
+            "music_0294",
+            "music_21669"
+          ],
+          [
+            "music_0294",
+            "music_21671"
+          ],
+          [
+            "music_0294",
+            "music_21672"
+          ],
+          [
+            "music_0294",
+            "music_21673"
+          ],
+          [
+            "music_0294",
+            "music_21782"
+          ],
+          [
+            "music_0294",
+            "music_22073"
+          ],
+          [
+            "music_0294",
+            "music_22085"
+          ],
+          [
+            "music_0294",
+            "music_22129"
+          ],
+          [
+            "music_0294",
+            "music_22135"
+          ],
+          [
+            "music_0294",
+            "music_22136"
+          ],
+          [
+            "music_0386",
+            "music_21964"
+          ],
+          [
+            "music_0425",
+            "music_21869"
+          ],
+          [
+            "music_0425",
+            "music_22233"
+          ],
+          [
+            "music_3782",
+            "music_21788"
+          ],
+          [
+            "music_3782",
+            "music_22158"
+          ],
+          [
+            "music_3783",
+            "music_21800"
+          ],
+          [
+            "music_3783",
+            "music_22050"
+          ],
+          [
+            "music_3783",
+            "music_22051"
+          ],
+          [
+            "music_3783",
+            "music_22208"
+          ],
+          [
+            "music_3784",
+            "music_21810"
+          ],
+          [
+            "music_3784",
+            "music_21811"
+          ],
+          [
+            "music_3784",
+            "music_21965"
+          ],
+          [
+            "music_3784",
+            "music_22069"
+          ],
+          [
+            "music_3785",
+            "music_21817"
+          ],
+          [
+            "music_3785",
+            "music_21966"
+          ],
+          [
+            "music_3785",
+            "music_22207"
+          ],
+          [
+            "music_3788",
+            "music_21853"
+          ],
+          [
+            "music_3788",
+            "music_21874"
+          ],
+          [
+            "music_6452",
+            "music_21890"
+          ],
+          [
+            "music_6453",
+            "music_21761"
+          ],
+          [
+            "music_6453",
+            "music_22187"
+          ],
+          [
+            "music_6456",
+            "music_21930"
+          ],
+          [
+            "music_6656",
+            "music_21944"
+          ],
+          [
+            "music_8648",
+            "music_21736"
+          ],
+          [
+            "music_8648",
+            "music_21743"
+          ],
+          [
+            "music_8648",
+            "music_22074"
+          ],
+          [
+            "music_8648",
+            "music_22196"
+          ],
+          [
+            "music_8648",
+            "music_22205"
+          ],
+          [
+            "music_8648",
+            "music_22245"
+          ],
+          [
+            "music_12330",
+            "music_21648"
+          ],
+          [
+            "music_12360",
+            "music_21687"
+          ],
+          [
+            "music_12360",
+            "music_21688"
+          ],
+          [
+            "music_12360",
+            "music_21690"
+          ],
+          [
+            "music_12360",
+            "music_21718"
+          ],
+          [
+            "music_12360",
+            "music_21988"
+          ],
+          [
+            "music_12360",
+            "music_22186"
+          ],
+          [
+            "music_12360",
+            "music_22241"
+          ],
+          [
+            "music_12360",
+            "music_22242"
+          ],
+          [
+            "music_12370",
+            "music_21734"
+          ],
+          [
+            "music_12370",
+            "music_21735"
+          ],
+          [
+            "music_12370",
+            "music_21736"
+          ],
+          [
+            "music_12370",
+            "music_21737"
+          ],
+          [
+            "music_12370",
+            "music_21739"
+          ],
+          [
+            "music_12370",
+            "music_21740"
+          ],
+          [
+            "music_12370",
+            "music_21741"
+          ],
+          [
+            "music_12370",
+            "music_21742"
+          ],
+          [
+            "music_12370",
+            "music_22223"
+          ],
+          [
+            "music_12370",
+            "music_22246"
+          ],
+          [
+            "music_13811",
+            "music_21744"
+          ],
+          [
+            "music_13811",
+            "music_21745"
+          ],
+          [
+            "music_13811",
+            "music_21746"
+          ],
+          [
+            "music_13811",
+            "music_21747"
+          ],
+          [
+            "music_13811",
+            "music_21748"
+          ],
+          [
+            "music_13811",
+            "music_22072"
+          ],
+          [
+            "music_13811",
+            "music_22127"
+          ],
+          [
+            "music_13811",
+            "music_22154"
+          ],
+          [
+            "music_13811",
+            "music_22237"
+          ],
+          [
+            "music_13851",
+            "music_21677"
+          ],
+          [
+            "music_13851",
+            "music_21678"
+          ],
+          [
+            "music_13851",
+            "music_21685"
+          ],
+          [
+            "music_13851",
+            "music_21868"
+          ],
+          [
+            "music_13851",
+            "music_22133"
+          ],
+          [
+            "music_17186",
+            "music_22248"
+          ],
+          [
+            "music_19735",
+            "music_21672"
+          ],
+          [
+            "music_19735",
+            "music_21744"
+          ],
+          [
+            "music_19735",
+            "music_21859"
+          ],
+          [
+            "music_19735",
+            "music_22239"
+          ]
+        ],
+        "withinLegacy": [
+          [
+            "music_0068",
+            "music_0294"
+          ],
+          [
+            "music_0293",
+            "music_12330"
+          ],
+          [
+            "music_0386",
+            "film_9701"
+          ],
+          [
+            "music_6656",
+            "music_14040"
+          ],
+          [
+            "music_8648",
+            "tv_25461"
+          ],
+          [
+            "music_11458",
+            "music_13898"
+          ],
+          [
+            "music_18429",
+            "music_18393"
+          ],
+          [
+            "music_17131",
+            "music_17186"
+          ],
+          [
+            "music_19734",
+            "music_19762"
+          ]
+        ]
+      },
+      "legacyPairDecisions": [
+        {
+          "ids": [
+            "music_11458",
+            "music_13898"
+          ],
+          "classification": "overlapping_performer_fact",
+          "action": "Preserve both IDs; one per quiz at most. Prefer collaborator question for eligible Elton quiz only after singer-specific wording is verified; composite credit question excluded from both vocal artists' named quizzes. PNAU is the remix act."
+        },
+        {
+          "ids": [
+            "music_6656",
+            "music_14040"
+          ],
+          "classification": "inverse_related_fact_and_credit_ambiguity",
+          "action": "Hold music_6656 for factual/wording review because its singular singer wording omits LeAnn Rimes. Retain music_14040 as a distinct title-identification format, with shared recording rotation. Do not overwrite original prompts."
+        },
+        {
+          "ids": [
+            "music_0068",
+            "music_0294"
+          ],
+          "classification": "possible_title_ambiguity",
+          "action": "First is explicitly the album; second may refer to title track. Verify source intent, clarify recording versus album and avoid pairing in same quiz."
+        },
+        {
+          "ids": [
+            "music_0293",
+            "music_12330"
+          ],
+          "classification": "distinct_fact_shared_recording",
+          "action": "Artist identification versus album membership; retain, avoid revealing answers through adjacent questions."
+        },
+        {
+          "ids": [
+            "music_0386",
+            "film_9701"
+          ],
+          "classification": "distinct_fact_shared_recording",
+          "action": "Original artist credit versus film soundtrack placement; retain, rotate together."
+        },
+        {
+          "ids": [
+            "music_8648",
+            "tv_25461"
+          ],
+          "classification": "distinct_recordings_and_performances",
+          "action": "Blue duet and Lewis Bradley television performance; retain separate subject eligibility and version tags."
+        },
+        {
+          "ids": [
+            "music_18429",
+            "music_18393"
+          ],
+          "classification": "distinct_fact_shared_recording",
+          "action": "Reissue remix versus 1994 UK chart position; retain, rotate where necessary."
+        },
+        {
+          "ids": [
+            "music_17131",
+            "music_17186"
+          ],
+          "classification": "distinct_fact_shared_recording",
+          "action": "Songwriting credit versus title completion; retain. Exact credit mechanism remains held."
+        },
+        {
+          "ids": [
+            "music_19734",
+            "music_19762"
+          ],
+          "classification": "distinct_fact_shared_recording",
+          "action": "Chart achievement versus missing title; retain, avoid answer leakage in same round."
+        }
+      ],
+      "recordingGroups": [
+        {
+          "recording": "Cold Heart (PNAU Remix)",
+          "ids": [
+            "music_11458",
+            "music_13898",
+            "music_22223",
+            "music_22224",
+            "music_22227"
+          ],
+          "note": "Two overlapping performer prompts; three distinct sample/video/chart facts."
+        },
+        {
+          "recording": "Written in the Stars (Elton John and LeAnn Rimes)",
+          "ids": [
+            "music_6656",
+            "music_14040",
+            "music_21944"
+          ],
+          "note": "Credit wording hold, song identification, US Adult Contemporary peak."
+        },
+        {
+          "recording": "Ghetto Gospel",
+          "ids": [
+            "music_19729",
+            "music_19730",
+            "music_19731",
+            "music_19734",
+            "music_19735",
+            "music_19762",
+            "music_22203"
+          ],
+          "note": "Album, producer, sampled track, UK chart, missing title and video facts; featured-sample eligibility unresolved."
+        },
+        {
+          "recording": "That's What Friends Are For (1985)",
+          "ids": [
+            "music_5439",
+            "music_22190"
+          ],
+          "note": "Performer credit versus Grammy achievement; avoid quiz answer leakage."
+        },
+        {
+          "recording": "Runaway Train",
+          "ids": [
+            "film_0355",
+            "music_21877",
+            "music_21885"
+          ],
+          "note": "Soundtrack performer, songwriter and instrument; distinct."
+        },
+        {
+          "recording": "Don't Go Breaking My Heart",
+          "ids": [
+            "music_13811",
+            "music_21744",
+            "music_21745",
+            "music_21746",
+            "music_21747",
+            "music_21748",
+            "music_22072",
+            "music_22127",
+            "music_22154",
+            "music_22237"
+          ],
+          "note": "Different recorded and live versions explicitly distinguish original and later performers."
+        },
+        {
+          "recording": "Ain't Nothing Like the Real Thing (Elton John and Marcella Detroit)",
+          "ids": [
+            "music_18422",
+            "music_18429",
+            "music_18393"
+          ],
+          "note": "Album, remix and chart peak distinct."
+        }
+      ],
+      "limitations": "Lexical shortlist can miss paraphrases, accents, aliases and one-word titles. Cross candidates are retained for further manual adjudication; not all independently fact-checked. Pack 840 picture records and unrelated bank records not part of this comparison. Rotation proposals not implemented or runtime tested."
     }
   }
 }
