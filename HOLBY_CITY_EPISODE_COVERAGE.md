@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 145 questions · through 29 November |
+| 2011 | 3012 | 159 questions · through 27 December |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -700,6 +700,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 15 Nov | [S14E05 Devil in the Detail](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_70989, tv_70990, tv_70991, tv_70992 | Medical ethics, Nursing, Fostering, Production | Verify Stephen’s discharge and patient credits. |
 | 22 Nov | [S14E06 No Shortcuts](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_70993, tv_70994, tv_70995, tv_70996 | Conferences, Medical cases, Relationships | Verify theatre outcome and pregnancy case. |
 | 29 Nov | [S14E07 See You on the Ice](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_70997, tv_70998, tv_70999, tv_71000 | Guest cast, Relationships, Hospital management, Production | Verify Rose’s outcome and trauma patient. |
+| 06 Dec | [S14E08 The Hand That Bites](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_71001, tv_71002, tv_71003, tv_71004 | Conferences, Relationships, Nursing, Weddings | Verify patient safety incident outcome. |
+| 13 Dec | [S14E09 Personal Injury](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_71005, tv_71006, tv_71007 | Relationships, Medical ethics, Family | Verify Paul’s diagnosis and actor. |
+| 20 Dec | [S14E10 Half Empty](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_71008, tv_71009, tv_71010 | Medical training, Medical ethics, Production | Verify new F1 identity and surgical outcome. |
+| 27 Dec | [S14E11 Wise Men](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_71011, tv_71012, tv_71013, tv_71014 | Geography, Medical cases, Relationships, Cast | Verify operation outcome and filming locations. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -855,10 +859,31 @@ Episode and date checked against the series guide. Related names and answer-bear
 | tv_70999 | Hospital management | Sahira Shah, Henrik Hanssen | Holby City only |
 | tv_71000 | Production | Writer: Dana Fainaru | Holby City only |
 
+### December 2011 eligibility review
+
+Episode and date checked against the series guide. Related names and answer-bearing tags are excluded from independent quiz selection in this proposal. Gameplay testing and additional corroboration pending.
+
+| ID | Focus | Related only | Named quiz |
+| --- | --- | --- | --- |
+| tv_71001 | Conferences | Henrik Hanssen, Sahira Shah, Location: Stockholm | Holby City only |
+| tv_71002 | Relationships | Sahira Shah | Holby City only |
+| tv_71003 | Nursing | Chantelle Lane | Holby City only |
+| tv_71004 | Weddings | Chrissie Williams | Holby City only |
+| tv_71005 | Relationships | Antoine Malick, Paul | Holby City only |
+| tv_71006 | Medical ethics | Jac Naylor, Freya | Holby City only |
+| tv_71007 | Family | Jac Naylor, Freya | Holby City only |
+| tv_71008 | Medical training | Jac Naylor, Freya | Holby City only |
+| tv_71009 | Medical ethics | Paul, Antoine Malick | Holby City only |
+| tv_71010 | Production | Director: Clive Arnold, Related episode: Personal Injury | Holby City only |
+| tv_71011 | Geography | Elliot Hope, Location: Kyiv | Holby City only |
+| tv_71012 | Medical cases | Elliot Hope, Frieda Petrenko | Holby City only |
+| tv_71013 | Relationships | Chrissie Williams, Dan Hamilton, Sacha Levy | Holby City only |
+| tv_71014 | Cast | Frieda Petrenko, Actor: Olga Fedori | Holby City only |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. S14E08 The Hand That Bites, 6 December 2011. Next candidate ID is tv_71001.
+2012, Pack 3013. S14E12 When the Hangover Strikes, 3 January 2012. Next candidate ID is tv_71015.
