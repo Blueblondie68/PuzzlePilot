@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 64 questions · through 26 May |
+| 2009 | 3010 | 80 questions · through 30 June |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -556,6 +556,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 12 May | [S11E30 Mirror, Mirror](https://www.tvmaze.com/episodes/232419/holby-city-11x30-mirror-mirror) | tv_70595, tv_70596, tv_70597 | Family relationships, Medical cases, Patients | Confirm Hannah and Chantelle performers and Ben’s eventual diagnosis. |
 | 19 May | [S11E31 Seeing Other People](https://www.tvmaze.com/episodes/232420/holby-city-11x31-seeing-other-people) | tv_70598, tv_70599, tv_70600 | Housing, Staff injuries, Weddings | Confirm transplant patient and clinical outcome, guest billing. |
 | 26 May | [S11E32 Just a Perfect Day](https://www.tvmaze.com/episodes/232421/holby-city-11x32-just-a-perfect-day) | tv_70601, tv_70602, tv_70603 | Cast, Character returns, Guest cast | Maddy’s death and Dan Clifford’s return verified; further clinical details and guest casting outstanding. |
+| 02 Jun | [S11E33 What Will Survive of Us](https://www.tvmaze.com/episodes/232422/holby-city-11x33-what-will-survive-of-us) | tv_70604, tv_70605, tv_70606 | Medical cases, Memorials, Production | Confirm surgical patient, procedure and guest cast. |
+| 09 Jun | [S11E34 Proceed with Caution](https://www.tvmaze.com/episodes/232423/holby-city-11x34-proceed-with-caution) | tv_70607, tv_70608, tv_70609, tv_70610, tv_70611 | Cast, Medical professions, Weddings | Wedding and Valentine debuts confirmed. Physical filming venue still unverified; distinguish fictional venue. Confirm additional guest performers. |
+| 16 Jun | [S11E35 The Honeymoon's Over](https://www.tvmaze.com/episodes/232424/holby-city-11x35-the-honeymoons-over) | tv_70612, tv_70613 | Hospital management, Medical cases | Confirm Ben’s exact diagnosis and guest cast; 15/16 June regional listing differs. |
+| 23 Jun | [S11E36 Attachments](https://www.tvmaze.com/episodes/232425/holby-city-11x36-attachments) | tv_70614, tv_70615, tv_70616 | Birthdays, Character returns, Production | Confirm F1 patient cases and outcome, guest cast; 22/23 June regional date discrepancy. |
+| 30 Jun | [S11E37 Smoke Without Fire](https://www.tvmaze.com/episodes/232426/holby-city-11x37-smoke-without-fire) | tv_70617, tv_70618, tv_70619 | Family relationships, Production, Relationships | Confirm daughter’s full credited name, precise injury and guest performers. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -627,10 +632,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70592–tv_70603: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70604–tv_70619: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 11 Episode 33, What Will Survive of Us, first broadcast 2 June 2009. Next candidate ID is tv_70604.
+2009, Pack 3010. Continue with Series 11 Episode 38, Your Cheating Heart, first broadcast 7 July 2009. Next candidate ID is tv_70620.
