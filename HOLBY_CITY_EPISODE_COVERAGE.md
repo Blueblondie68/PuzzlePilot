@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | 115 questions · through 28 June |
+| 2007 | 3008 | 136 questions · through 31 July |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -447,6 +447,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Jun | [S09E35 Close Relations](https://www.tvmaze.com/episodes/232319/holby-city-9x35-close-relations) | tv_70266, tv_70267, tv_70268, tv_70269, tv_70270, tv_70271, tv_70272, tv_70273 | Departures, Guest cast, Medical cases, Relationships | Verify accident location, guest credits and outcomes for Conrad and Celeste. |
 | 21 Jun | [S09E36 Something's Gotta Give](https://www.tvmaze.com/episodes/232320/holby-city-9x36-somethings-gotta-give) | tv_70274, tv_70275, tv_70276 | Medical storylines, Relationships, Returns | Verify individual clinical cases and original credits. |
 | 28 Jun | [S09E37 Countdown](https://www.tvmaze.com/episodes/232321/holby-city-9x37-countdown) | tv_70277, tv_70278, tv_70279, tv_70280 | Medical cases, Patient outcomes, Staff storylines | Verify Stuart’s final diagnosis and outcome, and other patients and original credits. |
+| 03 Jul | [S09E38 Past Imperfect](https://www.tvmaze.com/episodes/232322/holby-city-9x38-past-imperfect) | tv_70281, tv_70282, tv_70283, tv_70284, tv_70285, tv_70286, tv_70287 | Family, Guest cast, Literature, Patient outcomes, Setting | Verify funeral and Peckham filming sites and William’s exact clinical diagnosis. |
+| 10 Jul | [S09E39 Under the Radar](https://www.tvmaze.com/episodes/232323/holby-city-9x39-under-the-radar) | tv_70288, tv_70289, tv_70290 | Arrivals, Production, Staff storylines | Verify detailed patient cases, complaint evidence and cast credits. |
+| 17 Jul | [S09E40 The Long and Winding Road](https://www.tvmaze.com/episodes/232324/holby-city-9x40-the-long-and-winding-road) | tv_70291, tv_70292, tv_70293, tv_70294, tv_70295, tv_70296 | Guest cast, Medical cases, Music | Verify Kelly’s recovery, Mr Willox’s procedure and the other clinical outcomes. |
+| 24 Jul | [S09E41 The Q Word](https://www.tvmaze.com/episodes/232325/holby-city-9x41-the-q-word) | tv_70297, tv_70298 | Production, Relationships | Title differs between broadcaster listings (To Have and to Hold) and the series guide (The Q Word); verify original billing and detailed clinical outcomes. |
+| 31 Jul | [S09E42 Temporary Insanity](https://www.tvmaze.com/episodes/232326/holby-city-9x42-temporary-insanity) | tv_70299, tv_70300, tv_70301 | Career, Medical cases, Production | Verify the sequence of Lord Byrne’s illness with the original episode and detailed patient outcomes. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -470,10 +475,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70260–tv_70280: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70281–tv_70301: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 9 Episode 38, Past Imperfect, first broadcast 3 July 2007. Next candidate ID is tv_70281.
+2007, Pack 3008. Continue with Series 9 Episode 43, Bad Reputation, first broadcast 7 August 2007. Next candidate ID is tv_70302.
