@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | 71 questions · through 27 May |
+| 2008 | 3009 | 87 questions · through 24 June |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -500,6 +500,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 13 May | [S10E32 TKO](https://www.tvmaze.com/episodes/232368/holby-city-10x32-tko) | tv_70435, tv_70436, tv_70437, tv_70438 | Patients, Relationships, Staff storylines | Verify guest performer for Marty Pope and surgical outcome. |
 | 20 May | [S10E33 Any Port in a Storm](https://www.tvmaze.com/episodes/232369/holby-city-10x33-any-port-in-a-storm) | tv_70439, tv_70440, tv_70441 | Family relationships, Patients, Relationships | Verify full guest billing and Hannah's precise underlying diagnosis. |
 | 27 May | [S10E34 Send No Flowers](https://www.tvmaze.com/episodes/232370/holby-city-10x34-send-no-flowers) | tv_70442, tv_70443, tv_70444, tv_70445 | Medical cases, Patients | Verify guest performers, additional patient outcomes and exact filming sites. |
+| 03 Jun | [S10E35 Natural Justice](https://www.tvmaze.com/episodes/232371/holby-city-10x35-natural-justice) | tv_70446, tv_70447, tv_70448 | Medical cases, Production, Social services | Confirm exact operation for Max, guest cast and additional surgery outcomes. |
+| 10 Jun | [S10E36 Love You](https://www.tvmaze.com/episodes/232372/holby-city-10x36-love-you) | tv_70449, tv_70450, tv_70451 | Accidents, Staff storylines | Confirm additional clinical cases and precise road filming location. |
+| 18 Jun | [S10E37 Doctor's Dilemma](https://www.tvmaze.com/episodes/232373/holby-city-10x37-doctors-dilemma) | tv_70452, tv_70453, tv_70454, tv_70455 | Charity, Medical cases, Production | Confirm guest cast and Jac’s medication name; original sources do not specify it. |
+| 24 Jun | [S10E38 New Lands, New Beginnings](https://www.tvmaze.com/episodes/232374/holby-city-10x38-new-lands-new-beginnings) | tv_70456, tv_70457, tv_70458, tv_70459, tv_70460, tv_70461 | Family relationships, Medical cases, Overseas episodes, Production | BBC Scotland premiere reported as 23 June, national listing 24 June; precise filming sites and full guest billing outstanding. Overseas episode status verified; story location distinguished from filming site. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -545,10 +549,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70432–tv_70445: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70446–tv_70461: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 10 Episode 35, Natural Justice, first broadcast 3 June 2008. Next candidate ID is tv_70446.
+2008, Pack 3009. Continue with Series 10 Episode 39, Change of Heart, first broadcast 1 July 2008. Next candidate ID is tv_70462.
