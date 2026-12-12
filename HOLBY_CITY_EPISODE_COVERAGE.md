@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 102 questions · through 30 August |
+| 2011 | 3012 | 114 questions · through 27 September |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -687,6 +687,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 16 Aug | [S13E44 One of those Days](https://www.tvmaze.com/episodes/232540/holby-city-13x44-one-of-those-days) | tv_70949, tv_70950, tv_70951 | Medical cases, Patients, Production | Confirm snowboarder identity and clinical outcome, transplant patients and guest cast. |
 | 23 Aug | [S13E45 All Good Things](https://www.tvmaze.com/episodes/232541/holby-city-13x45-all-good-things) | tv_70952, tv_70953, tv_70954 | Bereavement, Hospital management, Staff storylines | Confirm St James’s operative patient and outcome, guest credits. |
 | 30 Aug | [S13E46 Big Lies, Little Lies](https://www.tvmaze.com/episodes/232542/holby-city-13x46-big-lies-little-lies) | tv_70955, tv_70956, tv_70957 | Medical education, Mental health, Production | Confirm Simone’s clinical treatment, additional patient cases, guest credits. |
+| 06 Sep | [S13E47 Who Needs Enemies](https://www.tvmaze.com/episodes/232543/holby-city-13x47-who-needs-enemies) | tv_70958, tv_70959, tv_70960 | Departures, Hospital management, Music | Confirm returning patient’s identity, surgical complications and guest performers. |
+| 13 Sep | [S13E48 Night Cover](https://www.tvmaze.com/episodes/232544/holby-city-13x48-night-cover) | tv_70961, tv_70962, tv_70963 | Music, Nursing, Staff storylines | Confirm Stephen’s actor and young patient’s name and outcome; writer attribution conflicts, held. |
+| 20 Sep | [S13E49 Broken](https://www.tvmaze.com/episodes/232545/holby-city-13x49-broken) | tv_70964, tv_70965, tv_70966 | Music, Patients | Confirm implant patient identity, Josh’s girlfriend and other guest cast. |
+| 27 Sep | [S13E50 Everything to Play For](https://www.tvmaze.com/episodes/232546/holby-city-13x50-everything-to-play-for) | tv_70967, tv_70968, tv_70969 | Medical cases, Medical ethics, Music | Confirm implant type, Josh’s clinical outcome and additional guest credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -812,10 +816,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70943–tv_70957: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70958–tv_70969: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 13 Episode 47, Who Needs Enemies, first broadcast 6 September 2011. Next candidate ID is tv_70958.
+2011, Pack 3012. Continue with Series 13 Episode 51, Oliver Twists, first broadcast 4 October 2011. Next candidate ID is tv_70970.
