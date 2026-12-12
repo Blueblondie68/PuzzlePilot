@@ -5,11 +5,11 @@
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 95,
-  "reviewedRoleEntries": 119,
+  "reviewedQuestions": 145,
+  "reviewedRoleEntries": 174,
   "totalQuestionsWithRoleDifferences": 217,
   "totalRoleEntries": 267,
-  "nextId": "music_21940",
+  "nextId": "music_22091",
   "policy": "Keep precise credit and context tags; only direct subject relevance qualifies for named quiz. Existing answer exclusions are preserved, including near-identical aliases. Co-subject proposals do not imply shared recording unless the stem supports it. No question text, answer or ID changed. These are additive/replacement proposals, not runtime changes.",
   "records": [
     {
@@ -1803,6 +1803,951 @@
       "proposedEligibility": {
         "Elton John": "eligible_on_content_review",
         "Spice Girls": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21940",
+      "question": "Who duetted with Elton John on I Know the Truth for the 1999 Aida concept album?",
+      "correctAnswer": "Janet Jackson",
+      "priorRoleTags": [
+        "Co-subject: Janet Jackson"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Janet Jackson"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct duet on concept album; partner answer exclusion retained.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Janet Jackson": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21941",
+      "question": "Which American vocal group recorded Not Me for the 1999 Aida concept album?",
+      "correctAnswer": "Boyz II Men",
+      "priorRoleTags": [
+        "Guest act: Boyz II Men"
+      ],
+      "proposedRoleTags": [
+        "Guest act: Boyz II Men",
+        "Co-subject artist: Boyz II Men"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific concept-album performance; contextual stem revision remains required for Elton eligibility.",
+      "proposedEligibility": {
+        "Elton John": "eligible_with_context_revision",
+        "Boyz II Men": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21942",
+      "question": "Which country singer recorded Amneris' Letter for the 1999 Aida concept album?",
+      "correctAnswer": "Shania Twain",
+      "priorRoleTags": [
+        "Guest vocalist: Shania Twain"
+      ],
+      "proposedRoleTags": [
+        "Guest vocalist: Shania Twain",
+        "Co-subject artist: Shania Twain"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific concept-album performance; retain prior context revision requirement.",
+      "proposedEligibility": {
+        "Elton John": "eligible_with_context_revision",
+        "Shania Twain": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21943",
+      "question": "Which singer performed Like Father, Like Son on the 1999 Aida concept album?",
+      "correctAnswer": "Lenny Kravitz",
+      "priorRoleTags": [
+        "Guest vocalist: Lenny Kravitz"
+      ],
+      "proposedRoleTags": [
+        "Guest vocalist: Lenny Kravitz",
+        "Co-subject artist: Lenny Kravitz"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific concept-album performance; retain prior context revision requirement.",
+      "proposedEligibility": {
+        "Elton John": "eligible_with_context_revision",
+        "Lenny Kravitz": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21944",
+      "question": "What was the Billboard Adult Contemporary chart peak of Written in the Stars by Elton John and LeAnn Rimes?",
+      "correctAnswer": "2",
+      "priorRoleTags": [
+        "Co-subject: LeAnn Rimes"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: LeAnn Rimes"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Chart peak of jointly credited recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "LeAnn Rimes": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21956",
+      "question": "Who sang with Elton John on It's Tough to Be a God on The Road to El Dorado soundtrack album?",
+      "correctAnswer": "Randy Newman",
+      "priorRoleTags": [
+        "Co-subject: Randy Newman"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Randy Newman"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct soundtrack duet; partner is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Randy Newman": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21962",
+      "question": "Which drummer returned to record with Elton John on the One Night Only live album in 2000?",
+      "correctAnswer": "Nigel Olsson",
+      "priorRoleTags": [
+        "Live musician: Nigel Olsson"
+      ],
+      "proposedRoleTags": [
+        "Live musician: Nigel Olsson"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific returning drummer credit, not generic association.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Nigel Olsson": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21963",
+      "question": "Who sang Your Song with Elton John on his 2000 One Night Only live album?",
+      "correctAnswer": "Ronan Keating",
+      "priorRoleTags": [
+        "Co-subject: Ronan Keating"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ronan Keating"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct live duet; partner answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ronan Keating": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21964",
+      "question": "Which singer joined Elton John for Saturday Night's Alright (For Fighting) on One Night Only?",
+      "correctAnswer": "Anastacia",
+      "priorRoleTags": [
+        "Co-subject: Anastacia"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Anastacia"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct live performance; partner answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Anastacia": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21965",
+      "question": "Which singer joined Elton John for I Guess That's Why They Call It the Blues on One Night Only?",
+      "correctAnswer": "Mary J. Blige",
+      "priorRoleTags": [
+        "Co-subject: Mary J. Blige"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Mary J. Blige"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct live performance; partner answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Mary J. Blige": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21966",
+      "question": "Which Canadian singer joined Elton John for Sad Songs (Say So Much) on One Night Only?",
+      "correctAnswer": "Bryan Adams",
+      "priorRoleTags": [
+        "Co-subject: Bryan Adams"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bryan Adams"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct live performance; partner answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bryan Adams": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21976",
+      "question": "At the 2001 Grammy Awards, whose chorus vocals did Elton John perform during Eminem's Stan?",
+      "correctAnswer": "Dido",
+      "priorRoleTags": [
+        "Co-subject: Eminem"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Eminem",
+        "Related artist: Dido"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Eminem and Elton performed together; Dido's original vocal is referenced, not a performance by her at this event.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Eminem": "eligible_on_content_review",
+        "Dido": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21990",
+      "question": "Which Elton John album was the first to feature both him and Bernie Taupin on its front cover?",
+      "correctAnswer": "The Captain & the Kid",
+      "priorRoleTags": [
+        "Related person: Bernie Taupin"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bernie Taupin"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Album cover directly depicts both; joint subject.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bernie Taupin": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21993",
+      "question": "Which US president is named in the opening track of The Captain & the Kid?",
+      "correctAnswer": "Richard Nixon",
+      "priorRoleTags": [
+        "Related person: Richard Nixon"
+      ],
+      "proposedRoleTags": [
+        "Related person: Richard Nixon"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Lyric reference, not musical collaboration.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Richard Nixon": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22010",
+      "question": "Who played bass in Elton John's Red Piano residency band?",
+      "correctAnswer": "Bob Birch",
+      "priorRoleTags": [
+        "Live musician: Bob Birch"
+      ],
+      "proposedRoleTags": [
+        "Live musician: Bob Birch"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific residency bass credit.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bob Birch": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22015",
+      "question": "Who produced Elton John and Leon Russell's 2010 album The Union?",
+      "correctAnswer": "T Bone Burnett",
+      "priorRoleTags": [
+        "Co-subject: Leon Russell"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Leon Russell",
+        "Producer: T Bone Burnett"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint album production credit; producer is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Leon Russell": "eligible_on_content_review",
+        "T Bone Burnett": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22017",
+      "question": "Which Canadian musician contributed vocals to Gone to Shiloh on The Union?",
+      "correctAnswer": "Neil Young",
+      "priorRoleTags": [
+        "Guest vocalist: Neil Young"
+      ],
+      "proposedRoleTags": [
+        "Guest vocalist: Neil Young",
+        "Co-subject artist: Neil Young",
+        "Co-subject artist: Leon Russell"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Guest vocal contribution to jointly credited album; Young answer exclusion retained.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Neil Young": "exclude_answer_giveaway",
+        "Leon Russell": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22023",
+      "question": "Which Neil Young song did Elton John and Leon Russell perform at the 2010 MusiCares tribute to Young?",
+      "correctAnswer": "Helpless",
+      "priorRoleTags": [
+        "Co-subject: Leon Russell"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Leon Russell",
+        "Related artist: Neil Young"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint performance of Young's song at tribute; no implication Young performed with them.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Leon Russell": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22024",
+      "question": "Which closing track on The Union did Leon Russell write as a tribute to Elton and manager Johnny Barbis?",
+      "correctAnswer": "In the Hands of Angels",
+      "priorRoleTags": [
+        "Related person: Johnny Barbis"
+      ],
+      "proposedRoleTags": [
+        "Related person: Johnny Barbis",
+        "Co-subject artist: Leon Russell"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Russell authored song; manager is dedicatee not performer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Leon Russell": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22025",
+      "question": "Which television programme featured the final performance of Elton John and Leon Russell's joint 2010–2011 concert run?",
+      "correctAnswer": "Saturday Night Live",
+      "priorRoleTags": [
+        "Co-subject: Leon Russell"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Leon Russell"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint concert run's final performance on television.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Leon Russell": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22026",
+      "question": "In which year did Elton John induct Leon Russell into the Rock and Roll Hall of Fame?",
+      "correctAnswer": "2011",
+      "priorRoleTags": [
+        "Related artist: Leon Russell"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Leon Russell"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Both directly involved in induction event; retain eligibility without implying recording collaboration.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Leon Russell": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22027",
+      "question": "Who duetted with Elton on Crocodile Rock for the Gnomeo & Juliet soundtrack?",
+      "correctAnswer": "Nelly Furtado",
+      "priorRoleTags": [
+        "Co-subject: Nelly Furtado"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Nelly Furtado"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct soundtrack duet; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Nelly Furtado": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22028",
+      "question": "Which singer duetted with Elton on Hello Hello in the film Gnomeo & Juliet, although the soundtrack album used his solo version?",
+      "correctAnswer": "Lady Gaga",
+      "priorRoleTags": [
+        "Co-subject: Lady Gaga"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Lady Gaga"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Film duet distinct from solo soundtrack recording; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Lady Gaga": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22030",
+      "question": "Which singer collaborated on the unused Gnomeo & Juliet song The Sky Is Falling?",
+      "correctAnswer": "Lily Allen",
+      "priorRoleTags": [
+        "Co-subject: Lily Allen"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Lily Allen"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Collaboration on unused song; no released-track claim.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Lily Allen": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22033",
+      "question": "Which Australian electronic music duo collaborated with Elton on Good Morning to the Night?",
+      "correctAnswer": "Pnau",
+      "priorRoleTags": [
+        "Co-subject: Pnau"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Pnau"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct credited project; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Pnau": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22035",
+      "question": "Which two members of Pnau share songwriting credits on Good Morning to the Night?",
+      "correctAnswer": "Nick Littlemore and Peter Mayes",
+      "priorRoleTags": [
+        "Co-subject: Pnau"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Pnau",
+        "Songwriter: Nick Littlemore",
+        "Songwriter: Peter Mayes"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific songwriting credits on collaborative project; individual answer exclusions.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Pnau": "eligible_on_content_review",
+        "Nick Littlemore": "exclude_answer_giveaway",
+        "Peter Mayes": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22038",
+      "question": "Which 1974 Elton John B-side is sampled at the start of Pnau's Black Icy Stare?",
+      "correctAnswer": "Cold Highway",
+      "priorRoleTags": [
+        "Co-subject: Pnau"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Pnau"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct sample identification within collaborative project.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Pnau": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22039",
+      "question": "Which soul musician played bass on Elton John's 2013 album The Diving Board?",
+      "correctAnswer": "Raphael Saadiq",
+      "priorRoleTags": [
+        "Guest musician: Raphael Saadiq"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: Raphael Saadiq",
+        "Co-subject artist: Raphael Saadiq"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific bass contribution; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Raphael Saadiq": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22040",
+      "question": "Which Motown percussionist contributed to The Diving Board?",
+      "correctAnswer": "Jack Ashford",
+      "priorRoleTags": [
+        "Guest musician: Jack Ashford",
+        "Related label: Motown"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: Jack Ashford",
+        "Related label: Motown"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific percussion contribution; Motown reference is contextual.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Jack Ashford": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22050",
+      "question": "Which song did Elton originally perform in tribute to Elizabeth Taylor during the Million Dollar Piano residency?",
+      "correctAnswer": "Blue Eyes",
+      "priorRoleTags": [
+        "Related actor: Elizabeth Taylor"
+      ],
+      "proposedRoleTags": [
+        "Related actor: Elizabeth Taylor"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Tribute recipient, not a musical performer in this question.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22052",
+      "question": "Which Kanye West track features Elton John on piano and backing vocals?",
+      "correctAnswer": "All of the Lights",
+      "priorRoleTags": [
+        "Co-subject: Kanye West"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Kanye West"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct piano and backing vocal contribution to his recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Kanye West": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22053",
+      "question": "Which Queens of the Stone Age track features Elton John playing piano?",
+      "correctAnswer": "Fairweather Friends",
+      "priorRoleTags": [
+        "Co-subject: Queens of the Stone Age"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Queens of the Stone Age"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct piano contribution to group recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Queens of the Stone Age": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22054",
+      "question": "On the title track of which 2013 Fall Out Boy album did Elton John sing?",
+      "correctAnswer": "Save Rock and Roll",
+      "priorRoleTags": [
+        "Co-subject: Fall Out Boy"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Fall Out Boy"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct vocal contribution to group recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Fall Out Boy": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22055",
+      "question": "Which track on Hurts' 2013 album Exile features Elton John on piano?",
+      "correctAnswer": "Help",
+      "priorRoleTags": [
+        "Co-subject: Hurts"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Hurts"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct piano contribution.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Hurts": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22056",
+      "question": "Which duet by Gary Barlow and Elton John was released as a UK single in January 2014?",
+      "correctAnswer": "Face to Face",
+      "priorRoleTags": [
+        "Co-subject: Gary Barlow"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Gary Barlow"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Jointly credited duet.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Gary Barlow": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22067",
+      "question": "Which two artists joined Elton John for the 2018 version of Bennie and the Jets on Revamp?",
+      "correctAnswer": "Pink and Logic",
+      "priorRoleTags": [
+        "Co-subject: Pink",
+        "Co-subject: Logic"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Pink",
+        "Co-subject artist: Logic"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Jointly credited reinterpretation; both collaborator answers excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Pink": "exclude_answer_giveaway",
+        "Logic": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22068",
+      "question": "Which band recorded We All Fall in Love Sometimes for the 2018 tribute album Revamp?",
+      "correctAnswer": "Coldplay",
+      "priorRoleTags": [
+        "Cover artist: Coldplay"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Coldplay",
+        "Co-subject artist: Coldplay"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific cover on official tribute project; not a duet.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Coldplay": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22069",
+      "question": "Which singer covered I Guess That's Why They Call It the Blues on Revamp?",
+      "correctAnswer": "Alessia Cara",
+      "priorRoleTags": [
+        "Cover artist: Alessia Cara"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Alessia Cara",
+        "Co-subject artist: Alessia Cara"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific cover recording; not a duet.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Alessia Cara": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22070",
+      "question": "Which group covered Someone Saved My Life Tonight for Revamp?",
+      "correctAnswer": "Mumford & Sons",
+      "priorRoleTags": [
+        "Cover artist: Mumford & Sons"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Mumford & Sons",
+        "Co-subject artist: Mumford & Sons"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific group cover; not a duet.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Mumford & Sons": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22071",
+      "question": "Which singer recorded Daniel for the 2018 tribute album Revamp?",
+      "correctAnswer": "Sam Smith",
+      "priorRoleTags": [
+        "Cover artist: Sam Smith"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Sam Smith",
+        "Co-subject artist: Sam Smith"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific cover recording; not a duet.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Sam Smith": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22072",
+      "question": "Which rapper and singer recorded Don't Go Breaking My Heart for Revamp?",
+      "correctAnswer": "Q-Tip and Demi Lovato",
+      "priorRoleTags": [
+        "Cover artist: Q-Tip",
+        "Cover artist: Demi Lovato"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Q-Tip",
+        "Cover artist: Demi Lovato",
+        "Co-subject artist: Q-Tip",
+        "Co-subject artist: Demi Lovato"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Cover jointly recorded by named artists; no Elton vocal implied.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Q-Tip": "exclude_answer_giveaway",
+        "Demi Lovato": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22073",
+      "question": "Which band recorded Goodbye Yellow Brick Road for the 2018 tribute album Revamp?",
+      "correctAnswer": "Queens of the Stone Age",
+      "priorRoleTags": [
+        "Cover artist: Queens of the Stone Age"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Queens of the Stone Age",
+        "Co-subject artist: Queens of the Stone Age"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific tribute cover; distinct from earlier direct piano collaboration.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Queens of the Stone Age": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22074",
+      "question": "Which singer covered Sorry Seems to Be the Hardest Word for Revamp?",
+      "correctAnswer": "Mary J. Blige",
+      "priorRoleTags": [
+        "Cover artist: Mary J. Blige"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Mary J. Blige",
+        "Co-subject artist: Mary J. Blige"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific tribute cover; distinct from live duet.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Mary J. Blige": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22077",
+      "question": "Which country singer performed the final track, Border Song, on Restoration?",
+      "correctAnswer": "Willie Nelson",
+      "priorRoleTags": [
+        "Cover artist: Willie Nelson"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Willie Nelson",
+        "Co-subject artist: Willie Nelson"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific country tribute cover and track position.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Willie Nelson": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22078",
+      "question": "Which two singers recorded This Train Don't Stop There Anymore on Restoration?",
+      "correctAnswer": "Rosanne Cash and Emmylou Harris",
+      "priorRoleTags": [
+        "Cover artist: Rosanne Cash",
+        "Cover artist: Emmylou Harris"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Rosanne Cash",
+        "Cover artist: Emmylou Harris",
+        "Co-subject artist: Rosanne Cash",
+        "Co-subject artist: Emmylou Harris"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint cover performance; both answer exclusions retained.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Rosanne Cash": "exclude_answer_giveaway",
+        "Emmylou Harris": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22079",
+      "question": "Which country duo recorded Take Me to the Pilot for Restoration?",
+      "correctAnswer": "Brothers Osborne",
+      "priorRoleTags": [
+        "Cover artist: Brothers Osborne"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Brothers Osborne",
+        "Co-subject artist: Brothers Osborne"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific tribute cover by duo.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Brothers Osborne": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22080",
+      "question": "Which song did Kacey Musgraves record for the 2018 Elton John tribute album Restoration?",
+      "correctAnswer": "Roy Rogers",
+      "priorRoleTags": [
+        "Cover artist: Kacey Musgraves"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Kacey Musgraves",
+        "Co-subject artist: Kacey Musgraves"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct cover-song identification; both subjects eligible.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Kacey Musgraves": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22081",
+      "question": "Which song did Dolly Parton and Rhonda Vincent record together for Restoration?",
+      "correctAnswer": "Please",
+      "priorRoleTags": [
+        "Cover artist: Dolly Parton",
+        "Cover artist: Rhonda Vincent"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Dolly Parton",
+        "Cover artist: Rhonda Vincent",
+        "Co-subject artist: Dolly Parton",
+        "Co-subject artist: Rhonda Vincent"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint cover by two singers; Elton songwriting/tribute relationship, no shared performance implied.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Dolly Parton": "eligible_on_content_review",
+        "Rhonda Vincent": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22088",
+      "question": "Which actor performed the duet (I'm Gonna) Love Me Again with Elton John for Rocketman?",
+      "correctAnswer": "Taron Egerton",
+      "priorRoleTags": [
+        "Co-subject: Taron Egerton"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Taron Egerton"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct film-song duet; partner answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Taron Egerton": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22089",
+      "question": "Which song did Taron Egerton sing with Elton John at his 2019 concert in Hove?",
+      "correctAnswer": "Your Song",
+      "priorRoleTags": [
+        "Co-subject: Taron Egerton"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Taron Egerton"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct joint concert performance; both subjects eligible.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Taron Egerton": "eligible_on_content_review"
       },
       "runtimeTest": "pending"
     }
