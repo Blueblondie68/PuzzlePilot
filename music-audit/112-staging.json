@@ -2249,7 +2249,12 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/112_discography",
+        "Primary subject: 112",
+        "Album: 112",
+        "Billboard 200",
+        "US Albums Chart",
+        "Debut albums"
       ],
       "dailyEligible": true
     },
@@ -2272,7 +2277,11 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/112_discography",
+        "Primary subject: 112",
+        "Album: Hot & Wet",
+        "Billboard 200",
+        "US Albums Chart"
       ],
       "dailyEligible": true
     },
@@ -2295,7 +2304,11 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/112_discography",
+        "Primary subject: 112",
+        "Album: Part III",
+        "US Top R&B/Hip-Hop Albums Chart",
+        "Number one albums"
       ],
       "dailyEligible": true
     },
@@ -2318,7 +2331,13 @@
         "Artist: 112",
         "R&B",
         "Certifications",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/112_discography",
+        "Primary subject: 112",
+        "Album: Pleasure & Pain",
+        "US certifications",
+        "Gold certification",
+        "2005",
+        "2000s"
       ],
       "dailyEligible": true
     },
@@ -2341,7 +2360,11 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/112_discography",
+        "Primary subject: 112",
+        "Song: Love Me",
+        "Billboard Hot 100",
+        "US Singles Chart"
       ],
       "dailyEligible": true
     },
@@ -2364,7 +2387,11 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/112_discography",
+        "Primary subject: 112",
+        "Song: Anywhere",
+        "Billboard Hot 100",
+        "US Singles Chart"
       ],
       "dailyEligible": true
     },
@@ -2387,7 +2414,11 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/112_discography",
+        "Primary subject: 112",
+        "Song: Come See Me",
+        "Billboard Hot 100",
+        "US Singles Chart"
       ],
       "dailyEligible": true
     },
@@ -2410,7 +2441,11 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/112_discography",
+        "Primary subject: 112",
+        "Song: Peaches & Cream",
+        "Billboard Hot 100",
+        "US Singles Chart"
       ],
       "dailyEligible": true
     },
@@ -2433,7 +2468,12 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/Dance_with_Me_(112_song)"
+        "Source: https://en.wikipedia.org/wiki/Dance_with_Me_(112_song)",
+        "Primary subject: 112",
+        "Song: Dance with Me",
+        "Flemish Ultratop Singles Chart",
+        "Belgian charts",
+        "Number one singles"
       ],
       "dailyEligible": true
     },
@@ -2456,7 +2496,12 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/notorious-big-ft-112-skys-the-limit/"
+        "Source: https://www.officialcharts.com/songs/notorious-big-ft-112-skys-the-limit/",
+        "Primary subject: 112",
+        "Song: Sky's the Limit",
+        "Co-subject artist: The Notorious B.I.G.",
+        "UK Singles Chart",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -2479,7 +2524,12 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://www.officialcharts.com/artist/1650/112/"
+        "Source: https://www.officialcharts.com/artist/1650/112/",
+        "Primary subject: 112",
+        "Album: 112",
+        "UK Official Hip Hop and R&B Albums Chart",
+        "1996",
+        "1990s"
       ],
       "dailyEligible": true
     },
@@ -2502,7 +2552,10 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/112-love-me/"
+        "Source: https://www.officialcharts.com/songs/112-love-me/",
+        "Primary subject: 112",
+        "Song: Love Me",
+        "UK Official Hip Hop and R&B Singles Chart"
       ],
       "dailyEligible": true
     },
@@ -2525,7 +2578,14 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.grammy.com/artists/112/14644/"
+        "Source: https://www.grammy.com/artists/112/14644/",
+        "Primary subject: 112",
+        "Song: I'll Be Missing You",
+        "Grammy Awards",
+        "Best Rap Performance by a Duo or Group",
+        "Hip-hop",
+        "1998",
+        "1990s"
       ],
       "dailyEligible": true
     },
@@ -2548,7 +2608,13 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.awardsandshows.com/features/mtv-vmas-1997-490.html"
+        "Source: https://www.awardsandshows.com/features/mtv-vmas-1997-490.html",
+        "Primary subject: 112",
+        "Song: I'll Be Missing You",
+        "MTV Video Music Awards",
+        "Best R&B Video",
+        "1997",
+        "1990s"
       ],
       "dailyEligible": true
     },
@@ -2571,7 +2637,12 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://youknowigotsoul.com/interview-q-parker-of-112-on-a-mission-to-reintroduce-himself-as-solo-artist"
+        "Source: https://youknowigotsoul.com/interview-q-parker-of-112-on-a-mission-to-reintroduce-himself-as-solo-artist",
+        "Primary subject: Q Parker",
+        "Related artist: 112",
+        "Album: The MANual",
+        "Label: Malaco",
+        "Solo debut albums"
       ],
       "dailyEligible": true
     },
@@ -2594,7 +2665,11 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://youknowigotsoul.com/interview-daron-jones-of-112-reinvents-90s-sound-with-current-influences-on-new-album"
+        "Source: https://youknowigotsoul.com/interview-daron-jones-of-112-reinvents-90s-sound-with-current-influences-on-new-album",
+        "Primary subject: Daron Jones",
+        "Related artist: 112",
+        "Album: Uncensored",
+        "Solo releases"
       ],
       "dailyEligible": true
     },
@@ -2617,7 +2692,11 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://www.allmusic.com/artist/slim-mn0000023160"
+        "Source: https://www.allmusic.com/artist/slim-mn0000023160",
+        "Primary subject: Slim",
+        "Related artist: 112",
+        "Album: Refueled",
+        "Solo releases"
       ],
       "dailyEligible": true
     },
@@ -2640,7 +2719,13 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://ratedrnb.com/2012/10/michael-keith-interview/"
+        "Source: https://ratedrnb.com/2012/10/michael-keith-interview/",
+        "Primary subject: Michael Keith",
+        "Related artist: 112",
+        "Album: Michael Keith",
+        "Solo releases",
+        "2008",
+        "2000s"
       ],
       "dailyEligible": true
     },
@@ -2663,7 +2748,13 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://pitchfork.com/reviews/albums/keyshia-cole-the-way-it-is/"
+        "Source: https://pitchfork.com/reviews/albums/keyshia-cole-the-way-it-is/",
+        "Primary subject: Daron Jones",
+        "Related artist: 112",
+        "Song: I Should Have Cheated",
+        "Co-subject artist: Keyshia Cole",
+        "Songwriting",
+        "Record producers"
       ],
       "dailyEligible": true
     },
@@ -2686,7 +2777,15 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/",
+        "Primary subject: Daron Jones",
+        "Related artist: 112",
+        "Person: Soni Jones",
+        "Family relationships",
+        "Music business",
+        "Interviews",
+        "2012",
+        "2010s"
       ],
       "dailyEligible": true
     },
@@ -2709,7 +2808,14 @@
         "Artist: 112",
         "R&B",
         "Tours",
-        "Source: https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour"
+        "Source: https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour",
+        "Primary subject: 112",
+        "Tour: Room 112 Tour",
+        "Place: Akron",
+        "Ohio",
+        "US concerts",
+        "2025",
+        "2020s"
       ],
       "dailyEligible": true
     },
@@ -2732,7 +2838,11 @@
         "Artist: 112",
         "R&B",
         "EPs",
-        "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/"
+        "Source: https://ratedrnb.com/2020/09/stream-112-new-ep-forever/",
+        "Primary subject: 112",
+        "EP: Forever",
+        "Song: For Us",
+        "Missing words: titles"
       ],
       "dailyEligible": true
     },
@@ -2755,7 +2865,13 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/112_(album)"
+        "Source: https://en.wikipedia.org/wiki/112_(album)",
+        "Primary subject: 112",
+        "Album: 112",
+        "Song: Now That We're Done",
+        "Person: Wanya Morris",
+        "Related artist: Boyz II Men",
+        "Record producers"
       ],
       "dailyEligible": true
     },
@@ -2778,7 +2894,12 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/112_(album)"
+        "Source: https://en.wikipedia.org/wiki/112_(album)",
+        "Primary subject: 112",
+        "Song: Cupid",
+        "Person: Daron Jones",
+        "Person: Arnold Hennings",
+        "Record producers"
       ],
       "dailyEligible": true
     },
@@ -2800,8 +2921,11 @@
         "112",
         "Artist: 112",
         "R&B",
-        "Missing title",
-        "Source: https://en.wikipedia.org/wiki/112_(album)"
+        "Missing words: titles",
+        "Source: https://en.wikipedia.org/wiki/112_(album)",
+        "Primary subject: 112",
+        "Album: 112",
+        "Song: Call My Name"
       ],
       "dailyEligible": true
     },
@@ -2824,7 +2948,11 @@
         "Artist: 112",
         "R&B",
         "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/112_(album)"
+        "Source: https://en.wikipedia.org/wiki/112_(album)",
+        "Primary subject: 112",
+        "Song: Call My Name",
+        "Person: Hal David",
+        "Person: Burt Bacharach"
       ],
       "dailyEligible": true
     },
@@ -2846,8 +2974,11 @@
         "112",
         "Artist: 112",
         "R&B",
-        "Missing title",
-        "Source: https://en.wikipedia.org/wiki/112_(album)"
+        "Missing words: titles",
+        "Source: https://en.wikipedia.org/wiki/112_(album)",
+        "Primary subject: 112",
+        "Album: 112",
+        "Song: Can I Touch You"
       ],
       "dailyEligible": true
     },
@@ -2870,7 +3001,12 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/112_(album)"
+        "Source: https://en.wikipedia.org/wiki/112_(album)",
+        "Primary subject: 112",
+        "Album: 112",
+        "Song: Come See Me",
+        "Person: Tim & Bob",
+        "Record producers"
       ],
       "dailyEligible": true
     },
@@ -2893,7 +3029,12 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)",
+        "Primary subject: 112",
+        "Album: Part III",
+        "Song: Do What You Gotta Do",
+        "Co-subject artist: R. Kelly",
+        "Record producers"
       ],
       "dailyEligible": true
     },
@@ -2916,7 +3057,12 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)",
+        "Primary subject: 112",
+        "Album: Part III",
+        "Song: Player",
+        "Person: Daron Jones",
+        "Songwriting"
       ],
       "dailyEligible": true
     },
@@ -2938,8 +3084,11 @@
         "112",
         "Artist: 112",
         "R&B",
-        "Missing title",
-        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+        "Missing words: titles",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)",
+        "Primary subject: 112",
+        "Album: Part III",
+        "Song: All I Want Is You"
       ],
       "dailyEligible": true
     },
@@ -2961,8 +3110,12 @@
         "112",
         "Artist: 112",
         "R&B",
-        "Missing title",
-        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+        "Missing words: titles",
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)",
+        "Primary subject: 112",
+        "Album: Part III",
+        "Song: Still in Love",
+        "Track listings"
       ],
       "dailyEligible": true
     },
@@ -2985,7 +3138,14 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet",
+        "Primary subject: 112",
+        "Album: Hot & Wet",
+        "Song: Hot & Wet",
+        "Co-subject artist: Ludacris",
+        "Co-subject artist: Chingy",
+        "Remixes",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -3007,8 +3167,11 @@
         "112",
         "Artist: 112",
         "R&B",
-        "Missing title",
-        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+        "Missing words: titles",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet",
+        "Primary subject: 112",
+        "Album: Hot & Wet",
+        "Song: Knock U Down"
       ],
       "dailyEligible": true
     },
@@ -3030,8 +3193,12 @@
         "112",
         "Artist: 112",
         "R&B",
-        "Missing title",
-        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+        "Missing words: titles",
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet",
+        "Primary subject: 112",
+        "Album: Hot & Wet",
+        "Song: I Belong to You",
+        "Interludes"
       ],
       "dailyEligible": true
     },
@@ -3054,7 +3221,12 @@
         "Artist: 112",
         "R&B",
         "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "Primary subject: 112",
+        "Album: Pleasure & Pain",
+        "Song: Last to Know",
+        "Co-subject artist: Usher",
+        "Person: Usher Raymond"
       ],
       "dailyEligible": true
     },
@@ -3077,7 +3249,12 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "Primary subject: 112",
+        "Album: Pleasure & Pain",
+        "Song: My Mistakes",
+        "Person: The Track Boyz",
+        "Record producers"
       ],
       "dailyEligible": true
     },
@@ -3100,7 +3277,12 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "Primary subject: 112",
+        "Album: Pleasure & Pain",
+        "Song: If I Hit",
+        "Co-subject artist: T.I.",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -3123,7 +3305,12 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "Primary subject: 112",
+        "Album: Pleasure & Pain",
+        "Song: The Way",
+        "Co-subject artist: Jermaine Dupri",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -3146,7 +3333,12 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "Primary subject: 112",
+        "Album: Pleasure & Pain",
+        "Song: Last to Know",
+        "Person: Mario Winans",
+        "Record producers"
       ],
       "dailyEligible": true
     },
@@ -3169,7 +3361,14 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.upi.com/Archives/1997/01/30/Maxwell-112-lead-Soul-Train-nominees/6532854600400/"
+        "Source: https://www.upi.com/Archives/1997/01/30/Maxwell-112-lead-Soul-Train-nominees/6532854600400/",
+        "Primary subject: 112",
+        "Song: Only You",
+        "Soul Train Music Awards",
+        "Best R&B/Soul Single",
+        "Nominations",
+        "1997",
+        "1990s"
       ],
       "dailyEligible": true
     },
@@ -3192,7 +3391,12 @@
         "Artist: 112",
         "R&B",
         "Awards",
-        "Source: https://www.upi.com/Archives/1997/01/30/Maxwell-112-lead-Soul-Train-nominees/6532854600400/"
+        "Source: https://www.upi.com/Archives/1997/01/30/Maxwell-112-lead-Soul-Train-nominees/6532854600400/",
+        "Primary subject: 112",
+        "Soul Train Music Awards",
+        "Nominations",
+        "1997",
+        "1990s"
       ],
       "dailyEligible": true
     },
@@ -3215,7 +3419,13 @@
         "Artist: 112",
         "R&B",
         "EPs",
-        "Source: https://music.apple.com/us/album/forever/1530292822"
+        "Source: https://music.apple.com/us/album/forever/1530292822",
+        "Primary subject: 112",
+        "EP: Forever",
+        "Track listings",
+        "Interludes",
+        "2020",
+        "2020s"
       ],
       "dailyEligible": true
     },
@@ -3238,7 +3448,15 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://media.rhino.com/press-release/faith-evans-and-notorious-big-king-i-available-may-19"
+        "Source: https://media.rhino.com/press-release/faith-evans-and-notorious-big-king-i-available-may-19",
+        "Primary subject: 112",
+        "Album: The King & I",
+        "Song: Crazy (Interlude)",
+        "Co-subject artist: Faith Evans",
+        "Co-subject artist: The Notorious B.I.G.",
+        "Hip-hop",
+        "2017",
+        "2010s"
       ],
       "dailyEligible": true
     },
@@ -3261,7 +3479,13 @@
         "Artist: 112",
         "R&B",
         "Rarities",
-        "Source: https://en.wikipedia.org/wiki/112_(album)"
+        "Source: https://en.wikipedia.org/wiki/112_(album)",
+        "Primary subject: 112",
+        "Album: 112",
+        "Song: Erase the Day",
+        "Person: Al B. Sure!",
+        "Person: Daron Jones",
+        "Unreleased recordings"
       ],
       "dailyEligible": true
     },
@@ -3284,7 +3508,13 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://www.qobuz.com/us-en/album/hurt-no-more-mario-winans/b04r4r3t1dpqa"
+        "Source: https://www.qobuz.com/us-en/album/hurt-no-more-mario-winans/b04r4r3t1dpqa",
+        "Primary subject: Slim",
+        "Related artist: 112",
+        "Album: Hurt No More",
+        "Song: You Knew",
+        "Co-subject artist: Mario Winans",
+        "Guest vocals"
       ],
       "dailyEligible": true
     },
@@ -3307,7 +3537,14 @@
         "Artist: 112",
         "R&B",
         "Tours",
-        "Source: https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour"
+        "Source: https://news.livenationentertainment.com/news/live-nation-urban-announces-room-112-tour",
+        "Primary subject: 112",
+        "Tour: Room 112 Tour",
+        "Place: Atlanta",
+        "US concerts",
+        "2025",
+        "2026",
+        "2020s"
       ],
       "dailyEligible": true
     },
@@ -3330,7 +3567,11 @@
         "Artist: 112",
         "R&B",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)",
+        "Primary subject: 112",
+        "Album: Part III",
+        "Edition: The Gold Remix Edition",
+        "Bonus discs"
       ],
       "dailyEligible": true
     },
@@ -3353,7 +3594,13 @@
         "Artist: 112",
         "R&B",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)",
+        "Primary subject: 112",
+        "Song: Anywhere",
+        "Co-subject artist: Lil' Zane",
+        "Co-subject artist: Shyne",
+        "Bonus tracks",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -3376,7 +3623,13 @@
         "Artist: 112",
         "R&B",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)",
+        "Primary subject: 112",
+        "Song: It's Over Now",
+        "Co-subject artist: Lil' Zane",
+        "Co-subject artist: G. Dep",
+        "Bonus tracks",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -3399,7 +3652,12 @@
         "Artist: 112",
         "R&B",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Part_III_(112_album)",
+        "Primary subject: 112",
+        "Song: Peaches & Cream",
+        "Co-subject artist: Ludacris",
+        "Bonus tracks",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -3422,7 +3680,11 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Room_112"
+        "Source: https://en.wikipedia.org/wiki/Room_112",
+        "Primary subject: 112",
+        "Album: Room 112",
+        "Song: For Awhile",
+        "Co-subject artist: Faith Evans"
       ],
       "dailyEligible": true
     },
@@ -3445,7 +3707,12 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Room_112"
+        "Source: https://en.wikipedia.org/wiki/Room_112",
+        "Primary subject: 112",
+        "Album: Room 112",
+        "Person: J-Dub",
+        "Record producers",
+        "Track listings"
       ],
       "dailyEligible": true
     },
@@ -3468,7 +3735,11 @@
         "Artist: 112",
         "R&B",
         "Songwriting",
-        "Source: https://en.wikipedia.org/wiki/Room_112"
+        "Source: https://en.wikipedia.org/wiki/Room_112",
+        "Primary subject: 112",
+        "Album: Room 112",
+        "Song: Love Me",
+        "Co-subject artist: Luther Vandross"
       ],
       "dailyEligible": true
     },
@@ -3491,7 +3762,12 @@
         "Artist: 112",
         "R&B",
         "Production",
-        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet",
+        "Primary subject: 112",
+        "Album: Hot & Wet",
+        "Song: Say Yes",
+        "Person: Dre & Vidal",
+        "Record producers"
       ],
       "dailyEligible": true
     },
@@ -3514,7 +3790,12 @@
         "Artist: 112",
         "R&B",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet",
+        "Primary subject: 112",
+        "Song: Na Na Na Na",
+        "Co-subject artist: Damian Marley",
+        "Related artist: Bob Marley",
+        "Reggae"
       ],
       "dailyEligible": true
     },
@@ -3537,7 +3818,12 @@
         "Artist: 112",
         "R&B",
         "Remixes",
-        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet"
+        "Source: https://en.wikipedia.org/wiki/Hot_%26_Wet",
+        "Primary subject: 112",
+        "Song: Na Na Na Na",
+        "Co-subject artist: Lady Saw",
+        "Dancehall",
+        "Reggae"
       ],
       "dailyEligible": true
     },
@@ -3560,7 +3846,12 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "Primary subject: 112",
+        "Album: Pleasure & Pain",
+        "Song: Closing the Club",
+        "Co-subject artist: Three 6 Mafia",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -3583,7 +3874,11 @@
         "Artist: 112",
         "R&B",
         "Samples",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "Primary subject: 112",
+        "Song: U Already Know",
+        "Song: Can We Fall in Love Again",
+        "Related artist: Phyllis Hyman"
       ],
       "dailyEligible": true
     },
@@ -3606,7 +3901,14 @@
         "Artist: 112",
         "R&B",
         "Samples",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "Primary subject: 112",
+        "Album: Pleasure & Pain",
+        "Song: The Way",
+        "Song: Change the Game",
+        "Related artist: Jay-Z",
+        "Interpolations",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -3629,7 +3931,12 @@
         "Artist: 112",
         "R&B",
         "Samples",
-        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)"
+        "Source: https://en.wikipedia.org/wiki/Pleasure_%26_Pain_(112_album)",
+        "Primary subject: 112",
+        "Song: That's How Close We Are",
+        "Song: That Sweet Woman of Mine",
+        "Related artist: Leon Haywood",
+        "Soul music"
       ],
       "dailyEligible": true
     },
@@ -3652,7 +3959,10 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/112-peaches-cream/"
+        "Source: https://www.officialcharts.com/songs/112-peaches-cream/",
+        "Primary subject: 112",
+        "Song: Peaches & Cream",
+        "UK Official Dance Singles Chart"
       ],
       "dailyEligible": true
     },
@@ -3675,7 +3985,10 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://www.officialcharts.com/songs/112-peaches-cream/"
+        "Source: https://www.officialcharts.com/songs/112-peaches-cream/",
+        "Primary subject: 112",
+        "Song: Peaches & Cream",
+        "UK Official Hip Hop and R&B Singles Chart"
       ],
       "dailyEligible": true
     },
@@ -3698,7 +4011,12 @@
         "Artist: 112",
         "R&B",
         "EPs",
-        "Source: https://music.apple.com/us/album/forever/1530292822"
+        "Source: https://music.apple.com/us/album/forever/1530292822",
+        "Primary subject: 112",
+        "EP: Forever",
+        "Release dates",
+        "2020",
+        "2020s"
       ],
       "dailyEligible": true
     },
@@ -3721,7 +4039,14 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://www.allmusic.com/artist/slim-mn0000023160"
+        "Source: https://www.allmusic.com/artist/slim-mn0000023160",
+        "Primary subject: Slim",
+        "Related artist: 112",
+        "Album: Love's Crazy",
+        "Song: So Fly",
+        "Co-subject artist: Yung Joc",
+        "Co-subject artist: Shawty Lo",
+        "Hip-hop"
       ],
       "dailyEligible": true
     },
@@ -3744,7 +4069,13 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://www.allmusic.com/artist/slim-mn0000023160"
+        "Source: https://www.allmusic.com/artist/slim-mn0000023160",
+        "Primary subject: Slim",
+        "Related artist: 112",
+        "Album: Refueled",
+        "Label: Shanachie",
+        "2016",
+        "2010s"
       ],
       "dailyEligible": true
     },
@@ -3767,7 +4098,12 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://youknowigotsoul.com/interview-q-parker-of-112-on-a-mission-to-reintroduce-himself-as-solo-artist"
+        "Source: https://youknowigotsoul.com/interview-q-parker-of-112-on-a-mission-to-reintroduce-himself-as-solo-artist",
+        "Primary subject: Q Parker",
+        "Related artist: 112",
+        "Album: The MANual",
+        "Song: Show You How",
+        "Lead singles"
       ],
       "dailyEligible": true
     },
@@ -3790,7 +4126,12 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://www.urbanmag-online.com/q-parker-announces-24-7-evolution-of-romance-vol-two-ahead-of-30-year-music-milestone/"
+        "Source: https://www.urbanmag-online.com/q-parker-announces-24-7-evolution-of-romance-vol-two-ahead-of-30-year-music-milestone/",
+        "Primary subject: Q Parker",
+        "Related artist: 112",
+        "Album: Evolution of Romance, Volume One",
+        "2025",
+        "2020s"
       ],
       "dailyEligible": true
     },
@@ -3813,7 +4154,12 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://music.apple.com/us/album/evolution-of-romance-volume-2-24-7/6827761059"
+        "Source: https://music.apple.com/us/album/evolution-of-romance-volume-2-24-7/6827761059",
+        "Primary subject: Q Parker",
+        "Related artist: 112",
+        "Album: 24/7: Evolution of Romance, Volume Two",
+        "2026",
+        "2020s"
       ],
       "dailyEligible": true
     },
@@ -3836,7 +4182,14 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/",
+        "Primary subject: Daron Jones",
+        "Related artist: 112",
+        "Album: Re-invention",
+        "Interviews",
+        "Independent releases",
+        "2012",
+        "2010s"
       ],
       "dailyEligible": true
     },
@@ -3859,7 +4212,14 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/",
+        "Primary subject: Daron Jones",
+        "Related artist: 112",
+        "Company: DPS Productions",
+        "Music business",
+        "Interviews",
+        "2012",
+        "2010s"
       ],
       "dailyEligible": true
     },
@@ -3882,7 +4242,13 @@
         "Artist: 112",
         "R&B",
         "Tours",
-        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/"
+        "Source: https://theboxhouston.com/8973901/daron-jones-talks-112-reunion-where-rb-groups-have-gone/",
+        "Primary subject: 112",
+        "Person: Daron Jones",
+        "Place: Atlantic City",
+        "Reunion concerts",
+        "2012",
+        "2010s"
       ],
       "dailyEligible": true
     },
@@ -3905,7 +4271,13 @@
         "Artist: 112",
         "R&B",
         "Collaborations",
-        "Source: https://shop.mnrk.com/products/q-mike-slim-daron"
+        "Source: https://shop.mnrk.com/products/q-mike-slim-daron",
+        "Primary subject: 112",
+        "Album: Q, Mike, Slim, Daron",
+        "Co-subject artist: Faith Evans",
+        "Interludes",
+        "2017",
+        "2010s"
       ],
       "dailyEligible": true
     },
@@ -3928,7 +4300,12 @@
         "Artist: 112",
         "R&B",
         "Albums",
-        "Source: https://music.apple.com/us/album/q-mike-slim-daron/1293342573"
+        "Source: https://music.apple.com/us/album/q-mike-slim-daron/1293342573",
+        "Primary subject: 112",
+        "Album: Q, Mike, Slim, Daron",
+        "Track listings",
+        "2017",
+        "2010s"
       ],
       "dailyEligible": true
     },
@@ -3950,8 +4327,13 @@
         "112",
         "Artist: 112",
         "R&B",
-        "Missing title",
-        "Source: https://tidal.com/magazine/article/112-q-slim-mike-daron-album/1-45701"
+        "Missing words: titles",
+        "Source: https://tidal.com/magazine/article/112-q-slim-mike-daron-album/1-45701",
+        "Primary subject: 112",
+        "Album: Q, Mike, Slim, Daron",
+        "Song: Simple & Plain",
+        "2017",
+        "2010s"
       ],
       "dailyEligible": true
     },
@@ -3974,7 +4356,13 @@
         "Artist: 112",
         "R&B",
         "Remixes",
-        "Source: https://djmag.com/news/honeyluv-remixes-112s-rb-classic-dance-me-listen"
+        "Source: https://djmag.com/news/honeyluv-remixes-112s-rb-classic-dance-me-listen",
+        "Primary subject: 112",
+        "Song: Dance with Me",
+        "Co-subject artist: HoneyLuv",
+        "Dance music",
+        "2026",
+        "2020s"
       ],
       "dailyEligible": true
     },
@@ -3997,7 +4385,14 @@
         "Artist: 112",
         "R&B",
         "Solo",
-        "Source: https://ratedrnb.com/2026/12/q-parker-evolution-of-romance-volume-two/"
+        "Source: https://ratedrnb.com/2026/12/q-parker-evolution-of-romance-volume-two/",
+        "Primary subject: Q Parker",
+        "Related artist: 112",
+        "Song: All Night Affair",
+        "Person: Rico Love",
+        "Record producers",
+        "2026",
+        "2020s"
       ],
       "dailyEligible": true
     },
@@ -4020,7 +4415,15 @@
         "Artist: 112",
         "R&B",
         "Videos",
-        "Source: https://thisisrnb.com/2020/09/112-celebrates-one-billion-career-streams/"
+        "Source: https://thisisrnb.com/2020/09/112-celebrates-one-billion-career-streams/",
+        "Primary subject: 112",
+        "Song: Spend It All",
+        "Song: For Us",
+        "Song: Looking for Love",
+        "Place: Georgia",
+        "Music video locations",
+        "2020",
+        "2020s"
       ],
       "dailyEligible": true
     },
@@ -4042,8 +4445,11 @@
         "112",
         "Artist: 112",
         "R&B",
-        "Missing title",
-        "Source: https://open.spotify.com/album/2n917UxTt01h0WFw4skif5"
+        "Missing words: titles",
+        "Source: https://open.spotify.com/album/2n917UxTt01h0WFw4skif5",
+        "Primary subject: 112",
+        "EP: Forever",
+        "Song: Looking for Love"
       ],
       "dailyEligible": true
     },
@@ -4066,7 +4472,12 @@
         "Artist: 112",
         "R&B",
         "Charts",
-        "Source: https://en.wikipedia.org/wiki/112_discography"
+        "Source: https://en.wikipedia.org/wiki/112_discography",
+        "Primary subject: 112",
+        "Song: Dance with Me",
+        "ARIA certifications",
+        "Platinum certification",
+        "Australia"
       ],
       "dailyEligible": true
     },
@@ -4089,7 +4500,13 @@
         "Artist: 112",
         "R&B",
         "History",
-        "Source: https://en.wikipedia.org/wiki/112_(album)"
+        "Source: https://en.wikipedia.org/wiki/112_(album)",
+        "Primary subject: 112",
+        "Person: Courtney Sills",
+        "Person: Kevin Wales",
+        "Previous band names",
+        "Music management",
+        "Early career"
       ],
       "dailyEligible": true
     }
@@ -4255,8 +4672,8 @@
   ],
   "comprehensiveTaggingReview": {
     "date": "2026-12-12",
-    "scope": "First 80 of 161 written staging records individually reviewed from stored prompts, answers and source metadata, not fresh factual verification. All 143 non-held written records match master Pack 873 by ID, prompt and correct answer; 18 existing source-held drafts absent from master.",
-    "reviewedCount": 80,
+    "scope": "All 161 written staging records individually reviewed from stored prompts, answers and source metadata, not fresh factual verification. All 143 non-held written records match master Pack 873 by ID, prompt and correct answer; 18 existing source-held drafts absent from master.",
+    "reviewedCount": 161,
     "totalWritten": 161,
     "masterWritten": 143,
     "sourceHeld": [
@@ -4279,7 +4696,7 @@
       "music_21053",
       "music_21056"
     ],
-    "nextId": "music_20976",
+    "nextId": null,
     "decisions": [
       {
         "id": "music_20896",
@@ -5180,14 +5597,993 @@
           "112": "eligible_on_content_review"
         },
         "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20976",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20977",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20978",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20979",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20980",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20981",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20982",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20983",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20984",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20985",
+        "primarySubject": "112",
+        "coSubjects": [
+          "The Notorious B.I.G."
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "The Notorious B.I.G.": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20986",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification"
+        },
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20987",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification"
+        },
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20988",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20989",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20990",
+        "primarySubject": "Q Parker",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification",
+          "Q Parker": "hold_source_verification"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20991",
+        "primarySubject": "Daron Jones",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Daron Jones": "exclude_answer_giveaway"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20992",
+        "primarySubject": "Slim",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Slim": "exclude_answer_giveaway"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20993",
+        "primarySubject": "Michael Keith",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Michael Keith": "eligible_on_content_review"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20994",
+        "primarySubject": "Daron Jones",
+        "coSubjects": [
+          "Keyshia Cole"
+        ],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification",
+          "Daron Jones": "hold_source_verification",
+          "Keyshia Cole": "hold_source_verification"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20995",
+        "primarySubject": "Daron Jones",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Daron Jones": "eligible_on_content_review"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20996",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20997",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20998",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Boyz II Men"
+        ],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_20999",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21000",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21001",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21002",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21003",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21004",
+        "primarySubject": "112",
+        "coSubjects": [
+          "R. Kelly"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "R. Kelly": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21005",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21006",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21007",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21008",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Ludacris",
+          "Chingy"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Ludacris": "eligible_on_content_review",
+          "Chingy": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21009",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21010",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21011",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Usher"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Usher": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21012",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21013",
+        "primarySubject": "112",
+        "coSubjects": [
+          "T.I."
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "T.I.": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21014",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Jermaine Dupri"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Jermaine Dupri": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21015",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21016",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21017",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21018",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21019",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Faith Evans",
+          "The Notorious B.I.G."
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification",
+          "Faith Evans": "hold_source_verification",
+          "The Notorious B.I.G.": "hold_source_verification"
+        },
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21020",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification"
+        },
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21021",
+        "primarySubject": "Slim",
+        "coSubjects": [
+          "Mario Winans"
+        ],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification",
+          "Slim": "hold_source_verification",
+          "Mario Winans": "hold_source_verification"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21022",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21023",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21024",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Lil' Zane",
+          "Shyne"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Lil' Zane": "eligible_on_content_review",
+          "Shyne": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21025",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Lil' Zane",
+          "G. Dep"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Lil' Zane": "eligible_on_content_review",
+          "G. Dep": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21026",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Ludacris"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Ludacris": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21027",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Faith Evans"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Faith Evans": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21028",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21029",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Luther Vandross"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Luther Vandross": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21030",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21031",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Damian Marley"
+        ],
+        "relatedConnections": [
+          "Related artist: Bob Marley"
+        ],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Damian Marley": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21032",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Lady Saw"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Lady Saw": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21033",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Three 6 Mafia"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Three 6 Mafia": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21034",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Phyllis Hyman"
+        ],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21035",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Jay-Z"
+        ],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21036",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Leon Haywood"
+        ],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21037",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21038",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21039",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21040",
+        "primarySubject": "Slim",
+        "coSubjects": [
+          "Yung Joc",
+          "Shawty Lo"
+        ],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Slim": "eligible_on_content_review",
+          "Yung Joc": "eligible_on_content_review",
+          "Shawty Lo": "exclude_answer_giveaway"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21041",
+        "primarySubject": "Slim",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Slim": "eligible_on_content_review"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21042",
+        "primarySubject": "Q Parker",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification",
+          "Q Parker": "hold_source_verification"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21043",
+        "primarySubject": "Q Parker",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Q Parker": "eligible_on_content_review"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21044",
+        "primarySubject": "Q Parker",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Q Parker": "exclude_answer_giveaway"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21045",
+        "primarySubject": "Daron Jones",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Daron Jones": "eligible_on_content_review"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21046",
+        "primarySubject": "Daron Jones",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Daron Jones": "eligible_on_content_review"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21047",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21048",
+        "primarySubject": "112",
+        "coSubjects": [
+          "Faith Evans"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Faith Evans": "exclude_answer_giveaway"
+        },
+        "coSubjectExclusionReason": "Selected collaborator is included in the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21049",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21050",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21051",
+        "primarySubject": "112",
+        "coSubjects": [
+          "HoneyLuv"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "HoneyLuv": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21052",
+        "primarySubject": "Q Parker",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: 112"
+        ],
+        "namedArtistEligibility": {
+          "112": "hold",
+          "Q Parker": "eligible_on_content_review"
+        },
+        "reason": "Separate solo project rather than a group release or performance.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21053",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification"
+        },
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21054",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21055",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review"
+        },
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21056",
+        "primarySubject": "112",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "hold_source_verification"
+        },
+        "sourceHold": "Existing source hold preserved; not approved for integration.",
+        "runtimeTest": "pending"
       }
     ],
-    "status": "Partial content-level review; 81 written records and related Pack 160 remain.",
-    "validation": "Non-tag fields preserved; unique written IDs, four distinct choices and correct-answer membership, case-insensitive unique reviewed tags and master prompt/answer matches checked. Unreviewed records and validation array unchanged.",
+    "status": "Written content-level review completed; related Pack 160, factual and runtime checks and picture sourcing outstanding.",
+    "validation": "All non-tag fields preserved; unique written IDs, four distinct choices, correct-answer membership, case-insensitive unique tags, master prompt/answer matches and source holds checked. Previous batch and validation array unchanged.",
     "terminology": "Primary subject, Co-subject artist and Related roles; legacy tags retained; runtime recognition unproven.",
     "outstanding": [
-      "Continue from music_20976; review related Pack 160, picture candidate and remaining records.",
-      "Existing source holds retained; independent factual/semantic, visual and runtime checks pending."
-    ]
+      "Review related Pack 160.",
+      "Existing source holds retained; independent factual/semantic, licensed image sourcing and runtime checks pending."
+    ],
+    "pictureReview": {
+      "status": "No reusable licensed image confirmed in existing candidate metadata; no picture question in master Pack 873. Image research remains open.",
+      "runtimeTest": "not applicable until candidate approved"
+    }
   }
 }
