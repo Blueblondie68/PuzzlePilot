@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 126 questions · through 25 October |
+| 2011 | 3012 | 145 questions · through 29 November |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -695,6 +695,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 11 Oct | [S13E52 PS Elliot](https://www.tvmaze.com/episodes/232548/holby-city-13x52-ps-elliot) | tv_70973, tv_70974, tv_70975 | Music, Patients, Relationships | Confirm Sunil’s ultimate clinical outcome, crash filming site and full guest cast. |
 | 18 Oct | [S14E01 Keep On Keeping On](https://www.tvmaze.com/episodes/232549/holby-city-14x01-keep-on-keeping-on) | tv_70976, tv_70977, tv_70978 | Hospital management, Nursing, Production | Confirm patient case and Elizabeth family details, additional credits. |
 | 25 Oct | [S14E02 Culture Shock](https://www.tvmaze.com/episodes/232550/holby-city-14x02-culture-shock) | tv_70979, tv_70980, tv_70981 | Cast, Production, Staff storylines | Confirm scan diagnosis, patient outcome and guest performers. |
+| 01 Nov | [S14E03 Shame](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_70982, tv_70983, tv_70984 | Staff storylines, Medical research, Medical cases | Verify hearing outcome and research details. |
+| 08 Nov | [S14E04 Under the Skin](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_70985, tv_70986, tv_70987, tv_70988 | Cast, Medical cases, Paediatrics, Medical training | Verify Freya’s diagnosis and procedure. |
+| 15 Nov | [S14E05 Devil in the Detail](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_70989, tv_70990, tv_70991, tv_70992 | Medical ethics, Nursing, Fostering, Production | Verify Stephen’s discharge and patient credits. |
+| 22 Nov | [S14E06 No Shortcuts](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_70993, tv_70994, tv_70995, tv_70996 | Conferences, Medical cases, Relationships | Verify theatre outcome and pregnancy case. |
+| 29 Nov | [S14E07 See You on the Ice](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_70997, tv_70998, tv_70999, tv_71000 | Guest cast, Relationships, Hospital management, Production | Verify Rose’s outcome and trauma patient. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -824,10 +829,36 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70970–tv_70981: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+### November 2011 eligibility review
+
+Episode and date checked against the series guide. Related names and answer-bearing tags are excluded from independent quiz selection in this proposal. Gameplay testing and additional corroboration pending.
+
+| ID | Focus | Related only | Named quiz |
+| --- | --- | --- | --- |
+| tv_70982 | Staff storylines | Michael Spence | Holby City only |
+| tv_70983 | Medical research | Jac Naylor, Oliver Valentine | Holby City only |
+| tv_70984 | Medical cases | Michael Spence, Ric Griffin | Holby City only |
+| tv_70985 | Cast | Luc Hemingway, Actor: Joseph Millson | Holby City only |
+| tv_70986 | Medical cases | Eddi McKee | Holby City only |
+| tv_70987 | Paediatrics | Jac Naylor, Elliot Hope, Freya | Holby City only |
+| tv_70988 | Medical training | Oliver Valentine, Dan Hamilton | Holby City only |
+| tv_70989 | Medical ethics | Michael Spence | Holby City only |
+| tv_70990 | Nursing | Stephen Hopewell | Holby City only |
+| tv_70991 | Fostering | Jac Naylor, Freya, Sahira Shah | Holby City only |
+| tv_70992 | Production | Writer: Marc Pye, Writer: Martha Hillier | Holby City only |
+| tv_70993 | Conferences | Dan Hamilton, Oliver Valentine, Ric Griffin, Location: Miami | Holby City only |
+| tv_70994 | Medical cases | Antoine Malick, Michael Spence | Holby City only |
+| tv_70995 | Medical cases | Oliver Valentine, Ric Griffin | Holby City only |
+| tv_70996 | Relationships | Greg Douglas, Sahira Shah | Holby City only |
+| tv_70997 | Guest cast | Rose Stanley, Actor: Lauren Crace | Holby City only |
+| tv_70998 | Relationships | Chrissie Williams, Greg Douglas, Dan Hamilton | Holby City only |
+| tv_70999 | Hospital management | Sahira Shah, Henrik Hanssen | Holby City only |
+| tv_71000 | Production | Writer: Dana Fainaru | Holby City only |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 14 Episode 3, Shame, first broadcast 1 November 2011. Next candidate ID is tv_70982.
+2011, Pack 3012. S14E08 The Hand That Bites, 6 December 2011. Next candidate ID is tv_71001.
