@@ -19,7 +19,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
-| 2010 | 3011 | 40 questions · through 30 March |
+| 2010 | 3011 | 52 questions · through 27 April |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
@@ -607,6 +607,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 16 Mar | [S12E24 Faith No More](https://www.tvmaze.com/episodes/232465/holby-city-12x24-faith-no-more) | tv_70731, tv_70732, tv_70733 | Production, Relationships | 15/16 March regional listings differ; confirm original BBC schedule and clinical cases. |
 | 23 Mar | [S12E25 Tipping Point](https://www.tvmaze.com/episodes/232466/holby-city-12x25-tipping-point) | tv_70734, tv_70735 | Departures, Legal matters | 22/23 March listings differ; confirm schedule, guest cast and outcomes. |
 | 30 Mar | [S12E26 Enemies Closer](https://www.tvmaze.com/episodes/232467/holby-city-12x26-enemies-closer) | tv_70736, tv_70737, tv_70738 | Character arrivals, Guest cast, Medical cases | Confirm additional patient identities and original nurse billing; Paula's transplant follows in April. |
+| 06 Apr | [S12E27 For the Greater Good](https://www.tvmaze.com/episodes/232468/holby-city-12x27-for-the-greater-good) | tv_70739, tv_70740, tv_70741 | Departures, Hospital management, Production | Confirm guest medical cases and Vanessa’s departure context. |
+| 13 Apr | [S12E28 Bette Davis Eyes](https://www.tvmaze.com/episodes/232469/holby-city-12x28-bette-davis-eyes) | tv_70742, tv_70743, tv_70744 | Births, Landmark episodes, Medical cases | 500th episode verified; 12/13 April date differs by source. Confirm baby’s original billing and other guest cases. |
+| 20 Apr | [S12E29 X-Y Factor](https://www.tvmaze.com/episodes/232470/holby-city-12x29-x-y-factor) | tv_70745, tv_70746, tv_70747 | Birthdays, Guest cast, Production | 19/20 April date discrepancy. Confirm precise operative complication and further guest performers. |
+| 27 Apr | [S12E30 What Goes Around](https://www.tvmaze.com/episodes/232471/holby-city-12x30-what-goes-around) | tv_70748, tv_70749, tv_70750 | Family relationships, Pregnancy, Production | 25/27 April date discrepancy. Confirm half-sister and grandfather names and actors, other clinical outcomes. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -698,10 +702,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70725–tv_70738: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70739–tv_70750: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2010, Pack 3011. Continue with Series 12 Episode 27, For the Greater Good, first broadcast 6 April 2010. Next candidate ID is tv_70739.
+2010, Pack 3011. Continue with Series 12 Episode 31, Apply Some Pressure, first broadcast 4 May 2010. Next candidate ID is tv_70751.
