@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | Reserved |
+| 2007 | 3008 | 22 questions · through 30 January |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -417,6 +417,17 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2006). The result is already tested in Casualty Pack 1178, which names Holby City among the nominees.
 
+## 2007 · Pack 3008
+
+| Original UK broadcast | Episode and evidence | Question IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 02 Jan | [S09E12 I Know Thee Not](https://www.tvmaze.com/episodes/232296/holby-city-9x12-i-know-thee-not) | tv_70166, tv_70167, tv_70168 | Career, Medical storylines, Production | Verify individual clinical cases and guest credits. |
+| 04 Jan | [S09E13 The Games People Play](https://www.tvmaze.com/episodes/232297/holby-city-9x13-the-games-people-play) | tv_70169 | Investigation | Detailed patient summaries and guest credits still required; UK broadcast indexed. |
+| 09 Jan | [S09E14 The End of the World As We Know It](https://www.tvmaze.com/episodes/232298/holby-city-9x14-the-end-of-the-world-as-we-know-it) | tv_70170, tv_70171, tv_70172 | Guest cast, Medical cases, Pregnancy | Verify Najat’s outcome, David’s surgical outcome and estate filming location. |
+| 16 Jan | [S09E15 Face Value](https://www.tvmaze.com/episodes/232299/holby-city-9x15-face-value) | tv_70173, tv_70174, tv_70175, tv_70176 | Career, Medical cases, Travel | Verify the delivery outcome and Luke and Zoe’s recoveries. |
+| 23 Jan | [S09E16 Feast or Famine](https://www.tvmaze.com/episodes/232300/holby-city-9x16-feast-or-famine) | tv_70177, tv_70178, tv_70179, tv_70180, tv_70181, tv_70182 | Guest cast, Medical cases, Patient outcomes, Pregnancy | Verify other patient recoveries and original location of household explosion. |
+| 30 Jan | [S09E17 Into the Dark](https://www.tvmaze.com/episodes/232301/holby-city-9x17-into-the-dark) | tv_70183, tv_70184, tv_70185, tv_70186, tv_70187 | Guest cast, Medical cases, Relationships, Staff storylines | Verify Karen’s surgical outcome and Claire’s diagnosis spelling. |
+
 ## Comprehensive tagging and subject eligibility
 
 12 December 2026 · tv_70060–tv_70064: individually reviewed primary programme, UK year, decade, series, episode, relevant people, roles and storyline or production classifications. Related people are distinguished from primary programme. No genuine cross-programme co-subjects, seasonal, picture or missing-word tags apply to these five questions. Each answer is distinct from the primary programme; character, actor and director answer tags are related only and must be excluded from subject selection where they reveal the answer. Selected episode title also reveals none of these answers. Runtime subject-filter testing remains pending deployment. Existing 1,379 questions require individual retrospective tag and eligibility review before programme sign-off.
@@ -429,10 +440,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70131–tv_70165: each question reviewed for primary programme, episode, year, decade, individually relevant people, medical or production detail, and incidental location where applicable. Related subjects are distinguished and answer-identifying tags must not be eligible quiz subjects. Neither the programme nor episode title reveals any answer. No applicable co-subjects, picture or missing-word classifications. Runtime eligibility testing remains pending.
 
+12 December 2026 · tv_70166–tv_70187: individual primary programme, year, decade, episode, medical storyline, guest cast, locations, seasonal and career tags reviewed. Related people and locations distinguished from primary subject. Programme and episode selection expose no correct answer. Answer-identifying related tags require filter exclusion; runtime testing remains pending. No pictures, missing words or genuine co-subjects apply.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 9 Episode 12, I Know Thee Not, first broadcast 2 January 2007. Next candidate ID is tv_70166.
+2007, Pack 3008. Continue with Series 9 Episode 18, Blood Ties, first broadcast 6 February 2007. Next candidate ID is tv_70188.
