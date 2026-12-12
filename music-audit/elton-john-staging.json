@@ -37684,6 +37684,461 @@
           "Cilla Black portraitCandidates: plans not playable question records"
         ],
         "limitations": "Other branches, root-level staging files, uninspected source manifests and nonstandard arrays remain outside scope; unnumbered older records cannot pass ID checks. Semantic paraphrases and title-only references not ruled out."
+      },
+      "separateBranchBatch1": {
+        "date": "2026-12-12",
+        "scope": "15 separate artist audit pack arrays parsed and compared against 668 Elton written IDs and normalized stems; direct full artist names searched in stems and correct answers.",
+        "sources": [
+          {
+            "branch": "tom-jones-audit",
+            "pack": 2000,
+            "blobSha": "4ecbddf21a2e2cfc457f82b56f1c6185eed22f3d",
+            "questionCount": 413,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "cliff-richard-audit",
+            "pack": 2002,
+            "blobSha": "e3debdddc4a721ebdb7b7c8804eb9c2ae5f61fdb",
+            "questionCount": 554,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "david-bowie-audit",
+            "pack": 850,
+            "blobSha": "2b9174cc2217fbe5d0bd89ff7415643be88efadd",
+            "questionCount": 542,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "adele-audit",
+            "pack": 2011,
+            "blobSha": "9c43bbc5ef6e78e5ad777900e8582708c2aa230b",
+            "questionCount": 323,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "amy-winehouse-audit",
+            "pack": 2012,
+            "blobSha": "92903533283fe022d800f609e65a711e6dd34cda",
+            "questionCount": 231,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "abc-audit",
+            "pack": 2014,
+            "blobSha": "d5ee3422971c0552a6c40d3236521b631bf9a1f2",
+            "questionCount": 164,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "aerosmith-audit",
+            "pack": 2020,
+            "blobSha": "644013ae4ef92b81b42a43913ec8141897cef5e5",
+            "questionCount": 457,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "a-perfect-circle-audit",
+            "pack": 2018,
+            "blobSha": "263256631ca9770e3a8611bf490c1f2f187882d7",
+            "questionCount": 137,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "acdc-audit",
+            "pack": 2019,
+            "blobSha": "317e645ef1e39159bd0d7b9a83773917156793ef",
+            "questionCount": 300,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "alexandra-burke-audit",
+            "pack": 2013,
+            "blobSha": "dad09506fdf63590e12d523cd9c66af1103bcc03",
+            "questionCount": 101,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "alessandra-audit",
+            "pack": 2009,
+            "blobSha": "bfb8dd9eae3706159598505285baf94d9bd71592",
+            "questionCount": 56,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "benson-boone-audit",
+            "pack": 2005,
+            "blobSha": "89507bc3918414af7d4b05c7956498a1eef8fe89",
+            "questionCount": 93,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "dasha-audit",
+            "pack": 2001,
+            "blobSha": "4f068c28c324cdb7e1992435543f853367a53799",
+            "questionCount": 80,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "noisettes-audit",
+            "pack": 2010,
+            "blobSha": "2ac41bd978429641555d98e8029dd3f2c1a3d041",
+            "questionCount": 111,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "branch": "alex-warren-audit",
+            "pack": 2003,
+            "blobSha": "50389e370c6abd436f7ba60ad2ede56ac0761d77",
+            "questionCount": 102,
+            "idClashes": 0,
+            "exactStems": 0,
+            "directAliasMatches": 0
+          }
+        ],
+        "questionsCompared": 3664,
+        "limitations": "Other branches, picture-specific arrays and paraphrase or title-only duplicates not covered."
+      },
+      "parallelEltonAudit": {
+        "date": "2026-12-12",
+        "branch": "elton-john-tag-audit",
+        "packBlobSha": "cc403f28ad803c9e1f4882de44232aafa8e36a5d",
+        "reviewBlobSha": "e85e06493c696ad824bfab96be1d518276d347e4",
+        "masterBlobSha": "e24a77ae30328904f8a835472a76ef378b7370bf",
+        "records": 673,
+        "writtenCoreMatches": 668,
+        "pictureCoreMatches": 5,
+        "writtenTagListsDiffer": 668,
+        "allNonTagFieldsMatchMaster": true,
+        "flaggedReviewEntries": [
+          {
+            "id": "music_21603",
+            "section": "Answer giveaway — exclude from matching named subject; retain mixed quizzes",
+            "baseline": "exclude_answer_giveaway",
+            "proposed": "exclude_answer_giveaway",
+            "reason": "Existing decision agrees with hold or exclusion.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "musicpic_00143",
+            "section": "Answer giveaway — exclude from matching named subject; retain mixed quizzes",
+            "baseline": "exclude_answer_giveaway",
+            "proposed": "exclude_answer_giveaway",
+            "reason": "Existing decision agrees with hold or exclusion.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "musicpic_00144",
+            "section": "Answer giveaway — exclude from matching named subject; retain mixed quizzes",
+            "baseline": "hold",
+            "proposed": "hold",
+            "reason": "Existing decision agrees with hold or exclusion.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "musicpic_00145",
+            "section": "Answer giveaway — exclude from matching named subject; retain mixed quizzes",
+            "baseline": "eligible_on_content_review",
+            "proposed": "eligible_content_runtime_hold",
+            "reason": "Band-member image is eligible by content, but keep runtime held pending depicted-person and topic selector tests.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "musicpic_00146",
+            "section": "Answer giveaway — exclude from matching named subject; retain mixed quizzes",
+            "baseline": "eligible_on_content_review",
+            "proposed": "eligible_content_runtime_hold",
+            "reason": "Band-member image is eligible by content, but keep runtime held pending depicted-person and topic selector tests.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "musicpic_00147",
+            "section": "Answer giveaway — exclude from matching named subject; retain mixed quizzes",
+            "baseline": "eligible_on_content_review",
+            "proposed": "eligible_content_runtime_hold",
+            "reason": "Band-member image is eligible by content, but keep runtime held pending depicted-person and topic selector tests.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21676",
+            "section": "Incidental connections — hold from dedicated Elton quiz pending selector rules",
+            "baseline": "hold",
+            "proposed": "hold",
+            "reason": "Existing decision agrees with hold or exclusion.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21760",
+            "section": "Incidental connections — hold from dedicated Elton quiz pending selector rules",
+            "baseline": "hold",
+            "proposed": "hold",
+            "reason": "Existing decision agrees with hold or exclusion.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21850",
+            "section": "Incidental connections — hold from dedicated Elton quiz pending selector rules",
+            "baseline": "hold",
+            "proposed": "hold",
+            "reason": "Existing decision agrees with hold or exclusion.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22103",
+            "section": "Incidental connections — hold from dedicated Elton quiz pending selector rules",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_related_only",
+            "reason": "Tested fact concerns another act, cover or album-specific achievement; review direct Elton contribution before inclusion.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22197",
+            "section": "Incidental connections — hold from dedicated Elton quiz pending selector rules",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_related_only",
+            "reason": "Tested fact concerns another act, cover or album-specific achievement; review direct Elton contribution before inclusion.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22203",
+            "section": "Incidental connections — hold from dedicated Elton quiz pending selector rules",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_related_only",
+            "reason": "Already covered by conditional featured-sample policy.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22204",
+            "section": "Incidental connections — hold from dedicated Elton quiz pending selector rules",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_related_only",
+            "reason": "Tested fact concerns another act, cover or album-specific achievement; review direct Elton contribution before inclusion.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21925",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21938",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21941",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21942",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21943",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21947",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21950",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21951",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21978",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21997",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21998",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22001",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22002",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22003",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22004",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22005",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22006",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22007",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22213",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22216",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22217",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22218",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22219",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22220",
+            "section": "Theatre / film cross-category — route or review before named artist selection",
+            "baseline": "eligible_on_content_review",
+            "proposed": "hold_cross_category_review",
+            "reason": "Review production/cast/venue/award fact for direct songwriter or recording relevance versus incidental theatre/film connection; no automatic exclusion from mixed quizzes.",
+            "runtimeTest": "pending"
+          }
+        ],
+        "proposedChanges": 31,
+        "status": "Integration conflict explicitly recorded; do not overwrite or merge competing tag lists automatically. Reconcile individual roles and tags, preserving relevant tags and source references. Existing sample policy overlaps counted only once. All holds conditional; no runtime approval."
       }
     }
   }
