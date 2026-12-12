@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | Reserved |
+| 2008 | 3009 | 14 questions · through 29 January |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -473,6 +473,15 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 11 Dec | [S10E09 The Reckoning](https://www.tvmaze.com/episodes/232345/holby-city-10x09-the-reckoning) | tv_70365, tv_70366, tv_70367 | Family, Medical storylines, Production | Verify individual clinical cases and original guest billing. |
 | 19 Dec | [S10E10 Into the Void](https://www.tvmaze.com/episodes/232346/holby-city-10x10-into-the-void) | tv_70368, tv_70369, tv_70370 | Medical cases, Medical storylines, Patient outcomes | Verify Izzy’s outcome in the next episode and further patient outcomes. |
 | 27 Dec | [S10E11 Elliot's Wonderful Life](https://www.tvmaze.com/episodes/232347/holby-city-10x11-elliots-wonderful-life) | tv_70371, tv_70372, tv_70373, tv_70374 | Film, Guest cast, Production, Seasonal | Verify exterior filming location and full alternative-reality guest cast. |
+## 2008 · Pack 3009
+
+| Original UK broadcast | Episode and evidence | Question IDs | Coverage | Further research |
+| --- | --- | --- | --- | --- |
+| 01 Jan | [S10E12 For Your Consideration](https://www.tvmaze.com/episodes/232348/holby-city-10x12-for-your-consideration) | tv_70375, tv_70376, tv_70377 | Friendship, Staff storylines | Verify individual clinical cases and original guest credits. |
+| 08 Jan | [S10E13 Queen of Hearts](https://www.tvmaze.com/episodes/232349/holby-city-10x13-queen-of-hearts) | tv_70378, tv_70379, tv_70380 | Career, Medical storylines, Production | Verify Paul’s diagnosis and the clinical outcome. |
+| 15 Jan | [S10E14 Stolen](https://www.tvmaze.com/episodes/232350/holby-city-10x14-stolen) | tv_70381, tv_70382, tv_70383, tv_70384 | Arrivals, Medical storylines, Setting | Verify Heather’s procedure outcome and other patient cases. |
+| 22 Jan | [S10E15 Physician, Heal Thyself](https://www.tvmaze.com/episodes/232351/holby-city-10x15-physician-heal-thyself) | tv_70385, tv_70386 | Family, Production | Verify Joseph’s brother’s diagnosis, surgery and guest cast. |
+| 29 Jan | [S10E16 The Key Is Fear](https://www.tvmaze.com/episodes/232352/holby-city-10x16-the-key-is-fear) | tv_70387, tv_70388 | Production, Staff storylines | Verify other clinical cases and guest cast. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -508,10 +517,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70362–tv_70374: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70375–tv_70388: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 10 Episode 12, For Your Consideration, first broadcast 1 January 2008. Next candidate ID is tv_70375.
+2008, Pack 3009. Continue with Series 10 Episode 17, Final Cut, first broadcast 5 February 2008. Next candidate ID is tv_70389.
