@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | 151 questions · through 28 August |
+| 2007 | 3008 | 165 questions · through 25 September |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -456,6 +456,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Aug | [S09E44 Damned If You Do](https://www.tvmaze.com/episodes/232328/holby-city-9x44-damned-if-you-do) | tv_70306, tv_70307, tv_70308, tv_70309 | Guest cast, Medical technology, Production, Relationships | Verify trial recruitment and other patient cases; guest credit confirmed. |
 | 21 Aug | [S09E45 Old Wounds](https://www.tvmaze.com/episodes/232329/holby-city-9x45-old-wounds) | tv_70310, tv_70311, tv_70312 | Career, Medical ethics, Production | Verify patient identity, clinical outcomes and guest credits. |
 | 28 Aug | [S09E46 Guilt by Association](https://www.tvmaze.com/episodes/232330/holby-city-9x46-guilt-by-association) | tv_70313, tv_70314, tv_70315, tv_70316 | Medical cases, Medical ethics, Production, Relationships | Verify Hannah’s treatment outcome and patient safeguarding details. |
+| 04 Sep | [S09E47 Friends Reunited](https://www.tvmaze.com/episodes/232331/holby-city-9x47-friends-reunited) | tv_70317, tv_70318, tv_70319 | Family, Medical cases, Production | Verify child’s name, original guest cast and clinical outcome. |
+| 11 Sep | [S09E48 Trial and Retribution](https://www.tvmaze.com/episodes/232332/holby-city-9x48-trial-and-retribution) | tv_70320, tv_70321, tv_70322 | Medical research, Relationships, Safeguarding | Verify affected patient’s name and the precise trial failure details and recovery. |
+| 18 Sep | [S09E49 Lovers and Madmen](https://www.tvmaze.com/episodes/232333/holby-city-9x49-lovers-and-madmen) | tv_70323, tv_70324, tv_70325, tv_70326 | Family, Medical research, Production, Relationships | Verify individual patient cases and legal outcome. |
+| 25 Sep | [S09E50 My Aim Is True](https://www.tvmaze.com/episodes/232334/holby-city-9x50-my-aim-is-true) | tv_70327, tv_70328, tv_70329, tv_70330 | Family, Production | Verify original will details, individual patient cases and guest credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -483,10 +487,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70302–tv_70316: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70317–tv_70330: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 9 Episode 47, Friends Reunited, first broadcast 4 September 2007. Next candidate ID is tv_70317.
+2007, Pack 3008. Continue with Series 9 Episode 51, Duty of Care (Part One), first broadcast 2 October 2007. Next candidate ID is tv_70331.
