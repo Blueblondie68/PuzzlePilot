@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | 94 questions · through 31 May |
+| 2007 | 3008 | 115 questions · through 28 June |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -443,6 +443,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 17 May | [S09E31 Trust](https://www.tvmaze.com/episodes/232315/holby-city-9x31-trust) | tv_70244, tv_70245, tv_70246 | Family, Relationships, Safeguarding | Verify additional clinical cases, guest credits and foster placement timeline. |
 | 24 May | [S09E32 The Human Jungle](https://www.tvmaze.com/episodes/232316/holby-city-9x32-the-human-jungle) | tv_70247, tv_70248, tv_70249, tv_70250, tv_70251, tv_70252, tv_70253 | Career, Family, Medical cases, Music, Patient outcomes, Returns | Verify the individual neonatal care decisions and Macy’s outcome. |
 | 31 May | [S09E33 An Affair to Forget](https://www.tvmaze.com/episodes/232317/holby-city-9x33-an-affair-to-forget) | tv_70254, tv_70255, tv_70256, tv_70257, tv_70258, tv_70259 | Career, Guest cast, Medical cases, Relationships | Verify the fire location, Isaac’s intensive care outcome and additional cast credits. |
+| 07 Jun | [S09E34 Another Country](https://www.tvmaze.com/episodes/232318/holby-city-9x34-another-country) | tv_70260, tv_70261, tv_70262, tv_70263, tv_70264, tv_70265 | Career, Medical cases, Patient outcomes, Staff storylines, Weddings | Verify Esther’s postoperative recovery, Dale’s full injuries and crash filming location. |
+| 14 Jun | [S09E35 Close Relations](https://www.tvmaze.com/episodes/232319/holby-city-9x35-close-relations) | tv_70266, tv_70267, tv_70268, tv_70269, tv_70270, tv_70271, tv_70272, tv_70273 | Departures, Guest cast, Medical cases, Relationships | Verify accident location, guest credits and outcomes for Conrad and Celeste. |
+| 21 Jun | [S09E36 Something's Gotta Give](https://www.tvmaze.com/episodes/232320/holby-city-9x36-somethings-gotta-give) | tv_70274, tv_70275, tv_70276 | Medical storylines, Relationships, Returns | Verify individual clinical cases and original credits. |
+| 28 Jun | [S09E37 Countdown](https://www.tvmaze.com/episodes/232321/holby-city-9x37-countdown) | tv_70277, tv_70278, tv_70279, tv_70280 | Medical cases, Patient outcomes, Staff storylines | Verify Stuart’s final diagnosis and outcome, and other patients and original credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -464,10 +468,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70238–tv_70259: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70260–tv_70280: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 9 Episode 34, Another Country, first broadcast 7 June 2007. Next candidate ID is tv_70260.
+2007, Pack 3008. Continue with Series 9 Episode 38, Past Imperfect, first broadcast 3 July 2007. Next candidate ID is tv_70281.
