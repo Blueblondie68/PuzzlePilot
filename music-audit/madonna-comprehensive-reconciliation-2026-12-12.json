@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 105 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 145 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 105,
-    "remaining": 424
+    "reviewed": 145,
+    "remaining": 384
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22365",
+  "nextId": "music_22405",
   "records": [
     {
       "id": "music_22260",
@@ -4954,7 +4954,32 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Shanghai Surprise",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Shanghai Surprise",
+          "Book: Faraday's Flowers",
+          "Author: Tony Kenrick",
+          "Literary adaptations",
+          "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+          "Cross-category: Film",
+          "Cross-category: Books",
+          "Related actor: Madonna",
+          "Adapted novels",
+          "Primary subject: Shanghai Surprise"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Shanghai Surprise": "eligible_on_content_review",
+          "Tony Kenrick": "eligible_on_content_review"
+        },
+        "reason": "Tests the source novel of a feature film, not Madonna's music. Preserve the film routing; Tony Kenrick is the named author and directly relevant to the adaptation.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22366",
@@ -4981,7 +5006,37 @@
         "Related artist: George Harrison",
         "Related artist: Vicki Brown"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "George Harrison",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Film: Shanghai Surprise",
+          "Related song: Shanghai Surprise",
+          "Related artist: George Harrison",
+          "Related artist: Vicki Brown",
+          "Duets",
+          "Film soundtracks",
+          "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+          "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise",
+          "Cross-category: Film",
+          "Soundtrack performers",
+          "Co-subject artist: George Harrison",
+          "Co-subject artist: Vicki Brown",
+          "Vocal collaborations",
+          "Primary subject: George Harrison"
+        ],
+        "eligibility": {
+          "Madonna": "hold_related_only",
+          "George Harrison": "eligible_on_content_review",
+          "Vicki Brown": "exclude_answer_giveaway",
+          "Shanghai Surprise": "eligible_on_content_review"
+        },
+        "reason": "Tests a duet by Harrison and Brown; Madonna's connection is acting in the film only.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22367",
@@ -5006,7 +5061,35 @@
         "Related composer: Michael Kamen",
         "Related artist: George Harrison"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "George Harrison",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Film: Shanghai Surprise",
+          "Related composer: Michael Kamen",
+          "Related artist: George Harrison",
+          "Film scores",
+          "Film soundtracks",
+          "Source: https://www.michaelkamen.com/catalogue/shanghai-surprise",
+          "Cross-category: Film",
+          "Film composers",
+          "Co-subject artist: George Harrison",
+          "Co-subject artist: Michael Kamen",
+          "Composer: Michael Kamen",
+          "Primary subject: George Harrison"
+        ],
+        "eligibility": {
+          "Madonna": "hold_related_only",
+          "George Harrison": "eligible_on_content_review",
+          "Michael Kamen": "exclude_answer_giveaway",
+          "Shanghai Surprise": "eligible_on_content_review"
+        },
+        "reason": "Tests film-score collaboration between Harrison and Kamen, not a Madonna musical contribution.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22368",
@@ -5028,7 +5111,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Who's That Girl World Tour",
+          "Japan",
+          "Tour opening shows",
+          "1987",
+          "1980s",
+          "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+          "Tour locations",
+          "Live performances",
+          "International concerts",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tour opening country directly concerns Madonna's 1987 live performances.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22369",
@@ -5050,7 +5157,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Who's That Girl World Tour",
+          "Venue: Roundhay Park",
+          "UK concerts",
+          "1987",
+          "1980s",
+          "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+          "Leeds",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests venue for the first UK concert of the specified tour; preserve the UK scope.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22370",
@@ -5074,7 +5205,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Who's That Girl World Tour",
+          "Venue: Wembley Stadium",
+          "London",
+          "UK concerts",
+          "1987",
+          "1980s",
+          "Source: https://mlvc.co.uk/performance-live/whos-that-girl-tour/",
+          "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+          "Live performances",
+          "Tour locations",
+          "Concert venues",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the London venue for the three shows, not stadium sport.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22371",
@@ -5095,7 +5252,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Who's That Girl World Tour",
+          "Song: Open Your Heart",
+          "Setlists",
+          "Opening songs",
+          "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+          "1987",
+          "1980s",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the tour's opening song, directly tied to Madonna's setlist.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22372",
@@ -5118,7 +5298,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Who's That Girl World Tour",
+          "Song: Holiday",
+          "Setlists",
+          "Closing songs",
+          "1987",
+          "1980s",
+          "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+          "Live performances",
+          "Tour closing songs",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests closing number of the specified tour rather than the original single release.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22373",
@@ -5141,7 +5345,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: Ciao Italia: Live from Italy",
+          "Tour: Who's That Girl World Tour",
+          "Italy",
+          "Live performances",
+          "1988",
+          "1980s",
+          "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Home video",
+          "1987",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "1988 concert video documents Madonna's 1987 performances; keep performance and release years distinguishable.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22374",
@@ -5163,7 +5393,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: Who's That Girl: Live in Japan",
+          "Tour: Who's That Girl World Tour",
+          "Tokyo",
+          "Japan",
+          "Filming locations",
+          "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+          "1987",
+          "1980s",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests filming location of Madonna's Japanese concert video, rather than general geography.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22375",
@@ -5186,7 +5442,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: Ciao Italia: Live from Italy",
+          "Tour: Who's That Girl World Tour",
+          "Turin",
+          "Florence",
+          "Italy",
+          "Filming locations",
+          "Source: https://drownedmadonna.com/tours/whos-that-girl-tour",
+          "1987",
+          "1980s",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the two Italian concert locations used for the video; preserve the paired answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22376",
@@ -5211,7 +5494,34 @@
         "Remixer: Bruce Forest",
         "Remixer: Frank Heller"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Album: You Can Dance",
+          "Song: Everybody",
+          "Remixer: Bruce Forest",
+          "Remixer: Frank Heller",
+          "Recording credits",
+          "Source: https://drownedmadonna.com/albums/you-can-dance",
+          "1987",
+          "1980s",
+          "Remixing credits",
+          "Remix albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Bruce Forest": "exclude_answer_giveaway",
+          "Frank Heller": "exclude_answer_giveaway"
+        },
+        "reason": "Specific two-person remix credit; either remixer's named selection would reveal part of the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22377",
@@ -5236,7 +5546,34 @@
         "Remixer: Steve Thompson",
         "Remixer: Michael Barbiero"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Album: You Can Dance",
+          "Song: Over and Over",
+          "Remixer: Steve Thompson",
+          "Remixer: Michael Barbiero",
+          "Audio mixing",
+          "Source: https://drownedmadonna.com/albums/you-can-dance",
+          "1987",
+          "1980s",
+          "Mixing credits",
+          "Remix albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Steve Thompson": "exclude_answer_giveaway",
+          "Michael Barbiero": "exclude_answer_giveaway"
+        },
+        "reason": "Tests the two credited mixers of the album version, not their independent discographies.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22378",
@@ -5257,7 +5594,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Album: You Can Dance",
+          "Song: Physical Attraction",
+          "12-inch singles",
+          "Extended mixes",
+          "Source: https://drownedmadonna.com/albums/you-can-dance",
+          "1987",
+          "1980s",
+          "Remix albums",
+          "Physical singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Distinguishes the already-issued extended mix from new remixes on this album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22379",
@@ -5283,7 +5644,34 @@
       "roleCandidates": [
         "Musician: David Cole"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: Everybody",
+          "Album: You Can Dance",
+          "Musician: David Cole",
+          "Keyboards",
+          "Recording credits",
+          "1987",
+          "1980s",
+          "Source: https://drownedmadonna.com/albums/you-can-dance",
+          "Keyboardist: David Cole",
+          "Session musicians",
+          "Remix recording credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "David Cole": "exclude_answer_giveaway"
+        },
+        "reason": "Additional keyboards on the specified remix are a direct recording contribution; Cole is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22380",
@@ -5306,7 +5694,32 @@
       "roleCandidates": [
         "Writer: Brian Chin"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Artwork",
+          "Album: You Can Dance",
+          "Writer: Brian Chin",
+          "Liner notes",
+          "Remix albums",
+          "Source: https://drownedmadonna.com/albums/you-can-dance",
+          "1987",
+          "1980s",
+          "Album credits",
+          "Liner note writer: Brian Chin",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Brian Chin": "exclude_answer_giveaway"
+        },
+        "reason": "Direct album packaging credit; the liner-note writer is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22381",
@@ -5330,7 +5743,35 @@
         "Songwriter: Curtis Hudson",
         "Co-subject: Stephen Bray"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Spotlight",
+          "Songwriter: Curtis Hudson",
+          "Co-subject: Stephen Bray",
+          "Songwriting partnerships",
+          "Source: https://drownedmadonna.com/albums/you-can-dance",
+          "1987",
+          "1980s",
+          "Co-subject artist: Curtis Hudson",
+          "Co-subject artist: Stephen Bray",
+          "Songwriter: Stephen Bray",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stephen Bray": "eligible_on_content_review",
+          "Curtis Hudson": "exclude_answer_giveaway"
+        },
+        "reason": "Tests the three-way songwriting credit; Bray is substantively relevant and named in the stem, Hudson is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22382",
@@ -5355,7 +5796,36 @@
       "roleCandidates": [
         "Co-subject: Prince"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Album: Like a Prayer",
+          "Song: Love Song",
+          "Co-subject: Prince",
+          "Songwriting partnerships",
+          "Collaborations",
+          "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200034762",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "1989",
+          "1980s",
+          "Co-subject artist: Prince",
+          "Songwriter: Prince",
+          "Duets",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Prince": "eligible_on_content_review"
+        },
+        "reason": "Direct Madonna–Prince co-writing and vocal collaboration; the song is the answer, so both named artists are appropriate subject candidates.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22383",
@@ -5378,7 +5848,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Like a Prayer",
+          "UK singles chart",
+          "Number-one singles",
+          "Chart duration",
+          "1989",
+          "1980s",
+          "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+          "UK Singles Chart",
+          "Singles",
+          "UK number ones",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct duration at number one on the original UK chart run; not a later reissue.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22384",
@@ -5400,7 +5895,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Express Yourself",
+          "UK singles chart",
+          "Chart positions",
+          "1989",
+          "1980s",
+          "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the specified 1989 UK chart peak.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22385",
@@ -5422,7 +5940,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Cherish",
+          "UK singles chart",
+          "Chart positions",
+          "1989",
+          "1980s",
+          "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Cherish's UK peak, not its US performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22386",
@@ -5442,7 +5983,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Dear Jessie",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+          "1989",
+          "1980s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "UK chart peak of Madonna's Dear Jessie.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22387",
@@ -5465,7 +6029,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Oh Father",
+          "Album: Like a Prayer",
+          "UK singles chart",
+          "Top 20 singles",
+          "1996",
+          "1990s",
+          "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-1989-madonna-like-a-prayer__4740/",
+          "UK Singles Chart",
+          "Singles",
+          "UK releases",
+          "1989",
+          "1980s",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Distinguishes the 1996 UK single chart run from the 1989 album era.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22388",
@@ -5489,7 +6080,34 @@
       "roleCandidates": [
         "Co-subject: Stephen Bray"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Album: Like a Prayer",
+          "Song: Express Yourself",
+          "Song: Keep It Together",
+          "Co-subject: Stephen Bray",
+          "Writing credits",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "1989",
+          "1980s",
+          "Co-subject artist: Stephen Bray",
+          "Songwriter: Stephen Bray",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stephen Bray": "eligible_on_content_review"
+        },
+        "reason": "The two tracks directly test the Madonna–Bray songwriting partnership; neither artist is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22389",
@@ -5511,7 +6129,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Like a Prayer",
+          "Song: Promise to Try",
+          "Song meanings",
+          "Family",
+          "Bereavement",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "1989",
+          "1980s",
+          "Personal relationships",
+          "Song themes",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct song subject and Madonna's family history; not a generic bereavement question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22390",
@@ -5532,7 +6175,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Song: Oh Father",
+          "Song meanings",
+          "Family",
+          "Personal relationships",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "Album: Like a Prayer",
+          "1989",
+          "1980s",
+          "Song themes",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the Madonna album track's familial theme; preserve the song-specific focus.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22391",
@@ -5557,7 +6224,35 @@
       "roleCandidates": [
         "Guest act: Andraé Crouch Choir"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Album: Like a Prayer",
+          "Guest act: Andraé Crouch Choir",
+          "Gospel",
+          "Backing vocals",
+          "Recording credits",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+          "1989",
+          "1980s",
+          "Guest artist: Andraé Crouch Choir",
+          "Choir vocals",
+          "Session vocals",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Andraé Crouch Choir": "exclude_answer_giveaway"
+        },
+        "reason": "Direct choir contribution to the album; choir's named selection would reveal the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22392",
@@ -5584,7 +6279,38 @@
         "Musician: Guy Pratt",
         "Related act: Pink Floyd"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Album: Like a Prayer",
+          "Musician: Guy Pratt",
+          "Related act: Pink Floyd",
+          "Bass guitar",
+          "Recording credits",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+          "Source: https://au.rollingstone.com/music/music-features/guy-pratt-bassist-interview-pink-floyd-madonna-smiths-16992/",
+          "1989",
+          "1980s",
+          "Bassist: Guy Pratt",
+          "Related artist: Pink Floyd",
+          "Session musicians",
+          "Touring musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Guy Pratt": "exclude_answer_giveaway",
+          "Pink Floyd": "hold_related_only"
+        },
+        "reason": "Pratt's Madonna album credit is primary; his Pink Floyd touring work is an identifying clue, not a direct Madonna–Pink Floyd collaboration.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22393",
@@ -5608,7 +6334,33 @@
       "roleCandidates": [
         "Musician: Larry Corbett"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Album: Like a Prayer",
+          "Musician: Larry Corbett",
+          "Cello",
+          "Recording credits",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+          "1989",
+          "1980s",
+          "Cellist: Larry Corbett",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Larry Corbett": "exclude_answer_giveaway"
+        },
+        "reason": "Direct cello credit on the album, with the musician as answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22394",
@@ -5632,7 +6384,33 @@
       "roleCandidates": [
         "Arranger: Chuck Findley"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Like a Prayer",
+          "Arranger: Chuck Findley",
+          "Horn arrangements",
+          "Recording credits",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+          "1989",
+          "1980s",
+          "Brass arrangements",
+          "Arrangement credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Chuck Findley": "exclude_answer_giveaway"
+        },
+        "reason": "Tests horn arrangement credit on Madonna's album, not an independent artist question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22395",
@@ -5656,7 +6434,32 @@
       "roleCandidates": [
         "Engineer: Bill Bottrell"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Like a Prayer",
+          "Engineer: Bill Bottrell",
+          "Audio mixing",
+          "Recording credits",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+          "1989",
+          "1980s",
+          "Mixing engineer: Bill Bottrell",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Bill Bottrell": "exclude_answer_giveaway"
+        },
+        "reason": "Tests album mixing credit; engineer as answer excludes his named selection.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22396",
@@ -5680,7 +6483,33 @@
       "roleCandidates": [
         "Engineer: Bob Ludwig"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Like a Prayer",
+          "Engineer: Bob Ludwig",
+          "Audio mastering",
+          "Recording credits",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "Source: https://www.allmusic.com/album/like-a-prayer-mw0000198738",
+          "1989",
+          "1980s",
+          "Mastering engineer: Bob Ludwig",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Bob Ludwig": "exclude_answer_giveaway"
+        },
+        "reason": "Tests original album mastering rather than a later remaster.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22397",
@@ -5701,7 +6530,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Artwork",
+          "Album: Like a Prayer",
+          "Designer: Jeri Heiden",
+          "Art direction",
+          "Album artwork",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "1989",
+          "1980s",
+          "Art director: Jeri Heiden",
+          "Design credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jeri Heiden": "exclude_answer_giveaway"
+        },
+        "reason": "Direct album artwork credit, with designer as answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22398",
@@ -5722,7 +6576,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Artwork",
+          "Album: Like a Prayer",
+          "Designer: Margo Chase",
+          "Logo design",
+          "Album artwork",
+          "Source: https://sessiondays.com/2016/09/04/1989-madonna-like-prayer/",
+          "1989",
+          "1980s",
+          "Graphic design",
+          "Design credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Margo Chase": "exclude_answer_giveaway"
+        },
+        "reason": "Tests the credited logo designer for this album release.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22399",
@@ -5745,7 +6624,35 @@
       "priorFlag": "Other cross-category material — review routing (9)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Advertising",
+          "Song: Like a Prayer",
+          "Related brand: Pepsi",
+          "Television adverts",
+          "1989",
+          "1980s",
+          "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
+          "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/",
+          "Cross-category: Television",
+          "Cross-category: Advertising",
+          "Brand: Pepsi",
+          "Music in advertising",
+          "Soft drinks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Pepsi": "exclude_answer_giveaway"
+        },
+        "reason": "The use of Madonna's own single is directly musical and relevant to the advertising quiz; brand is answer and must not be named as a selection clue. Prior routing review preserved.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22400",
@@ -5768,7 +6675,33 @@
       "priorFlag": "Other cross-category material — review routing (9)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Make a Wish (advertisement)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Advertising",
+          "Advertisement: Make a Wish",
+          "Related brand: Pepsi",
+          "Television adverts",
+          "1989",
+          "1980s",
+          "Source: https://www.latimes.com/archives/la-xpm-1989-03-08-mn-363-story.html",
+          "Source: https://www.classicpopmag.com/features/classic-album/the-making-of-madonnas-like-a-prayer/",
+          "Cross-category: Television",
+          "Cross-category: Advertising",
+          "Brand: Pepsi",
+          "Celebrity endorsements",
+          "Primary subject: Make a Wish (advertisement)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Pepsi": "eligible_on_content_review"
+        },
+        "reason": "Tests a commercial's title rather than the song or recording. Retain for advertising or screen-career routing, not automatic named music eligibility.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22401",
@@ -5790,7 +6723,30 @@
       "roleCandidates": [
         "Director: Mary Lambert"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Like a Prayer",
+          "Director: Mary Lambert",
+          "Music video directors",
+          "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+          "1989",
+          "1980s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mary Lambert": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction credit; director as answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22402",
@@ -5814,7 +6770,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Like a Prayer",
+          "MTV Video Music Awards",
+          "Award winners",
+          "Viewer's Choice",
+          "1989",
+          "1980s",
+          "Source: https://drownedmadonna.com/videos/like-a-prayer",
+          "Source: https://en.wikipedia.org/wiki/MTV_Video_Music_Award_%E2%80%93_Viewer%27s_Choice",
+          "Music video awards",
+          "Awards: MTV VMAs",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the award won by Madonna's video at the specified ceremony.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22403",
@@ -5839,7 +6820,36 @@
       "roleCandidates": [
         "Related director: Fritz Lang"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Express Yourself",
+          "Film: Metropolis",
+          "Related director: Fritz Lang",
+          "Music video inspiration",
+          "Film references",
+          "Source: https://en.wikipedia.org/wiki/Madonna_videography",
+          "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+          "1989",
+          "1980s",
+          "Cross-category: Film",
+          "Director: Fritz Lang",
+          "Silent films",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Metropolis": "exclude_answer_giveaway",
+          "Fritz Lang": "hold_related_only"
+        },
+        "reason": "Film inspiration for a Madonna video is directly relevant to her music; film title is the answer. Lang is a related director, not a Madonna collaborator.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22404",
@@ -5862,7 +6872,32 @@
       "roleCandidates": [
         "Director: David Fincher"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Express Yourself",
+          "Director: David Fincher",
+          "Music video directors",
+          "Source: https://en.wikipedia.org/wiki/Madonna_videography",
+          "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+          "1989",
+          "1980s",
+          "Directing credits",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "David Fincher": "exclude_answer_giveaway"
+        },
+        "reason": "Direct Madonna music-video direction credit, not a feature-film question; Fincher is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22405",
