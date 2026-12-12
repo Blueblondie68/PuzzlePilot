@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 185 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 225 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 185,
-    "remaining": 344
+    "reviewed": 225,
+    "remaining": 304
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22445",
+  "nextId": "music_22485",
   "records": [
     {
       "id": "music_22260",
@@ -8873,7 +8873,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Rescue Me",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+          "Source: https://www.officialcharts.com/songs/madonna-rescue-me/",
+          "1991",
+          "1990s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the UK chart peak of Rescue Me, not the US peak.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22446",
@@ -8894,7 +8918,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Record labels",
+          "Album: Erotica",
+          "Record label: Maverick",
+          "Studio albums",
+          "Label history",
+          "Source: https://www.madonna.com/products/erotica",
+          "1992",
+          "1990s",
+          "Label: Maverick",
+          "Artist-owned labels",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's first album issued on her own label, rather than the label's first release overall.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22447",
@@ -8919,7 +8967,35 @@
         "Producer: Andre Betts",
         "Co-subject: Shep Pettibone"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Erotica",
+          "Producer: Andre Betts",
+          "Co-subject: Shep Pettibone",
+          "Co-production",
+          "Recording credits",
+          "Source: https://www.madonna.com/products/erotica",
+          "1992",
+          "1990s",
+          "Co-subject artist: Shep Pettibone",
+          "Co-subject artist: Andre Betts",
+          "Producer: Shep Pettibone",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Shep Pettibone": "eligible_on_content_review",
+          "Andre Betts": "exclude_answer_giveaway"
+        },
+        "reason": "Three substantive production contributors; Pettibone is named in the stem and Betts is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22448",
@@ -8941,7 +9017,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Erotica",
+          "Song: Secret Garden",
+          "Track sequencing",
+          "Closing tracks",
+          "Album editions",
+          "Source: https://www.madonna.com/products/erotica",
+          "1992",
+          "1990s",
+          "Original editions",
+          "Unedited albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the closing track of the specified unedited edition, preserving the 14-track scope.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22449",
@@ -8965,7 +9066,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Album: Erotica",
+          "Song: Fever",
+          "UK singles chart",
+          "Chart debuts",
+          "1993",
+          "1990s",
+          "Source: https://www.madonna.com/products/erotica",
+          "Source: https://www.officialcharts.com/songs/madonna-fever/",
+          "UK Singles Chart",
+          "Singles",
+          "Chart entry dates",
+          "April",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the specified UK debut date and peak to identify the single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22450",
@@ -8986,7 +9114,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Album: Erotica",
+          "Billboard 200",
+          "US albums chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/erotica",
+          "1992",
+          "1990s",
+          "US Albums Chart",
+          "Studio albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests US album chart peak, not the title single's performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22451",
@@ -9007,7 +9159,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Deeper and Deeper",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/erotica",
+          "1990s",
+          "US Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the US Hot 100 peak of Deeper and Deeper.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22452",
@@ -9028,7 +9203,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Bad Girl",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/erotica",
+          "1993",
+          "1990s",
+          "US Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests US chart peak of Bad Girl separately from its UK peak.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22453",
@@ -9051,7 +9250,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Bad Girl",
+          "UK singles chart",
+          "Chart positions",
+          "1993",
+          "1990s",
+          "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+          "Source: https://www.madonna.com/products/bad-girl",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the specified UK chart peak of Bad Girl.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22454",
@@ -9072,7 +9295,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Rain",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/erotica",
+          "1993",
+          "1990s",
+          "US Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests US Hot 100 peak of Rain.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22455",
@@ -9094,7 +9341,30 @@
       "roleCandidates": [
         "Director: Fabien Baron"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Erotica",
+          "Director: Fabien Baron",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/single-erotica",
+          "1992",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Fabien Baron": "exclude_answer_giveaway"
+        },
+        "reason": "Direct Madonna music-video direction; Baron is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22456",
@@ -9117,7 +9387,31 @@
       "roleCandidates": [
         "Director: Bobby Woods"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Deeper and Deeper",
+          "Director: Bobby Woods",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/deeper-and-deeper",
+          "Source: https://www.madonna.com/products/single-deeper-and-deeper",
+          "1992",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Bobby Woods": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction credit, with Woods as answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22457",
@@ -9140,7 +9434,33 @@
       "roleCandidates": [
         "Related actor: Debi Mazar"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Deeper and Deeper",
+          "Related actor: Debi Mazar",
+          "Music video casts",
+          "Source: https://www.madonna.com/products/deeper-and-deeper",
+          "Source: https://www.madonna.com/products/single-deeper-and-deeper",
+          "1992",
+          "1990s",
+          "Actor: Debi Mazar",
+          "Cross-category: Film",
+          "Music video roles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Debi Mazar": "exclude_answer_giveaway"
+        },
+        "reason": "Direct appearance in a Madonna promotional video, not a feature-film role; Mazar is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22458",
@@ -9162,7 +9482,31 @@
       "roleCandidates": [
         "Director: David Fincher"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Bad Girl",
+          "Director: David Fincher",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/bad-girl",
+          "1993",
+          "1990s",
+          "Directing credits",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "David Fincher": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction, not Fincher's independent filmography.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22459",
@@ -9183,7 +9527,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Bad Girl",
+          "Song: Fever",
+          "US releases",
+          "Single releases",
+          "Source: https://www.madonna.com/products/bad-girl",
+          "1993",
+          "1990s",
+          "Physical singles",
+          "US singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the B-side on the original US single, preserving territory and format scope.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22460",
@@ -9205,7 +9573,30 @@
       "roleCandidates": [
         "Director: Mark Romanek"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Rain",
+          "Director: Mark Romanek",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/rain",
+          "1993",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mark Romanek": "exclude_answer_giveaway"
+        },
+        "reason": "Direct Madonna music-video direction; Romanek is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22461",
@@ -9229,7 +9620,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Rain",
+          "MTV Video Music Awards",
+          "Award winners",
+          "Art direction",
+          "Cinematography",
+          "1993",
+          "1990s",
+          "Source: https://www.madonna.com/products/rain",
+          "Music video awards",
+          "Awards: MTV VMAs",
+          "Technical awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the pair of technical awards won by Rain at the specified ceremony.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22462",
@@ -9253,7 +9670,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: The Girlie Show",
+          "Venue: Wembley Stadium",
+          "London",
+          "Tour opening shows",
+          "1993",
+          "1990s",
+          "Source: https://www.latimes.com/archives/la-xpm-1993-09-27-ca-39494-story.html",
+          "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+          "UK concerts",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the opening venue of Madonna's tour, not stadium sport.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22463",
@@ -9277,7 +9720,34 @@
       "roleCandidates": [
         "Related artist: Edward Hopper"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: The Girlie Show",
+          "Related artist: Edward Hopper",
+          "Painting",
+          "Tour name inspiration",
+          "Source: https://www.mad-eyes.net/tours/girlie-show/",
+          "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+          "1993",
+          "1990s",
+          "Cross-category: Art",
+          "Painter: Edward Hopper",
+          "Visual art inspiration",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Edward Hopper": "exclude_answer_giveaway"
+        },
+        "reason": "The painter's work directly inspired the name of Madonna's tour; art is a cross-category context, but the painter's name is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22464",
@@ -9298,7 +9768,33 @@
       "priorFlag": "Other cross-category material — review routing (9)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Costumes",
+          "Tour: The Girlie Show",
+          "Costume designer: Dolce & Gabbana",
+          "Stage costumes",
+          "Fashion",
+          "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+          "1993",
+          "1990s",
+          "Cross-category: Fashion",
+          "Brand: Dolce & Gabbana",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Dolce & Gabbana": "exclude_answer_giveaway"
+        },
+        "reason": "The costumes directly concern Madonna's live production; the fashion house is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22465",
@@ -9323,7 +9819,33 @@
       "roleCandidates": [
         "Director: Christopher Ciccone"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: The Girlie Show",
+          "Director: Christopher Ciccone",
+          "Family",
+          "Tour production",
+          "1993",
+          "1990s",
+          "Source: https://mlvc.co.uk/performance-live/the-girlie-show/",
+          "Tour direction",
+          "Live performances",
+          "Related person: Christopher Ciccone",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Christopher Ciccone": "exclude_answer_giveaway"
+        },
+        "reason": "Tests a direct tour direction credit and family relationship; Ciccone is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22466",
@@ -9346,7 +9868,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: The Girlie Show: Live Down Under",
+          "Tour: The Girlie Show",
+          "Venue: Sydney Cricket Ground",
+          "Australia",
+          "Filming locations",
+          "Source: https://en.wikipedia.org/wiki/The_Girlie_Show%3A_Live_Down_Under",
+          "Source: https://drownedmadonna.com/tours/girlie-show",
+          "1993",
+          "1990s",
+          "Sydney",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Australian filming venue of Madonna's concert video, not cricket.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22467",
@@ -9368,7 +9918,31 @@
       "roleCandidates": [
         "Director: Mark Aldo Miceli"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: The Girlie Show: Live Down Under",
+          "Director: Mark Aldo Miceli",
+          "Concert film directors",
+          "Source: https://www.mad-eyes.net/tours/girlie-show/",
+          "1990s",
+          "Cross-category: Film",
+          "Directing credits",
+          "Concert recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mark Aldo Miceli": "exclude_answer_giveaway"
+        },
+        "reason": "Direct concert-film direction of Madonna's live performance; Miceli is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22468",
@@ -9391,7 +9965,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Tour: The Girlie Show",
+          "Fukuoka",
+          "Japan",
+          "Television specials",
+          "1993",
+          "1990s",
+          "Source: https://www.mad-eyes.net/tours/girlie-show/",
+          "Cross-category: Television",
+          "Concert recordings",
+          "Live performances",
+          "Filming locations",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests a distinct Japanese television recording, not the Australian concert film.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22469",
@@ -9415,7 +10015,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Video release: The Girlie Show: Live Down Under",
+          "Grammy Awards",
+          "Award nominations",
+          "Best Music Video, Long Form",
+          "1995",
+          "1990s",
+          "Source: https://www.mad-eyes.net/tours/girlie-show/",
+          "Source: https://www.grammy.com/songs/the-girlie-show-live-down-under-video/",
+          "Music video awards",
+          "Long-form music videos",
+          "Concert recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the category of the concert video's nomination, not a win.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22470",
@@ -9440,7 +10066,36 @@
         "Songwriter: Tony Shimkin",
         "Co-subject: Shep Pettibone"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Deeper and Deeper",
+          "Songwriter: Tony Shimkin",
+          "Co-subject: Shep Pettibone",
+          "Songwriting partnerships",
+          "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+          "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+          "1992",
+          "1990s",
+          "Co-subject artist: Tony Shimkin",
+          "Co-subject artist: Shep Pettibone",
+          "Songwriter: Shep Pettibone",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Shep Pettibone": "eligible_on_content_review",
+          "Tony Shimkin": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine three-way writing credit; Pettibone is named in the question, Shimkin is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22471",
@@ -9463,7 +10118,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: Deeper and Deeper",
+          "Song: Vogue",
+          "Song references",
+          "Interpolations",
+          "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+          "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+          "Source: https://mlvc.co.uk/tracks/deeper-and-deeper/",
+          "1992",
+          "1990s",
+          "Self-interpolation",
+          "Songwriting",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's own earlier song re-sung within a later track; distinguish interpolation from sampling an original master.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22472",
@@ -9487,7 +10168,33 @@
       "roleCandidates": [
         "Musician: Danny Wilensky"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: Where Life Begins",
+          "Musician: Danny Wilensky",
+          "Alto saxophone",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+          "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+          "1992",
+          "1990s",
+          "Saxophonist: Danny Wilensky",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Danny Wilensky": "exclude_answer_giveaway"
+        },
+        "reason": "Direct instrumental recording credit; Wilensky is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22473",
@@ -9511,7 +10218,33 @@
       "roleCandidates": [
         "Musician: James Preston"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: Where Life Begins",
+          "Musician: James Preston",
+          "Piano",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+          "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+          "1992",
+          "1990s",
+          "Pianist: James Preston",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "James Preston": "exclude_answer_giveaway"
+        },
+        "reason": "Direct piano credit on the specified recording; Preston is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22474",
@@ -9535,7 +10268,32 @@
       "roleCandidates": [
         "Engineer: George Karras"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Where Life Begins",
+          "Engineer: George Karras",
+          "Audio mixing",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/21f079c2-ce83-3bf2-9f4f-67755ed5eea3",
+          "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+          "1992",
+          "1990s",
+          "Mixing engineer: George Karras",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "George Karras": "exclude_answer_giveaway"
+        },
+        "reason": "Direct mixing credit on Madonna's album track; Karras is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22475",
@@ -9560,7 +10318,34 @@
       "roleCandidates": [
         "Musician: Paul Pesco"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: Deeper and Deeper",
+          "Musician: Paul Pesco",
+          "Guitar",
+          "Recording credits",
+          "Source: https://www.youtube.com/watch?v=MvWVvA7Zmk8",
+          "Source: https://www.groovespin.com/album/madonna-erotica-1992-8526?entitys%5B%5D=&labels%5B0%5D=30&pos=0&src=fbt",
+          "Source: https://www.qobuz.com/us-en/album/erotica-madonna/0093624503163",
+          "1992",
+          "1990s",
+          "Guitarist: Paul Pesco",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Paul Pesco": "exclude_answer_giveaway"
+        },
+        "reason": "Direct guitar credit; Pesco is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22476",
@@ -9581,7 +10366,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: The Girlie Show",
+          "Song: Everybody",
+          "Setlists",
+          "Closing songs",
+          "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm",
+          "1993",
+          "1990s",
+          "Live performances",
+          "Tour closing songs",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the finale of the specified live tour.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22477",
@@ -9603,7 +10412,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: The Girlie Show",
+          "Album: Erotica",
+          "Song: Erotica",
+          "Setlists",
+          "Opening songs",
+          "Source: https://mad-eyes.net/tours/girlie-show/setlist.htm",
+          "1993",
+          "1990s",
+          "Live performances",
+          "QA: Answer in question",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "hold_question_wording"
+        },
+        "reason": "The album title in the question is identical to the correct opening song title, allowing an answer giveaway. Hold for revised wording in all quiz modes.",
+        "runtimeTest": "pending",
+        "qaHold": "All quiz modes: answer appears verbatim in question; retain original and propose revised stem before release."
+      }
     },
     {
       "id": "music_22478",
@@ -9626,7 +10461,36 @@
       "roleCandidates": [
         "Co-subject: Shep Pettibone"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: This Used to Be My Playground",
+          "Co-subject: Shep Pettibone",
+          "Songwriting partnerships",
+          "Source: https://www.madonna.com/products/single-this-used-to-be-my-playground",
+          "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground",
+          "1992",
+          "1990s",
+          "Co-subject artist: Shep Pettibone",
+          "Songwriter: Shep Pettibone",
+          "Co-writing",
+          "Film: A League of Their Own",
+          "Cross-category: Film",
+          "Film music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Shep Pettibone": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine songwriting partnership on Madonna's film-associated single; Pettibone is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22479",
@@ -9647,7 +10511,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: This Used to Be My Playground",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Number-one singles",
+          "Source: https://www.rhino.com/article/once-upon-a-time-in-the-top-spot-madonna-this-used-to-be-my-playground",
+          "1992",
+          "1990s",
+          "US Singles Chart",
+          "US number ones",
+          "Film: A League of Their Own",
+          "Cross-category: Film",
+          "Film music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the US chart achievement of Madonna's film-associated single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22480",
@@ -9669,7 +10560,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: This Used to Be My Playground",
+          "Golden Globe Awards",
+          "Best Original Song",
+          "Award nominations",
+          "Source: https://goldenglobes.com/person/madonna/",
+          "Source: https://goldenglobes.com/film/league-of-their-own-a/",
+          "1990s",
+          "Film: A League of Their Own",
+          "Cross-category: Film",
+          "Film music",
+          "Songwriting awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the nomination category for Madonna's film-associated song, not whether it won.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22481",
@@ -9693,7 +10610,35 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "A League of Their Own",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: A League of Their Own",
+          "Character: Mae Mordabito",
+          "Acting career",
+          "Film roles",
+          "1992",
+          "1990s",
+          "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
+          "Source: https://catalog.afi.com/Person/184567-Madonna",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Actor-character identification",
+          "Sports films",
+          "Baseball",
+          "Primary subject: A League of Their Own"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "A League of Their Own": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's screen role in a baseball film rather than her musical contribution; preserve existing film hold.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22482",
@@ -9717,7 +10662,35 @@
       "roleCandidates": [
         "Director: Penny Marshall"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "A League of Their Own",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: A League of Their Own",
+          "Director: Penny Marshall",
+          "Film directors",
+          "Acting career",
+          "Source: https://catalog.afi.com/Catalog/moviedetails/59298",
+          "Source: https://goldenglobes.com/film/league-of-their-own-a/",
+          "1992",
+          "1990s",
+          "Cross-category: Film",
+          "Related actor: Madonna",
+          "Directing credits",
+          "Sports films",
+          "Primary subject: A League of Their Own"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "A League of Their Own": "eligible_on_content_review",
+          "Penny Marshall": "exclude_answer_giveaway"
+        },
+        "reason": "Feature-film director credit rather than music-video direction; Marshall is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22483",
@@ -9738,7 +10711,32 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Body of Evidence",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Body of Evidence",
+          "Character: Rebecca Carlson",
+          "Acting career",
+          "Film roles",
+          "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+          "1993",
+          "1990s",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Actor-character identification",
+          "Primary subject: Body of Evidence"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Body of Evidence": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's screen role, not her music; retain existing film hold.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22484",
@@ -9761,7 +10759,33 @@
       "roleCandidates": [
         "Director: Uli Edel"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Body of Evidence",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Body of Evidence",
+          "Director: Uli Edel",
+          "Film directors",
+          "Acting career",
+          "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+          "1993",
+          "1990s",
+          "Cross-category: Film",
+          "Related actor: Madonna",
+          "Directing credits",
+          "Primary subject: Body of Evidence"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Body of Evidence": "eligible_on_content_review",
+          "Uli Edel": "exclude_answer_giveaway"
+        },
+        "reason": "Feature-film direction credit; Edel is the answer, and Madonna's named music eligibility remains held.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22485",
