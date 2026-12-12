@@ -1316,6 +1316,7 @@
   "outstanding": [
     "Complete semantic review for records not explicitly naming artist, check other branches' allocations",
     "Verify picture JPEG and placement; preserve attribution",
+    "Comprehensive individual-question gameplay tag validation and subject eligibility checks pending; do not sign off until documented",
     "Connect only after validation"
   ]
 }
