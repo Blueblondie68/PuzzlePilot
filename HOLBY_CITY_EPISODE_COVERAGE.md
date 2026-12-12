@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 75 questions · through 28 June |
+| 2011 | 3012 | 87 questions · through 26 July |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -678,6 +678,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Jun | [S13E35 All About Me](https://www.tvmaze.com/episodes/232531/holby-city-13x35-all-about-me) | tv_70922, tv_70923, tv_70924 | Medical cases, Production, Staff storylines | Eddi first full shift; confirm returning acquaintance and operative patient identity and outcome. |
 | 21 Jun | [S13E36 In Between Days](https://www.tvmaze.com/episodes/232532/holby-city-13x36-in-between-days) | tv_70925, tv_70926, tv_70927 | Family relationships, Production | Confirm individual clinical cases, original flashback footage credits and patient outcome. |
 | 28 Jun | [S13E37 The Bottom Line](https://www.tvmaze.com/episodes/232533/holby-city-13x37-the-bottom-line) | tv_70928, tv_70929, tv_70930 | Employment, Production, Relationships | Confirm visiting official, patient cases and outcomes, guest performers. |
+| 05 Jul | [S13E38 Out on a Limb](https://www.tvmaze.com/episodes/232534/holby-city-13x38-out-on-a-limb) | tv_70931, tv_70932, tv_70933 | Hospital management, Medical cases, Production | Confirm patient names, diagnoses and outcomes and guest credits. |
+| 12 Jul | [S13E39 Hand in Glove](https://www.tvmaze.com/episodes/232535/holby-city-13x39-hand-in-glove) | tv_70934, tv_70935, tv_70936 | Medical professions, Production, Staff storylines | Confirm Sacha's patient and daughter identities, guest cast and medical outcomes. |
+| 19 Jul | [S13E40 Going It Alone](https://www.tvmaze.com/episodes/232536/holby-city-13x40-going-it-alone) | tv_70937, tv_70938, tv_70939 | Cast, Medical recruitment, Production | Confirm trauma unit trial patients and outcome. Lulu debut supported by character history. |
+| 26 Jul | [S13E41 Sirens](https://www.tvmaze.com/episodes/232537/holby-city-13x41-sirens) | tv_70940, tv_70941, tv_70942 | Nursing, Patients, Production | Confirm Simone’s diagnosis, credited surname and actor and other clinical cases. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -799,10 +803,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70919–tv_70930: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70931–tv_70942: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 13 Episode 38, Out on a Limb, first broadcast 5 July 2011. Next candidate ID is tv_70931.
+2011, Pack 3012. Continue with Series 13 Episode 42, Old Habits, first broadcast 2 August 2011. Next candidate ID is tv_70943.
