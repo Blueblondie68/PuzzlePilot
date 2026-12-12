@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | 181 questions · through 30 October |
+| 2007 | 3008 | 196 questions · through 27 November |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -465,6 +465,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 16 Oct | [S10E01 Bitter from the Sweet](https://www.tvmaze.com/episodes/232337/holby-city-10x01-bitter-from-the-sweet) | tv_70336, tv_70337, tv_70338, tv_70339, tv_70340 | Medical cases, Medical storylines, Production, Setting, Staff storylines | Verify industrial estate filming location and James’s postoperative outcome. |
 | 23 Oct | [S10E02 The Last Throw](https://www.tvmaze.com/episodes/232338/holby-city-10x02-the-last-throw) | tv_70341, tv_70342 | Career, Production | Verify Dan’s clinical case and outcome of the employment offer. |
 | 30 Oct | [S10E03 No-One Likes a Cry Baby](https://www.tvmaze.com/episodes/232339/holby-city-10x03-no-one-likes-a-cry-baby) | tv_70343, tv_70344, tv_70345, tv_70346 | Career, Family, Investigation | Verify Barry’s treatment and original agency nurse guest credit. |
+| 06 Nov | [S10E04 The Apprentice](https://www.tvmaze.com/episodes/232340/holby-city-10x04-the-apprentice) | tv_70347, tv_70348, tv_70349, tv_70350 | Arrivals, Career, Staff storylines | Verify both patients’ names, precise medication error and guest credits. |
+| 13 Nov | [S10E05 Dust Off Your Wings](https://www.tvmaze.com/episodes/232341/holby-city-10x05-dust-off-your-wings) | tv_70351, tv_70352, tv_70353 | Career, Medical storylines, Production | Verify clinical test result details and other patients’ outcomes. |
+| 20 Nov | [S10E06 Unfinished Symphony](https://www.tvmaze.com/episodes/232342/holby-city-10x06-unfinished-symphony) | tv_70354, tv_70355, tv_70356, tv_70357 | Acting credits, Arrivals, Production, Relationships | Verify guest patient cases and exact concert details. |
+| 27 Nov | [S10E07 Someone to Watch Over Me](https://www.tvmaze.com/episodes/232343/holby-city-10x07-someone-to-watch-over-me) | tv_70358, tv_70359, tv_70360, tv_70361 | Emergency incidents, Medical storylines, Production, Relationships | Verify railway filming location and named patient outcomes. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -496,10 +500,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70331–tv_70346: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70347–tv_70361: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 10 Episode 4, The Apprentice, first broadcast 6 November 2007. Next candidate ID is tv_70347.
+2007, Pack 3008. Continue with Series 10 Episode 8, Mirror Man, first broadcast 4 December 2007. Next candidate ID is tv_70362.
