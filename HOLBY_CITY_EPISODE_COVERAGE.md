@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 137 questions · through 31 July |
+| 2012 | 3013 | 154 questions · through 28 August |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -740,6 +740,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 17 Jul | [S14E40 Last Man Standing](https://www.holby.tv/s14-e40-hc/) | tv_71141, tv_71142, tv_71143, tv_71144 | Teamwork, Family, Medical ethics, Nursing | Verify Grace’s outcome and Vincent’s actor. |
 | 24 Jul | [S14E41 From Here To Maternity](https://www.holby.tv/s14-e41-hc/) | tv_71145, tv_71146, tv_71147 | Patients, Pregnancy, Relationships | Verify porter and birthing partner credits. |
 | 31 Jul | [S14E42 Breathless](https://www.holby.tv/s14-e42-hc/) | tv_71148, tv_71149, tv_71150, tv_71151 | Broadcasting, Medical research, Hospital management | Verify research proposal and case outcomes. |
+| 07 Aug | [S14E43 Crime and Misdemeanours](https://www.holby.tv/s14-e43-hc/) | tv_71152, tv_71153, tv_71154, tv_71155 | Patients, Nursing, Teamwork, Broadcasting | Verify patient identity and discharge outcome. |
+| 14 Aug | [S14E44 You and Me](https://www.holby.tv/s14-e44-hc/) | tv_71156, tv_71157, tv_71158, tv_71159 | Patients, Nursing, Childbirth, Hospital management | Verify Emily’s injuries and guest cast. |
+| 21 Aug | [S14E45 The Devil Will Come](https://www.holby.tv/s14-e45-hc/) | tv_71160, tv_71161, tv_71162, tv_71163 | Hospital management, AAU, Nursing, Medical training | Verify complainant and outcome. |
+| 28 Aug | [S14E46 Taxi For Spence](https://www.holby.tv/s14-e46-hc/) | tv_71164, tv_71165, tv_71166, tv_71167, tv_71168 | Transplants, Friendship, Relationships, Obstetrics, Hospital management | Verify transplant decision and Mooney case. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -1106,10 +1110,34 @@ Holby City is the primary programme throughout. People, songs, places and linked
 | tv_71150 | Hospital management | Serena Campbell, Michael Spence, United States | Keep answer-bearing names out of selection |
 | tv_71151 | Hospital management | Antoine Malick, Serena Campbell, Ric Griffin | Programme and episode safe |
 
+### August 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71152 | Patients | Antoine Malick | Programme and episode safe |
+| tv_71153 | Nursing | Eddi McKee | Programme and episode safe |
+| tv_71154 | Teamwork | Jac Naylor, Elliot Hope | Keep answer-bearing names out of selection |
+| tv_71155 | Broadcasting | BBC Two | Programme and episode safe |
+| tv_71156 | Patients | Emily, Chrissie Williams | Programme and episode safe |
+| tv_71157 | Nursing | Chrissie Williams, Emily, Serena Campbell | Keep answer-bearing names out of selection |
+| tv_71158 | Childbirth | Mo Effanga, Jonny Maconie | Keep answer-bearing names out of selection |
+| tv_71159 | Hospital management | Henrik Hanssen, George Binns | Programme and episode safe |
+| tv_71160 | Hospital management | George Binns | Keep answer-bearing names out of selection |
+| tv_71161 | AAU | Michael Spence | Programme and episode safe |
+| tv_71162 | Nursing | Chantelle Lane | Programme and episode safe |
+| tv_71163 | Medical training | Tara Lo, Jac Naylor, Elliot Hope, Oliver Valentine | Programme and episode safe |
+| tv_71164 | Transplants | Serena Campbell, Ric Griffin | Programme and episode safe |
+| tv_71165 | Friendship | Jonny Maconie, Mo Effanga | Programme and episode safe |
+| tv_71166 | Relationships | Jonny Maconie, Jac Naylor | Keep answer-bearing names out of selection |
+| tv_71167 | Obstetrics | Mr Thompson, Mo Effanga, Jonny Maconie | Programme and episode safe |
+| tv_71168 | Hospital management | Henrik Hanssen, Michael Spence | Programme and episode safe |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S14E43 Crime and Misdemeanours, 7 August 2012. Next candidate ID is tv_71152.
+2012, Pack 3013. S14E47 I’m Sticking With You, 4 September 2012. Next candidate ID is tv_71169.
