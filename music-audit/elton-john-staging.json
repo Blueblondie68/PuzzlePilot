@@ -35311,6 +35311,953 @@
         ],
         "scope": "Manual grouped comparison of all 101 lexical cross-pack candidate prompts and correct answers. No claim of exhaustive semantic equivalence detection or factual verification.",
         "remaining": "Original 9 legacy pair decisions remain open where marked, wider-bank and picture semantic comparisons not included; factual verification and runtime rotation outstanding."
+      },
+      "withinPack840Review": {
+        "date": "2026-12-12",
+        "scope": "All unordered pairs of 668 written records screened using two lexical methods, followed by manual review of the union of candidates displayed in review. Not a full semantic or factual certification.",
+        "comparisons": 222778,
+        "screens": {
+          "sameAnswer": {
+            "candidateCount": 28,
+            "rule": "Normalised correct answers equal; >=2 shared prompt tokens; >=50% containment of shorter prompt token set."
+          },
+          "promptAndAnswer": {
+            "candidateCount": 46,
+            "rule": ">=3 shared tokens; >=65% containment of smaller and >=45% containment of larger prompt-plus-answer token set."
+          }
+        },
+        "uniqueCandidates": 60,
+        "confirmedDuplicateFacts": 0,
+        "sharedContextPairs": 16,
+        "repeatedAnswerPairs": 29,
+        "records": [
+          {
+            "ids": [
+              "music_21607",
+              "music_21608"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "tumbleweed-connection",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21607",
+              "music_21821"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21607",
+              "music_21892"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21607",
+              "music_21971"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21623",
+              "music_21624"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "17-11-70",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21653",
+              "music_21654"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "dont-shoot-me",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21653",
+              "music_21661"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "dont-shoot-me",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21672",
+              "music_21893"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21677",
+              "music_21678"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "dont-let-the-sun-1974",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21677",
+              "music_21685"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "dont-let-the-sun-1974",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21687",
+              "music_21988"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "captain-fantastic",
+            "repeatedAnswer": true,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21688",
+              "music_21892"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21690",
+              "music_21988"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "captain-fantastic",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21699",
+              "music_22138"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21700",
+              "music_22092"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21700",
+              "music_22231"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21735",
+              "music_21828"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21735",
+              "music_22019"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21751",
+              "music_21785"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21753",
+              "music_22208"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21756",
+              "music_21915"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21788",
+              "music_21827"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21788",
+              "music_22019"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21788",
+              "music_22170"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21788",
+              "music_22245"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21794",
+              "music_21994"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21800",
+              "music_21916"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21806",
+              "music_21967"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21810",
+              "music_21811"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "guess-thats-why-they-call-it-the-blues",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21810",
+              "music_22069"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "guess-thats-why-they-call-it-the-blues",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21811",
+              "music_21965"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "guess-thats-why-they-call-it-the-blues",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21811",
+              "music_22069"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "guess-thats-why-they-call-it-the-blues",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21821",
+              "music_21971"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21827",
+              "music_22170"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21827",
+              "music_22245"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21830",
+              "music_22243"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21833",
+              "music_21839"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "dont-trust-that-woman",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21859",
+              "music_22239"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21892",
+              "music_22230"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21893",
+              "music_21985"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21893",
+              "music_22019"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21893",
+              "music_22252"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21918",
+              "music_21928"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21918",
+              "music_22045"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21928",
+              "music_22045"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21929",
+              "music_22019"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21965",
+              "music_22069"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "guess-thats-why-they-call-it-the-blues",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21979",
+              "music_21980"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "original-sin-video",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21985",
+              "music_22019"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21985",
+              "music_22252"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21992",
+              "music_22061"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_21996",
+              "music_22232"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_22019",
+              "music_22252"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_22019",
+              "music_22255"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_22048",
+              "music_22049"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": "million-dollar-piano",
+            "repeatedAnswer": false,
+            "reason": "Different attributes, recordings or events within shared context; rotate to avoid answer leakage.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_22192",
+              "music_22195"
+            ],
+            "matchedScreens": [
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": false,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_22207",
+              "music_22209"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_22209",
+              "music_22237"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_22231",
+              "music_22235"
+            ],
+            "matchedScreens": [
+              "same_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          },
+          {
+            "ids": [
+              "music_22232",
+              "music_22233"
+            ],
+            "matchedScreens": [
+              "same_answer",
+              "prompt_and_answer"
+            ],
+            "decision": "distinct_tested_fact",
+            "sharedContextRotation": null,
+            "repeatedAnswer": true,
+            "reason": "Different named works or different chart, role or award facts; similar template or answer is not a duplicate.",
+            "runtimeTest": "pending"
+          }
+        ],
+        "rotationGroups": [
+          {
+            "name": "tumbleweed-connection",
+            "ids": [
+              "music_21607",
+              "music_21608"
+            ]
+          },
+          {
+            "name": "17-11-70",
+            "ids": [
+              "music_21623",
+              "music_21624"
+            ]
+          },
+          {
+            "name": "dont-shoot-me",
+            "ids": [
+              "music_21653",
+              "music_21654",
+              "music_21661"
+            ]
+          },
+          {
+            "name": "dont-let-the-sun-1974",
+            "ids": [
+              "music_21677",
+              "music_21678",
+              "music_21685"
+            ]
+          },
+          {
+            "name": "captain-fantastic",
+            "ids": [
+              "music_21687",
+              "music_21688",
+              "music_21690",
+              "music_21988"
+            ]
+          },
+          {
+            "name": "guess-thats-why-they-call-it-the-blues",
+            "ids": [
+              "music_21810",
+              "music_21811",
+              "music_21965",
+              "music_22069"
+            ]
+          },
+          {
+            "name": "dont-trust-that-woman",
+            "ids": [
+              "music_21833",
+              "music_21839"
+            ]
+          },
+          {
+            "name": "original-sin-video",
+            "ids": [
+              "music_21979",
+              "music_21980"
+            ]
+          },
+          {
+            "name": "million-dollar-piano",
+            "ids": [
+              "music_22048",
+              "music_22049"
+            ]
+          }
+        ],
+        "limitations": "Lexical methods can miss inverse facts and paraphrases. Repeated numerical chart positions from different works are distinct facts but should not dominate a round. No records removed. Source facts not independently verified as part of this screen; global rotation/filtering not implemented."
       }
     },
     "factualCorrectionReview": {
@@ -35559,7 +36506,35 @@
         "Validate original pack source metadata and all distractors at integration.",
         "Confirm All Saints borrowing mechanism and actual Red Alert broadcast performance if needed; current narrow wording supported.",
         "Decide credited-sample eligibility consistently; wider factual, visual and runtime reviews remain pending."
-      ]
+      ],
+      "followUpEvidence": {
+        "date": "2026-12-12",
+        "records": [
+          {
+            "ids": [
+              "music_17131",
+              "music_17186"
+            ],
+            "finding": "Retailer-supplied composer/lyricist credits corroborated; a secondary album account attributes the piano borrowing from Bennie and the Jets to a 1 August 2018 BUILD interview. Interview not independently heard/transcribed; distinguish songwriting credit from sampled or interpolated performance. Retain existing narrow proposals and hold precise mechanism.",
+            "sources": [
+              "https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a",
+              "https://en.wikipedia.org/wiki/Testament_(album)"
+            ],
+            "status": "partial_evidence_hold"
+          },
+          {
+            "ids": [
+              "tv_59706"
+            ],
+            "finding": "Music TV listings show all three acts; Jamiroquai fan archive lists a Red Alert appearance on 27 November 1999. Listings disagree on first edition/date; no verified broadcast footage of all acts. Keep billed wording and related-only eligibility.",
+            "sources": [
+              "https://www.tvpopdiaries.co.uk/1999.html",
+              "https://funkin.com/live/?year=1999"
+            ],
+            "status": "billed_wording_supported_performance_hold"
+          }
+        ]
+      }
     },
     "distractorAndCreditPolicyReview": {
       "date": "2026-12-12",
