@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 11 questions · through 25 January |
+| 2011 | 3012 | 23 questions · through 24 February |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -656,6 +656,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 11 Jan | [S13E13 China in Your Hands](https://www.tvmaze.com/episodes/232509/holby-city-13x13-china-in-your-hands) | tv_70859, tv_70860, tv_70861 | Career development, Departures, Production | Confirm patient cases and departure circumstances, guest billing. |
 | 18 Jan | [S13E14 My Hero](https://www.tvmaze.com/episodes/232510/holby-city-13x14-my-hero) | tv_70862, tv_70863 | Production, Relationships | Verify patient placed at risk, medical diagnosis and guest performers. |
 | 25 Jan | [S13E15 Don't Go Changing](https://www.tvmaze.com/episodes/232511/holby-city-13x15-dont-go-changing) | tv_70864, tv_70865, tv_70866 | Hospital management, Production, Relationships | Confirm patient details and redundancy decision outcome, guest credits. |
+| 01 Feb | [S13E16 Love Thy Neighbour](https://www.tvmaze.com/episodes/232512/holby-city-13x16-love-thy-neighbour) | tv_70867, tv_70868, tv_70869 | Hospital management, Medical cases, Production | Confirm patient name, diagnosis and outcome, additional guest credits. |
+| 08 Feb | [S13E17 Anger Management](https://www.tvmaze.com/episodes/232513/holby-city-13x17-anger-management) | tv_70870, tv_70871, tv_70872 | Medical cases, Nursing, Patients | Confirm Aislinn's actor and final clinical outcome, Elizabeth’s patient. |
+| 15 Feb | [S13E18 Blue Valentine](https://www.tvmaze.com/episodes/232514/holby-city-13x18-blue-valentine) | tv_70873, tv_70874, tv_70875 | Career development, Cast, Music | Confirm precise cancer medication and other patient cases and guest actors. |
+| 24 Feb | [S13E19 Open Your Heart](https://www.tvmaze.com/episodes/232515/holby-city-13x19-open-your-heart) | tv_70876, tv_70877, tv_70878 | Cast, Military, Production | Confirm Kieran’s exact injury and other patient cases, guest billing. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -767,10 +771,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70856–tv_70866: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70867–tv_70878: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 13 Episode 16, Love Thy Neighbour, first broadcast 1 February 2011. Next candidate ID is tv_70867.
+2011, Pack 3012. Continue with Series 13 Episode 20, No Credit, No Blame, first broadcast 1 March 2011. Next candidate ID is tv_70879.
