@@ -33563,7 +33563,7 @@
         "runtimeTest": "pending"
       }
     ],
-    "status": "Selected factual and wording corrections staged; final sign-off withheld.",
+    "status": "Distractor and credited-sample proposals staged; final sign-off withheld.",
     "outstanding": [
       "Run wider title-only and related-person search and compare post-archive master additions.",
       "Independent factual/semantic, image/licence, integration and runtime checks pending.",
@@ -33573,7 +33573,8 @@
       "Official Charts credits Ghetto Gospel to 2Pac featuring Elton John; distinguish a credited sampled performance from a new duet. Reconcile eligibility across all six records and Pack 840 before deployment. Common-title cases remain unscreened in this batch.",
       "Complete semantic comparison of differently worded or reversed questions beyond same-answer shortlist; 236-candidate targeted title scan did not cover entire catalogue.",
       "101 cross-pair candidates adjudicated; expand semantic search beyond legacy vs written; resolve original Written in the Stars credit and Goodbye Yellow Brick Road album/song wording. Implement and test recording-group rotation only after deployment is available.",
-      "Nine source-backed legacy correction proposals recorded; implement only after integration approval. Cold Heart composite distractor repair and role-specific tagging hold remain."
+      "Nine source-backed legacy correction proposals recorded; implement only after integration approval. Cold Heart composite distractor repair and role-specific tagging hold remain.",
+      "Apply proposed Cold Heart option repair and sample-credit decisions only after source/integration review. Global policy and runtime filtering not yet approved or tested; actual live content unchanged."
     ],
     "sourceReconciliation": {
       "date": "2026-12-12",
@@ -35489,6 +35490,372 @@
         "Confirm All Saints borrowing mechanism and actual Red Alert broadcast performance if needed; current narrow wording supported.",
         "Decide credited-sample eligibility consistently; wider factual, visual and runtime reviews remain pending."
       ]
+    },
+    "distractorAndCreditPolicyReview": {
+      "date": "2026-12-12",
+      "status": "Staging proposals only; broader policy approval and integration/runtime checks pending.",
+      "coldHeart": {
+        "id": "music_11458",
+        "pack": 133,
+        "originalQuestion": "Which two singers recorded 'Cold Heart' in the PNAU remix?",
+        "proposedQuestion": "Which two singers are credited on the 2021 single 'Cold Heart (PNAU Remix)'?",
+        "originalAnswers": [
+          "Ed Sheeran",
+          "Elton John and Dua Lipa",
+          "The Weeknd and Playboi Carti",
+          "Noah Kahan"
+        ],
+        "proposedAnswers": [
+          "Lady Gaga and Bradley Cooper",
+          "Elton John and Dua Lipa",
+          "Shawn Mendes and Camila Cabello",
+          "Ed Sheeran and Justin Bieber"
+        ],
+        "correctAnswer": "Elton John and Dua Lipa",
+        "reason": "All four options are credible performer pairs. Correct answer and position preserved. PNAU's remixer role remains distinct.",
+        "distractorEvidence": [
+          {
+            "answer": "Lady Gaga and Bradley Cooper",
+            "recording": "Shallow",
+            "source": "https://www.officialcharts.com/chart-news/a-star-is-borns-movie-soundtrack-to-feature-17-original-songs-sung-by-lady-gaga-and-bradley-cooper__23766/"
+          },
+          {
+            "answer": "Shawn Mendes and Camila Cabello",
+            "recording": "Señorita",
+            "source": "https://www.officialcharts.com/chart-news/ed-sheeran-justin-bieber-hold-off-shawn-mendes-camila-cabello-to-keep-number-1-on-the-official-singles-chart__26752/"
+          },
+          {
+            "answer": "Ed Sheeran and Justin Bieber",
+            "recording": "I Don't Care",
+            "source": "https://www.officialcharts.com/chart-news/ed-sheerans-top-10-biggest-collaborations-on-the-official-chart__26647/"
+          }
+        ],
+        "sources": [
+          "https://www.officialcharts.com/songs/elton-john-dua-lipa-cold-heart/",
+          "https://www.officialcharts.com/chart-news/elton-john-teams-up-with-dua-lipa-on-new-remix-single-cold-heart__33771/"
+        ],
+        "namedArtistEligibility": {
+          "Elton John": "exclude_answer_giveaway",
+          "Dua Lipa": "exclude_answer_giveaway",
+          "PNAU": "hold_role_specific"
+        },
+        "rotationGroup": "cold-heart-2021",
+        "runtimeTest": "pending"
+      },
+      "featuredSamplePolicy": {
+        "proposal": "A sampled performer explicitly credited on a release may be eligible for named-artist questions directly about release identity, chart achievements or their sampled contribution, provided answer-giveaway rules pass. This does not imply a new duet or session. Lead-artist-only album, production and video credits remain related-only; ambiguous cases held. Proposed policy, not a global runtime rule.",
+        "records": [
+          {
+            "id": "music_19731",
+            "pack": 859,
+            "originalQuestion": "Which Elton John song was sampled on Ghetto Gospel?",
+            "proposedQuestion": "Which Elton John song was sampled on 2Pac's 2005 single 'Ghetto Gospel'?",
+            "answers": [
+              "Indian Sunset",
+              "Tiny Dancer",
+              "Rocket Man",
+              "Daniel"
+            ],
+            "correctAnswer": "Indian Sunset",
+            "proposedPrimarySubject": "2Pac",
+            "creditedSampledArtist": "Elton John",
+            "proposedCoSubjects": [
+              "Elton John"
+            ],
+            "proposedRelatedConnections": [],
+            "proposedTags": [
+              "Primary subject: 2Pac",
+              "Song: Ghetto Gospel",
+              "Featured artist: Elton John",
+              "Credit role: sampled performance",
+              "Sampled recording: Indian Sunset",
+              "Recording credit: 2Pac featuring Elton John",
+              "2005",
+              "2000s",
+              "Sampling",
+              "Posthumous releases",
+              "Co-subject artist: Elton John"
+            ],
+            "proposedNamedArtistEligibility": {
+              "2Pac": "eligible_on_content_review",
+              "Elton John": "eligible_on_content_review"
+            },
+            "reason": "Direct identification of Elton's sampled contribution.",
+            "rotationGroup": "ghetto-gospel-2005",
+            "sources": [
+              "https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+              "https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+            ],
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_19734",
+            "pack": 859,
+            "originalQuestion": "Which 2Pac single reached UK number one in 2005?",
+            "proposedQuestion": "Which 2005 single by 2Pac featuring Elton John reached number one in the UK?",
+            "answers": [
+              "Changes",
+              "California Love",
+              "Do for Love",
+              "Ghetto Gospel"
+            ],
+            "correctAnswer": "Ghetto Gospel",
+            "proposedPrimarySubject": "2Pac",
+            "creditedSampledArtist": "Elton John",
+            "proposedCoSubjects": [
+              "Elton John"
+            ],
+            "proposedRelatedConnections": [],
+            "proposedTags": [
+              "Primary subject: 2Pac",
+              "Song: Ghetto Gospel",
+              "Featured artist: Elton John",
+              "Credit role: sampled performance",
+              "Sampled recording: Indian Sunset",
+              "Recording credit: 2Pac featuring Elton John",
+              "2005",
+              "2000s",
+              "Sampling",
+              "Posthumous releases",
+              "Co-subject artist: Elton John"
+            ],
+            "proposedNamedArtistEligibility": {
+              "2Pac": "eligible_on_content_review",
+              "Elton John": "eligible_on_content_review"
+            },
+            "reason": "Identity of a credited chart achievement.",
+            "rotationGroup": "ghetto-gospel-2005",
+            "sources": [
+              "https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+              "https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+            ],
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_19735",
+            "pack": 859,
+            "originalQuestion": "How many weeks did Ghetto Gospel spend at UK number one?",
+            "proposedQuestion": "How many weeks did 2Pac's 'Ghetto Gospel', featuring Elton John, spend at UK number one?",
+            "answers": [
+              "Three",
+              "One",
+              "Two",
+              "Five"
+            ],
+            "correctAnswer": "Three",
+            "proposedPrimarySubject": "2Pac",
+            "creditedSampledArtist": "Elton John",
+            "proposedCoSubjects": [
+              "Elton John"
+            ],
+            "proposedRelatedConnections": [],
+            "proposedTags": [
+              "Primary subject: 2Pac",
+              "Song: Ghetto Gospel",
+              "Featured artist: Elton John",
+              "Credit role: sampled performance",
+              "Sampled recording: Indian Sunset",
+              "Recording credit: 2Pac featuring Elton John",
+              "2005",
+              "2000s",
+              "Sampling",
+              "Posthumous releases",
+              "Co-subject artist: Elton John"
+            ],
+            "proposedNamedArtistEligibility": {
+              "2Pac": "eligible_on_content_review",
+              "Elton John": "eligible_on_content_review"
+            },
+            "reason": "Duration of a credited chart achievement.",
+            "rotationGroup": "ghetto-gospel-2005",
+            "sources": [
+              "https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+              "https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+            ],
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_19762",
+            "pack": 859,
+            "originalQuestion": "Complete the 2Pac single title: Ghetto ___.",
+            "proposedQuestion": "Complete the title of the 2005 single by 2Pac featuring Elton John: Ghetto ___.",
+            "answers": [
+              "Life",
+              "Dream",
+              "Story",
+              "Gospel"
+            ],
+            "correctAnswer": "Gospel",
+            "proposedPrimarySubject": "2Pac",
+            "creditedSampledArtist": "Elton John",
+            "proposedCoSubjects": [
+              "Elton John"
+            ],
+            "proposedRelatedConnections": [],
+            "proposedTags": [
+              "Primary subject: 2Pac",
+              "Song: Ghetto Gospel",
+              "Featured artist: Elton John",
+              "Credit role: sampled performance",
+              "Sampled recording: Indian Sunset",
+              "Recording credit: 2Pac featuring Elton John",
+              "2005",
+              "2000s",
+              "Sampling",
+              "Posthumous releases",
+              "Co-subject artist: Elton John"
+            ],
+            "proposedNamedArtistEligibility": {
+              "2Pac": "eligible_on_content_review",
+              "Elton John": "eligible_on_content_review"
+            },
+            "reason": "Identity of the credited release.",
+            "rotationGroup": "ghetto-gospel-2005",
+            "sources": [
+              "https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+              "https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+            ],
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_19729",
+            "pack": 859,
+            "originalQuestion": "Which posthumous 2Pac album contains Ghetto Gospel?",
+            "proposedQuestion": "Which posthumous 2Pac album contains Ghetto Gospel?",
+            "answers": [
+              "Better Dayz",
+              "Pac's Life",
+              "Loyal to the Game",
+              "Until the End of Time"
+            ],
+            "correctAnswer": "Loyal to the Game",
+            "proposedPrimarySubject": "2Pac",
+            "creditedSampledArtist": "Elton John",
+            "proposedCoSubjects": [],
+            "proposedRelatedConnections": [
+              "Related artist: Elton John"
+            ],
+            "proposedTags": [
+              "Primary subject: 2Pac",
+              "Song: Ghetto Gospel",
+              "Featured artist: Elton John",
+              "Credit role: sampled performance",
+              "Sampled recording: Indian Sunset",
+              "Recording credit: 2Pac featuring Elton John",
+              "2005",
+              "2000s",
+              "Sampling",
+              "Posthumous releases",
+              "Related artist: Elton John"
+            ],
+            "proposedNamedArtistEligibility": {
+              "2Pac": "eligible_on_content_review",
+              "Elton John": "hold_related_only"
+            },
+            "reason": "Album membership is about 2Pac's posthumous album rather than Elton's album discography.",
+            "rotationGroup": "ghetto-gospel-2005",
+            "sources": [
+              "https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+              "https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+            ],
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_19730",
+            "pack": 859,
+            "originalQuestion": "Which rapper produced Ghetto Gospel by 2Pac?",
+            "proposedQuestion": "Which rapper produced Ghetto Gospel by 2Pac?",
+            "answers": [
+              "Dr. Dre",
+              "Kanye West",
+              "Timbaland",
+              "Eminem"
+            ],
+            "correctAnswer": "Eminem",
+            "proposedPrimarySubject": "2Pac",
+            "creditedSampledArtist": "Elton John",
+            "proposedCoSubjects": [],
+            "proposedRelatedConnections": [
+              "Related artist: Elton John"
+            ],
+            "proposedTags": [
+              "Primary subject: 2Pac",
+              "Song: Ghetto Gospel",
+              "Featured artist: Elton John",
+              "Credit role: sampled performance",
+              "Sampled recording: Indian Sunset",
+              "Recording credit: 2Pac featuring Elton John",
+              "2005",
+              "2000s",
+              "Sampling",
+              "Posthumous releases",
+              "Related artist: Elton John"
+            ],
+            "proposedNamedArtistEligibility": {
+              "2Pac": "eligible_on_content_review",
+              "Elton John": "hold_related_only",
+              "Eminem": "exclude_answer_giveaway"
+            },
+            "reason": "Production credit concerns Eminem, not Elton's performance.",
+            "rotationGroup": "ghetto-gospel-2005",
+            "sources": [
+              "https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+              "https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+            ],
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22203",
+            "pack": 840,
+            "originalQuestion": "Who directed the 2005 music video for 2Pac's Ghetto Gospel, featuring an Elton John sample?",
+            "proposedQuestion": "Who directed the 2005 music video for 2Pac's Ghetto Gospel, featuring an Elton John sample?",
+            "answers": [
+              "Hype Williams",
+              "Nzingha Stewart",
+              "Director X",
+              "Paul Hunter"
+            ],
+            "correctAnswer": "Nzingha Stewart",
+            "proposedPrimarySubject": "2Pac",
+            "creditedSampledArtist": "Elton John",
+            "proposedCoSubjects": [],
+            "proposedRelatedConnections": [
+              "Related artist: Elton John"
+            ],
+            "proposedTags": [
+              "Primary subject: 2Pac",
+              "Song: Ghetto Gospel",
+              "Featured artist: Elton John",
+              "Credit role: sampled performance",
+              "Sampled recording: Indian Sunset",
+              "Recording credit: 2Pac featuring Elton John",
+              "2005",
+              "2000s",
+              "Sampling",
+              "Posthumous releases",
+              "Related artist: Elton John"
+            ],
+            "proposedNamedArtistEligibility": {
+              "2Pac": "eligible_on_content_review",
+              "Elton John": "hold_related_only"
+            },
+            "reason": "Video director credit is about the lead artist's recording; sampled credit alone does not establish primary video subject. Existing Pack 840 decision would be revised only at integration.",
+            "rotationGroup": "ghetto-gospel-2005",
+            "sources": [
+              "https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+              "https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+            ],
+            "runtimeTest": "pending"
+          }
+        ]
+      },
+      "validation": {
+        "originalWrittenCount": 668,
+        "originalLegacyCount": 60,
+        "originalRecordsModified": 0,
+        "proposedOptionsUnique": true,
+        "correctAnswersPreserved": true
+      }
     }
   }
 }
