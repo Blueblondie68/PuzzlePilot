@@ -5,12 +5,12 @@
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 365,
+  "reviewedQuestions": 430,
   "totalQuestions": 552,
-  "reviewedEntries": 717,
+  "reviewedEntries": 827,
   "totalEntries": 1041,
-  "proposedAdditionalTagCount": 420,
-  "nextId": "music_22006",
+  "proposedAdditionalTagCount": 494,
+  "nextId": "music_22096",
   "policy": "Only retain relevant distinct tags; prefer typed entities and existing canonical terminology over bare duplicates. Do not infer named-subject eligibility from credit or descriptive tags. No original data changed.",
   "records": [
     {
@@ -4386,6 +4386,768 @@
         "Stage casting"
       ],
       "reason": "Specific stage cast identity; do not add unrelated songwriting credit; preserve hold.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22006",
+      "priorCandidates": [
+        "Costume designer: Susan Hilferty"
+      ],
+      "proposedAdditionalTags": [
+        "Costume designer: Susan Hilferty"
+      ],
+      "reason": "Specific costume design nomination; preserve cross-category restriction.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22007",
+      "priorCandidates": [
+        "Actor: Carolee Carmello"
+      ],
+      "proposedAdditionalTags": [
+        "Actor: Carolee Carmello"
+      ],
+      "reason": "Specific acting nomination; preserve cross-category restriction.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22008",
+      "priorCandidates": [
+        "Las Vegas"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Typed Place: Las Vegas already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22009",
+      "priorCandidates": [
+        "Opening songs"
+      ],
+      "proposedAdditionalTags": [
+        "Opening songs"
+      ],
+      "reason": "Regular concert opening number tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22011",
+      "priorCandidates": [
+        "Award winners"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Kennedy Center Honors is a recognition rather than competitive award; existing honours tags sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22012",
+      "priorCandidates": [
+        "Award winners"
+      ],
+      "proposedAdditionalTags": [
+        "Award winners"
+      ],
+      "reason": "Specific Billboard award recipient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22013",
+      "priorCandidates": [
+        "Opening songs",
+        "Setlists"
+      ],
+      "proposedAdditionalTags": [
+        "Opening songs",
+        "Concert setlists"
+      ],
+      "reason": "Opening song on birthday concert setlist.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22014",
+      "priorCandidates": [
+        "New York"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Typed Place: New York already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22015",
+      "priorCandidates": [
+        "Producer: T Bone Burnett"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: T Bone Burnett"
+      ],
+      "reason": "Specific production credit for joint album.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22017",
+      "priorCandidates": [
+        "Vocal credits"
+      ],
+      "proposedAdditionalTags": [
+        "Vocal credits"
+      ],
+      "reason": "Specific guest vocal contribution.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22018",
+      "priorCandidates": [
+        "Recording credits",
+        "The Village",
+        "Recording studios",
+        "Los Angeles"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio identity tested; typed venue and city already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22019",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific album chart peak; existing Billboard chart sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22020",
+      "priorCandidates": [
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title reference to country singer tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22022",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; existing missing-word tag retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22023",
+      "priorCandidates": [
+        "Songwriter: Neil Young",
+        "Live performances"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Neil Young",
+        "Live performances"
+      ],
+      "reason": "Original composition and joint live performance distinguished.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22024",
+      "priorCandidates": [
+        "Songwriter: Leon Russell",
+        "Closing tracks",
+        "Tribute songs"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Leon Russell",
+        "Closing tracks",
+        "Tribute songs"
+      ],
+      "reason": "Specific writing credit, closing track and dedication.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22025",
+      "priorCandidates": [
+        "2010–2011",
+        "TV programme: Saturday Night Live"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing individual years and typed television programme already cover candidates.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22026",
+      "priorCandidates": [
+        "Honours",
+        "Rock & Roll Hall of Fame",
+        "Inductions"
+      ],
+      "proposedAdditionalTags": [
+        "Honours"
+      ],
+      "reason": "Induction is an honour; existing Hall of Fame and Induction ceremonies sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22028",
+      "priorCandidates": [
+        "Alternate versions"
+      ],
+      "proposedAdditionalTags": [
+        "Alternate versions"
+      ],
+      "reason": "Film duet and solo album version distinguished.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22029",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin",
+        "Song titles"
+      ],
+      "reason": "Joint composition and title theme explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22030",
+      "priorCandidates": [
+        "Film soundtracks"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Unused recording was intended for film; avoid suggesting inclusion on released soundtrack.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22031",
+      "priorCandidates": [
+        "Lyricist: Tim Rice",
+        "Film soundtracks"
+      ],
+      "proposedAdditionalTags": [
+        "Lyricist: Tim Rice"
+      ],
+      "reason": "Specific lyric credit; unused songs not asserted to be released soundtrack tracks.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22034",
+      "priorCandidates": [
+        "Chart achievements"
+      ],
+      "proposedAdditionalTags": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "reason": "UK number-one chart peak tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22035",
+      "priorCandidates": [
+        "Songwriter: Nick Littlemore",
+        "Songwriter: Peter Mayes"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Nick Littlemore",
+        "Songwriter: Peter Mayes"
+      ],
+      "reason": "Individual songwriting credits explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22036",
+      "priorCandidates": [
+        "Track counts"
+      ],
+      "proposedAdditionalTags": [
+        "Track counts"
+      ],
+      "reason": "Original album track count.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22037",
+      "priorCandidates": [
+        "Album tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Album tracks"
+      ],
+      "reason": "Track membership tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22039",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Specific bass performance credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22040",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Specific percussion contribution.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22041",
+      "priorCandidates": [
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Opening tracks"
+      ],
+      "reason": "Opening track tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22042",
+      "priorCandidates": [
+        "Track: Dream",
+        "Track counts"
+      ],
+      "proposedAdditionalTags": [
+        "Track counts"
+      ],
+      "reason": "Number of instrumental pieces; existing series tag more precise than single Track: Dream.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22044",
+      "priorCandidates": [
+        "Recording credits",
+        "Capitol Studios",
+        "Los Angeles"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Venue of live bonus recordings; typed studio and city already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22045",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific UK album peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22046",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; missing-word tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22047",
+      "priorCandidates": [
+        "Yamaha",
+        "Piano",
+        "Instrument manufacturers"
+      ],
+      "proposedAdditionalTags": [
+        "Piano",
+        "Instrument manufacturers"
+      ],
+      "reason": "Instrument and manufacturer directly tested; typed brand already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22048",
+      "priorCandidates": [
+        "Opening songs"
+      ],
+      "proposedAdditionalTags": [
+        "Opening songs"
+      ],
+      "reason": "Concert opening number tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22052",
+      "priorCandidates": [
+        "Collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations"
+      ],
+      "reason": "Direct recording collaboration; combined category already gives history context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22053",
+      "priorCandidates": [
+        "Collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations"
+      ],
+      "reason": "Direct piano contribution.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22054",
+      "priorCandidates": [
+        "Collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations"
+      ],
+      "reason": "Direct guest vocal contribution.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22055",
+      "priorCandidates": [
+        "Collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations"
+      ],
+      "reason": "Direct piano contribution.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22056",
+      "priorCandidates": [
+        "Collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations"
+      ],
+      "reason": "Direct duet and single release.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22057",
+      "priorCandidates": [
+        "Awards",
+        "BRIT Awards",
+        "Award winners"
+      ],
+      "proposedAdditionalTags": [
+        "Awards",
+        "BRIT Awards",
+        "Award winners"
+      ],
+      "reason": "Inaugural BRITs Icon award recipient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22058",
+      "priorCandidates": [
+        "Music festivals",
+        "Bonnaroo",
+        "US concerts"
+      ],
+      "proposedAdditionalTags": [
+        "Music festivals",
+        "US concerts"
+      ],
+      "reason": "US festival performance; typed festival already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22059",
+      "priorCandidates": [
+        "Radio",
+        "Radio programme: Rocket Hour"
+      ],
+      "proposedAdditionalTags": [
+        "Radio"
+      ],
+      "reason": "Radio programme format; existing typed title sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22060",
+      "priorCandidates": [
+        "Arranger: Gabriel Witcher",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Gabriel Witcher",
+        "Recording credits"
+      ],
+      "reason": "Specific horn arrangement credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22061",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific UK chart peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22062",
+      "priorCandidates": [
+        "Chart achievements"
+      ],
+      "proposedAdditionalTags": [
+        "Chart achievements"
+      ],
+      "reason": "Chart entry milestone explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22063",
+      "priorCandidates": [
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Original edition closing track.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22065",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; missing-word tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22066",
+      "priorCandidates": [
+        "St Pancras International",
+        "London",
+        "Piano",
+        "Surprise performances"
+      ],
+      "proposedAdditionalTags": [
+        "Surprise performances"
+      ],
+      "reason": "Unannounced performance context; typed station and location plus Piano performances already sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22067",
+      "priorCandidates": [
+        "Alternate versions"
+      ],
+      "proposedAdditionalTags": [
+        "Alternate versions"
+      ],
+      "reason": "Specific 2018 collaborative reinterpretation.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22076",
+      "priorCandidates": [
+        "Executive producer: Bernie Taupin"
+      ],
+      "proposedAdditionalTags": [
+        "Executive producer: Bernie Taupin"
+      ],
+      "reason": "Specific production role distinct from songwriting.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22077",
+      "priorCandidates": [
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Final track on tribute album.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22078",
+      "priorCandidates": [
+        "Duets"
+      ],
+      "proposedAdditionalTags": [
+        "Duets"
+      ],
+      "reason": "Two singers' joint performance, not a duet with Elton.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22082",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Anniversary releases"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "reason": "Songwriting partnership anniversary; existing Anniversary compilations more precise than generic releases.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22083",
+      "priorCandidates": [
+        "Chart debuts"
+      ],
+      "proposedAdditionalTags": [
+        "Chart debuts"
+      ],
+      "reason": "Debut position specifically tested, not lifetime peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22084",
+      "priorCandidates": [
+        "Vinyl editions"
+      ],
+      "proposedAdditionalTags": [
+        "Vinyl editions"
+      ],
+      "reason": "Physical picture-disc edition; sport crossover already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22085",
+      "priorCandidates": [
+        "Allentown",
+        "Tour opening dates"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Typed Allentown and Tour opening concerts already cover tested city; exact date not tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22086",
+      "priorCandidates": [
+        "John Lewis",
+        "Advertisement: The Boy & the Piano",
+        "Christmas advertising"
+      ],
+      "proposedAdditionalTags": [
+        "Christmas advertising"
+      ],
+      "reason": "Specific seasonal advertising crossover; existing typed advert and brand sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22087",
+      "priorCandidates": [
+        "Producer: Giles Martin",
+        "Recording credits",
+        "Re-recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Giles Martin",
+        "Recording credits",
+        "Re-recordings"
+      ],
+      "reason": "Specific production credit for reimagined soundtrack recordings.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22089",
+      "priorCandidates": [
+        "Hove"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Typed Place: Hove already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22090",
+      "priorCandidates": [
+        "Award performances"
+      ],
+      "proposedAdditionalTags": [
+        "Award performances"
+      ],
+      "reason": "Specific performance at Academy Awards.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22091",
+      "priorCandidates": [
+        "Elton John AIDS Foundation",
+        "Charity events"
+      ],
+      "proposedAdditionalTags": [
+        "Charity: Elton John AIDS Foundation",
+        "Charity events"
+      ],
+      "reason": "Specific foundation and charitable event context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22092",
+      "priorCandidates": [
+        "Chart achievements",
+        "Film soundtracks",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Film soundtracks",
+        "Chart positions"
+      ],
+      "reason": "Soundtrack album chart peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22093",
+      "priorCandidates": [
+        "Film: The Lion King",
+        "Remakes"
+      ],
+      "proposedAdditionalTags": [
+        "Remakes"
+      ],
+      "reason": "2019 film remake explicitly tested; version-specific film tag retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22095",
+      "priorCandidates": [
+        "CD editions",
+        "Disc counts"
+      ],
+      "proposedAdditionalTags": [
+        "Disc counts"
+      ],
+      "reason": "CD count explicitly tested; existing CD box sets sufficient.",
       "runtimeTest": "pending"
     }
   ]
