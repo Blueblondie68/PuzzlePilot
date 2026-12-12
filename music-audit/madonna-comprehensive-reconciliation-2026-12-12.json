@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 225 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 265 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 225,
-    "remaining": 304
+    "reviewed": 265,
+    "remaining": 264
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22485",
+  "nextId": "music_22525",
   "records": [
     {
       "id": "music_22260",
@@ -10806,7 +10806,32 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Body of Evidence",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film production",
+          "Film: Body of Evidence",
+          "Screenwriter: Brad Mirman",
+          "Screenplays",
+          "Film credits",
+          "Source: https://catalog.afi.com/Film/59468-BODY-OF-EVIDENCE",
+          "1993",
+          "1990s",
+          "Cross-category: Film",
+          "Screenwriting",
+          "Primary subject: Body of Evidence"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Body of Evidence": "eligible_on_content_review",
+          "Brad Mirman": "exclude_answer_giveaway"
+        },
+        "reason": "Feature-film screenplay credit, not Madonna music; Mirman is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22486",
@@ -10831,7 +10856,36 @@
       "roleCandidates": [
         "Director: Abel Ferrara"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Dangerous Game",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Dangerous Game",
+          "Director: Abel Ferrara",
+          "Character: Sarah Jennings",
+          "Film directors",
+          "Acting career",
+          "Source: https://www.moma.org/calendar/events/5491",
+          "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME",
+          "1993",
+          "1990s",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Casting",
+          "Directing credits",
+          "Primary subject: Dangerous Game"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Dangerous Game": "eligible_on_content_review",
+          "Abel Ferrara": "exclude_answer_giveaway"
+        },
+        "reason": "Feature-film casting and direction; Ferrara is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22487",
@@ -10853,7 +10907,33 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Dangerous Game",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Dangerous Game",
+          "Character: Sarah Jennings",
+          "Acting career",
+          "Film roles",
+          "Source: https://www.moma.org/calendar/events/5491",
+          "Source: https://catalog.afi.com/Film/59779-DANGEROUS-GAME",
+          "1993",
+          "1990s",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Actor-character identification",
+          "Primary subject: Dangerous Game"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Dangerous Game": "eligible_on_content_review"
+        },
+        "reason": "Screen role rather than musical contribution; retain previous hold.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22488",
@@ -10875,7 +10955,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Song: I'll Remember",
+          "Film: With Honors",
+          "Film songs",
+          "1994",
+          "1990s",
+          "Source: https://www.madonna.com/products/ill-remember",
+          "Cross-category: Film",
+          "Film music",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "With Honors": "exclude_answer_giveaway"
+        },
+        "reason": "Direct question about a Madonna song written for a film; film title is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22489",
@@ -10902,7 +11007,39 @@
         "Co-subject: Patrick Leonard",
         "Related act: Mr. Mister"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: I'll Remember",
+          "Songwriter: Richard Page",
+          "Co-subject: Patrick Leonard",
+          "Related act: Mr. Mister",
+          "Songwriting partnerships",
+          "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+          "Source: https://www.madonna.com/products/ill-remember",
+          "1994",
+          "1990s",
+          "Co-subject artist: Richard Page",
+          "Co-subject artist: Patrick Leonard",
+          "Songwriter: Patrick Leonard",
+          "Related artist: Mr. Mister",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Richard Page": "exclude_answer_giveaway",
+          "Patrick Leonard": "eligible_on_content_review",
+          "Mr. Mister": "hold_related_only"
+        },
+        "reason": "Genuine songwriting collaboration; Page is answer, Leonard directly relevant, former band incidental.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22490",
@@ -10924,7 +11061,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: I'll Remember",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/ill-remember",
+          "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+          "1994",
+          "1990s",
+          "US Singles Chart",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests US chart peak of Madonna's film-associated single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22491",
@@ -10947,7 +11109,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: I'll Remember",
+          "Grammy Awards",
+          "Award nominations",
+          "Film soundtracks",
+          "1995",
+          "1990s",
+          "Source: https://www.grammy.com/songs/ill-remember-theme-from-with-honors/",
+          "Cross-category: Film",
+          "Songwriting awards",
+          "Film music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Grammy nomination category rather than a win; direct musical award.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22492",
@@ -10968,7 +11155,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Bedtime Stories",
+          "Song: Survival",
+          "Track sequencing",
+          "Opening tracks",
+          "Source: https://www.madonna.com/products/bedtime-stories",
+          "1994",
+          "1990s",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests opening track of original album, not reissues.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22493",
@@ -10990,7 +11200,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Albums",
+          "Album: Bedtime Stories",
+          "Track counts",
+          "Studio albums",
+          "1994",
+          "1990s",
+          "Source: https://www.madonna.com/products/bedtime-stories",
+          "Original editions",
+          "Album track listings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests track count for specified original edition.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22494",
@@ -11015,7 +11248,35 @@
         "Producer: Dallas Austin",
         "Related act: TLC"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Bedtime Stories",
+          "Producer: Dallas Austin",
+          "Related act: TLC",
+          "Recording credits",
+          "Source: https://www.madonna.com/products/bedtime-stories",
+          "Source: https://www.thehistorymakers.org/biography/dallas-austin",
+          "1994",
+          "1990s",
+          "Co-subject artist: Dallas Austin",
+          "Related artist: TLC",
+          "Production credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Dallas Austin": "exclude_answer_giveaway",
+          "TLC": "hold_related_only"
+        },
+        "reason": "Austin's direct contribution is asked; TLC is an identifying clue rather than joint recording.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22495",
@@ -11039,7 +11300,32 @@
       "roleCandidates": [
         "Songwriter: Björk"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Bedtime Story",
+          "Songwriter: Björk",
+          "Songwriting partnerships",
+          "1994",
+          "1990s",
+          "Source: https://tidal.com/album/379049/credits",
+          "Co-subject artist: Björk",
+          "Songwriting credits",
+          "Icelandic music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Björk": "exclude_answer_giveaway"
+        },
+        "reason": "Tests writer of Madonna's recording; distinguish writing contribution from vocal duet. Björk is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22496",
@@ -11065,7 +11351,37 @@
         "Songwriter: Nellee Hooper",
         "Songwriter: Marius de Vries"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Bedtime Story",
+          "Songwriter: Björk",
+          "Songwriter: Nellee Hooper",
+          "Songwriter: Marius de Vries",
+          "Writing credits",
+          "Source: https://tidal.com/album/379049/credits",
+          "1994",
+          "1990s",
+          "Co-subject artist: Björk",
+          "Co-subject artist: Nellee Hooper",
+          "Co-subject artist: Marius de Vries",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Björk": "eligible_on_content_review",
+          "Nellee Hooper": "exclude_answer_giveaway",
+          "Marius de Vries": "exclude_answer_giveaway"
+        },
+        "reason": "Direct writing credits for Madonna's recording; Björk is substantive named co-writer, remaining two writers form answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22497",
@@ -11086,7 +11402,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Album: Bedtime Stories",
+          "Billboard 200",
+          "US albums chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/bedtime-stories",
+          "1994",
+          "1990s",
+          "US Albums Chart",
+          "Studio albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests US album peak, not similarly named single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22498",
@@ -11108,7 +11448,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Take a Bow",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Number-one singles",
+          "Chart duration",
+          "Source: https://www.madonna.com/products/bedtime-stories",
+          "1990s",
+          "US Singles Chart",
+          "US number ones",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests duration of US number-one run for Madonna's Take a Bow.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22499",
@@ -11129,7 +11494,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Bedtime Story",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/bedtime-stories",
+          "Source: https://www.officialcharts.com/songs/madonna-bedtime-story/",
+          "1995",
+          "1990s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK peak of Bedtime Story single, not Bedtime Stories album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22500",
@@ -11150,7 +11539,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Human Nature",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/bedtime-stories",
+          "Source: https://www.officialcharts.com/songs/madonna-human-nature/",
+          "1995",
+          "1990s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK chart peak of Human Nature.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22501",
@@ -11172,7 +11585,30 @@
       "roleCandidates": [
         "Director: Melodie McDaniel"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Secret",
+          "Director: Melodie McDaniel",
+          "Music video directors",
+          "Source: https://musicbrainz.org/release/f40797f7-7715-4fec-af04-bfca59633159",
+          "1994",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Melodie McDaniel": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction; McDaniel is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22502",
@@ -11195,7 +11631,31 @@
       "roleCandidates": [
         "Director: Michael Haussman"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Take a Bow",
+          "Director: Michael Haussman",
+          "Music video directors",
+          "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
+          "Source: https://www.madonna.com/products/single-take-a-bow",
+          "1994",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Michael Haussman": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction; Haussman is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22503",
@@ -11219,7 +11679,34 @@
       "roleCandidates": [
         "Related person: Emilio Muñoz"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Take a Bow",
+          "Related person: Emilio Muñoz",
+          "Music video casts",
+          "Bullfighting",
+          "Source: https://www.michaelhaussman.com/press/rolling-stone-madonnas-20-greatest-music-videos-take-a-bow-michael-haussman",
+          "Source: https://www.madonna.com/products/single-take-a-bow",
+          "1994",
+          "1990s",
+          "Cross-category: Sport",
+          "Bullfighter: Emilio Muñoz",
+          "Music video roles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Emilio Muñoz": "exclude_answer_giveaway"
+        },
+        "reason": "Direct appearance in Madonna's video, not general bullfighting trivia; Muñoz is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22504",
@@ -11241,7 +11728,30 @@
       "roleCandidates": [
         "Director: Mark Romanek"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Bedtime Story",
+          "Director: Mark Romanek",
+          "Music video directors",
+          "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+          "1995",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mark Romanek": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction; Romanek is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22505",
@@ -11264,7 +11774,31 @@
       "roleCandidates": [
         "Director: Jean-Baptiste Mondino"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Human Nature",
+          "Director: Jean-Baptiste Mondino",
+          "Music video directors",
+          "Source: https://www.youtube.com/watch?v=XPL_qGqSJxA",
+          "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+          "1995",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jean-Baptiste Mondino": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction; Mondino is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22506",
@@ -11287,7 +11821,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Take a Bow",
+          "MTV Video Music Awards",
+          "Best Female Video",
+          "Award winners",
+          "1995",
+          "1990s",
+          "Source: https://www.madonna.com/products/bedtime-stories",
+          "Music video awards",
+          "Awards: MTV VMAs",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests award won by the video at specified ceremony.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22507",
@@ -11312,7 +11870,35 @@
       "roleCandidates": [
         "Related artist: Aaliyah"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: Inside of Me",
+          "Related artist: Aaliyah",
+          "Related song: Back & Forth",
+          "Sampling",
+          "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+          "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+          "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+          "1994",
+          "1990s",
+          "Sampled artist: Aaliyah",
+          "Sampled song: Back & Forth",
+          "R&B",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Aaliyah": "eligible_on_content_review"
+        },
+        "reason": "Direct sample relationship; both artists relevant, sampled recording title is answer, not a joint performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22508",
@@ -11337,7 +11923,36 @@
       "roleCandidates": [
         "Related act: The Gap Band"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: Inside of Me",
+          "Related act: The Gap Band",
+          "Related song: Outstanding",
+          "Sampling",
+          "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+          "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+          "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+          "1994",
+          "1990s",
+          "Sampled artist: The Gap Band",
+          "Sampled song: Outstanding",
+          "Funk",
+          "R&B",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "The Gap Band": "eligible_on_content_review"
+        },
+        "reason": "Direct sample relationship; both artists relevant, recording title is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22509",
@@ -11362,7 +11977,35 @@
       "roleCandidates": [
         "Related act: Main Source"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: Human Nature",
+          "Related act: Main Source",
+          "Related song: What You Need",
+          "Sampling",
+          "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+          "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+          "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+          "1994",
+          "1990s",
+          "Sampled artist: Main Source",
+          "Sampled song: What You Need",
+          "Hip hop",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Main Source": "eligible_on_content_review"
+        },
+        "reason": "Direct sample relationship; both acts relevant, sampled song title is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22510",
@@ -11388,7 +12031,36 @@
       "roleCandidates": [
         "Related artist: Herbie Hancock"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: Sanctuary",
+          "Related artist: Herbie Hancock",
+          "Related song: Watermelon Man",
+          "Sampling",
+          "Jazz",
+          "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+          "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+          "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+          "1994",
+          "1990s",
+          "Sampled artist: Herbie Hancock",
+          "Sampled song: Watermelon Man",
+          "Cross-category: Jazz",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Herbie Hancock": "exclude_answer_giveaway"
+        },
+        "reason": "Direct sample of jazz recording; Hancock is answer, not eligible for named selection on this question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22511",
@@ -11416,7 +12088,37 @@
       "roleCandidates": [
         "Related artist: Grant Green"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: Forbidden Love",
+          "Related artist: Grant Green",
+          "Related song: Down Here on the Ground",
+          "Sampling",
+          "Jazz",
+          "1994",
+          "1990s",
+          "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+          "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+          "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+          "Sampled artist: Grant Green",
+          "Sampled song: Down Here on the Ground",
+          "Cross-category: Jazz",
+          "Guitar",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Grant Green": "exclude_answer_giveaway"
+        },
+        "reason": "Direct sampling of Green's recording rather than a joint performance; Green is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22512",
@@ -11441,7 +12143,34 @@
       "roleCandidates": [
         "Producer: Dave Hall"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Human Nature",
+          "Producer: Dave Hall",
+          "Alias: Jam Hall",
+          "Co-production",
+          "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+          "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+          "Source: https://en.wikipedia.org/wiki/Bedtime_Stories_(album)",
+          "1994",
+          "1990s",
+          "Co-subject artist: Dave Hall",
+          "Production partnerships",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Dave Hall": "exclude_answer_giveaway"
+        },
+        "reason": "Direct co-production credit; alias is a clue, Hall is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22513",
@@ -11465,7 +12194,35 @@
       "roleCandidates": [
         "Co-subject: Babyface"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Take a Bow",
+          "Co-subject: Babyface",
+          "Backing vocals",
+          "Songwriting partnerships",
+          "Source: https://musicbrainz.org/release/78a92425-589a-351b-86bd-4409ae3e9968",
+          "Source: https://musicbrainz.org/release/e1899211-fcf6-4647-b537-fc680a8202a5",
+          "1994",
+          "1990s",
+          "Co-subject artist: Babyface",
+          "Songwriter: Babyface",
+          "Guest vocalist: Babyface",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Babyface": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine writing and backing-vocal contribution; Babyface is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22514",
@@ -11490,7 +12247,33 @@
       "roleCandidates": [
         "Co-subject: Massive Attack"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: I Want You",
+          "Co-subject: Massive Attack",
+          "Cover versions",
+          "1995",
+          "1990s",
+          "Source: https://www.madonna.com/products/something-to-remember",
+          "Source: https://drownedmadonna.com/albums/something-to-remember",
+          "Co-subject artist: Massive Attack",
+          "Recording collaborations",
+          "UK music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Massive Attack": "exclude_answer_giveaway"
+        },
+        "reason": "Direct collaboration on a cover; Massive Attack is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22515",
@@ -11515,7 +12298,34 @@
         "Co-subject: Massive Attack",
         "Related artist: Marvin Gaye"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Cover versions",
+          "Song: I Want You",
+          "Album: Something to Remember",
+          "Co-subject: Massive Attack",
+          "Related artist: Marvin Gaye",
+          "Source: https://www.madonna.com/products/something-to-remember",
+          "Source: https://drownedmadonna.com/albums/something-to-remember",
+          "1995",
+          "1990s",
+          "Original artist: Marvin Gaye",
+          "Recording collaborations",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Massive Attack": "eligible_on_content_review",
+          "Marvin Gaye": "exclude_answer_giveaway"
+        },
+        "reason": "Massive Attack is substantive collaborator; original recording artist is part of combined answer, exclude named Gaye selection.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22516",
@@ -11539,7 +12349,35 @@
       "roleCandidates": [
         "Co-subject: David Foster"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: You'll See",
+          "Song: One More Chance",
+          "Co-subject: David Foster",
+          "Songwriting partnerships",
+          "Source: https://www.madonna.com/products/something-to-remember",
+          "Source: https://drownedmadonna.com/albums/something-to-remember",
+          "1995",
+          "1990s",
+          "Co-subject artist: David Foster",
+          "Songwriter: David Foster",
+          "Co-writing",
+          "Canadian music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "David Foster": "exclude_answer_giveaway"
+        },
+        "reason": "Direct co-writing credits on both songs; Foster is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22517",
@@ -11563,7 +12401,33 @@
       "roleCandidates": [
         "Musician: Dean Parks"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: One More Chance",
+          "Musician: Dean Parks",
+          "Acoustic guitar",
+          "Recording credits",
+          "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
+          "Source: https://drownedmadonna.com/albums/something-to-remember",
+          "1995",
+          "1990s",
+          "Guitarist: Dean Parks",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Dean Parks": "exclude_answer_giveaway"
+        },
+        "reason": "Direct acoustic guitar credit; Parks is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22518",
@@ -11587,7 +12451,33 @@
       "roleCandidates": [
         "Musician: Suzie Katayama"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: One More Chance",
+          "Musician: Suzie Katayama",
+          "Cello",
+          "Recording credits",
+          "Source: https://www.qobuz.com/cl-es/album/something-to-remember-madonna/0093624610069",
+          "Source: https://drownedmadonna.com/albums/something-to-remember",
+          "1995",
+          "1990s",
+          "Cellist: Suzie Katayama",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Suzie Katayama": "exclude_answer_giveaway"
+        },
+        "reason": "Direct cello credit; Katayama is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22519",
@@ -11612,7 +12502,34 @@
       "roleCandidates": [
         "Engineer: David Reitzas"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: You'll See",
+          "Album: Something to Remember",
+          "Engineer: David Reitzas",
+          "Audio mixing",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/16ab35a8-0d67-4b85-8bea-63ae6fcc51d0",
+          "Source: https://drownedmadonna.com/albums/something-to-remember",
+          "1995",
+          "1990s",
+          "Mixing engineer: David Reitzas",
+          "Engineering credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "David Reitzas": "exclude_answer_giveaway"
+        },
+        "reason": "Direct credited engineering and mixing on specified release; Reitzas is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22520",
@@ -11635,7 +12552,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: You'll See",
+          "UK singles chart",
+          "Chart positions",
+          "1995",
+          "1990s",
+          "Source: https://www.officialcharts.com/charts/singles-chart/19951231/7501/",
+          "Source: https://www.officialcharts.com/songs/madonna-youll-see/",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests specified UK peak and year.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22521",
@@ -11658,7 +12599,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: One More Chance",
+          "UK singles chart",
+          "Chart positions",
+          "1996",
+          "1990s",
+          "Source: https://en.wikipedia.org/wiki/One_More_Chance_(Madonna_song)",
+          "Source: https://www.officialcharts.com/songs/madonna-one-more-chance/",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests specified UK peak and year.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22522",
@@ -11680,7 +12645,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Film: Evita",
+          "Film soundtracks",
+          "Billboard 200",
+          "US albums chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/evita",
+          "1996",
+          "1990s",
+          "US Albums Chart",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Album: Evita (film soundtrack)",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests soundtrack chart performance; Madonna is a principal recording performer, so music and film are substantive contexts.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22523",
@@ -11708,7 +12701,41 @@
         "Songwriter: Andrew Lloyd Webber",
         "Songwriter: Tim Rice"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Film: Evita",
+          "Song: You Must Love Me",
+          "Songwriter: Andrew Lloyd Webber",
+          "Songwriter: Tim Rice",
+          "Film songs",
+          "1996",
+          "1990s",
+          "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+          "Source: https://www.andrewlloydwebber.com/news/the-album-that-started-it-all-50-years-of-evita",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Co-subject artist: Andrew Lloyd Webber",
+          "Co-subject artist: Tim Rice",
+          "Composer: Andrew Lloyd Webber",
+          "Lyricist: Tim Rice",
+          "Film music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Andrew Lloyd Webber": "eligible_on_content_review",
+          "Tim Rice": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Direct song written for the film and performed by Madonna; both named writers are substantive, title is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22524",
@@ -11732,7 +12759,35 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Evita",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Film: Evita",
+          "Golden Globe Awards",
+          "Award winners",
+          "Acting awards",
+          "Musical or comedy",
+          "Acting career",
+          "Source: https://goldenglobes.com/film/evita/",
+          "Source: https://goldenglobes.com/person/madonna/",
+          "1997",
+          "1990s",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Actor: Madonna",
+          "Primary subject: Evita"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests acting award rather than a song or recording; retain film/screen-career hold despite musical film context.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22525",
