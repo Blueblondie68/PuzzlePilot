@@ -19,7 +19,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
-| 2010 | 3011 | 12 questions · through 27 January |
+| 2010 | 3011 | 26 questions · through 22 February |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
@@ -597,6 +597,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 12 Jan | [S12E14 A Glorious Reunion](https://www.tvmaze.com/episodes/232455/holby-city-12x14-a-glorious-reunion) | tv_70702, tv_70703, tv_70704 | Departures, Family relationships, Medical cases | Holby.tv entry has incorrect title/date header, synopsis corroborated by series guide and TV Guide. Confirm cast and long-term patient outcome. |
 | 19 Jan | [S12E15 Stop All the Clocks](https://www.tvmaze.com/episodes/232456/holby-city-12x15-stop-all-the-clocks) | tv_70705, tv_70706, tv_70707 | Nursing, Production, Staff storylines | 19 January in series guide; TVmaze and holby.tv give 26 January. Confirm regional scheduling, specific patient case and guest cast. |
 | 27 Jan | [S12E16 Promises](https://www.tvmaze.com/episodes/232457/holby-city-12x16-promises) | tv_70708, tv_70709, tv_70710 | Adoption, Cast, Patients | Confirm Patti and Mia casting, stroke details and other patients. |
+| 02 Feb | [S12E17 ...And the Devil Makes Three](https://www.tvmaze.com/episodes/232458/holby-city-12x17-and-the-devil-makes-three) | tv_70711, tv_70712, tv_70713 | Guest cast, Hospital management, Medical ethics | Confirm 2/3 February original schedule; guest credits and exact patient outcome. |
+| 09 Feb | [S12E18 Too Cold to Crash and Burn](https://www.tvmaze.com/episodes/232459/holby-city-12x18-too-cold-to-crash-and-burn) | tv_70714, tv_70715 | Medical cases, Medical education | Confirm Scott’s actor and transplant outcome, additional clinical cases. |
+| 16 Feb | [S12E19 ﻿Downstairs, Upstairs (2)](https://www.tvmaze.com/episodes/232460/holby-city-12x19-downstairs-upstairs-2) | tv_70716, tv_70717, tv_70718 | Crossovers, Family relationships | Crossover checked against Casualty pack 1186; questions test separate Holby events. TVDB and IMDb give 16 February, series table 15 February; verify regional schedule. |
+| 17 Feb | [S12E20 Together Alone](https://www.tvmaze.com/episodes/232461/holby-city-12x20-together-alone) | tv_70719, tv_70720, tv_70721 | Cast, Relationships | Greg and Frieda arrivals verified. Confirm Scott’s actor and other cases; London story location not confirmed filming site. |
+| 22 Feb | [S12E21 Amare](https://www.tvmaze.com/episodes/232462/holby-city-12x21-amare) | tv_70722, tv_70723, tv_70724 | Medical cases, Patients, Relationships | 22/23 February date varies by source; confirm original regional schedule, Moses’s actor and additional cases. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -684,10 +689,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70699–tv_70710: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70711–tv_70724: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2010, Pack 3011. Continue with Series 12 Episode 17, ...And the Devil Makes Three, first broadcast 2 February 2010. Next candidate ID is tv_70711.
+2010, Pack 3011. Continue with Series 12 Episode 22, The Butterfly Effect (1), first broadcast 2 March 2010. Next candidate ID is tv_70725.
