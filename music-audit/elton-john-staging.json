@@ -29617,8 +29617,8 @@
   },
   "legacyComprehensiveTaggingReview": {
     "date": "2026-12-12",
-    "scope": "All 28 direct-alias legacy packs identified in the 10 December master archive. All 1,063 quiz packs (105,011 questions) exported in restricted Node VM without errors; question, correct answer and tags searched for direct artist aliases, excluding distractor-only mentions. Prior 49 proposals' source fields reconciled by pack fingerprints with archived exports (26 of 26 matched). Wider title-only, factual, current master and runtime reviews remain open.",
-    "reviewedCount": 51,
+    "scope": "All 28 direct-alias legacy packs identified in the 10 December master archive. All 1,063 quiz packs (105,011 questions) exported in restricted Node VM without errors; question, correct answer and tags searched for direct artist aliases, excluding distractor-only mentions. Prior 49 proposals' source fields reconciled by pack fingerprints with archived exports (26 of 26 matched). Wider title-only, factual, current master and runtime reviews remain open. Four additional manually verified indirect records from four packs, two newly identified; not a completed title-only sweep.",
+    "reviewedCount": 55,
     "reviewedPacks": [
       9,
       22,
@@ -29640,11 +29640,13 @@
       433,
       708,
       762,
+      802,
       804,
       814,
       818,
       819,
       822,
+      823,
       855,
       859,
       880
@@ -29790,6 +29792,16 @@
         "pack": 432,
         "sourceBlobSha": "4376a0a276c769d1ed5eac07b1fbaa73d0373a54",
         "sourceRecordCount": 110
+      },
+      {
+        "pack": 802,
+        "sourceBlobSha": "129646fe3ac1fb1f26e9fdccfa94ebff851a99ba",
+        "sourceRecordCount": 139
+      },
+      {
+        "pack": 823,
+        "sourceBlobSha": "4f0adb395dd4c190993736bc11e4ed397488975d",
+        "sourceRecordCount": 188
       }
     ],
     "records": [
@@ -33051,14 +33063,232 @@
         ],
         "sourceMethod": "Archived CommonJS export extracted in restricted Node VM; archive Git blob SHA matches current master source.",
         "runtimeTest": "pending"
+      },
+      {
+        "pack": 802,
+        "id": "music_18324",
+        "question": "Which record company signed Dave Stewart's early band Longdancer?",
+        "answers": [
+          "Harvest Records",
+          "Charisma Records",
+          "Rocket Records",
+          "Island Records"
+        ],
+        "correctAnswer": "Rocket Records",
+        "originalTags": [
+          "Music",
+          "Dave Stewart",
+          "Artist: Dave Stewart",
+          "David A. Stewart",
+          "British music",
+          "Early career",
+          "Source: https://virginradio.co.uk/music/71985/eurythmics-dave-stewart-on-his-start-in-music-meeting-annie-lennox-and-supporting-elton-john"
+        ],
+        "proposedTags": [
+          "Music",
+          "Dave Stewart",
+          "Artist: Dave Stewart",
+          "David A. Stewart",
+          "British music",
+          "Early career",
+          "Source: https://virginradio.co.uk/music/71985/eurythmics-dave-stewart-on-his-start-in-music-meeting-annie-lennox-and-supporting-elton-john",
+          "Primary subject: Dave Stewart",
+          "Related artist: Elton John",
+          "Band: Longdancer",
+          "Label: Rocket Records",
+          "Record labels",
+          "1970s",
+          "Folk rock",
+          "Source: https://www.bmi.com/advice/dave_stewart_dreamer_innovator_visionary",
+          "Source: https://avclub.com/dave-stewart-1798228036"
+        ],
+        "sourceBlobSha": "129646fe3ac1fb1f26e9fdccfa94ebff851a99ba",
+        "sourceMethod": "Parsed current master JSON question array; checked cited published evidence for relationship.",
+        "primarySubject": "Dave Stewart",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "Dave Stewart": "eligible_on_content_review",
+          "Elton John": "hold_related_only"
+        },
+        "reason": "Longdancer signed to Elton John's label, not a joint recording. Related-only under current eligibility policy.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 804,
+        "id": "music_18393",
+        "question": "What was the UK chart peak of Marcella Detroit's duet Ain't Nothing Like the Real Thing?",
+        "answers": [
+          "11",
+          "15",
+          "24",
+          "33"
+        ],
+        "correctAnswer": "24",
+        "originalTags": [
+          "Music",
+          "Marcella Detroit",
+          "Artist: Marcella Detroit",
+          "Marcy Levy",
+          "1994",
+          "UK charts",
+          "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/"
+        ],
+        "proposedTags": [
+          "Music",
+          "Marcella Detroit",
+          "Artist: Marcella Detroit",
+          "Marcy Levy",
+          "1994",
+          "UK charts",
+          "Source: https://www.officialcharts.com/artist/29967/marcella-detroit/",
+          "Primary subject: Marcella Detroit",
+          "Co-subject artist: Elton John",
+          "Song: Ain't Nothing Like the Real Thing",
+          "Album: Duets",
+          "1990s",
+          "Duets",
+          "Collaborations",
+          "Cover versions",
+          "UK Singles Chart",
+          "Source: https://www.officialcharts.com/songs/marcella-detroit-and-elton-john-aint-nothing-like-the-real-thing/"
+        ],
+        "sourceBlobSha": "ddbdb54b8ec138c6844dde46fbaf8a6ea59daef6",
+        "sourceMethod": "Parsed current master JSON question array; checked cited published evidence for relationship.",
+        "primarySubject": "Marcella Detroit",
+        "coSubjects": [
+          "Elton John"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Marcella Detroit": "eligible_on_content_review",
+          "Elton John": "eligible_on_content_review"
+        },
+        "reason": "Official Charts confirms joint recording peaked at UK number 24 in 1994. Eligible content for both named artists, subject to semantic duplicate review.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 814,
+        "id": "music_17186",
+        "question": "Complete the All Saints title from Testament: Don't Look Over Your ___.",
+        "answers": [
+          "Shoulder",
+          "Head",
+          "Window",
+          "Back"
+        ],
+        "correctAnswer": "Shoulder",
+        "originalTags": [
+          "Music",
+          "All Saints",
+          "Artist: All Saints",
+          "Missing title",
+          "Source: https://www.allsaintsofficial.co.uk/music"
+        ],
+        "proposedTags": [
+          "Music",
+          "All Saints",
+          "Artist: All Saints",
+          "Missing title",
+          "Source: https://www.allsaintsofficial.co.uk/music",
+          "Primary subject: All Saints",
+          "Related artist: Elton John",
+          "Related songwriter: Bernie Taupin",
+          "Album: Testament",
+          "Song: Don't Look Over Your Shoulder",
+          "Related song: Bennie and the Jets",
+          "2018",
+          "2010s",
+          "Missing words",
+          "Songwriting credits",
+          "Source: https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a",
+          "Source: https://www.godisinthetvzine.co.uk/2018/07/31/all-saints-testament-london/"
+        ],
+        "sourceBlobSha": "2509d6a205673a416f36120f0cefdc9e889a3179",
+        "sourceMethod": "Parsed current master JSON question array; checked cited published evidence for relationship.",
+        "primarySubject": "All Saints",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John",
+          "Related songwriter: Bernie Taupin"
+        ],
+        "namedArtistEligibility": {
+          "All Saints": "eligible_on_content_review",
+          "Elton John": "hold_related_only",
+          "Bernie Taupin": "hold_related_only"
+        },
+        "reason": "Title completion about All Saints' track, not Elton's recording. Qobuz confirms John/Taupin writer credits and published review describes Bennie and the Jets connection. Exact sample/interpolation mechanism remains pending.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 823,
+        "id": "music_14516",
+        "question": "Which Cilla Black album contains her version of 'Your Song'?",
+        "answers": [
+          "Cilla Sings a Rainbow",
+          "Surprisingly Cilla",
+          "Images",
+          "Modern Priscilla"
+        ],
+        "correctAnswer": "Images",
+        "originalTags": [
+          "Music",
+          "Cilla Black",
+          "Artist: Cilla Black",
+          "British music",
+          "Pop",
+          "Solo artists",
+          "1971",
+          "Album tracks",
+          "Source: https://www.cherryred.co.uk/label/sfe/cilla-black-sweet-inspiration-images-2cd-expanded-edition"
+        ],
+        "proposedTags": [
+          "Music",
+          "Cilla Black",
+          "Artist: Cilla Black",
+          "British music",
+          "Pop",
+          "Solo artists",
+          "1971",
+          "Album tracks",
+          "Source: https://www.cherryred.co.uk/label/sfe/cilla-black-sweet-inspiration-images-2cd-expanded-edition",
+          "Primary subject: Cilla Black",
+          "Related artist: Elton John",
+          "Related songwriter: Bernie Taupin",
+          "Song: Your Song",
+          "Album: Images",
+          "1970s",
+          "Songwriting",
+          "Cover versions",
+          "Source: https://www.qobuz.com/ca-en/album/images-cilla-black/5099996638156",
+          "Source: https://theseconddisc.com/2020/05/13/sing-a-rainbow-four-more-cilla-black-albums-go-deluxe-from-cherry-red-sfe/"
+        ],
+        "sourceBlobSha": "4f0adb395dd4c190993736bc11e4ed397488975d",
+        "sourceMethod": "Parsed current master JSON question array; checked cited published evidence for relationship.",
+        "primarySubject": "Cilla Black",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John",
+          "Related songwriter: Bernie Taupin"
+        ],
+        "namedArtistEligibility": {
+          "Cilla Black": "eligible_on_content_review",
+          "Elton John": "hold_related_only",
+          "Bernie Taupin": "hold_related_only"
+        },
+        "reason": "Cilla's own recording of John/Taupin composition, issued on Images in 1971. Not a joint performance; recording chronology not asserted.",
+        "runtimeTest": "pending"
       }
     ],
-    "status": "Direct-alias archive review complete; final audit sign-off withheld.",
+    "status": "Direct-alias review plus targeted related-recording and label checks; final sign-off withheld.",
     "outstanding": [
       "Run wider title-only and related-person search and compare post-archive master additions.",
       "Independent factual/semantic, image/licence, integration and runtime checks pending.",
       "Cold Heart wording and repetition control pending. Review role-specific eligibility, composition/cover/sample policies, and mixed-category selection. Original tags preserved for traceability, not runtime approval.",
-      "Confirm All Saints songwriting credit mechanism, Red Alert billed versus actual appearances, and recording-version wording of That's What Friends Are For before factual sign-off."
+      "Confirm All Saints songwriting credit mechanism, Red Alert billed versus actual appearances, and recording-version wording of That's What Friends Are For before factual sign-off.",
+      "Continue targeted title-only searches, including other John/Taupin compositions, covers and cross-category records; reconcile semantic duplicates before integration."
     ],
     "sourceReconciliation": {
       "date": "2026-12-12",
@@ -33085,6 +33315,23 @@
         "note": "Bernie Taupin picture musicpic_00144 is not a direct Elton alias match; retained in earlier picture review."
       },
       "limitation": "Archive scan not exhaustive song-title, related-person, post-archive or factual verification."
-    }
+    },
+    "relatedSearchBatches": [
+      {
+        "date": "2026-12-12",
+        "ids": [
+          "music_18324",
+          "music_18393",
+          "music_17186",
+          "music_14516"
+        ],
+        "newPacks": [
+          802,
+          823
+        ],
+        "method": "Targeted candidate review of four current master packs with published source corroboration. Not exhaustive.",
+        "remaining": "Wider title and personnel scan, semantic reconciliation, factual holds and runtime tests."
+      }
+    ]
   }
 }
