@@ -5088,8 +5088,356 @@
       "runtimeTest": "pending"
     },
     "outstanding": [
-      "Review indexed original and related Packs 25, 29, 80, 833, 855.",
-      "Preserve existing duplicate hold; independent factual/semantic and visual verification, integration and runtime testing pending."
+      "Legacy and related packs reviewed in legacyComprehensiveTaggingReview; changes proposed, master unchanged.",
+      "Existing duplicate hold preserved; independent factual/semantic and visual verification, integration and runtime testing pending."
+    ]
+  },
+  "legacyComprehensiveTaggingReview": {
+    "date": "2026-12-12",
+    "scope": "Three indexed Seal-answer originals plus one Adamski recording collaboration (existing duplicate-hold target), one Buggles tour collaboration and one Queen concert collaboration. Six distinct relevant questions in five named packs; previous originalSearchNote counted five, current inspection found six including the retained Adamski duplicate target. Distractor-only matches excluded. Targeted review, not exhaustive whole-bank or new factual verification.",
+    "reviewedCount": 6,
+    "originalReviewed": 3,
+    "crossoverReviewed": 3,
+    "sources": [
+      {
+        "pack": 25,
+        "sourceBlobSha": "d5362f50b383d4b4acc9970b7d2c4f346de33ee5",
+        "sourceRecordCount": 100
+      },
+      {
+        "pack": 29,
+        "sourceBlobSha": "d8c916af5d7b74e7f75fa7c9a451e54783026251",
+        "sourceRecordCount": 100
+      },
+      {
+        "pack": 80,
+        "sourceBlobSha": "ba696fa7a0b005b5fb45f6771e07239e149c25e3",
+        "sourceRecordCount": 100
+      },
+      {
+        "pack": 833,
+        "sourceBlobSha": "df36d76cc8a6cda703b1fd611954d3a97b7019ba",
+        "sourceRecordCount": 86
+      },
+      {
+        "pack": 855,
+        "sourceBlobSha": "b5d8315a68482579004f74d0201966119269f027",
+        "sourceRecordCount": 623
+      }
+    ],
+    "records": [
+      {
+        "pack": 25,
+        "id": "music_0657",
+        "question": "Which artist recorded Killer?",
+        "answers": [
+          "Adamski",
+          "The KLF",
+          "Massive Attack",
+          "Soul II Soul"
+        ],
+        "correctAnswer": "Adamski",
+        "originalTags": [
+          "1990s",
+          "dance",
+          "british",
+          "songs",
+          "djs",
+          "adamski",
+          "seal",
+          "collaborations"
+        ],
+        "proposedTags": [
+          "1990s",
+          "dance",
+          "british",
+          "songs",
+          "djs",
+          "adamski",
+          "seal",
+          "collaborations",
+          "Music",
+          "Primary subject: Adamski",
+          "Artist: Adamski",
+          "Co-subject artist: Seal",
+          "Song: Killer",
+          "Electronic music",
+          "Dance music",
+          "1990"
+        ],
+        "sourceBlobSha": "d5362f50b383d4b4acc9970b7d2c4f346de33ee5",
+        "primarySubject": "Adamski",
+        "coSubjects": [
+          "Seal"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Adamski": "exclude_answer_giveaway",
+          "Seal": "eligible_on_content_review"
+        },
+        "reason": "Genuine recording collaboration. Adamski is the correct answer; Seal selection is appropriate. Existing duplicate draft music_22789 stays held.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 25,
+        "id": "music_0658",
+        "question": "Which artist recorded Crazy in 1990?",
+        "answers": [
+          "Seal",
+          "Adamski",
+          "George Michael",
+          "Terence Trent D'Arby"
+        ],
+        "correctAnswer": "Seal",
+        "originalTags": [
+          "1990s",
+          "pop",
+          "seal",
+          "songs",
+          "british",
+          "singers"
+        ],
+        "proposedTags": [
+          "1990s",
+          "pop",
+          "seal",
+          "songs",
+          "british",
+          "singers",
+          "Music",
+          "Primary subject: Seal",
+          "Artist: Seal",
+          "Song: Crazy",
+          "1990"
+        ],
+        "sourceBlobSha": "d5362f50b383d4b4acc9970b7d2c4f346de33ee5",
+        "primarySubject": "Seal",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Seal": "exclude_answer_giveaway"
+        },
+        "reason": "Selected artist is the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 29,
+        "id": "music_1028",
+        "question": "Which artist recorded Prayer for the Dying?",
+        "answers": [
+          "Seal",
+          "George Michael",
+          "Simply Red",
+          "Terence Trent D'Arby"
+        ],
+        "correctAnswer": "Seal",
+        "originalTags": [
+          "1990s",
+          "pop",
+          "soul",
+          "seal",
+          "songs",
+          "british",
+          "singers"
+        ],
+        "proposedTags": [
+          "1990s",
+          "pop",
+          "soul",
+          "seal",
+          "songs",
+          "british",
+          "singers",
+          "Music",
+          "Primary subject: Seal",
+          "Artist: Seal",
+          "Song: Prayer for the Dying",
+          "Album: Seal (1994)"
+        ],
+        "sourceBlobSha": "d8c916af5d7b74e7f75fa7c9a451e54783026251",
+        "primarySubject": "Seal",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Seal": "exclude_answer_giveaway"
+        },
+        "reason": "Selected artist is the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 80,
+        "id": "music_6154",
+        "question": "Which singer recorded 'Kiss from a Rose'?",
+        "answers": [
+          "Seal",
+          "George Michael",
+          "Terence Trent D'Arby",
+          "Lenny Kravitz"
+        ],
+        "correctAnswer": "Seal",
+        "originalTags": [
+          "music",
+          "songs",
+          "recordings",
+          "1990s",
+          "1990s music",
+          "1994 releases",
+          "kiss from a rose",
+          "seal",
+          "british",
+          "english",
+          "soul",
+          "pop",
+          "male singers",
+          "solo artists",
+          "seal ii album",
+          "1995 batman forever soundtrack",
+          "1995 uk single"
+        ],
+        "proposedTags": [
+          "Music",
+          "songs",
+          "recordings",
+          "1990s",
+          "1990s music",
+          "1994 releases",
+          "kiss from a rose",
+          "seal",
+          "british",
+          "english",
+          "soul",
+          "pop",
+          "male singers",
+          "solo artists",
+          "seal ii album",
+          "1995 batman forever soundtrack",
+          "1995 uk single",
+          "Primary subject: Seal",
+          "Artist: Seal",
+          "Song: Kiss from a Rose",
+          "Album: Seal (1994)",
+          "Film: Batman Forever",
+          "Film soundtracks",
+          "1994",
+          "1995"
+        ],
+        "sourceBlobSha": "ba696fa7a0b005b5fb45f6771e07239e149c25e3",
+        "sourceMethod": "Reconstructed from literal makeQuestion call and inspected generator/metadata; no source execution.",
+        "primarySubject": "Seal",
+        "coSubjects": [],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "Seal": "exclude_answer_giveaway"
+        },
+        "reason": "Selected artist is the correct answer; film soundtrack connection appropriate.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 833,
+        "id": "music_15233",
+        "question": "Which singer's anniversary tour featured The Buggles as the support act in 2023?",
+        "answers": [
+          "Sting",
+          "George Michael",
+          "Robbie Williams",
+          "Seal"
+        ],
+        "correctAnswer": "Seal",
+        "originalTags": [
+          "Music",
+          "The Buggles",
+          "Artist: The Buggles",
+          "British music",
+          "Pop",
+          "Synth-pop",
+          "Duos",
+          "2023",
+          "Live performances",
+          "Source: https://en.wikipedia.org/wiki/The_Buggles"
+        ],
+        "proposedTags": [
+          "Music",
+          "The Buggles",
+          "Artist: The Buggles",
+          "British music",
+          "Pop",
+          "Synth-pop",
+          "Duos",
+          "2023",
+          "Live performances",
+          "Source: https://en.wikipedia.org/wiki/The_Buggles",
+          "Primary subject: The Buggles",
+          "Co-subject artist: Seal",
+          "Anniversary tours",
+          "Support acts",
+          "2020s"
+        ],
+        "sourceBlobSha": "df36d76cc8a6cda703b1fd611954d3a97b7019ba",
+        "primarySubject": "The Buggles",
+        "coSubjects": [
+          "Seal"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "The Buggles": "eligible_on_content_review",
+          "Seal": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine tour partnership; Seal is the correct answer.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 855,
+        "id": "music_19247",
+        "question": "Which singer performed Who Wants to Live Forever with Queen at the Freddie Mercury Tribute Concert?",
+        "answers": [
+          "Zucchero",
+          "Robert Plant",
+          "Seal",
+          "Axl Rose"
+        ],
+        "correctAnswer": "Seal",
+        "originalTags": [
+          "Music",
+          "Queen",
+          "Artist: Queen",
+          "Tribute",
+          "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition"
+        ],
+        "proposedTags": [
+          "Music",
+          "Queen",
+          "Artist: Queen",
+          "Tribute",
+          "Source: https://www.queenonline.com/news/press-release-the-freddie-mercury-tribute-concert-the-definitive-edition",
+          "Primary subject: Queen",
+          "Co-subject artist: Seal",
+          "Song: Who Wants to Live Forever",
+          "Concert: Freddie Mercury Tribute Concert",
+          "Related person: Freddie Mercury",
+          "Tribute concerts",
+          "1992",
+          "1990s"
+        ],
+        "sourceBlobSha": "b5d8315a68482579004f74d0201966119269f027",
+        "primarySubject": "Queen",
+        "coSubjects": [
+          "Seal"
+        ],
+        "relatedConnections": [
+          "Related person: Freddie Mercury"
+        ],
+        "namedArtistEligibility": {
+          "Queen": "eligible_on_content_review",
+          "Seal": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine live collaboration; Seal is the correct answer.",
+        "runtimeTest": "pending"
+      }
+    ],
+    "status": "Content-level tagging and eligibility proposals recorded on staging only; master unchanged.",
+    "outstanding": [
+      "Integrate proposed tags and targeted generator override in Pack 80; test role-based eligibility.",
+      "Independent factual/semantic and visual verification remain outstanding; preserve held duplicate."
     ]
   }
 }
