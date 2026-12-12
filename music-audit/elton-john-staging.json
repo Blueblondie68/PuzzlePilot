@@ -29617,8 +29617,8 @@
   },
   "legacyComprehensiveTaggingReview": {
     "date": "2026-12-12",
-    "scope": "All 28 direct-alias legacy packs identified in the 10 December master archive. All 1,063 quiz packs (105,011 questions) exported in restricted Node VM without errors; question, correct answer and tags searched for direct artist aliases, excluding distractor-only mentions. Prior 49 proposals' source fields reconciled by pack fingerprints with archived exports (26 of 26 matched). Wider title-only, factual, current master and runtime reviews remain open. Four additional manually verified indirect records from four packs, two newly identified; not a completed title-only sweep.",
-    "reviewedCount": 55,
+    "scope": "All 28 direct-alias legacy packs identified in the 10 December master archive. All 1,063 quiz packs (105,011 questions) exported in restricted Node VM without errors; question, correct answer and tags searched for direct artist aliases, excluding distractor-only mentions. Prior 49 proposals' source fields reconciled by pack fingerprints with archived exports (26 of 26 matched). Wider title-only, factual, current master and runtime reviews remain open. Four additional manually verified indirect records from four packs, two newly identified; not a completed title-only sweep. Focused distinctive title/personnel sweep of all 105,011 archived exports, with five additional Ghetto Gospel records in existing Pack 859. Common titles not exhaustively screened.",
+    "reviewedCount": 60,
     "reviewedPacks": [
       9,
       22,
@@ -33280,6 +33280,287 @@
         },
         "reason": "Cilla's own recording of John/Taupin composition, issued on Images in 1971. Not a joint performance; recording chronology not asserted.",
         "runtimeTest": "pending"
+      },
+      {
+        "pack": 859,
+        "id": "music_19729",
+        "question": "Which posthumous 2Pac album contains Ghetto Gospel?",
+        "answers": [
+          "Better Dayz",
+          "Pac's Life",
+          "Loyal to the Game",
+          "Until the End of Time"
+        ],
+        "correctAnswer": "Loyal to the Game",
+        "originalTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "Albums",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+        ],
+        "proposedTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "Albums",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/",
+          "Primary subject: 2Pac",
+          "Related artist: Elton John",
+          "Featured artist: Elton John",
+          "Recording credit: 2Pac featuring Elton John",
+          "Song: Ghetto Gospel",
+          "Sampled recording: Indian Sunset",
+          "Sampling",
+          "Posthumous releases",
+          "Hip hop",
+          "2005",
+          "2000s",
+          "American music",
+          "British music",
+          "Source: https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+          "Album: Loyal to the Game",
+          "2004",
+          "Album tracks"
+        ],
+        "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+        "sourceMethod": "Title-only archive export scan; exact current master JSON records; Official Charts corroboration.",
+        "primarySubject": "2Pac",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "2Pac": "eligible_on_content_review",
+          "Elton John": "hold_related_only"
+        },
+        "reason": "Album containing the credited sample recording; album ownership is 2Pac's, not Elton John's.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 859,
+        "id": "music_19730",
+        "question": "Which rapper produced Ghetto Gospel by 2Pac?",
+        "answers": [
+          "Dr. Dre",
+          "Kanye West",
+          "Timbaland",
+          "Eminem"
+        ],
+        "correctAnswer": "Eminem",
+        "originalTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "Production",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+        ],
+        "proposedTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "Production",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/",
+          "Primary subject: 2Pac",
+          "Related artist: Elton John",
+          "Related producer: Eminem",
+          "Featured artist: Elton John",
+          "Recording credit: 2Pac featuring Elton John",
+          "Song: Ghetto Gospel",
+          "Sampled recording: Indian Sunset",
+          "Sampling",
+          "Posthumous releases",
+          "Hip hop",
+          "2005",
+          "2000s",
+          "American music",
+          "British music",
+          "Source: https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+          "Producer: Eminem",
+          "Person: Eminem"
+        ],
+        "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+        "sourceMethod": "Title-only archive export scan; exact current master JSON records; Official Charts corroboration.",
+        "primarySubject": "2Pac",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John",
+          "Related producer: Eminem"
+        ],
+        "namedArtistEligibility": {
+          "2Pac": "eligible_on_content_review",
+          "Elton John": "hold_related_only",
+          "Eminem": "exclude_answer_giveaway"
+        },
+        "reason": "Producer of this recording is Eminem, not Elton John; exclude Eminem named quiz on answer giveaway.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 859,
+        "id": "music_19734",
+        "question": "Which 2Pac single reached UK number one in 2005?",
+        "answers": [
+          "Changes",
+          "California Love",
+          "Do for Love",
+          "Ghetto Gospel"
+        ],
+        "correctAnswer": "Ghetto Gospel",
+        "originalTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "UK Charts",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+        ],
+        "proposedTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "UK Charts",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/",
+          "Primary subject: 2Pac",
+          "Related artist: Elton John",
+          "Featured artist: Elton John",
+          "Recording credit: 2Pac featuring Elton John",
+          "Song: Ghetto Gospel",
+          "Sampled recording: Indian Sunset",
+          "Sampling",
+          "Posthumous releases",
+          "Hip hop",
+          "2005",
+          "2000s",
+          "American music",
+          "British music",
+          "Source: https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+          "UK Singles Chart",
+          "UK number one singles",
+          "Chart achievements"
+        ],
+        "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+        "sourceMethod": "Title-only archive export scan; exact current master JSON records; Official Charts corroboration.",
+        "primarySubject": "2Pac",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "2Pac": "eligible_on_content_review",
+          "Elton John": "hold_related_only"
+        },
+        "reason": "Direct chart achievement of a record officially credited to 2Pac featuring Elton John; candidate for cross-artist eligibility under credited-sample policy; held pending explicit policy and duplicate check.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 859,
+        "id": "music_19735",
+        "question": "How many weeks did Ghetto Gospel spend at UK number one?",
+        "answers": [
+          "Three",
+          "One",
+          "Two",
+          "Five"
+        ],
+        "correctAnswer": "Three",
+        "originalTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "UK Charts",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+        ],
+        "proposedTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "UK Charts",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/",
+          "Primary subject: 2Pac",
+          "Related artist: Elton John",
+          "Featured artist: Elton John",
+          "Recording credit: 2Pac featuring Elton John",
+          "Song: Ghetto Gospel",
+          "Sampled recording: Indian Sunset",
+          "Sampling",
+          "Posthumous releases",
+          "Hip hop",
+          "2005",
+          "2000s",
+          "American music",
+          "British music",
+          "Source: https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+          "UK Singles Chart",
+          "UK number one singles",
+          "Three weeks at number one"
+        ],
+        "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+        "sourceMethod": "Title-only archive export scan; exact current master JSON records; Official Charts corroboration.",
+        "primarySubject": "2Pac",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "2Pac": "eligible_on_content_review",
+          "Elton John": "hold_related_only"
+        },
+        "reason": "Chart duration for the credited recording; candidate for cross-artist eligibility, held pending credited-sample policy and duplicate check.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 859,
+        "id": "music_19762",
+        "question": "Complete the 2Pac single title: Ghetto ___.",
+        "answers": [
+          "Life",
+          "Dream",
+          "Story",
+          "Gospel"
+        ],
+        "correctAnswer": "Gospel",
+        "originalTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "Missing Title",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/"
+        ],
+        "proposedTags": [
+          "Music",
+          "2Pac",
+          "Artist: 2Pac",
+          "Missing Title",
+          "Source: https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/",
+          "Primary subject: 2Pac",
+          "Related artist: Elton John",
+          "Featured artist: Elton John",
+          "Recording credit: 2Pac featuring Elton John",
+          "Song: Ghetto Gospel",
+          "Sampled recording: Indian Sunset",
+          "Sampling",
+          "Posthumous releases",
+          "Hip hop",
+          "2005",
+          "2000s",
+          "American music",
+          "British music",
+          "Source: https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/",
+          "Missing words",
+          "Missing title"
+        ],
+        "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+        "sourceMethod": "Title-only archive export scan; exact current master JSON records; Official Charts corroboration.",
+        "primarySubject": "2Pac",
+        "coSubjects": [],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "2Pac": "eligible_on_content_review",
+          "Elton John": "hold_related_only"
+        },
+        "reason": "Title completion for the 2Pac recording, not the original sampled Elton John song; hold named Elton eligibility pending credited-sample policy.",
+        "runtimeTest": "pending"
       }
     ],
     "status": "Direct-alias review plus targeted related-recording and label checks; final sign-off withheld.",
@@ -33288,7 +33569,8 @@
       "Independent factual/semantic, image/licence, integration and runtime checks pending.",
       "Cold Heart wording and repetition control pending. Review role-specific eligibility, composition/cover/sample policies, and mixed-category selection. Original tags preserved for traceability, not runtime approval.",
       "Confirm All Saints songwriting credit mechanism, Red Alert billed versus actual appearances, and recording-version wording of That's What Friends Are For before factual sign-off.",
-      "Continue targeted title-only searches, including other John/Taupin compositions, covers and cross-category records; reconcile semantic duplicates before integration."
+      "Continue targeted title-only searches, including other John/Taupin compositions, covers and cross-category records; reconcile semantic duplicates before integration.",
+      "Official Charts credits Ghetto Gospel to 2Pac featuring Elton John; distinguish a credited sampled performance from a new duet. Reconcile eligibility across all six records and Pack 840 before deployment. Common-title cases remain unscreened in this batch."
     ],
     "sourceReconciliation": {
       "date": "2026-12-12",
@@ -33331,6 +33613,22 @@
         ],
         "method": "Targeted candidate review of four current master packs with published source corroboration. Not exhaustive.",
         "remaining": "Wider title and personnel scan, semantic reconciliation, factual holds and runtime tests."
+      },
+      {
+        "date": "2026-12-12",
+        "ids": [
+          "music_19729",
+          "music_19730",
+          "music_19734",
+          "music_19735",
+          "music_19762"
+        ],
+        "method": "Restricted Node VM exported all 1,063 archive packs with no errors; targeted normalized title/personnel regex across prompt, correct answer and non-source tags; distractor-only matches excluded. Inspected candidates; rejected unrelated same-title recordings, people and programmes.",
+        "evidence": [
+          "https://www.officialcharts.com/chart-news/tupac-shakurs-top-10-biggest-singles-on-the-official-chart__20888/",
+          "https://www.officialcharts.com/songs/2pac-ft-elton-john-ghetto-gospel/"
+        ],
+        "remaining": "Common-title scan and wider semantic/duplicate checks; resolve credited-sample named-artist eligibility consistently, including prior music_19731."
       }
     ]
   }
