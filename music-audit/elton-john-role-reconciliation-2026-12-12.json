@@ -5,11 +5,11 @@
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 45,
-  "reviewedRoleEntries": 61,
+  "reviewedQuestions": 95,
+  "reviewedRoleEntries": 119,
   "totalQuestionsWithRoleDifferences": 217,
   "totalRoleEntries": 267,
-  "nextId": "music_21772",
+  "nextId": "music_21940",
   "policy": "Keep precise credit and context tags; only direct subject relevance qualifies for named quiz. Existing answer exclusions are preserved, including near-identical aliases. Co-subject proposals do not imply shared recording unless the stem supports it. No question text, answer or ID changed. These are additive/replacement proposals, not runtime changes.",
   "records": [
     {
@@ -868,6 +868,941 @@
       "proposedEligibility": {
         "Elton John": "eligible_on_content_review",
         "The Spinners": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21772",
+      "question": "Which north London theatre hosted Elton John and Ray Cooper's first two-man concert residency in 1977?",
+      "correctAnswer": "Rainbow Theatre",
+      "priorRoleTags": [
+        "Co-subject: Ray Cooper"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ray Cooper"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint residency venue.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ray Cooper": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21773",
+      "question": "How many consecutive shows did Elton John and Ray Cooper perform at the Rainbow Theatre in May 1977?",
+      "correctAnswer": "6",
+      "priorRoleTags": [
+        "Co-subject: Ray Cooper"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ray Cooper"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint residency show count.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ray Cooper": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21774",
+      "question": "In which year was Live from the Rainbow Theatre with Ray Cooper issued for Record Store Day?",
+      "correctAnswer": "2025",
+      "priorRoleTags": [
+        "Co-subject: Ray Cooper"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ray Cooper"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Release of joint live recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ray Cooper": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21775",
+      "question": "Which two Soviet cities hosted Elton John and Ray Cooper's 1979 concert tour?",
+      "correctAnswer": "Leningrad and Moscow",
+      "priorRoleTags": [
+        "Co-subject: Ray Cooper"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ray Cooper"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint tour cities.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ray Cooper": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21776",
+      "question": "How many concerts did Elton John and Ray Cooper perform in the Soviet Union in 1979?",
+      "correctAnswer": "8",
+      "priorRoleTags": [
+        "Co-subject: Ray Cooper"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ray Cooper"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint tour concert count.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ray Cooper": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21777",
+      "question": "Which Beatles song did Soviet authorities reportedly forbid Elton John to perform during his 1979 tour?",
+      "correctAnswer": "Back in the U.S.S.R.",
+      "priorRoleTags": [
+        "Related act: The Beatles"
+      ],
+      "proposedRoleTags": [
+        "Related artist: The Beatles"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Song considered for Elton's tour; no joint performance with Beatles.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21783",
+      "question": "Which singer-songwriter, known for Stay with Me Till Dawn, received a songwriting credit on 21 at 33?",
+      "correctAnswer": "Judie Tzuke",
+      "priorRoleTags": [
+        "Related song: Stay with Me Till Dawn"
+      ],
+      "proposedRoleTags": [
+        "Related song: Stay with Me Till Dawn",
+        "Songwriter: Judie Tzuke"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Prior hit identifies songwriter; album credit is tested.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Judie Tzuke": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21786",
+      "question": "Which Beach Boys member contributed vocal arrangements to 21 at 33?",
+      "correctAnswer": "Bruce Johnston",
+      "priorRoleTags": [
+        "Related act: The Beach Boys"
+      ],
+      "proposedRoleTags": [
+        "Related artist: The Beach Boys",
+        "Arranger: Bruce Johnston"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual vocal arrangements, not group recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bruce Johnston": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21811",
+      "question": "Who played harmonica on Elton John's I Guess That's Why They Call It the Blues?",
+      "correctAnswer": "Stevie Wonder",
+      "priorRoleTags": [
+        "Co-subject: Stevie Wonder"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Stevie Wonder",
+        "Guest musician: Stevie Wonder"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct harmonica performance; artist answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Stevie Wonder": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21817",
+      "question": "Which jeans brand used Elton John's Sad Songs (Say So Much) in its 1984 US advertising campaign?",
+      "correctAnswer": "Sasson",
+      "priorRoleTags": [
+        "Related brand: Sasson"
+      ],
+      "proposedRoleTags": [
+        "Related brand: Sasson"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Advertising use is relevant to Elton's song, not a collaboration between musicians.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21820",
+      "question": "Which Elton John song from Breaking Hearts was based on Phineas MkHize's recording Isonto Lezayone?",
+      "correctAnswer": "Passengers",
+      "priorRoleTags": [
+        "Related song: Isonto Lezayone"
+      ],
+      "proposedRoleTags": [
+        "Related song: Isonto Lezayone",
+        "Related artist: Phineas MkHize"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Source recording is relevant inspiration, no shared recording implied.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21826",
+      "question": "Which two songs on Ice on Fire feature vocals by George Michael?",
+      "correctAnswer": "Nikita and Wrap Her Up",
+      "priorRoleTags": [
+        "Co-subject: George Michael"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: George Michael",
+        "Guest vocalist: George Michael"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Two direct vocal contributions.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "George Michael": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21832",
+      "question": "Which Elton John album contains the Cliff Richard duet Slow Rivers?",
+      "correctAnswer": "Leather Jackets",
+      "priorRoleTags": [
+        "Co-subject: Cliff Richard"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Cliff Richard"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint duet on named album.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Cliff Richard": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21833",
+      "question": "Which Elton John song on Leather Jackets was co-written with Cher?",
+      "correctAnswer": "Don't Trust That Woman",
+      "priorRoleTags": [
+        "Co-subject: Cher"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Cher",
+        "Songwriter: Cher"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint songwriting credit.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Cher": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21838",
+      "question": "On which Leather Jackets track did Queen's John Deacon and Roger Taylor play?",
+      "correctAnswer": "Angeline",
+      "priorRoleTags": [
+        "Guest musician: John Deacon",
+        "Guest musician: Roger Taylor",
+        "Related act: Queen"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: John Deacon",
+        "Guest musician: Roger Taylor",
+        "Co-subject artist: John Deacon",
+        "Co-subject artist: Roger Taylor",
+        "Related artist: Queen"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual credited performances on track, not Queen as a band.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "John Deacon": "eligible_on_content_review",
+        "Roger Taylor": "eligible_on_content_review",
+        "Queen": "hold_related_only"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21839",
+      "question": "Under what pseudonym was Elton John credited as Cher's co-writer on Don't Trust That Woman?",
+      "correctAnswer": "Lady Choc Ice",
+      "priorRoleTags": [
+        "Alias: Lady Choc Ice"
+      ],
+      "proposedRoleTags": [
+        "Alias: Lady Choc Ice",
+        "Co-subject artist: Cher"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Pseudonym is not identical to Elton's name; genuine songwriting connection; retain existing eligibility subject to alias policy.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Cher": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21841",
+      "question": "Which member of The Who played guitar on Elton John's Town of Plenty?",
+      "correctAnswer": "Pete Townshend",
+      "priorRoleTags": [
+        "Guest musician: Pete Townshend",
+        "Related act: The Who"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: Pete Townshend",
+        "Related artist: The Who"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual guitar contribution; band membership contextual.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Pete Townshend": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21845",
+      "question": "Which actor is named in the title of a song on Reg Strikes Back?",
+      "correctAnswer": "Marlon Brando",
+      "priorRoleTags": [
+        "Related actor: Marlon Brando"
+      ],
+      "proposedRoleTags": [
+        "Related actor: Marlon Brando"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Actor referenced in song title; no performance credit.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Marlon Brando": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21850",
+      "question": "Which other singer had recorded material for Faith at Puk Studios before Elton made Sleeping with the Past there?",
+      "correctAnswer": "George Michael",
+      "priorRoleTags": [
+        "Related artist: George Michael",
+        "Related album: Faith"
+      ],
+      "proposedRoleTags": [
+        "Primary subject: George Michael",
+        "Album: Faith",
+        "Related artist: Elton John"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Earlier studio use is about George Michael; retain Elton hold.",
+      "proposedEligibility": {
+        "George Michael": "exclude_answer_giveaway",
+        "Elton John": "hold"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21852",
+      "question": "Which Lee Dorsey hit inspired Durban Deep on Sleeping with the Past?",
+      "correctAnswer": "Working in the Coal Mine",
+      "priorRoleTags": [
+        "Related song: Working in the Coal Mine"
+      ],
+      "proposedRoleTags": [
+        "Related song: Working in the Coal Mine",
+        "Related artist: Lee Dorsey"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Musical inspiration rather than joint performance.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21855",
+      "question": "Which American vocal group inspired Club at the End of the Street?",
+      "correctAnswer": "The Drifters",
+      "priorRoleTags": [
+        "Related act: The Drifters"
+      ],
+      "proposedRoleTags": [
+        "Related artist: The Drifters"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Inspiration, not a collaborative credit; answer is group name.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "The Drifters": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21866",
+      "question": "Which Scottish comedian introduced Elton John on stage at Live Aid in 1985?",
+      "correctAnswer": "Billy Connolly",
+      "priorRoleTags": [
+        "Related person: Billy Connolly"
+      ],
+      "proposedRoleTags": [
+        "Related person: Billy Connolly",
+        "Presenter: Billy Connolly"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Stage introduction, not a shared musical performance.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Billy Connolly": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21867",
+      "question": "Which classical composer did Elton John dress as during his 1986 Australian orchestral concerts?",
+      "correctAnswer": "Mozart",
+      "priorRoleTags": [
+        "Related composer: Mozart"
+      ],
+      "proposedRoleTags": [
+        "Related composer: Mozart"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Costume reference only; composer is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Mozart": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21868",
+      "question": "Which song did George Michael sing during Elton John's Live Aid set in 1985, with Elton accompanying him?",
+      "correctAnswer": "Don't Let the Sun Go Down on Me",
+      "priorRoleTags": [
+        "Co-subject: George Michael"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: George Michael"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct joint Live Aid performance.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "George Michael": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21870",
+      "question": "Which Elton John box set opens with the Bluesology recording Come Back Baby?",
+      "correctAnswer": "To Be Continued…",
+      "priorRoleTags": [
+        "Related act: Bluesology"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bluesology"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific Bluesology recording on Elton box set; not incidental.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bluesology": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21877",
+      "question": "Which Eurythmics-associated percussionist shares a songwriting credit on Runaway Train?",
+      "correctAnswer": "Olle Romo",
+      "priorRoleTags": [
+        "Related act: Eurythmics"
+      ],
+      "proposedRoleTags": [
+        "Related artist: Eurythmics",
+        "Songwriter: Olle Romo"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual songwriting credit, not group collaboration.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Olle Romo": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21881",
+      "question": "To which friend did Elton dedicate his album The One?",
+      "correctAnswer": "Vance Buck",
+      "priorRoleTags": [
+        "Related person: Vance Buck"
+      ],
+      "proposedRoleTags": [
+        "Related person: Vance Buck"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Dedicatee rather than recording collaborator.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Vance Buck": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21882",
+      "question": "Which song from The One was first performed live at a benefit for Dee Murray's family in Nashville?",
+      "correctAnswer": "The North",
+      "priorRoleTags": [
+        "Related musician: Dee Murray"
+      ],
+      "proposedRoleTags": [
+        "Related musician: Dee Murray"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Benefit for family; not a credited performance by Murray.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21889",
+      "question": "Which John Lennon song did Lionel Richie perform with Elton at the October 1992 Madison Square Garden benefit?",
+      "correctAnswer": "Imagine",
+      "priorRoleTags": [
+        "Co-subject: Lionel Richie"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Lionel Richie",
+        "Related artist: John Lennon"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Richie joint performance; Lennon composition context.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Lionel Richie": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21891",
+      "question": "Which Pink Floyd guitarist played on Elton John's Understanding Women?",
+      "correctAnswer": "David Gilmour",
+      "priorRoleTags": [
+        "Guest musician: David Gilmour",
+        "Related act: Pink Floyd"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: David Gilmour",
+        "Related artist: Pink Floyd"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual guitar performance, not a Pink Floyd recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "David Gilmour": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21894",
+      "question": "Who sang Teardrops with Elton on his 1993 album Duets?",
+      "correctAnswer": "k.d. lang",
+      "priorRoleTags": [
+        "Co-subject: k.d. lang"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: k.d. lang"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct duet; partner is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "k.d. lang": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21895",
+      "question": "Which hip-hop duo collaborated with Elton on When I Think About Love (I Think About You)?",
+      "correctAnswer": "P.M. Dawn",
+      "priorRoleTags": [
+        "Co-subject: P.M. Dawn"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: P.M. Dawn"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct collaboration; duo is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "P.M. Dawn": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21896",
+      "question": "Which rock and roll pioneer sang The Power with Elton on Duets?",
+      "correctAnswer": "Little Richard",
+      "priorRoleTags": [
+        "Co-subject: Little Richard"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Little Richard"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct duet; partner is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Little Richard": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21897",
+      "question": "Which Eagles member sang Shakey Ground with Elton on Duets?",
+      "correctAnswer": "Don Henley",
+      "priorRoleTags": [
+        "Co-subject: Don Henley",
+        "Related act: Eagles"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Don Henley",
+        "Related artist: Eagles"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Henley duet; Eagles membership contextual.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Don Henley": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21898",
+      "question": "Which singer wrote and performed If You Were Me with Elton on Duets?",
+      "correctAnswer": "Chris Rea",
+      "priorRoleTags": [
+        "Co-subject: Chris Rea"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Chris Rea",
+        "Songwriter: Chris Rea"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct writing and performing credit; partner is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Chris Rea": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21899",
+      "question": "Which country singer joined Elton on A Woman's Needs?",
+      "correctAnswer": "Tammy Wynette",
+      "priorRoleTags": [
+        "Co-subject: Tammy Wynette"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Tammy Wynette"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct duet; partner is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Tammy Wynette": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21900",
+      "question": "Which British singer collaborated with Elton on Old Friend?",
+      "correctAnswer": "Nik Kershaw",
+      "priorRoleTags": [
+        "Co-subject: Nik Kershaw"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Nik Kershaw"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct collaboration; partner is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Nik Kershaw": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21901",
+      "question": "Which soul singer joined Elton on Go On and On?",
+      "correctAnswer": "Gladys Knight",
+      "priorRoleTags": [
+        "Co-subject: Gladys Knight"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Gladys Knight"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct joint performance; partner is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Gladys Knight": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21902",
+      "question": "Which Canadian singer joined Elton for Born to Lose on Duets?",
+      "correctAnswer": "Leonard Cohen",
+      "priorRoleTags": [
+        "Co-subject: Leonard Cohen"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Leonard Cohen"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct duet; partner is answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Leonard Cohen": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21903",
+      "question": "Which song did Bonnie Raitt record with Elton for Duets?",
+      "correctAnswer": "Love Letters",
+      "priorRoleTags": [
+        "Co-subject: Bonnie Raitt"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bonnie Raitt"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint recording song title; both artists eligible.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bonnie Raitt": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21905",
+      "question": "What was the UK singles chart peak of Elton and Kiki Dee's True Love?",
+      "correctAnswer": "2",
+      "priorRoleTags": [
+        "Co-subject: Kiki Dee"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Kiki Dee"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Chart peak of jointly credited single.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Kiki Dee": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21908",
+      "question": "Which former Beatles producer arranged the horns and strings for Latitude?",
+      "correctAnswer": "George Martin",
+      "priorRoleTags": [
+        "Related act: The Beatles"
+      ],
+      "proposedRoleTags": [
+        "Related artist: The Beatles",
+        "Arranger: George Martin"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual arrangement credit; former production work is context.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "George Martin": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21909",
+      "question": "Which outtake from Made in England was later recorded by Nigel Olsson for Move the Universe?",
+      "correctAnswer": "Building a Bird",
+      "priorRoleTags": [
+        "Related album: Move the Universe",
+        "Related artist: Nigel Olsson"
+      ],
+      "proposedRoleTags": [
+        "Album: Move the Universe",
+        "Co-subject artist: Nigel Olsson"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct connection through two versions of the composition, not a duet.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Nigel Olsson": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21923",
+      "question": "Who inducted Elton John into the Rock and Roll Hall of Fame in 1994?",
+      "correctAnswer": "Axl Rose",
+      "priorRoleTags": [
+        "Related artist: Axl Rose"
+      ],
+      "proposedRoleTags": [
+        "Related artist: Axl Rose"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Induction presenter, not a performance collaboration in this question.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Axl Rose": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21924",
+      "question": "To which family member did Elton dedicate his 1995 Academy Award?",
+      "correctAnswer": "His grandmother Ivy Sewell",
+      "priorRoleTags": [
+        "Related person: Ivy Sewell"
+      ],
+      "proposedRoleTags": [
+        "Related person: Ivy Sewell"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Award dedication to relative; answer excludes her name.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ivy Sewell": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21926",
+      "question": "To which late fashion designer did Elton John dedicate The Big Picture?",
+      "correctAnswer": "Gianni Versace",
+      "priorRoleTags": [
+        "Related designer: Gianni Versace"
+      ],
+      "proposedRoleTags": [
+        "Related designer: Gianni Versace"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Album dedicatee, not musical collaborator.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Gianni Versace": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21931",
+      "question": "Which founding member of Art of Noise contributed orchestral arrangements to The Big Picture?",
+      "correctAnswer": "Anne Dudley",
+      "priorRoleTags": [
+        "Related act: Art of Noise"
+      ],
+      "proposedRoleTags": [
+        "Related artist: Art of Noise",
+        "Arranger: Anne Dudley"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual arrangement credit; band membership contextual.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Anne Dudley": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21937",
+      "question": "Which singer performed Another Pyramid on Elton John and Tim Rice's 1999 Aida concept album?",
+      "correctAnswer": "Sting",
+      "priorRoleTags": [
+        "Guest vocalist: Sting"
+      ],
+      "proposedRoleTags": [
+        "Guest vocalist: Sting",
+        "Co-subject artist: Sting"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Performance on Elton and Tim Rice's concept album; answer exclusion retained.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Sting": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21938",
+      "question": "Which two singers performed Easy as Life on the 1999 Aida concept album?",
+      "correctAnswer": "Tina Turner and Angélique Kidjo",
+      "priorRoleTags": [
+        "Guest vocalist: Tina Turner",
+        "Guest vocalist: Angélique Kidjo"
+      ],
+      "proposedRoleTags": [
+        "Guest vocalist: Tina Turner",
+        "Guest vocalist: Angélique Kidjo",
+        "Co-subject artist: Tina Turner",
+        "Co-subject artist: Angélique Kidjo"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Both credited concept-album performers; prior proposed context revision remains prerequisite.",
+      "proposedEligibility": {
+        "Elton John": "eligible_with_context_revision",
+        "Tina Turner": "exclude_answer_giveaway",
+        "Angélique Kidjo": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21939",
+      "question": "Which girl group recorded My Strongest Suit for Elton John and Tim Rice's Aida concept album?",
+      "correctAnswer": "Spice Girls",
+      "priorRoleTags": [
+        "Guest act: Spice Girls"
+      ],
+      "proposedRoleTags": [
+        "Guest act: Spice Girls",
+        "Co-subject artist: Spice Girls"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct concept-album recording credit; group answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Spice Girls": "exclude_answer_giveaway"
       },
       "runtimeTest": "pending"
     }
