@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | 139 questions · through 28 October |
+| 2008 | 3009 | 151 questions · through 25 November |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -521,6 +521,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Oct | [S10E53 Mad World](https://www.tvmaze.com/episodes/232389/holby-city-10x53-mad-world) | tv_70505, tv_70506, tv_70507 | Bereavement, Departures, Production | Departure of Lola and Abra; confirm psychiatric patient credits and filming sites. |
 | 21 Oct | [S11E01 Lazarus](https://www.tvmaze.com/episodes/232390/holby-city-11x01-lazarus) | tv_70508, tv_70509, tv_70510 | Medical cases, Patients, Production | Series 11 premiere; Christian survives initial resuscitation, confirm guest cast and later outcome. |
 | 28 Oct | [S11E02 Or I'll Never Fall in Love](https://www.tvmaze.com/episodes/232391/holby-city-11x02-or-ill-never-fall-in-love) | tv_70511, tv_70512, tv_70513 | Patients, Production, Relationships | Mother dies; confirm full patient names, guest billing and other medical cases. |
+| 04 Nov | [S11E03 Labour of Love](https://www.tvmaze.com/episodes/232392/holby-city-11x03-labour-of-love) | tv_70514, tv_70515, tv_70516 | Cast, Medical professions, Pregnancy | Annalese debut and actor verified; confirm experimental procedure, patient and outcome. |
+| 11 Nov | [S11E04 We Said Some Things](https://www.tvmaze.com/episodes/232393/holby-city-11x04-we-said-some-things) | tv_70517, tv_70518 | Births, Medical research | Baby delivered successfully; confirm operative patient and outcome, guest credits. |
+| 18 Nov | [S11E05 Cutting the Cord](https://www.tvmaze.com/episodes/232394/holby-city-11x05-cutting-the-cord) | tv_70519, tv_70520, tv_70521, tv_70522 | Births, Character debuts, Hospital facilities, Staff deaths | Confirm Rachel's debut discrepancy (other listings say episode 6); episode synopsis explicitly gives first day. Confirm collapsed guest identity and full billing. |
+| 25 Nov | [S11E06 The Weaker Sex](https://www.tvmaze.com/episodes/232395/holby-city-11x06-the-weaker-sex) | tv_70523, tv_70524, tv_70525 | Patients, Production, Relationships | Confirm children's identities, medical diagnoses and outcomes and guest performers. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -576,10 +580,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70502–tv_70513: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70514–tv_70525: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 11 Episode 3, Labour of Love, first broadcast 4 November 2008. Next candidate ID is tv_70514.
+2008, Pack 3009. Continue with Series 11 Episode 7, About Last Night, first broadcast 2 December 2008. Next candidate ID is tv_70526.
