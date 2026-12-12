@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | 87 questions · through 24 June |
+| 2008 | 3009 | 102 questions · through 29 July |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -504,6 +504,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 10 Jun | [S10E36 Love You](https://www.tvmaze.com/episodes/232372/holby-city-10x36-love-you) | tv_70449, tv_70450, tv_70451 | Accidents, Staff storylines | Confirm additional clinical cases and precise road filming location. |
 | 18 Jun | [S10E37 Doctor's Dilemma](https://www.tvmaze.com/episodes/232373/holby-city-10x37-doctors-dilemma) | tv_70452, tv_70453, tv_70454, tv_70455 | Charity, Medical cases, Production | Confirm guest cast and Jac’s medication name; original sources do not specify it. |
 | 24 Jun | [S10E38 New Lands, New Beginnings](https://www.tvmaze.com/episodes/232374/holby-city-10x38-new-lands-new-beginnings) | tv_70456, tv_70457, tv_70458, tv_70459, tv_70460, tv_70461 | Family relationships, Medical cases, Overseas episodes, Production | BBC Scotland premiere reported as 23 June, national listing 24 June; precise filming sites and full guest billing outstanding. Overseas episode status verified; story location distinguished from filming site. |
+| 01 Jul | [S10E39 Change of Heart](https://www.tvmaze.com/episodes/232375/holby-city-10x39-change-of-heart) | tv_70462, tv_70463, tv_70464 | Bereavement, Departures, Medical cases | Verify Jac’s precise lung condition, patient identity and guest billing. |
+| 08 Jul | [S10E40 Only Believe](https://www.tvmaze.com/episodes/232376/holby-city-10x40-only-believe) | tv_70465, tv_70466, tv_70467 | Hospital management, Medical cases, Patient deaths | Confirm scan type and guest credits. |
+| 15 Jul | [S10E41 Crossing Borders](https://www.tvmaze.com/episodes/232377/holby-city-10x41-crossing-borders) | tv_70468, tv_70469, tv_70470 | Medical investigation, Patients | Confirm family members’ names, magician’s diagnosis and outcome. |
+| 22 Jul | [S10E42 On the Brink](https://www.tvmaze.com/episodes/232378/holby-city-10x42-on-the-brink) | tv_70471, tv_70472 | Hospital management, Staff storylines | Verify child patient’s name, diagnosis, guest cast and additional outcomes. |
+| 29 Jul | [S10E43 You Do It to Yourself](https://www.tvmaze.com/episodes/232379/holby-city-10x43-you-do-it-to-yourself) | tv_70473, tv_70474, tv_70475, tv_70476 | Patients, Staff injuries, Surgery | Verify Carl’s precise diagnosis, Rebecca’s eventual outcome and guest performers. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -551,10 +556,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70446–tv_70461: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70462–tv_70476: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 10 Episode 39, Change of Heart, first broadcast 1 July 2008. Next candidate ID is tv_70462.
+2008, Pack 3009. Continue with Series 10 Episode 44, Eighteen and a Half, first broadcast 5 August 2008. Next candidate ID is tv_70477.
