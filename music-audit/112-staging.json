@@ -2585,7 +2585,10 @@
         "Best Rap Performance by a Duo or Group",
         "Hip-hop",
         "1998",
-        "1990s"
+        "1990s",
+        "Co-subject artist: Puff Daddy",
+        "Co-subject artist: Faith Evans",
+        "Source: https://www.grammy.com/songs/ill-be-missing-you/"
       ],
       "dailyEligible": true
     },
@@ -2614,7 +2617,10 @@
         "MTV Video Music Awards",
         "Best R&B Video",
         "1997",
-        "1990s"
+        "1990s",
+        "Co-subject artist: Puff Daddy",
+        "Co-subject artist: Faith Evans",
+        "Source: https://www.grammy.com/songs/ill-be-missing-you/"
       ],
       "dailyEligible": true
     },
@@ -5726,22 +5732,34 @@
       {
         "id": "music_20988",
         "primarySubject": "112",
-        "coSubjects": [],
+        "coSubjects": [
+          "Puff Daddy",
+          "Faith Evans"
+        ],
         "relatedConnections": [],
         "namedArtistEligibility": {
-          "112": "eligible_on_content_review"
+          "112": "eligible_on_content_review",
+          "Puff Daddy": "eligible_on_content_review",
+          "Faith Evans": "eligible_on_content_review"
         },
-        "runtimeTest": "pending"
+        "runtimeTest": "pending",
+        "collaborationCreditSource": "https://www.grammy.com/songs/ill-be-missing-you/"
       },
       {
         "id": "music_20989",
         "primarySubject": "112",
-        "coSubjects": [],
+        "coSubjects": [
+          "Puff Daddy",
+          "Faith Evans"
+        ],
         "relatedConnections": [],
         "namedArtistEligibility": {
-          "112": "eligible_on_content_review"
+          "112": "eligible_on_content_review",
+          "Puff Daddy": "eligible_on_content_review",
+          "Faith Evans": "eligible_on_content_review"
         },
-        "runtimeTest": "pending"
+        "runtimeTest": "pending",
+        "collaborationCreditSource": "https://www.grammy.com/songs/ill-be-missing-you/"
       },
       {
         "id": "music_20990",
@@ -6578,12 +6596,108 @@
     "validation": "All non-tag fields preserved; unique written IDs, four distinct choices, correct-answer membership, case-insensitive unique tags, master prompt/answer matches and source holds checked. Previous batch and validation array unchanged.",
     "terminology": "Primary subject, Co-subject artist and Related roles; legacy tags retained; runtime recognition unproven.",
     "outstanding": [
-      "Review related Pack 160.",
-      "Existing source holds retained; independent factual/semantic, licensed image sourcing and runtime checks pending."
+      "Related Pack 160 reviewed; proposed changes recorded in legacyComprehensiveTaggingReview. Two existing award questions received verified collaborator credit tags.",
+      "Existing 18 source holds retained; independent factual/semantic, licensed image sourcing and runtime checks pending."
     ],
     "pictureReview": {
       "status": "No reusable licensed image confirmed in existing candidate metadata; no picture question in master Pack 873. Image research remains open.",
       "runtimeTest": "not applicable until candidate approved"
     }
+  },
+  "legacyComprehensiveTaggingReview": {
+    "date": "2026-12-12",
+    "scope": "One indexed related record in Pack 160; targeted review, not whole-bank or independent full factual audit.",
+    "reviewedCount": 1,
+    "crossoverReviewed": 1,
+    "sources": [
+      {
+        "pack": 160,
+        "blobSha": "73665e80b10b47fbb0857dbb84360e847e8ef944",
+        "sourceRecordCount": 100
+      }
+    ],
+    "records": [
+      {
+        "pack": 160,
+        "id": "music_14033",
+        "question": "Which artist joined Faith Evans on \"I'll Be Missing You\" (1997)?",
+        "answers": [
+          "Puff Daddy",
+          "Will Smith",
+          "Pras",
+          "Mariah Carey"
+        ],
+        "correctAnswer": "Puff Daddy",
+        "difficulty": "Easy",
+        "originalTags": [
+          "Duets & Collaborations",
+          "1990s",
+          "Identify Collaborator",
+          "Music",
+          "music trivia",
+          "duets",
+          "collaborations",
+          "recorded collaborations",
+          "artist partnerships",
+          "collaborator identification",
+          "1997",
+          "I'll Be Missing You",
+          "Puff Daddy",
+          "Faith Evans",
+          "hip hop",
+          "tribute songs",
+          "Bad Boy Records",
+          "1990s rap"
+        ],
+        "proposedTags": [
+          "Duets & Collaborations",
+          "1990s",
+          "Identify Collaborator",
+          "Music",
+          "music trivia",
+          "duets",
+          "collaborations",
+          "recorded collaborations",
+          "artist partnerships",
+          "collaborator identification",
+          "1997",
+          "I'll Be Missing You",
+          "Puff Daddy",
+          "Faith Evans",
+          "hip hop",
+          "tribute songs",
+          "Bad Boy Records",
+          "1990s rap",
+          "Primary subject: Puff Daddy",
+          "Co-subject artist: Faith Evans",
+          "Co-subject artist: 112",
+          "Song: I'll Be Missing You",
+          "R&B",
+          "Hip-hop",
+          "Label: Bad Boy Records",
+          "Source: https://www.grammy.com/songs/ill-be-missing-you/"
+        ],
+        "sourceBlobSha": "73665e80b10b47fbb0857dbb84360e847e8ef944",
+        "sourceMethod": "Reconstructed from inspected source rows and deterministic generator logic; no source execution.",
+        "primarySubject": "Puff Daddy",
+        "coSubjects": [
+          "Faith Evans",
+          "112"
+        ],
+        "relatedConnections": [],
+        "namedArtistEligibility": {
+          "112": "eligible_on_content_review",
+          "Puff Daddy": "exclude_answer_giveaway",
+          "Faith Evans": "eligible_on_content_review"
+        },
+        "reason": "The Recording Academy explicitly credits 112 as featured artists on the same recording; genuine collaboration, not an incidental mention. Puff Daddy is the answer.",
+        "sourceVerification": "https://www.grammy.com/songs/ill-be-missing-you/",
+        "runtimeTest": "pending"
+      }
+    ],
+    "status": "Proposed tags and eligibility recorded in staging only, master unchanged.",
+    "outstanding": [
+      "Apply targeted generator override and test runtime subject selection; independent factual/semantic and visual verification remain outstanding."
+    ]
   }
 }
