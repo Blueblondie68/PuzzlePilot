@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | 72 questions · through 1 May |
+| 2007 | 3008 | 94 questions · through 31 May |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -439,6 +439,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 17 Apr | [S09E27 For Whom the Bells Toll](https://www.tvmaze.com/episodes/232311/holby-city-9x27-for-whom-the-bells-toll) | tv_70227, tv_70228, tv_70229 | Guest cast, Medical education, Medical storylines | Verify individual student outcomes and guest credits. |
 | 24 Apr | [S09E28 Leap of Faith](https://www.tvmaze.com/episodes/232312/holby-city-9x28-leap-of-faith) | tv_70230, tv_70231, tv_70232 | Career, Medical cases | Verify the schoolgirl patients’ outcomes and crash filming location. |
 | 01 May | [S09E29 Deep Dark Truthful Mirror](https://www.tvmaze.com/episodes/232313/holby-city-9x29-deep-dark-truthful-mirror) | tv_70233, tv_70234, tv_70235, tv_70236, tv_70237 | Births, Departures, Medical cases, Staff storylines | Verify Judi’s treatment, Connie’s delivery details and rooftop filming site. |
+| 10 May | [S09E30 After the Fall](https://www.tvmaze.com/episodes/232314/holby-city-9x30-after-the-fall) | tv_70238, tv_70239, tv_70240, tv_70241, tv_70242, tv_70243 | Births, Medical cases, Music, Safeguarding | Verify the rooftop and reception filming sites, Victor’s and Paul’s clinical outcomes. |
+| 17 May | [S09E31 Trust](https://www.tvmaze.com/episodes/232315/holby-city-9x31-trust) | tv_70244, tv_70245, tv_70246 | Family, Relationships, Safeguarding | Verify additional clinical cases, guest credits and foster placement timeline. |
+| 24 May | [S09E32 The Human Jungle](https://www.tvmaze.com/episodes/232316/holby-city-9x32-the-human-jungle) | tv_70247, tv_70248, tv_70249, tv_70250, tv_70251, tv_70252, tv_70253 | Career, Family, Medical cases, Music, Patient outcomes, Returns | Verify the individual neonatal care decisions and Macy’s outcome. |
+| 31 May | [S09E33 An Affair to Forget](https://www.tvmaze.com/episodes/232317/holby-city-9x33-an-affair-to-forget) | tv_70254, tv_70255, tv_70256, tv_70257, tv_70258, tv_70259 | Career, Guest cast, Medical cases, Relationships | Verify the fire location, Isaac’s intensive care outcome and additional cast credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -458,10 +462,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70213–tv_70237: individual primary programme, episode, year, decade, people, medical, relationship, sport, soundtrack, location and production tags reviewed. Related people, cities and music distinguished from primary programme. Programme and episode selection expose no correct answer; answer-identifying related tags must be excluded from subject selection. No pictures or missing words apply. Runtime testing remains pending.
 
+12 December 2026 · tv_70238–tv_70259: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 9 Episode 30, After the Fall, first broadcast 10 May 2007. Next candidate ID is tv_70238.
+2007, Pack 3008. Continue with Series 9 Episode 34, Another Country, first broadcast 7 June 2007. Next candidate ID is tv_70260.
