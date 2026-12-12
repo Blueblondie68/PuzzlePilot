@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 385 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 425 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 385,
-    "remaining": 144
+    "reviewed": 425,
+    "remaining": 104
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22645",
+  "nextId": "music_22685",
   "records": [
     {
       "id": "music_22260",
@@ -18726,7 +18726,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Confessions Tour",
+          "Song: Hung Up",
+          "Closing songs",
+          "Setlists",
+          "Source: https://www.nme.com/news/music/madonna-449-1363036",
+          "2006",
+          "2000s",
+          "Live performances",
+          "Tour closing songs",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the closing number of the Confessions Tour, directly concerning Madonna's setlist.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22646",
@@ -18750,7 +18774,34 @@
       "roleCandidates": [
         "Musician: Stuart Price"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Confessions Tour",
+          "Musician: Stuart Price",
+          "Musical directors",
+          "Tour production",
+          "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+          "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+          "2006",
+          "2000s",
+          "Musical director: Stuart Price",
+          "Tour personnel",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stuart Price": "exclude_answer_giveaway"
+        },
+        "reason": "Direct tour musical direction credit; Price is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22647",
@@ -18774,7 +18825,33 @@
       "roleCandidates": [
         "Musician: Steve Sidelnyk"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Tour: Confessions Tour",
+          "Musician: Steve Sidelnyk",
+          "Drums",
+          "Touring musicians",
+          "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+          "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+          "2006",
+          "2000s",
+          "Drummer: Steve Sidelnyk",
+          "Tour personnel",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Steve Sidelnyk": "exclude_answer_giveaway"
+        },
+        "reason": "Direct touring drum credit; Sidelnyk is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22648",
@@ -18798,7 +18875,33 @@
       "roleCandidates": [
         "Musician: Monte Pittman"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Tour: Confessions Tour",
+          "Musician: Monte Pittman",
+          "Guitar",
+          "Touring musicians",
+          "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+          "Source: https://drummerszone.com/music/release/6789/the-confessions-tour?language=4",
+          "2006",
+          "2000s",
+          "Guitarist: Monte Pittman",
+          "Tour personnel",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Monte Pittman": "exclude_answer_giveaway"
+        },
+        "reason": "Direct guitar performance on the tour; Pittman is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22649",
@@ -18823,7 +18926,36 @@
       "roleCandidates": [
         "Related person: Sébastien Foucan"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Choreography",
+          "Tour: Confessions Tour",
+          "Related person: Sébastien Foucan",
+          "Parkour",
+          "Tour choreography",
+          "Liner notes",
+          "Source: https://pdfcoffee.com/madonna-digital-booklet-the-confessions-tour-2-pdf-free.html",
+          "Source: https://ro.scribd.com/doc/126873959/Digital-Booklet-The-Confessions-Tour",
+          "2006",
+          "2000s",
+          "Cross-category: Sport",
+          "Parkour performer: Sébastien Foucan",
+          "Stage choreography",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Sébastien Foucan": "exclude_answer_giveaway"
+        },
+        "reason": "Direct creation of tour stage sequences, not general parkour trivia; preserve booklet-credit scope. Foucan is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22650",
@@ -18846,7 +18978,32 @@
       "roleCandidates": [
         "Director: Jonas Åkerlund"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: The Confessions Tour",
+          "Tour: Confessions Tour",
+          "Director: Jonas Åkerlund",
+          "Concert film directors",
+          "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/",
+          "2000s",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jonas Åkerlund": "exclude_answer_giveaway"
+        },
+        "reason": "Direction of the filmed Madonna concert, not an unrelated feature film; director is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22651",
@@ -18870,7 +19027,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Video release: The Confessions Tour",
+          "Grammy Awards",
+          "Best Long Form Music Video",
+          "Award winners",
+          "2008",
+          "2000s",
+          "Source: https://www.grammy.com/songs/the-confessions-tour/",
+          "Source: https://www.grammy.com/awards/50th-annual-grammy-awards/",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Music video awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Grammy category won by Madonna's concert release.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22652",
@@ -18894,7 +19077,34 @@
       "roleCandidates": [
         "Producer: The Neptunes"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Give It 2 Me",
+          "Song: Heartbeat",
+          "Producer: The Neptunes",
+          "Recording credits",
+          "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+          "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+          "2008",
+          "2000s",
+          "Co-subject artist: The Neptunes",
+          "Production partnerships",
+          "Album: Hard Candy",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "The Neptunes": "exclude_answer_giveaway"
+        },
+        "reason": "Tests production team on two Madonna recordings; team name is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22653",
@@ -18918,7 +19128,34 @@
       "roleCandidates": [
         "Co-subject: Kanye West"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Album: Hard Candy",
+          "Song: Beat Goes On",
+          "Co-subject: Kanye West",
+          "Guest rappers",
+          "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+          "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+          "2008",
+          "2000s",
+          "Co-subject artist: Kanye West",
+          "Hip hop",
+          "Featured artists",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Kanye West": "exclude_answer_giveaway"
+        },
+        "reason": "Direct featured rap on Madonna's album track; West is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22654",
@@ -18941,7 +19178,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Regional releases",
+          "Album: Hard Candy",
+          "Song: Ring My Bell",
+          "Japan",
+          "Bonus tracks",
+          "International editions",
+          "Source: https://wmg.jp/madonna/discography/4634",
+          "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+          "2008",
+          "2000s",
+          "Japanese releases",
+          "Regional bonus tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests bonus track specific to the Japanese edition rather than standard album tracklist.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22655",
@@ -18964,7 +19227,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Hard Candy",
+          "Song: Voices",
+          "Track sequencing",
+          "Closing tracks",
+          "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+          "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+          "Source: https://wmg.jp/madonna/discography/4634",
+          "2008",
+          "2000s",
+          "Original editions",
+          "Album closing tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests closing track of original twelve-track edition.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22656",
@@ -18992,7 +19281,41 @@
         "Songwriter: Timbaland",
         "Songwriter: Justin Timberlake"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Album: Hard Candy",
+          "Song: Dance 2Night",
+          "Songwriter: Hannon Lane",
+          "Songwriter: Timbaland",
+          "Songwriter: Justin Timberlake",
+          "Writing credits",
+          "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+          "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+          "2008",
+          "2000s",
+          "Co-subject artist: Hannon Lane",
+          "Co-subject artist: Timbaland",
+          "Co-subject artist: Justin Timberlake",
+          "Related person: Danja",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Hannon Lane": "eligible_on_content_review",
+          "Timbaland": "eligible_on_content_review",
+          "Justin Timberlake": "eligible_on_content_review",
+          "Danja": "hold_related_only"
+        },
+        "reason": "Tests a track through three positive writing credits and an explicit exclusion. Danja is mentioned only as a non-credit, not a collaborator on this track.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22657",
@@ -19016,7 +19339,33 @@
       "roleCandidates": [
         "Songwriter: Joe Henry"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Album: Hard Candy",
+          "Song: Devil Wouldn't Recognize You",
+          "Songwriter: Joe Henry",
+          "Writing credits",
+          "Source: https://en.wikipedia.org/wiki/Hard_Candy_(Madonna_album)",
+          "Source: https://musicbrainz.org/release/1a06799c-3124-3ed4-afaa-dc3455cbae12",
+          "2008",
+          "2000s",
+          "Co-subject artist: Joe Henry",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Joe Henry": "eligible_on_content_review"
+        },
+        "reason": "Direct songwriting credit on the identified track; Henry is named and song is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22658",
@@ -19037,7 +19386,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Give It 2 Me",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+          "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+          "2008",
+          "2000s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK chart peak of Give It 2 Me.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22659",
@@ -19062,7 +19435,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Sticky & Sweet Tour",
+          "Venue: Millennium Stadium",
+          "Cardiff",
+          "Wales",
+          "Tour opening shows",
+          "2008",
+          "2000s",
+          "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/press-1-europe.htm",
+          "Source: https://www.mad-eyes.net/tours/sticky-and-sweet-tour/schedule.htm",
+          "UK concerts",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Opening concert venue is directly musical; do not route to stadium sport solely because of venue.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22660",
@@ -19083,7 +19483,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: Sticky & Sweet Tour",
+          "Buenos Aires",
+          "Argentina",
+          "Filming locations",
+          "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd",
+          "2008",
+          "2000s",
+          "Tour: Sticky & Sweet Tour",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests city of concert-film recording rather than general geography.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22661",
@@ -19106,7 +19532,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Sticky & Sweet Tour",
+          "Film: Evita",
+          "Song: Don't Cry for Me Argentina",
+          "Buenos Aires",
+          "Live performances",
+          "Source: https://www.madonna.com/blogs/news/madonnas-sticky-sweet-concert-to-be-released-march-30th-on-dvd-bluray-and-cd",
+          "Source: https://www.setlist.fm/setlist/madonna/2008/estadio-river-plate-buenos-aires-argentina-13d4b921.html",
+          "2008",
+          "2000s",
+          "Cross-category: Musicals",
+          "Cross-category: Film",
+          "Concert releases",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests a Madonna musical number performed live and explicitly highlighted in release announcement.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22662",
@@ -19130,7 +19584,32 @@
       "roleCandidates": [
         "Musician: Kevin Antunes"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Sticky & Sweet Tour",
+          "Musician: Kevin Antunes",
+          "Musical directors",
+          "Tour production",
+          "Source: https://www.otra.live/shows/sticky-and-sweet-tour-madonna",
+          "Source: https://mlvc.co.uk/performance-live/sticky-sweet-tour/",
+          "2000s",
+          "Musical director: Kevin Antunes",
+          "Tour personnel",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Kevin Antunes": "exclude_answer_giveaway"
+        },
+        "reason": "Direct tour musical-direction credit; Antunes is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22663",
@@ -19154,7 +19633,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Sticky & Sweet Tour",
+          "Tel Aviv",
+          "Israel",
+          "Tour closing shows",
+          "2009",
+          "2000s",
+          "Source: https://www.madonna.com/blogs/news/second-tel-aviv-show-announced",
+          "Source: https://www.madonna.com/blogs/news/madonna-takes-a-bow-as-final-show-of-recordsmashing-sticky-sweet-tour-ends-in-israel",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests final city of 2009 tour rather than opening venue.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22664",
@@ -19181,7 +19685,36 @@
       "roleCandidates": [
         "Co-subject: Lil Wayne"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Album: Celebration",
+          "Song: Revolver",
+          "Co-subject: Lil Wayne",
+          "Guest rappers",
+          "Compilation albums",
+          "2009",
+          "2000s",
+          "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
+          "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+          "Co-subject artist: Lil Wayne",
+          "Featured artists",
+          "Hip hop",
+          "New recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Lil Wayne": "exclude_answer_giveaway"
+        },
+        "reason": "Direct featured rapper on new compilation recording; Lil Wayne is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22665",
@@ -19206,7 +19739,34 @@
       "roleCandidates": [
         "Songwriter: Paul Oakenfold"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Celebration",
+          "Songwriter: Paul Oakenfold",
+          "Writing credits",
+          "2009",
+          "2000s",
+          "Source: https://mlvc.co.uk/celebration-record/",
+          "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+          "Co-subject artist: Paul Oakenfold",
+          "DJ: Paul Oakenfold",
+          "Co-writing",
+          "Dance music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Paul Oakenfold": "exclude_answer_giveaway"
+        },
+        "reason": "Direct songwriting credit on Madonna's single; Oakenfold is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22666",
@@ -19229,7 +19789,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Compilations",
+          "Album: Celebration",
+          "Compilation albums",
+          "CD editions",
+          "Track counts",
+          "Source: https://drownedmadonna.com/albums/celebration",
+          "Source: https://www.madonna.com/blogs/news/celebration-track-listing-for-cd-dvd-announced",
+          "Source: https://musicbrainz.org/release/1aeb1f5a-73ec-4d1b-b331-02c846786f16",
+          "2009",
+          "2000s",
+          "Original editions",
+          "Greatest hits albums",
+          "Physical albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests specified original two-CD edition, not single-disc release.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22667",
@@ -19253,7 +19840,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Record labels",
+          "Album: MDNA",
+          "Record label: Interscope",
+          "Studio albums",
+          "2012",
+          "2010s",
+          "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+          "Source: https://www.madonna.com/products/mdna",
+          "Source: https://www.officialcharts.com/albums/madonna-mdna/",
+          "Label: Interscope",
+          "Album releases",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the record label of Madonna's 2012 album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22668",
@@ -19278,7 +19890,36 @@
       "roleCandidates": [
         "Producer: Benny Benassi"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Girl Gone Wild",
+          "Song: I'm Addicted",
+          "Producer: Benny Benassi",
+          "Co-production",
+          "Recording credits",
+          "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+          "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+          "2012",
+          "2010s",
+          "Co-subject artist: Benny Benassi",
+          "DJ: Benny Benassi",
+          "Album: MDNA",
+          "Production partnerships",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Benny Benassi": "exclude_answer_giveaway"
+        },
+        "reason": "Direct production credits on two Madonna recordings; Benassi is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22669",
@@ -19301,7 +19942,33 @@
       "roleCandidates": [
         "Songwriter: Mika"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Gang Bang",
+          "Songwriter: Mika",
+          "Writing credits",
+          "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+          "Source: https://www.allmusic.com/artist/mika-mn0000476425/biography",
+          "2012",
+          "2010s",
+          "Co-subject artist: Mika",
+          "Co-writing",
+          "Album: MDNA",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mika": "exclude_answer_giveaway"
+        },
+        "reason": "Direct songwriting contribution on Madonna's track; Mika is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22670",
@@ -19325,7 +19992,35 @@
       "roleCandidates": [
         "Producer: Martin Solveig"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Turn Up the Radio",
+          "Producer: Martin Solveig",
+          "Co-production",
+          "Recording credits",
+          "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+          "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+          "2012",
+          "2010s",
+          "Co-subject artist: Martin Solveig",
+          "DJ: Martin Solveig",
+          "Production partnerships",
+          "Album: MDNA",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Martin Solveig": "exclude_answer_giveaway"
+        },
+        "reason": "Direct production partnership; Solveig is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22671",
@@ -19350,7 +20045,36 @@
         "Co-subject: Nicki Minaj",
         "Co-subject: M.I.A."
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Give Me All Your Luvin'",
+          "Co-subject: Nicki Minaj",
+          "Co-subject: M.I.A.",
+          "Guest vocalists",
+          "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+          "Source: https://www.madonna.com/products/mdna",
+          "2012",
+          "2010s",
+          "Co-subject artist: Nicki Minaj",
+          "Co-subject artist: M.I.A.",
+          "Featured artists",
+          "Hip hop",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Nicki Minaj": "exclude_answer_giveaway",
+          "M.I.A.": "exclude_answer_giveaway"
+        },
+        "reason": "Both featured artists are genuine collaborators, but either named selection gives away part of paired answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22672",
@@ -19376,7 +20100,36 @@
         "Songwriter: Julie Frost",
         "Songwriter: Jimmy Harry"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Album: MDNA",
+          "Song: Masterpiece",
+          "Songwriter: Julie Frost",
+          "Songwriter: Jimmy Harry",
+          "Writing credits",
+          "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+          "Source: https://madonnaunderground.com/madonna-live/album-promo/mdna/",
+          "2012",
+          "2010s",
+          "Co-subject artist: Julie Frost",
+          "Co-subject artist: Jimmy Harry",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Julie Frost": "eligible_on_content_review",
+          "Jimmy Harry": "eligible_on_content_review"
+        },
+        "reason": "Both named songwriters directly contributed to the track; song title is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22673",
@@ -19399,7 +20152,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: MDNA",
+          "Song: Falling Free",
+          "Closing tracks",
+          "Track sequencing",
+          "Source: https://musicbrainz.org/release/5607085e-abda-4cb3-a4da-6daf990929d1",
+          "Source: https://www.madonna.com/products/mdna",
+          "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+          "2012",
+          "2010s",
+          "Original editions",
+          "Album closing tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests closer of specified twelve-track edition, distinct from deluxe release.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22674",
@@ -19423,7 +20202,34 @@
       "roleCandidates": [
         "Co-subject: M.I.A."
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Album: MDNA",
+          "Song: B-Day Song",
+          "Co-subject: M.I.A.",
+          "Bonus tracks",
+          "Source: https://www.madonnatribe.com/decade/2012/mdna-full-credits-and-details/",
+          "Source: https://www.madonna.com/products/mdna",
+          "2012",
+          "2010s",
+          "Co-subject artist: M.I.A.",
+          "Featured artists",
+          "Deluxe editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "M.I.A.": "eligible_on_content_review"
+        },
+        "reason": "Direct featured performance on a bonus track; M.I.A. is substantive named collaborator and song title is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22675",
@@ -19447,7 +20253,33 @@
       "roleCandidates": [
         "Director: Michel Laprise"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: MDNA Tour",
+          "Director: Michel Laprise",
+          "Tour production",
+          "Show directors",
+          "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/",
+          "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour",
+          "2012",
+          "2010s",
+          "Tour direction",
+          "Tour personnel",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Michel Laprise": "exclude_answer_giveaway"
+        },
+        "reason": "Direct show-direction credit for Madonna's tour; Laprise is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22676",
@@ -19470,7 +20302,36 @@
       "priorFlag": "Other cross-category material — review routing (9)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: MDNA Tour",
+          "Related company: Moment Factory",
+          "Stage visuals",
+          "Tour production",
+          "Source: https://mlvc.co.uk/performance-live/the-mdna-tour/",
+          "Source: https://momentfactory.com/products/madonna-mdna-tour",
+          "Source: https://www.livedesignonline.com/concerts/madonna-mdna-tour",
+          "2012",
+          "2010s",
+          "Cross-category: Technology",
+          "Concert visuals",
+          "Production company: Moment Factory",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Moment Factory": "exclude_answer_giveaway"
+        },
+        "reason": "Visual production directly concerns the live show's presentation rather than generic company trivia; company is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22677",
@@ -19495,7 +20356,35 @@
       "roleCandidates": [
         "Producer: Diplo"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Living for Love",
+          "Producer: Diplo",
+          "Alias: Thomas Wesley Pentz",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282",
+          "Source: https://www.madonna.com/products/rebel-heart",
+          "Source: https://www.allmusic.com/artist/diplo-mn0000793225/biography",
+          "2010s",
+          "Co-subject artist: Diplo",
+          "Production partnerships",
+          "Electronic music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Diplo": "exclude_answer_giveaway",
+          "Thomas Wesley Pentz": "exclude_answer_giveaway"
+        },
+        "reason": "Direct production credit; real name is identifying clue and artist alias is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22678",
@@ -19520,7 +20409,35 @@
       "roleCandidates": [
         "Producer: Avicii"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Devil Pray",
+          "Producer: Avicii",
+          "Co-production",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/18285441-517f-48b2-908c-915fcb334282",
+          "Source: https://www.madonna.com/products/rebel-heart",
+          "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1",
+          "2015",
+          "2010s",
+          "Co-subject artist: Avicii",
+          "DJ: Avicii",
+          "Production partnerships",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Avicii": "exclude_answer_giveaway"
+        },
+        "reason": "Direct co-production of Madonna's recording; Avicii is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22679",
@@ -19544,7 +20461,34 @@
       "roleCandidates": [
         "Producer: Kanye West"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Illuminati",
+          "Producer: Kanye West",
+          "Co-production",
+          "Recording credits",
+          "Source: https://drownedmadonna.com/albums/rebel-heart",
+          "Source: https://www.madonna.com/products/rebel-heart",
+          "2015",
+          "2010s",
+          "Co-subject artist: Kanye West",
+          "Production partnerships",
+          "Hip hop",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Kanye West": "exclude_answer_giveaway"
+        },
+        "reason": "Direct production credit rather than an implied featured vocal; West is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22680",
@@ -19567,7 +20511,33 @@
       "roleCandidates": [
         "Co-subject: Nas"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Veni Vidi Vici",
+          "Co-subject: Nas",
+          "Guest rappers",
+          "Source: https://drownedmadonna.com/albums/rebel-heart",
+          "Source: https://www.madonna.com/products/rebel-heart",
+          "2015",
+          "2010s",
+          "Co-subject artist: Nas",
+          "Featured artists",
+          "Hip hop",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Nas": "exclude_answer_giveaway"
+        },
+        "reason": "Direct featured rap contribution; Nas is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22681",
@@ -19591,7 +20561,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Rebel Heart",
+          "Song: Rebel Heart",
+          "Deluxe editions",
+          "Closing tracks",
+          "Track sequencing",
+          "Source: https://drownedmadonna.com/albums/rebel-heart",
+          "Source: https://www.madonna.com/products/rebel-heart",
+          "Source: https://musicbrainz.org/release/7f91d839-d4aa-41f8-91ec-4c15025c48a1",
+          "2015",
+          "2010s",
+          "Album closing tracks",
+          "QA: Answer in question",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "hold_question_wording"
+        },
+        "reason": "Album title in stem is identical to correct closing song title. Hold all quiz modes pending rewrite while preserving original record.",
+        "runtimeTest": "pending",
+        "qaHold": "All quiz modes: answer appears verbatim in question. Proposed rewrite: Which song closes the nineteen-track deluxe edition of Madonna's 2015 studio album? Check distractors before release."
+      }
     },
     {
       "id": "music_22682",
@@ -19615,7 +20613,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Rebel Heart Tour",
+          "Montréal",
+          "Canada",
+          "Tour opening shows",
+          "2015",
+          "2010s",
+          "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today",
+          "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests actual opening city rather than initial planned itinerary.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22683",
@@ -19637,7 +20660,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Rebel Heart Tour",
+          "Sydney",
+          "Australia",
+          "Tour closing shows",
+          "Source: https://www.universalmusic.ca/2017/08/16/madonna-rebel-heart-tour-concert-film-pre-order-starts-today-madonnas-birthday/",
+          "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+          "2016",
+          "2010s",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests city of closing performances of Rebel Heart Tour.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22684",
@@ -19660,7 +20708,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: Rebel Heart Tour",
+          "TV network: Showtime",
+          "Concert broadcasts",
+          "2016",
+          "2010s",
+          "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-to-premiere-on-showtime-dec-9th",
+          "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+          "Cross-category: Television",
+          "Concert recordings",
+          "Live performances",
+          "Tour: Rebel Heart Tour",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Showtime": "exclude_answer_giveaway"
+        },
+        "reason": "Tests network that premiered filmed Madonna concert; network is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22685",
