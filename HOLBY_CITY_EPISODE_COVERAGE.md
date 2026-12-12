@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | 42 questions · through 25 March |
+| 2008 | 3009 | 57 questions · through 29 April |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -491,6 +491,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 12 Mar | [S10E23 Long Dark Night](https://www.tvmaze.com/episodes/232359/holby-city-10x23-long-dark-night) | tv_70408, tv_70409 | Family, Production | Verify clinical outcome for Grace and other patients and original guest credits. |
 | 18 Mar | [S10E24 Hour Nightmare](https://www.tvmaze.com/episodes/232360/holby-city-10x24-hour-nightmare) | tv_70410, tv_70411, tv_70412, tv_70413 | Arrivals, Crossovers, Music, Patient outcomes | Verify HolbyBlue crossover cast names and original billing of new nurse’s name. |
 | 25 Mar | [S10E25 Love Will Tear Us Apart](https://www.tvmaze.com/episodes/232361/holby-city-10x25-love-will-tear-us-apart) | tv_70414, tv_70415, tv_70416 | Production, Relationships | Verify the patient involved in Maddy’s surgical mistake and clinical recovery. |
+| 01 Apr | [S10E26 All This Useless Beauty](https://www.tvmaze.com/episodes/232362/holby-city-10x26-all-this-useless-beauty) | tv_70417, tv_70418, tv_70419, tv_70420 | Film, Music, Patient outcomes, Staff storylines | Verify other clinical cases and original guest billing. |
+| 08 Apr | [S10E27 Pants on Fire](https://www.tvmaze.com/episodes/232363/holby-city-10x27-pants-on-fire) | tv_70421, tv_70422 | Medical technology, Music | Verify precise operation, patient and clinical outcomes. |
+| 15 Apr | [S10E28 You're So Vain](https://www.tvmaze.com/episodes/232364/holby-city-10x28-youre-so-vain) | tv_70423, tv_70424, tv_70425 | Career, Medical ethics, Staff storylines | Verify the transplant patient’s identity and outcome. |
+| 22 Apr | [S10E29 The Softest Music](https://www.tvmaze.com/episodes/232365/holby-city-10x29-the-softest-music) | tv_70426, tv_70427, tv_70428 | Career, Medical cases, Music | Verify both teenage patients’ names and individual outcomes. |
+| 29 Apr | [S10E30 Battle of Who Could Care Less](https://www.tvmaze.com/episodes/232366/holby-city-10x30-battle-of-who-could-care-less) | tv_70429, tv_70430, tv_70431 | Charity, Friendship, Medical cases | Verify other patient cases and original location details. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -532,10 +537,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70401–tv_70416: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70417–tv_70431: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 10 Episode 26, All This Useless Beauty, first broadcast 1 April 2008. Next candidate ID is tv_70417.
+2008, Pack 3009. Continue with Series 10 Episode 31, Springflower, first broadcast 6 May 2008. Next candidate ID is tv_70432.
