@@ -15,7 +15,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
-| 2006 | 3007 | 202 questions · through 17 October |
+| 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
@@ -403,6 +403,17 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 03 Oct | [S08E50 Taking Liberties](https://www.tvmaze.com/episodes/232282/holby-city-8x50-taking-liberties) | tv_70120, tv_70121, tv_70122 | Family, Investigation, Medical cases | Verify Christopher’s surgical outcome and the school cases. |
 | 10 Oct | [S08E51 If the Heart Lies](https://www.tvmaze.com/episodes/232283/holby-city-8x51-if-the-heart-lies) | tv_70123, tv_70124, tv_70125 | Investigation, Production, Relationships | Verify individual patient cases and investigation outcome. |
 | 17 Oct | [S08E52 Moondance](https://www.tvmaze.com/episodes/232284/holby-city-8x52-moondance) | tv_70126, tv_70127, tv_70128, tv_70129, tv_70130 | Departures, Investigation, Pregnancy, Production, Setting | Switzerland setting corroborated; verify precise filming site and guest credits. |
+| 24 Oct | [S09E01 Before a Fall](https://www.tvmaze.com/episodes/232285/holby-city-9x01-before-a-fall) | tv_70131, tv_70132, tv_70133, tv_70134 | Career, Emergency drills, Medical cases, Medical ethics | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 31 Oct | [S09E02 Shot in the Dark](https://www.tvmaze.com/episodes/232286/holby-city-9x02-shot-in-the-dark) | tv_70135, tv_70136, tv_70137 | Bereavement, Family, Medical cases | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 02 Nov | [S09E03 Fly Me to the Moon](https://www.tvmaze.com/episodes/232287/holby-city-9x03-fly-me-to-the-moon) | tv_70138, tv_70139 | Production, Seasonal | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 07 Nov | [S09E04 Sins of the Father](https://www.tvmaze.com/episodes/232288/holby-city-9x04-sins-of-the-father) | tv_70140, tv_70141, tv_70142, tv_70143, tv_70144 | Medical cases, Medical ethics, Organ donation | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 14 Nov | [S09E05 One for My Baby](https://www.tvmaze.com/episodes/232289/holby-city-9x05-one-for-my-baby) | tv_70145, tv_70146, tv_70147 | Medical cases, Relationships, Road traffic accidents | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 21 Nov | [S09E06 The Unforgiven](https://www.tvmaze.com/episodes/232290/holby-city-9x06-the-unforgiven) | tv_70148, tv_70149 | Production, Road traffic accidents | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 28 Nov | [S09E07 It's Been a Long Day](https://www.tvmaze.com/episodes/232291/holby-city-9x07-its-been-a-long-day) | tv_70150, tv_70151, tv_70152, tv_70153, tv_70154 | Arrivals, Guest cast, Medical cases, Patient outcomes | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 05 Dec | [S09E08 The Bitterest Pill](https://www.tvmaze.com/episodes/232292/holby-city-9x08-the-bitterest-pill) | tv_70155, tv_70156, tv_70157 | Bereavement, Deaths, Pregnancy | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 14 Dec | [S09E09 Crossing the Line](https://www.tvmaze.com/episodes/232293/holby-city-9x09-crossing-the-line) | tv_70158, tv_70159, tv_70160 | Career, Medical storylines | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 19 Dec | [S09E10 The Good Fight](https://www.tvmaze.com/episodes/232294/holby-city-9x10-the-good-fight) | tv_70161, tv_70162 | Family, Production | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
+| 28 Dec | [S09E11 The Very Thought of You](https://www.tvmaze.com/episodes/232295/holby-city-9x11-the-very-thought-of-you) | tv_70163, tv_70164, tv_70165 | Family, Patient outcomes, Safeguarding | Verify individual unrecorded patient outcomes, guest credits and any exterior filming locations. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2006). The result is already tested in Casualty Pack 1178, which names Holby City among the nominees.
 
@@ -416,10 +427,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70105–tv_70130: each question reviewed for primary programme, episode, year, decade, individually relevant people, medical or production detail, and incidental location where applicable. Related subjects are distinguished and answer-identifying tags must not be eligible quiz subjects. Neither the programme nor episode title reveals any answer. No applicable co-subjects, picture or missing-word classifications. Runtime eligibility testing remains pending.
 
+12 December 2026 · tv_70131–tv_70165: each question reviewed for primary programme, episode, year, decade, individually relevant people, medical or production detail, and incidental location where applicable. Related subjects are distinguished and answer-identifying tags must not be eligible quiz subjects. Neither the programme nor episode title reveals any answer. No applicable co-subjects, picture or missing-word classifications. Runtime eligibility testing remains pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2006, Pack 3007. Continue with Series 9 Episode 1, first broadcast 24 October 2006. Next candidate ID is tv_70131.
+2007, Pack 3008. Continue with Series 9 Episode 12, I Know Thee Not, first broadcast 2 January 2007. Next candidate ID is tv_70166.
