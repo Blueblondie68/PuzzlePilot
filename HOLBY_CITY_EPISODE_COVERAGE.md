@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | Reserved |
+| 2011 | 3012 | 11 questions · through 25 January |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -648,6 +648,15 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 21 Dec | [S13E10 The Most Wonderful Time of the Year](https://www.tvmaze.com/episodes/232506/holby-city-13x10-the-most-wonderful-time-of-the-year) | tv_70850, tv_70851, tv_70852 | Christmas | Confirm other patients and original cast billing. |
 | 28 Dec | [S13E11 Snow Queens](https://www.tvmaze.com/episodes/232507/holby-city-13x11-snow-queens) | tv_70853, tv_70854, tv_70855 | Christmas | Confirm father’s actor, transplant patient's name and outcome, filming location and guest credits. |
 
+## 2011 · Pack 3012
+
+| Date | Episode | Question IDs | Coverage | Outstanding research |
+| --- | --- | --- | --- | --- |
+| 04 Jan | [S13E12 Running the Gauntlet](https://www.tvmaze.com/episodes/232508/holby-city-13x12-running-the-gauntlet) | tv_70856, tv_70857, tv_70858 | Cast, Staff discipline | Confirm individual cases and guest credits; character debut verified. |
+| 11 Jan | [S13E13 China in Your Hands](https://www.tvmaze.com/episodes/232509/holby-city-13x13-china-in-your-hands) | tv_70859, tv_70860, tv_70861 | Career development, Departures, Production | Confirm patient cases and departure circumstances, guest billing. |
+| 18 Jan | [S13E14 My Hero](https://www.tvmaze.com/episodes/232510/holby-city-13x14-my-hero) | tv_70862, tv_70863 | Production, Relationships | Verify patient placed at risk, medical diagnosis and guest performers. |
+| 25 Jan | [S13E15 Don't Go Changing](https://www.tvmaze.com/episodes/232511/holby-city-13x15-dont-go-changing) | tv_70864, tv_70865, tv_70866 | Hospital management, Production, Relationships | Confirm patient details and redundancy decision outcome, guest credits. |
+
 ## Comprehensive tagging and subject eligibility
 
 12 December 2026 · tv_70060–tv_70064: individually reviewed primary programme, UK year, decade, series, episode, relevant people, roles and storyline or production classifications. Related people are distinguished from primary programme. No genuine cross-programme co-subjects, seasonal, picture or missing-word tags apply to these five questions. Each answer is distinct from the primary programme; character, actor and director answer tags are related only and must be excluded from subject selection where they reveal the answer. Selected episode title also reveals none of these answers. Runtime subject-filter testing remains pending deployment. Existing 1,379 questions require individual retrospective tag and eligibility review before programme sign-off.
@@ -756,10 +765,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70844–tv_70855: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70856–tv_70866: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012 (subject to allocation recheck). Continue with Series 13 Episode 12, Running the Gauntlet, first broadcast 4 January 2011. Next candidate ID is tv_70856.
+2011, Pack 3012. Continue with Series 13 Episode 16, Love Thy Neighbour, first broadcast 1 February 2011. Next candidate ID is tv_70867.
