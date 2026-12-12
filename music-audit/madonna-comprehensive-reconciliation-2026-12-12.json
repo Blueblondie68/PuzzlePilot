@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 425 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 465 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 425,
-    "remaining": 104
+    "reviewed": 465,
+    "remaining": 64
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22685",
+  "nextId": "music_22725",
   "records": [
     {
       "id": "music_22260",
@@ -20758,7 +20758,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: Rebel Heart Tour",
+          "DVD releases",
+          "2017",
+          "2010s",
+          "Source: https://drownedmadonna.com/home-videos/rebel-heart-tour",
+          "Source: https://www.madonna.com/blogs/news/rebel-heart-tour-dvd-is-coming-soon",
+          "Source: https://www.madonna.com/blogs/news/madonna-releases-rebel-heart-tour-today",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Home video",
+          "Tour: Rebel Heart Tour",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests DVD release year of Madonna's filmed concert rather than tour or broadcast year.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22686",
@@ -20783,7 +20809,38 @@
       "roleCandidates": [
         "Related actor: Andrea Riseborough"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "W.E.",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: W.E.",
+          "Related actor: Andrea Riseborough",
+          "Character: Wallis Simpson",
+          "Film casts",
+          "Directing career",
+          "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release",
+          "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/",
+          "2010s",
+          "Cross-category: Film",
+          "Cross-category: History",
+          "British monarchy",
+          "Director: Madonna",
+          "Actor: Andrea Riseborough",
+          "Actor-character identification",
+          "Primary subject: W.E."
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "W.E.": "eligible_on_content_review",
+          "Andrea Riseborough": "exclude_answer_giveaway",
+          "Wallis Simpson": "hold_related_only"
+        },
+        "reason": "Tests casting in a film directed by Madonna, not a recording or musical performance; Riseborough is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22687",
@@ -20808,7 +20865,38 @@
       "roleCandidates": [
         "Related actor: James D'Arcy"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "W.E.",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: W.E.",
+          "Related actor: James D'Arcy",
+          "Character: Edward VIII",
+          "Film casts",
+          "Directing career",
+          "Source: https://www.madonna.com/blogs/news/the-weinstein-company-acquires-madonnas-we-for-us-release",
+          "Source: https://www.filmbankmedia.com/films/archive/details/14533-we-wallis-and-edward/",
+          "2010s",
+          "Cross-category: Film",
+          "Cross-category: History",
+          "British monarchy",
+          "Director: Madonna",
+          "Actor: James D'Arcy",
+          "Actor-character identification",
+          "Primary subject: W.E."
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "W.E.": "eligible_on_content_review",
+          "James D'Arcy": "exclude_answer_giveaway",
+          "Edward VIII": "hold_related_only"
+        },
+        "reason": "Tests casting of a historical figure in Madonna's feature film; D'Arcy is answer. Historical figure is contextual rather than the subject of a history question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22688",
@@ -20833,7 +20921,36 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Masterpiece",
+          "Golden Globe Awards",
+          "Best Original Song",
+          "Award winners",
+          "2012",
+          "2010s",
+          "Source: https://goldenglobes.com/photo-gallery/press-room-2012/",
+          "Source: https://goldenglobes.com/person/madonna/",
+          "Source: https://www.goldenglobes.com/nominations/2012",
+          "Film: W.E.",
+          "Cross-category: Film",
+          "Film music",
+          "Songwriting awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "W.E.": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's winning song, not an acting or film-direction award.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22689",
@@ -20858,7 +20975,34 @@
       "roleCandidates": [
         "Co-subject: Cee Lo Green"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live performances",
+          "Song: Like a Prayer",
+          "Co-subject: Cee Lo Green",
+          "Super Bowl halftime shows",
+          "2012",
+          "2010s",
+          "Source: https://www.nfl.com/news/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb",
+          "Source: https://www.nfl.com/_amp/m-i-a-uses-obscene-gesture-during-super-bowl-halftime-show-09000d5d826a9edb",
+          "Cross-category: Sport",
+          "American football",
+          "Co-subject artist: Cee Lo Green",
+          "Live collaborations",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Cee Lo Green": "exclude_answer_giveaway"
+        },
+        "reason": "Tests a genuine joint musical performance during a sporting event; Green is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22690",
@@ -20881,7 +21025,33 @@
       "priorFlag": "Direct music or performance connection — retain subject eligibility (38)",
       "priorMadonnaEligibility": "eligible_on_content_review",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live performances",
+          "Venue: Lucas Oil Stadium",
+          "Super Bowl halftime shows",
+          "Concert venues",
+          "2012",
+          "2010s",
+          "Source: https://www.nfl.com/photos/the-best-of-super-bowl-halftime-performances-09000d5d82bb12f0",
+          "Source: https://www.nfl.com/photos/super-bowl-xlvi-halftime-09000d5d826a4aaf",
+          "Cross-category: Sport",
+          "American football",
+          "Indianapolis",
+          "United States",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests venue of Madonna's halftime performance, not the result of the football game.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22691",
@@ -20906,7 +21076,34 @@
       "roleCandidates": [
         "Producer: Mirwais Ahmadzaï"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Madame X",
+          "Song: Dark Ballet",
+          "Producer: Mirwais Ahmadzaï",
+          "Co-production",
+          "Source: https://www.madonna.com/products/madame-x",
+          "Source: https://www.qobuz.com/us-en/album/madame-x-madonna/icghmu6nhwqg8",
+          "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+          "2019",
+          "2010s",
+          "Co-subject artist: Mirwais Ahmadzaï",
+          "Production partnerships",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mirwais Ahmadzaï": "exclude_answer_giveaway"
+        },
+        "reason": "Direct production credit on Madonna's recording; Mirwais is answer. Preserve option-dependent stem.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22692",
@@ -20931,7 +21128,35 @@
       "roleCandidates": [
         "Co-subject: Maluma"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Album: Madame X",
+          "Song: Medellín",
+          "Song: Bitch I'm Loca",
+          "Co-subject: Maluma",
+          "Guest vocalists",
+          "Source: https://www.madonna.com/products/madame-x",
+          "Source: https://www.rte.ie/entertainment/2019/0417/1043255-madonna-announces-full-details-of-new-album-madame-x/",
+          "2019",
+          "2010s",
+          "Co-subject artist: Maluma",
+          "Featured artists",
+          "Latin pop",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Maluma": "exclude_answer_giveaway"
+        },
+        "reason": "Direct vocal appearances on both recordings; Maluma is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22693",
@@ -20956,7 +21181,34 @@
       "roleCandidates": [
         "Co-subject: Quavo"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Future",
+          "Co-subject: Quavo",
+          "Guest rappers",
+          "2019",
+          "2010s",
+          "Source: https://www.madonna.com/products/madame-x",
+          "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+          "Co-subject artist: Quavo",
+          "Featured artists",
+          "Hip hop",
+          "Album: Madame X",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Quavo": "exclude_answer_giveaway"
+        },
+        "reason": "Direct featured rapper on Madonna's recording; Quavo is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22694",
@@ -20979,7 +21231,33 @@
       "roleCandidates": [
         "Co-subject: Swae Lee"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Crave",
+          "Co-subject: Swae Lee",
+          "Guest vocalists",
+          "Source: https://www.madonna.com/products/madame-x",
+          "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+          "2019",
+          "2010s",
+          "Co-subject artist: Swae Lee",
+          "Featured artists",
+          "Album: Madame X",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Swae Lee": "exclude_answer_giveaway"
+        },
+        "reason": "Direct vocal collaboration; Swae Lee is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22695",
@@ -21002,7 +21280,34 @@
       "roleCandidates": [
         "Co-subject: Anitta"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Faz Gostoso",
+          "Co-subject: Anitta",
+          "Guest vocalists",
+          "Source: https://www.madonna.com/products/madame-x",
+          "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+          "2019",
+          "2010s",
+          "Co-subject artist: Anitta",
+          "Featured artists",
+          "Brazilian music",
+          "Album: Madame X",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Anitta": "exclude_answer_giveaway"
+        },
+        "reason": "Direct guest vocal credit; Anitta is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22696",
@@ -21025,7 +21330,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Regional releases",
+          "Album: Madame X",
+          "Song: Extreme Occident",
+          "Song: Looking for Mercy",
+          "Deluxe editions",
+          "Track selection",
+          "Source: https://www.madonna.com/products/madame-x",
+          "Source: https://www.madonna.com/blogs/news/madonna-to-release-new-album-madame-x-on-june-14th",
+          "2019",
+          "2010s",
+          "Album editions",
+          "Bonus tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests two additions to the specified deluxe edition rather than implying all deluxe formats are identical.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22697",
@@ -21046,7 +21377,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Madame X",
+          "Executive producer: Mike Dean",
+          "Recording credits",
+          "Source: https://www.madonna.com/products/madame-x",
+          "Source: https://musicbrainz.org/release/ad38308b-d582-4c95-a4a8-e9ea7f41c4d3",
+          "2019",
+          "2010s",
+          "Album production",
+          "Executive production",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mike Dean": "exclude_answer_giveaway"
+        },
+        "reason": "Tests executive production credit rather than implying a production credit on every track; Dean is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22698",
@@ -21070,7 +21426,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: Madame X",
+          "Lisbon",
+          "Portugal",
+          "Filming locations",
+          "2021",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today",
+          "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x",
+          "Tour: Madame X Tour",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests location of filmed performances; 2021 refers to the film, not necessarily the performance date.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22699",
@@ -21094,7 +21477,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Video release: Madame X",
+          "Streaming service: Paramount+",
+          "US releases",
+          "Concert broadcasts",
+          "2021",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/madame-x-concept-film-and-album-out-today",
+          "Source: https://www.paramountpressexpress.com/paramount-plus/shows/madame-x/releases/?view=57922-paramount-welcomes-you-to-the-intoxicating-world-of-madonnas-madame-x",
+          "Tour: Madame X Tour",
+          "Cross-category: Television",
+          "Concert recordings",
+          "Streaming premieres",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Paramount+": "exclude_answer_giveaway"
+        },
+        "reason": "Tests US premiere platform and month for Madonna's concert film; platform is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22700",
@@ -21118,7 +21529,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Compilations",
+          "Album: Finally Enough Love: 50 Number Ones",
+          "Billboard Dance Club Songs",
+          "Number-one singles",
+          "Chart records",
+          "2022",
+          "2020s",
+          "Source: https://www.madonna.com/products/finally-enough-love-50-number-ones",
+          "Source: https://www.madonna.com/blogs/news/madonna-achieves-50th-no-1-on-dance-club-songs-chart",
+          "US charts",
+          "Dance music",
+          "US number ones",
+          "QA: Partial answer in question",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct career chart milestone; the collection title supplies the number and number-one status, leaving the chart identity to be recalled. Flag for cleaner wording.",
+        "runtimeTest": "pending",
+        "qaReview": "Partial answer supplied in collection title. Proposed stem: Which Billboard chart milestone did Madonna celebrate with her 2022 remix collection? Review alternatives for equally plausible chart achievements."
+      }
     },
     {
       "id": "music_22701",
@@ -21142,7 +21581,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Reissues",
+          "Album: Finally Enough Love: 50 Number Ones",
+          "Rainbow Edition",
+          "Vinyl releases",
+          "Box sets",
+          "2023",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/finally-enough-love-the-rainbow-edition",
+          "Source: https://www.rhino.com/article/madonna-details-finally-enough-love-50-number-ones-on-rainbow-vinyl",
+          "Physical albums",
+          "Vinyl box sets",
+          "Special editions",
+          "Dance music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests disc count of named Rainbow Edition, not other editions.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22702",
@@ -21166,7 +21632,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Celebration Tour",
+          "Venue: The O2",
+          "London",
+          "Tour opening shows",
+          "2023",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
+          "Source: https://www.rollingstone.co.uk/music/madonna-shares-rescheduled-dates-for-celebration-tour-32001/",
+          "UK concerts",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests opening venue and month of Madonna's tour.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22703",
@@ -21190,7 +21682,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Celebration Tour",
+          "Copacabana",
+          "Brazil",
+          "Tour closing shows",
+          "2024",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/madonna-announces-a-historic-free-concert-in-rio-de-janeiro",
+          "Source: https://www.itv.com/news/2024-05-05/madonna-puts-on-free-concert-for-16-million-fans-in-rio-de-janeiro",
+          "Rio de Janeiro",
+          "Tour locations",
+          "Live performances",
+          "Outdoor concerts",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests specific beach hosting the finale rather than general Brazilian geography.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22704",
@@ -21213,7 +21732,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remix albums",
+          "Album: Veronica Electronica",
+          "Album: Ray of Light",
+          "Remix projects",
+          "2025",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+          "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+          "Archival releases",
+          "Electronic music",
+          "Remixes",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the source studio album of the remix project.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22705",
@@ -21236,7 +21780,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Rarities",
+          "Album: Veronica Electronica",
+          "Song: Gone, Gone, Gone",
+          "Demos",
+          "Previously unreleased songs",
+          "Closing tracks",
+          "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+          "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+          "2025",
+          "2020s",
+          "Archival recordings",
+          "Album closing tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the closing previously unreleased demo on the specified project, not an earlier release.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22706",
@@ -21260,7 +21830,32 @@
       "roleCandidates": [
         "Producer: Rick Nowels"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Gone, Gone, Gone",
+          "Producer: Rick Nowels",
+          "Demos",
+          "Co-production",
+          "Source: https://www.madonna.com/blogs/news/madonna-announces-long-rumored-release-veronica-electronica",
+          "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+          "Co-subject artist: Rick Nowels",
+          "Production partnerships",
+          "Album: Veronica Electronica",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Rick Nowels": "exclude_answer_giveaway"
+        },
+        "reason": "Direct demo co-production credit; Nowels is answer. Do not equate release date with recording date.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22707",
@@ -21284,7 +21879,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Record labels",
+          "Album: Confessions II",
+          "Record label: Warner Records",
+          "Studio albums",
+          "2026",
+          "2020s",
+          "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+          "Source: https://www.madonna.com/products/confessions-ii",
+          "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+          "Label: Warner Records",
+          "Album releases",
+          "July",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests label of specified release; preserve existing dated evidence, no new factual verification.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22708",
@@ -21308,7 +21929,33 @@
       "roleCandidates": [
         "Producer: Stuart Price"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Confessions II",
+          "Producer: Stuart Price",
+          "Recording credits",
+          "Source: https://www.officialcharts.com/chart-news/madonna-confessions-2-album-when-release-date-tracklist-tour/",
+          "Source: https://www.madonna.com/products/confessions-ii",
+          "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+          "2026",
+          "2020s",
+          "Co-subject artist: Stuart Price",
+          "Production partnerships",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stuart Price": "exclude_answer_giveaway"
+        },
+        "reason": "Direct reunion production credit; Price is answer. Existing release evidence retained.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22709",
@@ -21333,7 +21980,34 @@
       "roleCandidates": [
         "Co-subject: Sabrina Carpenter"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Album: Confessions II",
+          "Song: Bring Your Love",
+          "Co-subject: Sabrina Carpenter",
+          "Duets",
+          "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+          "Source: https://www.madonna.com/products/confessions-ii",
+          "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+          "2026",
+          "2020s",
+          "Co-subject artist: Sabrina Carpenter",
+          "Featured artists",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Sabrina Carpenter": "exclude_answer_giveaway"
+        },
+        "reason": "Direct vocal duet; Carpenter is answer, not eligible for named selection on this item.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22710",
@@ -21358,7 +22032,35 @@
       "roleCandidates": [
         "Co-subject: Feid"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Album: Confessions II",
+          "Song: Read My Lips",
+          "Co-subject: Feid",
+          "Guest vocalists",
+          "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+          "Source: https://www.madonna.com/products/confessions-ii",
+          "Source: https://musicbrainz.org/release/cbbe1f3d-6dfd-4bab-849d-fc09681c4c19",
+          "2026",
+          "2020s",
+          "Co-subject artist: Feid",
+          "Featured artists",
+          "Latin music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Feid": "exclude_answer_giveaway"
+        },
+        "reason": "Direct guest vocal credit; Feid is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22711",
@@ -21380,7 +22082,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Confessions II",
+          "Song: I Feel So Free",
+          "Track sequencing",
+          "Opening tracks",
+          "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+          "Source: https://www.madonna.com/products/confessions-ii",
+          "2026",
+          "2020s",
+          "Album editions",
+          "Album opening tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests opening track of specified 16-track edition; preserve edition scope.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22712",
@@ -21403,7 +22130,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Album: Confessions II",
+          "UK albums chart",
+          "Number-one albums",
+          "2026",
+          "2020s",
+          "Source: https://www.officialcharts.com/albums/madonna-confessions-ii/",
+          "Source: https://www.officialcharts.com/chart-news/madonna-confession-ii-number-1-album-sienna-spiro-biggest-british-debut-of-the-year/",
+          "UK Albums Chart",
+          "UK number ones",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK album chart peak of specified 2026 release; existing source evidence retained.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22713",
@@ -21426,7 +22177,32 @@
       "roleCandidates": [
         "Producer: Arca"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Confessions II",
+          "Song: I Feel So Free",
+          "Producer: Arca",
+          "Recording credits",
+          "Source: https://www.madonna.com/products/confessions-ii",
+          "2026",
+          "2020s",
+          "Co-subject artist: Arca",
+          "Additional production",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Arca": "exclude_answer_giveaway"
+        },
+        "reason": "Tests additional production credit rather than lead production; Arca is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22714",
@@ -21450,7 +22226,33 @@
       "roleCandidates": [
         "Engineer: Ruairí O'Flaherty"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Confessions II",
+          "Song: Read My Lips",
+          "Song: Everything",
+          "Engineer: Ruairí O'Flaherty",
+          "Audio mastering",
+          "Source: https://www.madonna.com/products/confessions-ii",
+          "2026",
+          "2020s",
+          "Mastering engineer: Ruairí O'Flaherty",
+          "Mastering credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Ruairí O'Flaherty": "exclude_answer_giveaway"
+        },
+        "reason": "Direct mastering credit on both named recordings; engineer is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22715",
@@ -21474,7 +22276,34 @@
       "roleCandidates": [
         "Engineer: Miles Showell"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Confessions II",
+          "Song: Everything",
+          "Engineer: Miles Showell",
+          "Recording studio: Abbey Road Studios",
+          "Vinyl mastering",
+          "Source: https://www.madonna.com/products/confessions-ii",
+          "2026",
+          "2020s",
+          "Mastering engineer: Miles Showell",
+          "Lacquer cutting",
+          "Physical singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Miles Showell": "exclude_answer_giveaway"
+        },
+        "reason": "Tests specific vinyl cutting credit, not general studio production; Showell is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22716",
@@ -21495,7 +22324,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Lucky Star",
+          "Song: I Know It",
+          "UK releases",
+          "12-inch singles",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1980s",
+          "UK singles",
+          "Physical singles",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests companion album track on original UK 12-inch release.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22717",
@@ -21517,7 +22370,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Borderline",
+          "Song: Physical Attraction",
+          "UK releases",
+          "12-inch singles",
+          "Dub mixes",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1980s",
+          "UK singles",
+          "Physical singles",
+          "Catalogue number: W 9260 T",
+          "Extended mixes",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests accompanying track for the identified pressing; preserve catalogue qualifier.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22718",
@@ -21538,7 +22417,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Like a Virgin",
+          "Song: Stay",
+          "UK releases",
+          "12-inch singles",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1980s",
+          "UK singles",
+          "Physical singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK 12-inch B-side rather than other territories or formats.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22719",
@@ -21560,7 +22462,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Material Girl",
+          "Song: Pretender",
+          "Remix: Jellybean Dance Mix",
+          "UK releases",
+          "12-inch singles",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1980s",
+          "UK singles",
+          "Physical singles",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests backing track on the original UK release with the named remix; do not infer named remixer eligibility.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22720",
@@ -21582,7 +22509,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Who's That Girl",
+          "Song: White Heat",
+          "Album: True Blue",
+          "UK releases",
+          "12-inch singles",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1987",
+          "1980s",
+          "UK singles",
+          "Physical singles",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests B-side from True Blue on the specified UK 12-inch soundtrack single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22721",
@@ -21606,7 +22559,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Causing a Commotion",
+          "Remix: Silver Screen Mix",
+          "Remix: Movie House Mix",
+          "UK releases",
+          "12-inch singles",
+          "1987",
+          "1980s",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "UK singles",
+          "Physical singles",
+          "Remix versions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests single identity from two specific mixes; preserve original UK format and year.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22722",
@@ -21628,7 +22607,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: The Look of Love",
+          "Song: Love Don't Live Here Anymore",
+          "Song: I Know It",
+          "UK releases",
+          "12-inch singles",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1987",
+          "1980s",
+          "UK singles",
+          "Physical singles",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests both accompanying recordings on the original UK 12-inch; preserve paired answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22723",
@@ -21652,7 +22657,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Like a Prayer",
+          "Song: Act of Contrition",
+          "UK releases",
+          "12-inch singles",
+          "Extended mixes",
+          "1989",
+          "1980s",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "UK singles",
+          "Physical singles",
+          "Club mixes",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the accompanying album track on the specified 1989 UK pressing.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22724",
@@ -21674,7 +22705,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Cherish",
+          "Song: Supernatural",
+          "UK releases",
+          "12-inch singles",
+          "Non-album tracks",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1989",
+          "1980s",
+          "UK singles",
+          "Physical singles",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests non-album track on original UK 12-inch rather than a later expanded album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22725",
