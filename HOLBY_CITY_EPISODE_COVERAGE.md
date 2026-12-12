@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 24 questions · through 31 January |
+| 2012 | 3013 | 44 questions · through 28 February |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -714,6 +714,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 17 Jan | [S14E14 She's Electric](https://www.holby.tv/s14-e14-hc/) | tv_71026, tv_71027, tv_71028, tv_71029 | Nursing, Relationships, Hospital management, Music | Verify young patient and outcome. |
 | 24 Jan | [S14E15 Butterflies](https://www.holby.tv/s14-e15-hc/) | tv_71030, tv_71031, tv_71032, tv_71033 | Medical ethics, Hospital funding, Medical training, Private healthcare | Verify consent resolution and writer name order. |
 | 31 Jan | [S14E16 Here and Now](https://www.holby.tv/s14-e16-hc/) | tv_71034, tv_71035, tv_71036, tv_71037, tv_71038 | Medical cases, Relationships, Family, Medical training, Production | Verify Jez’s diagnosis and Frieda’s result. |
+| 07 Feb | [S14E17 The Best Man](https://www.holby.tv/s14-e17-hc/) | tv_71039, tv_71040, tv_71041, tv_71042, tv_71043 | Cast, Medical cases, Patients, Medical training, Production | Verify Nathan’s outcome and protester identity. |
+| 14 Feb | [S14E18 Awarded](https://www.holby.tv/s14-e18-hc/) | tv_71044, tv_71045, tv_71046, tv_71047, tv_71048 | Medical research, Relationships, Music, Production | Verify award result and surgical outcome. |
+| 21 Feb | [S14E19 What You Wish For](https://www.holby.tv/s14-e19-hc/) | tv_71049, tv_71050, tv_71051, tv_71052, tv_71053, tv_71054 | Cast, Medical specialties, Medical cases, Staff disputes, Hospital management, Music | Verify teenager’s outcome and guest cast. |
+| 28 Feb | [S14E20 Fight the Good Fight](https://www.holby.tv/s14-e20-hc/) | tv_71055, tv_71056, tv_71057, tv_71058 | Medical education, Medical ethics, Private healthcare, Production | Verify patient identity and postoperative course. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -921,10 +925,37 @@ Holby City is the primary programme throughout. People, songs, places and linked
 | tv_71037 | Medical training | Frieda Petrenko, Henrik Hanssen | Keep answer-bearing names out of selection |
 | tv_71038 | Production | David Innes Edwards, The Best Man | Keep answer-bearing names out of selection |
 
+### February 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71039 | Cast | Alex Broadhurst, Michael Spence, Sasha Behar | Keep answer-bearing names out of selection |
+| tv_71040 | Medical cases | Nathan Savage, Michael Spence, Alex Broadhurst | Programme and episode safe |
+| tv_71041 | Patients | Dan Hamilton | Programme and episode safe |
+| tv_71042 | Medical training | Jac Naylor, Greg Douglas, Oliver Valentine | Keep answer-bearing names out of selection |
+| tv_71043 | Production | Michael Spence, Alex Broadhurst, Martha Hillier | Keep answer-bearing names out of selection |
+| tv_71044 | Medical research | Oliver Valentine, Jac Naylor | Programme and episode safe |
+| tv_71045 | Relationships | Chantelle Lane, Oliver Valentine, Lleucu | Keep answer-bearing names out of selection |
+| tv_71046 | Relationships | Sacha Levy, Chrissie Williams | Programme and episode safe |
+| tv_71047 | Music | Birdy, Shelter | Keep answer-bearing names out of selection |
+| tv_71048 | Production | John Howlett, What You Wish For | Keep answer-bearing names out of selection |
+| tv_71049 | Cast | Rafi Raza, Greg Douglas, Sahira Shah, Zubin Varla | Keep answer-bearing names out of selection |
+| tv_71050 | Medical specialties | Rafi Raza | Programme and episode safe |
+| tv_71051 | Medical cases | Greg Douglas, Sahira Shah | Programme and episode safe |
+| tv_71052 | Staff disputes | Dan Hamilton, Frieda Petrenko, Henrik Hanssen | Keep answer-bearing names out of selection |
+| tv_71053 | Hospital management | Michael Spence, Alex Broadhurst | Keep answer-bearing names out of selection |
+| tv_71054 | Music | The Chemical Brothers, Block Rockin’ Beats | Keep answer-bearing names out of selection |
+| tv_71055 | Medical education | Henrik Hanssen | Programme and episode safe |
+| tv_71056 | Medical ethics | Elliot Hope, Ukraine | Keep answer-bearing names out of selection |
+| tv_71057 | Private healthcare | Sacha Levy | Programme and episode safe |
+| tv_71058 | Production | Justin Young, Paul Matthew Thompson | Keep answer-bearing names out of selection |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S14E17 The Best Man, 7 February 2012. Next candidate ID is tv_71039.
+2012, Pack 3013. S14E21 Fresh Blood, 5 March 2012. Next candidate ID is tv_71059.
