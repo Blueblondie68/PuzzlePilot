@@ -15,7 +15,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
-| 2006 | 3007 | 176 questions · through 12 September |
+| 2006 | 3007 | 202 questions · through 17 October |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
@@ -398,6 +398,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 05 Sep | [S08E45 Nothing Ventured, Nothing Lost](https://www.tvmaze.com/episodes/232277/holby-city-8x45-nothing-ventured-nothing-lost) | tv_70087, tv_70088, tv_70089, tv_70090, tv_70091, tv_70092, tv_70093 | Family, Medical cases, Relationships, Staff storylines | Verify crash filming location and individual casualties’ outcomes. |
 | 06 Sep | [S08E46 Better the Devil You Know](https://www.tvmaze.com/episodes/232278/holby-city-8x46-better-the-devil-you-know) | tv_70094, tv_70095, tv_70096, tv_70097, tv_70098 | Guest cast, Medical cases, Medical storylines, Patient outcomes | Verify Kim’s postoperative outcome and the other guest patient cases. |
 | 13 Sep | [S08E47 Star Maker](https://www.tvmaze.com/episodes/232279/holby-city-8x47-star-maker) | tv_70099, tv_70100, tv_70101, tv_70102, tv_70103, tv_70104 | Departures, Medical cases, Patient outcomes | Verify the transplant’s later outcome and picnic filming site. |
+| 19 Sep | [S08E48 Just Another Day](https://www.tvmaze.com/episodes/232280/holby-city-8x48-full-circle) | tv_70105, tv_70106, tv_70107, tv_70108, tv_70109, tv_70110 | Medical cases, Relationships, Safeguarding, Staff storylines | Listings disagree on title (TVmaze Full Circle, holby.tv Just Another Day); verify original billing and ward patient outcomes. |
+| 26 Sep | [S08E49 Now or Never](https://www.tvmaze.com/episodes/232281/holby-city-8x49-now-or-never) | tv_70111, tv_70112, tv_70113, tv_70114, tv_70115, tv_70116, tv_70117, tv_70118, tv_70119 | Guest cast, Medical cases, Music, Patient outcomes, Staff storylines, Weddings | Verify wedding filming location and medication investigation outcome. |
+| 03 Oct | [S08E50 Taking Liberties](https://www.tvmaze.com/episodes/232282/holby-city-8x50-taking-liberties) | tv_70120, tv_70121, tv_70122 | Family, Investigation, Medical cases | Verify Christopher’s surgical outcome and the school cases. |
+| 10 Oct | [S08E51 If the Heart Lies](https://www.tvmaze.com/episodes/232283/holby-city-8x51-if-the-heart-lies) | tv_70123, tv_70124, tv_70125 | Investigation, Production, Relationships | Verify individual patient cases and investigation outcome. |
+| 17 Oct | [S08E52 Moondance](https://www.tvmaze.com/episodes/232284/holby-city-8x52-moondance) | tv_70126, tv_70127, tv_70128, tv_70129, tv_70130 | Departures, Investigation, Pregnancy, Production, Setting | Switzerland setting corroborated; verify precise filming site and guest credits. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2006). The result is already tested in Casualty Pack 1178, which names Holby City among the nominees.
 
@@ -409,10 +414,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70080–tv_70104: each question reviewed for primary programme, episode, year, decade, individually relevant people, medical or production detail, and incidental location where applicable. Related subjects are distinguished and answer-identifying tags must not be eligible quiz subjects. Neither the programme nor episode title reveals any answer. No applicable co-subjects, picture or missing-word classifications. Runtime eligibility testing remains pending.
 
+12 December 2026 · tv_70105–tv_70130: each question reviewed for primary programme, episode, year, decade, individually relevant people, medical or production detail, and incidental location where applicable. Related subjects are distinguished and answer-identifying tags must not be eligible quiz subjects. Neither the programme nor episode title reveals any answer. No applicable co-subjects, picture or missing-word classifications. Runtime eligibility testing remains pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2006, Pack 3007. Continue with Series 8 Episode 48, Just Another Day, first broadcast 19 September 2006. Next candidate ID is tv_70105.
+2006, Pack 3007. Continue with Series 9 Episode 1, first broadcast 24 October 2006. Next candidate ID is tv_70131.
