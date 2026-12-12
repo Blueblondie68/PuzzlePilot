@@ -5,12 +5,12 @@
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 55,
+  "reviewedQuestions": 115,
   "totalQuestions": 552,
-  "reviewedEntries": 112,
+  "reviewedEntries": 249,
   "totalEntries": 1041,
-  "proposedAdditionalTagCount": 66,
-  "nextId": "music_21654",
+  "proposedAdditionalTagCount": 136,
+  "nextId": "music_21715",
   "policy": "Only retain relevant distinct tags; prefer typed entities and existing canonical terminology over bare duplicates. Do not infer named-subject eligibility from credit or descriptive tags. No original data changed.",
   "records": [
     {
@@ -674,6 +674,743 @@
         "Chart achievements"
       ],
       "reason": "First UK number one album is a specific career achievement.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21654",
+      "priorCandidates": [
+        "Recording credits",
+        "Songwriting chronology"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriting chronology"
+      ],
+      "reason": "First composition is a sequence fact, not a recording personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21655",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "reason": "Specific lyric-writing inspiration, not a recording credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21656",
+      "priorCandidates": [
+        "Award winners"
+      ],
+      "proposedAdditionalTags": [
+        "Award winners"
+      ],
+      "reason": "Winning song explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21657",
+      "priorCandidates": [
+        "Musician: Davey Johnstone",
+        "Recording credits",
+        "Guitars"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Davey Johnstone",
+        "Recording credits"
+      ],
+      "reason": "Specific performer and instrument; Guitars duplicates Guitar.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21658",
+      "priorCandidates": [
+        "Producer: Gus Dudgeon",
+        "Recording credits",
+        "Recording arrangements"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Gus Dudgeon",
+        "Recording arrangements"
+      ],
+      "reason": "Production decision and removal of instrument part.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21659",
+      "priorCandidates": [
+        "Recording credits",
+        "Keyboard instruments"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Elton's own instrument contribution; Keyboards already covers instrument class.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21660",
+      "priorCandidates": [
+        "Recording credits",
+        "Early versions"
+      ],
+      "proposedAdditionalTags": [
+        "Early versions"
+      ],
+      "reason": "Early recording versus later re-recording; not a personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21661",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing cover and song tags sufficient; no specific recording credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21662",
+      "priorCandidates": [
+        "Recording credits",
+        "Concerts",
+        "Opening songs"
+      ],
+      "proposedAdditionalTags": [
+        "Concerts",
+        "Opening songs"
+      ],
+      "reason": "Opening song in live set; not studio recording.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21663",
+      "priorCandidates": [
+        "B-sides"
+      ],
+      "proposedAdditionalTags": [
+        "B-sides"
+      ],
+      "reason": "Specific B-side classification is useful alongside combined grouping.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21664",
+      "priorCandidates": [
+        "Recording credits",
+        "Recording locations"
+      ],
+      "proposedAdditionalTags": [
+        "Recording locations"
+      ],
+      "reason": "Country of abandoned sessions is the tested fact.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21665",
+      "priorCandidates": [
+        "Recording credits",
+        "Silent Movies and Talking Pictures"
+      ],
+      "proposedAdditionalTags": [
+        "Working title: Silent Movies and Talking Pictures"
+      ],
+      "reason": "Typed working title preserves specific detail; no personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21666",
+      "priorCandidates": [
+        "Engineer: David Hentschel",
+        "Engineer: Ken Scott",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Engineer: David Hentschel",
+        "Engineer: Ken Scott",
+        "Recording credits"
+      ],
+      "reason": "Both engineers directly relevant to replacement.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21667",
+      "priorCandidates": [
+        "Recording credits",
+        "Trident Studios",
+        "London",
+        "Mixing"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio is tested; existing Audio mixing and typed place/studio avoid duplicates.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21668",
+      "priorCandidates": [
+        "Arranger: Del Newman",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Del Newman",
+        "Recording credits"
+      ],
+      "reason": "Specific orchestral arrangement credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21669",
+      "priorCandidates": [
+        "Recording credits",
+        "Mixing"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Audio mixing and Sound effects already cover the technique; no personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21670",
+      "priorCandidates": [
+        "Engineer: David Hentschel",
+        "Recording credits",
+        "Overtures"
+      ],
+      "proposedAdditionalTags": [
+        "Engineer: David Hentschel",
+        "Recording credits",
+        "Overtures"
+      ],
+      "reason": "Specific engineer and musical form.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21671",
+      "priorCandidates": [
+        "Musician: Ray Cooper",
+        "Recording credits",
+        "Overdubbing"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Ray Cooper",
+        "Recording credits"
+      ],
+      "reason": "Specific performer; Overdubs already covers overdubbing.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21672",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart duration"
+      ],
+      "proposedAdditionalTags": [
+        "Chart duration"
+      ],
+      "reason": "Number of weeks is tested; existing Billboard and number-one tags suffice.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21673",
+      "priorCandidates": [
+        "Recording credits",
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Track sequencing specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21674",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; existing Missing words: titles suffices.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21675",
+      "priorCandidates": [
+        "Recording credits",
+        "Caribou Ranch",
+        "Recording studios"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio location is tested; typed studio tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21676",
+      "priorCandidates": [
+        "Recording credits",
+        "Caribou Ranch",
+        "Studio owners"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Studio ownership already specific; no Elton recording credit tested; retain hold.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21677",
+      "priorCandidates": [
+        "B-sides"
+      ],
+      "proposedAdditionalTags": [
+        "B-sides"
+      ],
+      "reason": "Explicit B-side category.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21678",
+      "priorCandidates": [
+        "Arranger: Bruce Johnston",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Bruce Johnston",
+        "Recording credits"
+      ],
+      "reason": "Direct backing vocal arrangement, not group recording.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21679",
+      "priorCandidates": [
+        "Recording credits",
+        "Soul music"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Specific horn performance; Soul already covers Soul music.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21680",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Individual organ contribution; prior subject-role hold for band retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21681",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Recording credits",
+        "Lyric themes"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin",
+        "Lyric themes"
+      ],
+      "reason": "Specific lyric-writing credit and lyric characteristic.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21682",
+      "priorCandidates": [
+        "Recording credits",
+        "Song inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Song inspiration"
+      ],
+      "reason": "Song celebrates the specified town; no recording personnel tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21683",
+      "priorCandidates": [
+        "B-sides",
+        "Archive recordings"
+      ],
+      "proposedAdditionalTags": [
+        "B-sides",
+        "Archive recordings"
+      ],
+      "reason": "Session recording later issued as a B-side.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21684",
+      "priorCandidates": [
+        "B-sides"
+      ],
+      "proposedAdditionalTags": [
+        "B-sides"
+      ],
+      "reason": "Explicit B-side grouping.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21685",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak position is tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21686",
+      "priorCandidates": [
+        "Recording credits",
+        "SS France",
+        "Songwriting locations"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriting locations"
+      ],
+      "reason": "Composition location; typed ship already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21687",
+      "priorCandidates": [
+        "Recording credits",
+        "Booklets"
+      ],
+      "proposedAdditionalTags": [
+        "Booklets"
+      ],
+      "reason": "Physical packaging format is the tested detail.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21688",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak chart position.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21689",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific singles chart position.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21690",
+      "priorCandidates": [
+        "Recording credits",
+        "London",
+        "Concerts"
+      ],
+      "proposedAdditionalTags": [
+        "Concerts"
+      ],
+      "reason": "Live full-album performance; London already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21691",
+      "priorCandidates": [
+        "Musician: Kenny Passarelli",
+        "Recording credits",
+        "Line-up changes"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Kenny Passarelli",
+        "Recording credits",
+        "Line-up changes"
+      ],
+      "reason": "Specific bassist and band change.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21692",
+      "priorCandidates": [
+        "Musician: Roger Pope",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Roger Pope",
+        "Recording credits"
+      ],
+      "reason": "Specific drum credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21693",
+      "priorCandidates": [
+        "Musician: James Newton Howard",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: James Newton Howard",
+        "Recording credits"
+      ],
+      "reason": "Keyboard contribution; existing film composer context preserved.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21694",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Specific backing vocals credit; guest role already addressed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21695",
+      "priorCandidates": [
+        "Recording credits",
+        "Song inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Song inspiration"
+      ],
+      "reason": "Comic character inspired song; not a recording credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21696",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Songwriter: Davey Johnstone",
+        "Recording credits",
+        "Joint songwriting"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin",
+        "Songwriter: Davey Johnstone",
+        "Joint songwriting"
+      ],
+      "reason": "Specific shared songwriting credits.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21697",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Uncredited vocals"
+      ],
+      "proposedAdditionalTags": [
+        "Uncredited vocals"
+      ],
+      "reason": "Distinct from ordinary guest vocal credits; US chart already specific.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21698",
+      "priorCandidates": [
+        "Songwriter: Kiki Dee",
+        "B-sides"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Kiki Dee",
+        "B-sides"
+      ],
+      "reason": "Specific songwriting and release credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21699",
+      "priorCandidates": [
+        "Recording credits",
+        "Sunset Sound",
+        "Los Angeles",
+        "Recording studios",
+        "Vocal credits"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio is tested; Vocal recording and typed place already present; no individual vocalist tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21700",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific album chart peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21701",
+      "priorCandidates": [
+        "Career",
+        "Rocket Records",
+        "Wardour Street",
+        "Soho",
+        "Record label history"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Typed label, street and location plus Record company history already cover candidates.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21702",
+      "priorCandidates": [
+        "Career",
+        "London"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Early concerts and typed London already present; Career too broad.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21703",
+      "priorCandidates": [
+        "Career",
+        "Soho",
+        "Musicland Records",
+        "Early career"
+      ],
+      "proposedAdditionalTags": [
+        "Early career"
+      ],
+      "reason": "Explicit early-career context; shop and location already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21704",
+      "priorCandidates": [
+        "Career",
+        "Venue: Bag O'Nails",
+        "London"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Venue apostrophe variant and bare location duplicate existing typed tags; Career too broad.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21705",
+      "priorCandidates": [
+        "Rocket Records",
+        "Record label history"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Label and Record company history already cover candidates.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21706",
+      "priorCandidates": [
+        "Recording credits",
+        "Rocket Records",
+        "Production credits"
+      ],
+      "proposedAdditionalTags": [
+        "Production credits"
+      ],
+      "reason": "Elton's direct production credit; label already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21707",
+      "priorCandidates": [
+        "Madison Square Garden",
+        "Concert history"
+      ],
+      "proposedAdditionalTags": [
+        "Venue: Madison Square Garden",
+        "Concert history"
+      ],
+      "reason": "Prior audit identifies specific venue; concert history is direct context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21708",
+      "priorCandidates": [
+        "Madison Square Garden"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Venue already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21709",
+      "priorCandidates": [
+        "Athens, Georgia"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Place: Athens, Georgia already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21711",
+      "priorCandidates": [
+        "Madison Square Garden",
+        "Guest performances"
+      ],
+      "proposedAdditionalTags": [
+        "Guest performances"
+      ],
+      "reason": "Lennon guest performance; venue already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21712",
+      "priorCandidates": [
+        "Duck call"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Duck calls already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21713",
+      "priorCandidates": [
+        "Live arrangements"
+      ],
+      "proposedAdditionalTags": [
+        "Live arrangements"
+      ],
+      "reason": "Samba arrangement in live performance directly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21714",
+      "priorCandidates": [
+        "London",
+        "Concert recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Concert recordings"
+      ],
+      "reason": "Concert source of album tracks; London already typed.",
       "runtimeTest": "pending"
     }
   ]
