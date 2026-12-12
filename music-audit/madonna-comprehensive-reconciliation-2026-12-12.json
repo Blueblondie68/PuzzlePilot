@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 465 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 505 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 465,
-    "remaining": 64
+    "reviewed": 505,
+    "remaining": 24
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22725",
+  "nextId": "music_22765",
   "records": [
     {
       "id": "music_22260",
@@ -22753,7 +22753,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Dear Jessie",
+          "Song: Till Death Do Us Part",
+          "Song: Holiday",
+          "UK releases",
+          "12-inch singles",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1989",
+          "1980s",
+          "UK singles",
+          "Physical singles",
+          "Catalogue number: W2668T",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests paired companion tracks on the exact original UK 12-inch pressing.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22726",
@@ -22775,7 +22802,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Hanky Panky",
+          "Remix: Bare Bottom",
+          "Remix: Bare Bones",
+          "Remix titles",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "Source: https://www.madonna.com/products/single-hanky-panky",
+          "1990",
+          "1990s",
+          "Remix versions",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Identifies the Madonna single from two named remix versions, not a generic remix question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22727",
@@ -22797,7 +22849,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Rescue Me",
+          "Remix: Titanic",
+          "Remix: Houseboat",
+          "Remix: Lifeboat",
+          "Remix titles",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1991",
+          "1990s",
+          "Remix versions",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Identifies the single from three mix names; Titanic here is a remix title, not the film.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22728",
@@ -22822,7 +22899,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Borderline",
+          "UK singles chart",
+          "Chart positions",
+          "Original releases",
+          "1984",
+          "1980s",
+          "Source: https://www.officialcharts.com/node/397279/",
+          "Source: https://www.officialcharts.com/artist/28948/madonna/",
+          "Source: https://www.officialcharts.com/songs/madonna-borderline/",
+          "UK Singles Chart",
+          "Singles",
+          "1986",
+          "Reissues",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests original UK chart peak, explicitly distinguishing the later reissue's chart run.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22729",
@@ -22847,7 +22952,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Holiday",
+          "Song: Into the Groove",
+          "UK singles chart",
+          "Number-one singles",
+          "Reissues",
+          "1985",
+          "1980s",
+          "Source: https://www.officialcharts.com/node/397279/",
+          "Source: https://www.officialcharts.com/chart-news/madonna-s-official-number-one-singles-sales-revealed-__3750/",
+          "UK Singles Chart",
+          "Chart competition",
+          "UK number ones",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's own competing single at the top of the UK chart in the specified reissue run.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22730",
@@ -22870,7 +23002,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Into the Groove",
+          "UK singles chart",
+          "Number-one singles",
+          "Chart duration",
+          "1985",
+          "1980s",
+          "Source: https://www.officialcharts.com/chart-news/madonna-into-the-groove-number-1-single/",
+          "UK Singles Chart",
+          "UK number ones",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests duration of the specified UK number-one run.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22731",
@@ -22894,7 +23051,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Holiday",
+          "UK singles chart",
+          "Chart positions",
+          "Reissues",
+          "1991",
+          "1990s",
+          "Source: https://www.officialcharts.com/node/397279/",
+          "Source: https://www.officialcharts.com/songs/madonna-holiday-1991/",
+          "UK Singles Chart",
+          "Singles",
+          "UK releases",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the 1991 reissue chart result rather than its original or 1985 run.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22732",
@@ -22916,7 +23099,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Album: True Blue",
+          "UK albums chart",
+          "Bestselling albums",
+          "1986",
+          "1980s",
+          "Source: https://www.officialcharts.com/node/397279/",
+          "UK Albums Chart",
+          "Annual sales charts",
+          "Studio albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the UK's annual bestselling album, distinct from weekly peak position.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22733",
@@ -22940,7 +23147,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Take a Bow",
+          "UK singles chart",
+          "Chart records",
+          "Top 10 singles",
+          "1994",
+          "1990s",
+          "Source: https://www.officialcharts.com/node/397279/",
+          "Source: https://www.officialcharts.com/chart-news/official-charts-flashback-30-years-since-madonna-s-first-top-10-hit__4712/",
+          "UK Singles Chart",
+          "Singles",
+          "Consecutive chart hits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the single that interrupted the stated UK Top 10 streak.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22734",
@@ -22967,7 +23200,39 @@
         "Related artist: Nick Kamen",
         "Co-subject: Stephen Bray"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Each Time You Break My Heart",
+          "Related artist: Nick Kamen",
+          "Co-subject: Stephen Bray",
+          "Songs written for others",
+          "Co-production",
+          "Source: https://sessiondays.com/2018/03/05/1986-nick-kamen-time-break-heart-uk5/",
+          "Source: https://musicbrainz.org/release/f020c2a0-09b6-49aa-b74a-4cebf6f40430",
+          "Source: https://www.vogue.com/article/nick-kamen-model-and-musician-obituary",
+          "1986",
+          "1980s",
+          "Co-subject artist: Stephen Bray",
+          "Co-subject artist: Nick Kamen",
+          "Songwriter: Stephen Bray",
+          "Producer: Stephen Bray",
+          "Vocalist: Nick Kamen",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stephen Bray": "eligible_on_content_review",
+          "Nick Kamen": "exclude_answer_giveaway"
+        },
+        "reason": "Direct songwriting and production for another performer, not an incidental connection; Bray is substantive named co-writer and Kamen is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22735",
@@ -22993,7 +23258,35 @@
       "roleCandidates": [
         "Related artist: Donna De Lory"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Rarities",
+          "Song: Just a Dream",
+          "Album: Like a Prayer",
+          "Related artist: Donna De Lory",
+          "Outtakes",
+          "Songs recorded by others",
+          "Source: https://drownedmadonna.com/unreleased/just-a-dream",
+          "Source: https://drownedmadonna.com/unreleased",
+          "Source: https://en.wikipedia.org/wiki/Just_a_Dream_%28Donna_de_Lory_song%29",
+          "1990s",
+          "Co-subject artist: Donna De Lory",
+          "Backing vocalists",
+          "Songs written for others",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Donna De Lory": "exclude_answer_giveaway"
+        },
+        "reason": "Direct connection between Madonna's outtake and her backing vocalist's solo recording; De Lory is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22736",
@@ -23017,7 +23310,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Rarities",
+          "Song: Warning Signs",
+          "Song: Crazy for You",
+          "Song: Gambler",
+          "Film: Vision Quest",
+          "Unreleased recordings",
+          "Film soundtracks",
+          "Source: https://drownedmadonna.com/unreleased/warning-signs",
+          "Source: https://drownedmadonna.com/unreleased",
+          "1980s",
+          "Cross-category: Film",
+          "Film music",
+          "Unreleased soundtrack material",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Vision Quest": "eligible_on_content_review"
+        },
+        "reason": "Tests an unreleased Madonna recording considered for the soundtrack, not a claim it appeared on the released album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22737",
@@ -23038,7 +23359,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Rescue Me",
+          "Song: Spotlight",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1991",
+          "1990s",
+          "UK singles",
+          "Physical singles",
+          "Catalogue number: W0024CD",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests companion recording on the specifically identified UK CD single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22738",
@@ -23060,7 +23407,31 @@
       "roleCandidates": [
         "Remixer: David Morales"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Deeper and Deeper",
+          "Remixer: David Morales",
+          "Remix: David's Klub Mix",
+          "Source: https://www.madonna.com/products/deeper-and-deeper",
+          "1992",
+          "1990s",
+          "Remixing credits",
+          "Dance music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "David Morales": "exclude_answer_giveaway"
+        },
+        "reason": "Tests direct remix credit on Madonna's recording; Morales is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22739",
@@ -23084,7 +23455,35 @@
       "roleCandidates": [
         "Remixer: William Orbit"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Bad Girl",
+          "Song: Erotica",
+          "Remixer: William Orbit",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1993",
+          "1990s",
+          "UK singles",
+          "Physical singles",
+          "Catalogue number: W0154CD",
+          "Remixing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "William Orbit": "eligible_on_content_review"
+        },
+        "reason": "Tests which earlier single was remixed by Orbit and packaged with Bad Girl; Orbit is a direct named remix contributor, not a mere clue.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22740",
@@ -23106,7 +23505,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Rain",
+          "Song: Open Your Heart",
+          "Album: True Blue",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1993",
+          "1990s",
+          "UK singles",
+          "Physical singles",
+          "Previously released recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests earlier album song included on the UK Rain CD, preserving format and territory.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22741",
@@ -23129,7 +23554,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Secret",
+          "Song: Let Down Your Guard",
+          "Remix: Rough Mix Edit",
+          "Non-album tracks",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1994",
+          "1990s",
+          "UK singles",
+          "Physical singles",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests a non-album companion track and its named mix on original UK CD.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22742",
@@ -23150,7 +23602,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Secret",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/bedtime-stories",
+          "1994",
+          "1990s",
+          "US Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests US Hot 100 peak of Secret.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22743",
@@ -23173,7 +23649,35 @@
       "roleCandidates": [
         "Remixer: Orbital"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Bedtime Story",
+          "Remixer: Orbital",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1995",
+          "1990s",
+          "UK singles",
+          "Physical singles",
+          "Catalogue number: W0285CD",
+          "Electronic music",
+          "Remixing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Orbital": "exclude_answer_giveaway"
+        },
+        "reason": "Direct Orbital remix on identified UK single; duo is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22744",
@@ -23196,7 +23700,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Human Nature",
+          "Remix: Runaway Club Mix",
+          "UK releases",
+          "CD singles",
+          "1995",
+          "1990s",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "UK singles",
+          "Physical singles",
+          "Remix versions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Identifies single through a named club mix on original UK CD.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22745",
@@ -23218,7 +23747,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live recordings",
+          "Song: Oh Father",
+          "Song: Why's It So Hard",
+          "Tour: The Girlie Show",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1990s",
+          "UK singles",
+          "Physical singles",
+          "Concert recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests specific live recording packaged on the Oh Father single rather than the studio original.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22746",
@@ -23240,7 +23794,36 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Film: Evita",
+          "Song: You Must Love Me",
+          "Song: Rainbow High",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1996",
+          "1990s",
+          "UK singles",
+          "Physical singles",
+          "Catalogue number: W0378CD",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests musical number paired with Madonna's soundtrack single on exact UK release; film and musical are directly relevant.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22747",
@@ -23263,7 +23846,34 @@
       "roleCandidates": [
         "Remixer: Stereo MC's"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Frozen",
+          "Remixer: Stereo MC's",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1998",
+          "1990s",
+          "UK singles",
+          "Physical singles",
+          "Catalogue number: W0433CD",
+          "Remixing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stereo MC's": "exclude_answer_giveaway"
+        },
+        "reason": "Direct remix credit on identified UK single; group is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22748",
@@ -23290,7 +23900,38 @@
         "Remixer: Sasha",
         "Remixer: Victor Calderone"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Album: Ray of Light",
+          "Song: Sky Fits Heaven",
+          "Song: Drowned World/Substitute for Love",
+          "Remixer: Sasha",
+          "Remixer: Victor Calderone",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1998",
+          "1990s",
+          "UK singles",
+          "Physical singles",
+          "Remixing credits",
+          "Dance music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Sasha": "eligible_on_content_review",
+          "Victor Calderone": "eligible_on_content_review"
+        },
+        "reason": "Tests the Madonna track remixed by both named contributors; both are directly relevant to the recording.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22749",
@@ -23312,7 +23953,30 @@
       "roleCandidates": [
         "Remixer: Kruder & Dorfmeister"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Nothing Really Matters",
+          "Remixer: Kruder & Dorfmeister",
+          "Electronic music",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "1999",
+          "1990s",
+          "Remixing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Kruder & Dorfmeister": "exclude_answer_giveaway"
+        },
+        "reason": "Direct remix contribution by Austrian duo; duo name is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22750",
@@ -23333,7 +23997,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Don't Tell Me",
+          "Song: Cyber-Raga",
+          "UK releases",
+          "CD singles",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "2000",
+          "2000s",
+          "UK singles",
+          "Physical singles",
+          "Catalogue number: W547CD1",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests companion track on a specific UK CD single edition.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22751",
@@ -23356,7 +24045,32 @@
       "roleCandidates": [
         "Remixer: Groove Armada"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Music",
+          "Remix: BA 12 Mix",
+          "Remixer: Groove Armada",
+          "Dance music",
+          "Source: https://www.45cat.com/cdsingle/artist/madonna/uk",
+          "2000",
+          "2000s",
+          "Remixing credits",
+          "Electronic music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Groove Armada": "exclude_answer_giveaway"
+        },
+        "reason": "Direct remix credit; Groove Armada is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22752",
@@ -23381,7 +24095,34 @@
       "roleCandidates": [
         "Engineer: Mike Dean"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Finally Enough Love",
+          "Engineer: Mike Dean",
+          "Audio mastering",
+          "Compilation albums",
+          "2022",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today",
+          "Mastering engineer: Mike Dean",
+          "Remastering credits",
+          "Dance music",
+          "Remix compilations",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mike Dean": "exclude_answer_giveaway"
+        },
+        "reason": "Tests remastering of compilation mixes, not original recording production; Dean is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22753",
@@ -23401,7 +24142,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Album: Finally Enough Love",
+          "Song: Medellín",
+          "Remix: Madame X in the Sphinx Mix",
+          "Source: https://www.madonna.com/blogs/news/remastered-ray-of-light-audio-and-video-remix-available-today",
+          "2022",
+          "2020s",
+          "Dance music",
+          "Remix compilations",
+          "Remix versions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Identifies single through its named mix on the compilation.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22754",
@@ -23423,7 +24188,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remix albums",
+          "Album: Veronica Electronica",
+          "Track counts",
+          "Remix projects",
+          "2025",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/veronica-electronica-is-out-today",
+          "Album track listings",
+          "Archival releases",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests track count of the specified remix project, not the source album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22755",
@@ -23445,7 +24233,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Rock & Roll Hall of Fame",
+          "Inductions",
+          "Career milestones",
+          "2008",
+          "2000s",
+          "Source: https://rockhall.com/inductees/madonna/",
+          "Music honours",
+          "Induction ceremonies",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's induction year rather than award category.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22756",
@@ -23468,7 +24279,32 @@
       "roleCandidates": [
         "Related artist: Justin Timberlake"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Rock & Roll Hall of Fame",
+          "Related artist: Justin Timberlake",
+          "Induction ceremonies",
+          "Source: https://www.madonna.com/blogs/news/madonna-and-her-rockandroll-hall-of-fame-induction",
+          "Source: https://rockhall.com/inductees/madonna/",
+          "2008",
+          "2000s",
+          "Music honours",
+          "Ceremony presenters",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Justin Timberlake": "exclude_answer_giveaway"
+        },
+        "reason": "Timberlake directly introduced Madonna at her induction, rather than a joint recording on this item; he is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22757",
@@ -23492,7 +24328,36 @@
       "roleCandidates": [
         "Related act: Iggy Pop and the Stooges"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live performances",
+          "Rock & Roll Hall of Fame",
+          "Related act: Iggy Pop and the Stooges",
+          "Song: Burning Up",
+          "Song: Ray of Light",
+          "Tribute performances",
+          "Source: https://www.cbsnews.com/news/madonna-has-her-say-at-rock-hall-ceremony/",
+          "2008",
+          "2000s",
+          "Tribute artists: Iggy Pop and the Stooges",
+          "Live covers",
+          "Music honours",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Iggy Pop and the Stooges": "exclude_answer_giveaway",
+          "Iggy Pop": "exclude_answer_giveaway",
+          "The Stooges": "exclude_answer_giveaway"
+        },
+        "reason": "Direct tribute performances of Madonna's songs; act name is answer, including its constituent performer name.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22758",
@@ -23515,7 +24380,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live performances",
+          "Live Aid",
+          "Philadelphia",
+          "United States",
+          "Benefit concerts",
+          "1985",
+          "1980s",
+          "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+          "July",
+          "Live Aid 1985",
+          "Charity concerts",
+          "Concert locations",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests city of Madonna's benefit-concert performance, not the other Live Aid site.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22759",
@@ -23538,7 +24429,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live performances",
+          "Live Aid",
+          "Song: Love Makes the World Go Round",
+          "Closing songs",
+          "Benefit concerts",
+          "1985",
+          "1980s",
+          "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+          "Live Aid 1985",
+          "Charity concerts",
+          "Unreleased recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests closing song of Madonna's own set, then unreleased; distinguish group finale and later studio release.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22760",
@@ -23561,7 +24477,33 @@
       "roleCandidates": [
         "Related artist: Bette Midler"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live performances",
+          "Live Aid",
+          "Related artist: Bette Midler",
+          "Philadelphia",
+          "Benefit concerts",
+          "Source: https://www.setlist.fm/setlist/madonna/1985/john-f-kennedy-stadium-philadelphia-pa-13d599d1.html",
+          "1985",
+          "1980s",
+          "Live Aid 1985",
+          "Ceremony presenters",
+          "Charity concerts",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Bette Midler": "exclude_answer_giveaway"
+        },
+        "reason": "Midler directly introduced Madonna's performance; presenter is answer, not a recorded collaborator.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22761",
@@ -23587,7 +24529,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live performances",
+          "Live 8",
+          "Song: Like a Prayer",
+          "Venue: Hyde Park",
+          "London",
+          "Opening songs",
+          "2005",
+          "2000s",
+          "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
+          "Source: https://www.mad-eyes.net/tours/live-8/",
+          "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html",
+          "UK concerts",
+          "Charity concerts",
+          "Live 8 2005",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests opening song of Madonna's specified benefit-concert set.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22762",
@@ -23613,7 +24583,37 @@
       "roleCandidates": [
         "Guest act: London Community Gospel Choir"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live performances",
+          "Live 8",
+          "London",
+          "Guest act: London Community Gospel Choir",
+          "Benefit concerts",
+          "Gospel",
+          "Source: https://www.setlist.fm/setlist/madonna/2005/hyde-park-london-england-63d596c7.html",
+          "Source: https://www.mad-eyes.net/tours/live-8/",
+          "Source: https://indielondon.co.uk/music/mu_live8_madonna_live.html",
+          "2005",
+          "2000s",
+          "Co-subject artist: London Community Gospel Choir",
+          "Live collaborations",
+          "Charity concerts",
+          "Live 8 2005",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "London Community Gospel Choir": "exclude_answer_giveaway"
+        },
+        "reason": "Direct live accompaniment of Madonna by choir; choir is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22763",
@@ -23636,7 +24636,32 @@
       "priorFlag": "Other cross-category material — review routing (9)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna (author)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Books",
+          "Book: The English Roses",
+          "Children's books",
+          "Writing career",
+          "2003",
+          "2000s",
+          "Source: https://www.theguardian.com/books/2003/mar/03/news.madonna",
+          "Source: https://www.madonna.com/blogs/news/the-adventures-of-abdi-press-release",
+          "Cross-category: Books",
+          "Author: Madonna",
+          "Picture books",
+          "First publications",
+          "Primary subject: Madonna (author)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category"
+        },
+        "reason": "Tests Madonna's authored children's book rather than musical work; route to book or general career coverage, not named music selection.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22764",
@@ -23659,7 +24684,32 @@
       "priorFlag": "Other cross-category material — review routing (9)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna (author)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Books",
+          "Book: Lotsa de Casha",
+          "Children's books",
+          "Writing career",
+          "2005",
+          "2000s",
+          "Source: https://www.mad-eyes.net/news/2004/04_11.htm",
+          "Source: https://www.madonna.com/blogs/news/madonnas-lotsa-de-casha-goes-on-sale-june-7th",
+          "Cross-category: Books",
+          "Author: Madonna",
+          "June",
+          "Publication announcements",
+          "Primary subject: Madonna (author)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category"
+        },
+        "reason": "Tests announced fifth children's book title, not a musical release; preserve announcement scope.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22765",
