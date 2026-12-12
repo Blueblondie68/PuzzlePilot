@@ -29612,7 +29612,77 @@
         }
       ],
       "sourceBlobSha": "e24a77ae30328904f8a835472a76ef378b7370bf",
-      "status": "Text-level proposed tags only; actual picture and licence checks outstanding. Master unchanged."
+      "status": "Text-level proposed tags only; actual picture and licence checks outstanding. Master unchanged.",
+      "assetReconciliation": {
+        "date": "2026-12-12",
+        "scope": "Five existing Activity JPEGs fetched, decoded and visually inspected for displayability and visible instrument details; source identity based on credited source metadata, not facial identification. No live test.",
+        "masterPackBlobSha": "e24a77ae30328904f8a835472a76ef378b7370bf",
+        "activityCreditsBlobSha": "041b9220669f43253cc41610a9bc498ec25ca541",
+        "activityCreditsUrl": "https://github.com/Blueblondie68/puzzlepilot-activity/blob/main/public/quiz-images/credits.md",
+        "records": [
+          {
+            "id": "musicpic_00143",
+            "filename": "pp_944e45ed6f7b.jpg",
+            "activityBlobSha": "a06c618657c4d5a4590f50aee2361a25e569abc7",
+            "source": "https://commons.wikimedia.org/wiki/File:Popzanger_Elton_John_in_Nederland_Elton_John_,_kop,_Bestanddeelnr_924-2765_(cropped)_(b).jpg",
+            "recordedLicense": "CC0 1.0",
+            "sourceCheck": "Parent archive confirms 17 Feb 1971 and CC0; exact cropped file indexed, direct page inaccessible.",
+            "assetDisplayCheck": "JPEG rendered successfully in review",
+            "masterFilenameAndIdPresent": true,
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "musicpic_00144",
+            "filename": "pp_90087bb74dbf.jpg",
+            "activityBlobSha": "33062ae9451231bf7dc8ab5c3368db2eee181b75",
+            "source": "https://commons.wikimedia.org/wiki/File:Bernie_Taupin_2011_Shankbone.JPG",
+            "recordedLicense": "CC BY 3.0",
+            "sourceCheck": "Exact file indexed in Commons categories; separate same-event Shankbone image corroborates event and licence but is not the exact asset; exact file licence recheck still pending.",
+            "assetDisplayCheck": "JPEG rendered successfully in review",
+            "masterFilenameAndIdPresent": true,
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "musicpic_00145",
+            "filename": "pp_4e68ca5eb781.jpg",
+            "activityBlobSha": "6fd7f83bf4d13410775f3c86ad0a5bb595fb957d",
+            "source": "https://commons.wikimedia.org/wiki/File:Davey_Johnstone_2008.jpg",
+            "recordedLicense": "CC BY-SA 2.0",
+            "sourceCheck": "Exact source confirms 2008 performance and CC BY-SA 2.0; guitar visible, exact model not independently documented; propose simpler stem if needed.",
+            "assetDisplayCheck": "JPEG rendered successfully in review",
+            "masterFilenameAndIdPresent": true,
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "musicpic_00146",
+            "filename": "pp_18ac690a6097.jpg",
+            "activityBlobSha": "2f54476a6e5b7f93327e4e2afeeb7765bb2ee852",
+            "source": "https://commons.wikimedia.org/wiki/File:Nigel_Olsson_2007.jpg",
+            "recordedLicense": "CC BY-SA 2.0",
+            "sourceCheck": "Exact source confirms 2007 BJCC Alabama and CC BY-SA 2.0; photo shows drummer at kit.",
+            "assetDisplayCheck": "JPEG rendered successfully in review",
+            "masterFilenameAndIdPresent": true,
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "musicpic_00147",
+            "filename": "pp_2bd9e7d96a22.jpg",
+            "activityBlobSha": "ea1dffdaf7e9e7f64f7f0146f34137573150bd50",
+            "source": "https://commons.wikimedia.org/wiki/File:Ray_Cooper_2010.jpg",
+            "recordedLicense": "CC BY-SA 2.0",
+            "sourceCheck": "Exact source confirms Hawaii tour January 2010 and CC BY-SA 2.0; congas visible.",
+            "assetDisplayCheck": "JPEG rendered successfully in review",
+            "masterFilenameAndIdPresent": true,
+            "runtimeTest": "pending"
+          }
+        ],
+        "outstanding": [
+          "Exact Bernie Taupin source licence recheck and exact Elton cropped source recheck.",
+          "Ensure attribution is displayed to users and share-alike terms apply to prepared derivatives; pre-launch personality rights review.",
+          "Consider revising Bernie stem to explicitly mention Elton John and recheck eligibility; no live wording changed.",
+          "Discord rendering and named quiz selection after successful deployment."
+        ]
+      }
     }
   },
   "legacyComprehensiveTaggingReview": {
