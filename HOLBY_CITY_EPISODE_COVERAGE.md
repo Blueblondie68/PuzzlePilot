@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | 47 questions · through 27 March |
+| 2007 | 3008 | 72 questions · through 1 May |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -433,6 +433,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 06 Mar | [S09E21 The Borders of Sleep](https://www.tvmaze.com/episodes/232305/holby-city-9x21-the-borders-of-sleep) | tv_70200, tv_70201 | Production, Relationships | Verify elderly patient’s identity and recovery; detailed recap unavailable. |
 | 20 Mar | [S09E22 Stargazer](https://www.tvmaze.com/episodes/232306/holby-city-9x22-stargazer) | tv_70202, tv_70203, tv_70204, tv_70205, tv_70206 | Arrivals, Guest cast, Medical cases, Patient outcomes | Verify other clinical outcomes and original credits. |
 | 27 Mar | [S09E23 What Lies Beneath](https://www.tvmaze.com/episodes/232307/holby-city-9x23-what-lies-beneath) | tv_70207, tv_70208, tv_70209, tv_70210, tv_70211, tv_70212 | Guest cast, Medical cases, Medical storylines, Music, Relationships, Setting | Dubai filming confirmed by series synopsis; verify specific hospital and filming venues and Maddy’s father’s conflicting given name. |
+| 28 Mar | [S09E24 Bedlam](https://www.tvmaze.com/episodes/232308/holby-city-9x24-bedlam) | tv_70213, tv_70214, tv_70215, tv_70216, tv_70217, tv_70218, tv_70219 | Arrivals, Career, Guest cast, Medical cases, Medical ethics, Patient outcomes | Verify surgical recovery and resolve conflicting director credit. |
+| 03 Apr | [S09E25 Is There Something I Should Know](https://www.tvmaze.com/episodes/232309/holby-city-9x25-is-there-something-i-should-know) | tv_70220, tv_70221, tv_70222 | Family, Relationships, Safeguarding | Verify additional clinical cases and guest credits. |
+| 10 Apr | [S09E26 Paranoid Android](https://www.tvmaze.com/episodes/232310/holby-city-9x26-paranoid-android) | tv_70223, tv_70224, tv_70225, tv_70226 | Medical cases, Medical technology, Music | Verify telesurgery details and patient outcomes. |
+| 17 Apr | [S09E27 For Whom the Bells Toll](https://www.tvmaze.com/episodes/232311/holby-city-9x27-for-whom-the-bells-toll) | tv_70227, tv_70228, tv_70229 | Guest cast, Medical education, Medical storylines | Verify individual student outcomes and guest credits. |
+| 24 Apr | [S09E28 Leap of Faith](https://www.tvmaze.com/episodes/232312/holby-city-9x28-leap-of-faith) | tv_70230, tv_70231, tv_70232 | Career, Medical cases | Verify the schoolgirl patients’ outcomes and crash filming location. |
+| 01 May | [S09E29 Deep Dark Truthful Mirror](https://www.tvmaze.com/episodes/232313/holby-city-9x29-deep-dark-truthful-mirror) | tv_70233, tv_70234, tv_70235, tv_70236, tv_70237 | Births, Departures, Medical cases, Staff storylines | Verify Judi’s treatment, Connie’s delivery details and rooftop filming site. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -450,10 +456,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70188–tv_70212: individual primary programme, episode, year, decade, people, medical, relationship, sport, soundtrack, location and production tags reviewed. Related people, cities and music distinguished from primary programme. Programme and episode selection expose no correct answer; answer-identifying related tags must be excluded from subject selection. No pictures or missing words apply. Runtime testing remains pending.
 
+12 December 2026 · tv_70213–tv_70237: individual primary programme, episode, year, decade, people, medical, relationship, sport, soundtrack, location and production tags reviewed. Related people, cities and music distinguished from primary programme. Programme and episode selection expose no correct answer; answer-identifying related tags must be excluded from subject selection. No pictures or missing words apply. Runtime testing remains pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 9 Episode 24, Bedlam, first broadcast 28 March 2007. Next candidate ID is tv_70213.
+2007, Pack 3008. Continue with Series 9 Episode 30, After the Fall, first broadcast 10 May 2007. Next candidate ID is tv_70238.
