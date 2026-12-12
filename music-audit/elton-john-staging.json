@@ -33563,7 +33563,7 @@
         "runtimeTest": "pending"
       }
     ],
-    "status": "All 110 shortlisted lexical pairs adjudicated at content level; final sign-off withheld.",
+    "status": "Selected factual and wording corrections staged; final sign-off withheld.",
     "outstanding": [
       "Run wider title-only and related-person search and compare post-archive master additions.",
       "Independent factual/semantic, image/licence, integration and runtime checks pending.",
@@ -33572,7 +33572,8 @@
       "Continue targeted title-only searches, including other John/Taupin compositions, covers and cross-category records; reconcile semantic duplicates before integration.",
       "Official Charts credits Ghetto Gospel to 2Pac featuring Elton John; distinguish a credited sampled performance from a new duet. Reconcile eligibility across all six records and Pack 840 before deployment. Common-title cases remain unscreened in this batch.",
       "Complete semantic comparison of differently worded or reversed questions beyond same-answer shortlist; 236-candidate targeted title scan did not cover entire catalogue.",
-      "101 cross-pair candidates adjudicated; expand semantic search beyond legacy vs written; resolve original Written in the Stars credit and Goodbye Yellow Brick Road album/song wording. Implement and test recording-group rotation only after deployment is available."
+      "101 cross-pair candidates adjudicated; expand semantic search beyond legacy vs written; resolve original Written in the Stars credit and Goodbye Yellow Brick Road album/song wording. Implement and test recording-group rotation only after deployment is available.",
+      "Nine source-backed legacy correction proposals recorded; implement only after integration approval. Cold Heart composite distractor repair and role-specific tagging hold remain."
     ],
     "sourceReconciliation": {
       "date": "2026-12-12",
@@ -35240,6 +35241,254 @@
         "scope": "Manual grouped comparison of all 101 lexical cross-pack candidate prompts and correct answers. No claim of exhaustive semantic equivalence detection or factual verification.",
         "remaining": "Original 9 legacy pair decisions remain open where marked, wider-bank and picture semantic comparisons not included; factual verification and runtime rotation outstanding."
       }
+    },
+    "factualCorrectionReview": {
+      "date": "2026-12-12",
+      "scope": "Nine selected legacy records; source-backed proposals only, no changes to source packs or original audit records.",
+      "records": [
+        {
+          "id": "music_6656",
+          "sources": [
+            "https://www.officialcharts.com/songs/elton-john-and-leann-rimes-written-in-the-stars/"
+          ],
+          "finding": "Official Charts lists both performers. Proposed wording preserves the original answer and options while specifying the duet partner and year.",
+          "eligibility": {
+            "Elton John": "exclude_answer_giveaway",
+            "LeAnn Rimes": "eligible_on_content_review"
+          },
+          "rotationGroup": "written-in-the-stars-1999",
+          "originalQuestion": "Which singer recorded 'Written in the Stars'?",
+          "proposedQuestion": "Which British singer recorded the 1999 duet 'Written in the Stars' with LeAnn Rimes?",
+          "correctAnswer": "Elton John",
+          "answers": [
+            "Elton John",
+            "George Michael",
+            "Sting",
+            "Rod Stewart"
+          ],
+          "pack": 85,
+          "status": "verified_proposal_pending_integration",
+          "runtimeTest": "pending"
+        },
+        {
+          "id": "music_13898",
+          "sources": [
+            "https://www.officialcharts.com/songs/elton-john-dua-lipa-cold-heart/",
+            "https://www.universalmusic.ca/2021/08/13/elton-john-with-dua-lipa-cold-heart-pnau-remix-unveiled/"
+          ],
+          "finding": "Both vocal artists are credited; PNAU is the production/remix act. Narrow question to the singer.",
+          "eligibility": {
+            "Elton John": "eligible_on_content_review",
+            "Dua Lipa": "exclude_answer_giveaway",
+            "PNAU": "hold_role_specific"
+          },
+          "rotationGroup": "cold-heart-2021",
+          "originalQuestion": "Who collaborated with Elton John on \"Cold Heart (PNAU Remix)\" (2021)?",
+          "proposedQuestion": "Which female singer is credited alongside Elton John on the 2021 single 'Cold Heart (PNAU Remix)'?",
+          "correctAnswer": "Dua Lipa",
+          "answers": [
+            "The Weeknd",
+            "Dua Lipa",
+            "Kimbra",
+            "Taylor Swift"
+          ],
+          "pack": 158,
+          "status": "verified_proposal_pending_integration",
+          "runtimeTest": "pending"
+        },
+        {
+          "id": "music_11458",
+          "sources": [
+            "https://www.officialcharts.com/songs/elton-john-dua-lipa-cold-heart/"
+          ],
+          "finding": "Composite correct credit is supported. Existing distractors include single artists, so proposed additional option repair is needed before approving mixed quizzes.",
+          "eligibility": {
+            "Elton John": "exclude_answer_giveaway",
+            "Dua Lipa": "exclude_answer_giveaway",
+            "PNAU": "hold_role_specific"
+          },
+          "rotationGroup": "cold-heart-2021",
+          "hold": "Replace single-artist distractors with credible pairs, preserving correct credit; do not serve with music_13898.",
+          "originalQuestion": "Which two singers recorded 'Cold Heart' in the PNAU remix?",
+          "proposedQuestion": "Which two singers are credited on the 2021 single 'Cold Heart (PNAU Remix)'?",
+          "correctAnswer": "Elton John and Dua Lipa",
+          "answers": [
+            "Ed Sheeran",
+            "Elton John and Dua Lipa",
+            "The Weeknd and Playboi Carti",
+            "Noah Kahan"
+          ],
+          "pack": 133,
+          "status": "partially_verified_hold",
+          "runtimeTest": "pending"
+        },
+        {
+          "id": "music_0294",
+          "sources": [
+            "https://www.officialcharts.com/songs/elton-john-goodbye-yellow-brick-road/",
+            "https://www.officialcharts.com/albums/elton-john-goodbye-yellow-brick-road/"
+          ],
+          "finding": "Official Charts distinguishes single and album of the same name; original song tags support single-specific wording.",
+          "eligibility": {
+            "Elton John": "exclude_answer_giveaway"
+          },
+          "rotationGroup": "goodbye-yellow-brick-road",
+          "originalQuestion": "Which artist recorded Goodbye Yellow Brick Road?",
+          "proposedQuestion": "Which artist recorded the 1973 single 'Goodbye Yellow Brick Road'?",
+          "correctAnswer": "Elton John",
+          "answers": [
+            "Rod Stewart",
+            "Elton John",
+            "David Bowie",
+            "Lou Reed"
+          ],
+          "pack": 22,
+          "status": "verified_proposal_pending_integration",
+          "runtimeTest": "pending"
+        },
+        {
+          "id": "music_0068",
+          "sources": [
+            "https://www.eltonjohn.com/discography/goodbye-yellow-brick-road",
+            "https://www.officialcharts.com/albums/elton-john-goodbye-yellow-brick-road/"
+          ],
+          "finding": "1973 album and performer corroborated; retain explicit album wording.",
+          "eligibility": {
+            "Elton John": "exclude_answer_giveaway"
+          },
+          "rotationGroup": "goodbye-yellow-brick-road",
+          "originalQuestion": "Which singer released the 1973 album \"Goodbye Yellow Brick Road\"?",
+          "proposedQuestion": "Which singer released the 1973 album \"Goodbye Yellow Brick Road\"?",
+          "correctAnswer": "Elton John",
+          "answers": [
+            "Elton John",
+            "David Bowie",
+            "Rod Stewart",
+            "Cat Stevens"
+          ],
+          "pack": 9,
+          "status": "verified_proposal_pending_integration",
+          "runtimeTest": "pending"
+        },
+        {
+          "id": "music_5439",
+          "sources": [
+            "https://www.grammy.com/songs/thats-what-friends-are-for-single/",
+            "https://www.eltonjohn.com/stories/elton-john-and-stevie-wonder-a-history",
+            "https://www.allmusic.com/song/thats-what-friends-are-for-mt0014675693"
+          ],
+          "finding": "Distinguishes Warwick's charity recording featuring Elton John, Gladys Knight and Stevie Wonder from Rod Stewart's earlier recording. Group credit commonly styled Dionne and Friends; retain answer and note credit variant.",
+          "eligibility": {
+            "Dionne Warwick": "exclude_answer_giveaway",
+            "Elton John": "eligible_on_content_review",
+            "Gladys Knight": "eligible_on_content_review",
+            "Stevie Wonder": "eligible_on_content_review",
+            "Dionne Warwick and Friends": "exclude_answer_giveaway"
+          },
+          "rotationGroup": "friends-1985",
+          "originalQuestion": "Which collaboration recorded 'That's What Friends Are For'?",
+          "proposedQuestion": "Which collaboration released the 1985 charity recording of 'That's What Friends Are For'?",
+          "correctAnswer": "Dionne Warwick and Friends",
+          "answers": [
+            "Dionne Warwick and Friends",
+            "Barbra Streisand",
+            "Diana Ross",
+            "Sheena Easton"
+          ],
+          "pack": 73,
+          "status": "verified_proposal_pending_integration",
+          "runtimeTest": "pending"
+        },
+        {
+          "id": "music_17131",
+          "sources": [
+            "https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
+          ],
+          "finding": "Track 8 credits Elton John and Bernie Taupin as composer-lyricists, not as vocal performers. Existing prompt asks only about songwriting and is supported.",
+          "eligibility": {
+            "All Saints": "eligible_on_content_review",
+            "Elton John": "exclude_answer_giveaway",
+            "Bernie Taupin": "exclude_answer_giveaway"
+          },
+          "roleTags": [
+            "Co-subject songwriter: Elton John",
+            "Co-subject songwriter: Bernie Taupin"
+          ],
+          "removeProposedTags": [
+            "Co-subject artist: Elton John",
+            "Co-subject artist: Bernie Taupin"
+          ],
+          "hold": "Exact sample or interpolation mechanism remains unverified; do not assert it.",
+          "originalQuestion": "Which songwriting partnership shares a credit on Don't Look Over Your Shoulder from Testament?",
+          "proposedQuestion": "Which songwriting partnership shares a credit on Don't Look Over Your Shoulder from Testament?",
+          "correctAnswer": "Elton John and Bernie Taupin",
+          "answers": [
+            "Mick Jagger and Keith Richards",
+            "Neil Tennant and Chris Lowe",
+            "Elton John and Bernie Taupin",
+            "Benny Andersson and Björn Ulvaeus"
+          ],
+          "pack": 814,
+          "status": "partially_verified_hold",
+          "runtimeTest": "pending"
+        },
+        {
+          "id": "music_17186",
+          "sources": [
+            "https://www.qobuz.com/gb-en/album/testament-all-saints/t20a081l2ya9a"
+          ],
+          "finding": "Title and songwriting connection supported; related-only eligibility remains appropriate for this All Saints missing-title prompt.",
+          "eligibility": {
+            "All Saints": "eligible_on_content_review",
+            "Elton John": "hold_related_only",
+            "Bernie Taupin": "hold_related_only"
+          },
+          "hold": "Exact musical borrowing mechanism remains unverified.",
+          "originalQuestion": "Complete the All Saints title from Testament: Don't Look Over Your ___.",
+          "proposedQuestion": "Complete the All Saints title from Testament: Don't Look Over Your ___.",
+          "correctAnswer": "Shoulder",
+          "answers": [
+            "Shoulder",
+            "Head",
+            "Window",
+            "Back"
+          ],
+          "pack": 814,
+          "status": "partially_verified_hold",
+          "runtimeTest": "pending"
+        },
+        {
+          "id": "tv_59706",
+          "sources": [
+            "https://content.yudu.com/web/449tp/0A44cu2/25-11-1999/html/16.html",
+            "https://www.tvpopdiaries.co.uk/1999.html"
+          ],
+          "finding": "Contemporary listing names Elton John, Mary J Blige and Jamiroquai. Existing billed wording supported; actual broadcast performance not independently established.",
+          "eligibility": {
+            "Jamiroquai": "exclude_answer_giveaway",
+            "Elton John": "hold_related_only",
+            "Mary J. Blige": "hold_related_only"
+          },
+          "hold": "Do not upgrade to verified performed or shared-stage collaboration.",
+          "originalQuestion": "Which funk and acid jazz band was billed alongside Elton John and Mary J. Blige on Red Alert?",
+          "proposedQuestion": "Which funk and acid jazz band was billed alongside Elton John and Mary J. Blige on Red Alert?",
+          "correctAnswer": "Jamiroquai",
+          "answers": [
+            "Jamiroquai",
+            "Incognito",
+            "Simply Red",
+            "Brand New Heavies"
+          ],
+          "pack": 819,
+          "status": "partially_verified_hold",
+          "runtimeTest": "pending"
+        }
+      ],
+      "remaining": [
+        "Validate original pack source metadata and all distractors at integration.",
+        "Confirm All Saints borrowing mechanism and actual Red Alert broadcast performance if needed; current narrow wording supported.",
+        "Decide credited-sample eligibility consistently; wider factual, visual and runtime reviews remain pending."
+      ]
     }
   }
 }
