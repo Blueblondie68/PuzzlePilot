@@ -1,0 +1,875 @@
+{
+  "date": "2026-12-12",
+  "status": "Individual role proposals, not merged or deployed. Existing sources relied on; factual research not repeated.",
+  "sources": {
+    "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
+    "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
+  },
+  "reviewedQuestions": 45,
+  "reviewedRoleEntries": 61,
+  "totalQuestionsWithRoleDifferences": 217,
+  "totalRoleEntries": 267,
+  "nextId": "music_21772",
+  "policy": "Keep precise credit and context tags; only direct subject relevance qualifies for named quiz. Existing answer exclusions are preserved, including near-identical aliases. Co-subject proposals do not imply shared recording unless the stem supports it. No question text, answer or ID changed. These are additive/replacement proposals, not runtime changes.",
+  "records": [
+    {
+      "id": "music_21592",
+      "question": "Which record company employed Ray Williams when he paired Elton John with Bernie Taupin?",
+      "correctAnswer": "Liberty Records",
+      "priorRoleTags": [
+        "Related person: Ray Williams",
+        "Co-subject: Bernie Taupin"
+      ],
+      "proposedRoleTags": [
+        "Related person: Ray Williams",
+        "Co-subject artist: Bernie Taupin"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Question concerns formation of the songwriting partnership; Bernie is a genuine joint subject, Williams is the intermediary.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bernie Taupin": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21593",
+      "question": "Which group featured Elton John before he began his solo recording career?",
+      "correctAnswer": "Bluesology",
+      "priorRoleTags": [
+        "Related act: Bluesology"
+      ],
+      "proposedRoleTags": [
+        "Related artist: Bluesology"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Band membership concerns Elton; band is the answer, not eligible under its own name.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bluesology": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21594",
+      "question": "Which British blues singer did Bluesology sometimes accompany?",
+      "correctAnswer": "Long John Baldry",
+      "priorRoleTags": [
+        "Related act: Bluesology",
+        "Co-subject: Long John Baldry"
+      ],
+      "proposedRoleTags": [
+        "Primary subject: Bluesology",
+        "Co-subject artist: Long John Baldry"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Band accompaniment, not specifically Elton; prior related-act label for Bluesology superseded by primary.",
+      "proposedEligibility": {
+        "Bluesology": "eligible_on_content_review",
+        "Long John Baldry": "exclude_answer_giveaway",
+        "Elton John": "hold"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21602",
+      "question": "Which British singer recorded the Elton John and Bernie Taupin composition I Can't Go On Living Without You for consideration for the 1969 Eurovision Song Contest?",
+      "correctAnswer": "Lulu",
+      "priorRoleTags": [
+        "Co-subject: Lulu"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Lulu"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Cover of the specified composition; Lulu is the answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Lulu": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21604",
+      "question": "Which orchestral arranger worked on Elton John's self-titled 1970 album after arranging David Bowie's Space Oddity?",
+      "correctAnswer": "Paul Buckmaster",
+      "priorRoleTags": [
+        "Related song: Space Oddity"
+      ],
+      "proposedRoleTags": [
+        "Related song: Space Oddity"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Bowie recording is a contextual reference, not the recording being tested.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21610",
+      "question": "Which band backed Elton John on much of Tumbleweed Connection?",
+      "correctAnswer": "Hookfoot",
+      "priorRoleTags": [
+        "Co-subject: Hookfoot"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Hookfoot"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct backing-band contribution; answer excludes Hookfoot selection.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Hookfoot": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21612",
+      "question": "Which Rod Stewart album included his cover of Elton John's Country Comfort before Tumbleweed Connection was released?",
+      "correctAnswer": "Gasoline Alley",
+      "priorRoleTags": [
+        "Related artist: Rod Stewart",
+        "Related album: Gasoline Alley"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Rod Stewart",
+        "Album: Gasoline Alley"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Stewart's album and Elton's composition both directly tested; not merely incidental.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Rod Stewart": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21615",
+      "question": "Which song shares its name with Elton John's goddaughter, whose father was his early manager Ray Williams?",
+      "correctAnswer": "Amoreena",
+      "priorRoleTags": [
+        "Related person: Ray Williams"
+      ],
+      "proposedRoleTags": [
+        "Related person: Ray Williams"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Family connection contextualises the song name.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21623",
+      "question": "Who played bass on Elton John's original 17-11-70 live recording?",
+      "correctAnswer": "Dee Murray",
+      "priorRoleTags": [
+        "Live musician: Dee Murray"
+      ],
+      "proposedRoleTags": [
+        "Live musician: Dee Murray"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Bass performance credit; not automatic named-artist eligibility.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Dee Murray": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21624",
+      "question": "Who played drums on Elton John's original 17-11-70 live recording?",
+      "correctAnswer": "Nigel Olsson",
+      "priorRoleTags": [
+        "Live musician: Nigel Olsson"
+      ],
+      "proposedRoleTags": [
+        "Live musician: Nigel Olsson"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Drum performance credit; not automatic named-artist eligibility.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Nigel Olsson": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21630",
+      "question": "Which Yes keyboard player contributed organ to the title track of Madman Across the Water?",
+      "correctAnswer": "Rick Wakeman",
+      "priorRoleTags": [
+        "Guest musician: Rick Wakeman",
+        "Related act: Yes"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: Rick Wakeman",
+        "Related artist: Yes"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Guest organ credit; Yes membership contextual.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Rick Wakeman": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21631",
+      "question": "Which David Bowie collaborator played guitar on the earlier 1970 version of Madman Across the Water?",
+      "correctAnswer": "Mick Ronson",
+      "priorRoleTags": [
+        "Guest musician: Mick Ronson"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: Mick Ronson"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Guitar credit, not a Bowie collaboration on this track.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Mick Ronson": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21645",
+      "question": "Which French jazz violinist played on Elton John's recording of Mellow?",
+      "correctAnswer": "Jean-Luc Ponty",
+      "priorRoleTags": [
+        "Guest musician: Jean-Luc Ponty"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: Jean-Luc Ponty"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific violin contribution.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Jean-Luc Ponty": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21646",
+      "question": "Which T. Rex singer suggested Jean-Luc Ponty as a musician for Honky Château?",
+      "correctAnswer": "Marc Bolan",
+      "priorRoleTags": [
+        "Related artist: Marc Bolan",
+        "Related act: T. Rex",
+        "Guest musician: Jean-Luc Ponty"
+      ],
+      "proposedRoleTags": [
+        "Related artist: Marc Bolan",
+        "Related artist: T. Rex",
+        "Guest musician: Jean-Luc Ponty"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Recommendation rather than joint recording by Bolan or T. Rex; Ponty is relevant guest.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Marc Bolan": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21650",
+      "question": "Which Apollo 15 astronaut showed Elton John and his band around NASA in Houston in 1972?",
+      "correctAnswer": "Al Worden",
+      "priorRoleTags": [
+        "Related person: Al Worden"
+      ],
+      "proposedRoleTags": [
+        "Related person: Al Worden"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "NASA visit concerns Elton; astronaut is contextual answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Al Worden": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21676",
+      "question": "Which producer and manager of the band Chicago owned Caribou Ranch recording studio?",
+      "correctAnswer": "James Guercio",
+      "priorRoleTags": [
+        "Related person: James Guercio",
+        "Related act: Chicago"
+      ],
+      "proposedRoleTags": [
+        "Related person: James Guercio",
+        "Related artist: Chicago"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Studio ownership remains primary; retain Elton hold.",
+      "proposedEligibility": {
+        "Caribou Ranch": "eligible_on_content_review",
+        "Elton John": "hold",
+        "James Guercio": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21678",
+      "question": "Which Beach Boys member arranged the backing vocals on Elton John's original Don't Let the Sun Go Down on Me?",
+      "correctAnswer": "Bruce Johnston",
+      "priorRoleTags": [
+        "Related act: The Beach Boys"
+      ],
+      "proposedRoleTags": [
+        "Related artist: The Beach Boys"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Band membership identifies arranger; not a group performance credit.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bruce Johnston": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21679",
+      "question": "Which soul and funk group supplied horns on Caribou tracks including Stinker and You're So Static?",
+      "correctAnswer": "Tower of Power",
+      "priorRoleTags": [
+        "Co-subject: Tower of Power"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Tower of Power"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct horn contribution by group; answer excludes own name.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Tower of Power": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21680",
+      "question": "Which Tower of Power musician played organ on Stinker?",
+      "correctAnswer": "Chester Thompson",
+      "priorRoleTags": [
+        "Guest musician: Chester Thompson",
+        "Related act: Tower of Power"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: Chester Thompson",
+        "Related artist: Tower of Power"
+      ],
+      "proposedCoSubjectRemovals": [
+        "Tower of Power"
+      ],
+      "reason": "Individual organ credit; group membership alone does not demonstrate a group contribution to the tested credit.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Tower of Power": "hold_role_specific",
+        "Chester Thompson": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21694",
+      "question": "Which vocal group contributed backing vocals to the opening medley on Rock of the Westies?",
+      "correctAnswer": "Labelle",
+      "priorRoleTags": [
+        "Guest act: Labelle"
+      ],
+      "proposedRoleTags": [
+        "Guest act: Labelle",
+        "Co-subject artist: Labelle"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct group backing vocals; same genuine co-subject, specific role retained.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Labelle": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21697",
+      "question": "Which Neil Sedaka hit, featuring Elton John's uncredited vocals, was replaced at US number one by Island Girl?",
+      "correctAnswer": "Bad Blood",
+      "priorRoleTags": [
+        "Related song: Bad Blood",
+        "Co-subject: Neil Sedaka"
+      ],
+      "proposedRoleTags": [
+        "Song: Bad Blood",
+        "Co-subject artist: Neil Sedaka"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct vocal and chart connection; Bad Blood is the answer, not incidental.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Neil Sedaka": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21703",
+      "question": "Which Soho record shop did Elton John and Bernie Taupin frequent for American imports in their early years?",
+      "correctAnswer": "Musicland Records",
+      "priorRoleTags": [
+        "Related person: Bernie Taupin"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bernie Taupin"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint activity by both songwriters, not solely an incidental person.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bernie Taupin": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21704",
+      "question": "Which London pub was the setting for the conversation with Long John Baldry that inspired Someone Saved My Life Tonight?",
+      "correctAnswer": "Bag O’Nails",
+      "priorRoleTags": [
+        "Related artist: Long John Baldry"
+      ],
+      "proposedRoleTags": [
+        "Related artist: Long John Baldry"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Conversation inspiring song, not a recorded collaboration.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21706",
+      "question": "Which 1973 Kiki Dee album for Rocket Records did Elton John help produce?",
+      "correctAnswer": "Loving and Free",
+      "priorRoleTags": [
+        "Co-subject: Kiki Dee"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Kiki Dee"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Album production directly involves both.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Kiki Dee": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21707",
+      "question": "Which John Lennon solo single inspired a bet that led to his guest appearance at Elton John's 1974 New York concert?",
+      "correctAnswer": "Whatever Gets You Thru the Night",
+      "priorRoleTags": [
+        "Co-subject: John Lennon"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: John Lennon"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint concert history and single context.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "John Lennon": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21708",
+      "question": "Which early Beatles song did John Lennon perform with Elton John at Madison Square Garden in 1974, besides Lucy in the Sky with Diamonds?",
+      "correctAnswer": "I Saw Her Standing There",
+      "priorRoleTags": [
+        "Co-subject: John Lennon",
+        "Related act: The Beatles"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: John Lennon",
+        "Related artist: The Beatles"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Lennon performance directly involved; Beatles original recording contextual.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "John Lennon": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21709",
+      "question": "Which member of the Allman Brothers Band joined Elton John on guitar during a 1973 concert in Athens, Georgia?",
+      "correctAnswer": "Gregg Allman",
+      "priorRoleTags": [
+        "Co-subject: Gregg Allman",
+        "Related act: The Allman Brothers Band"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Gregg Allman",
+        "Related artist: The Allman Brothers Band"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual guest guitar contribution; band contextual.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Gregg Allman": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21710",
+      "question": "Which singer joined Elton John to perform her own composition Love Song at the Royal Festival Hall in May 1974?",
+      "correctAnswer": "Lesley Duncan",
+      "priorRoleTags": [
+        "Co-subject: Lesley Duncan"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Lesley Duncan"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint performance of her composition.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Lesley Duncan": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21711",
+      "question": "On which American holiday did John Lennon join Elton John on stage at Madison Square Garden in 1974?",
+      "correctAnswer": "Thanksgiving",
+      "priorRoleTags": [
+        "Co-subject: John Lennon"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: John Lennon"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint performance date.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "John Lennon": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21712",
+      "question": "Which Elton John song featured an extended duck call solo by percussionist Ray Cooper on the 1974 North American tour?",
+      "correctAnswer": "Honky Cat",
+      "priorRoleTags": [
+        "Live musician: Ray Cooper"
+      ],
+      "proposedRoleTags": [
+        "Live musician: Ray Cooper",
+        "Co-subject artist: Ray Cooper"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific instrumental contribution directly tested, not merely association.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ray Cooper": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21715",
+      "question": "Which Elton John live album was expanded to include the three songs he performed with John Lennon in 1974?",
+      "correctAnswer": "Here and There",
+      "priorRoleTags": [
+        "Co-subject: John Lennon"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: John Lennon"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Live album tracks jointly performed.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "John Lennon": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21716",
+      "question": "Under which pseudonym was John Lennon credited on Elton John's recording of Lucy in the Sky with Diamonds?",
+      "correctAnswer": "Dr. Winston O’Boogie",
+      "priorRoleTags": [
+        "Co-subject: John Lennon",
+        "Alias: Dr. Winston O'Boogie"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: John Lennon",
+        "Alias: Dr. Winston O'Boogie"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct recording credit and pseudonym; exclude aliases matching selected subject in future selector tests.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "John Lennon": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21721",
+      "question": "What name appeared in Elton John's vocal credit on the original soundtrack of The Games?",
+      "correctAnswer": "Elton Johns",
+      "priorRoleTags": [
+        "Alias: Elton Johns"
+      ],
+      "proposedRoleTags": [
+        "Alias: Elton Johns"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Answer is a near-identical variant of selected artist; conservative hold for giveaway.",
+      "proposedEligibility": {
+        "Elton John": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21722",
+      "question": "Which 1972 music film featuring T. Rex included an appearance by Elton John?",
+      "correctAnswer": "Born to Boogie",
+      "priorRoleTags": [
+        "Co-subject: T. Rex"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: T. Rex"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Both performers directly involved in film.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "T. Rex": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21724",
+      "question": "For which former Beatle did Elton John and Bernie Taupin write a song that appeared on Goodnight Vienna in 1974?",
+      "correctAnswer": "Ringo Starr",
+      "priorRoleTags": [
+        "Co-subject: Ringo Starr",
+        "Related act: The Beatles"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ringo Starr",
+        "Related artist: The Beatles"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Song written for Starr; former band context only.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ringo Starr": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21726",
+      "question": "Which country singer was an opening act at Elton John's 1975 Dodger Stadium shows?",
+      "correctAnswer": "Emmylou Harris",
+      "priorRoleTags": [
+        "Related artist: Emmylou Harris"
+      ],
+      "proposedRoleTags": [
+        "Related artist: Emmylou Harris",
+        "Support act: Emmylou Harris"
+      ],
+      "proposedCoSubjectRemovals": [
+        "Emmylou Harris"
+      ],
+      "reason": "Opening act rather than shared performance; retain answer exclusion and classify role distinctly.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Emmylou Harris": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21727",
+      "question": "Which band featuring Joe Walsh also appeared on the bill at Elton John's 1975 Dodger Stadium concerts?",
+      "correctAnswer": "James Gang",
+      "priorRoleTags": [
+        "Related act: James Gang",
+        "Related artist: Joe Walsh"
+      ],
+      "proposedRoleTags": [
+        "Related artist: James Gang",
+        "Related artist: Joe Walsh",
+        "Support act: James Gang"
+      ],
+      "proposedCoSubjectRemovals": [
+        "James Gang"
+      ],
+      "reason": "Shared concert bill, not necessarily joint performance; hold Walsh selection, answer excludes James Gang.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "James Gang": "exclude_answer_giveaway",
+        "Joe Walsh": "hold_related_only"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21729",
+      "question": "Which tennis player sang backing vocals on The Bitch Is Back at Elton John's 1975 Dodger Stadium concerts?",
+      "correctAnswer": "Billie Jean King",
+      "priorRoleTags": [
+        "Guest vocalist: Billie Jean King"
+      ],
+      "proposedRoleTags": [
+        "Guest vocalist: Billie Jean King",
+        "Co-subject artist: Billie Jean King"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct guest vocal performance, with answer exclusion; sport crossover retained.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Billie Jean King": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21730",
+      "question": "Which gospel choir joined Elton John during his 1975 Dodger Stadium concerts?",
+      "correctAnswer": "James Cleveland Choir",
+      "priorRoleTags": [
+        "Guest act: James Cleveland Choir"
+      ],
+      "proposedRoleTags": [
+        "Guest act: James Cleveland Choir",
+        "Co-subject artist: James Cleveland Choir"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct joint live performance; answer excludes choir name.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "James Cleveland Choir": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21733",
+      "question": "Which song from Rock of the Westies had previously been recorded by Kiki Dee in a slower version?",
+      "correctAnswer": "Hard Luck Story",
+      "priorRoleTags": [
+        "Related artist: Kiki Dee"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Kiki Dee"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct comparison of recordings of the same song; no claim of duet.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Kiki Dee": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21741",
+      "question": "Which pair of jazz musicians prepared horn parts for Blue Moves while visiting Elton's Toronto hotel?",
+      "correctAnswer": "The Brecker Brothers",
+      "priorRoleTags": [
+        "Guest act: The Brecker Brothers"
+      ],
+      "proposedRoleTags": [
+        "Guest act: The Brecker Brothers",
+        "Co-subject artist: The Brecker Brothers"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct preparation of horn parts; answer excludes duo name.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "The Brecker Brothers": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21748",
+      "question": "Which pen name did Bernie Taupin use for the original Don't Go Breaking My Heart songwriting credit?",
+      "correctAnswer": "Carte Blanche",
+      "priorRoleTags": [
+        "Alias: Carte Blanche"
+      ],
+      "proposedRoleTags": [
+        "Alias: Carte Blanche",
+        "Co-subject artist: Bernie Taupin"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific songwriting credit for joint composition; Bernie selection subject to alias giveaway check.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bernie Taupin": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21759",
+      "question": "Which entertainer owned Kaye-Smith Studios at the time Elton John recorded there with Thom Bell?",
+      "correctAnswer": "Danny Kaye",
+      "priorRoleTags": [
+        "Related person: Danny Kaye"
+      ],
+      "proposedRoleTags": [
+        "Related person: Danny Kaye"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Studio ownership fact remains outside Elton's named quiz.",
+      "proposedEligibility": {
+        "Kaye-Smith Studios": "eligible_on_content_review",
+        "Elton John": "hold",
+        "Danny Kaye": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21760",
+      "question": "Which rock band later bought the recording facility used for Elton John's 1977 Thom Bell sessions?",
+      "correctAnswer": "Heart",
+      "priorRoleTags": [
+        "Related act: Heart"
+      ],
+      "proposedRoleTags": [
+        "Related artist: Heart"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Later facility ownership incidental to Elton's sessions.",
+      "proposedEligibility": {
+        "Kaye-Smith Studios": "eligible_on_content_review",
+        "Elton John": "hold",
+        "Heart": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21764",
+      "question": "Which soul group provided John Edwards and Bobby Smith as vocal contributors to the original Thom Bell mix of Are You Ready for Love?",
+      "correctAnswer": "The Spinners",
+      "priorRoleTags": [
+        "Guest act: The Spinners",
+        "Guest vocalist: John Edwards",
+        "Guest vocalist: Bobby Smith"
+      ],
+      "proposedRoleTags": [
+        "Guest act: The Spinners",
+        "Guest vocalist: John Edwards",
+        "Guest vocalist: Bobby Smith",
+        "Co-subject artist: The Spinners"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct vocal contribution by named group members; group answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "The Spinners": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    }
+  ]
+}
