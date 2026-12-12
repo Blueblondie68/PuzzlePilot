@@ -37278,6 +37278,412 @@
           "reason": "Ben Elton is a different person."
         },
         "limitations": "Older Dave Stewart and Marcella Detroit drafts have no explicit IDs; cannot assert ID validation for them. Remaining staging files and other branches, title-only, semantic and factual comparison outstanding."
+      },
+      "crossStagingBatch2": {
+        "date": "2026-12-12",
+        "scope": "All 41 remaining conventional artist written staging files exposed by master vs music-audit-index comparison, plus ABBA written verification and 17 Cilla Black proposed cover records. Compare explicit IDs, normalized question stems and direct artist aliases against Elton's written staging; not exhaustive semantic or factual equivalence.",
+        "sources": [
+          {
+            "file": "music-audit/10000-maniacs-staging.json",
+            "blobSha": "46218936f67dd945617e51f25cabceedde9a4830",
+            "questionCount": 137,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/10cc-staging.json",
+            "blobSha": "d20b010e1d9798148a275f76d0fb69a222dad248",
+            "questionCount": 195,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/112-staging.json",
+            "blobSha": "e13d6876f7770d5a9c3aba3afa3cf8d32a973ac1",
+            "questionCount": 161,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/2-unlimited-staging.json",
+            "blobSha": "82d6f623e703f404b50e3eac87a12f8e4a554dfb",
+            "questionCount": 138,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/3-doors-down-staging.json",
+            "blobSha": "4204ba244878e8d798f753671f82697073029fb6",
+            "questionCount": 100,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/4-non-blondes-staging.json",
+            "blobSha": "b84698f30732188bf0c4a74a9112fd7ebd52a24e",
+            "questionCount": 69,
+            "missingIds": 69,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/5-seconds-of-summer-staging.json",
+            "blobSha": "d47f30c738241a1c51cc280fc975dd2214424998",
+            "questionCount": 115,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/50-cent-staging.json",
+            "blobSha": "a7f91869648e4cd9a55f9842fab6f579f6ebc650",
+            "questionCount": 190,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/911-staging.json",
+            "blobSha": "2ea5478b14ae6dc0ae0711a468fb77808cdc93a4",
+            "questionCount": 138,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/a-ha-staging.json",
+            "blobSha": "e891c41db906e6a835e906f8fe0233bdfa908496",
+            "questionCount": 317,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/a1-staging.json",
+            "blobSha": "20c577291e974abe3a2103009084adcfd0fc9a0b",
+            "questionCount": 131,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/a7s-staging.json",
+            "blobSha": "0cdafdffe8534eee8187247b4f9c35e91523100c",
+            "questionCount": 96,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/ace-staging.json",
+            "blobSha": "625535a3e4ba46ee704f8a5d347f6dc20fca6b50",
+            "questionCount": 68,
+            "missingIds": 68,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/alison-moyet-staging.json",
+            "blobSha": "65612e55a8d1f45ad4e80109d4f66477b4587319",
+            "questionCount": 231,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/all-time-low-staging.json",
+            "blobSha": "585d9292276811eeb6fd290dee191733d0b4bd98",
+            "questionCount": 124,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/almost-alone-staging.json",
+            "blobSha": "3621b2bcd499a4e31549f5df38caa2b32a44d343",
+            "questionCount": 8,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/alt-j-staging.json",
+            "blobSha": "1c889b9e42ddbad9b054c3c9fe33fff8d997e575",
+            "questionCount": 111,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/altered-images-staging.json",
+            "blobSha": "9e65f8d7963c49c0203fd37e5b747567743b8531",
+            "questionCount": 195,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/althea-donna-staging.json",
+            "blobSha": "298efc6fc08910f78fff2c2dfb5e3ce3ade15272",
+            "questionCount": 56,
+            "missingIds": 56,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/alto-reed-staging.json",
+            "blobSha": "413354ffa18f9b67169ded4f785409a398751951",
+            "questionCount": 45,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/alvin-lee-staging.json",
+            "blobSha": "4ef5c0de570495f549a93a3430ae170475d1e0e7",
+            "questionCount": 88,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/alvvays-staging.json",
+            "blobSha": "d5069738e8de63b563dd934bdcd228648c83339c",
+            "questionCount": 73,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/aly-and-aj-staging.json",
+            "blobSha": "3ae7cb896839aedc38f19d55e640b2385d8381ee",
+            "questionCount": 140,
+            "missingIds": 140,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/alyona-alyona-staging.json",
+            "blobSha": "84432531648c675adc9332ea36d10002c53b71b5",
+            "questionCount": 124,
+            "missingIds": 124,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/annie-lennox-staging.json",
+            "blobSha": "d40930b8af73eb49ae53e7a74c656d234e892568",
+            "questionCount": 242,
+            "missingIds": 242,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/bananarama-staging.json",
+            "blobSha": "18a718a8bcb51f32a7ddb720ce521a1845963c76",
+            "questionCount": 217,
+            "missingIds": 217,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/bangles-staging.json",
+            "blobSha": "60bf8a3ab1e7466858480f240492cb3ab8b2d49d",
+            "questionCount": 149,
+            "missingIds": 149,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/bluebells-staging.json",
+            "blobSha": "e50625f60391276e1754febd8dfc75ce911a4523",
+            "questionCount": 106,
+            "missingIds": 106,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/brotherhood-of-man-staging.json",
+            "blobSha": "4cb5bf08ba0f9f4c7654f2196e884e4efc50aab6",
+            "questionCount": 21,
+            "missingIds": 21,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/bucks-fizz-staging.json",
+            "blobSha": "1a6ff48b64defd62f6ca23fd9ed250d73fbac41e",
+            "questionCount": 21,
+            "missingIds": 21,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/carpenters-staging.json",
+            "blobSha": "70b64f6e1d5c1f6c56d0ee7b31410e56a962224a",
+            "questionCount": 31,
+            "missingIds": 31,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/cilla-black-written-staging.json",
+            "blobSha": "b8ee45dba6a6324e6568bf123264ae4c1d95dcb0",
+            "questionCount": 21,
+            "missingIds": 21,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/eurythmics-staging.json",
+            "blobSha": "bcc82e156d168dffdb47bfae70c36231db433d45",
+            "questionCount": 248,
+            "missingIds": 248,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/liberty-x-staging.json",
+            "blobSha": "1d53118ada1909c125c65b2d9713028ea4457489",
+            "questionCount": 10,
+            "missingIds": 10,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/myles-smith-staging.json",
+            "blobSha": "5b8679cc924c249ce765369c401bea00abcc8eac",
+            "questionCount": 51,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/seal-staging.json",
+            "blobSha": "7807b876773cdaccc0b52d398a48e8b98fce9b86",
+            "questionCount": 120,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/shakespears-sister-staging.json",
+            "blobSha": "38681515c59c994ad72de2d4b52bc2f05f05c137",
+            "questionCount": 146,
+            "missingIds": 146,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/siobhan-fahey-staging.json",
+            "blobSha": "eee19f667d229472031ec9fbde5ffc1fd769ebdf",
+            "questionCount": 55,
+            "missingIds": 55,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/the-1975-staging.json",
+            "blobSha": "4260f8bcd0a52ce00228322eb673fdde9c530d13",
+            "questionCount": 124,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/tourists-staging.json",
+            "blobSha": "a31507dce53723cf3d69945e5f065c0b565862dc",
+            "questionCount": 82,
+            "missingIds": 82,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/weather-girls-staging.json",
+            "blobSha": "3707a43228c1d09b4b6624bbc266f867e9a96ca4",
+            "questionCount": 109,
+            "missingIds": 109,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/abba-written-verification.json",
+            "blobSha": "8e674c4f206dd7c49d4fab82cbcc147da4c266f1",
+            "questionCount": 318,
+            "missingIds": 318,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          },
+          {
+            "file": "music-audit/cilla-black-picture-staging.json",
+            "array": "covers",
+            "blobSha": "6471272430f5cd3663201fbe02801b2a0756c054",
+            "questionCount": 17,
+            "missingIds": 17,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0,
+            "directAliasMatches": 0
+          }
+        ],
+        "questionsCompared": 5138,
+        "recordsWithExplicitIds": 2888,
+        "recordsWithoutIds": 2250,
+        "explicitIdClashes": 0,
+        "exactStemMatchesAgainstWritten": 0,
+        "directAliasMatches": 0,
+        "excludedNonQuestionArrays": [
+          "source-1-16.json inspected: artist directory rows, not questions",
+          "Buggles handover inspected: existing question references, no questions array",
+          "Cilla Black portraitCandidates: plans not playable question records"
+        ],
+        "limitations": "Other branches, root-level staging files, uninspected source manifests and nonstandard arrays remain outside scope; unnumbered older records cannot pass ID checks. Semantic paraphrases and title-only references not ruled out."
       }
     }
   }
