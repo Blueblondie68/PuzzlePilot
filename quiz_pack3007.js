@@ -3262,5 +3262,178 @@ module.exports = [
             "Source: https://www.tvmaze.com/episodes/232271/holby-city-8x39-looking-after-number-one",
             "Source: https://www.holby.tv/s8-e39/"
         ]
+    },
+    {
+        "id": "tv_70060",
+        "question": "In Holby City, which consultant makes a major decision about baby Leanne’s care in the episode ‘Conscience’?",
+        "answers": [
+            "Lola Griffin",
+            "Connie Beauchamp",
+            "Jac Naylor",
+            "Diane Lloyd"
+        ],
+        "correctAnswer": "Lola Griffin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "Primary subject: Holby City",
+            "Television",
+            "British television",
+            "Medical drama",
+            "UK broadcast: 2006",
+            "Decade: 2000s",
+            "Holby City (2006)",
+            "Series: 8",
+            "Episode: Conscience",
+            "Broadcast date: 2006-08-01",
+            "Patient care",
+            "Safeguarding",
+            "Character: Lola Griffin",
+            "Character: Leanne",
+            "Related subject: Lola Griffin",
+            "Related subject: Leanne",
+            "Source: https://www.tvmaze.com/episodes/232272/holby-city-8x40-conscience"
+        ]
+    },
+    {
+        "id": "tv_70061",
+        "question": "In Holby City, how does environmental campaigner Mik Cronin become impaled in ‘Conscience’?",
+        "answers": [
+            "He falls from a tree",
+            "He falls from scaffolding",
+            "He falls from a ladder",
+            "He falls from a balcony"
+        ],
+        "correctAnswer": "He falls from a tree",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "Primary subject: Holby City",
+            "Television",
+            "British television",
+            "Medical drama",
+            "UK broadcast: 2006",
+            "Decade: 2000s",
+            "Holby City (2006)",
+            "Series: 8",
+            "Episode: Conscience",
+            "Broadcast date: 2006-08-01",
+            "Medical cases",
+            "Trauma",
+            "Accidents",
+            "Character: Mik Cronin",
+            "Related subject: Mik Cronin",
+            "Environmental campaigning",
+            "Source: https://www.holby.tv/s8-e40/"
+        ]
+    },
+    {
+        "id": "tv_70062",
+        "question": "In Holby City, who plays Mik Cronin in ‘Conscience’?",
+        "answers": [
+            "Che Walker",
+            "Martin Hancock",
+            "Cavan Clerkin",
+            "Scott Adkins"
+        ],
+        "correctAnswer": "Cavan Clerkin",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "Primary subject: Holby City",
+            "Television",
+            "British television",
+            "Medical drama",
+            "UK broadcast: 2006",
+            "Decade: 2000s",
+            "Holby City (2006)",
+            "Series: 8",
+            "Episode: Conscience",
+            "Broadcast date: 2006-08-01",
+            "Guest cast",
+            "Acting credits",
+            "Character: Mik Cronin",
+            "Actor: Cavan Clerkin",
+            "Related subject: Mik Cronin",
+            "Related subject: Cavan Clerkin",
+            "Source: https://epguides.com/holbycity/guide.shtml"
+        ]
+    },
+    {
+        "id": "tv_70063",
+        "question": "In Holby City, who plays Paul Cronin in ‘Conscience’?",
+        "answers": [
+            "Cavan Clerkin",
+            "Scott Adkins",
+            "Alex MacQueen",
+            "Che Walker"
+        ],
+        "correctAnswer": "Che Walker",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "Primary subject: Holby City",
+            "Television",
+            "British television",
+            "Medical drama",
+            "UK broadcast: 2006",
+            "Decade: 2000s",
+            "Holby City (2006)",
+            "Series: 8",
+            "Episode: Conscience",
+            "Broadcast date: 2006-08-01",
+            "Guest cast",
+            "Acting credits",
+            "Character: Paul Cronin",
+            "Actor: Che Walker",
+            "Related subject: Paul Cronin",
+            "Related subject: Che Walker",
+            "Source: https://epguides.com/holbycity/guide.shtml"
+        ]
+    },
+    {
+        "id": "tv_70064",
+        "question": "In Holby City, who directed ‘Conscience’, the episode broadcast on 1 August 2006?",
+        "answers": [
+            "Ian Jackson",
+            "Rob Evans",
+            "Colin Teague",
+            "Peter Rose"
+        ],
+        "correctAnswer": "Rob Evans",
+        "difficulty": "Medium",
+        "dailyEligible": true,
+        "topic": "Holby City",
+        "category": "TV",
+        "tags": [
+            "Programme: Holby City",
+            "Primary subject: Holby City",
+            "Television",
+            "British television",
+            "Medical drama",
+            "UK broadcast: 2006",
+            "Decade: 2000s",
+            "Holby City (2006)",
+            "Series: 8",
+            "Episode: Conscience",
+            "Broadcast date: 2006-08-01",
+            "Production",
+            "Directing credits",
+            "Director: Rob Evans",
+            "Related subject: Rob Evans",
+            "Source: https://en.wikipedia.org/wiki/Holby_City_series_8"
+        ]
     }
 ];

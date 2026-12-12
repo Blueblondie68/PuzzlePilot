@@ -15,7 +15,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
-| 2006 | 3007 | 131 questions · through 25 July |
+| 2006 | 3007 | 136 questions · through 1 August |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
@@ -390,8 +390,13 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 28 Feb | [S08E20 We Gave Her All Our Love](https://www.tvmaze.com/episodes/232252/holby-city-8x20-we-gave-her-all-our-love) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69963, tv_69964, tv_69965, tv_69966 | career, guest cast, production | Verify the surgery outcome and the Bury and Dent cases. |
 | 07 Mar | [S08E21 Into Your Own Hands](https://www.tvmaze.com/episodes/232253/holby-city-8x21-into-your-own-hands) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69967, tv_69968, tv_69969 | guest cast, staff storylines | Verify the Baker and Da Silver outcomes and the consequences of Mark’s involvement. |
 | 14 Mar | [S08E22 Let It Shine](https://www.tvmaze.com/episodes/232254/holby-city-8x22-let-it-shine) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69970, tv_69971, tv_69972, tv_69973 | career, guest cast, investigation | Verify the outcome of Nick’s operation and Sam’s disciplinary consequences. |
+| 01 Aug | [S08E40 Conscience](https://www.tvmaze.com/episodes/232272/holby-city-8x40-conscience) [Detailed recap](https://www.holby.tv/s8-e40/) | tv_70060–tv_70064 | safeguarding, patient cases, guest cast, production | Verify Mik’s recovery, Leanne’s care arrangements and other patient cases. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2006). The result is already tested in Casualty Pack 1178, which names Holby City among the nominees.
+
+## Comprehensive tagging and subject eligibility
+
+12 December 2026 · tv_70060–tv_70064: individually reviewed primary programme, UK year, decade, series, episode, relevant people, roles and storyline or production classifications. Related people are distinguished from primary programme. No genuine cross-programme co-subjects, seasonal, picture or missing-word tags apply to these five questions. Each answer is distinct from the primary programme; character, actor and director answer tags are related only and must be excluded from subject selection where they reveal the answer. Selected episode title also reveals none of these answers. Runtime subject-filter testing remains pending deployment. Existing 1,379 questions require individual retrospective tag and eligibility review before programme sign-off.
 
 ## Research depth
 
@@ -399,4 +404,4 @@ Question counts follow the source material for each episode. Add distinct, verif
 
 ## Resume point
 
-2006, Pack 3007. Continue with Series 8 Episode 40, Conscience, first broadcast 1 August 2006. Next candidate ID is tv_70060.
+2006, Pack 3007. Continue with Series 8 Episode 41, Metamorphosis, first broadcast 8 August 2006. Next candidate ID is tv_70065.
