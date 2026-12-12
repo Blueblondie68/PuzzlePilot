@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 80 questions · through 30 June |
+| 2009 | 3010 | 92 questions · through 28 July |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -561,6 +561,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 16 Jun | [S11E35 The Honeymoon's Over](https://www.tvmaze.com/episodes/232424/holby-city-11x35-the-honeymoons-over) | tv_70612, tv_70613 | Hospital management, Medical cases | Confirm Ben’s exact diagnosis and guest cast; 15/16 June regional listing differs. |
 | 23 Jun | [S11E36 Attachments](https://www.tvmaze.com/episodes/232425/holby-city-11x36-attachments) | tv_70614, tv_70615, tv_70616 | Birthdays, Character returns, Production | Confirm F1 patient cases and outcome, guest cast; 22/23 June regional date discrepancy. |
 | 30 Jun | [S11E37 Smoke Without Fire](https://www.tvmaze.com/episodes/232426/holby-city-11x37-smoke-without-fire) | tv_70617, tv_70618, tv_70619 | Family relationships, Production, Relationships | Confirm daughter’s full credited name, precise injury and guest performers. |
+| 07 Jul | [S11E38 Your Cheating Heart](https://www.tvmaze.com/episodes/232427/holby-city-11x38-your-cheating-heart) | tv_70620, tv_70621, tv_70622 | Guest cast, Medical cases, Patients | Confirm Milly's exact injury, Honeysuckle's treatment and guest credits. |
+| 14 Jul | [S11E39 Body Language](https://www.tvmaze.com/episodes/232428/holby-city-11x39-body-language) | tv_70623, tv_70624, tv_70625 | Medical cases, Patients, Production | Confirm Derek’s actor, precise cancer type and anxiety patient’s name and outcome. |
+| 21 Jul | [S11E40 A Glass Half Full](https://www.tvmaze.com/episodes/232429/holby-city-11x40-a-glass-half-full) | tv_70626, tv_70627, tv_70628 | Medical cases, Production | Confirm other clinical cases, guest credits and ongoing operative project. |
+| 28 Jul | [S11E41 Future Perfect](https://www.tvmaze.com/episodes/232430/holby-city-11x41-future-perfect) | tv_70629, tv_70630, tv_70631 | Medical history, Patients, Relationships | Confirm Lucy’s diagnosis, Rob and Marcie's actors and original operation outcome. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -634,10 +638,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70604–tv_70619: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70620–tv_70631: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 11 Episode 38, Your Cheating Heart, first broadcast 7 July 2009. Next candidate ID is tv_70620.
+2009, Pack 3010. Continue with Series 11 Episode 42, My Girl, first broadcast 4 August 2009. Next candidate ID is tv_70632.
