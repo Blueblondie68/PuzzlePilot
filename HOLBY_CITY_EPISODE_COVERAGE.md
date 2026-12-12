@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 63 questions · through 31 May |
+| 2011 | 3012 | 75 questions · through 28 June |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -674,6 +674,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 17 May | [S13E31 Step on Up](https://www.tvmaze.com/episodes/232527/holby-city-13x31-step-on-up) | tv_70911, tv_70912, tv_70913 | Hospital management, Patients, Production | Confirm grandmother's identity and diagnosis, guest cast and outcome. |
 | 24 May | [S13E32 A Greater Good](https://www.tvmaze.com/episodes/232528/holby-city-13x32-a-greater-good) | tv_70914, tv_70915 | Hospital management, Production | Confirm representative identity and individual cases, outcomes and guest credits. |
 | 31 May | [S13E33 Damage Control](https://www.tvmaze.com/episodes/232529/holby-city-13x33-damage-control) | tv_70916, tv_70917, tv_70918 | Medical ethics, Patients, Production | Confirm friend’s full name, guest actor and treatment outcome. |
+| 07 Jun | [S13E34 Rescue Me](https://www.tvmaze.com/episodes/232530/holby-city-13x34-rescue-me) | tv_70919, tv_70920, tv_70921 | Cast, Patients | Chantelle and Eddi debut verified; confirm Ian’s outcome and full guest cast. |
+| 14 Jun | [S13E35 All About Me](https://www.tvmaze.com/episodes/232531/holby-city-13x35-all-about-me) | tv_70922, tv_70923, tv_70924 | Medical cases, Production, Staff storylines | Eddi first full shift; confirm returning acquaintance and operative patient identity and outcome. |
+| 21 Jun | [S13E36 In Between Days](https://www.tvmaze.com/episodes/232532/holby-city-13x36-in-between-days) | tv_70925, tv_70926, tv_70927 | Family relationships, Production | Confirm individual clinical cases, original flashback footage credits and patient outcome. |
+| 28 Jun | [S13E37 The Bottom Line](https://www.tvmaze.com/episodes/232533/holby-city-13x37-the-bottom-line) | tv_70928, tv_70929, tv_70930 | Employment, Production, Relationships | Confirm visiting official, patient cases and outcomes, guest performers. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -793,10 +797,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70905–tv_70918: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70919–tv_70930: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 13 Episode 34, Rescue Me, first broadcast 7 June 2011. Next candidate ID is tv_70919.
+2011, Pack 3012. Continue with Series 13 Episode 38, Out on a Limb, first broadcast 5 July 2011. Next candidate ID is tv_70931.
