@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | 136 questions · through 31 July |
+| 2007 | 3008 | 151 questions · through 28 August |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -452,6 +452,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 17 Jul | [S09E40 The Long and Winding Road](https://www.tvmaze.com/episodes/232324/holby-city-9x40-the-long-and-winding-road) | tv_70291, tv_70292, tv_70293, tv_70294, tv_70295, tv_70296 | Guest cast, Medical cases, Music | Verify Kelly’s recovery, Mr Willox’s procedure and the other clinical outcomes. |
 | 24 Jul | [S09E41 The Q Word](https://www.tvmaze.com/episodes/232325/holby-city-9x41-the-q-word) | tv_70297, tv_70298 | Production, Relationships | Title differs between broadcaster listings (To Have and to Hold) and the series guide (The Q Word); verify original billing and detailed clinical outcomes. |
 | 31 Jul | [S09E42 Temporary Insanity](https://www.tvmaze.com/episodes/232326/holby-city-9x42-temporary-insanity) | tv_70299, tv_70300, tv_70301 | Career, Medical cases, Production | Verify the sequence of Lord Byrne’s illness with the original episode and detailed patient outcomes. |
+| 07 Aug | [S09E43 Bad Reputation](https://www.tvmaze.com/episodes/232327/holby-city-9x43-bad-reputation) | tv_70302, tv_70303, tv_70304, tv_70305 | Career, Funerals, Production | Verify wedding and funeral filming sites and exact guest patient details. |
+| 14 Aug | [S09E44 Damned If You Do](https://www.tvmaze.com/episodes/232328/holby-city-9x44-damned-if-you-do) | tv_70306, tv_70307, tv_70308, tv_70309 | Guest cast, Medical technology, Production, Relationships | Verify trial recruitment and other patient cases; guest credit confirmed. |
+| 21 Aug | [S09E45 Old Wounds](https://www.tvmaze.com/episodes/232329/holby-city-9x45-old-wounds) | tv_70310, tv_70311, tv_70312 | Career, Medical ethics, Production | Verify patient identity, clinical outcomes and guest credits. |
+| 28 Aug | [S09E46 Guilt by Association](https://www.tvmaze.com/episodes/232330/holby-city-9x46-guilt-by-association) | tv_70313, tv_70314, tv_70315, tv_70316 | Medical cases, Medical ethics, Production, Relationships | Verify Hannah’s treatment outcome and patient safeguarding details. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -477,10 +481,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70281–tv_70301: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70302–tv_70316: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 9 Episode 43, Bad Reputation, first broadcast 7 August 2007. Next candidate ID is tv_70302.
+2007, Pack 3008. Continue with Series 9 Episode 47, Friends Reunited, first broadcast 4 September 2007. Next candidate ID is tv_70317.
