@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 36 questions · through 29 March |
+| 2011 | 3012 | 49 questions · through 26 April |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -665,6 +665,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 15 Mar | [S13E22 Too Much Monkey Business](https://www.tvmaze.com/episodes/232518/holby-city-13x22-too-much-monkey-business) | tv_70885, tv_70886 | Production, Relationships | Confirm Oliver’s disclosure, patient cases and guest billing. |
 | 22 Mar | [S13E23 Clash of the Titans](https://www.tvmaze.com/episodes/232519/holby-city-13x23-clash-of-the-titans) | tv_70887, tv_70888 | Medical cases | Confirm young patient identity, clinical complication and guest performers. |
 | 29 Mar | [S13E24 Second Coming](https://www.tvmaze.com/episodes/232520/holby-city-13x24-second-coming) | tv_70889, tv_70890, tv_70891 | Births, Medical cases, Medical education | Ric operation successful; confirm Jess’s delivery details and additional patient cases. |
+| 05 Apr | [S13E25 Coming Second](https://www.tvmaze.com/episodes/232521/holby-city-13x25-coming-second) | tv_70892, tv_70893, tv_70894 | Career development, Patients, Relationships | Confirm dying patient and son identities, abuse case outcomes and guest actors. |
+| 12 Apr | [S13E26 Boy Valentine, Girl Valentine](https://www.tvmaze.com/episodes/232522/holby-city-13x26-boy-valentine-girl-valentine) | tv_70895, tv_70896, tv_70897, tv_70898 | Cast, Deaths, Medical education, Production | Train crash and Penny departure verified; local bank/Casualty search found no Penny Valentine overlap. Physical crash filming location unverified; death occurs off-screen. Confirm patient and guest credits. |
+| 19 Apr | [S13E27 Rebound](https://www.tvmaze.com/episodes/232523/holby-city-13x27-rebound) | tv_70899, tv_70900, tv_70901 | Cast, Medical ethics, Patients | Confirm protected witness name, clinical outcome and full guest billing. |
+| 26 Apr | [S13E28 Crossing the Line](https://www.tvmaze.com/episodes/232524/holby-city-13x28-crossing-the-line) | tv_70902, tv_70903, tv_70904 | Hospital management, Medical cases, Production | Confirm specific patient case, medical outcomes and guest performers. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -780,10 +784,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70879–tv_70891: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70892–tv_70904: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 13 Episode 25, Coming Second, first broadcast 5 April 2011. Next candidate ID is tv_70892.
+2011, Pack 3012. Continue with Series 13 Episode 29, Tunnel Vision, first broadcast 3 May 2011. Next candidate ID is tv_70905.
