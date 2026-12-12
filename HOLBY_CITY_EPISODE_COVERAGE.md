@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | Reserved |
+| 2012 | 3013 | 24 questions · through 31 January |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -705,6 +705,16 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 20 Dec | [S14E10 Half Empty](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_71008, tv_71009, tv_71010 | Medical training, Medical ethics, Production | Verify new F1 identity and surgical outcome. |
 | 27 Dec | [S14E11 Wise Men](https://en.wikipedia.org/wiki/Holby_City_series_14) | tv_71011, tv_71012, tv_71013, tv_71014 | Geography, Medical cases, Relationships, Cast | Verify operation outcome and filming locations. |
 
+## 2012 · Pack 3013
+
+| Date | Episode | Question IDs | Coverage | Outstanding research |
+| --- | --- | --- | --- | --- |
+| 03 Jan | [S14E12 When the Hangover Strikes](https://www.holby.tv/s14-e12-hc/) | tv_71015, tv_71016, tv_71017, tv_71018, tv_71019, tv_71020 | Patients, Medical cases, Staff storylines, New Year, Smoking cessation, Music | Verify Rachel’s diagnosis and mystery shopper identity. |
+| 10 Jan | [S14E13 Hide Your Love Away](https://www.holby.tv/s14-e13-hc/) | tv_71021, tv_71022, tv_71023, tv_71024, tv_71025 | Road traffic collisions, Family, Nursing, AAU, Music | Verify discharged patient and actor. |
+| 17 Jan | [S14E14 She's Electric](https://www.holby.tv/s14-e14-hc/) | tv_71026, tv_71027, tv_71028, tv_71029 | Nursing, Relationships, Hospital management, Music | Verify young patient and outcome. |
+| 24 Jan | [S14E15 Butterflies](https://www.holby.tv/s14-e15-hc/) | tv_71030, tv_71031, tv_71032, tv_71033 | Medical ethics, Hospital funding, Medical training, Private healthcare | Verify consent resolution and writer name order. |
+| 31 Jan | [S14E16 Here and Now](https://www.holby.tv/s14-e16-hc/) | tv_71034, tv_71035, tv_71036, tv_71037, tv_71038 | Medical cases, Relationships, Family, Medical training, Production | Verify Jez’s diagnosis and Frieda’s result. |
+
 ## Comprehensive tagging and subject eligibility
 
 12 December 2026 · tv_70060–tv_70064: individually reviewed primary programme, UK year, decade, series, episode, relevant people, roles and storyline or production classifications. Related people are distinguished from primary programme. No genuine cross-programme co-subjects, seasonal, picture or missing-word tags apply to these five questions. Each answer is distinct from the primary programme; character, actor and director answer tags are related only and must be excluded from subject selection where they reveal the answer. Selected episode title also reveals none of these answers. Runtime subject-filter testing remains pending deployment. Existing 1,379 questions require individual retrospective tag and eligibility review before programme sign-off.
@@ -880,10 +890,41 @@ Episode and date checked against the series guide. Related names and answer-bear
 | tv_71013 | Relationships | Chrissie Williams, Dan Hamilton, Sacha Levy | Holby City only |
 | tv_71014 | Cast | Frieda Petrenko, Actor: Olga Fedori | Holby City only |
 
+### January 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71015 | Patients | Rachel, Eddi McKee | Keep answer-bearing names out of selection |
+| tv_71016 | Medical cases | Oliver Valentine, Dan Hamilton | Programme and episode safe |
+| tv_71017 | Staff storylines | Oliver Valentine, Dan Hamilton | Programme and episode safe |
+| tv_71018 | New Year | Sahira Shah | Programme and episode safe |
+| tv_71019 | Smoking cessation | Greg Douglas | Programme and episode safe |
+| tv_71020 | Music | CeeLo Green, Forget You | Keep answer-bearing names out of selection |
+| tv_71021 | Road traffic collisions | Greg Douglas, Elliot Hope | Keep answer-bearing names out of selection |
+| tv_71022 | Family | Sahira Shah, Greg Douglas, Indy | Programme and episode safe |
+| tv_71023 | Nursing | Chantelle Lane | Programme and episode safe |
+| tv_71024 | AAU | Luc Hemingway, Eddi McKee, Frieda Petrenko | Keep answer-bearing names out of selection |
+| tv_71025 | Music | Your Song, Kate Walsh | Keep answer-bearing names out of selection |
+| tv_71026 | Nursing | Eddi McKee, Luc Hemingway | Programme and episode safe |
+| tv_71027 | Relationships | Sahira Shah, Greg Douglas | Programme and episode safe |
+| tv_71028 | Hospital management | Henrik Hanssen, Ric Griffin | Keep answer-bearing names out of selection |
+| tv_71029 | Music | Take That, Greatest Day | Keep answer-bearing names out of selection |
+| tv_71030 | Medical ethics | Ric Griffin | Programme and episode safe |
+| tv_71031 | Hospital funding | Greg Douglas, Sahira Shah | Programme and episode safe |
+| tv_71032 | Medical training | Frieda Petrenko, Michael Spence | Keep answer-bearing names out of selection |
+| tv_71033 | Private healthcare | Michael Spence, Frieda Petrenko | Programme and episode safe |
+| tv_71034 | Medical cases | Jez Atkins, Frieda Petrenko | Keep answer-bearing names out of selection |
+| tv_71035 | Relationships | Chrissie Williams, Sacha Levy, Australia | Keep answer-bearing names out of selection |
+| tv_71036 | Family | Sahira Shah, Rafi Raza | Programme and episode safe |
+| tv_71037 | Medical training | Frieda Petrenko, Henrik Hanssen | Keep answer-bearing names out of selection |
+| tv_71038 | Production | David Innes Edwards, The Best Man | Keep answer-bearing names out of selection |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S14E12 When the Hangover Strikes, 3 January 2012. Next candidate ID is tv_71015.
+2012, Pack 3013. S14E17 The Best Man, 7 February 2012. Next candidate ID is tv_71039.
