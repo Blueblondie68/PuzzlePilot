@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | 112 questions · through 26 August |
+| 2008 | 3009 | 127 questions · through 30 September |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -512,6 +512,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 05 Aug | [S10E44 Eighteen and a Half](https://www.tvmaze.com/episodes/232380/holby-city-10x44-eighteen-and-a-half) | tv_70477, tv_70478, tv_70479 | Mental health, Patients, Pregnancy | Confirm guest performers, newborn names and medical outcomes. |
 | 12 Aug | [S10E45 The Devil and the Deep Blue Sea](https://www.tvmaze.com/episodes/232381/holby-city-10x45-the-devil-and-the-deep-blue-sea) | tv_70480, tv_70481, tv_70482 | Medical cases, Pregnancy | Confirm Professor Adler’s actor, asthma patient identity and outcome. |
 | 26 Aug | [S10E46 Hope, Faith and Charity](https://www.tvmaze.com/episodes/232382/holby-city-10x46-hope-faith-and-charity) | tv_70483, tv_70484, tv_70485, tv_70486 | Charity, Deaths, Pregnancy | Confirm Leo’s cause of death, Randall’s actor and additional patient cases. |
+| 02 Sep | [S10E47 To Govern a Kingdom](https://www.tvmaze.com/episodes/232383/holby-city-10x47-to-govern-a-kingdom) | tv_70487, tv_70488, tv_70489, tv_70490 | Guest cast, Nursing, Patients, Weddings | Dona Croll credited; confirm transplant patient identity and outcome. |
+| 09 Sep | [S10E48 Whatever It Takes](https://www.tvmaze.com/episodes/232384/holby-city-10x48-whatever-it-takes) | tv_70491, tv_70492 | Family relationships, Patients | Confirm Donna’s patient diagnosis and guest billing. |
+| 16 Sep | [S10E49 Separate Lives](https://www.tvmaze.com/episodes/232385/holby-city-10x49-separate-lives) | tv_70493, tv_70494, tv_70495 | Departures, Medical cases, Relationships | Confirm original guest cast and final clinical outcomes; Lola’s departure. |
+| 23 Sep | [S10E50 Leave It to God](https://www.tvmaze.com/episodes/232386/holby-city-10x50-leave-it-to-god) | tv_70496, tv_70497, tv_70498 | Pregnancy, Production, Staff storylines | Confirm Paul’s performer, additional clinical cases and guest cast. |
+| 30 Sep | [S10E51 No Breaks on the Midnight Express (1)](https://www.tvmaze.com/episodes/232387/holby-city-10x51-no-breaks-on-the-midnight-express-1) | tv_70499, tv_70500, tv_70501 | Patients, Relationships, Surgery | Regional broadcast date discrepancy: series table lists 29 September, TVmaze and holby.tv list 30 September; confirm original schedules. Guest cast and full surgical outcome outstanding. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -563,10 +568,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70477–tv_70486: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70487–tv_70501: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 10 Episode 47, To Govern a Kingdom, first broadcast 2 September 2008. Next candidate ID is tv_70487.
+2008, Pack 3009. Continue with Series 10 Episode 52, No Breaks on the Midnight Express (Part 2), first broadcast 1 October 2008. Next candidate ID is tv_70502.
