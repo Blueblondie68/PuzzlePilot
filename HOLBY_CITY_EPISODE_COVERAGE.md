@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 114 questions · through 27 September |
+| 2011 | 3012 | 126 questions · through 25 October |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -691,6 +691,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 13 Sep | [S13E48 Night Cover](https://www.tvmaze.com/episodes/232544/holby-city-13x48-night-cover) | tv_70961, tv_70962, tv_70963 | Music, Nursing, Staff storylines | Confirm Stephen’s actor and young patient’s name and outcome; writer attribution conflicts, held. |
 | 20 Sep | [S13E49 Broken](https://www.tvmaze.com/episodes/232545/holby-city-13x49-broken) | tv_70964, tv_70965, tv_70966 | Music, Patients | Confirm implant patient identity, Josh’s girlfriend and other guest cast. |
 | 27 Sep | [S13E50 Everything to Play For](https://www.tvmaze.com/episodes/232546/holby-city-13x50-everything-to-play-for) | tv_70967, tv_70968, tv_70969 | Medical cases, Medical ethics, Music | Confirm implant type, Josh’s clinical outcome and additional guest credits. |
+| 04 Oct | [S13E51 Oliver Twists](https://www.tvmaze.com/episodes/232547/holby-city-13x51-oliver-twists) | tv_70970, tv_70971, tv_70972 | Medical cases, Patients, Production | Confirm couple’s identities, guest actors, and exact patient outcome. |
+| 11 Oct | [S13E52 PS Elliot](https://www.tvmaze.com/episodes/232548/holby-city-13x52-ps-elliot) | tv_70973, tv_70974, tv_70975 | Music, Patients, Relationships | Confirm Sunil’s ultimate clinical outcome, crash filming site and full guest cast. |
+| 18 Oct | [S14E01 Keep On Keeping On](https://www.tvmaze.com/episodes/232549/holby-city-14x01-keep-on-keeping-on) | tv_70976, tv_70977, tv_70978 | Hospital management, Nursing, Production | Confirm patient case and Elizabeth family details, additional credits. |
+| 25 Oct | [S14E02 Culture Shock](https://www.tvmaze.com/episodes/232550/holby-city-14x02-culture-shock) | tv_70979, tv_70980, tv_70981 | Cast, Production, Staff storylines | Confirm scan diagnosis, patient outcome and guest performers. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -818,10 +822,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70958–tv_70969: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70970–tv_70981: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 13 Episode 51, Oliver Twists, first broadcast 4 October 2011. Next candidate ID is tv_70970.
+2011, Pack 3012. Continue with Series 14 Episode 3, Shame, first broadcast 1 November 2011. Next candidate ID is tv_70982.
