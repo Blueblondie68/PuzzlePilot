@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | 151 questions · through 25 November |
+| 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -525,6 +525,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 11 Nov | [S11E04 We Said Some Things](https://www.tvmaze.com/episodes/232393/holby-city-11x04-we-said-some-things) | tv_70517, tv_70518 | Births, Medical research | Baby delivered successfully; confirm operative patient and outcome, guest credits. |
 | 18 Nov | [S11E05 Cutting the Cord](https://www.tvmaze.com/episodes/232394/holby-city-11x05-cutting-the-cord) | tv_70519, tv_70520, tv_70521, tv_70522 | Births, Character debuts, Hospital facilities, Staff deaths | Confirm Rachel's debut discrepancy (other listings say episode 6); episode synopsis explicitly gives first day. Confirm collapsed guest identity and full billing. |
 | 25 Nov | [S11E06 The Weaker Sex](https://www.tvmaze.com/episodes/232395/holby-city-11x06-the-weaker-sex) | tv_70523, tv_70524, tv_70525 | Patients, Production, Relationships | Confirm children's identities, medical diagnoses and outcomes and guest performers. |
+| 02 Dec | [S11E07 About Last Night](https://www.tvmaze.com/episodes/232396/holby-city-11x07-about-last-night) | tv_70526, tv_70527, tv_70528 | Family relationships, Patients, Sport | Confirm Kieron’s original billing and accident patients’ identities and outcomes. |
+| 09 Dec | [S11E08 Sweet Bitter Love](https://www.tvmaze.com/episodes/232397/holby-city-11x08-sweet-bitter-love) | tv_70529, tv_70530, tv_70531 | Departures, Music, Patients | Kyla departure confirmed; further guest credits and Michelle’s treatment outcome outstanding. |
+| 16 Dec | [S11E09 This Be the Verse](https://www.tvmaze.com/episodes/232398/holby-city-11x09-this-be-the-verse) | tv_70532, tv_70533 | Christmas, Patients | Confirm Callie’s diagnosis and subsequent recovery, adoptive parents’ identities. |
+| 23 Dec | [S11E10 Maria's Christmas Carol](https://www.tvmaze.com/episodes/232399/holby-city-11x10-marias-christmas-carol) | tv_70534, tv_70535, tv_70536 | Christmas | Christmas special; confirm ghost performers, regional transmission date (22/23 December listings differ), further production credits. |
+| 30 Dec | [S11E11 Not in the Stars](https://www.tvmaze.com/episodes/232400/holby-city-11x11-not-in-the-stars) | tv_70537, tv_70538 | Patients, Production | Confirm missing patient identity, condition, outcome and guest credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -582,10 +587,14 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70514–tv_70525: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70526–tv_70538: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
+2008 awards: tv_70539 — BAFTA Continuing Drama win confirmed by official winners release and award register; primary programme, award, year and category tags individually reviewed. Answer-identifying category tag is not a primary subject. Runtime filtering remains unverified.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 11 Episode 7, About Last Night, first broadcast 2 December 2008. Next candidate ID is tv_70526.
+2009, Pack 3010 (subject to allocation recheck). Continue with Series 11 Episode 12, No Word of Farewell, first broadcast 6 January 2009. Next candidate ID is tv_70540.
