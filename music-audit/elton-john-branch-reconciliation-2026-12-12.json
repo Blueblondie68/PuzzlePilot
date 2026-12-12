@@ -252,5 +252,252 @@
     "Reconcile useful tag variants with canonical terminology, maintaining both source versions and existing question IDs.",
     "Confirm picture eligibility and outstanding source metadata; runtime tests after deployment.",
     "Complete remaining branch comparisons and legacy questions reconciliation."
-  ]
+  ],
+  "resolution": {
+    "date": "2026-12-12",
+    "status": "Individual content eligibility proposals; tag integration, wording duplicate review and runtime testing pending",
+    "records": [
+      {
+        "id": "music_22103",
+        "proposedNamedEltonEligibility": "eligible_with_context_revision",
+        "proposedPrimarySubject": "Elton John",
+        "reason": "Mr. Bloe covered two compositions whose demos are included in Elton's Jewel Box; explicitly establish the songwriter connection.",
+        "proposedQuestion": "Which band covered the two early Elton John and Bernie Taupin songs 71-75 New Oxford Street and Get Out of This Town on a 1971 single?",
+        "additionalEvidence": "https://www.eltonjohn.com/stories/jewel-box-rarities",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22197",
+        "proposedNamedEltonEligibility": "hold_related_only",
+        "proposedPrimarySubject": "Lil Nas X",
+        "reason": "Album-level nomination is not Elton's individual recording or award.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22203",
+        "proposedNamedEltonEligibility": "hold_related_only",
+        "proposedPrimarySubject": "2Pac",
+        "reason": "Video director credit is incidental to sampled performer; agrees with existing sample policy.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22204",
+        "proposedNamedEltonEligibility": "eligible_with_context_revision",
+        "proposedPrimarySubject": "Ironik / Chipmunk / Elton John",
+        "reason": "Official Charts credits all three on the charting single.",
+        "proposedQuestion": "Which two British rappers were credited alongside Elton John on the 2009 UK Top 3 version of Tiny Dancer?",
+        "additionalEvidence": "https://www.officialcharts.com/artist/5520/ironik-chipmunk-elton-john/",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21925",
+        "proposedNamedEltonEligibility": "eligible_with_context_revision",
+        "proposedPrimarySubject": "Elton John",
+        "reason": "Nominations directly concern his compositions.",
+        "proposedQuestion": "How many songs composed by Elton John for The Lion King were nominated for Best Original Song at the 1995 Oscars?",
+        "additionalEvidence": "https://www.oscars.org/oscars/ceremonies/1995",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21938",
+        "proposedNamedEltonEligibility": "eligible_with_context_revision",
+        "proposedPrimarySubject": "Elton John",
+        "reason": "Specific song on official Elton John and Tim Rice concept album.",
+        "proposedQuestion": "Which two singers performed Easy as Life on Elton John and Tim Rice's 1999 Aida concept album?",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21941",
+        "proposedNamedEltonEligibility": "eligible_with_context_revision",
+        "proposedPrimarySubject": "Elton John",
+        "reason": "Specific song on official Elton John and Tim Rice concept album.",
+        "proposedQuestion": "Which American vocal group recorded Not Me for Elton John and Tim Rice's 1999 Aida concept album?",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21942",
+        "proposedNamedEltonEligibility": "eligible_with_context_revision",
+        "proposedPrimarySubject": "Elton John",
+        "reason": "Specific song on official Elton John and Tim Rice concept album.",
+        "proposedQuestion": "Which country singer recorded Amneris' Letter for Elton John and Tim Rice's 1999 Aida concept album?",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21943",
+        "proposedNamedEltonEligibility": "eligible_with_context_revision",
+        "proposedPrimarySubject": "Elton John",
+        "reason": "Specific song on official Elton John and Tim Rice concept album.",
+        "proposedQuestion": "Which singer performed Like Father, Like Son on Elton John and Tim Rice's 1999 Aida concept album?",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21947",
+        "proposedNamedEltonEligibility": "eligible_with_context_revision",
+        "proposedPrimarySubject": "Elton John",
+        "reason": "Grammy credits Elton as winning composer, so direct personal award achievement.",
+        "proposedQuestion": "Which Grammy category did the original Broadway cast recording of Elton John and Tim Rice's Aida win in 2001?",
+        "additionalEvidence": "https://www.grammy.com/albums/elton-john-tim-rices-aida/",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21950",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Aida",
+        "reason": "Actor's individual Tony Award.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21951",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "The Muse",
+        "reason": "Film direction, not soundtrack composition.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21978",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Billy Elliot the Musical",
+        "reason": "Theatre opening venue, not composition.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21997",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Billy Elliot the Musical",
+        "reason": "Orchestrator credit, not Elton's composition credit.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_21998",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Billy Elliot the Musical",
+        "reason": "Cast album recording facility; no direct Elton session established.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22001",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Billy Elliot the Musical",
+        "reason": "Performers' individual Olivier award.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22002",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Lestat",
+        "reason": "Literary source authorship, not composition.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22003",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Lestat",
+        "reason": "Librettist credit distinct from composition.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22004",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Lestat",
+        "reason": "Broadway venue.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22005",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Lestat",
+        "reason": "Cast identity.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22006",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Lestat",
+        "reason": "Costume designer nomination.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22007",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Lestat",
+        "reason": "Actor nomination.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22213",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Billy Elliot the Musical",
+        "reason": "Performers' individual Tony award.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22216",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Tammy Faye",
+        "reason": "Premiere venue.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22217",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Tammy Faye",
+        "reason": "Stage director credit.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22218",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Tammy Faye",
+        "reason": "Cast identity.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22219",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Tammy Faye",
+        "reason": "London cast identity.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      },
+      {
+        "id": "music_22220",
+        "proposedNamedEltonEligibility": "hold_cross_category",
+        "proposedPrimarySubject": "Tammy Faye",
+        "reason": "Broadway cast identity.",
+        "retainMixedEligibility": true,
+        "runtimeTest": "pending"
+      }
+    ],
+    "counts": {
+      "eligibleAfterContextRevision": 8,
+      "holdRelatedOrCrossCategory": 20
+    },
+    "policy": "For held questions retain relevant title, person, award, category and source tags but classify Elton as related only. No original questions, answers or tags changed. Eligible proposals require review of revised stems and corresponding role tags."
+  }
 }
