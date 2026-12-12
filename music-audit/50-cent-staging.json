@@ -8056,8 +8056,181 @@
         "runtimeTest": "pending"
       },
       "outstanding": [
-        "Review two original records in Pack 859 and relevant overlap in Pack 870.",
+        "Indexed legacy and related questions reviewed in validation.legacyComprehensiveTaggingReview; proposed changes not applied to master.",
         "Runtime eligibility, independent factual/semantic coverage and visual asset verification pending."
+      ]
+    },
+    "legacyComprehensiveTaggingReview": {
+      "date": "2026-12-12",
+      "scope": "All two indexed original music questions in Pack 859 and one acting crossover in Pack 870. Two additional matches were distractor-only and excluded (music_19853, film_9475). Targeted related-pack review, not exhaustive whole-bank or fresh factual verification.",
+      "reviewedCount": 3,
+      "originalReviewed": 2,
+      "crossoverReviewed": 1,
+      "sources": [
+        {
+          "pack": 859,
+          "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+          "sourceRecordCount": 164
+        },
+        {
+          "pack": 870,
+          "sourceBlobSha": "e4efde8e88e1837c9a850e7a8b3840bd12f3cf37",
+          "sourceRecordCount": 98
+        }
+      ],
+      "records": [
+        {
+          "pack": 859,
+          "id": "music_19822",
+          "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+          "question": "Which rapper features on The Realist Killaz, the closing track on the Resurrection soundtrack?",
+          "answers": [
+            "50 Cent",
+            "Ludacris",
+            "Nelly",
+            "Ja Rule"
+          ],
+          "correctAnswer": "50 Cent",
+          "category": "Music",
+          "originalTags": [
+            "Music",
+            "2Pac",
+            "Artist: 2Pac",
+            "Collaborations",
+            "Source: https://www.qobuz.com/gb-en/album/resurrection-2pac/z7u3gino0e3gc"
+          ],
+          "proposedTags": [
+            "Music",
+            "2Pac",
+            "Artist: 2Pac",
+            "Collaborations",
+            "Source: https://www.qobuz.com/gb-en/album/resurrection-2pac/z7u3gino0e3gc",
+            "Primary subject: 2Pac",
+            "Co-subject artist: 50 Cent",
+            "Song: The Realist Killaz",
+            "Album: Resurrection soundtrack",
+            "Film: Tupac: Resurrection",
+            "Film soundtracks",
+            "Hip-hop",
+            "Guest vocals"
+          ],
+          "primarySubject": "2Pac",
+          "coSubjects": [
+            "50 Cent"
+          ],
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "2Pac": "eligible_on_content_review",
+            "50 Cent": "exclude_answer_giveaway"
+          },
+          "reason": "Genuine recording collaboration; 50 Cent is the correct answer.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 859,
+          "id": "music_19825",
+          "sourceBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b",
+          "question": "Which group features on the 2004 version of the title track of Loyal to the Game?",
+          "answers": [
+            "Outlawz",
+            "Public Enemy",
+            "D12",
+            "G-Unit"
+          ],
+          "correctAnswer": "G-Unit",
+          "category": "Music",
+          "originalTags": [
+            "Music",
+            "2Pac",
+            "Artist: 2Pac",
+            "Collaborations",
+            "Source: https://www.amoeba.com/loyal-to-the-game-cd-2pac/albums/88719/"
+          ],
+          "proposedTags": [
+            "Music",
+            "2Pac",
+            "Artist: 2Pac",
+            "Collaborations",
+            "Source: https://www.amoeba.com/loyal-to-the-game-cd-2pac/albums/88719/",
+            "Primary subject: 2Pac",
+            "Co-subject artist: G-Unit",
+            "Related artist: 50 Cent",
+            "Song: Loyal to the Game",
+            "Album: Loyal to the Game",
+            "Hip-hop",
+            "Guest vocals",
+            "2004",
+            "2000s"
+          ],
+          "primarySubject": "2Pac",
+          "coSubjects": [
+            "G-Unit"
+          ],
+          "relatedConnections": [
+            "Related artist: 50 Cent"
+          ],
+          "namedArtistEligibility": {
+            "2Pac": "eligible_on_content_review",
+            "G-Unit": "exclude_answer_giveaway",
+            "50 Cent": "hold"
+          },
+          "reason": "Group credit, not specifically an individual 50 Cent credit in the question. G-Unit is the correct answer.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 870,
+          "id": "film_9474",
+          "sourceBlobSha": "e4efde8e88e1837c9a850e7a8b3840bd12f3cf37",
+          "question": "In Expend4bles, who plays Easy Day?",
+          "answers": [
+            "Jacob Scipio",
+            "Randy Couture",
+            "50 Cent",
+            "Tony Jaa"
+          ],
+          "correctAnswer": "50 Cent",
+          "category": "Film",
+          "originalTags": [
+            "The Expendables franchise",
+            "Film: Expend4bles",
+            "2023",
+            "Action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Expend4bles"
+          ],
+          "proposedTags": [
+            "The Expendables franchise",
+            "Film: Expend4bles",
+            "2023",
+            "Action",
+            "Cast",
+            "Source: https://en.wikipedia.org/wiki/Expend4bles",
+            "Primary subject: Expend4bles",
+            "Related performer: 50 Cent",
+            "Music",
+            "Hip-hop",
+            "American music",
+            "Acting",
+            "Person: 50 Cent",
+            "Character: Easy Day",
+            "2020s"
+          ],
+          "primarySubject": "Expend4bles",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related performer: 50 Cent"
+          ],
+          "namedArtistEligibility": {
+            "Expend4bles": "eligible_on_content_review",
+            "50 Cent": "exclude_answer_giveaway"
+          },
+          "reason": "Direct acting connection; 50 Cent is the correct answer. Film category remains unchanged; cross-category tags proposed for appropriate broader selection.",
+          "runtimeTest": "pending"
+        }
+      ],
+      "status": "Content-level proposals recorded in staging only; master unchanged.",
+      "outstanding": [
+        "Apply and test role-based eligibility and cross-category selection on integration; independent factual/semantic and visual asset verification remain pending."
       ]
     }
   },
