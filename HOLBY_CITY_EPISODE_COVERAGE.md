@@ -19,7 +19,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
-| 2010 | 3011 | 119 questions · through 28 September |
+| 2010 | 3011 | 131 questions · through 26 October |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
@@ -634,6 +634,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Sep | [S12E51 A Failure to Communicate](https://www.tvmaze.com/episodes/232492/holby-city-12x51-a-failure-to-communicate) | tv_70809, tv_70810, tv_70811 | Career development, Production, Staff storylines | Confirm disputed patient identity, clinical outcome and guest credits. |
 | 21 Sep | [S12E52 Test Results](https://www.tvmaze.com/episodes/232493/holby-city-12x52-test-results) | tv_70812, tv_70813, tv_70814 | Hospital management, Production, Religion | Confirm injured doctor and patient identity, outcome, guest performers. |
 | 28 Sep | [S12E53 Long Night's Journey into Day](https://www.tvmaze.com/episodes/232494/holby-city-12x53-long-nights-journey-into-day) | tv_70815, tv_70816, tv_70817 | Hospital management, Medical cases, Medical ethics | Confirm liver case identities and outcome, temporary nurse actor. Writer attribution differs between series guide and episode list; hold. |
+| 05 Oct | [S12E54 Revelations](https://www.tvmaze.com/episodes/232495/holby-city-12x54-revelations) | tv_70818, tv_70819, tv_70820 | Pregnancy, Production, Staff storylines | Confirm patient details and guest cast. |
+| 12 Oct | [S12E55 Misfit Love](https://www.tvmaze.com/episodes/232496/holby-city-12x55-misfit-love) | tv_70821, tv_70822, tv_70823 | Cast, Hospital management, Production | Linden death and actor departure confirmed; verify exact patient identities and guest billing. |
+| 19 Oct | [S13E01 Shifts](https://www.tvmaze.com/episodes/232497/holby-city-13x01-shifts) | tv_70824, tv_70825, tv_70826 | Cast, Hospital management, Production | Hanssen debut verified. Holby.tv entry mislabels title/date; TVmaze and series list agree. Confirm patient cases. |
+| 26 Oct | [S13E02 The Short Straw](https://www.tvmaze.com/episodes/232498/holby-city-13x02-the-short-straw) | tv_70827, tv_70828, tv_70829 | Hospital management, Music, Redundancy | Confirm additional clinical cases, outcomes and guest credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -737,10 +741,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70806–tv_70817: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70818–tv_70829: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2010, Pack 3011. Continue with Series 12 Episode 54, Revelations, first broadcast 5 October 2010. Next candidate ID is tv_70818.
+2010, Pack 3011. Continue with Series 13 Episode 3, Tough, Love, first broadcast 2 November 2010. Next candidate ID is tv_70830.
