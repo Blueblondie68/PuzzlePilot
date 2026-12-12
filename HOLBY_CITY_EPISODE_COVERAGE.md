@@ -19,7 +19,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
-| 2010 | 3011 | 67 questions · through 25 May |
+| 2010 | 3011 | 76 questions · through 15 June |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
@@ -616,6 +616,9 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 18 May | [S12E33 Time and Tide (1)](https://www.tvmaze.com/episodes/232474/holby-city-12x33-time-and-tide-1) | tv_70757, tv_70758, tv_70759 | Disasters, Nursing, Patients | Confirm flood filming location and other guest actors and outcomes. |
 | 19 May | [S12E34 Time and Tide (2)](https://www.tvmaze.com/episodes/232475/holby-city-12x34-time-and-tide-2) | tv_70760, tv_70761, tv_70762 | Childcare, Departures, Medical cases | Maria departure, Mia rescue and Elaine complication verified; confirm physical flood filming sites and guest cast. |
 | 25 May | [S12E35 Brutally Frank](https://www.tvmaze.com/episodes/232476/holby-city-12x35-brutally-frank) | tv_70763, tv_70764, tv_70765 | Cast, Character debuts, Hospital management | 24/25 May regional date discrepancy; confirm surgical outcomes and additional guest billing. |
+| 01 Jun | [S12E36 Taking Over](https://www.tvmaze.com/episodes/232477/holby-city-12x36-taking-over) | tv_70766, tv_70767, tv_70768 | Medical cases, Medical professions, Production | Confirm exact conflicting advice and Jac’s complicated patient case, guest credits. |
+| 08 Jun | [S12E37 Cross My Heart](https://www.tvmaze.com/episodes/232478/holby-city-12x37-cross-my-heart) | tv_70769, tv_70770, tv_70771 | Patient deaths, Pregnancy, Transplants | Confirm transplant patient outcome and actor, Elaine’s complete clinical record, 7/8 June scheduling. |
+| 15 Jun | [S12E38 Thursday's Child](https://www.tvmaze.com/episodes/232479/holby-city-12x38-thursdays-child) | tv_70772, tv_70773, tv_70774 | Medical cases, Patients, Pregnancy | Confirm counsellor name and performer, sibling rivalry patient identity and outcome. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -711,10 +714,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70751–tv_70765: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70766–tv_70774: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2010, Pack 3011. Continue with Series 12 Episode 36, Taking Over, first broadcast 1 June 2010. Next candidate ID is tv_70766.
+2010, Pack 3011. Continue with Series 12 Episode 39, Fool's Gold, first broadcast 1 July 2010. Next candidate ID is tv_70775.
