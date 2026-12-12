@@ -19,7 +19,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
-| 2010 | 3011 | Reserved |
+| 2010 | 3011 | 12 questions · through 27 January |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
@@ -589,6 +589,15 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 22 Dec | [S12E11 Stand by Me](https://www.tvmaze.com/episodes/232452/holby-city-12x11-stand-by-me) | tv_70692, tv_70693, tv_70694, tv_70695 | Christmas | Amy Shiels verified; confirm priest’s actor, dying mother's details and exact Christmas filming locations. |
 | 29 Dec | [S12E12 Resolutions](https://www.tvmaze.com/episodes/232453/holby-city-12x12-resolutions) | tv_70696, tv_70697, tv_70698 | Hospital management, Patient deaths, Production | Lauren arrested; confirm emergency patient identity, outcome and additional guest performers. |
 
+## 2010 · Pack 3011
+
+| Date | Episode | Question IDs | Coverage | Outstanding research |
+| --- | --- | --- | --- | --- |
+| 05 Jan | [S12E13 Talk to Me](https://www.tvmaze.com/episodes/232454/holby-city-12x13-talk-to-me) | tv_70699, tv_70700, tv_70701 | Cast, Pregnancy, Staff discipline | 5 January supported by episode and character sources; TVmaze gives 6 January. Confirm regional schedule and other case outcomes. |
+| 12 Jan | [S12E14 A Glorious Reunion](https://www.tvmaze.com/episodes/232455/holby-city-12x14-a-glorious-reunion) | tv_70702, tv_70703, tv_70704 | Departures, Family relationships, Medical cases | Holby.tv entry has incorrect title/date header, synopsis corroborated by series guide and TV Guide. Confirm cast and long-term patient outcome. |
+| 19 Jan | [S12E15 Stop All the Clocks](https://www.tvmaze.com/episodes/232456/holby-city-12x15-stop-all-the-clocks) | tv_70705, tv_70706, tv_70707 | Nursing, Production, Staff storylines | 19 January in series guide; TVmaze and holby.tv give 26 January. Confirm regional scheduling, specific patient case and guest cast. |
+| 27 Jan | [S12E16 Promises](https://www.tvmaze.com/episodes/232457/holby-city-12x16-promises) | tv_70708, tv_70709, tv_70710 | Adoption, Cast, Patients | Confirm Patti and Mia casting, stroke details and other patients. |
+
 ## Comprehensive tagging and subject eligibility
 
 12 December 2026 · tv_70060–tv_70064: individually reviewed primary programme, UK year, decade, series, episode, relevant people, roles and storyline or production classifications. Related people are distinguished from primary programme. No genuine cross-programme co-subjects, seasonal, picture or missing-word tags apply to these five questions. Each answer is distinct from the primary programme; character, actor and director answer tags are related only and must be excluded from subject selection where they reveal the answer. Selected episode title also reveals none of these answers. Runtime subject-filter testing remains pending deployment. Existing 1,379 questions require individual retrospective tag and eligibility review before programme sign-off.
@@ -673,10 +682,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70683–tv_70698: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70699–tv_70710: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2010, Pack 3011 (subject to allocation recheck). Continue with Series 12 Episode 13, Talk to Me, first broadcast 5 January 2010. Next candidate ID is tv_70699.
+2010, Pack 3011. Continue with Series 12 Episode 17, ...And the Devil Makes Three, first broadcast 2 February 2010. Next candidate ID is tv_70711.
