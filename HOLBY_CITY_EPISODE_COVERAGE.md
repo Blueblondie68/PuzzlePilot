@@ -15,7 +15,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
-| 2006 | 3007 | 151 questions · through 22 August |
+| 2006 | 3007 | 176 questions · through 12 September |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
@@ -394,6 +394,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 08 Aug | [S08E41 Metamorphosis](https://www.tvmaze.com/episodes/232273/holby-city-8x41-metamorphosis) | tv_70065, tv_70066, tv_70067, tv_70068, tv_70069 | Career, Guest cast, Medical cases, Production, Relationships | Verify the dancer’s identity and surgical outcome, the father’s care arrangement and the appeal venue. |
 | 15 Aug | [S08E42 Team Holby](https://www.tvmaze.com/episodes/232274/holby-city-8x42-team-holby) | tv_70070, tv_70071, tv_70072, tv_70073 | Guest cast, Medical storylines, Production | Verify the individual cases, cancer treatment decisions and surgical outcomes. |
 | 22 Aug | [S08E43 Horses to Water](https://www.tvmaze.com/episodes/232275/holby-city-8x43-horses-to-water) | tv_70074, tv_70075, tv_70076, tv_70077, tv_70078, tv_70079 | Career, Guest cast, Medical cases, Relationships | Verify Bridie’s final post-mortem findings and Margaret’s exact treatment outcome. |
+| 29 Aug | [S08E44 Bad Blood](https://www.tvmaze.com/episodes/232276/holby-city-8x44-bad-blood) | tv_70080, tv_70081, tv_70082, tv_70083, tv_70084, tv_70085, tv_70086 | Guest cast, Medical cases, Patient outcomes, Relationships | Verify Jerry’s recovery and Guy’s tumour pathology. |
+| 05 Sep | [S08E45 Nothing Ventured, Nothing Lost](https://www.tvmaze.com/episodes/232277/holby-city-8x45-nothing-ventured-nothing-lost) | tv_70087, tv_70088, tv_70089, tv_70090, tv_70091, tv_70092, tv_70093 | Family, Medical cases, Relationships, Staff storylines | Verify crash filming location and individual casualties’ outcomes. |
+| 06 Sep | [S08E46 Better the Devil You Know](https://www.tvmaze.com/episodes/232278/holby-city-8x46-better-the-devil-you-know) | tv_70094, tv_70095, tv_70096, tv_70097, tv_70098 | Guest cast, Medical cases, Medical storylines, Patient outcomes | Verify Kim’s postoperative outcome and the other guest patient cases. |
+| 13 Sep | [S08E47 Star Maker](https://www.tvmaze.com/episodes/232279/holby-city-8x47-star-maker) | tv_70099, tv_70100, tv_70101, tv_70102, tv_70103, tv_70104 | Departures, Medical cases, Patient outcomes | Verify the transplant’s later outcome and picnic filming site. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2006). The result is already tested in Casualty Pack 1178, which names Holby City among the nominees.
 
@@ -403,10 +407,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70065–tv_70079: each question reviewed for primary programme, episode, year, decade, individually relevant people, medical or production detail, and incidental location where applicable. Related subjects are distinguished and answer-identifying tags must not be eligible quiz subjects. Neither the programme nor episode title reveals any answer. No applicable co-subjects, picture or missing-word classifications. Runtime eligibility testing remains pending.
 
+12 December 2026 · tv_70080–tv_70104: each question reviewed for primary programme, episode, year, decade, individually relevant people, medical or production detail, and incidental location where applicable. Related subjects are distinguished and answer-identifying tags must not be eligible quiz subjects. Neither the programme nor episode title reveals any answer. No applicable co-subjects, picture or missing-word classifications. Runtime eligibility testing remains pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2006, Pack 3007. Continue with Series 8 Episode 44, Bad Blood, first broadcast 29 August 2006. Next candidate ID is tv_70080.
+2006, Pack 3007. Continue with Series 8 Episode 48, Just Another Day, first broadcast 19 September 2006. Next candidate ID is tv_70105.
