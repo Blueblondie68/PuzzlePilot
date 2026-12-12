@@ -12933,8 +12933,723 @@
         "runtimeTest": "pending"
       },
       "outstanding": [
-        "Retrospective review of legacy packs 7, 9, 21, 24, 31, 34, 157; reconcile pending duplicate correction separately.",
+        "Legacy review of 13 questions recorded in validation.legacyComprehensiveTaggingReview; proposed tags not applied to master. Historical duplicate replacement confirmed already present in master Pack 21; do not reapply.",
         "Runtime eligibility, factual and semantic coverage, visual asset review remain pending."
+      ]
+    },
+    "legacyComprehensiveTaggingReview": {
+      "date": "2026-12-12",
+      "scope": "13 original a-ha questions across all seven indexed legacy packs; distractor-only occurrences excluded. Proposed tag changes recorded separately from master. Existing question facts used; no new factual source verification or whole-bank scan.",
+      "reviewedCount": 13,
+      "sources": [
+        {
+          "pack": 7,
+          "file": "quiz_pack7.js",
+          "blobSha": "54d65e0f8e51ce9be56883a1289ffce02bd5acf1",
+          "sourceRecordCount": 68
+        },
+        {
+          "pack": 9,
+          "file": "quiz_pack9.js",
+          "blobSha": "a783b90fa079a4ff2c7ff4b7984acd2443f72754",
+          "sourceRecordCount": 68
+        },
+        {
+          "pack": 21,
+          "file": "quiz_pack21.js",
+          "blobSha": "1a488db730c92170bf08c658c8b8713b65718e13",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 24,
+          "file": "quiz_pack24.js",
+          "blobSha": "72859c0e6b741cff9098865cea223625ba1ffac6",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 31,
+          "file": "quiz_pack31.js",
+          "blobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 34,
+          "file": "quiz_pack34.js",
+          "blobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 157,
+          "file": "quiz_pack157.js",
+          "blobSha": "716a6593f4ac3de1655841d6984e7c9bdb089ebc",
+          "sourceRecordCount": 100,
+          "method": "Inspected generator and reproduced relevant row; no runtime execution of source."
+        }
+      ],
+      "records": [
+        {
+          "pack": 7,
+          "id": "music_0047",
+          "sourceBlobSha": "54d65e0f8e51ce9be56883a1289ffce02bd5acf1",
+          "question": "Which band released the 1985 hit \"Take On Me\"?",
+          "correctAnswer": "A-ha",
+          "answers": [
+            "A-ha",
+            "Simple Minds",
+            "Ultravox",
+            "Talk Talk"
+          ],
+          "originalTags": [
+            "1980s",
+            "norwegian",
+            "bands",
+            "songs",
+            "synth-pop",
+            "a-ha"
+          ],
+          "proposedTags": [
+            "1980s",
+            "norwegian",
+            "bands",
+            "songs",
+            "synth-pop",
+            "a-ha",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: Take On Me",
+            "1985",
+            "Artist identification"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 9,
+          "id": "music_0061",
+          "sourceBlobSha": "a783b90fa079a4ff2c7ff4b7984acd2443f72754",
+          "question": "Which Norwegian band released the 1985 album \"Hunting High and Low\"?",
+          "correctAnswer": "a-ha",
+          "answers": [
+            "a-ha",
+            "Roxette",
+            "Europe",
+            "Alphaville"
+          ],
+          "originalTags": [
+            "1980s",
+            "norwegian",
+            "bands",
+            "albums",
+            "synth-pop",
+            "a-ha"
+          ],
+          "proposedTags": [
+            "1980s",
+            "norwegian",
+            "bands",
+            "albums",
+            "synth-pop",
+            "a-ha",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Album: Hunting High and Low",
+            "1985",
+            "Artist identification"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 21,
+          "id": "music_0201",
+          "sourceBlobSha": "1a488db730c92170bf08c658c8b8713b65718e13",
+          "question": "For how many weeks did a-ha's Take On Me top the US Billboard Hot 100 in 1985?",
+          "correctAnswer": "One",
+          "answers": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "originalTags": [
+            "1980s",
+            "synth-pop",
+            "songs",
+            "norwegian",
+            "bands",
+            "a-ha",
+            "Artist: a-ha",
+            "US Charts",
+            "Source: https://chartiversary.com/songs/take-on-me--a-ha/",
+            "Source: https://www.chartvault.fm/song/1174/take-on-me-a-ha"
+          ],
+          "proposedTags": [
+            "1980s",
+            "synth-pop",
+            "songs",
+            "norwegian",
+            "bands",
+            "a-ha",
+            "Artist: a-ha",
+            "US Charts",
+            "Source: https://chartiversary.com/songs/take-on-me--a-ha/",
+            "Source: https://www.chartvault.fm/song/1174/take-on-me-a-ha",
+            "Music",
+            "Primary subject: a-ha",
+            "Norwegian music",
+            "Song: Take On Me",
+            "Billboard Hot 100",
+            "US Singles Chart",
+            "Number one singles",
+            "1985"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "a-ha": "eligible_on_content_review"
+          },
+          "reason": "Question is about chart duration, not artist identification.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 24,
+          "id": "music_0532",
+          "sourceBlobSha": "72859c0e6b741cff9098865cea223625ba1ffac6",
+          "question": "Which artist recorded The Sun Always Shines on T.V.?",
+          "correctAnswer": "A-ha",
+          "answers": [
+            "A-ha",
+            "Alphaville",
+            "Europe",
+            "Cutting Crew"
+          ],
+          "originalTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: The Sun Always Shines on T.V.",
+            "Artist identification"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 31,
+          "id": "music_1232",
+          "sourceBlobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "question": "Which artist recorded Stay on These Roads?",
+          "correctAnswer": "a-ha",
+          "answers": [
+            "a-ha",
+            "Alphaville",
+            "Erasure",
+            "Johnny Hates Jazz"
+          ],
+          "originalTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: Stay on These Roads",
+            "Artist identification"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 31,
+          "id": "music_1237",
+          "sourceBlobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "question": "Which artist recorded Hunting High and Low?",
+          "correctAnswer": "a-ha",
+          "answers": [
+            "a-ha",
+            "Alphaville",
+            "Johnny Hates Jazz",
+            "Erasure"
+          ],
+          "originalTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: Hunting High and Low",
+            "Artist identification"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 31,
+          "id": "music_1238",
+          "sourceBlobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "question": "Which artist recorded Cry Wolf?",
+          "correctAnswer": "a-ha",
+          "answers": [
+            "a-ha",
+            "Alphaville",
+            "Johnny Hates Jazz",
+            "Erasure"
+          ],
+          "originalTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: Cry Wolf",
+            "Artist identification"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 34,
+          "id": "music_1473",
+          "sourceBlobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "question": "Which artist recorded Train of Thought?",
+          "correctAnswer": "a-ha",
+          "answers": [
+            "a-ha",
+            "Duran Duran",
+            "Spandau Ballet",
+            "Talk Talk"
+          ],
+          "originalTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: Train of Thought",
+            "Artist identification",
+            "Related person: Morten Harket"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [
+            "Related person: Morten Harket"
+          ],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 34,
+          "id": "music_1474",
+          "sourceBlobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "question": "Which artist recorded Manhattan Skyline?",
+          "correctAnswer": "a-ha",
+          "answers": [
+            "a-ha",
+            "Simple Minds",
+            "Tears for Fears",
+            "OMD"
+          ],
+          "originalTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: Manhattan Skyline",
+            "Artist identification",
+            "Related person: Morten Harket"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [
+            "Related person: Morten Harket"
+          ],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 34,
+          "id": "music_1475",
+          "sourceBlobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "question": "Which artist recorded I've Been Losing You?",
+          "correctAnswer": "a-ha",
+          "answers": [
+            "a-ha",
+            "Alphaville",
+            "Camouflage",
+            "A Flock of Seagulls"
+          ],
+          "originalTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: I've Been Losing You",
+            "Artist identification",
+            "Related person: Morten Harket"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [
+            "Related person: Morten Harket"
+          ],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 34,
+          "id": "music_1476",
+          "sourceBlobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "question": "Which artist recorded Touchy!?",
+          "correctAnswer": "a-ha",
+          "answers": [
+            "a-ha",
+            "Nik Kershaw",
+            "Howard Jones",
+            "Johnny Hates Jazz"
+          ],
+          "originalTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: Touchy!",
+            "Artist identification",
+            "Related person: Morten Harket"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [
+            "Related person: Morten Harket"
+          ],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 34,
+          "id": "music_1477",
+          "sourceBlobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "question": "Which artist recorded The Living Daylights?",
+          "correctAnswer": "a-ha",
+          "answers": [
+            "a-ha",
+            "Duran Duran",
+            "Sheena Easton",
+            "Spandau Ballet"
+          ],
+          "originalTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "james bond",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket",
+            "bond themes",
+            "film soundtracks",
+            "the living daylights",
+            "1987 films",
+            "Film: The Living Daylights",
+            "James Bond franchise",
+            "Bond theme song"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "a-ha",
+            "James Bond",
+            "songs",
+            "norwegian",
+            "bands",
+            "synthpop",
+            "new wave",
+            "morten harket",
+            "bond themes",
+            "Film soundtracks",
+            "the living daylights",
+            "1987 films",
+            "Film: The Living Daylights",
+            "James Bond franchise",
+            "Bond theme song",
+            "Music",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Norwegian music",
+            "Song: The Living Daylights",
+            "1987",
+            "Artist identification",
+            "Related person: Morten Harket"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [
+            "Related person: Morten Harket"
+          ],
+          "namedArtistEligibility": {
+            "a-ha": "exclude_answer_giveaway"
+          },
+          "reason": "Selected artist is the answer. Retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 157,
+          "id": "music_13721",
+          "sourceBlobSha": "716a6593f4ac3de1655841d6984e7c9bdb089ebc",
+          "question": "Which of these singers provided lead vocals for a-ha during the 1980s?",
+          "correctAnswer": "Morten Harket",
+          "answers": [
+            "Morten Harket",
+            "Clark Datchler",
+            "Philip Oakey",
+            "Glenn Tilbrook"
+          ],
+          "originalTags": [
+            "Lead Singers",
+            "1980s",
+            "Identify Singer",
+            "Music",
+            "music trivia",
+            "lead singers",
+            "lead vocals",
+            "vocalists",
+            "band members",
+            "lead singer identification",
+            "singer identification",
+            "Morten Harket",
+            "a-ha",
+            "Norwegian music",
+            "synth-pop",
+            "new wave",
+            "1980s pop"
+          ],
+          "proposedTags": [
+            "lead singers",
+            "1980s",
+            "Identify Singer",
+            "Music",
+            "music trivia",
+            "lead vocals",
+            "vocalists",
+            "band members",
+            "lead singer identification",
+            "singer identification",
+            "Morten Harket",
+            "a-ha",
+            "Norwegian music",
+            "synth-pop",
+            "new wave",
+            "1980s pop",
+            "Primary subject: a-ha",
+            "Artist: a-ha",
+            "Person: Morten Harket",
+            "Vocals",
+            "Band member identification"
+          ],
+          "primarySubject": "a-ha",
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "a-ha": "eligible_on_content_review",
+            "Morten Harket": "exclude_answer_giveaway"
+          },
+          "reason": "Group selection does not reveal the member; singer selection does.",
+          "sourceMethod": "Derived individual record from original deterministic generator and decade row; source generator left unchanged.",
+          "runtimeTest": "pending"
+        }
+      ],
+      "duplicateReconciliation": {
+        "ids": [
+          "music_0047",
+          "music_0201"
+        ],
+        "status": "Replacement already present in current master Pack 21, ID and intended question/answer match historical staging proposal.",
+        "sourceBlobSha": "1a488db730c92170bf08c658c8b8713b65718e13",
+        "action": "Do not apply duplicate replacement again. Keep master untouched. Live deployment not verified.",
+        "historicalFlagPreserved": true
+      },
+      "status": "Legacy content-level review recorded in staging; integration and runtime enforcement outstanding.",
+      "outstanding": [
+        "Apply proposed tags in their original packs only after approval; Pack 157 requires targeted generator change or per-ID override with preservation of all generated IDs and choices.",
+        "Runtime answer-giveaway enforcement and wider factual/semantic review pending."
       ]
     }
   },
