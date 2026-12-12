@@ -4,7 +4,7 @@ Scope is original UK broadcasts from 12 January 1999 to the final episode on 29 
 
 ## Pack allocation
 
-The allocation register and GitHub master plus all 16 staging branches were checked before assigning the block. The largest comparison, queen-picture-audit, reached the 300-file limit, so all 24 candidate files were also checked directly there and on master. Packs 3000–3023 are assigned in order. Unstarted years have a reservation here only.
+The allocation register and GitHub master plus all 16 staging branches were checked before assigning the block. The largest comparison, queen-picture-audit, reached the 300-file limit, so all 24 candidate files were also checked directly there and on master. Packs 3000–3023 are assigned in order. Unstarted years have a reservation here only. Pack 3010 was rechecked on 12 December 2026 against all 47 current GitHub branches (no existing file). The available coordination register ends at Pack 2001; the previously documented annual block reservation is retained.
 
 | Year | Pack | Staging status |
 | --- | ---: | --- |
@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | Reserved |
+| 2009 | 3010 | 12 questions · through 27 January |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -531,6 +531,15 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 23 Dec | [S11E10 Maria's Christmas Carol](https://www.tvmaze.com/episodes/232399/holby-city-11x10-marias-christmas-carol) | tv_70534, tv_70535, tv_70536 | Christmas | Christmas special; confirm ghost performers, regional transmission date (22/23 December listings differ), further production credits. |
 | 30 Dec | [S11E11 Not in the Stars](https://www.tvmaze.com/episodes/232400/holby-city-11x11-not-in-the-stars) | tv_70537, tv_70538 | Patients, Production | Confirm missing patient identity, condition, outcome and guest credits. |
 
+## 2009 · Pack 3010
+
+| Date | Episode | Question IDs | Coverage | Outstanding research |
+| --- | --- | --- | --- | --- |
+| 06 Jan | [S11E12 No Word of Farewell](https://www.tvmaze.com/episodes/232401/holby-city-11x12-no-word-of-farewell) | tv_70540, tv_70541, tv_70542 | Missing persons, Production, Relationships | Guest credits, Callie’s clinical progress and conflicting director records unresolved. |
+| 13 Jan | [S11E13 A Clean Slate](https://www.tvmaze.com/episodes/232402/holby-city-11x13-a-clean-slate) | tv_70543, tv_70544, tv_70545 | Christenings, Medical cases, Medical education | Verify precise infection control response and guest patient identities. |
+| 20 Jan | [S11E14 Just](https://www.tvmaze.com/episodes/232403/holby-city-11x14-just) | tv_70546, tv_70547, tv_70548 | Medical ethics, Patients | Confirm security guard and attacker’s names and performers, other clinical outcomes. |
+| 27 Jan | [S11E15 Breaking News](https://www.tvmaze.com/episodes/232404/holby-city-11x15-breaking-news) | tv_70549, tv_70550, tv_70551 | Family relationships, Patients, Staff storylines | Confirm politician’s name, exact procedure, outcome, and guest credits; regional 26/27 January listing differs. |
+
 ## Comprehensive tagging and subject eligibility
 
 12 December 2026 · tv_70060–tv_70064: individually reviewed primary programme, UK year, decade, series, episode, relevant people, roles and storyline or production classifications. Related people are distinguished from primary programme. No genuine cross-programme co-subjects, seasonal, picture or missing-word tags apply to these five questions. Each answer is distinct from the primary programme; character, actor and director answer tags are related only and must be excluded from subject selection where they reveal the answer. Selected episode title also reveals none of these answers. Runtime subject-filter testing remains pending deployment. Existing 1,379 questions require individual retrospective tag and eligibility review before programme sign-off.
@@ -591,10 +600,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 2008 awards: tv_70539 — BAFTA Continuing Drama win confirmed by official winners release and award register; primary programme, award, year and category tags individually reviewed. Answer-identifying category tag is not a primary subject. Runtime filtering remains unverified.
 
+12 December 2026 · tv_70540–tv_70551: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010 (subject to allocation recheck). Continue with Series 11 Episode 12, No Word of Farewell, first broadcast 6 January 2009. Next candidate ID is tv_70540.
+2009, Pack 3010. Continue with Series 11 Episode 16, Tough Love, first broadcast 3 February 2009. Next candidate ID is tv_70552.
