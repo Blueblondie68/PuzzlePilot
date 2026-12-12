@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-12",
+  "status": "Reconciliation checkpoint only; no integration or runtime signoff",
+  "sources": {
+    "musicAuditIndexBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
+    "priorAuditCommit": "71713b0234dcd0f17f3ced6966c43d4220929233",
+    "priorAuditReportBlob": "e85e06493c696ad824bfab96be1d518276d347e4"
+  },
+  "comparison": {
+    "writtenMatched": 668,
+    "nonTagDifferences": 0,
+    "tagDifferences": 668,
+    "picturesInPriorPack": 5
+  },
+  "policy": "Retain both versions unchanged. Specific prior role tags are candidates, not automatically merged. Prior holds are not overridden by later eligible decisions without individual review. Mixed quizzes retain valid questions; no deployment.",
+  "conflictingWrittenEligibility": [
+    {
+      "id": "music_22103",
+      "question": "Which band recorded 71-75 New Oxford Street and Get Out of This Town on a 1971 single?",
+      "answer": "Mr. Bloe",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22197",
+      "question": "Which Lil Nas X album featuring Elton John was nominated for Album of the Year in 2022?",
+      "answer": "Montero",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22203",
+      "question": "Who directed the 2005 music video for 2Pac's Ghetto Gospel, featuring an Elton John sample?",
+      "answer": "Nzingha Stewart",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22204",
+      "question": "Which two British rappers appeared on the 2009 UK Top 3 version of Tiny Dancer?",
+      "answer": "Ironik and Chipmunk",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21925",
+      "question": "How many songs from The Lion King were nominated for Best Original Song at the 1995 Oscars?",
+      "answer": "3",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21938",
+      "question": "Which two singers performed Easy as Life on the 1999 Aida concept album?",
+      "answer": "Tina Turner and Angélique Kidjo",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21941",
+      "question": "Which American vocal group recorded Not Me for the 1999 Aida concept album?",
+      "answer": "Boyz II Men",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21942",
+      "question": "Which country singer recorded Amneris' Letter for the 1999 Aida concept album?",
+      "answer": "Shania Twain",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21943",
+      "question": "Which singer performed Like Father, Like Son on the 1999 Aida concept album?",
+      "answer": "Lenny Kravitz",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21947",
+      "question": "Which Grammy category did the original Broadway cast recording of Aida win in 2001?",
+      "answer": "Best Musical Show Album",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21950",
+      "question": "Which performer won the 2000 Tony Award for leading actress in a musical for Aida?",
+      "answer": "Heather Headley",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21951",
+      "question": "Who directed the 1999 film The Muse, for which Elton John composed the soundtrack?",
+      "answer": "Albert Brooks",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21978",
+      "question": "At which London theatre did Billy Elliot the Musical officially open in May 2005?",
+      "answer": "Victoria Palace Theatre",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21997",
+      "question": "Who supplied the orchestrations for the original London cast recording of Billy Elliot the Musical?",
+      "answer": "Martin Koch",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_21998",
+      "question": "Which London recording facility was used for the original cast album of Billy Elliot the Musical?",
+      "answer": "Angel Recording Studios",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22001",
+      "question": "Which three young actors jointly won the 2006 Olivier Award for their leading performances in Billy Elliot the Musical?",
+      "answer": "James Lomas, George Maguire and Liam Mower",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22002",
+      "question": "Which author created the vampire characters on which Elton John and Bernie Taupin's musical Lestat is based?",
+      "answer": "Anne Rice",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22003",
+      "question": "Who wrote the book for the musical Lestat?",
+      "answer": "Linda Woolverton",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22004",
+      "question": "Which theatre hosted the original 2006 Broadway production of Lestat?",
+      "answer": "Palace Theatre",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22005",
+      "question": "Who played the title character in Elton John and Bernie Taupin's original musical production of Lestat?",
+      "answer": "Hugh Panaro",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22006",
+      "question": "Which costume designer received a Tony nomination for the 2006 musical Lestat?",
+      "answer": "Susan Hilferty",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22007",
+      "question": "Which actress received a Tony nomination for her performance in Lestat?",
+      "answer": "Carolee Carmello",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22213",
+      "question": "Which three actors shared the 2009 Tony Award for leading actor in a musical for Billy Elliot?",
+      "answer": "David Alvarez, Trent Kowalik and Kiril Kulish",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22216",
+      "question": "Which theatre staged the world premiere of Tammy Faye in 2022?",
+      "answer": "Almeida Theatre",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22217",
+      "question": "Who directed the original production of Tammy Faye?",
+      "answer": "Rupert Goold",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22218",
+      "question": "Who originated the title role in Elton John's musical Tammy Faye?",
+      "answer": "Katie Brayben",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22219",
+      "question": "Who originally played Jim Bakker in the 2022 London production of Tammy Faye?",
+      "answer": "Andrew Rannells",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    },
+    {
+      "id": "music_22220",
+      "question": "Which actor played Jim Bakker in the Broadway production of Tammy Faye?",
+      "answer": "Christian Borle",
+      "previous": "hold_or_cross_category_review",
+      "current": "eligible_on_content_review",
+      "proposed": "hold_pending_individual_reconciliation"
+    }
+  ],
+  "priorPictureReviewIds": [
+    "musicpic_00143",
+    "musicpic_00144",
+    "musicpic_00145",
+    "musicpic_00146",
+    "musicpic_00147"
+  ],
+  "pictureNotes": "Existing asset reconciliation records display checks for all five; exact source/licence checks for two and runtime tests remain pending. Do not repeat completed asset checks unnecessarily.",
+  "outstanding": [
+    "Resolve 28 written eligibility disagreements individually, including direct composition versus production/cast facts.",
+    "Reconcile useful tag variants with canonical terminology, maintaining both source versions and existing question IDs.",
+    "Confirm picture eligibility and outstanding source metadata; runtime tests after deployment.",
+    "Complete remaining branch comparisons and legacy questions reconciliation."
+  ]
+}
