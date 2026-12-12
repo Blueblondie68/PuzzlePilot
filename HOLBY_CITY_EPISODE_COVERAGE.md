@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 143 questions · through 24 November |
+| 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -583,6 +583,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 10 Nov | [S12E05 Home Truths](https://www.tvmaze.com/episodes/232446/holby-city-12x05-home-truths) | tv_70674, tv_70675, tv_70676 | Bereavement, Family relationships | Confirm Holly and Julia’s performers and additional clinical cases. |
 | 17 Nov | [S12E06 To Have and to Hold](https://www.tvmaze.com/episodes/232447/holby-city-12x06-to-have-and-to-hold) | tv_70677, tv_70678, tv_70679 | Medical investigation, Production, Staff storylines | Confirm emergency patient identity and outcome, guest cast. |
 | 24 Nov | [S12E07 Break Away](https://www.tvmaze.com/episodes/232448/holby-city-12x07-break-away) | tv_70680, tv_70681, tv_70682 | Bereavement, Medical education, Staff storylines | Confirm Penny’s patient identity and medical outcome; additional credits and location evidence. |
+| 01 Dec | [S12E08 And That's What Really Hurts](https://www.tvmaze.com/episodes/232449/holby-city-12x08-and-thats-what-really-hurts) | tv_70683, tv_70684, tv_70685 | Hospital management, Medical investigation, Production | Confirm other patient cases, guest cast and infection control campaign details. |
+| 08 Dec | [S12E09 Now We Are Lonely](https://www.tvmaze.com/episodes/232450/holby-city-12x09-now-we-are-lonely) | tv_70686, tv_70687, tv_70688 | Patients, Production, Staff discipline | Confirm Scott’s full name, diagnosis and outcome; locum identity and guest credits. |
+| 15 Dec | [S12E10 Too Close for Comfort](https://www.tvmaze.com/episodes/232451/holby-city-12x10-too-close-for-comfort) | tv_70689, tv_70690, tv_70691 | Medical cases, Patients, Production | Confirm Connor's actor, eventual recovery and other guest billing. |
+| 22 Dec | [S12E11 Stand by Me](https://www.tvmaze.com/episodes/232452/holby-city-12x11-stand-by-me) | tv_70692, tv_70693, tv_70694, tv_70695 | Christmas | Amy Shiels verified; confirm priest’s actor, dying mother's details and exact Christmas filming locations. |
+| 29 Dec | [S12E12 Resolutions](https://www.tvmaze.com/episodes/232453/holby-city-12x12-resolutions) | tv_70696, tv_70697, tv_70698 | Hospital management, Patient deaths, Production | Lauren arrested; confirm emergency patient identity, outcome and additional guest performers. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -666,10 +671,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70671–tv_70682: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70683–tv_70698: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 12 Episode 8, And That’s What Really Hurts, first broadcast 1 December 2009. Next candidate ID is tv_70683.
+2010, Pack 3011 (subject to allocation recheck). Continue with Series 12 Episode 13, Talk to Me, first broadcast 5 January 2010. Next candidate ID is tv_70699.
