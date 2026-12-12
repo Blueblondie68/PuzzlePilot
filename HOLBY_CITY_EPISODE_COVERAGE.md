@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 119 questions · through 26 June |
+| 2012 | 3013 | 137 questions · through 31 July |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -735,6 +735,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 12 Jun | [S14E35 Unsafe Haven (Part 1 of 2)](https://www.holby.tv/s14-e35-hc/) | tv_71122, tv_71123, tv_71124 | Medical ethics, Nursing, Production | Verify index case. |
 | 19 Jun | [S14E36 Unsafe Haven (Part 2 of 2)](https://www.holby.tv/s14-e36-hc/) | tv_71125, tv_71126, tv_71127, tv_71128, tv_71129 | Medical cases, Family, Crossovers, Medical education | Verify outbreak resolution. |
 | 26 Jun | [S14E37 Long Way Down](https://www.holby.tv/s14-e37-hc/) | tv_71130, tv_71131, tv_71132, tv_71133 | Employment, Relationships, Medical training, Production | Verify departure details. |
+| 03 Jul | [S14E38 Stepping Up To The Plate](https://www.holby.tv/s14-e38-hc/) | tv_71134, tv_71135, tv_71136, tv_71137 | Nursing, Family, Medical education, Production | Verify Mr Thompson’s role and student credit. |
+| 10 Jul | [S14E39 Only You](https://www.holby.tv/s14-e39-hc/) | tv_71138, tv_71139, tv_71140 | Relationships, Patients, Staff relationships | Verify Ella’s diagnosis and departure details. |
+| 17 Jul | [S14E40 Last Man Standing](https://www.holby.tv/s14-e40-hc/) | tv_71141, tv_71142, tv_71143, tv_71144 | Teamwork, Family, Medical ethics, Nursing | Verify Grace’s outcome and Vincent’s actor. |
+| 24 Jul | [S14E41 From Here To Maternity](https://www.holby.tv/s14-e41-hc/) | tv_71145, tv_71146, tv_71147 | Patients, Pregnancy, Relationships | Verify porter and birthing partner credits. |
+| 31 Jul | [S14E42 Breathless](https://www.holby.tv/s14-e42-hc/) | tv_71148, tv_71149, tv_71150, tv_71151 | Broadcasting, Medical research, Hospital management | Verify research proposal and case outcomes. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -1076,10 +1081,35 @@ Holby City is the primary programme throughout. People, songs, places and linked
 
 Compared the 2012 Casualty Pack 1190 question text for Unsafe Haven, Holby City and Legionnaires references. No matches. Casualty is related only for both guest appearances. Wider semantic reconciliation remains open.
 
+### July 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71134 | Nursing | Ric Griffin, Chantelle Lane | Keep answer-bearing names out of selection |
+| tv_71135 | Family | Michael Spence | Programme and episode safe |
+| tv_71136 | Medical education | Elliot Hope | Programme and episode safe |
+| tv_71137 | Production | Chantelle Lane, Julia Gilbert | Keep answer-bearing names out of selection |
+| tv_71138 | Relationships | Simon, Dan Hamilton, Leeds | Keep answer-bearing names out of selection |
+| tv_71139 | Patients | Ella Barnes, Chrissie Williams | Keep answer-bearing names out of selection |
+| tv_71140 | Staff relationships | Tara Lo, Oliver Valentine, Henrik Hanssen | Keep answer-bearing names out of selection |
+| tv_71141 | Teamwork | Mo Effanga, Oliver Valentine, Tara Lo | Keep answer-bearing names out of selection |
+| tv_71142 | Family | Oliver Valentine, Tara Lo, James | Programme and episode safe |
+| tv_71143 | Medical ethics | Ric Griffin, Serena Campbell, Henrik Hanssen, Grace | Keep answer-bearing names out of selection |
+| tv_71144 | Nursing | Eddi McKee, Luc Hemingway, Vincent | Keep answer-bearing names out of selection |
+| tv_71145 | Patients | Mo Effanga | Programme and episode safe |
+| tv_71146 | Pregnancy | Mo Effanga | Keep answer-bearing names out of selection |
+| tv_71147 | Relationships | Eddi McKee, Luc Hemingway, Sacha Levy | Keep answer-bearing names out of selection |
+| tv_71148 | Broadcasting | BBC Two | Keep answer-bearing names out of selection |
+| tv_71149 | Medical research | Jac Naylor, Tara Lo, Oliver Valentine | Keep answer-bearing names out of selection |
+| tv_71150 | Hospital management | Serena Campbell, Michael Spence, United States | Keep answer-bearing names out of selection |
+| tv_71151 | Hospital management | Antoine Malick, Serena Campbell, Ric Griffin | Programme and episode safe |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S14E38 Stepping Up To The Plate, 3 July 2012. Next candidate ID is tv_71134.
+2012, Pack 3013. S14E43 Crime and Misdemeanours, 7 August 2012. Next candidate ID is tv_71152.
