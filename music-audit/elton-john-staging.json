@@ -37117,7 +37117,168 @@
         "Matching bank loader and known source packs do not prove every unrelated pack is unchanged. Full post-archive repository delta and cross-staging checks remain open.",
         "Retain all source-based holds and picture licence rechecks; consolidate effective proposed tags and review non-Elton co-subjects before integration.",
         "Runtime subject filtering, repeated-answer control, rotation and picture tests after deployment recovery."
-      ]
+      ],
+      "coSubjectReview": {
+        "date": "2026-12-12",
+        "scope": "All explicit non-Elton eligibility entries checked for exact normalized selected-subject name in correct answer; all declared co-subjects checked for eligibility decision. Manual contextual review of 118 eligible entries.",
+        "decisionCount": 238,
+        "eligibleCount": 118,
+        "eligibleExactSubjectAnswerMatches": 0,
+        "missingCoSubjectDecisions": 0,
+        "proposedHolds": [
+          {
+            "id": "music_3784",
+            "subject": "Stevie Wonder",
+            "state": "hold_related_only",
+            "reason": "Prompt tests Elton's artist identity and never mentions Stevie's harmonica contribution; hold until stem explicitly establishes it.",
+            "originalState": "eligible_on_content_review",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_22141",
+            "subject": "Brandi Carlile",
+            "state": "hold_related_only",
+            "reason": "Question tests ordinal position in Elton's personal UK number-one album history, rather than shared chart achievement.",
+            "originalState": "eligible_on_content_review",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21680",
+            "subject": "Tower of Power",
+            "state": "hold_role_specific",
+            "reason": "Band membership identifies the guest musician; does not establish a performance by the band as a unit. Verify whether musician-affiliation questions are eligible for band quizzes.",
+            "originalState": "eligible_on_content_review",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21676",
+            "subject": "Caribou Ranch",
+            "state": "hold_non_artist_subject",
+            "reason": "Recording studio is a legitimate topical tag, not a named musical artist.",
+            "originalState": "eligible_on_content_review",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21759",
+            "subject": "Kaye-Smith Studios",
+            "state": "hold_non_artist_subject",
+            "reason": "Studio ownership topic, not a named artist.",
+            "originalState": "eligible_on_content_review",
+            "runtimeTest": "pending"
+          },
+          {
+            "id": "music_21760",
+            "subject": "Kaye-Smith Studios",
+            "state": "hold_non_artist_subject",
+            "reason": "Studio ownership topic, not a named artist.",
+            "originalState": "eligible_on_content_review",
+            "runtimeTest": "pending"
+          }
+        ],
+        "aliasPolicyNote": "Pseudonym questions (e.g. Dr. Winston O’Boogie and Lady Choc Ice) test knowledge rather than reveal a selected name; retain subject eligibility pending explicit alias rule approval. Alias checks beyond literal names not exhaustive.",
+        "status": "Conditional proposals; not applied to original eligibility or runtime."
+      },
+      "crossStagingBatch1": {
+        "date": "2026-12-12",
+        "scope": "Eight selected music staging JSON files from branch music-audit-index, compared against 668 written Elton records for literal IDs and normalized stems. Also searched question/answer for Elton, Taupin and Reginald Dwight, not an exhaustive semantic comparison.",
+        "sources": [
+          {
+            "file": "music-audit/2pac-staging.json",
+            "blobSha": "dfd3dab21e2a2e9babf28392cf3167e13944081d",
+            "questionCount": 164,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0
+          },
+          {
+            "file": "music-audit/all-saints-staging.json",
+            "blobSha": "e30802d53e81d752847ace481269f9d37f438462",
+            "questionCount": 206,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0
+          },
+          {
+            "file": "music-audit/allan-clarke-staging.json",
+            "blobSha": "4b56b53a83b21c07df58b5b6633acca553a24fe7",
+            "questionCount": 74,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0
+          },
+          {
+            "file": "music-audit/aloe-blacc-staging.json",
+            "blobSha": "b74c9058f9d560eb2c41a22571f7dbb311c844c0",
+            "questionCount": 101,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0
+          },
+          {
+            "file": "music-audit/dave-stewart-staging.json",
+            "blobSha": "dd4454386cc461f4a3b570eefcc3c4552973fb22",
+            "questionCount": 138,
+            "missingIds": 138,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0
+          },
+          {
+            "file": "music-audit/marcella-detroit-staging.json",
+            "blobSha": "e925e01de8a39627dd69910f95251e923f56787b",
+            "questionCount": 160,
+            "missingIds": 160,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0
+          },
+          {
+            "file": "music-audit/queen-staging.json",
+            "blobSha": "4f9ff1fe3830a95b9d2c752685b0664170d8ce45",
+            "questionCount": 615,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0
+          },
+          {
+            "file": "music-audit/madonna-staging.json",
+            "blobSha": "4df2629f047e374ff50dc42033a89e5162663b56",
+            "questionCount": 528,
+            "missingIds": 0,
+            "clashingEltonIds": 0,
+            "exactEltonStems": 0
+          }
+        ],
+        "questionsCompared": 1986,
+        "recordsWithExplicitIds": 1688,
+        "recordsWithoutIds": 298,
+        "explicitIdClashes": 0,
+        "exactStemMatchesAgainstWritten": 0,
+        "existingLegacyAliasMatches": [
+          "music_19731",
+          "music_17131",
+          "music_17360",
+          "music_17414",
+          "music_19251",
+          "music_19520",
+          "music_19577"
+        ],
+        "marcellaLegacyMappings": [
+          {
+            "question": "On which Elton John album did his collaboration with Marcella Detroit originally appear?",
+            "matchedLegacyId": "music_18422",
+            "answerMatches": true
+          },
+          {
+            "question": "Which track by Marcella Detroit and Elton John appears in a Kenny Dope Extended Mix on the Jewel reissue?",
+            "matchedLegacyId": "music_18429",
+            "answerMatches": true
+          }
+        ],
+        "excludedFalsePositive": {
+          "id": "music_19299",
+          "reason": "Ben Elton is a different person."
+        },
+        "limitations": "Older Dave Stewart and Marcella Detroit drafts have no explicit IDs; cannot assert ID validation for them. Remaining staging files and other branches, title-only, semantic and factual comparison outstanding."
+      }
     }
   }
 }
