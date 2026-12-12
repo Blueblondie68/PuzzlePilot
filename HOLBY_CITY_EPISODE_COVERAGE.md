@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 117 questions · through 29 September |
+| 2009 | 3010 | 131 questions · through 27 October |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -574,6 +574,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 15 Sep | [S11E48 Out of the Woods](https://www.tvmaze.com/episodes/232437/holby-city-11x48-out-of-the-woods) | tv_70649, tv_70650, tv_70651 | Medical cases, Patients, Pregnancy | Confirm precise fracture level and guest cast. |
 | 22 Sep | [S11E49 Spin](https://www.tvmaze.com/episodes/232438/holby-city-11x49-spin) | tv_70652, tv_70653 | Medical education, Medical technology | Confirm patient who befriends Maria and guest performer, additional clinical cases. |
 | 29 Sep | [S11E50 The Cost of Loving](https://www.tvmaze.com/episodes/232439/holby-city-11x50-the-cost-of-loving) | tv_70654, tv_70655, tv_70656 | Medical cases, Production | Confirm Archie’s procedure, high-profile patient’s identity and guest billing. |
+| 06 Oct | [S11E51 The Uncertainty Principle](https://www.tvmaze.com/episodes/232440/holby-city-11x51-the-uncertainty-principle) | tv_70657, tv_70658, tv_70659 | Medical cases, Pregnancy loss, Transplants | Confirm precise complications, Henry Miller’s actor and guest credits. |
+| 13 Oct | [S11E52 The Spirit Dancing](https://www.tvmaze.com/episodes/232441/holby-city-11x52-the-spirit-dancing) | tv_70660, tv_70661, tv_70662 | Cast, Patient deaths, Production | Vanessa’s debut verified; confirm Sunita’s full name, diagnosis and guest billing. |
+| 20 Oct | [S12E01 The Hands That Rock the Cradle (1)](https://www.tvmaze.com/episodes/232442/holby-city-12x01-the-hands-that-rock-the-cradle-1) | tv_70663, tv_70664, tv_70665 | Cast, Medical cases, Production | Confirm medication name, patient outcome in part two, and other guest credits. |
+| 21 Oct | [S12E02 The Hands That Rock the Cradle (2)](https://www.tvmaze.com/episodes/232443/holby-city-12x02-the-hands-that-rock-the-cradle-2) | tv_70666, tv_70667 | Hospital management, Patient deaths | Archie death confirmed; verify specific fatal clinical mechanism and full guest cast. |
+| 27 Oct | [S12E03 Myself, Coming Back](https://www.tvmaze.com/episodes/232444/holby-city-12x03-myself-coming-back) | tv_70668, tv_70669, tv_70670 | Family relationships, Production | Confirm Patti and Mia’s actors, additional clinical cases and physical garage filming location. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -653,10 +658,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70644–tv_70656: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70657–tv_70670: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 11 Episode 51, The Uncertainty Principle, first broadcast 6 October 2009. Next candidate ID is tv_70657.
+2009, Pack 3010. Continue with Series 12 Episode 4, The Professionals, first broadcast 3 November 2009. Next candidate ID is tv_70671.
