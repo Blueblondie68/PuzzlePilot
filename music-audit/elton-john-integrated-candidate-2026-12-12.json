@@ -9,10 +9,10 @@
     "elton-john-branch-reconciliation-2026-12-12.json": "18e8eafcd88afff12d92eb472d45371b94624e41"
   },
   "policy": {
-    "eligibility": "Explicit per-subject decision must govern selector, not tag matches. Content-reviewed is not live approval. Hold states and exclusions never treated as eligible. Context-revision cases require verified wording. Featured-sample changes remain conditional; four legacy promotions not applied.",
+    "eligibility": "Explicit per-subject decision must govern selector, not tag matches. Content-reviewed is not live approval. Hold states and exclusions never treated as eligible. Context-revision cases require verified wording. Featured-sample changes remain conditional; four legacy promotions not applied. Source-supported context revisions remain conditional until applied and tested. Tiny Dancer credited-sample case additionally requires policy approval.",
     "primary": "One primary subject; distinguish co-subjects, related connections, precise roles and non-artist topics.",
     "preservation": "Original question, correct answer and original answer options retained; proposed revisions separately stored. Source snapshots remain authoritative for all original fields and legacy tags.",
-    "pictures": "All five retained; existing asset rendering evidence carried forward. Exact two source checks, attribution and runtime test remain pending. No claim of successful live deployment."
+    "pictures": "All five retained. Exact Commons source licences verified, with earlier asset display checks carried forward. User-facing attribution, modifications disclosure, applicable share-alike terms, personality rights review and Discord rendering still pending."
   },
   "validation": {
     "records": 733,
@@ -34,13 +34,14 @@
     "structuralIssues": [],
     "eligibleExactSubjectAnswerMatches": 0,
     "originalQuestionsChanged": 0,
-    "proposedWordingCount": 14,
+    "proposedWordingCount": 15,
     "proposedOptionsCount": 1,
     "tagCount": 10466,
     "limitations": [
       "Exact normalized answer-name matching is not exhaustive alias or semantic validation.",
       "Legacy and picture evidence inherited from earlier review rather than newly fetched.",
-      "Selector, answer rotation, picture and attribution checks require runtime verification."
+      "Selector, answer rotation, picture and attribution checks require runtime verification.",
+      "Exact source licence metadata confirmed, not a byte-for-byte comparison of modified Activity JPEGs against originals."
     ]
   },
   "adjustments": [
@@ -13750,9 +13751,16 @@
       "releaseApproved": false,
       "proposedQuestion": "How many songs composed by Elton John for The Lion King were nominated for Best Original Song at the 1995 Oscars?",
       "gates": [
-        "Elton eligibility conditional on contextual wording revision and verification.",
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.oscars.org/oscars/ceremonies/1995"
+        ],
+        "finding": "Three nominated songs explicitly credit Elton as composer.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_21926",
@@ -14285,9 +14293,17 @@
       "releaseApproved": false,
       "proposedQuestion": "Which two singers performed Easy as Life on Elton John and Tim Rice's 1999 Aida concept album?",
       "gates": [
-        "Elton eligibility conditional on contextual wording revision and verification.",
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2",
+          "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200013227"
+        ],
+        "finding": "Official concept-album credits confirm both performers; composer context supported.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_21939",
@@ -14425,9 +14441,17 @@
       "releaseApproved": false,
       "proposedQuestion": "Which American vocal group recorded Not Me for Elton John and Tim Rice's 1999 Aida concept album?",
       "gates": [
-        "Elton eligibility conditional on contextual wording revision and verification.",
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2",
+          "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200013227"
+        ],
+        "finding": "Official track listing confirms Boyz II Men.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_21942",
@@ -14474,9 +14498,17 @@
       "releaseApproved": false,
       "proposedQuestion": "Which country singer recorded Amneris' Letter for Elton John and Tim Rice's 1999 Aida concept album?",
       "gates": [
-        "Elton eligibility conditional on contextual wording revision and verification.",
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2",
+          "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200013227"
+        ],
+        "finding": "Official track listing confirms Shania Twain.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_21943",
@@ -14522,9 +14554,17 @@
       "releaseApproved": false,
       "proposedQuestion": "Which singer performed Like Father, Like Son on Elton John and Tim Rice's 1999 Aida concept album?",
       "gates": [
-        "Elton eligibility conditional on contextual wording revision and verification.",
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2",
+          "https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200013227"
+        ],
+        "finding": "Official track listing confirms Lenny Kravitz.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_21944",
@@ -14692,9 +14732,17 @@
       "releaseApproved": false,
       "proposedQuestion": "Which Grammy category did the original Broadway cast recording of Elton John and Tim Rice's Aida win in 2001?",
       "gates": [
-        "Elton eligibility conditional on contextual wording revision and verification.",
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.grammy.com/awards/categories/best-musical-show-album/2001/",
+          "https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida"
+        ],
+        "finding": "Award category and cast recording confirmed.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_21948",
@@ -21105,11 +21153,20 @@
       "contentReviewedSubjects": [],
       "runtimeTest": "pending",
       "releaseApproved": false,
-      "proposedQuestion": "Which band covered the two early Elton John and Bernie Taupin songs 71-75 New Oxford Street and Get Out of This Town on a 1971 single?",
+      "proposedQuestion": "Which band recorded the two early Elton John compositions 71-75 New Oxford Street and Get Out of This Town on a 1971 single?",
       "gates": [
-        "Elton eligibility conditional on contextual wording revision and verification.",
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.eltonjohn.com/stories/jewel-box-rarities",
+          "https://eil.com/shop/ExtSearch.asp?DiscArtist=Mr.-Bloe"
+        ],
+        "finding": "Official retrospective confirms both covers on 1971 single; record listing attributes writing to Elton. Remove unneeded and unverified joint Taupin credit.",
+        "replacement": "Which band recorded the two early Elton John compositions 71-75 New Oxford Street and Get Out of This Town on a 1971 single?",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_22104",
@@ -25381,10 +25438,18 @@
       "releaseApproved": false,
       "proposedQuestion": "Which two British rappers were credited alongside Elton John on the 2009 UK Top 3 version of Tiny Dancer?",
       "gates": [
-        "Elton eligibility conditional on contextual wording revision and verification.",
-        "Single-primary convention: Ironik provisionally treated as lead; verify exact credited billing and revised stem before approval.",
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing.",
+        "Credited sample eligibility policy requires approval; do not classify as a newly recorded duet."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.officialcharts.com/chart-news/rocketman-elton-john-songs-that-charted-for-other-artists__26363/",
+          "https://www.officialcharts.com/artist/5520/ironik-chipmunk-elton-john/"
+        ],
+        "finding": "Official Charts confirms joint billing, sampled Elton performance and number three peak; retain conditional policy gate, not a new duet.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_22205",
@@ -27735,8 +27800,17 @@
       "proposedQuestion": "Which artist recorded the 1973 single 'Goodbye Yellow Brick Road'?",
       "sourceBlobSha": "5705e54d0a1edbe7824e480c3898c4288254a114",
       "gates": [
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.officialcharts.com/songs/elton-john-goodbye-yellow-brick-road/"
+        ],
+        "finding": "Existing source-backed single-specific correction retained from earlier review; not freshly opened in this batch.",
+        "inherited": true,
+        "status": "inherited_source_supported"
+      }
     },
     {
       "id": "music_0386",
@@ -28560,8 +28634,17 @@
       "proposedQuestion": "Which British singer recorded the 1999 duet 'Written in the Stars' with LeAnn Rimes?",
       "sourceBlobSha": "d394e766c009b873239557b7deb289b6a48e427c",
       "gates": [
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.officialcharts.com/songs/elton-john-and-leann-rimes-written-in-the-stars/",
+          "https://www.eltonjohn.com/discography/elton-john-and-tim-rices-aida-2"
+        ],
+        "finding": "Joint performer billing and album context corroborated.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_8648",
@@ -28724,9 +28807,17 @@
       "sourceBlobSha": "2cc812bde0a07f2a0c4c2e635eea412aa4dc97e4",
       "gates": [
         "Replace single-artist distractors with credible pairs, preserving correct credit; do not serve with music_13898.",
-        "Proposed wording retained separately; verify before replacing original.",
-        "Proposed distractors require review and gameplay test."
-      ]
+        "Proposed distractors require review and gameplay test.",
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.officialcharts.com/chart-news/elton-john-and-dua-lipa-s-cold-heart-pnau-remix-claims-number-1-on-the-official-singles-chart__34232/"
+        ],
+        "finding": "Joint vocal billing supported; prior pair distractor proposal retained pending gameplay.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_12330",
@@ -29221,8 +29312,16 @@
       "proposedQuestion": "Which female singer is credited alongside Elton John on the 2021 single 'Cold Heart (PNAU Remix)'?",
       "sourceBlobSha": "0229aa6a23719cf26ce42176bd099798d928605d",
       "gates": [
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.officialcharts.com/chart-news/elton-john-and-dua-lipa-s-cold-heart-pnau-remix-claims-number-1-on-the-official-singles-chart__34232/"
+        ],
+        "finding": "Joint billing and specified remix confirmed.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "music_14040",
@@ -30199,8 +30298,16 @@
       "proposedQuestion": "Which collaboration released the 1985 charity recording of 'That's What Friends Are For'?",
       "sourceBlobSha": "f3c268d948271ae01a43e72c71ecfbaebd2e474b",
       "gates": [
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://www.eltonjohn.com/stories/elton-john-and-stevie-wonder-a-history"
+        ],
+        "finding": "Official retrospective names Dionne & Friends and all four singers; retain existing answer as a credit variant.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "tv_25396",
@@ -30991,14 +31098,21 @@
         "activityBlobSha": "a06c618657c4d5a4590f50aee2361a25e569abc7",
         "source": "https://commons.wikimedia.org/wiki/File:Popzanger_Elton_John_in_Nederland_Elton_John_,_kop,_Bestanddeelnr_924-2765_(cropped)_(b).jpg",
         "recordedLicense": "CC0 1.0",
-        "sourceCheck": "Parent archive confirms 17 Feb 1971 and CC0; exact cropped file indexed, direct page inaccessible.",
+        "sourceCheck": "Exact cropped file description confirms Elton John, Netherlands, 17 February 1971, and CC0.",
         "assetDisplayCheck": "JPEG rendered successfully in review",
         "masterFilenameAndIdPresent": true,
-        "runtimeTest": "pending"
+        "runtimeTest": "pending",
+        "exactSourceVerification": {
+          "date": "2026-12-12",
+          "author": "Bert Verhoeff / Anefo, Nationaal Archief",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File:Popzanger_Elton_John_in_Nederland_Elton_John_,_kop,_Bestanddeelnr_924-2765_(cropped)_(b).jpg&oldid=1314915706",
+          "finding": "Exact cropped file description confirms Elton John, Netherlands, 17 February 1971, and CC0."
+        }
       },
       "gates": [
-        "Discord image rendering, attribution and selected-subject filtering remain untested.",
-        "Exact source file licence confirmation remains pending."
+        "Discord image rendering, attribution and selected-subject filtering remain untested."
       ]
     },
     {
@@ -31043,16 +31157,36 @@
         "activityBlobSha": "33062ae9451231bf7dc8ab5c3368db2eee181b75",
         "source": "https://commons.wikimedia.org/wiki/File:Bernie_Taupin_2011_Shankbone.JPG",
         "recordedLicense": "CC BY 3.0",
-        "sourceCheck": "Exact file indexed in Commons categories; separate same-event Shankbone image corroborates event and licence but is not the exact asset; exact file licence recheck still pending.",
+        "sourceCheck": "Exact file confirms Bernie Taupin at The Union premiere, Tribeca, 20 April 2011, and CC BY 3.0. Attribution, licence link and modification notice required.",
         "assetDisplayCheck": "JPEG rendered successfully in review",
         "masterFilenameAndIdPresent": true,
-        "runtimeTest": "pending"
+        "runtimeTest": "pending",
+        "exactSourceVerification": {
+          "date": "2026-12-12",
+          "author": "David Shankbone",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://commons.wikimedia.org/w/index.php?title=File:Bernie_Taupin_2011_Shankbone.JPG&oldid=1232255057",
+          "finding": "Exact file confirms Bernie Taupin at The Union premiere, Tribeca, 20 April 2011, and CC BY 3.0. Attribution, licence link and modification notice required."
+        }
       },
       "gates": [
         "Discord image rendering, attribution and selected-subject filtering remain untested.",
-        "Exact source file licence confirmation remains pending.",
-        "Elton eligibility held unless revised context is verified."
-      ]
+        "Elton eligibility held unless revised context is verified.",
+        "Apply only after integration approval and selector testing.",
+        "Elton named quiz remains held pending contextual eligibility approval and picture filtering."
+      ],
+      "proposedQuestion": "Which lyricist is pictured at the 2011 Tribeca premiere of The Union, the documentary about Elton John and Leon Russell?",
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://commons.wikimedia.org/w/index.php?title=File:Bernie_Taupin_2011_Shankbone.JPG&oldid=1232255057",
+          "https://tribecafilm.com/festival/archive/512cde251c7d76e04600048a-union"
+        ],
+        "finding": "Festival confirms documentary about Elton and Leon Russell and Taupin's involvement; source confirms premiere attendance. Context revision proposed, not yet selector-approved.",
+        "replacement": "Which lyricist is pictured at the 2011 Tribeca premiere of The Union, the documentary about Elton John and Leon Russell?",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "musicpic_00145",
@@ -31104,8 +31238,16 @@
       "gates": [
         "Discord image rendering, attribution and selected-subject filtering remain untested.",
         "Remove unsupported exact guitar model from proposed stem and tags.",
-        "Proposed wording retained separately; verify before replacing original."
-      ]
+        "Apply only after integration approval and selector testing."
+      ],
+      "wordingEvidence": {
+        "date": "2026-12-12",
+        "sources": [
+          "https://commons.wikimedia.org/wiki/File:Davey_Johnstone_2008.jpg"
+        ],
+        "finding": "Exact source identifies Elton John Band guitarist and 2008 date; simpler stem supported without model claim.",
+        "status": "source_supported_proposal"
+      }
     },
     {
       "id": "musicpic_00146",
@@ -31210,5 +31352,34 @@
         "Discord image rendering, attribution and selected-subject filtering remain untested."
       ]
     }
-  ]
+  ],
+  "finalEvidenceReview": {
+    "date": "2026-12-12",
+    "exactPictureLicencesConfirmed": 5,
+    "newExactSourceChecks": {
+      "musicpic_00143": {
+        "author": "Bert Verhoeff / Anefo, Nationaal Archief",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File:Popzanger_Elton_John_in_Nederland_Elton_John_,_kop,_Bestanddeelnr_924-2765_(cropped)_(b).jpg&oldid=1314915706",
+        "finding": "Exact cropped file description confirms Elton John, Netherlands, 17 February 1971, and CC0."
+      },
+      "musicpic_00144": {
+        "author": "David Shankbone",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?title=File:Bernie_Taupin_2011_Shankbone.JPG&oldid=1232255057",
+        "finding": "Exact file confirms Bernie Taupin at The Union premiere, Tribeca, 20 April 2011, and CC BY 3.0. Attribution, licence link and modification notice required."
+      }
+    },
+    "wordingProposalsReviewed": 15,
+    "newlySourceChecked": 14,
+    "inheritedWordingEvidence": 1,
+    "remaining": [
+      "Approve and apply contextual revisions; hold sample-based promotions pending policy approval.",
+      "Review actual in-app attribution, image derivatives and personality rights before public launch.",
+      "Test named subject selection, repeated answers, rotation, mixed quizzes, and pictures after deployment recovery.",
+      "Original source packs and runtime remain unchanged."
+    ]
+  }
 }
