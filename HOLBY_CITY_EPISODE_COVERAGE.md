@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | 127 questions · through 30 September |
+| 2008 | 3009 | 139 questions · through 28 October |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -517,6 +517,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 16 Sep | [S10E49 Separate Lives](https://www.tvmaze.com/episodes/232385/holby-city-10x49-separate-lives) | tv_70493, tv_70494, tv_70495 | Departures, Medical cases, Relationships | Confirm original guest cast and final clinical outcomes; Lola’s departure. |
 | 23 Sep | [S10E50 Leave It to God](https://www.tvmaze.com/episodes/232386/holby-city-10x50-leave-it-to-god) | tv_70496, tv_70497, tv_70498 | Pregnancy, Production, Staff storylines | Confirm Paul’s performer, additional clinical cases and guest cast. |
 | 30 Sep | [S10E51 No Breaks on the Midnight Express (1)](https://www.tvmaze.com/episodes/232387/holby-city-10x51-no-breaks-on-the-midnight-express-1) | tv_70499, tv_70500, tv_70501 | Patients, Relationships, Surgery | Regional broadcast date discrepancy: series table lists 29 September, TVmaze and holby.tv list 30 September; confirm original schedules. Guest cast and full surgical outcome outstanding. |
+| 01 Oct | [S10E52 No Breaks on the Midnight Express (Part 2)](https://www.tvmaze.com/episodes/232388/holby-city-10x52-no-breaks-on-the-midnight-express-part-2) | tv_70502, tv_70503, tv_70504 | Medical cases, Medical funding, Relationships | Both twins survive; confirm guest billing and specific surgical complications. |
+| 14 Oct | [S10E53 Mad World](https://www.tvmaze.com/episodes/232389/holby-city-10x53-mad-world) | tv_70505, tv_70506, tv_70507 | Bereavement, Departures, Production | Departure of Lola and Abra; confirm psychiatric patient credits and filming sites. |
+| 21 Oct | [S11E01 Lazarus](https://www.tvmaze.com/episodes/232390/holby-city-11x01-lazarus) | tv_70508, tv_70509, tv_70510 | Medical cases, Patients, Production | Series 11 premiere; Christian survives initial resuscitation, confirm guest cast and later outcome. |
+| 28 Oct | [S11E02 Or I'll Never Fall in Love](https://www.tvmaze.com/episodes/232391/holby-city-11x02-or-ill-never-fall-in-love) | tv_70511, tv_70512, tv_70513 | Patients, Production, Relationships | Mother dies; confirm full patient names, guest billing and other medical cases. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -570,10 +574,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70487–tv_70501: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70502–tv_70513: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 10 Episode 52, No Breaks on the Midnight Express (Part 2), first broadcast 1 October 2008. Next candidate ID is tv_70502.
+2008, Pack 3009. Continue with Series 11 Episode 3, Labour of Love, first broadcast 4 November 2008. Next candidate ID is tv_70514.
