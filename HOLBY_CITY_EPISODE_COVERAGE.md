@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 24 questions · through 24 February |
+| 2009 | 3010 | 39 questions · through 31 March |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -543,6 +543,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 10 Feb | [S11E17 Trust](https://www.tvmaze.com/episodes/232406/holby-city-11x17-trust) | tv_70556, tv_70557, tv_70558 | Birthdays, Hospital management, Music | Confirm patient and birthday guest credit. Opening song listing misspells Superstition; hold pending source. |
 | 17 Feb | [S11E18 Truth and Mercy](https://www.tvmaze.com/episodes/232407/holby-city-11x18-truth-and-mercy) | tv_70559, tv_70560 | Patients, Production | Frankie name corroborated by contemporary listing; one summary says Freddie. Confirm full guest credits and additional clinical cases. |
 | 24 Feb | [S11E19 Take Her Breath Away](https://www.tvmaze.com/episodes/232408/holby-city-11x19-take-her-breath-away) | tv_70561, tv_70562, tv_70563 | Medical cases, Medical research, Staff storylines | Confirm exact operative complication, patient outcome, guest performers and further filming details. |
+| 03 Mar | [S11E20 Exposures](https://www.tvmaze.com/episodes/232409/holby-city-11x20-exposures) | tv_70564, tv_70565, tv_70566, tv_70567 | Music, Relationships, Staff storylines, Weddings | Confirm Ben’s guest performer and any surgical cases; Charing Cross is a story reference only. |
+| 10 Mar | [S11E21 Feet of Clay](https://www.tvmaze.com/episodes/232410/holby-city-11x21-feet-of-clay) | tv_70568, tv_70569, tv_70570 | Music, Patients, Relationships | Confirm Steve’s actor and precise diagnosis; 9/10 March regional date discrepancy. |
+| 17 Mar | [S11E22 Coming Back to Bite You](https://www.tvmaze.com/episodes/232411/holby-city-11x22-coming-back-to-bite-you) | tv_70571, tv_70572, tv_70573 | Medical cases, Production, Relationships | Confirm Steve’s operative complication and guest cast. |
+| 24 Mar | [S11E23 Breathe Deeply](https://www.tvmaze.com/episodes/232412/holby-city-11x23-breathe-deeply) | tv_70574, tv_70575 | Hospital management, Music | Confirm widow and lawyer names, performers and investigation outcome. |
+| 31 Mar | [S11E24 Locked Away](https://www.tvmaze.com/episodes/232413/holby-city-11x24-locked-away) | tv_70576, tv_70577, tv_70578 | Family relationships, Medical cases, Patients | Confirm contaminated substance, exact patient identity, outcome and Lalaine’s actor. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -608,10 +613,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70552–tv_70563: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70564–tv_70578: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 11 Episode 20, Exposures, first broadcast 3 March 2009. Next candidate ID is tv_70564.
+2009, Pack 3010. Continue with Series 11 Episode 25, Careful What You Wish For, first broadcast 7 April 2009. Next candidate ID is tv_70579.
