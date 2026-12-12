@@ -1,0 +1,680 @@
+{
+  "date": "2026-12-12",
+  "status": "Individual credit and descriptive-tag proposals; original questions and eligibility unchanged. Existing research relied on, no fresh factual sign-off.",
+  "sources": {
+    "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
+    "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
+  },
+  "reviewedQuestions": 55,
+  "totalQuestions": 552,
+  "reviewedEntries": 112,
+  "totalEntries": 1041,
+  "proposedAdditionalTagCount": 66,
+  "nextId": "music_21654",
+  "policy": "Only retain relevant distinct tags; prefer typed entities and existing canonical terminology over bare duplicates. Do not infer named-subject eligibility from credit or descriptive tags. No original data changed.",
+  "records": [
+    {
+      "id": "music_21592",
+      "priorCandidates": [
+        "Career",
+        "Liberty Records"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Career is too broad; Liberty Records already has a precise label tag.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21593",
+      "priorCandidates": [
+        "Career",
+        "Early bands",
+        "Pre-solo career"
+      ],
+      "proposedAdditionalTags": [
+        "Early bands"
+      ],
+      "reason": "Career and pre-solo career overlap Early career; retain band-specific grouping.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21594",
+      "priorCandidates": [
+        "Backing bands"
+      ],
+      "proposedAdditionalTags": [
+        "Backing bands"
+      ],
+      "reason": "Directly describes accompaniment; no artist eligibility change.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21595",
+      "priorCandidates": [
+        "Studio albums"
+      ],
+      "proposedAdditionalTags": [
+        "Studio albums"
+      ],
+      "reason": "Distinguishes studio debut from other debut releases.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21596",
+      "priorCandidates": [
+        "Producer: Steve Brown",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Steve Brown",
+        "Recording credits"
+      ],
+      "reason": "Specific producer credit and credit grouping.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21597",
+      "priorCandidates": [
+        "Recording credits",
+        "Dick James Studios",
+        "Recording studios",
+        "London"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio location is tested; bare studio and London duplicate typed tags; general recording credits not needed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21599",
+      "priorCandidates": [
+        "DJM Records"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Label: DJM already represents DJM Records.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21600",
+      "priorCandidates": [
+        "Keyboard instruments"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Keyboard instruments equivalent to existing Keyboards in context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21601",
+      "priorCandidates": [
+        "Non-album tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Non-album tracks"
+      ],
+      "reason": "Specifically describes the re-recorded B-side rather than the album original.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21602",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "reason": "Joint composition credit stated.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21603",
+      "priorCandidates": [
+        "Album tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Album tracks"
+      ],
+      "reason": "Track-to-album identification; existing answer exclusion unchanged.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21604",
+      "priorCandidates": [
+        "Arranger: Paul Buckmaster",
+        "Recording credits",
+        "Orchestral arrangements"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Paul Buckmaster",
+        "Recording credits",
+        "Orchestral arrangements"
+      ],
+      "reason": "Specific arranger credit; orchestral grouping broader than strings.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21605",
+      "priorCandidates": [
+        "Arranger: Paul Buckmaster",
+        "Producer: Gus Dudgeon",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Paul Buckmaster",
+        "Producer: Gus Dudgeon",
+        "Recording credits"
+      ],
+      "reason": "Both roles relevant to producer recommendation.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21606",
+      "priorCandidates": [
+        "Arranger: Paul Buckmaster",
+        "Non-album tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Paul Buckmaster",
+        "Non-album tracks"
+      ],
+      "reason": "Specific arranger and release context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21607",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak position is the tested fact; chart achievements too broad.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21608",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak position; US charts already represented by US Albums Chart and Billboard 200.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21609",
+      "priorCandidates": [
+        "Recording credits",
+        "Trident Studios",
+        "Recording studios",
+        "London"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Location tested; bare studio and city duplicates; credit grouping unnecessary.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21610",
+      "priorCandidates": [
+        "Backing musicians"
+      ],
+      "proposedAdditionalTags": [
+        "Backing musicians"
+      ],
+      "reason": "Backing contribution complements specific band grouping.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21611",
+      "priorCandidates": [
+        "Songwriter: Lesley Duncan",
+        "Songwriter: Bernie Taupin",
+        "Cover versions"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Lesley Duncan",
+        "Songwriter: Bernie Taupin",
+        "Covers"
+      ],
+      "reason": "Original songwriter and explicit contrast with usual partnership; cover recording grouping.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21613",
+      "priorCandidates": [
+        "Opening scenes"
+      ],
+      "proposedAdditionalTags": [
+        "Opening scenes"
+      ],
+      "reason": "Specific use in film opening.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21614",
+      "priorCandidates": [
+        "Musician: Dee Murray",
+        "Musician: Nigel Olsson",
+        "Rhythm section"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Dee Murray",
+        "Musician: Nigel Olsson"
+      ],
+      "reason": "Both performers named; singular rhythm section duplicates existing plural grouping.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21615",
+      "priorCandidates": [
+        "Personal connections"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Personal connections already more precisely covered by Family connections.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21616",
+      "priorCandidates": [
+        "Historical song themes"
+      ],
+      "proposedAdditionalTags": [
+        "Historical song themes"
+      ],
+      "reason": "History is specifically tested through a lyric's setting.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21617",
+      "priorCandidates": [
+        "Recording credits",
+        "Solo performances"
+      ],
+      "proposedAdditionalTags": [
+        "Solo performances"
+      ],
+      "reason": "Solo vocal/piano performance; recording credits not a personnel question.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21618",
+      "priorCandidates": [
+        "Alternate versions",
+        "Ten-inch singles"
+      ],
+      "proposedAdditionalTags": [
+        "Alternate versions",
+        "Ten-inch singles"
+      ],
+      "reason": "Both version and physical format directly relevant.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21619",
+      "priorCandidates": [
+        "UK releases"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "UK singles already provides specific release geography.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21620",
+      "priorCandidates": [
+        "Los Angeles"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Place: Los Angeles already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21621",
+      "priorCandidates": [
+        "Concert recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Concert recordings"
+      ],
+      "reason": "Live album recording type.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21622",
+      "priorCandidates": [
+        "New York"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Place: New York already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21625",
+      "priorCandidates": [
+        "Engineer: Phil Ramone",
+        "Recording credits",
+        "Concert recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Engineer: Phil Ramone",
+        "Recording credits",
+        "Concert recordings"
+      ],
+      "reason": "Specific engineer and live recording context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21626",
+      "priorCandidates": [
+        "Photographer: David Larkham",
+        "Album artwork",
+        "Sleeve photography"
+      ],
+      "proposedAdditionalTags": [
+        "Album artwork",
+        "Sleeve photography",
+        "Photographer: David Larkham"
+      ],
+      "reason": "Precise photographic role and sleeve-related categories.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21627",
+      "priorCandidates": [
+        "Expanded editions"
+      ],
+      "proposedAdditionalTags": [
+        "Expanded editions"
+      ],
+      "reason": "Expanded edition is explicit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21629",
+      "priorCandidates": [
+        "Producer: Gus Dudgeon",
+        "Musician: Davey Johnstone"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Gus Dudgeon",
+        "Musician: Davey Johnstone"
+      ],
+      "reason": "Specific roles in recruiting/playing guitar.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21631",
+      "priorCandidates": [
+        "Early versions"
+      ],
+      "proposedAdditionalTags": [
+        "Early versions"
+      ],
+      "reason": "Earlier version explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21633",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; Missing words: titles already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21634",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; Missing words: titles already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21635",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; Missing words: titles already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21636",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Recording credits",
+        "Film: Friends",
+        "Album: Friends",
+        "First soundtracks"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin",
+        "First soundtracks"
+      ],
+      "reason": "First joint soundtrack; existing disambiguated film and album tags retained rather than ambiguous Friends; no specific credit tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21637",
+      "priorCandidates": [
+        "Arranger: Paul Buckmaster",
+        "Recording credits",
+        "Album: Friends"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Paul Buckmaster",
+        "Recording credits"
+      ],
+      "reason": "Orchestral credit; existing soundtrack album tag is more precise.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21638",
+      "priorCandidates": [
+        "B-sides",
+        "Album: Friends",
+        "CD editions",
+        "Compilations"
+      ],
+      "proposedAdditionalTags": [
+        "Compilations"
+      ],
+      "reason": "Compilation CD release; existing CD releases and soundtrack title suffice; B-sides not specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21639",
+      "priorCandidates": [
+        "Album: Friends",
+        "Film scores"
+      ],
+      "proposedAdditionalTags": [
+        "Film scores"
+      ],
+      "reason": "Award category explicitly concerns original score; existing soundtrack album tag is precise.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21640",
+      "priorCandidates": [
+        "Recording credits",
+        "Album: Friends"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Soundtrack track identification, not personnel credits; existing title tags more precise.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21641",
+      "priorCandidates": [
+        "Recording credits",
+        "Château d’Hérouville",
+        "Recording studios"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Location/first use context; studio already typed; no specific personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21642",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts"
+      ],
+      "proposedAdditionalTags": [
+        "Chart achievements"
+      ],
+      "reason": "First number one album is an achievement; Billboard 200 covers US chart.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21643",
+      "priorCandidates": [
+        "Recording credits",
+        "Recording chronology"
+      ],
+      "proposedAdditionalTags": [
+        "Recording chronology"
+      ],
+      "reason": "First track recorded tests session sequence, not personnel credits.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21644",
+      "priorCandidates": [
+        "Recording credits",
+        "Black-Eyed Suzie"
+      ],
+      "proposedAdditionalTags": [
+        "Working title: Black-Eyed Suzie"
+      ],
+      "reason": "Original title merits typed tag; no personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21645",
+      "priorCandidates": [
+        "Recording credits",
+        "Jazz violin"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits",
+        "Jazz violin"
+      ],
+      "reason": "Specific guest instrument credit; role reconciliation already addresses guest musician.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21646",
+      "priorCandidates": [
+        "Recording credits",
+        "Musician recruitment"
+      ],
+      "proposedAdditionalTags": [
+        "Musician recruitment"
+      ],
+      "reason": "Recommendation of session musician; existing recommendations tag overlaps but recruitment is explicit; no recording credit for Bolan.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21647",
+      "priorCandidates": [
+        "Musician: Davey Johnstone",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Davey Johnstone",
+        "Recording credits"
+      ],
+      "reason": "Specific performer and instrument.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21648",
+      "priorCandidates": [
+        "Musician: Davey Johnstone",
+        "Recording credits",
+        "Overdubbing"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Davey Johnstone",
+        "Recording credits",
+        "Overdubbing"
+      ],
+      "reason": "Layered mandolin parts describe recording technique and musician credit; overdubbing supported by prior audit, not newly sourced.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21649",
+      "priorCandidates": [
+        "B-sides",
+        "Archive releases"
+      ],
+      "proposedAdditionalTags": [
+        "Archive releases"
+      ],
+      "reason": "Alternate recording in compilation; B-side status not established by stem.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21650",
+      "priorCandidates": [
+        "Recording credits",
+        "Houston"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "NASA visit is not a recording credit; Place: Houston already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21651",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak chart position; chart achievements broad.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21652",
+      "priorCandidates": [
+        "B-sides",
+        "US releases"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "B-sides and rarities plus US singles already encode the two candidates.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21653",
+      "priorCandidates": [
+        "Chart achievements"
+      ],
+      "proposedAdditionalTags": [
+        "Chart achievements"
+      ],
+      "reason": "First UK number one album is a specific career achievement.",
+      "runtimeTest": "pending"
+    }
+  ]
+}
