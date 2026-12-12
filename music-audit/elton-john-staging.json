@@ -33563,14 +33563,15 @@
         "runtimeTest": "pending"
       }
     ],
-    "status": "Direct-alias review plus targeted related-recording and label checks; final sign-off withheld.",
+    "status": "Targeted title and duplicate screening recorded; final sign-off withheld.",
     "outstanding": [
       "Run wider title-only and related-person search and compare post-archive master additions.",
       "Independent factual/semantic, image/licence, integration and runtime checks pending.",
       "Cold Heart wording and repetition control pending. Review role-specific eligibility, composition/cover/sample policies, and mixed-category selection. Original tags preserved for traceability, not runtime approval.",
       "Confirm All Saints songwriting credit mechanism, Red Alert billed versus actual appearances, and recording-version wording of That's What Friends Are For before factual sign-off.",
       "Continue targeted title-only searches, including other John/Taupin compositions, covers and cross-category records; reconcile semantic duplicates before integration.",
-      "Official Charts credits Ghetto Gospel to 2Pac featuring Elton John; distinguish a credited sampled performance from a new duet. Reconcile eligibility across all six records and Pack 840 before deployment. Common-title cases remain unscreened in this batch."
+      "Official Charts credits Ghetto Gospel to 2Pac featuring Elton John; distinguish a credited sampled performance from a new duet. Reconcile eligibility across all six records and Pack 840 before deployment. Common-title cases remain unscreened in this batch.",
+      "Complete semantic comparison of differently worded or reversed questions beyond same-answer shortlist; 236-candidate targeted title scan did not cover entire catalogue."
     ],
     "sourceReconciliation": {
       "date": "2026-12-12",
@@ -33630,6 +33631,148 @@
         ],
         "remaining": "Common-title scan and wider semantic/duplicate checks; resolve credited-sample named-artist eligibility consistently, including prior music_19731."
       }
-    ]
+    ],
+    "titleAndDuplicateScreen": {
+      "date": "2026-12-12",
+      "archive": "PuzzlePilot-master (8).zip",
+      "exportedPacks": 1063,
+      "exportedQuestions": 105011,
+      "exportErrors": 0,
+      "scope": "Focused common-title and personnel screening, followed by exact normalized wording and same-answer comparison. Not exhaustive semantic or alias verification.",
+      "titleSearch": {
+        "candidateCount": 236,
+        "terms": [
+          "Your Song",
+          "Rocket Man",
+          "Tiny Dancer",
+          "Daniel",
+          "Sacrifice",
+          "Believe",
+          "The One",
+          "Sorry Seems to Be the Hardest Word",
+          "Blue Eyes",
+          "Nikita",
+          "Candle in the Wind",
+          "Circle of Life",
+          "Can You Feel the Love Tonight",
+          "I'm Still Standing",
+          "Don't Go Breaking My Heart",
+          "Don't Let the Sun Go Down on Me",
+          "Written in the Stars",
+          "Cold Heart",
+          "Border Song",
+          "Pinball Wizard",
+          "Lucy in the Sky with Diamonds",
+          "Are You Ready for Love",
+          "Someone Saved My Life Tonight",
+          "I Want Love",
+          "This Train Don't Stop There Anymore",
+          "The Bitch Is Back",
+          "Goodbye Yellow Brick Road",
+          "Something About the Way You Look Tonight",
+          "Step into Christmas",
+          "Little Jeannie",
+          "Healing Hands",
+          "I Guess That's Why They Call It the Blues",
+          "The Show Must Go On",
+          "Bohemian Rhapsody",
+          "Aida",
+          "The Lion King",
+          "Rocket Records",
+          "Bernie Taupin",
+          "Reg Dwight",
+          "Reginald Dwight",
+          "Bluesology",
+          "John Reid",
+          "Ray Cooper",
+          "Dee Murray",
+          "Davey Johnstone",
+          "Nigel Olsson",
+          "Gus Dudgeon",
+          "Tim Rice"
+        ],
+        "method": "Word-boundary search on question, correct answer and non-source tags, outside Pack 840; exclude explicit Elton John mentions; common ambiguous terms restricted to music records unless another distinctive term matched. Candidate shortlist, not exhaustive catalogue search.",
+        "examplesRejected": [
+          {
+            "id": "music_0110",
+            "reason": "Cher's Believe, different recording."
+          },
+          {
+            "id": "music_10483",
+            "reason": "Rita Ora's Your Song, unrelated composition."
+          },
+          {
+            "id": "music_11452",
+            "reason": "The Weeknd's Sacrifice, unrelated recording."
+          },
+          {
+            "id": "music_9476",
+            "reason": "Bat for Lashes' Daniel, unrelated composition."
+          },
+          {
+            "id": "music_9956",
+            "reason": "Tinie Tempah's Written in the Stars, unrelated composition."
+          },
+          {
+            "id": "music_6684",
+            "reason": "John Reid of Nightcrawlers, not Elton John's manager."
+          },
+          {
+            "id": "music_19364",
+            "reason": "Original Queen recording reissue, not 1992 tribute performance."
+          },
+          {
+            "id": "music_12141",
+            "reason": "Beatles original album, not Elton's cover."
+          }
+        ],
+        "newRecords": 0,
+        "limitation": "No additional records promoted in this targeted pass. Common-title cross-category records and other compositions not exhaustively checked."
+      },
+      "duplicateScreen": {
+        "pack840Written": 668,
+        "pack840Pictures": 5,
+        "otherArchiveQuestions": 104338,
+        "exactNormalizedWordingMatches": 0,
+        "legacyQuestionCount": 60,
+        "sameNormalizedAnswerPairs": 68,
+        "confirmedSameFactPairs": 0,
+        "method": "Normalize Unicode NFKD, lowercase, remove non-ASCII alphanumeric characters. Compare Pack 840 question wording against all other archived questions; compare same normalized correct answer within identified legacy set. Manual review of 68 pairs. Different-answer paraphrases and reversed fact relationships not covered by this pass.",
+        "examples": [
+          {
+            "ids": [
+              "music_21623",
+              "music_17360"
+            ],
+            "decision": "Different bass performance: Elton live album versus Allan Clarke Headroom."
+          },
+          {
+            "ids": [
+              "music_21642",
+              "music_12330"
+            ],
+            "decision": "US number-one album milestone versus Rocket Man album identification."
+          },
+          {
+            "ids": [
+              "music_22089",
+              "music_17414"
+            ],
+            "decision": "2019 Taron Egerton performance versus Aloe Blacc interpolation."
+          },
+          {
+            "ids": [
+              "musicpic_00147",
+              "music_13289"
+            ],
+            "decision": "Picture recognition versus touring-band percussionist identification; same answer family, hold for rotation, not identical fact."
+          }
+        ],
+        "answerRepetition": "60 of 68 pairs involve Elton John as correct answer (two Pack 840 questions against 30 legacy records). Preserve IDs, enforce existing named-artist exclusion and answer diversity controls."
+      },
+      "remaining": [
+        "Broader semantic similarity and inverse-fact comparisons; cross-category/common-title omissions; fresh factual checks; current master additions; runtime and visual testing."
+      ]
+    }
   }
 }
