@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 65 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 105 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 65,
-    "remaining": 464
+    "reviewed": 105,
+    "remaining": 424
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22325",
+  "nextId": "music_22365",
   "records": [
     {
       "id": "music_22260",
@@ -3022,7 +3022,32 @@
       "roleCandidates": [
         "Engineer: Michael Verdick"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Live to Tell",
+          "Engineer: Michael Verdick",
+          "Audio mixing",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Mixing engineer: Michael Verdick",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Michael Verdick": "exclude_answer_giveaway"
+        },
+        "reason": "Direct mixing credit on Madonna's recording; the engineer is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22326",
@@ -3048,7 +3073,39 @@
         "Co-subject: Patrick Leonard",
         "Co-subject: Stephen Bray"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Album: True Blue",
+          "Song: Where's the Party",
+          "Co-subject: Patrick Leonard",
+          "Co-subject: Stephen Bray",
+          "Co-production",
+          "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Co-subject artist: Patrick Leonard",
+          "Co-subject artist: Stephen Bray",
+          "Songwriter: Patrick Leonard",
+          "Songwriter: Stephen Bray",
+          "Producer: Patrick Leonard",
+          "Producer: Stephen Bray",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Patrick Leonard": "eligible_on_content_review",
+          "Stephen Bray": "eligible_on_content_review"
+        },
+        "reason": "The shared writing and production credits are directly tested through the recording title; all three collaborators are substantive subjects.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22327",
@@ -3070,7 +3127,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: True Blue",
+          "Song: Love Makes the World Go Round",
+          "Track sequencing",
+          "Studio albums",
+          "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+          "Source: https://www.madonna.com/products/true-blue",
+          "1986",
+          "1980s",
+          "Album closing tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Original studio album running order, not a later expanded edition.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22328",
@@ -3091,7 +3172,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: True Blue",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/true-blue",
+          "1986",
+          "1980s",
+          "US Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "US chart peak of the single rather than the identically named album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22329",
@@ -3114,7 +3219,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Live to Tell",
+          "UK singles chart",
+          "Chart positions",
+          "1986",
+          "1980s",
+          "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+          "Source: https://www.officialcharts.com/artist/28948/madonna/",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct UK chart performance of Live to Tell in the specified year.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22330",
@@ -3135,7 +3264,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Open Your Heart",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+          "Source: https://www.officialcharts.com/artist/28948/madonna/",
+          "UK Singles Chart",
+          "1980s",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct UK chart peak, distinct from US chart performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22331",
@@ -3157,7 +3309,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Papa Don't Preach",
+          "Song: Ain't No Big Deal",
+          "12-inch singles",
+          "UK releases",
+          "Extended mixes",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1986",
+          "1980s",
+          "Physical singles",
+          "UK singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Original UK 12-inch companion track, distinguishing versions of the title track.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22332",
@@ -3178,7 +3355,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: True Blue",
+          "Song: Holiday",
+          "12-inch singles",
+          "UK releases",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1986",
+          "1980s",
+          "Physical singles",
+          "UK singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests an earlier Madonna hit included on this specific single format.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22333",
@@ -3199,7 +3400,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Open Your Heart",
+          "Song: Lucky Star",
+          "12-inch singles",
+          "UK releases",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1980s",
+          "Physical singles",
+          "UK singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the full-length earlier single on the specified UK pressing.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22334",
@@ -3221,7 +3445,29 @@
       "roleCandidates": [
         "Director: Jean-Baptiste Mondino"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Open Your Heart",
+          "Director: Jean-Baptiste Mondino",
+          "Music video directors",
+          "Source: https://www.youtube.com/watch?v=snsTmi9N9Gs",
+          "1980s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jean-Baptiste Mondino": "exclude_answer_giveaway"
+        },
+        "reason": "Director of a Madonna promotional music video, not a film-only question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22335",
@@ -3245,7 +3491,33 @@
       "roleCandidates": [
         "Remixer: Shep Pettibone"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: True Blue",
+          "Remix: The Color Mix",
+          "Remixer: Shep Pettibone",
+          "Extended mixes",
+          "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+          "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3",
+          "1986",
+          "1980s",
+          "Remixing credits",
+          "12-inch mixes",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Shep Pettibone": "exclude_answer_giveaway"
+        },
+        "reason": "Tests a named remix credit; remixer's name cannot be the quiz subject.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22336",
@@ -3271,7 +3543,33 @@
       "roleCandidates": [
         "Remixer: Chris Lord-Alge"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: La Isla Bonita",
+          "Album: True Blue",
+          "Remixer: Chris Lord-Alge",
+          "Reissues",
+          "2001",
+          "2000s",
+          "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+          "Source: https://musicbrainz.org/release/4f430f03-75ff-329c-9c0d-8feb51eb13d3",
+          "Remixing credits",
+          "Expanded editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Chris Lord-Alge": "exclude_answer_giveaway"
+        },
+        "reason": "Tests the remix on the 2001 reissue rather than confusing its release year with the original recording.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22337",
@@ -3292,7 +3590,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: La Isla Bonita",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/true-blue",
+          "1980s",
+          "US Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Specific US Hot 100 peak of La Isla Bonita.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22338",
@@ -3313,7 +3634,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Artwork",
+          "Album: True Blue",
+          "Photographer: Herb Ritts",
+          "Album artwork",
+          "Photography",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Photography credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Herb Ritts": "exclude_answer_giveaway"
+        },
+        "reason": "Album artwork is a direct Madonna release credit, with the photographer as answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22339",
@@ -3335,7 +3680,31 @@
       "roleCandidates": [
         "Songwriter: Brian Elliot"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Papa Don't Preach",
+          "Songwriter: Brian Elliot",
+          "Writing credits",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Co-subject artist: Brian Elliot",
+          "Lyric writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Brian Elliot": "exclude_answer_giveaway"
+        },
+        "reason": "Substantive writing collaboration including Madonna's additional lyrics; Elliot is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22340",
@@ -3359,7 +3728,34 @@
         "Songwriter: Gardner Cole",
         "Songwriter: Peter Rafelson"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Open Your Heart",
+          "Songwriter: Gardner Cole",
+          "Songwriter: Peter Rafelson",
+          "Songwriting partnerships",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Co-subject artist: Gardner Cole",
+          "Co-subject artist: Peter Rafelson",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Gardner Cole": "exclude_answer_giveaway",
+          "Peter Rafelson": "exclude_answer_giveaway"
+        },
+        "reason": "Both credited writers are genuine collaborators, but either named quiz reveals part of the combined answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22341",
@@ -3383,7 +3779,33 @@
       "roleCandidates": [
         "Related actor: James Cagney"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: True Blue",
+          "Song: White Heat",
+          "Related actor: James Cagney",
+          "Dedications",
+          "Liner notes",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Cross-category: Film",
+          "Album dedications",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "James Cagney": "hold_related_only"
+        },
+        "reason": "Album dedication tests the Madonna recording; the actor is a related reference, not a substantive music collaborator.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22342",
@@ -3406,7 +3828,32 @@
       "roleCandidates": [
         "Guest vocalist: Jackie Jackson"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: White Heat",
+          "Guest vocalist: Jackie Jackson",
+          "Backing vocals",
+          "Recording credits",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Vocalist: Jackie Jackson",
+          "Session vocals",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jackie Jackson": "exclude_answer_giveaway"
+        },
+        "reason": "Direct backing-vocal contribution; Jackson's name is the answer, not a named-quiz candidate.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22343",
@@ -3430,7 +3877,33 @@
       "roleCandidates": [
         "Guest vocalist: Richard Marx"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: White Heat",
+          "Guest vocalist: Richard Marx",
+          "Related song: Right Here Waiting",
+          "Backing vocals",
+          "Recording credits",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Vocalist: Richard Marx",
+          "Session vocals",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Richard Marx": "exclude_answer_giveaway"
+        },
+        "reason": "Direct backing-vocal credit; the other song is a clue to the guest vocalist, not a Madonna recording.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22344",
@@ -3455,7 +3928,35 @@
         "Co-subject: Patrick Leonard",
         "Songwriter: Bruce Gaitsch"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: La Isla Bonita",
+          "Co-subject: Patrick Leonard",
+          "Songwriter: Bruce Gaitsch",
+          "Guitar",
+          "Songwriting partnerships",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1980s",
+          "Co-subject artist: Patrick Leonard",
+          "Co-subject artist: Bruce Gaitsch",
+          "Songwriter: Patrick Leonard",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Patrick Leonard": "eligible_on_content_review",
+          "Bruce Gaitsch": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine three-way songwriting partnership. Leonard is named in the stem and directly relevant; Gaitsch is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22345",
@@ -3479,7 +3980,32 @@
       "roleCandidates": [
         "Musician: Paulinho da Costa"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: La Isla Bonita",
+          "Song: Open Your Heart",
+          "Musician: Paulinho da Costa",
+          "Percussion",
+          "Recording credits",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1980s",
+          "Percussionist: Paulinho da Costa",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Paulinho da Costa": "exclude_answer_giveaway"
+        },
+        "reason": "Direct percussion credits on two Madonna recordings, not a question about Brazilian music generally.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22346",
@@ -3503,7 +4029,33 @@
       "roleCandidates": [
         "Arranger: Billy Meyers"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Papa Don't Preach",
+          "Album: True Blue",
+          "Arranger: Billy Meyers",
+          "String arrangements",
+          "Recording credits",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Orchestral arrangements",
+          "Liner notes",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Billy Meyers": "exclude_answer_giveaway"
+        },
+        "reason": "The string arranger is credited on the specified Madonna recording; preserve the sleeve-credit scope.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22347",
@@ -3524,7 +4076,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Recording studios",
+          "Album: True Blue",
+          "Recording studio: Channel Recording",
+          "Recording sessions",
+          "Liner notes",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Studio recording",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct recording location taken from the album sleeve rather than a generic studio question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22348",
@@ -3547,7 +4122,33 @@
       "roleCandidates": [
         "Related actor: Danny Aiello"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Papa Don't Preach",
+          "Related actor: Danny Aiello",
+          "Music video casts",
+          "Acting",
+          "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+          "1986",
+          "1980s",
+          "Actor: Danny Aiello",
+          "Music video roles",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Danny Aiello": "exclude_answer_giveaway"
+        },
+        "reason": "Acting in a Madonna music video directly concerns her music, unlike feature-film credits.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22349",
@@ -3570,7 +4171,32 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Who's That Girl (film)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Who's That Girl",
+          "Working titles",
+          "Acting career",
+          "1987",
+          "1980s",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "Source: https://catalog.afi.com/Catalog/MovieDetails/57884",
+          "Cross-category: Film",
+          "Related actor: Madonna",
+          "Film production",
+          "Primary subject: Who's That Girl (film)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Working title of the feature film, not the soundtrack.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22350",
@@ -3593,7 +4219,33 @@
       "roleCandidates": [
         "Director: James Foley"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Who's That Girl (film)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Who's That Girl",
+          "Director: James Foley",
+          "Film directors",
+          "Acting career",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "1987",
+          "1980s",
+          "Cross-category: Film",
+          "Related actor: Madonna",
+          "Directing credits",
+          "Primary subject: Who's That Girl (film)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "James Foley": "exclude_answer_giveaway",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Feature-film director credit rather than music-video direction.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22351",
@@ -3617,7 +4269,34 @@
       "roleCandidates": [
         "Related actor: Griffin Dunne"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Who's That Girl (film)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Who's That Girl",
+          "Related actor: Griffin Dunne",
+          "Character: Loudon Trott",
+          "Character: Nikki Finn",
+          "Film casts",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "1987",
+          "1980s",
+          "Cross-category: Film",
+          "Related actor: Madonna",
+          "Actor-character identification",
+          "Primary subject: Who's That Girl (film)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Griffin Dunne": "exclude_answer_giveaway",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Feature-film cast and characters; no direct music connection.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22352",
@@ -3640,7 +4319,33 @@
       "roleCandidates": [
         "Cinematographer: Jan de Bont"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Who's That Girl (film)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film production",
+          "Film: Who's That Girl",
+          "Cinematographer: Jan de Bont",
+          "Cinematography",
+          "Film credits",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "1987",
+          "1980s",
+          "Cross-category: Film",
+          "Related actor: Madonna",
+          "Film crew",
+          "Primary subject: Who's That Girl (film)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Jan de Bont": "exclude_answer_giveaway",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Feature-film cinematography credit, not a Madonna recording credit.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22353",
@@ -3661,7 +4366,32 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Who's That Girl (film)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Who's That Girl",
+          "Character: Nikki Finn",
+          "Acting career",
+          "Film roles",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "1987",
+          "1980s",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Actor-character identification",
+          "Primary subject: Who's That Girl (film)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Madonna's screen role is relevant to a screen-career quiz but not her named music quiz.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22354",
@@ -3683,7 +4413,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Who's That Girl",
+          "Film: Who's That Girl",
+          "Grammy Awards",
+          "Award nominations",
+          "Film soundtracks",
+          "Source: https://www.madonna.com/products/whos-that-girl",
+          "1980s",
+          "Film music",
+          "Cross-category: Film",
+          "Songwriting awards",
+          "QA: Answer in question",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "hold_question_wording",
+          "Who's That Girl (film)": "hold_question_wording"
+        },
+        "reason": "Direct musical award context, but the correct song title is already stated as the soundtrack title in the stem. Hold for wording revision in all quiz modes.",
+        "runtimeTest": "pending",
+        "qaHold": "All quiz modes: answer appears verbatim in question; retain original and propose revised stem before release."
+      }
     },
     {
       "id": "music_22355",
@@ -3705,7 +4463,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: The Look of Love",
+          "Film: Who's That Girl",
+          "UK singles chart",
+          "Chart positions",
+          "Film soundtracks",
+          "Source: https://www.madonna.com/products/whos-that-girl",
+          "1987",
+          "1980s",
+          "UK Singles Chart",
+          "Soundtrack singles",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Tests the chart performance of a Madonna soundtrack recording, with the film directly relevant.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22356",
@@ -3725,7 +4510,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Causing a Commotion",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/songs/madonna-causing-a-commotion/",
+          "1987",
+          "1980s",
+          "UK Singles Chart",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct UK chart peak of Madonna's soundtrack single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22357",
@@ -3749,7 +4557,35 @@
       "roleCandidates": [
         "Co-subject: Stephen Bray"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Causing a Commotion",
+          "Song: Can't Stop",
+          "Co-subject: Stephen Bray",
+          "Songwriting partnerships",
+          "Co-production",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "1987",
+          "1980s",
+          "Co-subject artist: Stephen Bray",
+          "Songwriter: Stephen Bray",
+          "Producer: Stephen Bray",
+          "Soundtrack recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stephen Bray": "exclude_answer_giveaway"
+        },
+        "reason": "Substantive co-writing and co-production of two Madonna songs; Bray is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22358",
@@ -3773,7 +4609,34 @@
       "roleCandidates": [
         "Related act: Scritti Politti"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Scritti Politti",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Film: Who's That Girl",
+          "Related song: Best Thing Ever",
+          "Related act: Scritti Politti",
+          "Film soundtracks",
+          "Source: https://www.allmusic.com/album/whos-that-girl-original-motion-picture-soundtrack--mw0000196749/credits",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "1987",
+          "1980s",
+          "Related artist: Scritti Politti",
+          "Soundtrack performers",
+          "Cross-category: Film",
+          "Primary subject: Scritti Politti"
+        ],
+        "eligibility": {
+          "Madonna": "hold_related_only",
+          "Scritti Politti": "exclude_answer_giveaway",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Tests another act's soundtrack recording; shared soundtrack alone does not establish Madonna eligibility.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22359",
@@ -3796,7 +4659,32 @@
       "roleCandidates": [
         "Related artist: Duncan Faure"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Duncan Faure",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Film: Who's That Girl",
+          "Related song: 24 Hours",
+          "Related artist: Duncan Faure",
+          "Film soundtracks",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "1987",
+          "1980s",
+          "Soundtrack performers",
+          "Cross-category: Film",
+          "Primary subject: Duncan Faure"
+        ],
+        "eligibility": {
+          "Madonna": "hold_related_only",
+          "Duncan Faure": "exclude_answer_giveaway",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Tests Faure's soundtrack contribution, not a Madonna recording.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22360",
@@ -3821,7 +4709,36 @@
         "Related artist: Michael Davidson",
         "Producer: Stock Aitken Waterman"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Michael Davidson",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Film: Who's That Girl",
+          "Related song: Turn It Up",
+          "Related artist: Michael Davidson",
+          "Producer: Stock Aitken Waterman",
+          "Film soundtracks",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "1987",
+          "1980s",
+          "Artist: Michael Davidson",
+          "Co-subject artist: Stock Aitken Waterman",
+          "Soundtrack production",
+          "Cross-category: Film",
+          "Primary subject: Michael Davidson"
+        ],
+        "eligibility": {
+          "Madonna": "hold_related_only",
+          "Michael Davidson": "eligible_on_content_review",
+          "Stock Aitken Waterman": "exclude_answer_giveaway",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Direct production credit for Davidson's song; Madonna is incidental to the shared soundtrack.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22361",
@@ -3846,7 +4763,36 @@
       "roleCandidates": [
         "Related artist: Coati Mundi"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Coati Mundi",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film and music",
+          "Film: Who's That Girl",
+          "Related artist: Coati Mundi",
+          "Character: Raoul",
+          "Related song: El Coco Loco",
+          "Film soundtracks",
+          "Film casts",
+          "Source: https://catalog.afi.com/Film/57884-WHO%27S-THAT-GIRL",
+          "1987",
+          "1980s",
+          "Actor: Coati Mundi",
+          "Soundtrack performers",
+          "Cross-category: Film",
+          "Actor-character identification",
+          "Primary subject: Coati Mundi"
+        ],
+        "eligibility": {
+          "Madonna": "hold_related_only",
+          "Coati Mundi": "exclude_answer_giveaway",
+          "Who's That Girl (film)": "eligible_on_content_review"
+        },
+        "reason": "Tests Coati Mundi's dual acting and soundtrack contribution, not Madonna's own performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22362",
@@ -3868,7 +4814,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remix albums",
+          "Album: You Can Dance",
+          "Song: Spotlight",
+          "Previously unreleased songs",
+          "1987",
+          "1980s",
+          "Source: https://www.madonna.com/products/you-can-dance",
+          "Dance music",
+          "Compilation albums",
+          "Release history",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Previously unreleased track on Madonna's own remix album, directly relevant.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22363",
@@ -3889,7 +4859,32 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Shanghai Surprise",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Shanghai Surprise",
+          "Character: Gloria Tatlock",
+          "Acting career",
+          "Film roles",
+          "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+          "1986",
+          "1980s",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Actor-character identification",
+          "Primary subject: Shanghai Surprise"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Shanghai Surprise": "eligible_on_content_review"
+        },
+        "reason": "Madonna's feature-film role belongs to film or screen-career coverage, not named music selection.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22364",
@@ -3912,7 +4907,33 @@
       "roleCandidates": [
         "Director: Jim Goddard"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Shanghai Surprise",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Shanghai Surprise",
+          "Director: Jim Goddard",
+          "Film directors",
+          "Film credits",
+          "Source: https://catalog.afi.com/Film/57470-SHANGHAI-SURPRISE",
+          "1986",
+          "1980s",
+          "Cross-category: Film",
+          "Related actor: Madonna",
+          "Directing credits",
+          "Primary subject: Shanghai Surprise"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Jim Goddard": "exclude_answer_giveaway",
+          "Shanghai Surprise": "eligible_on_content_review"
+        },
+        "reason": "Feature-film director credit; preserve the prior film-only routing.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22365",
