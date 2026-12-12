@@ -29617,13 +29617,14 @@
   },
   "legacyComprehensiveTaggingReview": {
     "date": "2026-12-12",
-    "scope": "All 26 identified original/related packs reviewed for direct aliases in question, correct answer and tags, excluding distractor-only mentions. Targeted content-level proposals; not an exhaustive alias or factual audit. Prior batch reconstructed records retained pending independent source reconciliation.",
-    "reviewedCount": 49,
+    "scope": "All 28 direct-alias legacy packs identified in the 10 December master archive. All 1,063 quiz packs (105,011 questions) exported in restricted Node VM without errors; question, correct answer and tags searched for direct artist aliases, excluding distractor-only mentions. Prior 49 proposals' source fields reconciled by pack fingerprints with archived exports (26 of 26 matched). Wider title-only, factual, current master and runtime reviews remain open.",
+    "reviewedCount": 51,
     "reviewedPacks": [
       9,
       22,
       23,
       57,
+      73,
       83,
       85,
       105,
@@ -29635,6 +29636,7 @@
       158,
       160,
       373,
+      432,
       433,
       708,
       762,
@@ -29778,6 +29780,16 @@
         "pack": 880,
         "sourceBlobSha": "9ceb0738822e91faeedf84d23ef38a1cdb09f504",
         "sourceRecordCount": 93
+      },
+      {
+        "pack": 73,
+        "sourceBlobSha": "f3c268d948271ae01a43e72c71ecfbaebd2e474b",
+        "sourceRecordCount": 100
+      },
+      {
+        "pack": 432,
+        "sourceBlobSha": "4376a0a276c769d1ed5eac07b1fbaa73d0373a54",
+        "sourceRecordCount": 110
       }
     ],
     "records": [
@@ -32862,14 +32874,217 @@
         },
         "reason": "Song identification directly tied to Elton John's soundtrack appearance; eligible subject content with cross-category selection test pending.",
         "runtimeTest": "pending"
+      },
+      {
+        "pack": 73,
+        "id": "music_5439",
+        "question": "Which collaboration recorded 'That's What Friends Are For'?",
+        "answers": [
+          "Dionne Warwick and Friends",
+          "Barbra Streisand",
+          "Diana Ross",
+          "Sheena Easton"
+        ],
+        "correctAnswer": "Dionne Warwick and Friends",
+        "originalTags": [
+          "music",
+          "songs",
+          "recordings",
+          "1980s",
+          "1980s music",
+          "1985 releases",
+          "that's what friends are for",
+          "dionne warwick and friends",
+          "american",
+          "british",
+          "pop",
+          "soul",
+          "r&b",
+          "charity singles",
+          "collaborations",
+          "dionne warwick",
+          "elton john",
+          "gladys knight",
+          "stevie wonder",
+          "friends album",
+          "1985 charity single",
+          "aids fundraising",
+          "burt bacharach and carole bayer sager songwriting"
+        ],
+        "sourceBlobSha": "f3c268d948271ae01a43e72c71ecfbaebd2e474b",
+        "primarySubject": "Dionne Warwick",
+        "coSubjects": [
+          "Elton John",
+          "Gladys Knight",
+          "Stevie Wonder"
+        ],
+        "relatedConnections": [
+          "Related songwriter: Burt Bacharach",
+          "Related songwriter: Carole Bayer Sager"
+        ],
+        "namedArtistEligibility": {
+          "Dionne Warwick": "exclude_answer_giveaway",
+          "Elton John": "eligible_on_content_review",
+          "Gladys Knight": "eligible_on_content_review",
+          "Stevie Wonder": "eligible_on_content_review",
+          "Dionne Warwick and Friends": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine collaborative 1985 charity recording; collective credit includes Dionne Warwick's name but not the other three performers individually. Original recording-version distinction and wording ambiguity pending factual review.",
+        "proposedTags": [
+          "music",
+          "songs",
+          "recordings",
+          "1980s",
+          "1980s music",
+          "1985 releases",
+          "that's what friends are for",
+          "dionne warwick and friends",
+          "american",
+          "british",
+          "pop",
+          "soul",
+          "r&b",
+          "charity singles",
+          "collaborations",
+          "dionne warwick",
+          "elton john",
+          "gladys knight",
+          "stevie wonder",
+          "friends album",
+          "1985 charity single",
+          "aids fundraising",
+          "burt bacharach and carole bayer sager songwriting",
+          "Music",
+          "Primary subject: Dionne Warwick",
+          "Artist: Dionne Warwick",
+          "Recording credit: Dionne Warwick and Friends",
+          "Song: That's What Friends Are For",
+          "Album: Friends",
+          "1985",
+          "Charity singles",
+          "HIV/AIDS fundraising",
+          "Cover versions",
+          "Co-subject artist: Elton John",
+          "Co-subject artist: Gladys Knight",
+          "Co-subject artist: Stevie Wonder",
+          "Songwriter: Burt Bacharach",
+          "Songwriter: Carole Bayer Sager",
+          "Related songwriter: Burt Bacharach",
+          "Related songwriter: Carole Bayer Sager"
+        ],
+        "sourceMethod": "Archived CommonJS export extracted in restricted Node VM; archive Git blob SHA matches current master source.",
+        "runtimeTest": "pending"
+      },
+      {
+        "pack": 432,
+        "id": "tv_25396",
+        "question": "In All Together Now, which former footballer performed Your Song in the celebrity special?",
+        "answers": [
+          "Chris Kamara",
+          "Ben Foden",
+          "Omid Djalili",
+          "Tyger Drew-Honey"
+        ],
+        "correctAnswer": "Chris Kamara",
+        "originalTags": [
+          "Television",
+          "British Television",
+          "BBC One",
+          "All Together Now",
+          "Programme: All Together Now",
+          "Reality Television",
+          "Singing Competition",
+          "Music Talent Show",
+          "The 100",
+          "2018-2019",
+          "Chris Kamara",
+          "Your Song",
+          "Elton John",
+          "Football Presenter",
+          "Celebrity Special",
+          "78 Points",
+          "2018"
+        ],
+        "sourceBlobSha": "4376a0a276c769d1ed5eac07b1fbaa73d0373a54",
+        "primarySubject": "All Together Now",
+        "coSubjects": [
+          "Chris Kamara"
+        ],
+        "relatedConnections": [
+          "Related artist: Elton John"
+        ],
+        "namedArtistEligibility": {
+          "Elton John": "hold_related_only",
+          "Chris Kamara": "exclude_answer_giveaway"
+        },
+        "reason": "Televised cover performance by Chris Kamara, not an appearance or collaboration by Elton John. Related-only artist eligibility; relevant sports and television cross-category context.",
+        "proposedTags": [
+          "Television",
+          "British Television",
+          "BBC One",
+          "All Together Now",
+          "Programme: All Together Now",
+          "Reality Television",
+          "Singing Competition",
+          "Music Talent Show",
+          "The 100",
+          "2018-2019",
+          "Chris Kamara",
+          "Your Song",
+          "Elton John",
+          "Football Presenter",
+          "Celebrity Special",
+          "78 Points",
+          "2018",
+          "Primary subject: All Together Now",
+          "Co-subject person: Chris Kamara",
+          "Person: Chris Kamara",
+          "Related artist: Elton John",
+          "Music",
+          "Song: Your Song",
+          "Cover versions",
+          "Football",
+          "Sports presenters",
+          "Celebrity specials",
+          "2010s",
+          "Live performances"
+        ],
+        "sourceMethod": "Archived CommonJS export extracted in restricted Node VM; archive Git blob SHA matches current master source.",
+        "runtimeTest": "pending"
       }
     ],
-    "status": "All identified packs reviewed at proposed content/tag level; final audit sign-off withheld.",
+    "status": "Direct-alias archive review complete; final audit sign-off withheld.",
     "outstanding": [
-      "Reconcile original indexed count against the 49 recorded proposals; wider alias/title-only and post-archive searches still required.",
-      "Independently reconcile previous generator-derived records and proposed tags against master exports; factual/semantic, image/licence, integration and runtime checks pending.",
+      "Run wider title-only and related-person search and compare post-archive master additions.",
+      "Independent factual/semantic, image/licence, integration and runtime checks pending.",
       "Cold Heart wording and repetition control pending. Review role-specific eligibility, composition/cover/sample policies, and mixed-category selection. Original tags preserved for traceability, not runtime approval.",
-      "Confirm All Saints songwriting credit mechanism and Red Alert billed versus actual appearances before factual sign-off."
-    ]
+      "Confirm All Saints songwriting credit mechanism, Red Alert billed versus actual appearances, and recording-version wording of That's What Friends Are For before factual sign-off."
+    ],
+    "sourceReconciliation": {
+      "date": "2026-12-12",
+      "archive": "PuzzlePilot-master (8).zip",
+      "archivePacks": 1063,
+      "archiveQuestions": 105011,
+      "exportErrors": 0,
+      "priorPacksMatched": 26,
+      "priorRecordsMatched": 49,
+      "additionalPacks": [
+        73,
+        432
+      ],
+      "additionalRecords": 2,
+      "totalLegacyPacks": 28,
+      "totalLegacyRecords": 51,
+      "method": "Per-pack deterministic fingerprints of sorted [id, question, answers, correctAnswer, originalTags] compared with archive exports; all 26 prior packs matched. Additional pack archive blob SHAs independently matched current master.",
+      "excludedFromLegacy": 840,
+      "pack840Archive": {
+        "written": 668,
+        "pictures": 5,
+        "total": 673,
+        "aliasMatches": 672,
+        "note": "Bernie Taupin picture musicpic_00144 is not a direct Elton alias match; retained in earlier picture review."
+      },
+      "limitation": "Archive scan not exhaustive song-title, related-person, post-archive or factual verification."
+    }
   }
 }
