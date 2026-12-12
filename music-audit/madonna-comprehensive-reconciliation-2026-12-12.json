@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 305 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 345 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 305,
-    "remaining": 224
+    "reviewed": 345,
+    "remaining": 184
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22565",
+  "nextId": "music_22605",
   "records": [
     {
       "id": "music_22260",
@@ -14806,7 +14806,30 @@
       "roleCandidates": [
         "Director: Matthew Rolston"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: The Power of Good-Bye",
+          "Director: Matthew Rolston",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/the-power-of-goodbye",
+          "1998",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Matthew Rolston": "exclude_answer_giveaway"
+        },
+        "reason": "Tests the director of a Madonna promotional video; Rolston is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22566",
@@ -14828,7 +14851,32 @@
       "roleCandidates": [
         "Related actor: Goran Višnjić"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: The Power of Good-Bye",
+          "Related actor: Goran Višnjić",
+          "Music video casts",
+          "Source: https://www.madonna.com/products/the-power-of-goodbye",
+          "1998",
+          "1990s",
+          "Actor: Goran Višnjić",
+          "Cross-category: Film",
+          "Music video roles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Goran Višnjić": "exclude_answer_giveaway"
+        },
+        "reason": "Direct appearance alongside Madonna in a music video, not his independent screen career; actor is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22567",
@@ -14849,7 +14897,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: The Power of Good-Bye",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/the-power-of-goodbye",
+          "1998",
+          "1990s",
+          "US Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests US Hot 100 peak of the specified single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22568",
@@ -14871,7 +14943,30 @@
       "roleCandidates": [
         "Director: Johan Renck"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Nothing Really Matters",
+          "Director: Johan Renck",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/nothing-really-matters",
+          "1999",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Johan Renck": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction credit; Renck is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22569",
@@ -14894,7 +14989,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Nothing Really Matters",
+          "MTV Video Music Awards",
+          "Award nominations",
+          "Special effects",
+          "1999",
+          "1990s",
+          "Source: https://www.madonna.com/products/nothing-really-matters",
+          "Music video awards",
+          "Awards: MTV VMAs",
+          "Technical awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the nominated technical award category, not a win.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22570",
@@ -14915,7 +15035,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Nothing Really Matters",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/nothing-really-matters",
+          "1999",
+          "1990s",
+          "US Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the US chart peak, distinct from other territories.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22571",
@@ -14937,7 +15081,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Song: Beautiful Stranger",
+          "Film: Austin Powers: The Spy Who Shagged Me",
+          "Film soundtracks",
+          "1999",
+          "1990s",
+          "Source: https://www.madonna.com/products/beautiful-stranger",
+          "Cross-category: Film",
+          "Film music",
+          "Soundtrack singles",
+          "Film franchise: Austin Powers",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Austin Powers: The Spy Who Shagged Me": "exclude_answer_giveaway"
+        },
+        "reason": "Direct soundtrack contribution by Madonna; the film is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22572",
@@ -14959,7 +15129,32 @@
       "roleCandidates": [
         "Co-subject: William Orbit"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Beautiful Stranger",
+          "Co-subject: William Orbit",
+          "Songwriting partnerships",
+          "Source: https://www.madonna.com/products/beautiful-stranger",
+          "1999",
+          "1990s",
+          "Co-subject artist: William Orbit",
+          "Songwriter: William Orbit",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "William Orbit": "exclude_answer_giveaway"
+        },
+        "reason": "Direct songwriting partnership; Orbit is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22573",
@@ -14981,7 +15176,31 @@
       "roleCandidates": [
         "Director: Brett Ratner"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Beautiful Stranger",
+          "Director: Brett Ratner",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/beautiful-stranger",
+          "1999",
+          "1990s",
+          "Directing credits",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Brett Ratner": "exclude_answer_giveaway"
+        },
+        "reason": "Direct promotional music-video direction, not Ratner's feature-film credits; he is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22574",
@@ -15004,7 +15223,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Beautiful Stranger",
+          "MTV Video Music Awards",
+          "Best Video from a Film",
+          "Award winners",
+          "1999",
+          "1990s",
+          "Source: https://www.madonna.com/products/beautiful-stranger",
+          "Cross-category: Film",
+          "Music video awards",
+          "Awards: MTV VMAs",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the award won by Madonna's film-associated music video.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22575",
@@ -15030,7 +15274,35 @@
       "roleCandidates": [
         "Related actor: Rupert Everett"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "The Next Best Thing",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: The Next Best Thing",
+          "Related actor: Rupert Everett",
+          "Film casts",
+          "Acting career",
+          "2000",
+          "2000s",
+          "Source: https://www.madonna.com/products/the-next-best-thing",
+          "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Actor: Rupert Everett",
+          "Film co-stars",
+          "Primary subject: The Next Best Thing"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "The Next Best Thing": "eligible_on_content_review",
+          "Rupert Everett": "exclude_answer_giveaway"
+        },
+        "reason": "Feature-film casting rather than a musical contribution; preserve film hold and exclude Everett because he is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22576",
@@ -15054,7 +15326,34 @@
       "roleCandidates": [
         "Director: John Schlesinger"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "The Next Best Thing",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: The Next Best Thing",
+          "Director: John Schlesinger",
+          "Film directors",
+          "Acting career",
+          "Source: https://www.mad-eyes.net/music/the-next-best-thing/",
+          "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+          "2000",
+          "2000s",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Directing credits",
+          "Primary subject: The Next Best Thing"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "The Next Best Thing": "eligible_on_content_review",
+          "John Schlesinger": "exclude_answer_giveaway"
+        },
+        "reason": "Feature-film direction, not a music-video credit; director is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22577",
@@ -15079,7 +15378,37 @@
       "roleCandidates": [
         "Co-subject: William Orbit"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Film: The Next Best Thing",
+          "Song: Time Stood Still",
+          "Song: American Pie",
+          "Co-subject: William Orbit",
+          "Film songs",
+          "Source: https://www.madonna.com/products/the-next-best-thing",
+          "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+          "2000",
+          "2000s",
+          "Cross-category: Film",
+          "Co-subject artist: William Orbit",
+          "Songwriter: William Orbit",
+          "Film music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "William Orbit": "eligible_on_content_review",
+          "The Next Best Thing": "eligible_on_content_review"
+        },
+        "reason": "Direct Madonna–Orbit songwriting for film; both artists are substantive and the film is named context.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22578",
@@ -15103,7 +15432,36 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Film: The Next Best Thing",
+          "Film soundtracks",
+          "Billboard 200",
+          "US albums chart",
+          "Chart positions",
+          "Source: https://www.mad-eyes.net/music/the-next-best-thing/",
+          "Source: https://mlvc.co.uk/the-next-best-thing-soundtrack-record/",
+          "Source: https://www.madonna.com/products/the-next-best-thing",
+          "2000",
+          "2000s",
+          "US Albums Chart",
+          "Cross-category: Film",
+          "Album: The Next Best Thing (soundtrack)",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "The Next Best Thing": "eligible_on_content_review"
+        },
+        "reason": "Tests chart performance of a soundtrack containing Madonna's recordings; distinguish soundtrack from feature-film casting.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22579",
@@ -15125,7 +15483,36 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: American Pie",
+          "UK singles chart",
+          "Number-one singles",
+          "Cover versions",
+          "Source: https://en.wikipedia.org/wiki/Madonna_singles_discography",
+          "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+          "2000",
+          "2000s",
+          "UK Singles Chart",
+          "UK number ones",
+          "Original artist: Don McLean",
+          "Film: The Next Best Thing",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Don McLean": "hold_related_only"
+        },
+        "reason": "Tests Madonna's cover's UK chart performance, not the original artist's chart result; source artist not independently eligible here.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22580",
@@ -15149,7 +15536,32 @@
       "roleCandidates": [
         "Producer: Mirwais Ahmadzaï"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Music",
+          "Producer: Mirwais Ahmadzaï",
+          "Recording credits",
+          "2000",
+          "2000s",
+          "Source: https://www.madonna.com/products/music",
+          "Co-subject artist: Mirwais Ahmadzaï",
+          "Production partnerships",
+          "Electronic music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mirwais Ahmadzaï": "exclude_answer_giveaway"
+        },
+        "reason": "Direct album production partnership; Mirwais is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22581",
@@ -15173,7 +15585,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "BRIT Awards",
+          "International Female Solo Artist",
+          "Award winners",
+          "Career milestones",
+          "2001",
+          "2000s",
+          "Source: https://www.madonna.com/products/music",
+          "Source: https://www.madonna.com/blogs/news/tagged/february_2001",
+          "UK music awards",
+          "International artist awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the specific BRIT category of Madonna's first win.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22582",
@@ -15196,7 +15633,32 @@
       "roleCandidates": [
         "Songwriter: Joe Henry"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Don't Tell Me",
+          "Songwriter: Joe Henry",
+          "Family",
+          "Song adaptations",
+          "Source: https://www.madonna.com/products/dont-tell-me",
+          "2000",
+          "2000s",
+          "Co-subject artist: Joe Henry",
+          "Family relationships",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Joe Henry": "exclude_answer_giveaway"
+        },
+        "reason": "Tests direct source-song contribution and family connection; Henry is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22583",
@@ -15217,7 +15679,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Don't Tell Me",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/dont-tell-me",
+          "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+          "2000",
+          "2000s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct UK chart result of Don't Tell Me.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22584",
@@ -15240,7 +15726,32 @@
       "roleCandidates": [
         "Director: Jean-Baptiste Mondino"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Don't Tell Me",
+          "Director: Jean-Baptiste Mondino",
+          "Cowboys",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/dont-tell-me",
+          "2000",
+          "2000s",
+          "Directing credits",
+          "Western imagery",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jean-Baptiste Mondino": "exclude_answer_giveaway"
+        },
+        "reason": "Tests the direction of Madonna's cowboy-themed promotional video; director is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22585",
@@ -15264,7 +15775,31 @@
       "roleCandidates": [
         "Engineer: Tim Young"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Music",
+          "Engineer: Tim Young",
+          "Audio mastering",
+          "2000",
+          "2000s",
+          "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566",
+          "Mastering engineer: Tim Young",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Tim Young": "exclude_answer_giveaway"
+        },
+        "reason": "Tests mastering of specified original album; Young is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22586",
@@ -15287,7 +15822,32 @@
       "roleCandidates": [
         "Engineer: Mark Stent"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Music",
+          "Engineer: Mark Stent",
+          "Alias: Spike",
+          "Audio mixing",
+          "Source: https://www.qobuz.com/au-en/album/music-madonna/0093624786566",
+          "2000",
+          "2000s",
+          "Mixing engineer: Mark Stent",
+          "Mixing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mark Stent": "exclude_answer_giveaway"
+        },
+        "reason": "Tests named mixing engineer, identified by nickname; Stent is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22587",
@@ -15309,7 +15869,31 @@
       "roleCandidates": [
         "Director: Guy Ritchie"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: What It Feels Like for a Girl",
+          "Director: Guy Ritchie",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/what-it-feels-like-for-a-girl",
+          "2001",
+          "2000s",
+          "Directing credits",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Guy Ritchie": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction rather than feature film; Ritchie is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22588",
@@ -15330,7 +15914,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Video releases",
+          "Song: Music",
+          "DVD singles",
+          "Music videos",
+          "Career milestones",
+          "Source: https://www.madonna.com/products/single-music",
+          "2000",
+          "2000s",
+          "Home video",
+          "Physical singles",
+          "QA: lexical cue review",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's DVD-single milestone. Answer Music is used generically in the stem rather than disclosed as a title; flag for wording review to remove possible cue before release.",
+        "runtimeTest": "pending",
+        "qaReview": "Potential lexical cue, not explicit title giveaway; proposed rewrite: Which Madonna song was her first to have its promotional video issued as a DVD single?"
+      }
     },
     {
       "id": "music_22589",
@@ -15354,7 +15964,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Drowned World Tour",
+          "Barcelona",
+          "Spain",
+          "Tour opening shows",
+          "2001",
+          "2000s",
+          "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+          "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html",
+          "Tour locations",
+          "Live performances",
+          "International concerts",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests actual opening city of Madonna's tour, not an originally planned date or city.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22590",
@@ -15378,7 +16014,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Drowned World Tour",
+          "Venue: Palau Sant Jordi",
+          "Tour opening shows",
+          "2001",
+          "2000s",
+          "Source: https://drownedmadonna.com/tours/drowned-world-tour",
+          "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+          "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html",
+          "Barcelona",
+          "Spain",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the specific venue of the opening concert.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22591",
@@ -15400,7 +16063,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Tour: Drowned World Tour",
+          "Venue: The Palace of Auburn Hills",
+          "TV programme: HBO concert special",
+          "Filming locations",
+          "Source: https://drownedmadonna.com/tours/drowned-world-tour",
+          "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+          "2001",
+          "2000s",
+          "Auburn Hills",
+          "United States",
+          "Cross-category: Television",
+          "Concert recordings",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests venue of Madonna's filmed concert for HBO, rather than general venue trivia.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22592",
@@ -15423,7 +16114,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Tour: Drowned World Tour",
+          "TV network: HBO",
+          "Concert broadcasts",
+          "2001",
+          "2000s",
+          "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
+          "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+          "Cross-category: Television",
+          "Concert recordings",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "HBO": "exclude_answer_giveaway"
+        },
+        "reason": "Tests broadcast network for Madonna's musical performance; HBO is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22593",
@@ -15447,7 +16164,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Drowned World Tour",
+          "Song: Holiday",
+          "Song: La Isla Bonita",
+          "Setlists",
+          "Early singles",
+          "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
+          "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+          "Source: https://www.setlist.fm/setlist/madonna/2001/palau-sant-jordi-barcelona-spain-6bde6e9e.html",
+          "2001",
+          "2000s",
+          "Live performances",
+          "Tour opening shows",
+          "1980s catalogue",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests both full early songs at the opening show, distinguishing snippets and later set changes.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22594",
@@ -15470,7 +16215,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Drowned World Tour",
+          "Los Angeles",
+          "United States",
+          "Tour closing shows",
+          "2001",
+          "2000s",
+          "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests closing city of specified tour.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22595",
@@ -15492,7 +16261,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Drowned World Tour",
+          "Album: Ray of Light",
+          "Album: Music",
+          "Setlists",
+          "Source: https://en.wikipedia.org/wiki/Drowned_World_Tour",
+          "Source: https://mlvc.co.uk/performance-live/the-drowned-world-tour/",
+          "2001",
+          "2000s",
+          "Live performances",
+          "Album promotion",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests two albums that primarily shaped the tour setlist rather than all albums represented.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22596",
@@ -15514,7 +16308,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Music",
+          "Song: Gone",
+          "US releases",
+          "Closing tracks",
+          "Track sequencing",
+          "Source: https://www.madonna.com/products/music",
+          "2000",
+          "2000s",
+          "Original editions",
+          "US albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests closing track of the ten-track US edition, not international editions.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22597",
@@ -15539,7 +16358,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Music",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Number-one singles",
+          "Chart duration",
+          "2000",
+          "2000s",
+          "Source: https://www.madonna.com/products/music",
+          "Source: https://chartiversary.com/songs/music--madonna/",
+          "US Singles Chart",
+          "US number ones",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests US number-one duration of Madonna's title single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22598",
@@ -15563,7 +16409,34 @@
       "roleCandidates": [
         "Related actor: Charlotte Gainsbourg"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: What It Feels Like for a Girl",
+          "Related actor: Charlotte Gainsbourg",
+          "Sampling",
+          "Spoken dialogue",
+          "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+          "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+          "2000",
+          "2000s",
+          "Sampled performer: Charlotte Gainsbourg",
+          "Cross-category: Film",
+          "Dialogue samples",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Charlotte Gainsbourg": "exclude_answer_giveaway"
+        },
+        "reason": "Direct sampled dialogue from an actress, not a newly recorded vocal collaboration; Gainsbourg is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22599",
@@ -15587,7 +16460,36 @@
       "priorFlag": "Direct music or performance connection — retain subject eligibility (38)",
       "priorMadonnaEligibility": "eligible_on_content_review",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: What It Feels Like for a Girl",
+          "Film: The Cement Garden",
+          "Sampling",
+          "Spoken dialogue",
+          "1993",
+          "1990s",
+          "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+          "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+          "2000",
+          "2000s",
+          "Cross-category: Film",
+          "Dialogue samples",
+          "Film dialogue",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "The Cement Garden": "exclude_answer_giveaway"
+        },
+        "reason": "Direct film dialogue sample used in Madonna's recording; source film is answer. Distinguish film year from song era.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22600",
@@ -15612,7 +16514,35 @@
       "roleCandidates": [
         "Songwriter: David Torn"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: What It Feels Like for a Girl",
+          "Songwriter: David Torn",
+          "Sampling",
+          "Writing credits",
+          "Source: https://drownedmadonna.com/singles/what-it-feels-like-for-a-girl",
+          "Source: https://en.wikipedia.org/wiki/Music_(Madonna_album)",
+          "Source: https://musicbrainz.org/release/2bf6f4ba-92dc-3794-985e-48bedce2f30f",
+          "2000",
+          "2000s",
+          "Sample-derived writing credits",
+          "Sampled artist: David Torn",
+          "Guitar",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "David Torn": "exclude_answer_giveaway"
+        },
+        "reason": "Direct sampled-music writing credit, not necessarily a joint studio session; Torn is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22601",
@@ -15635,7 +16565,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Album: GHV2",
+          "Compilation albums",
+          "UK albums chart",
+          "Chart positions",
+          "2001",
+          "2000s",
+          "Source: https://www.madonna.com/products/ghv2",
+          "UK Albums Chart",
+          "Greatest hits albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK chart peak of Madonna's compilation.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22602",
@@ -15658,7 +16612,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Compilations",
+          "Album: GHV2",
+          "Song: Take a Bow",
+          "UK singles chart",
+          "Top 10 singles",
+          "Compilation albums",
+          "Source: https://www.madonna.com/products/ghv2",
+          "Source: https://www.officialcharts.com/songs/madonna-take-a-bow/",
+          "2001",
+          "2000s",
+          "UK Singles Chart",
+          "Greatest hits albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests selection of compilation track by its earlier UK chart performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22603",
@@ -15679,7 +16659,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Compilations",
+          "Album: GHV2",
+          "Compilation albums",
+          "Track selection",
+          "Previously released recordings",
+          "Source: https://www.madonna.com/products/ghv2",
+          "2001",
+          "2000s",
+          "Original editions",
+          "Greatest hits albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests absence of new songs on original standard compilation; preserve edition qualifier.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22604",
@@ -15701,7 +16705,35 @@
       "roleCandidates": [
         "Director: Traktor"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Die Another Day",
+          "Director: Traktor",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/die-another-day",
+          "2002",
+          "2000s",
+          "Directing credits",
+          "Film music",
+          "Film: Die Another Day",
+          "Cross-category: Film",
+          "James Bond",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Traktor": "exclude_answer_giveaway",
+          "Die Another Day (film)": "eligible_on_content_review"
+        },
+        "reason": "Direct music-video direction of Madonna's Bond theme; Traktor is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22605",
