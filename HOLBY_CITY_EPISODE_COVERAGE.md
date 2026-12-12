@@ -19,7 +19,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
-| 2010 | 3011 | 76 questions · through 15 June |
+| 2010 | 3011 | 90 questions · through 27 July |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
@@ -619,6 +619,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 01 Jun | [S12E36 Taking Over](https://www.tvmaze.com/episodes/232477/holby-city-12x36-taking-over) | tv_70766, tv_70767, tv_70768 | Medical cases, Medical professions, Production | Confirm exact conflicting advice and Jac’s complicated patient case, guest credits. |
 | 08 Jun | [S12E37 Cross My Heart](https://www.tvmaze.com/episodes/232478/holby-city-12x37-cross-my-heart) | tv_70769, tv_70770, tv_70771 | Patient deaths, Pregnancy, Transplants | Confirm transplant patient outcome and actor, Elaine’s complete clinical record, 7/8 June scheduling. |
 | 15 Jun | [S12E38 Thursday's Child](https://www.tvmaze.com/episodes/232479/holby-city-12x38-thursdays-child) | tv_70772, tv_70773, tv_70774 | Medical cases, Patients, Pregnancy | Confirm counsellor name and performer, sibling rivalry patient identity and outcome. |
+| 01 Jul | [S12E39 Fool's Gold](https://www.tvmaze.com/episodes/232480/holby-city-12x39-fools-gold) | tv_70775, tv_70776, tv_70777 | Medical cases, Medical technology, Production | Confirm patient names, exact diagnosis and guest performer for Maggie. |
+| 06 Jul | [S12E40 Swimming with Sharks](https://www.tvmaze.com/episodes/232481/holby-city-12x40-swimming-with-sharks) | tv_70778, tv_70779, tv_70780 | Medical education, Medical equipment, Staff discipline | Confirm interim procedure and patient identities, full guest cast. |
+| 13 Jul | [S12E41 Secrets You Keep](https://www.tvmaze.com/episodes/232482/holby-city-12x41-secrets-you-keep) | tv_70781, tv_70782, tv_70783 | Family relationships, Fraud, Medical funding | Confirm Ben's full credited identity, operation and guest cast. |
+| 20 Jul | [S12E42 All Cried Out](https://www.tvmaze.com/episodes/232483/holby-city-12x42-all-cried-out) | tv_70784, tv_70785, tv_70786 | Honours, Hospital funding, Staff storylines | Confirm Kate's surname and actor, patient identity and clinical outcome. |
+| 27 Jul | [S12E43 Two in Five Marriages](https://www.tvmaze.com/episodes/232484/holby-city-12x43-two-in-five-marriages) | tv_70787, tv_70788 | Relationships | Confirm detailed clinical cases, guest billing and production credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -716,10 +721,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70766–tv_70774: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70775–tv_70788: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2010, Pack 3011. Continue with Series 12 Episode 39, Fool's Gold, first broadcast 1 July 2010. Next candidate ID is tv_70775.
+2010, Pack 3011. Continue with Series 12 Episode 44, Dandelions, first broadcast 3 August 2010. Next candidate ID is tv_70789.
