@@ -5,12 +5,12 @@
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 115,
+  "reviewedQuestions": 175,
   "totalQuestions": 552,
-  "reviewedEntries": 249,
+  "reviewedEntries": 357,
   "totalEntries": 1041,
-  "proposedAdditionalTagCount": 136,
-  "nextId": "music_21715",
+  "proposedAdditionalTagCount": 200,
+  "nextId": "music_21787",
   "policy": "Only retain relevant distinct tags; prefer typed entities and existing canonical terminology over bare duplicates. Do not infer named-subject eligibility from credit or descriptive tags. No original data changed.",
   "records": [
     {
@@ -1411,6 +1411,709 @@
         "Concert recordings"
       ],
       "reason": "Concert source of album tracks; London already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21715",
+      "priorCandidates": [
+        "Concert recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Concert recordings"
+      ],
+      "reason": "Joint live recordings on expanded album.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21716",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Pseudonym specifically used in recording credit; retain alias review.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21717",
+      "priorCandidates": [
+        "Songwriter: John Lennon",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: John Lennon"
+      ],
+      "reason": "Composition credit explicitly tested via B-side, not personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21718",
+      "priorCandidates": [
+        "Recording credits",
+        "Songwriting chronology"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriting chronology"
+      ],
+      "reason": "Sequence of composition, not recording credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21719",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "reason": "First joint composition referenced in another song.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21722",
+      "priorCandidates": [
+        "Film appearances"
+      ],
+      "proposedAdditionalTags": [
+        "Film appearances"
+      ],
+      "reason": "Elton's appearance in music film is tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21723",
+      "priorCandidates": [
+        "Film performances",
+        "Musicals"
+      ],
+      "proposedAdditionalTags": [
+        "Film performances"
+      ],
+      "reason": "Specific performance in film; Rock musicals already more precise than Musicals.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21724",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "reason": "Joint writing credit explicit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21725",
+      "priorCandidates": [
+        "Los Angeles"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Place: Los Angeles already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21726",
+      "priorCandidates": [
+        "Tour support"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Support acts already covers Tour support; preserve subject-role distinction.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21728",
+      "priorCandidates": [
+        "Opening songs"
+      ],
+      "proposedAdditionalTags": [
+        "Opening songs"
+      ],
+      "reason": "Opening number of concert set specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21731",
+      "priorCandidates": [
+        "Costume designer: Bob Mackie",
+        "Baseball uniforms"
+      ],
+      "proposedAdditionalTags": [
+        "Costume designer: Bob Mackie",
+        "Baseball uniforms"
+      ],
+      "reason": "Specific designer and sporting costume type.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21734",
+      "priorCandidates": [
+        "Rocket Records",
+        "Release history"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Typed Rocket label and Release chronology already cover candidates.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21735",
+      "priorCandidates": [
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak positions tested; US chart already specific.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21738",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; Missing words: titles already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21739",
+      "priorCandidates": [
+        "Recording credits",
+        "Toronto",
+        "Recording locations"
+      ],
+      "proposedAdditionalTags": [
+        "Recording locations"
+      ],
+      "reason": "City of basic sessions tested; typed Toronto already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21740",
+      "priorCandidates": [
+        "Composer: Caleb Quaye",
+        "Recording credits",
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Composer: Caleb Quaye",
+        "Opening tracks"
+      ],
+      "reason": "Specific composition credit and position on album.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21741",
+      "priorCandidates": [
+        "Recording credits",
+        "Toronto"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Specific horn arrangement contribution; Toronto already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21742",
+      "priorCandidates": [
+        "Recording credits",
+        "Studio jams"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Studio improvisation already represents studio jam; no personnel credit tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21743",
+      "priorCandidates": [
+        "Musician: Kenny Passarelli",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Kenny Passarelli",
+        "Recording credits"
+      ],
+      "reason": "Direct bass contribution to original recording.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21744",
+      "priorCandidates": [
+        "Chart duration"
+      ],
+      "proposedAdditionalTags": [
+        "Chart duration"
+      ],
+      "reason": "Weeks at number one specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21745",
+      "priorCandidates": [
+        "Musician: James Newton Howard",
+        "Acoustic piano"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: James Newton Howard",
+        "Acoustic piano"
+      ],
+      "reason": "Specific accompanying performer and contrasting instrument.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21748",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Songwriting credits"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin",
+        "Songwriting credits"
+      ],
+      "reason": "Pseudonymous songwriting credit; previous eligibility proposal retained for consistency review.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21749",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Taupin is explicitly absent as co-writer on this album; positive songwriter credit could mislead.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21750",
+      "priorCandidates": [
+        "Lyricist: Gary Osborne",
+        "Songwriting partnerships"
+      ],
+      "proposedAdditionalTags": [
+        "Lyricist: Gary Osborne",
+        "Songwriting partnerships"
+      ],
+      "reason": "Specific new lyricist and partnership.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21751",
+      "priorCandidates": [
+        "Producer: Clive Franks",
+        "Co-production"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Clive Franks",
+        "Co-production"
+      ],
+      "reason": "Direct joint production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21752",
+      "priorCandidates": [
+        "The Mill",
+        "Cookham",
+        "Recording studios"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio identification; typed studio and town already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21753",
+      "priorCandidates": [
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Album chart peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21755",
+      "priorCandidates": [
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Final track specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21756",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Singles chart peak; broad achievements unnecessary.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21757",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Singles chart position.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21758",
+      "priorCandidates": [
+        "Producer: Thom Bell",
+        "Release: The Thom Bell Sessions",
+        "Seattle",
+        "Recording locations"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Thom Bell",
+        "Recording locations"
+      ],
+      "reason": "Explicit producer and city of sessions; avoid release label ambiguity.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21759",
+      "priorCandidates": [
+        "Producer: Thom Bell",
+        "Release: The Thom Bell Sessions",
+        "Kaye-Smith Studios",
+        "Studio owners"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Studio ownership tested, producer and release incidental; existing typed entities sufficient; hold retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21760",
+      "priorCandidates": [
+        "Release: The Thom Bell Sessions",
+        "Kaye-Smith Studios"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Later studio ownership, not release; studio typed already.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21761",
+      "priorCandidates": [
+        "Release: The Thom Bell Sessions",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak rank explicitly stated; EP tag already identifies release.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21762",
+      "priorCandidates": [
+        "Release: The Thom Bell Sessions",
+        "Complete recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Complete recordings"
+      ],
+      "reason": "Complete six-track issue tested; existing full album title more precise than earlier EP.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21763",
+      "priorCandidates": [
+        "Lyricist: Gary Osborne",
+        "First collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Lyricist: Gary Osborne",
+        "First collaborations"
+      ],
+      "reason": "First partnership and specific writing role.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21764",
+      "priorCandidates": [
+        "Producer: Thom Bell"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Thom Bell"
+      ],
+      "reason": "Specific mix/production context from existing credit evidence; guest vocals addressed separately.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21765",
+      "priorCandidates": [
+        "Southern Fried Records"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Label: Southern Fried Records already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21766",
+      "priorCandidates": [
+        "Producer: Pete Bellotte"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Pete Bellotte"
+      ],
+      "reason": "Specific album production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21767",
+      "priorCandidates": [
+        "Songwriter: Chuck Berry",
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Chuck Berry",
+        "Opening tracks"
+      ],
+      "reason": "Original composition and opening track position.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21768",
+      "priorCandidates": [
+        "Arranger: Thor Baldursson"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Thor Baldursson"
+      ],
+      "reason": "Specific musical arrangement credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21769",
+      "priorCandidates": [
+        "Musicland Studios",
+        "Munich",
+        "Recording studios"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio location tested; typed studio and city already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21770",
+      "priorCandidates": [
+        "Song titles",
+        "Missing words"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; Missing words: titles already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21771",
+      "priorCandidates": [
+        "Vocal performances",
+        "Recording personnel"
+      ],
+      "proposedAdditionalTags": [
+        "Vocal performances"
+      ],
+      "reason": "Elton's role contrasted with absence of writing or instrumental contribution; existing Recording credits sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21772",
+      "priorCandidates": [
+        "London"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Place: London already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21773",
+      "priorCandidates": [
+        "Show counts"
+      ],
+      "proposedAdditionalTags": [
+        "Show counts"
+      ],
+      "reason": "Number of residency performances tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21774",
+      "priorCandidates": [
+        "Album: Live from the Rainbow Theatre with Ray Cooper",
+        "Archive releases"
+      ],
+      "proposedAdditionalTags": [
+        "Archive releases"
+      ],
+      "reason": "Later archive concert release; existing album tag retained pending title normalization rather than duplicate.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21775",
+      "priorCandidates": [
+        "Soviet tours",
+        "Leningrad",
+        "Moscow"
+      ],
+      "proposedAdditionalTags": [
+        "Soviet tours"
+      ],
+      "reason": "Specific regional tour grouping; both cities already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21776",
+      "priorCandidates": [
+        "Soviet tours",
+        "Show counts"
+      ],
+      "proposedAdditionalTags": [
+        "Soviet tours",
+        "Show counts"
+      ],
+      "reason": "Specific tour and number of concerts.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21777",
+      "priorCandidates": [
+        "Soviet tours",
+        "Censorship"
+      ],
+      "proposedAdditionalTags": [
+        "Soviet tours"
+      ],
+      "reason": "Tour context; Music censorship already more specific.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21778",
+      "priorCandidates": [
+        "Tour documentaries",
+        "Soviet tours"
+      ],
+      "proposedAdditionalTags": [
+        "Tour documentaries",
+        "Soviet tours"
+      ],
+      "reason": "Documentary type and tour geography.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21779",
+      "priorCandidates": [
+        "Moscow",
+        "Concert recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Concert recordings"
+      ],
+      "reason": "Specific concert recording source; Moscow already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21780",
+      "priorCandidates": [
+        "Radio presenter: Andy Peebles",
+        "Moscow"
+      ],
+      "proposedAdditionalTags": [
+        "Radio presenter: Andy Peebles"
+      ],
+      "reason": "Specific presenter credit; Moscow already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21781",
+      "priorCandidates": [
+        "Melodiya",
+        "Soviet releases"
+      ],
+      "proposedAdditionalTags": [
+        "Soviet releases"
+      ],
+      "reason": "Distinct regional release; label typed already.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21782",
+      "priorCandidates": [
+        "Recording locations"
+      ],
+      "proposedAdditionalTags": [
+        "Recording locations"
+      ],
+      "reason": "Return to France as recording location specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21783",
+      "priorCandidates": [
+        "Songwriter: Judie Tzuke"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Judie Tzuke"
+      ],
+      "reason": "Direct songwriting credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21784",
+      "priorCandidates": [
+        "Arranger: David Foster"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: David Foster"
+      ],
+      "reason": "Specific orchestral arrangement credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21785",
+      "priorCandidates": [
+        "Producer: Clive Franks",
+        "Co-production"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Clive Franks",
+        "Co-production"
+      ],
+      "reason": "Joint album production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21786",
+      "priorCandidates": [
+        "Arranger: Bruce Johnston"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Bruce Johnston"
+      ],
+      "reason": "Specific vocal arrangement credit; band membership contextual.",
       "runtimeTest": "pending"
     }
   ]
