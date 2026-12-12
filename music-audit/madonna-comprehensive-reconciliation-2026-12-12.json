@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 40 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 65 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 40,
-    "remaining": 489
+    "reviewed": 65,
+    "remaining": 464
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22300",
+  "nextId": "music_22325",
   "records": [
     {
       "id": "music_22260",
@@ -1825,7 +1825,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Artwork",
+          "Album: Like a Virgin",
+          "Photographer: Steven Meisel",
+          "Album artwork",
+          "Photography",
+          "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+          "1984",
+          "1980s",
+          "Photography credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Steven Meisel": "exclude_answer_giveaway"
+        },
+        "reason": "Album sleeve photography is a direct Madonna release credit; Meisel is a credited photographer, not an automatic named music subject.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22301",
@@ -1846,7 +1870,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Like a Virgin",
+          "Song: Stay",
+          "Track sequencing",
+          "Vinyl albums",
+          "Source: https://albumlinernotes.com/Like_A_Virgin.html",
+          "1984",
+          "1980s",
+          "Album closing tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the original LP running order, not later expanded editions.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22302",
@@ -1868,7 +1915,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Crazy for You",
+          "Grammy Awards",
+          "Award nominations",
+          "Career milestones",
+          "Source: https://www.madonna.com/products/crazy-for-you",
+          "Source: https://www.grammy.com/news/madonna-albums-songs-celebration-tour-queen-of-pop-legacy-40th-anniversary/",
+          "Grammy nominations",
+          "Singles",
+          "1980s",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's first Grammy nomination through the nominated single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22303",
@@ -1892,7 +1963,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Film: Vision Quest",
+          "Song: Crazy for You",
+          "Song: Gambler",
+          "Film soundtracks",
+          "1985",
+          "1980s",
+          "Source: https://www.madonna.com/products/gambler",
+          "Source: https://drownedmadonna.com/singles/gambler",
+          "Soundtrack contributions",
+          "Film music",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Vision Quest": "exclude_answer_giveaway"
+        },
+        "reason": "Both recordings feature on the film soundtrack, so the question is directly musical; the film is the answer and must not be exposed by named selection.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22304",
@@ -1917,7 +2015,32 @@
       "roleCandidates": [
         "Producer: John 'Jellybean' Benitez"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Gambler",
+          "Producer: John 'Jellybean' Benitez",
+          "Recording credits",
+          "1985",
+          "1980s",
+          "Source: https://www.madonna.com/products/gambler",
+          "Source: https://drownedmadonna.com/singles/gambler",
+          "Singles",
+          "Soundtrack recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "John 'Jellybean' Benitez": "exclude_answer_giveaway"
+        },
+        "reason": "Tests the credited producer of Madonna's single; producer credit does not imply named eligibility.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22305",
@@ -1941,7 +2064,32 @@
       "roleCandidates": [
         "Director: Susan Seidelman"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Desperately Seeking Susan",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Desperately Seeking Susan",
+          "Director: Susan Seidelman",
+          "Film directors",
+          "Acting career",
+          "Source: https://www.bfi.org.uk/film/762b8fa4-a376-5524-9724-465c9348e960/desperately-seeking-susan",
+          "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+          "Primary subject: Desperately Seeking Susan",
+          "Related actor: Madonna",
+          "Cross-category: Film",
+          "Film production"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Susan Seidelman": "exclude_answer_giveaway",
+          "Desperately Seeking Susan": "eligible_on_content_review"
+        },
+        "reason": "Asks the film director without testing Madonna's musical work; preserve the previous film routing hold.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22306",
@@ -1966,7 +2114,33 @@
       "roleCandidates": [
         "Related actor: Rosanna Arquette"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Desperately Seeking Susan",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Desperately Seeking Susan",
+          "Related actor: Rosanna Arquette",
+          "Character: Roberta Glass",
+          "Film casts",
+          "Acting career",
+          "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
+          "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+          "Primary subject: Desperately Seeking Susan",
+          "Related actor: Madonna",
+          "Cross-category: Film",
+          "Actor-character identification"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Rosanna Arquette": "exclude_answer_giveaway",
+          "Desperately Seeking Susan": "eligible_on_content_review"
+        },
+        "reason": "Tests Arquette's role in a Madonna co-starring film; retain screen-career association but not named music eligibility.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22307",
@@ -1991,7 +2165,33 @@
       "roleCandidates": [
         "Related actor: Aidan Quinn"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Desperately Seeking Susan",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Desperately Seeking Susan",
+          "Related actor: Aidan Quinn",
+          "Character: Dez",
+          "Film casts",
+          "Acting career",
+          "Source: https://catalog.afi.com/Catalog/moviedetails/67288/",
+          "Source: https://catalog.afi.com/Film/67288-DESPERATELY-SEEKING-SUSAN",
+          "Primary subject: Desperately Seeking Susan",
+          "Related actor: Madonna",
+          "Cross-category: Film",
+          "Actor-character identification"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Aidan Quinn": "exclude_answer_giveaway",
+          "Desperately Seeking Susan": "eligible_on_content_review"
+        },
+        "reason": "Tests Quinn's film role independently of Madonna's music; retain the existing film hold.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22308",
@@ -2016,7 +2216,33 @@
       "roleCandidates": [
         "Related act: Beastie Boys"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: The Virgin Tour",
+          "Related act: Beastie Boys",
+          "Support acts",
+          "1985",
+          "1980s",
+          "Source: https://www.seattlemet.com/arts-and-culture/2012/09/before-they-were-stars-madonnas-virgin-tour-in-seattle-october-2012",
+          "Source: https://www.kiro7.com/news/seattleinsider/246269409/",
+          "Related artist: Beastie Boys",
+          "Tour support: Beastie Boys",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Beastie Boys": "exclude_answer_giveaway"
+        },
+        "reason": "Support slot directly concerns Madonna's tour, but a named Beastie Boys quiz would disclose the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22309",
@@ -2037,7 +2263,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: The Virgin Tour",
+          "Seattle",
+          "United States",
+          "Tour opening shows",
+          "Source: https://www.kiro7.com/news/seattleinsider/246269409/",
+          "1985",
+          "1980s",
+          "Tour locations",
+          "Opening concerts",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the opening city of Madonna's tour, not a general Seattle geography question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22310",
@@ -2058,7 +2308,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: The Virgin Tour",
+          "Song: Dress You Up",
+          "Setlists",
+          "Opening songs",
+          "Source: https://www.kiro7.com/news/seattleinsider/246269409/",
+          "1985",
+          "1980s",
+          "Live performances",
+          "Tour opening songs",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the opening number of the first show rather than assuming an invariant tour setlist.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22311",
@@ -2081,7 +2355,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Film: Madonna Live: The Virgin Tour",
+          "Tour: The Virgin Tour",
+          "Detroit",
+          "United States",
+          "Filming locations",
+          "Source: https://drownedmadonna.com/home-videos/the-virgin-tour",
+          "Source: https://drownedmadonna.com/videos/dress-you-up",
+          "1985",
+          "1980s",
+          "Live performances",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Concert film location directly concerns a Madonna performance, unlike a feature-film cast question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22312",
@@ -2105,7 +2406,32 @@
       "roleCandidates": [
         "Director: Danny Kleinman"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Dress You Up",
+          "Director: Danny Kleinman",
+          "Live performances",
+          "Music video directors",
+          "Source: https://www.madonna.com/products/single-dress-you-up",
+          "Source: https://drownedmadonna.com/videos/dress-you-up",
+          "1980s",
+          "Concert footage",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Danny Kleinman": "exclude_answer_giveaway"
+        },
+        "reason": "The live video is directly a Madonna music release; director is a credit and answer, not named music eligibility.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22313",
@@ -2129,7 +2455,33 @@
       "roleCandidates": [
         "Musician: Patrick Leonard"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: The Virgin Tour",
+          "Musician: Patrick Leonard",
+          "Musical directors",
+          "Live performances",
+          "Source: https://en.wikipedia.org/wiki/The_Virgin_Tour",
+          "Source: https://www.musicradar.com/artists/i-hired-all-the-musicians-and-the-engineers-and-pretty-much-made-the-record-songwriter-and-producer-patrick-leonard-discusses-his-role-on-madonnas-like-a-prayer-and-says-that-he-hasnt-listened-to-any-of-her-later-albums",
+          "1985",
+          "1980s",
+          "Musical director: Patrick Leonard",
+          "Tour personnel",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Patrick Leonard": "exclude_answer_giveaway"
+        },
+        "reason": "Tests a direct tour musical-direction credit; Leonard must not be the named quiz subject when he is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22314",
@@ -2151,7 +2503,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Into the Groove",
+          "Song: Everybody",
+          "Song: Shoo-Bee-Doo",
+          "12-inch singles",
+          "UK releases",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1980s",
+          "Physical singles",
+          "UK singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the exact pairing on the reverse of a UK 12-inch single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22315",
@@ -2175,7 +2551,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Holiday",
+          "Song: Think of Me",
+          "12-inch singles",
+          "UK releases",
+          "Reissues",
+          "1985",
+          "1980s",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "Physical singles",
+          "UK singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the B-side of the specified 1985 UK reissue, not the original release.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22316",
@@ -2196,7 +2597,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Angel",
+          "Song: Burning Up",
+          "12-inch singles",
+          "UK releases",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1980s",
+          "Physical singles",
+          "Catalogue number: W 8881 T",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Catalogue number distinguishes the specific UK pressing.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22317",
@@ -2218,7 +2642,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Dress You Up",
+          "Remix: The 12-inch Formal Mix",
+          "12-inch singles",
+          "UK releases",
+          "Extended mixes",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1980s",
+          "Physical singles",
+          "Catalogue number: W 8848 T",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the named extended mix on a specified UK pressing.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22318",
@@ -2240,7 +2688,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Dress You Up",
+          "Song: I Know It",
+          "12-inch singles",
+          "UK releases",
+          "Instrumental mixes",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "1980s",
+          "Physical singles",
+          "UK singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the accompanying album track on this UK single edition.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22319",
@@ -2264,7 +2736,32 @@
       "roleCandidates": [
         "Related act: Black 'N Blue"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Black 'N Blue",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "B-sides",
+          "Song: Gambler",
+          "Related song: Nature of the Beach",
+          "Related act: Black 'N Blue",
+          "12-inch singles",
+          "UK releases",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "Related artist: Black 'N Blue",
+          "Incidental artist: Black 'N Blue",
+          "Other-artist B-sides",
+          "Soundtrack releases",
+          "Primary subject: Black 'N Blue"
+        ],
+        "eligibility": {
+          "Madonna": "hold_related_only",
+          "Black 'N Blue": "exclude_answer_giveaway"
+        },
+        "reason": "The asked recording is by another act; shared single packaging is incidental. Retain the prior related-only hold.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22320",
@@ -2285,7 +2782,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Record labels",
+          "Song: Gambler",
+          "Record label: Geffen",
+          "UK releases",
+          "Singles",
+          "Source: https://www.45cat.com/12single/artist/madonna/uk",
+          "Label: Geffen",
+          "1980s",
+          "UK singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the label of Madonna's UK release rather than another artist's catalogue.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22321",
@@ -2306,7 +2826,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Singles",
+          "Song: Live to Tell",
+          "Album: True Blue",
+          "Lead singles",
+          "Studio albums",
+          "Source: https://www.madonna.com/products/true-blue",
+          "1986",
+          "1980s",
+          "Album release campaigns",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the lead single of True Blue, a direct Madonna album-release milestone.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22322",
@@ -2329,7 +2872,33 @@
       "roleCandidates": [
         "Co-subject: Patrick Leonard"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Live to Tell",
+          "Co-subject: Patrick Leonard",
+          "Songwriting partnerships",
+          "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Co-subject artist: Patrick Leonard",
+          "Songwriter: Patrick Leonard",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Patrick Leonard": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine songwriting partnership, but Leonard is the answer and named selection would give it away.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22323",
@@ -2353,7 +2922,33 @@
       "roleCandidates": [
         "Musician: Jonathan Moffett"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: Live to Tell",
+          "Musician: Jonathan Moffett",
+          "Drums",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Drummer: Jonathan Moffett",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jonathan Moffett": "exclude_answer_giveaway"
+        },
+        "reason": "Direct recording personnel credit; Moffett is the answer, not automatically eligible as a named subject.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22324",
@@ -2377,7 +2972,33 @@
       "roleCandidates": [
         "Musician: Bruce Gaitsch"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: Live to Tell",
+          "Musician: Bruce Gaitsch",
+          "Guitar",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/b49bb8fe-1db2-48bb-8cde-080f7b038d11",
+          "Source: https://albumlinernotes.com/True_Blue.html",
+          "1986",
+          "1980s",
+          "Guitarist: Bruce Gaitsch",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Bruce Gaitsch": "exclude_answer_giveaway"
+        },
+        "reason": "Direct recording personnel credit; Gaitsch is the answer, not automatically eligible as a named subject.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22325",
