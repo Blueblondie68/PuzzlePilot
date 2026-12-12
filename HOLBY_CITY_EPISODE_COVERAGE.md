@@ -19,7 +19,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
-| 2010 | 3011 | 26 questions · through 22 February |
+| 2010 | 3011 | 40 questions · through 30 March |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
@@ -602,6 +602,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 16 Feb | [S12E19 ﻿Downstairs, Upstairs (2)](https://www.tvmaze.com/episodes/232460/holby-city-12x19-downstairs-upstairs-2) | tv_70716, tv_70717, tv_70718 | Crossovers, Family relationships | Crossover checked against Casualty pack 1186; questions test separate Holby events. TVDB and IMDb give 16 February, series table 15 February; verify regional schedule. |
 | 17 Feb | [S12E20 Together Alone](https://www.tvmaze.com/episodes/232461/holby-city-12x20-together-alone) | tv_70719, tv_70720, tv_70721 | Cast, Relationships | Greg and Frieda arrivals verified. Confirm Scott’s actor and other cases; London story location not confirmed filming site. |
 | 22 Feb | [S12E21 Amare](https://www.tvmaze.com/episodes/232462/holby-city-12x21-amare) | tv_70722, tv_70723, tv_70724 | Medical cases, Patients, Relationships | 22/23 February date varies by source; confirm original regional schedule, Moses’s actor and additional cases. |
+| 02 Mar | [S12E22 The Butterfly Effect (1)](https://www.tvmaze.com/episodes/232463/holby-city-12x22-the-butterfly-effect-1) | tv_70725, tv_70726, tv_70727 | Patients, Staff injuries, Staff storylines | Confirm patient identities and outcomes, exact filming locations and guest billing. |
+| 09 Mar | [S12E23 The Butterfly Effect (2)](https://www.tvmaze.com/episodes/232464/holby-city-12x23-the-butterfly-effect-2) | tv_70728, tv_70729, tv_70730 | Character returns, Production, Staff storylines | Confirm the detailed patient outcomes, location and guest credits. |
+| 16 Mar | [S12E24 Faith No More](https://www.tvmaze.com/episodes/232465/holby-city-12x24-faith-no-more) | tv_70731, tv_70732, tv_70733 | Production, Relationships | 15/16 March regional listings differ; confirm original BBC schedule and clinical cases. |
+| 23 Mar | [S12E25 Tipping Point](https://www.tvmaze.com/episodes/232466/holby-city-12x25-tipping-point) | tv_70734, tv_70735 | Departures, Legal matters | 22/23 March listings differ; confirm schedule, guest cast and outcomes. |
+| 30 Mar | [S12E26 Enemies Closer](https://www.tvmaze.com/episodes/232467/holby-city-12x26-enemies-closer) | tv_70736, tv_70737, tv_70738 | Character arrivals, Guest cast, Medical cases | Confirm additional patient identities and original nurse billing; Paula's transplant follows in April. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -691,10 +696,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70711–tv_70724: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70725–tv_70738: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2010, Pack 3011. Continue with Series 12 Episode 22, The Butterfly Effect (1), first broadcast 2 March 2010. Next candidate ID is tv_70725.
+2010, Pack 3011. Continue with Series 12 Episode 27, For the Greater Good, first broadcast 6 April 2010. Next candidate ID is tv_70739.
