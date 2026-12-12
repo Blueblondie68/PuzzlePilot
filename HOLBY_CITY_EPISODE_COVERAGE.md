@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | 102 questions · through 29 July |
+| 2008 | 3009 | 112 questions · through 26 August |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -509,6 +509,9 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 15 Jul | [S10E41 Crossing Borders](https://www.tvmaze.com/episodes/232377/holby-city-10x41-crossing-borders) | tv_70468, tv_70469, tv_70470 | Medical investigation, Patients | Confirm family members’ names, magician’s diagnosis and outcome. |
 | 22 Jul | [S10E42 On the Brink](https://www.tvmaze.com/episodes/232378/holby-city-10x42-on-the-brink) | tv_70471, tv_70472 | Hospital management, Staff storylines | Verify child patient’s name, diagnosis, guest cast and additional outcomes. |
 | 29 Jul | [S10E43 You Do It to Yourself](https://www.tvmaze.com/episodes/232379/holby-city-10x43-you-do-it-to-yourself) | tv_70473, tv_70474, tv_70475, tv_70476 | Patients, Staff injuries, Surgery | Verify Carl’s precise diagnosis, Rebecca’s eventual outcome and guest performers. |
+| 05 Aug | [S10E44 Eighteen and a Half](https://www.tvmaze.com/episodes/232380/holby-city-10x44-eighteen-and-a-half) | tv_70477, tv_70478, tv_70479 | Mental health, Patients, Pregnancy | Confirm guest performers, newborn names and medical outcomes. |
+| 12 Aug | [S10E45 The Devil and the Deep Blue Sea](https://www.tvmaze.com/episodes/232381/holby-city-10x45-the-devil-and-the-deep-blue-sea) | tv_70480, tv_70481, tv_70482 | Medical cases, Pregnancy | Confirm Professor Adler’s actor, asthma patient identity and outcome. |
+| 26 Aug | [S10E46 Hope, Faith and Charity](https://www.tvmaze.com/episodes/232382/holby-city-10x46-hope-faith-and-charity) | tv_70483, tv_70484, tv_70485, tv_70486 | Charity, Deaths, Pregnancy | Confirm Leo’s cause of death, Randall’s actor and additional patient cases. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -558,10 +561,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70462–tv_70476: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70477–tv_70486: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 10 Episode 44, Eighteen and a Half, first broadcast 5 August 2008. Next candidate ID is tv_70477.
+2008, Pack 3009. Continue with Series 10 Episode 47, To Govern a Kingdom, first broadcast 2 September 2008. Next candidate ID is tv_70487.
