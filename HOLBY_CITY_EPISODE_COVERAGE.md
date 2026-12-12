@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 61 questions · through 27 March |
+| 2012 | 3013 | 79 questions · through 24 April |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -722,6 +722,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 13 Mar | [S14E22 The Ties That Bind](https://www.holby.tv/s14-e22-hc/) | tv_71064, tv_71065, tv_71066, tv_71067 | Family, Medical education, Medical ethics, Relationships | Verify Liam’s guest credit and Keller outcome. |
 | 20 Mar | [S14E23 Eastern Promise](https://www.holby.tv/s14-e23-hc/) | tv_71068, tv_71069, tv_71070, tv_71071 | Hospital management, Medical training, Patient safety, Production | Verify Liam’s mentor and medication details. |
 | 27 Mar | [S14E24 Got No Strings](https://www.holby.tv/s14-e24-hc/) | tv_71072, tv_71073, tv_71074, tv_71075 | Medical cases, Relationships, Friendship, Production | Verify final diagnosis and patient outcome. |
+| 03 Apr | [S14E25 Throw In The Towel](https://www.holby.tv/s14-e25-hc/) | tv_71076, tv_71077, tv_71078, tv_71079, tv_71080 | Hospital management, Relationships, Medical education, Departures, Production | Verify Alex’s report findings and interview panel. |
+| 10 Apr | [S14E26 Equilibrium](https://www.holby.tv/s14-e26-hc/) | tv_71081, tv_71082, tv_71083, tv_71084 | Mentoring, Patient deaths, Relationships, Production | Verify Tara’s patient identity and hearing outcome. |
+| 17 Apr | [S14E27 Ribbons](https://www.holby.tv/s14-e27-hc/) | tv_71085, tv_71086, tv_71087, tv_71088 | Cast, Departures, Medical cases, Staff relationships | Verify Keller case outcome and AAU scene details. |
+| 24 Apr | [S14E28 Half A Person](https://www.holby.tv/s14-e28-hc/) | tv_71089, tv_71090, tv_71091, tv_71092, tv_71093 | Guest cast, Family, Medical ethics, Medical education, Production | Verify Annalese’s news and young patient credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -980,10 +984,35 @@ Holby City is the primary programme throughout. People, songs, places and linked
 | tv_71074 | Friendship | Chantelle Lane, Lleucu, Ibiza | Programme and episode safe |
 | tv_71075 | Production | Nick Fisher | Keep answer-bearing names out of selection |
 
+### April 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71076 | Hospital management | Sahira Shah, Henrik Hanssen | Keep answer-bearing names out of selection |
+| tv_71077 | Relationships | Rafi Raza, Sahira Shah, Greg Douglas | Keep answer-bearing names out of selection |
+| tv_71078 | Medical education | Antoine Malick, Dan Hamilton | Keep answer-bearing names out of selection |
+| tv_71079 | Departures | Alex Broadhurst, Henrik Hanssen, Michael Spence | Keep answer-bearing names out of selection |
+| tv_71080 | Production | Alex Broadhurst, Sean Cook | Keep answer-bearing names out of selection |
+| tv_71081 | Mentoring | Luc Hemingway, Liam | Programme and episode safe |
+| tv_71082 | Patient deaths | Tara Lo | Programme and episode safe |
+| tv_71083 | Relationships | Sahira Shah, Rafi Raza | Programme and episode safe |
+| tv_71084 | Production | Reza Moradi, Ribbons | Keep answer-bearing names out of selection |
+| tv_71085 | Cast | Sahira Shah, Laila Rouass | Keep answer-bearing names out of selection |
+| tv_71086 | Departures | Sahira Shah | Programme and episode safe |
+| tv_71087 | Medical cases | Antoine Malick, Ric Griffin | Keep answer-bearing names out of selection |
+| tv_71088 | Staff relationships | Henrik Hanssen, Sahira Shah | Programme and episode safe |
+| tv_71089 | Guest cast | Annalese, Michael Spence, Anna-Louise Plowman | Keep answer-bearing names out of selection |
+| tv_71090 | Family | Annalese, Michael Spence | Programme and episode safe |
+| tv_71091 | Medical ethics | Greg Douglas | Keep answer-bearing names out of selection |
+| tv_71092 | Medical education | Antoine Malick | Programme and episode safe |
+| tv_71093 | Production | Annalese, Michael Spence, Matthew Broughton | Keep answer-bearing names out of selection |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S14E25 Throw In The Towel, 3 April 2012. Next candidate ID is tv_71076.
+2012, Pack 3013. S14E29 Coercion, 1 May 2012. Next candidate ID is tv_71094.
