@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 39 questions · through 31 March |
+| 2009 | 3010 | 52 questions · through 28 April |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -548,6 +548,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 17 Mar | [S11E22 Coming Back to Bite You](https://www.tvmaze.com/episodes/232411/holby-city-11x22-coming-back-to-bite-you) | tv_70571, tv_70572, tv_70573 | Medical cases, Production, Relationships | Confirm Steve’s operative complication and guest cast. |
 | 24 Mar | [S11E23 Breathe Deeply](https://www.tvmaze.com/episodes/232412/holby-city-11x23-breathe-deeply) | tv_70574, tv_70575 | Hospital management, Music | Confirm widow and lawyer names, performers and investigation outcome. |
 | 31 Mar | [S11E24 Locked Away](https://www.tvmaze.com/episodes/232413/holby-city-11x24-locked-away) | tv_70576, tv_70577, tv_70578 | Family relationships, Medical cases, Patients | Confirm contaminated substance, exact patient identity, outcome and Lalaine’s actor. |
+| 07 Apr | [S11E25 Careful What You Wish For](https://www.tvmaze.com/episodes/232414/holby-city-11x25-careful-what-you-wish-for) | tv_70579, tv_70580, tv_70581 | Medical ethics, Pets, Production | Confirm additional patient cases and guest performers. |
+| 14 Apr | [S11E26 Too Much to Ask](https://www.tvmaze.com/episodes/232415/holby-city-11x26-too-much-to-ask) | tv_70582, tv_70583, tv_70584 | Pets, Staff discipline | Confirm outcome of Samson's surgery and other clinical cases, guest performers. |
+| 21 Apr | [S11E27 No Legacy So Rich](https://www.tvmaze.com/episodes/232416/holby-city-11x27-no-legacy-so-rich) | tv_70585, tv_70586, tv_70587, tv_70588 | Departures, Medical cases, Patients, Weddings | Confirm Ken’s actor, Joe’s final diagnosis and wedding caterer’s full name and performer. |
+| 28 Apr | [S11E28 Running on Empty](https://www.tvmaze.com/episodes/232417/holby-city-11x28-running-on-empty) | tv_70589, tv_70590, tv_70591 | Family relationships, Production | Confirm medical student identity, cast and ultimate civil case outcome. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -615,10 +619,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70564–tv_70578: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70579–tv_70591: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 11 Episode 25, Careful What You Wish For, first broadcast 7 April 2009. Next candidate ID is tv_70579.
+2009, Pack 3010. Continue with Series 11 Episode 29, Smoke and Mirrors, first broadcast 5 May 2009. Next candidate ID is tv_70592.
