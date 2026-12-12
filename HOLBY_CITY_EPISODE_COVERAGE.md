@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 87 questions · through 26 July |
+| 2011 | 3012 | 102 questions · through 30 August |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -682,6 +682,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 12 Jul | [S13E39 Hand in Glove](https://www.tvmaze.com/episodes/232535/holby-city-13x39-hand-in-glove) | tv_70934, tv_70935, tv_70936 | Medical professions, Production, Staff storylines | Confirm Sacha's patient and daughter identities, guest cast and medical outcomes. |
 | 19 Jul | [S13E40 Going It Alone](https://www.tvmaze.com/episodes/232536/holby-city-13x40-going-it-alone) | tv_70937, tv_70938, tv_70939 | Cast, Medical recruitment, Production | Confirm trauma unit trial patients and outcome. Lulu debut supported by character history. |
 | 26 Jul | [S13E41 Sirens](https://www.tvmaze.com/episodes/232537/holby-city-13x41-sirens) | tv_70940, tv_70941, tv_70942 | Nursing, Patients, Production | Confirm Simone’s diagnosis, credited surname and actor and other clinical cases. |
+| 02 Aug | [S13E42 Old Habits](https://www.tvmaze.com/episodes/232538/holby-city-13x42-old-habits) | tv_70943, tv_70944, tv_70945 | Family relationships, Friendships, Production | Confirm friend’s full credited name and diagnosis, other clinical cases. |
+| 09 Aug | [S13E43 Walk the Line](https://www.tvmaze.com/episodes/232539/holby-city-13x43-walk-the-line) | tv_70946, tv_70947, tv_70948 | Friendships, Patients, Production | 9 August corroborated by multiple series guides; TVmaze incorrectly gives 8 September. Confirm Andy’s actor, treatment outcome and other guest credits. |
+| 16 Aug | [S13E44 One of those Days](https://www.tvmaze.com/episodes/232540/holby-city-13x44-one-of-those-days) | tv_70949, tv_70950, tv_70951 | Medical cases, Patients, Production | Confirm snowboarder identity and clinical outcome, transplant patients and guest cast. |
+| 23 Aug | [S13E45 All Good Things](https://www.tvmaze.com/episodes/232541/holby-city-13x45-all-good-things) | tv_70952, tv_70953, tv_70954 | Bereavement, Hospital management, Staff storylines | Confirm St James’s operative patient and outcome, guest credits. |
+| 30 Aug | [S13E46 Big Lies, Little Lies](https://www.tvmaze.com/episodes/232542/holby-city-13x46-big-lies-little-lies) | tv_70955, tv_70956, tv_70957 | Medical education, Mental health, Production | Confirm Simone’s clinical treatment, additional patient cases, guest credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -805,10 +810,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70931–tv_70942: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70943–tv_70957: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 13 Episode 42, Old Habits, first broadcast 2 August 2011. Next candidate ID is tv_70943.
+2011, Pack 3012. Continue with Series 13 Episode 47, Who Needs Enemies, first broadcast 6 September 2011. Next candidate ID is tv_70958.
