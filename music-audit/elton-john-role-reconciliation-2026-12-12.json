@@ -1,15 +1,15 @@
 {
   "date": "2026-12-12",
-  "status": "Individual role proposals, not merged or deployed. Existing sources relied on; factual research not repeated.",
+  "status": "All indexed subject-role differences individually reviewed in proposals; descriptive and credit tags, cross-review consistency, implementation and runtime verification outstanding.",
   "sources": {
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 145,
-  "reviewedRoleEntries": 174,
+  "reviewedQuestions": 217,
+  "reviewedRoleEntries": 267,
   "totalQuestionsWithRoleDifferences": 217,
   "totalRoleEntries": 267,
-  "nextId": "music_22091",
+  "nextId": null,
   "policy": "Keep precise credit and context tags; only direct subject relevance qualifies for named quiz. Existing answer exclusions are preserved, including near-identical aliases. Co-subject proposals do not imply shared recording unless the stem supports it. No question text, answer or ID changed. These are additive/replacement proposals, not runtime changes.",
   "records": [
     {
@@ -2750,6 +2750,1383 @@
         "Taron Egerton": "eligible_on_content_review"
       },
       "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22091",
+      "question": "Which singer performed Will We Talk? with Elton John at his foundation's 2020 Academy Awards viewing party?",
+      "correctAnswer": "Sam Fender",
+      "priorRoleTags": [
+        "Co-subject: Sam Fender"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Sam Fender"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint live performance; Fender answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Sam Fender": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22099",
+      "question": "Which Bluesology A-side made its first appearance on an Elton John album or collection with the release of Jewel Box?",
+      "correctAnswer": "Mr. Frantic",
+      "priorRoleTags": [
+        "Related act: Bluesology"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bluesology"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific band recording in Elton's collection; both directly relevant.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bluesology": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22102",
+      "question": "Which instrumental group featuring Elton John issued a Decca single of the Dick Barton theme in 1969?",
+      "correctAnswer": "Bread and Beer Band",
+      "priorRoleTags": [
+        "Related act: Bread and Beer Band"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bread and Beer Band"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Elton's own group membership and single; group answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bread and Beer Band": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22103",
+      "question": "Which band recorded 71-75 New Oxford Street and Get Out of This Town on a 1971 single?",
+      "correctAnswer": "Mr. Bloe",
+      "priorRoleTags": [
+        "Related act: Mr. Bloe"
+      ],
+      "proposedRoleTags": [
+        "Cover artist: Mr. Bloe",
+        "Co-subject artist: Mr. Bloe"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific cover of Elton/Taupin compositions; preserve contextual wording prerequisite.",
+      "proposedEligibility": {
+        "Elton John": "eligible_with_context_revision",
+        "Mr. Bloe": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22106",
+      "question": "Which two rappers joined Elton John on Always Love You on The Lockdown Sessions?",
+      "correctAnswer": "Young Thug and Nicki Minaj",
+      "priorRoleTags": [
+        "Co-subject: Young Thug",
+        "Co-subject: Nicki Minaj"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Young Thug",
+        "Co-subject artist: Nicki Minaj"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct jointly recorded track; both answer names excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Young Thug": "exclude_answer_giveaway",
+        "Nicki Minaj": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22107",
+      "question": "Which American duo collaborated with Elton John on Learn to Fly?",
+      "correctAnswer": "Surfaces",
+      "priorRoleTags": [
+        "Co-subject: Surfaces"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Surfaces"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct collaboration; duo answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Surfaces": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22108",
+      "question": "Which singer collaborated with Elton John on After All?",
+      "correctAnswer": "Charlie Puth",
+      "priorRoleTags": [
+        "Co-subject: Charlie Puth"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Charlie Puth"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct collaboration; Puth answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Charlie Puth": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22109",
+      "question": "Which Gorillaz song featuring Elton John and 6LACK appeared on The Lockdown Sessions?",
+      "correctAnswer": "The Pink Phantom",
+      "priorRoleTags": [
+        "Co-subject: Gorillaz",
+        "Co-subject: 6LACK"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Gorillaz",
+        "Co-subject artist: 6LACK"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint recording by all named performers; track title answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Gorillaz": "eligible_on_content_review",
+        "6LACK": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22110",
+      "question": "Which Pet Shop Boys song did Elton John record with Years & Years for The Lockdown Sessions?",
+      "correctAnswer": "It's a Sin",
+      "priorRoleTags": [
+        "Co-subject: Years & Years",
+        "Related act: Pet Shop Boys"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Years & Years",
+        "Related artist: Pet Shop Boys"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct cover recording with Years & Years; original artist not a performer here.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Years & Years": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22111",
+      "question": "Which Metallica song appears on The Lockdown Sessions in a recording led by Miley Cyrus?",
+      "correctAnswer": "Nothing Else Matters",
+      "priorRoleTags": [
+        "Co-subject: Miley Cyrus",
+        "Related act: Metallica"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Miley Cyrus",
+        "Related artist: Metallica"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Cyrus-led cover on Elton's album; original band distinct from cover performers.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Miley Cyrus": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22112",
+      "question": "Which British electronic musician collaborated with Elton John on Orbit?",
+      "correctAnswer": "SG Lewis",
+      "priorRoleTags": [
+        "Co-subject: SG Lewis"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: SG Lewis"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct recording collaboration; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "SG Lewis": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22113",
+      "question": "Which country singer recorded Beauty in the Bones with Elton John?",
+      "correctAnswer": "Jimmie Allen",
+      "priorRoleTags": [
+        "Co-subject: Jimmie Allen"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Jimmie Allen"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct recording collaboration; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Jimmie Allen": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22114",
+      "question": "Which Pearl Jam vocalist joined Elton John for E-Ticket?",
+      "correctAnswer": "Eddie Vedder",
+      "priorRoleTags": [
+        "Co-subject: Eddie Vedder",
+        "Related act: Pearl Jam"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Eddie Vedder",
+        "Related artist: Pearl Jam"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual vocal collaboration, not a Pearl Jam recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Eddie Vedder": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22115",
+      "question": "Which Fleetwood Mac singer recorded Stolen Car with Elton John?",
+      "correctAnswer": "Stevie Nicks",
+      "priorRoleTags": [
+        "Co-subject: Stevie Nicks",
+        "Related act: Fleetwood Mac"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Stevie Nicks",
+        "Related artist: Fleetwood Mac"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual recording collaboration, not Fleetwood Mac as a band.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Stevie Nicks": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22116",
+      "question": "Which country singer's recording of I'm Not Gonna Miss You closes The Lockdown Sessions in a duet version with Elton?",
+      "correctAnswer": "Glen Campbell",
+      "priorRoleTags": [
+        "Co-subject: Glen Campbell"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Glen Campbell"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Duet version of Campbell recording; no new joint session implied.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Glen Campbell": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22118",
+      "question": "Which video-conferencing platform was used for Elton John's remote recording session with Surfaces in March 2020?",
+      "correctAnswer": "Zoom",
+      "priorRoleTags": [
+        "Co-subject: Surfaces"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Surfaces"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Remote joint session; platform answer permits both artists.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Surfaces": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22119",
+      "question": "At which Paris landmark did Elton John and Charlie Puth perform After All for Global Citizen Live in 2021?",
+      "correctAnswer": "Eiffel Tower",
+      "priorRoleTags": [
+        "Co-subject: Charlie Puth"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Charlie Puth"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint live performance location.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Charlie Puth": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22120",
+      "question": "Which electronic keyboard did Elton John use when composing After All at Charlie Puth's home?",
+      "correctAnswer": "Fender Rhodes",
+      "priorRoleTags": [
+        "Co-subject: Charlie Puth"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Charlie Puth"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint composition session and instrument.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Charlie Puth": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22124",
+      "question": "Which singer joined Elton John on his 2022 single Hold Me Closer?",
+      "correctAnswer": "Britney Spears",
+      "priorRoleTags": [
+        "Co-subject: Britney Spears"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Britney Spears"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct single collaboration; Spears answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Britney Spears": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22125",
+      "question": "Which Gabriels vocalist joined Elton John for Are You Ready for Love at Glastonbury in 2023?",
+      "correctAnswer": "Jacob Lusk",
+      "priorRoleTags": [
+        "Co-subject: Jacob Lusk",
+        "Related act: Gabriels"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Jacob Lusk",
+        "Related artist: Gabriels"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual guest performance; group membership contextual.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Jacob Lusk": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22126",
+      "question": "Which singer performed his own song Until I Found You during Elton John's Glastonbury set in 2023?",
+      "correctAnswer": "Stephen Sanchez",
+      "priorRoleTags": [
+        "Co-subject: Stephen Sanchez"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Stephen Sanchez"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Guest appearance during Elton's set; not necessarily a duet.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Stephen Sanchez": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22127",
+      "question": "Who joined Elton John for Don't Go Breaking My Heart at Glastonbury in 2023?",
+      "correctAnswer": "Rina Sawayama",
+      "priorRoleTags": [
+        "Co-subject: Rina Sawayama"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Rina Sawayama"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint live performance; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Rina Sawayama": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22128",
+      "question": "Which Killers frontman sang Tiny Dancer with Elton John at Glastonbury in 2023?",
+      "correctAnswer": "Brandon Flowers",
+      "priorRoleTags": [
+        "Co-subject: Brandon Flowers",
+        "Related act: The Killers"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Brandon Flowers",
+        "Related artist: The Killers"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual guest performance, not a band performance.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Brandon Flowers": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22130",
+      "question": "Which Rolling Stones album released in 2023 features Elton John on piano on Get Close and Live by the Sword?",
+      "correctAnswer": "Hackney Diamonds",
+      "priorRoleTags": [
+        "Co-subject: The Rolling Stones"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: The Rolling Stones"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Elton piano contributions directly connect both subjects to album.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "The Rolling Stones": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22132",
+      "question": "Which Irish singer's Guiding Light was re-recorded with Elton John, Ed Sheeran and Keith Urban in 2023?",
+      "correctAnswer": "Foy Vance",
+      "priorRoleTags": [
+        "Co-subject: Foy Vance",
+        "Co-subject: Ed Sheeran",
+        "Co-subject: Keith Urban"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Foy Vance",
+        "Co-subject artist: Ed Sheeran",
+        "Co-subject artist: Keith Urban"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint re-recording; Vance answer exclusion retained.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Foy Vance": "exclude_answer_giveaway",
+        "Ed Sheeran": "eligible_on_content_review",
+        "Keith Urban": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22133",
+      "question": "Which 2023 Dolly Parton album features her duet with Elton John on Don't Let the Sun Go Down on Me?",
+      "correctAnswer": "Rockstar",
+      "priorRoleTags": [
+        "Co-subject: Dolly Parton"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Dolly Parton"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct duet on Parton's album.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Dolly Parton": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22136",
+      "question": "Who wrote the foreword to Elton John's Farewell Yellow Brick Road: Memories of My Life on Tour?",
+      "correctAnswer": "David Furnish",
+      "priorRoleTags": [
+        "Related person: David Furnish"
+      ],
+      "proposedRoleTags": [
+        "Related person: David Furnish",
+        "Foreword author: David Furnish"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific book credit, not a musical collaboration.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "David Furnish": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22137",
+      "question": "Who produced Elton John and Brandi Carlile's Who Believes in Angels?",
+      "correctAnswer": "Andrew Watt",
+      "priorRoleTags": [
+        "Co-subject: Brandi Carlile"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Brandi Carlile",
+        "Producer: Andrew Watt"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint album; producer answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Brandi Carlile": "eligible_on_content_review",
+        "Andrew Watt": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22140",
+      "question": "Which song on Who Believes in Angels? grew from a guitar riff Andrew Watt had written at the age of 16?",
+      "correctAnswer": "The River Man",
+      "priorRoleTags": [
+        "Related musician: Andrew Watt"
+      ],
+      "proposedRoleTags": [
+        "Songwriter: Andrew Watt",
+        "Related musician: Andrew Watt"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Riff contribution directly relevant; hold Watt named eligibility until precise writing credit checked.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Brandi Carlile": "eligible_on_content_review",
+        "Andrew Watt": "hold_role_specific"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22145",
+      "question": "Which 2025 Spinal Tap album features Elton John on two songs?",
+      "correctAnswer": "The End Continues",
+      "priorRoleTags": [
+        "Co-subject: Spinal Tap"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Spinal Tap"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific guest contributions to group's album; title answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Spinal Tap": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22146",
+      "question": "Which Sam Fender song released on the deluxe People Watching album features Elton John on piano?",
+      "correctAnswer": "Talk to You",
+      "priorRoleTags": [
+        "Co-subject: Sam Fender"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Sam Fender"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct piano contribution to Fender track.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Sam Fender": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22151",
+      "question": "Which Irish singer collaborated with Elton John on a new version of Step Into Christmas in November 2026?",
+      "correctAnswer": "CMAT",
+      "priorRoleTags": [
+        "Co-subject: CMAT"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: CMAT"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint version; answer excluded; retain existing dated evidence without new factual verification.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "CMAT": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22154",
+      "question": "Which duet with Kiki Dee appeared on the B-side of the original Don't Go Breaking My Heart single?",
+      "correctAnswer": "Snow Queen",
+      "priorRoleTags": [
+        "Co-subject: Kiki Dee"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Kiki Dee"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint B-side recording; song title answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Kiki Dee": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22155",
+      "question": "Which singer inspired the lyrics of Elton John and Kiki Dee's Snow Queen?",
+      "correctAnswer": "Cher",
+      "priorRoleTags": [
+        "Co-subject: Kiki Dee"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Kiki Dee",
+        "Related artist: Cher"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint song; inspiration is not a performance credit.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Kiki Dee": "eligible_on_content_review",
+        "Cher": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22156",
+      "question": "Which French singer recorded Les Aveux and Donner Pour Donner with Elton John?",
+      "correctAnswer": "France Gall",
+      "priorRoleTags": [
+        "Co-subject: France Gall"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: France Gall"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Two direct joint recordings; partner answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "France Gall": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22157",
+      "question": "Which English-language Elton John single was adapted from the French song J'veux d'la tendresse?",
+      "correctAnswer": "Nobody Wins",
+      "priorRoleTags": [
+        "Related song: J'veux d'la tendresse"
+      ],
+      "proposedRoleTags": [
+        "Related song: J'veux d'la tendresse"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Source song for adaptation, not a joint recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22160",
+      "question": "Which Toto guitarist contributed to Elton John's B-side The Retreat?",
+      "correctAnswer": "Steve Lukather",
+      "priorRoleTags": [
+        "Guest musician: Steve Lukather",
+        "Related act: Toto"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: Steve Lukather",
+        "Related artist: Toto"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual guitar credit; not Toto as a group.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Steve Lukather": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22161",
+      "question": "Which Toto keyboard player contributed organ to The Retreat?",
+      "correctAnswer": "David Paich",
+      "priorRoleTags": [
+        "Guest musician: David Paich",
+        "Related act: Toto"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: David Paich",
+        "Related artist: Toto"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual organ credit; not Toto as a group.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "David Paich": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22167",
+      "question": "Which Crosby, Stills, Nash & Young album inspired the textured sleeve of Elton John's self-titled 1970 album?",
+      "correctAnswer": "Déjà Vu",
+      "priorRoleTags": [
+        "Related album: Déjà Vu",
+        "Related act: Crosby, Stills, Nash & Young"
+      ],
+      "proposedRoleTags": [
+        "Related album: Déjà Vu",
+        "Related artist: Crosby, Stills, Nash & Young"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Sleeve inspiration only, no musical collaboration.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22174",
+      "question": "Which bass player contributed to the original 1970 recording of Grey Seal?",
+      "correctAnswer": "Herbie Flowers",
+      "priorRoleTags": [
+        "Guest musician: Herbie Flowers"
+      ],
+      "proposedRoleTags": [
+        "Guest musician: Herbie Flowers"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific bass credit; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Herbie Flowers": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22176",
+      "question": "Which Tom Jones hit featured backing vocals by Elton John in December 1967?",
+      "correctAnswer": "Delilah",
+      "priorRoleTags": [
+        "Co-subject: Tom Jones"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Tom Jones"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct backing vocal contribution to Jones recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Tom Jones": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22178",
+      "question": "Which musician composed the music for Sitting Doing Nothing, for which Elton John wrote the lyrics?",
+      "correctAnswer": "Caleb Quaye",
+      "priorRoleTags": [
+        "Co-subject: Caleb Quaye"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Caleb Quaye",
+        "Composer: Caleb Quaye"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint songwriting with reversed usual roles; Quaye answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Caleb Quaye": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22179",
+      "question": "Which band featuring Nigel Olsson recorded Elton John and Bernie Taupin's Turn to Me in 1969?",
+      "correctAnswer": "Plastic Penny",
+      "priorRoleTags": [
+        "Related act: Plastic Penny",
+        "Related musician: Nigel Olsson"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Plastic Penny",
+        "Related musician: Nigel Olsson"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Band's cover directly relevant; individual membership alone not separate performance credit.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Plastic Penny": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22182",
+      "question": "Which Beatles album influenced the title of Elton John's Regimental Sgt. Zippo?",
+      "correctAnswer": "Sgt. Pepper's Lonely Hearts Club Band",
+      "priorRoleTags": [
+        "Related album: Sgt. Pepper's Lonely Hearts Club Band",
+        "Related act: The Beatles"
+      ],
+      "proposedRoleTags": [
+        "Related album: Sgt. Pepper's Lonely Hearts Club Band",
+        "Related artist: The Beatles"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Title inspiration, not joint recording.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22184",
+      "question": "In which Hertfordshire town did Bluesology record their early single Come Back Baby?",
+      "correctAnswer": "Rickmansworth",
+      "priorRoleTags": [
+        "Related act: Bluesology"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bluesology"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Recording location of Elton's own band; both relevant.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bluesology": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22191",
+      "question": "Which instrumental composition by Elton John, recorded by James Galway, won the 1992 Grammy for Best Instrumental Composition?",
+      "correctAnswer": "Basque",
+      "priorRoleTags": [
+        "Co-subject: James Galway"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: James Galway"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific recording of Elton composition associated with award.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "James Galway": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22193",
+      "question": "Which vocal group performed Philadelphia Freedom with Elton John at the 2000 Grammy Awards?",
+      "correctAnswer": "Backstreet Boys",
+      "priorRoleTags": [
+        "Co-subject: Backstreet Boys"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Backstreet Boys"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint awards-show performance; group answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Backstreet Boys": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22196",
+      "question": "Which singer collaborated with Elton John on a version of Sorry Seems to Be the Hardest Word nominated for a Grammy in 2005?",
+      "correctAnswer": "Ray Charles",
+      "priorRoleTags": [
+        "Co-subject: Ray Charles"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ray Charles"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct duet nomination; answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ray Charles": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22197",
+      "question": "Which Lil Nas X album featuring Elton John was nominated for Album of the Year in 2022?",
+      "correctAnswer": "Montero",
+      "priorRoleTags": [
+        "Related artist: Lil Nas X"
+      ],
+      "proposedRoleTags": [
+        "Primary subject: Lil Nas X",
+        "Related artist: Elton John"
+      ],
+      "proposedCoSubjectRemovals": [
+        "Lil Nas X"
+      ],
+      "reason": "Album nomination concerns Lil Nas X; retain explicit Elton hold.",
+      "proposedEligibility": {
+        "Elton John": "hold_related_only",
+        "Lil Nas X": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22198",
+      "question": "In which category was Elton John and Brandi Carlile's Who Believes in Angels? nominated at the 2026 Grammy Awards?",
+      "correctAnswer": "Best Traditional Pop Vocal Album",
+      "priorRoleTags": [
+        "Co-subject: Brandi Carlile"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Brandi Carlile"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint album nomination; category answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Brandi Carlile": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22200",
+      "question": "Which Elton John and Bernie Taupin song from Mona Lisa Smile was nominated for a Golden Globe in 2004?",
+      "correctAnswer": "The Heart of Every Girl",
+      "priorRoleTags": [
+        "Co-subject: Bernie Taupin"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bernie Taupin",
+        "Lyricist: Bernie Taupin"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint composition nomination; song answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bernie Taupin": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22203",
+      "question": "Who directed the 2005 music video for 2Pac's Ghetto Gospel, featuring an Elton John sample?",
+      "correctAnswer": "Nzingha Stewart",
+      "priorRoleTags": [
+        "Related artist: 2Pac"
+      ],
+      "proposedRoleTags": [
+        "Primary subject: 2Pac",
+        "Related artist: Elton John"
+      ],
+      "proposedCoSubjectRemovals": [
+        "2Pac"
+      ],
+      "reason": "Video director credit not Elton's sample contribution; retain explicit hold.",
+      "proposedEligibility": {
+        "Elton John": "hold_related_only",
+        "2Pac": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22204",
+      "question": "Which two British rappers appeared on the 2009 UK Top 3 version of Tiny Dancer?",
+      "correctAnswer": "Ironik and Chipmunk",
+      "priorRoleTags": [
+        "Related artist: Ironik",
+        "Related artist: Chipmunk"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ironik",
+        "Co-subject artist: Chipmunk"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Credited single; retain context revision and both answer exclusions.",
+      "proposedEligibility": {
+        "Elton John": "eligible_with_context_revision",
+        "Ironik": "exclude_answer_giveaway",
+        "Chipmunk": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22205",
+      "question": "Which production team produced Blue's 2002 recording of Sorry Seems to Be the Hardest Word featuring Elton John?",
+      "correctAnswer": "StarGate",
+      "priorRoleTags": [
+        "Co-subject: Blue"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Blue",
+        "Producer: StarGate"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Production of directly featured joint recording, not unrelated sampled credit.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Blue": "eligible_on_content_review",
+        "StarGate": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22206",
+      "question": "Which opera singer duetted with Elton John on the 1996 UK Top 10 single Live Like Horses?",
+      "correctAnswer": "Luciano Pavarotti",
+      "priorRoleTags": [
+        "Co-subject: Luciano Pavarotti"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Luciano Pavarotti"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint single; performer answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Luciano Pavarotti": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22210",
+      "question": "Which charity single by LadBaby, Ed Sheeran and Elton John topped the UK chart at Christmas 2021?",
+      "correctAnswer": "Sausage Rolls for Everyone",
+      "priorRoleTags": [
+        "Co-subject: LadBaby",
+        "Co-subject: Ed Sheeran"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: LadBaby",
+        "Co-subject artist: Ed Sheeran"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint charity chart single; all relevant.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "LadBaby": "eligible_on_content_review",
+        "Ed Sheeran": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22213",
+      "question": "Which three actors shared the 2009 Tony Award for leading actor in a musical for Billy Elliot?",
+      "correctAnswer": "David Alvarez, Trent Kowalik and Kiril Kulish",
+      "priorRoleTags": [
+        "Related person: David Alvarez",
+        "Related person: Trent Kowalik",
+        "Related person: Kiril Kulish"
+      ],
+      "proposedRoleTags": [
+        "Primary subject: Billy Elliot the Musical",
+        "Actor: David Alvarez",
+        "Actor: Trent Kowalik",
+        "Actor: Kiril Kulish",
+        "Related artist: Elton John"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Individual acting award, not composition; cross-category hold.",
+      "proposedEligibility": {
+        "Elton John": "hold_cross_category",
+        "David Alvarez": "exclude_answer_giveaway",
+        "Trent Kowalik": "exclude_answer_giveaway",
+        "Kiril Kulish": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22214",
+      "question": "Which Scissor Sisters member wrote lyrics for Elton John's Tammy Faye musical?",
+      "correctAnswer": "Jake Shears",
+      "priorRoleTags": [
+        "Co-subject: Jake Shears",
+        "Related act: Scissor Sisters"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Jake Shears",
+        "Lyricist: Jake Shears",
+        "Related artist: Scissor Sisters"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct songwriting partnership for musical; individual answer excluded.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Jake Shears": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22215",
+      "question": "Who wrote the book for Elton John's musical Tammy Faye?",
+      "correctAnswer": "James Graham",
+      "priorRoleTags": [
+        "Co-subject: James Graham"
+      ],
+      "proposedRoleTags": [
+        "Related person: James Graham",
+        "Writer: James Graham"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Book-writing role distinct from joint songwriting; hold Elton eligibility for consistency with Lestat librettist decision.",
+      "proposedEligibility": {
+        "Elton John": "hold_cross_category",
+        "James Graham": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22218",
+      "question": "Who originated the title role in Elton John's musical Tammy Faye?",
+      "correctAnswer": "Katie Brayben",
+      "priorRoleTags": [
+        "Related person: Katie Brayben"
+      ],
+      "proposedRoleTags": [
+        "Primary subject: Tammy Faye",
+        "Actor: Katie Brayben",
+        "Related artist: Elton John"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Cast identity, not composition; retain cross-category hold.",
+      "proposedEligibility": {
+        "Elton John": "hold_cross_category",
+        "Katie Brayben": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22219",
+      "question": "Who originally played Jim Bakker in the 2022 London production of Tammy Faye?",
+      "correctAnswer": "Andrew Rannells",
+      "priorRoleTags": [
+        "Related person: Andrew Rannells"
+      ],
+      "proposedRoleTags": [
+        "Primary subject: Tammy Faye",
+        "Actor: Andrew Rannells",
+        "Related artist: Elton John"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Cast identity; retain cross-category hold.",
+      "proposedEligibility": {
+        "Elton John": "hold_cross_category",
+        "Andrew Rannells": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22220",
+      "question": "Which actor played Jim Bakker in the Broadway production of Tammy Faye?",
+      "correctAnswer": "Christian Borle",
+      "priorRoleTags": [
+        "Related person: Christian Borle"
+      ],
+      "proposedRoleTags": [
+        "Primary subject: Tammy Faye",
+        "Actor: Christian Borle",
+        "Related artist: Elton John"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Cast identity; retain cross-category hold.",
+      "proposedEligibility": {
+        "Elton John": "hold_cross_category",
+        "Christian Borle": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22221",
+      "question": "Which named Songwriters Hall of Fame award was presented to Elton John and Bernie Taupin in 2013?",
+      "correctAnswer": "Johnny Mercer Award",
+      "priorRoleTags": [
+        "Co-subject: Bernie Taupin"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Bernie Taupin"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint songwriting award; both subjects eligible.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Bernie Taupin": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22223",
+      "question": "Which lesser-known song from Blue Moves was sampled in Elton John and Dua Lipa's Cold Heart?",
+      "correctAnswer": "Where's the Shoorah?",
+      "priorRoleTags": [
+        "Co-subject: Dua Lipa"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Dua Lipa"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific sample in jointly credited single.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Dua Lipa": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22225",
+      "question": "For which Cirque du Soleil production did Elton John and Nick Littlemore co-write Whenever?",
+      "correctAnswer": "Zarkana",
+      "priorRoleTags": [
+        "Co-subject: Nick Littlemore",
+        "Related act: Cirque du Soleil"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Nick Littlemore",
+        "Related act: Cirque du Soleil"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint songwriting for production; production company not automatically a musical co-subject.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Nick Littlemore": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22226",
+      "question": "Which Dua Lipa song did Elton perform with her at his virtual AIDS Foundation Oscars party in 2021?",
+      "correctAnswer": "Love Again",
+      "priorRoleTags": [
+        "Co-subject: Dua Lipa"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Dua Lipa"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint performance of Lipa's song.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Dua Lipa": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22228",
+      "question": "Which singer collaborated with Elton John on the UK number one Merry Christmas in 2021?",
+      "correctAnswer": "Ed Sheeran",
+      "priorRoleTags": [
+        "Co-subject: Ed Sheeran"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Ed Sheeran"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct jointly credited Christmas single; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Ed Sheeran": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22237",
+      "question": "What was the UK singles chart peak of the 1994 version of Don't Go Breaking My Heart with RuPaul?",
+      "correctAnswer": "7",
+      "priorRoleTags": [
+        "Co-subject: RuPaul"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: RuPaul"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint single chart position.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "RuPaul": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22256",
+      "question": "Which singer joined Elton John on Chosen Family on The Lockdown Sessions?",
+      "correctAnswer": "Rina Sawayama",
+      "priorRoleTags": [
+        "Co-subject: Rina Sawayama"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Rina Sawayama"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct collaborative version; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Rina Sawayama": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22257",
+      "question": "Which Lil Nas X track appeared on Elton John's The Lockdown Sessions?",
+      "correctAnswer": "One of Me",
+      "priorRoleTags": [
+        "Co-subject: Lil Nas X"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Lil Nas X"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Specific track on Elton collection; directly relevant unlike album-level award.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Lil Nas X": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22258",
+      "question": "Which singer collaborated with Elton John on Finish Line?",
+      "correctAnswer": "Stevie Wonder",
+      "priorRoleTags": [
+        "Co-subject: Stevie Wonder"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Stevie Wonder"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Direct recording collaboration; answer exclusion.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Stevie Wonder": "exclude_answer_giveaway"
+      },
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22259",
+      "question": "Which song did Elton John and Brandi Carlile record for The Lockdown Sessions?",
+      "correctAnswer": "Simple Things",
+      "priorRoleTags": [
+        "Co-subject: Brandi Carlile"
+      ],
+      "proposedRoleTags": [
+        "Co-subject artist: Brandi Carlile"
+      ],
+      "proposedCoSubjectRemovals": [],
+      "reason": "Joint song recording; title answer.",
+      "proposedEligibility": {
+        "Elton John": "eligible_on_content_review",
+        "Brandi Carlile": "eligible_on_content_review"
+      },
+      "runtimeTest": "pending"
     }
-  ]
+  ],
+  "validation": {
+    "uniqueReviewedIds": 217,
+    "missingIds": 0,
+    "roleEntriesReviewed": 267,
+    "originalQuestionsModified": 0
+  }
 }
