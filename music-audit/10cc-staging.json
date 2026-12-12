@@ -8439,8 +8439,1142 @@
         "runtimeTest": "pending"
       },
       "outstanding": [
-        "Review seven indexed legacy questions in packs 22, 25, 27, 31, 55.",
-        "Related packs 821 and 855 require relevant overlap checks; factual/semantic, lyric and artwork clearance, runtime validation remain pending."
+        "Indexed legacy and relevant related records reviewed in validation.legacyComprehensiveTaggingReview; changes proposed, master unchanged.",
+        "Factual/semantic, lyric and artwork clearance, runtime and picture verification remain pending."
+      ]
+    },
+    "legacyComprehensiveTaggingReview": {
+      "date": "2026-12-12",
+      "scope": "Seven indexed original records (six direct 10cc, one Wax), two explicit crossover records and eleven selected side-project/previous-band records. Distractor-only matches excluded. Targeted review of named packs, not a whole-bank search or fresh factual verification.",
+      "reviewedCount": 20,
+      "originalReviewed": 7,
+      "crossoverReviewed": 2,
+      "relatedSideReviewed": 11,
+      "sources": [
+        {
+          "pack": 22,
+          "file": "quiz_pack22.js",
+          "blobSha": "5705e54d0a1edbe7824e480c3898c4288254a114",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 25,
+          "file": "quiz_pack25.js",
+          "blobSha": "d5362f50b383d4b4acc9970b7d2c4f346de33ee5",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 27,
+          "file": "quiz_pack27.js",
+          "blobSha": "c7dc805aeae7a51e71846b8b8b8d1e7a70b01232",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 31,
+          "file": "quiz_pack31.js",
+          "blobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 34,
+          "file": "quiz_pack34.js",
+          "blobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 39,
+          "file": "quiz_pack39.js",
+          "blobSha": "554243696579e993934dde81f9d91113a4496384",
+          "sourceRecordCount": 100
+        },
+        {
+          "pack": 821,
+          "file": "quiz_pack821.js",
+          "blobSha": "9800dfa1aaf78182825abc2fd8ba8f4b39bf25c0",
+          "sourceRecordCount": 358
+        },
+        {
+          "pack": 855,
+          "file": "quiz_pack855.js",
+          "blobSha": "b5d8315a68482579004f74d0201966119269f027",
+          "sourceRecordCount": 623
+        },
+        {
+          "pack": 55,
+          "file": "quiz_pack55.js",
+          "blobSha": "869b5e64e2d2cc7945992c173aeb53190118c6ce",
+          "sourceRecordCount": 100,
+          "method": "Generator source inspected."
+        },
+        {
+          "pack": 156,
+          "file": "quiz_pack156.js",
+          "blobSha": "c19deb6b899eea872b7f08aee2730bae1b12888d",
+          "sourceRecordCount": 100,
+          "method": "Generator source inspected."
+        }
+      ],
+      "records": [
+        {
+          "pack": 22,
+          "id": "music_0305",
+          "scope": "original",
+          "sourceBlobSha": "5705e54d0a1edbe7824e480c3898c4288254a114",
+          "question": "Which artist recorded I'm Not in Love?",
+          "answers": [
+            "Supertramp",
+            "Queen",
+            "10cc",
+            "Electric Light Orchestra"
+          ],
+          "correctAnswer": "10cc",
+          "originalTags": [
+            "1970s",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands"
+          ],
+          "proposedTags": [
+            "1970s",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands",
+            "Music",
+            "Primary subject: 10cc",
+            "Artist: 10cc",
+            "Song: I'm Not in Love"
+          ],
+          "primarySubject": "10cc",
+          "coSubjects": [],
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "10cc": "exclude_answer_giveaway"
+          },
+          "reason": "The selected band is the correct answer; retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 25,
+          "id": "music_0594",
+          "scope": "original",
+          "sourceBlobSha": "d5362f50b383d4b4acc9970b7d2c4f346de33ee5",
+          "question": "Which artist recorded The Things We Do for Love?",
+          "answers": [
+            "Supertramp",
+            "10cc",
+            "Electric Light Orchestra",
+            "Pilot"
+          ],
+          "correctAnswer": "10cc",
+          "originalTags": [
+            "1970s",
+            "pop",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands"
+          ],
+          "proposedTags": [
+            "1970s",
+            "pop",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands",
+            "Music",
+            "Primary subject: 10cc",
+            "Artist: 10cc",
+            "Song: The Things We Do for Love"
+          ],
+          "primarySubject": "10cc",
+          "coSubjects": [],
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "10cc": "exclude_answer_giveaway"
+          },
+          "reason": "The selected band is the correct answer; retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 27,
+          "id": "music_0792",
+          "scope": "original",
+          "sourceBlobSha": "c7dc805aeae7a51e71846b8b8b8d1e7a70b01232",
+          "question": "Which artist recorded Dreadlock Holiday?",
+          "answers": [
+            "10cc",
+            "Supertramp",
+            "Squeeze",
+            "Stealers Wheel"
+          ],
+          "correctAnswer": "10cc",
+          "originalTags": [
+            "1970s",
+            "pop",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands",
+            "reggae rock"
+          ],
+          "proposedTags": [
+            "1970s",
+            "pop",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands",
+            "reggae rock",
+            "Music",
+            "Primary subject: 10cc",
+            "Artist: 10cc",
+            "Song: Dreadlock Holiday"
+          ],
+          "primarySubject": "10cc",
+          "coSubjects": [],
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "10cc": "exclude_answer_giveaway"
+          },
+          "reason": "The selected band is the correct answer; retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 27,
+          "id": "music_0793",
+          "scope": "original",
+          "sourceBlobSha": "c7dc805aeae7a51e71846b8b8b8d1e7a70b01232",
+          "question": "Which artist recorded Rubber Bullets?",
+          "answers": [
+            "10cc",
+            "Squeeze",
+            "Supertramp",
+            "Sailor"
+          ],
+          "correctAnswer": "10cc",
+          "originalTags": [
+            "1970s",
+            "pop",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands"
+          ],
+          "proposedTags": [
+            "1970s",
+            "pop",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands",
+            "Music",
+            "Primary subject: 10cc",
+            "Artist: 10cc",
+            "Song: Rubber Bullets"
+          ],
+          "primarySubject": "10cc",
+          "coSubjects": [],
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "10cc": "exclude_answer_giveaway"
+          },
+          "reason": "The selected band is the correct answer; retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 31,
+          "id": "music_1217",
+          "scope": "original",
+          "sourceBlobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "question": "Which artist recorded Good Morning Judge?",
+          "answers": [
+            "10cc",
+            "Supertramp",
+            "Electric Light Orchestra",
+            "Wings"
+          ],
+          "correctAnswer": "10cc",
+          "originalTags": [
+            "1970s",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands",
+            "pop rock"
+          ],
+          "proposedTags": [
+            "1970s",
+            "rock",
+            "10cc",
+            "songs",
+            "british",
+            "bands",
+            "pop rock",
+            "Music",
+            "Primary subject: 10cc",
+            "Artist: 10cc",
+            "Song: Good Morning Judge"
+          ],
+          "primarySubject": "10cc",
+          "coSubjects": [],
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "10cc": "exclude_answer_giveaway"
+          },
+          "reason": "The selected band is the correct answer; retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 31,
+          "id": "music_1218",
+          "scope": "original",
+          "sourceBlobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "question": "Which artist recorded People in Love?",
+          "answers": [
+            "10cc",
+            "Supertramp",
+            "Wings",
+            "Electric Light Orchestra"
+          ],
+          "correctAnswer": "10cc",
+          "originalTags": [
+            "1970s",
+            "pop",
+            "10cc",
+            "songs",
+            "british",
+            "bands",
+            "soft rock"
+          ],
+          "proposedTags": [
+            "1970s",
+            "pop",
+            "10cc",
+            "songs",
+            "british",
+            "bands",
+            "soft rock",
+            "Music",
+            "Primary subject: 10cc",
+            "Artist: 10cc",
+            "Song: People in Love"
+          ],
+          "primarySubject": "10cc",
+          "coSubjects": [],
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "10cc": "exclude_answer_giveaway"
+          },
+          "reason": "The selected band is the correct answer; retain for general music selection.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 31,
+          "id": "music_1233",
+          "scope": "side",
+          "sourceBlobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "question": "Which artist recorded Cry?",
+          "answers": [
+            "Godley & Creme",
+            "10cc",
+            "Tears for Fears",
+            "The Dream Academy"
+          ],
+          "correctAnswer": "Godley & Creme",
+          "originalTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "10cc",
+            "synthpop"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "10cc",
+            "synthpop",
+            "Music",
+            "Primary subject: Godley & Creme",
+            "Artist: Godley & Creme",
+            "Related artist: 10cc",
+            "Song: Cry",
+            "Person: Kevin Godley",
+            "Person: Lol Creme"
+          ],
+          "primarySubject": "Godley & Creme",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "Godley & Creme": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 31,
+          "id": "music_1234",
+          "scope": "side",
+          "sourceBlobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "question": "Which artist recorded Under Your Thumb?",
+          "answers": [
+            "Godley & Creme",
+            "10cc",
+            "China Crisis",
+            "Blancmange"
+          ],
+          "correctAnswer": "Godley & Creme",
+          "originalTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "10cc",
+            "synthpop"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "10cc",
+            "synthpop",
+            "Music",
+            "Primary subject: Godley & Creme",
+            "Artist: Godley & Creme",
+            "Related artist: 10cc",
+            "Song: Under Your Thumb",
+            "Person: Kevin Godley",
+            "Person: Lol Creme"
+          ],
+          "primarySubject": "Godley & Creme",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "Godley & Creme": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 31,
+          "id": "music_1235",
+          "scope": "side",
+          "sourceBlobSha": "b1b226423685f2225e5a1f9272896bf233dd9b76",
+          "question": "Which artist recorded Wedding Bells?",
+          "answers": [
+            "Godley & Creme",
+            "10cc",
+            "Dollar",
+            "China Crisis"
+          ],
+          "correctAnswer": "Godley & Creme",
+          "originalTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "10cc",
+            "synthpop"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "10cc",
+            "synthpop",
+            "Music",
+            "Primary subject: Godley & Creme",
+            "Artist: Godley & Creme",
+            "Related artist: 10cc",
+            "Song: Wedding Bells",
+            "Person: Kevin Godley",
+            "Person: Lol Creme"
+          ],
+          "primarySubject": "Godley & Creme",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "Godley & Creme": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 34,
+          "id": "music_1499",
+          "scope": "side",
+          "sourceBlobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "question": "Which artist recorded An Englishman in New York?",
+          "answers": [
+            "Godley & Creme",
+            "10cc",
+            "The Buggles",
+            "Squeeze"
+          ],
+          "correctAnswer": "Godley & Creme",
+          "originalTags": [
+            "1970s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "art pop",
+            "10cc",
+            "kevin godley",
+            "lol creme",
+            "1979 singles"
+          ],
+          "proposedTags": [
+            "1970s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "art pop",
+            "10cc",
+            "kevin godley",
+            "lol creme",
+            "1979 singles",
+            "Music",
+            "Primary subject: Godley & Creme",
+            "Artist: Godley & Creme",
+            "Related artist: 10cc",
+            "Song: An Englishman in New York",
+            "1979",
+            "Person: Kevin Godley",
+            "Person: Lol Creme"
+          ],
+          "primarySubject": "Godley & Creme",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "Godley & Creme": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 34,
+          "id": "music_1500",
+          "scope": "side",
+          "sourceBlobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "question": "Which artist recorded Snack Attack?",
+          "answers": [
+            "Godley & Creme",
+            "10cc",
+            "The Buggles",
+            "Squeeze"
+          ],
+          "correctAnswer": "Godley & Creme",
+          "originalTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "art pop",
+            "10cc",
+            "kevin godley",
+            "lol creme"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "art pop",
+            "10cc",
+            "kevin godley",
+            "lol creme",
+            "Music",
+            "Primary subject: Godley & Creme",
+            "Artist: Godley & Creme",
+            "Related artist: 10cc",
+            "Song: Snack Attack",
+            "Person: Kevin Godley",
+            "Person: Lol Creme"
+          ],
+          "primarySubject": "Godley & Creme",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "Godley & Creme": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 34,
+          "id": "music_1501",
+          "scope": "side",
+          "sourceBlobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "question": "Which artist recorded Golden Boy?",
+          "answers": [
+            "Godley & Creme",
+            "10cc",
+            "The Buggles",
+            "The Motors"
+          ],
+          "correctAnswer": "Godley & Creme",
+          "originalTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "art pop",
+            "10cc",
+            "kevin godley",
+            "lol creme",
+            "1984 singles"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "art pop",
+            "10cc",
+            "kevin godley",
+            "lol creme",
+            "1984 singles",
+            "Music",
+            "Primary subject: Godley & Creme",
+            "Artist: Godley & Creme",
+            "Related artist: 10cc",
+            "Song: Golden Boy",
+            "1984",
+            "Person: Kevin Godley",
+            "Person: Lol Creme"
+          ],
+          "primarySubject": "Godley & Creme",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "Godley & Creme": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 34,
+          "id": "music_1502",
+          "scope": "side",
+          "sourceBlobSha": "31ae6b749a9eb504e299b79a79b5e071a0c07a7b",
+          "question": "Which artist recorded Save a Mountain for Me?",
+          "answers": [
+            "Godley & Creme",
+            "10cc",
+            "The Alan Parsons Project",
+            "The Buggles"
+          ],
+          "correctAnswer": "Godley & Creme",
+          "originalTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "art pop",
+            "10cc",
+            "kevin godley",
+            "lol creme",
+            "1982 singles"
+          ],
+          "proposedTags": [
+            "1980s",
+            "pop",
+            "godley and creme",
+            "songs",
+            "british",
+            "duos",
+            "art pop",
+            "10cc",
+            "kevin godley",
+            "lol creme",
+            "1982 singles",
+            "Music",
+            "Primary subject: Godley & Creme",
+            "Artist: Godley & Creme",
+            "Related artist: 10cc",
+            "Song: Save a Mountain for Me",
+            "1982",
+            "Person: Kevin Godley",
+            "Person: Lol Creme"
+          ],
+          "primarySubject": "Godley & Creme",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "Godley & Creme": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 39,
+          "id": "music_1994",
+          "scope": "side",
+          "sourceBlobSha": "554243696579e993934dde81f9d91113a4496384",
+          "question": "Which artist recorded Pamela Pamela?",
+          "answers": [
+            "The Mindbenders",
+            "Wayne Fontana",
+            "Manfred Mann",
+            "Chris Andrews"
+          ],
+          "correctAnswer": "Wayne Fontana",
+          "originalTags": [
+            "1960s",
+            "pop",
+            "wayne fontana",
+            "songs",
+            "british",
+            "singers",
+            "beat music",
+            "manchester"
+          ],
+          "proposedTags": [
+            "1960s",
+            "pop",
+            "wayne fontana",
+            "songs",
+            "british",
+            "singers",
+            "beat music",
+            "manchester",
+            "Music",
+            "Primary subject: Wayne Fontana",
+            "Artist: Wayne Fontana",
+            "Related artist: 10cc",
+            "Song: Pamela, Pamela",
+            "Related person: Graham Gouldman"
+          ],
+          "primarySubject": "Wayne Fontana",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc",
+            "Related person: Graham Gouldman"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "Wayne Fontana": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 39,
+          "id": "music_1995",
+          "scope": "side",
+          "sourceBlobSha": "554243696579e993934dde81f9d91113a4496384",
+          "question": "Which artist recorded A Groovy Kind of Love?",
+          "answers": [
+            "The Mindbenders",
+            "The Tremeloes",
+            "The Hollies",
+            "The Searchers"
+          ],
+          "correctAnswer": "The Mindbenders",
+          "originalTags": [
+            "1960s",
+            "beat music",
+            "the mindbenders",
+            "songs",
+            "british",
+            "bands",
+            "pop rock",
+            "manchester",
+            "eric stewart",
+            "1966 singles"
+          ],
+          "proposedTags": [
+            "1960s",
+            "beat music",
+            "the mindbenders",
+            "songs",
+            "british",
+            "bands",
+            "pop rock",
+            "manchester",
+            "eric stewart",
+            "1966 singles",
+            "Music",
+            "Primary subject: The Mindbenders",
+            "Artist: The Mindbenders",
+            "Related artist: 10cc",
+            "Song: A Groovy Kind of Love",
+            "Person: Eric Stewart",
+            "1966"
+          ],
+          "primarySubject": "The Mindbenders",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "The Mindbenders": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 39,
+          "id": "music_1996",
+          "scope": "side",
+          "sourceBlobSha": "554243696579e993934dde81f9d91113a4496384",
+          "question": "Which artist recorded Can't Live with You (Can't Live Without You)?",
+          "answers": [
+            "Wayne Fontana",
+            "The Mindbenders",
+            "The Tremeloes",
+            "The Fourmost"
+          ],
+          "correctAnswer": "The Mindbenders",
+          "originalTags": [
+            "1960s",
+            "beat music",
+            "the mindbenders",
+            "songs",
+            "british",
+            "bands",
+            "pop rock",
+            "manchester",
+            "eric stewart"
+          ],
+          "proposedTags": [
+            "1960s",
+            "beat music",
+            "the mindbenders",
+            "songs",
+            "british",
+            "bands",
+            "pop rock",
+            "manchester",
+            "eric stewart",
+            "Music",
+            "Primary subject: The Mindbenders",
+            "Artist: The Mindbenders",
+            "Related artist: 10cc",
+            "Song: Can't Live with You (Can't Live Without You)",
+            "Person: Eric Stewart"
+          ],
+          "primarySubject": "The Mindbenders",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "The Mindbenders": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 821,
+          "id": "music_14384",
+          "scope": "cross",
+          "sourceBlobSha": "9800dfa1aaf78182825abc2fd8ba8f4b39bf25c0",
+          "question": "Which 10cc hit influenced the backing vocal arrangement of ABBA's My Love, My Life?",
+          "answers": [
+            "I'm Not in Love",
+            "The Things We Do for Love",
+            "Rubber Bullets",
+            "Dreadlock Holiday"
+          ],
+          "correctAnswer": "I'm Not in Love",
+          "originalTags": [
+            "Music",
+            "ABBA",
+            "Artist: ABBA",
+            "Swedish music",
+            "Pop",
+            "Groups",
+            "1976",
+            "Arrival",
+            "10cc",
+            "Recording",
+            "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/"
+          ],
+          "proposedTags": [
+            "Music",
+            "ABBA",
+            "Artist: ABBA",
+            "Swedish music",
+            "Pop",
+            "Groups",
+            "1976",
+            "Arrival",
+            "10cc",
+            "Recording",
+            "Source: https://abbasite.com/articles/in-focus-arrival-the-making-of-a-classic-pop-album/",
+            "Primary subject: ABBA",
+            "Co-subject artist: 10cc",
+            "Song: My Love, My Life",
+            "Song: I'm Not in Love",
+            "Album: Arrival",
+            "Recording techniques",
+            "Musical influences",
+            "1970s"
+          ],
+          "primarySubject": "ABBA",
+          "coSubjects": [
+            "10cc"
+          ],
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "10cc": "eligible_on_content_review",
+            "ABBA": "eligible_on_content_review"
+          },
+          "reason": "Question explicitly connects the artists through a recording influence or award outcome, not just a distractor.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 855,
+          "id": "music_19486",
+          "scope": "cross",
+          "sourceBlobSha": "b5d8315a68482579004f74d0201966119269f027",
+          "question": "Which 10cc hit beat Bohemian Rhapsody to the Best Pop Song award at the 1976 Ivor Novello ceremony?",
+          "answers": [
+            "The Things We Do for Love",
+            "Art for Art's Sake",
+            "I'm Not in Love",
+            "Life Is a Minestrone"
+          ],
+          "correctAnswer": "I'm Not in Love",
+          "originalTags": [
+            "Music",
+            "Queen",
+            "Artist: Queen",
+            "Award nominations",
+            "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76"
+          ],
+          "proposedTags": [
+            "Music",
+            "Queen",
+            "Artist: Queen",
+            "Award nominations",
+            "Source: https://www.worldradiohistory.com/Archive-All-Music/Billboard/70s/1976/Billboard%201976-05-29.pdf#page=76",
+            "Primary subject: Queen",
+            "Co-subject artist: 10cc",
+            "Song: Bohemian Rhapsody",
+            "Song: I'm Not in Love",
+            "Ivor Novello Awards",
+            "Best Pop Song",
+            "1976",
+            "1970s"
+          ],
+          "primarySubject": "Queen",
+          "coSubjects": [
+            "10cc"
+          ],
+          "relatedConnections": [],
+          "namedArtistEligibility": {
+            "10cc": "eligible_on_content_review",
+            "Queen": "eligible_on_content_review"
+          },
+          "reason": "Question explicitly connects the artists through a recording influence or award outcome, not just a distractor.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 55,
+          "id": "music_3627",
+          "scope": "original",
+          "sourceBlobSha": "869b5e64e2d2cc7945992c173aeb53190118c6ce",
+          "question": "Which former 10cc member formed the duo Wax with Andrew Gold?",
+          "answers": [
+            "Graham Gouldman",
+            "Eric Stewart",
+            "Kevin Godley",
+            "Lol Creme"
+          ],
+          "correctAnswer": "Graham Gouldman",
+          "originalTags": [
+            "1980s",
+            "1980s music",
+            "music",
+            "group members",
+            "music history",
+            "wax graham gouldman and andrew gold",
+            "graham gouldman",
+            "songwriters",
+            "male musicians",
+            "british",
+            "10cc",
+            "wax",
+            "andrew gold",
+            "bass guitarists",
+            "wax duo"
+          ],
+          "proposedTags": [
+            "1980s",
+            "1980s music",
+            "Music",
+            "group members",
+            "music history",
+            "wax graham gouldman and andrew gold",
+            "graham gouldman",
+            "songwriters",
+            "male musicians",
+            "british",
+            "10cc",
+            "wax",
+            "andrew gold",
+            "bass guitarists",
+            "wax duo",
+            "Primary subject: Wax",
+            "Artist: Wax",
+            "Related artist: 10cc",
+            "Person: Graham Gouldman",
+            "Person: Andrew Gold",
+            "Band formation"
+          ],
+          "primarySubject": "Wax",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "Wax": "eligible_on_content_review",
+            "Graham Gouldman": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "sourceMethod": "Derived from makeQuestion call, artistTags, recordingTags and generator logic; no source execution.",
+          "runtimeTest": "pending"
+        },
+        {
+          "pack": 156,
+          "id": "music_13607",
+          "scope": "side",
+          "sourceBlobSha": "c19deb6b899eea872b7f08aee2730bae1b12888d",
+          "question": "Who fronted The Mindbenders during the mid-1960s?",
+          "answers": [
+            "Dave Dee",
+            "Ray Davies",
+            "Eric Stewart",
+            "Country Joe McDonald"
+          ],
+          "correctAnswer": "Eric Stewart",
+          "originalTags": [
+            "Lead Singers",
+            "1960s",
+            "Identify Singer",
+            "Music",
+            "music trivia",
+            "lead singers",
+            "lead vocals",
+            "vocalists",
+            "band members",
+            "lead singer identification",
+            "singer identification",
+            "Eric Stewart",
+            "The Mindbenders",
+            "UK music",
+            "British Invasion",
+            "beat music",
+            "1960s pop"
+          ],
+          "proposedTags": [
+            "lead singers",
+            "1960s",
+            "Identify Singer",
+            "Music",
+            "music trivia",
+            "Lead vocals",
+            "vocalists",
+            "band members",
+            "lead singer identification",
+            "singer identification",
+            "Eric Stewart",
+            "The Mindbenders",
+            "UK music",
+            "British Invasion",
+            "beat music",
+            "1960s pop",
+            "Primary subject: The Mindbenders",
+            "Artist: The Mindbenders",
+            "Related artist: 10cc",
+            "Person: Eric Stewart"
+          ],
+          "primarySubject": "The Mindbenders",
+          "coSubjects": [],
+          "relatedConnections": [
+            "Related artist: 10cc"
+          ],
+          "namedArtistEligibility": {
+            "10cc": "hold",
+            "The Mindbenders": "eligible_on_content_review",
+            "Eric Stewart": "exclude_answer_giveaway"
+          },
+          "reason": "Separate member project or previous band; not a direct 10cc recording or performance.",
+          "sourceMethod": "Derived from deterministic generator and source decade row; no source execution.",
+          "runtimeTest": "pending"
+        }
+      ],
+      "status": "Content-level proposals recorded in staging, not applied to master.",
+      "outstanding": [
+        "Runtime enforcement and integration of proposed tags; generated packs 55 and 156 need targeted overrides or generator edits, preserving other records.",
+        "Full independent factual/semantic audit, lyrics and artwork clearance, picture verification remain open."
       ]
     }
   },
