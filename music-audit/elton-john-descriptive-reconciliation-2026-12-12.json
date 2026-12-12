@@ -5,12 +5,12 @@
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 430,
+  "reviewedQuestions": 495,
   "totalQuestions": 552,
-  "reviewedEntries": 827,
+  "reviewedEntries": 945,
   "totalEntries": 1041,
-  "proposedAdditionalTagCount": 494,
-  "nextId": "music_22096",
+  "proposedAdditionalTagCount": 573,
+  "nextId": "music_22190",
   "policy": "Only retain relevant distinct tags; prefer typed entities and existing canonical terminology over bare duplicates. Do not infer named-subject eligibility from credit or descriptive tags. No original data changed.",
   "records": [
     {
@@ -5148,6 +5148,781 @@
         "Disc counts"
       ],
       "reason": "CD count explicitly tested; existing CD box sets sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22096",
+      "priorCandidates": [
+        "Writer: Alexis Petridis",
+        "Sleeve notes"
+      ],
+      "proposedAdditionalTags": [
+        "Writer: Alexis Petridis"
+      ],
+      "reason": "Specific commentary writer; Liner notes already covers sleeve notes.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22097",
+      "priorCandidates": [
+        "Writer: Daryl Easlea",
+        "Sleeve notes"
+      ],
+      "proposedAdditionalTags": [
+        "Writer: Daryl Easlea"
+      ],
+      "reason": "Specific narrative writer; Liner notes already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22098",
+      "priorCandidates": [
+        "1976–2005",
+        "Compilation track listings"
+      ],
+      "proposedAdditionalTags": [
+        "1976–2005",
+        "Compilation track listings"
+      ],
+      "reason": "Exact range and compilation contents directly tested; do not infer individual release years.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22102",
+      "priorCandidates": [
+        "Song: Dick Barton theme",
+        "Decca Records"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Theme and Decca already typed; avoid duplicate entities.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22105",
+      "priorCandidates": [
+        "Arranger: Zach Laurence"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Zach Laurence"
+      ],
+      "reason": "Specific demo orchestration credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22106",
+      "priorCandidates": [
+        "Rap"
+      ],
+      "proposedAdditionalTags": [
+        "Rap"
+      ],
+      "reason": "Specific genre of collaborators; retain Hip-hop broader grouping.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22116",
+      "priorCandidates": [
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Closing recording explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22117",
+      "priorCandidates": [
+        "Release history",
+        "Release years"
+      ],
+      "proposedAdditionalTags": [
+        "Release years"
+      ],
+      "reason": "Release year specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22118",
+      "priorCandidates": [
+        "Recording credits",
+        "Zoom"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Remote recording and typed platform already cover detail; no individual personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22119",
+      "priorCandidates": [
+        "Live performances",
+        "Global Citizen Live",
+        "Eiffel Tower",
+        "Paris"
+      ],
+      "proposedAdditionalTags": [
+        "Live performances"
+      ],
+      "reason": "Joint concert performance; event and locations already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22120",
+      "priorCandidates": [
+        "Keyboards"
+      ],
+      "proposedAdditionalTags": [
+        "Keyboards"
+      ],
+      "reason": "Instrument grouping directly relevant.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22122",
+      "priorCandidates": [
+        "Producer: Caleb Quaye",
+        "Recording credits",
+        "Early recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Caleb Quaye",
+        "Recording credits",
+        "Early recordings"
+      ],
+      "reason": "Specific production credit and early session context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22123",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Backing vocal and orchestration session context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22124",
+      "priorCandidates": [
+        "Duets"
+      ],
+      "proposedAdditionalTags": [
+        "Duets"
+      ],
+      "reason": "Joint single performance.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22125",
+      "priorCandidates": [
+        "Glastonbury Festival"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Festival: Glastonbury already identifies event.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22126",
+      "priorCandidates": [
+        "Glastonbury Festival",
+        "Guest performances"
+      ],
+      "proposedAdditionalTags": [
+        "Guest performances"
+      ],
+      "reason": "Guest appearance; festival already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22127",
+      "priorCandidates": [
+        "Glastonbury Festival",
+        "Duets"
+      ],
+      "proposedAdditionalTags": [
+        "Duets"
+      ],
+      "reason": "Joint performance; festival already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22128",
+      "priorCandidates": [
+        "Glastonbury Festival"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Festival already typed; role review records joint performance.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22129",
+      "priorCandidates": [
+        "Collaborations",
+        "Stockholm"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Final concert venue, not a collaboration; typed Stockholm already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22130",
+      "priorCandidates": [
+        "Collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations"
+      ],
+      "reason": "Direct piano contributions.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22131",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Collaborations",
+        "Rock & Roll Hall of Fame",
+        "Award performances"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin",
+        "Induction performances"
+      ],
+      "reason": "Joint composition performed at induction rather than competitive award; existing Hall of Fame tag sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22132",
+      "priorCandidates": [
+        "Collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations"
+      ],
+      "reason": "Joint re-recording.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22133",
+      "priorCandidates": [
+        "Collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations"
+      ],
+      "reason": "Direct duet on Parton's album.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22134",
+      "priorCandidates": [
+        "Concert special: Elton John Live: Farewell from Dodger Stadium",
+        "Award winners"
+      ],
+      "proposedAdditionalTags": [
+        "Award winners"
+      ],
+      "reason": "Emmy-winning concert special; existing typed TV title sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22135",
+      "priorCandidates": [
+        "Designer: Gucci"
+      ],
+      "proposedAdditionalTags": [
+        "Designer: Gucci"
+      ],
+      "reason": "Fashion house's direct wardrobe design credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22137",
+      "priorCandidates": [
+        "Producer: Andrew Watt"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Andrew Watt"
+      ],
+      "reason": "Specific joint album producer.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22138",
+      "priorCandidates": [
+        "Sunset Sound",
+        "Recording studios",
+        "Los Angeles"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio identity tested; typed place and studio sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22139",
+      "priorCandidates": [
+        "Song: The Rose of Laura Nyro"
+      ],
+      "proposedAdditionalTags": [
+        "Song: The Rose of Laura Nyro"
+      ],
+      "reason": "Specific song title directly relevant.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22140",
+      "priorCandidates": [
+        "Song inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Song inspiration"
+      ],
+      "reason": "Earlier guitar riff inspired the song; no new precise credit inferred.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22141",
+      "priorCandidates": [
+        "Chart achievements"
+      ],
+      "proposedAdditionalTags": [
+        "Chart achievements"
+      ],
+      "reason": "Number-one album milestone.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22142",
+      "priorCandidates": [
+        "Musical theatre"
+      ],
+      "proposedAdditionalTags": [
+        "Musical theatre"
+      ],
+      "reason": "Cast recording of stage musical.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22143",
+      "priorCandidates": [
+        "Lyricist: Shaina Taub",
+        "Lyricist: Mark Sonnenblick",
+        "Musical theatre",
+        "Songwriting"
+      ],
+      "proposedAdditionalTags": [
+        "Lyricist: Shaina Taub",
+        "Lyricist: Mark Sonnenblick",
+        "Musical theatre",
+        "Songwriting"
+      ],
+      "reason": "Specific lyric-writing roles and category.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22144",
+      "priorCandidates": [
+        "Live albums",
+        "Concert recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Live albums",
+        "Concert recordings"
+      ],
+      "reason": "Venue of live album recording.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22145",
+      "priorCandidates": [
+        "Collaborations",
+        "Guest performances"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations",
+        "Guest performances"
+      ],
+      "reason": "Specific guest contributions to album.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22146",
+      "priorCandidates": [
+        "Collaborations"
+      ],
+      "proposedAdditionalTags": [
+        "Collaborations"
+      ],
+      "reason": "Specific piano contribution.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22147",
+      "priorCandidates": [
+        "Honours",
+        "Songwriting organisations",
+        "Appointments"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriting organisations",
+        "Appointments"
+      ],
+      "reason": "Organisational presidency, not a competitive award.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22148",
+      "priorCandidates": [
+        "Concerts",
+        "London",
+        "Venue openings"
+      ],
+      "proposedAdditionalTags": [
+        "Concerts",
+        "Venue openings"
+      ],
+      "reason": "Venue inauguration; city typed already.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22149",
+      "priorCandidates": [
+        "Release dates"
+      ],
+      "proposedAdditionalTags": [
+        "Release dates"
+      ],
+      "reason": "Release month explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22150",
+      "priorCandidates": [
+        "Battersea Power Station",
+        "London",
+        "Venue openings"
+      ],
+      "proposedAdditionalTags": [
+        "Venue openings"
+      ],
+      "reason": "Launch venue context; places already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22151",
+      "priorCandidates": [
+        "Christmas music",
+        "Alternate versions"
+      ],
+      "proposedAdditionalTags": [
+        "Christmas music",
+        "Alternate versions"
+      ],
+      "reason": "Seasonal recording and new version; existing factual evidence retained, not freshly checked.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22152",
+      "priorCandidates": [
+        "Release dates"
+      ],
+      "proposedAdditionalTags": [
+        "Release dates"
+      ],
+      "reason": "Anniversary release date identifies album.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22153",
+      "priorCandidates": [
+        "Bonus discs"
+      ],
+      "proposedAdditionalTags": [
+        "Bonus discs"
+      ],
+      "reason": "Bonus CD contents directly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22156",
+      "priorCandidates": [
+        "Duets"
+      ],
+      "proposedAdditionalTags": [
+        "Duets"
+      ],
+      "reason": "Joint French recordings.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22157",
+      "priorCandidates": [
+        "French-language songs"
+      ],
+      "proposedAdditionalTags": [
+        "French-language songs"
+      ],
+      "reason": "French source composition explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22158",
+      "priorCandidates": [
+        "Archive recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Archive recordings"
+      ],
+      "reason": "Earlier session recording later issued on B-side.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22162",
+      "priorCandidates": [
+        "Producer: James Newton Howard",
+        "Co-production"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: James Newton Howard",
+        "Co-production"
+      ],
+      "reason": "Specific joint producer credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22164",
+      "priorCandidates": [
+        "Musician: Guy Babylon"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Guy Babylon"
+      ],
+      "reason": "Specific instrumental arrangement contribution; no claim he played theremin.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22165",
+      "priorCandidates": [
+        "Unrealised recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Unrealised recordings"
+      ],
+      "reason": "Proposed recording did not take place; no actual joint recording implied.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22166",
+      "priorCandidates": [
+        "Photographer: Roger Stowell",
+        "Album artwork"
+      ],
+      "proposedAdditionalTags": [
+        "Photographer: Roger Stowell",
+        "Album artwork"
+      ],
+      "reason": "Specific cover photography credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22167",
+      "priorCandidates": [
+        "Album artwork",
+        "1970",
+        "1970s",
+        "Sleeve inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Album artwork",
+        "1970",
+        "1970s",
+        "Sleeve inspiration"
+      ],
+      "reason": "Sleeve design inspiration and explicitly stated date.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22168",
+      "priorCandidates": [
+        "B-sides",
+        "UK releases"
+      ],
+      "proposedAdditionalTags": [
+        "B-sides"
+      ],
+      "reason": "Specific B-side; UK singles already covers release territory.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22169",
+      "priorCandidates": [
+        "Chart achievements",
+        "Canadian charts",
+        "Chart debuts"
+      ],
+      "proposedAdditionalTags": [
+        "Chart debuts"
+      ],
+      "reason": "First national chart appearance; Canadian chart already specific.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22170",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific US peak; Billboard chart already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22171",
+      "priorCandidates": [
+        "Record labels",
+        "UNI Records"
+      ],
+      "proposedAdditionalTags": [
+        "Record labels"
+      ],
+      "reason": "Label identity tested; typed UNI already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22172",
+      "priorCandidates": [
+        "International editions"
+      ],
+      "proposedAdditionalTags": [
+        "International editions"
+      ],
+      "reason": "German edition track variation.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22173",
+      "priorCandidates": [
+        "Sound effects",
+        "Concert recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Sound effects",
+        "Concert recordings"
+      ],
+      "reason": "Crowd audio from concert used in recording; not joint performance.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22174",
+      "priorCandidates": [
+        "Early versions"
+      ],
+      "proposedAdditionalTags": [
+        "Early versions"
+      ],
+      "reason": "Original 1970 recording explicitly specified.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22175",
+      "priorCandidates": [
+        "Engineer: Frank Owen",
+        "1967–1968",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Engineer: Frank Owen",
+        "Recording credits"
+      ],
+      "reason": "Specific engineer; individual years already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22178",
+      "priorCandidates": [
+        "Joint songwriting",
+        "Lyrics"
+      ],
+      "proposedAdditionalTags": [
+        "Joint songwriting",
+        "Lyrics"
+      ],
+      "reason": "Reversed writing roles are directly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22179",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin"
+      ],
+      "reason": "Explicit joint composition covered by another band.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22180",
+      "priorCandidates": [
+        "Lincolnshire"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Place: Lincolnshire already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22181",
+      "priorCandidates": [
+        "Musician: Dave Hynes"
+      ],
+      "proposedAdditionalTags": [
+        "Musician: Dave Hynes"
+      ],
+      "reason": "Specific drum contribution.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22183",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Career",
+        "Liberty Records",
+        "Advertising",
+        "Songwriting partnerships"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriting partnerships",
+        "Advertising"
+      ],
+      "reason": "Talent advertisement led to partnership; no specific song credit tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22184",
+      "priorCandidates": [
+        "Recording credits",
+        "Rickmansworth",
+        "Recording locations"
+      ],
+      "proposedAdditionalTags": [
+        "Recording locations"
+      ],
+      "reason": "Recording town directly tested; typed location already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22188",
+      "priorCandidates": [
+        "Video release: Visions: Elton John"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing Video: Visions: Elton John already identifies release.",
       "runtimeTest": "pending"
     }
   ]
