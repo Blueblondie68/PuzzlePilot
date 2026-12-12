@@ -5,12 +5,12 @@
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 300,
+  "reviewedQuestions": 365,
   "totalQuestions": 552,
-  "reviewedEntries": 588,
+  "reviewedEntries": 717,
   "totalEntries": 1041,
-  "proposedAdditionalTagCount": 336,
-  "nextId": "music_21931",
+  "proposedAdditionalTagCount": 420,
+  "nextId": "music_22006",
   "policy": "Only retain relevant distinct tags; prefer typed entities and existing canonical terminology over bare duplicates. Do not infer named-subject eligibility from credit or descriptive tags. No original data changed.",
   "records": [
     {
@@ -3593,6 +3593,799 @@
         "Chart achievements"
       ],
       "reason": "Number-one single identifies chart achievement; existing Billboard chart precise.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21931",
+      "priorCandidates": [
+        "Arranger: Anne Dudley",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Anne Dudley",
+        "Recording credits"
+      ],
+      "reason": "Individual orchestral arrangement credit, not group performance.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21932",
+      "priorCandidates": [
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Opening tracks"
+      ],
+      "reason": "Opening album track specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21933",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion; existing missing-word tag retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21934",
+      "priorCandidates": [
+        "Honours",
+        "Song: Candle in the Wind",
+        "Diana, Princess of Wales Memorial Fund",
+        "Memorials"
+      ],
+      "proposedAdditionalTags": [
+        "Memorials"
+      ],
+      "reason": "Memorial fund specifically tested; retain version-specific 1997 song tag, not generic song or honours.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21935",
+      "priorCandidates": [
+        "Honours",
+        "Buckingham Palace"
+      ],
+      "proposedAdditionalTags": [
+        "Honours"
+      ],
+      "reason": "Knighthood is a royal honour; residence already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21936",
+      "priorCandidates": [
+        "Career",
+        "London",
+        "Birthday celebrations"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Birthdays and typed venue and city cover event; generic Career unnecessary.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21937",
+      "priorCandidates": [
+        "Songwriter: Tim Rice",
+        "Musical theatre"
+      ],
+      "proposedAdditionalTags": [
+        "Musical theatre",
+        "Lyricist: Tim Rice"
+      ],
+      "reason": "Concept-album performance and credited lyricist; distinguish lyrics from vocals.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21938",
+      "priorCandidates": [
+        "Musical theatre"
+      ],
+      "proposedAdditionalTags": [
+        "Musical theatre"
+      ],
+      "reason": "Concept-album context; preserve earlier eligibility conditions.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21939",
+      "priorCandidates": [
+        "Songwriter: Tim Rice",
+        "Musical theatre"
+      ],
+      "proposedAdditionalTags": [
+        "Musical theatre",
+        "Lyricist: Tim Rice"
+      ],
+      "reason": "Specific concept-album recording and credited lyricist.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21940",
+      "priorCandidates": [
+        "Musical theatre"
+      ],
+      "proposedAdditionalTags": [
+        "Musical theatre"
+      ],
+      "reason": "Direct duet on concept album; existing Duets retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21941",
+      "priorCandidates": [
+        "Musical theatre"
+      ],
+      "proposedAdditionalTags": [
+        "Musical theatre"
+      ],
+      "reason": "Concept-album context; preserve context-revision prerequisite.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21942",
+      "priorCandidates": [
+        "Musical theatre"
+      ],
+      "proposedAdditionalTags": [
+        "Musical theatre"
+      ],
+      "reason": "Concept-album context; preserve country music and context-revision prerequisite.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21943",
+      "priorCandidates": [
+        "Musical theatre"
+      ],
+      "proposedAdditionalTags": [
+        "Musical theatre"
+      ],
+      "reason": "Concept-album performance; preserve earlier context-revision prerequisite.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21944",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific joint single chart peak; existing chart identifies US.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21945",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific chart position; existing chart identifies US.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21946",
+      "priorCandidates": [
+        "Composer: Giuseppe Verdi",
+        "Songwriter: Tim Rice",
+        "Adaptations"
+      ],
+      "proposedAdditionalTags": [
+        "Composer: Giuseppe Verdi",
+        "Lyricist: Tim Rice"
+      ],
+      "reason": "Original opera composer and musical lyricist distinguished; existing Musical adaptations sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21948",
+      "priorCandidates": [
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Opening tracks"
+      ],
+      "reason": "First track of Broadway cast recording.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21949",
+      "priorCandidates": [
+        "Songwriter: Tim Rice"
+      ],
+      "proposedAdditionalTags": [
+        "Lyricist: Tim Rice"
+      ],
+      "reason": "Joint musical score award; precise writing role.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21950",
+      "priorCandidates": [
+        "Actor: Heather Headley"
+      ],
+      "proposedAdditionalTags": [
+        "Actor: Heather Headley"
+      ],
+      "reason": "Individual stage acting award; cross-category hold remains.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21951",
+      "priorCandidates": [
+        "Director: Albert Brooks"
+      ],
+      "proposedAdditionalTags": [
+        "Director: Albert Brooks"
+      ],
+      "reason": "Film director credit distinct from soundtrack composition; preserve hold.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21952",
+      "priorCandidates": [
+        "Arranger: Guy Babylon"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Guy Babylon"
+      ],
+      "reason": "Specific soundtrack orchestral credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21953",
+      "priorCandidates": [
+        "Remixer: Jermaine Dupri"
+      ],
+      "proposedAdditionalTags": [
+        "Remixer: Jermaine Dupri"
+      ],
+      "reason": "Specific remix credit, not original soundtrack production.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21954",
+      "priorCandidates": [
+        "Track: Driving to Universal",
+        "Track: The Cookie Factory",
+        "Instrumentals",
+        "Film scores"
+      ],
+      "proposedAdditionalTags": [
+        "Film scores",
+        "Instrumentals"
+      ],
+      "reason": "Instrumental score cues; existing title tags identify tracks, avoid duplicate Track and Song labels pending normalization.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21955",
+      "priorCandidates": [
+        "Producer: Patrick Leonard"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Patrick Leonard"
+      ],
+      "reason": "Specific soundtrack album production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21957",
+      "priorCandidates": [
+        "Arranger: Jeremy Lubbock"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Jeremy Lubbock"
+      ],
+      "reason": "Specific orchestral arrangement credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21958",
+      "priorCandidates": [
+        "Song subtitles"
+      ],
+      "proposedAdditionalTags": [
+        "Song subtitles"
+      ],
+      "reason": "Subtitle specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21959",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion; existing missing-word tag retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21960",
+      "priorCandidates": [
+        "Photographer: David LaChapelle",
+        "Album artwork"
+      ],
+      "proposedAdditionalTags": [
+        "Photographer: David LaChapelle",
+        "Album artwork"
+      ],
+      "reason": "Specific album cover photography credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21961",
+      "priorCandidates": [
+        "Producer: Phil Ramone",
+        "Concert recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Phil Ramone",
+        "Concert recordings"
+      ],
+      "reason": "Specific live album production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21967",
+      "priorCandidates": [
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "UK album chart peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21968",
+      "priorCandidates": [
+        "Award winners"
+      ],
+      "proposedAdditionalTags": [
+        "Award winners"
+      ],
+      "reason": "Year of recipient honour tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21969",
+      "priorCandidates": [
+        "Producer: Patrick Leonard"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Patrick Leonard"
+      ],
+      "reason": "Specific studio album production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21970",
+      "priorCandidates": [
+        "Arranger: Paul Buckmaster",
+        "Orchestral arrangements"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Paul Buckmaster",
+        "Orchestral arrangements"
+      ],
+      "reason": "Returning arranger; orchestral role retained from prior audit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21971",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "UK album chart peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21973",
+      "priorCandidates": [
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Opening tracks"
+      ],
+      "reason": "First album track.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21974",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion; existing missing-word tag retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21975",
+      "priorCandidates": [
+        "Director: Sam Taylor-Wood",
+        "Music videos"
+      ],
+      "proposedAdditionalTags": [
+        "Director: Sam Taylor-Wood",
+        "Music videos"
+      ],
+      "reason": "Specific music video directing credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21977",
+      "priorCandidates": [
+        "Director: David LaChapelle",
+        "Concerts",
+        "Concert production"
+      ],
+      "proposedAdditionalTags": [
+        "Concerts",
+        "Concert production"
+      ],
+      "reason": "Residency concept collaboration; avoid implying specific director credit without role evidence.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21978",
+      "priorCandidates": [
+        "Musical theatre",
+        "Musical: Billy Elliot",
+        "Theatre premieres"
+      ],
+      "proposedAdditionalTags": [
+        "Musical theatre",
+        "Theatre premieres"
+      ],
+      "reason": "Opening venue; existing full musical title more precise; retain cross-category hold.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21979",
+      "priorCandidates": [
+        "Actor: Mandy Moore",
+        "Music video casting"
+      ],
+      "proposedAdditionalTags": [
+        "Actor: Mandy Moore",
+        "Music video casting"
+      ],
+      "reason": "Acting role distinct from vocal contribution; eligibility reviewed separately.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21980",
+      "priorCandidates": [
+        "Actor: Elizabeth Taylor",
+        "Actor: Mandy Moore",
+        "Music video casting"
+      ],
+      "proposedAdditionalTags": [
+        "Actor: Elizabeth Taylor",
+        "Actor: Mandy Moore",
+        "Music video casting"
+      ],
+      "reason": "Both appearing actors; no musical collaboration implied.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21981",
+      "priorCandidates": [
+        "Recording credits",
+        "Self-production"
+      ],
+      "proposedAdditionalTags": [
+        "Self-production"
+      ],
+      "reason": "Elton's own production explicitly tested; existing self-produced album grouping retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21982",
+      "priorCandidates": [
+        "Atlanta"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Place: Atlanta already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21983",
+      "priorCandidates": [
+        "Arranger: Andraé Crouch",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Andraé Crouch",
+        "Recording credits"
+      ],
+      "reason": "Specific vocal arrangement credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21984",
+      "priorCandidates": [
+        "Arranger: Guy Babylon",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: Guy Babylon",
+        "Recording credits"
+      ],
+      "reason": "Specific orchestral arrangement credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21985",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "US Billboard album peak; specific chart already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21986",
+      "priorCandidates": [
+        "Tupelo"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Place: Tupelo already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21987",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion; existing missing-word tag retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21989",
+      "priorCandidates": [
+        "Producer: Matt Still",
+        "Recording credits",
+        "Co-production"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Matt Still",
+        "Recording credits",
+        "Co-production"
+      ],
+      "reason": "Specific joint production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21990",
+      "priorCandidates": [
+        "Album artwork",
+        "Cover photography"
+      ],
+      "proposedAdditionalTags": [
+        "Album artwork",
+        "Cover photography"
+      ],
+      "reason": "Joint cover appearance, not a photography credit for either artist.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21991",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "US chart rank used to identify radio single.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21992",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "UK album chart peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21993",
+      "priorCandidates": [
+        "Song: Postcards from Richard Nixon",
+        "Song references"
+      ],
+      "proposedAdditionalTags": [
+        "Song: Postcards from Richard Nixon",
+        "Song references"
+      ],
+      "reason": "Specific opening track and lyrical reference.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21994",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion; existing missing-word tag retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21995",
+      "priorCandidates": [
+        "Lyricist: Lee Hall",
+        "Musical: Billy Elliot",
+        "Songwriting"
+      ],
+      "proposedAdditionalTags": [
+        "Lyricist: Lee Hall",
+        "Songwriting"
+      ],
+      "reason": "Specific lyric-writing role; existing full musical title sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21996",
+      "priorCandidates": [
+        "Chart achievements",
+        "Musical: Billy Elliot",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Chart peak of Elton's own recording; avoid duplicate musical title.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21997",
+      "priorCandidates": [
+        "Orchestrator: Martin Koch",
+        "Musical: Billy Elliot"
+      ],
+      "proposedAdditionalTags": [
+        "Orchestrator: Martin Koch"
+      ],
+      "reason": "Specific orchestration credit; retain cross-category hold.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21998",
+      "priorCandidates": [
+        "Musical: Billy Elliot",
+        "Angel Recording Studios",
+        "London"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Specific cast album recording facility; existing typed place and studio sufficient; retain hold.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21999",
+      "priorCandidates": [
+        "Musical: Billy Elliot",
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Opening tracks"
+      ],
+      "reason": "Opening cast album track; existing full musical title sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22000",
+      "priorCandidates": [
+        "Musical: Billy Elliot",
+        "Olivier Awards"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing Laurence Olivier Awards and full musical title cover candidates.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22001",
+      "priorCandidates": [
+        "Actor: James Lomas",
+        "Actor: George Maguire",
+        "Actor: Liam Mower",
+        "Musical: Billy Elliot",
+        "Olivier Awards"
+      ],
+      "proposedAdditionalTags": [
+        "Actor: James Lomas",
+        "Actor: George Maguire",
+        "Actor: Liam Mower"
+      ],
+      "reason": "Specific actors' individual awards; retain cross-category hold.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22002",
+      "priorCandidates": [
+        "Author: Anne Rice",
+        "Songwriter: Bernie Taupin"
+      ],
+      "proposedAdditionalTags": [
+        "Author: Anne Rice"
+      ],
+      "reason": "Literary source is tested, not songwriter credit; preserve hold.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22003",
+      "priorCandidates": [
+        "Writer: Linda Woolverton",
+        "Musical books"
+      ],
+      "proposedAdditionalTags": [
+        "Writer: Linda Woolverton"
+      ],
+      "reason": "Specific book-writing role; existing librettist category sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22004",
+      "priorCandidates": [
+        "Venue: Palace Theatre"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing Broadway-qualified venue is more precise.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_22005",
+      "priorCandidates": [
+        "Actor: Hugh Panaro",
+        "Songwriter: Bernie Taupin",
+        "Stage casting"
+      ],
+      "proposedAdditionalTags": [
+        "Actor: Hugh Panaro",
+        "Stage casting"
+      ],
+      "reason": "Specific stage cast identity; do not add unrelated songwriting credit; preserve hold.",
       "runtimeTest": "pending"
     }
   ]
