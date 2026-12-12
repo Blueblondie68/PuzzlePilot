@@ -5,12 +5,12 @@
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 235,
+  "reviewedQuestions": 300,
   "totalQuestions": 552,
-  "reviewedEntries": 464,
+  "reviewedEntries": 588,
   "totalEntries": 1041,
-  "proposedAdditionalTagCount": 264,
-  "nextId": "music_21855",
+  "proposedAdditionalTagCount": 336,
+  "nextId": "music_21931",
   "policy": "Only retain relevant distinct tags; prefer typed entities and existing canonical terminology over bare duplicates. Do not infer named-subject eligibility from credit or descriptive tags. No original data changed.",
   "records": [
     {
@@ -2822,6 +2822,777 @@
         "Non-album tracks"
       ],
       "reason": "Non-album B-side status explicit; no personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21855",
+      "priorCandidates": [
+        "Recording credits",
+        "Song inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Song inspiration"
+      ],
+      "reason": "Group influence, not a recording credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21856",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Recording credits",
+        "Song inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Song inspiration"
+      ],
+      "reason": "Specific inspiration according to Taupin; no particular writing credit tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21857",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing Musical influences covers stylistic comparison; no recording personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21858",
+      "priorCandidates": [
+        "Charts",
+        "Danish charts"
+      ],
+      "proposedAdditionalTags": [
+        "Charts"
+      ],
+      "reason": "National number-one result; Danish Singles Chart already specific.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21859",
+      "priorCandidates": [
+        "Charts",
+        "Chart duration"
+      ],
+      "proposedAdditionalTags": [
+        "Charts",
+        "Chart duration"
+      ],
+      "reason": "Weeks at number one directly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21860",
+      "priorCandidates": [
+        "Australian tours"
+      ],
+      "proposedAdditionalTags": [
+        "Australian tours"
+      ],
+      "reason": "Specific tour geography.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21861",
+      "priorCandidates": [
+        "Conductor: James Newton Howard",
+        "Melbourne Symphony Orchestra",
+        "Australian tours"
+      ],
+      "proposedAdditionalTags": [
+        "Conductor: James Newton Howard",
+        "Australian tours"
+      ],
+      "reason": "Direct conductor credit and tour geography; orchestra already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21862",
+      "priorCandidates": [
+        "Concert recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Concert recordings"
+      ],
+      "reason": "Venue of live album recording.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21863",
+      "priorCandidates": [
+        "Australian tours",
+        "Show counts"
+      ],
+      "proposedAdditionalTags": [
+        "Australian tours",
+        "Show counts"
+      ],
+      "reason": "Tour geography and number of concerts.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21864",
+      "priorCandidates": [
+        "Live singles"
+      ],
+      "proposedAdditionalTags": [
+        "Live singles"
+      ],
+      "reason": "Specific release type from concert album.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21865",
+      "priorCandidates": [
+        "Melbourne Symphony Orchestra",
+        "Sydney",
+        "Concert traditions"
+      ],
+      "proposedAdditionalTags": [
+        "Concert traditions"
+      ],
+      "reason": "Candle gesture during performance; orchestra and city already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21866",
+      "priorCandidates": [
+        "Live Aid",
+        "Concert introductions"
+      ],
+      "proposedAdditionalTags": [
+        "Concert introductions"
+      ],
+      "reason": "Specific presenter role; typed Live Aid already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21867",
+      "priorCandidates": [
+        "Australian tours"
+      ],
+      "proposedAdditionalTags": [
+        "Australian tours"
+      ],
+      "reason": "Tour geography; existing Mozart and costume context unchanged.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21868",
+      "priorCandidates": [
+        "Live Aid"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Concert: Live Aid already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21869",
+      "priorCandidates": [
+        "Live Aid",
+        "Opening songs"
+      ],
+      "proposedAdditionalTags": [
+        "Opening songs"
+      ],
+      "reason": "Opening set song tested; Live Aid already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21870",
+      "priorCandidates": [
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Opening tracks"
+      ],
+      "reason": "First track of box set explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21871",
+      "priorCandidates": [
+        "Producer: Don Was"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Don Was"
+      ],
+      "reason": "Specific production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21872",
+      "priorCandidates": [
+        "UK releases"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "UK editions already covers geographical release.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21873",
+      "priorCandidates": [
+        "Radio presenter: Steve Wright",
+        "Singles"
+      ],
+      "proposedAdditionalTags": [
+        "Radio presenter: Steve Wright",
+        "Singles"
+      ],
+      "reason": "Specific presenter and single airplay context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21874",
+      "priorCandidates": [
+        "Singles",
+        "Terrence Higgins Trust"
+      ],
+      "proposedAdditionalTags": [
+        "Singles"
+      ],
+      "reason": "Double A-side single category; charity already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21875",
+      "priorCandidates": [
+        "Singles"
+      ],
+      "proposedAdditionalTags": [
+        "Singles"
+      ],
+      "reason": "Award-winning single identified.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21876",
+      "priorCandidates": [
+        "Song titles",
+        "Song for ’92"
+      ],
+      "proposedAdditionalTags": [
+        "Working title: Song for ’92"
+      ],
+      "reason": "Specific working title merits typed tag rather than bare text.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21877",
+      "priorCandidates": [
+        "Songwriter: Olle Romo",
+        "Recording credits",
+        "Joint songwriting"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Olle Romo",
+        "Joint songwriting"
+      ],
+      "reason": "Specific writing credit, not recording personnel.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21878",
+      "priorCandidates": [
+        "Recording credits",
+        "Studio Guillaume Tell",
+        "Paris",
+        "Recording studios"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio identity tested; existing typed studio and city sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21879",
+      "priorCandidates": [
+        "Designer: Gianni Versace",
+        "Album artwork"
+      ],
+      "proposedAdditionalTags": [
+        "Designer: Gianni Versace",
+        "Album artwork"
+      ],
+      "reason": "Specific design role and packaging context.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21880",
+      "priorCandidates": [
+        "Photographer: Patrick Demarchelier",
+        "Album artwork"
+      ],
+      "proposedAdditionalTags": [
+        "Photographer: Patrick Demarchelier",
+        "Album artwork"
+      ],
+      "reason": "Specific cover photography credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21882",
+      "priorCandidates": [
+        "Recording credits",
+        "Nashville",
+        "Live premieres"
+      ],
+      "proposedAdditionalTags": [
+        "Live premieres"
+      ],
+      "reason": "First live performance; Nashville typed; no recording personnel tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21883",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing Outtakes and CD singles directly describe question; no personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21884",
+      "priorCandidates": [
+        "Recording credits",
+        "UK releases"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing UK editions and titles cover the release; no recording personnel tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21885",
+      "priorCandidates": [
+        "Recording credits",
+        "Instrumental solos"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits",
+        "Instrumental solos"
+      ],
+      "reason": "Elton's specific organ solo contribution.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21886",
+      "priorCandidates": [
+        "Tours",
+        "Oslo",
+        "Tour opening dates"
+      ],
+      "proposedAdditionalTags": [
+        "Tours",
+        "Tour openings"
+      ],
+      "reason": "Opening city tested rather than exact opening date.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21887",
+      "priorCandidates": [
+        "Tours",
+        "Istanbul",
+        "Tour closing dates"
+      ],
+      "proposedAdditionalTags": [
+        "Tours",
+        "Tour closings"
+      ],
+      "reason": "Closing city and month; avoid claiming exact closing date is tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21888",
+      "priorCandidates": [
+        "Charity concerts",
+        "Elizabeth Taylor AIDS Foundation"
+      ],
+      "proposedAdditionalTags": [
+        "Charity concerts"
+      ],
+      "reason": "Charitable purpose of concert; charity already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21889",
+      "priorCandidates": [
+        "Songwriter: John Lennon",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: John Lennon"
+      ],
+      "reason": "Song composition directly referenced; live cover rather than studio credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21890",
+      "priorCandidates": [
+        "Charts",
+        "US charts"
+      ],
+      "proposedAdditionalTags": [
+        "Charts"
+      ],
+      "reason": "Consecutive-year chart record; existing Billboard chart precise.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21891",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Recording credits"
+      ],
+      "reason": "Specific guest guitar contribution; previous role proposal retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21892",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "UK chart rank tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21893",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "US chart rank tested; existing Billboard and US Albums Chart suffice.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21894",
+      "priorCandidates": [
+        "Duets"
+      ],
+      "proposedAdditionalTags": [
+        "Duets"
+      ],
+      "reason": "Specific duet performance type.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21904",
+      "priorCandidates": [
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Closing solo track specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21905",
+      "priorCandidates": [
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Joint single chart rank.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21906",
+      "priorCandidates": [
+        "Album history"
+      ],
+      "proposedAdditionalTags": [
+        "Working title: Believe"
+      ],
+      "reason": "Specific proposed album title; typed title distinguishes from song.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21907",
+      "priorCandidates": [
+        "Recording credits",
+        "AIR Lyndhurst",
+        "Recording studios",
+        "London"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio identity tested; typed location and studio sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21908",
+      "priorCandidates": [
+        "Arranger: George Martin",
+        "Recording credits",
+        "Orchestral arrangements"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: George Martin",
+        "Recording credits",
+        "Orchestral arrangements"
+      ],
+      "reason": "Specific arrangement credit and orchestral grouping.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21909",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Outtake and later recording directly covered by existing tags; no personnel credit tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21910",
+      "priorCandidates": [
+        "Charity recordings"
+      ],
+      "proposedAdditionalTags": [
+        "Charity recordings"
+      ],
+      "reason": "Specific outtake issued on charity album.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21911",
+      "priorCandidates": [
+        "Release history",
+        "Album: The Lion King"
+      ],
+      "proposedAdditionalTags": [
+        "Album: The Lion King soundtrack"
+      ],
+      "reason": "Soundtrack is a distinct release from film; existing Release chronology covers delay.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21912",
+      "priorCandidates": [
+        "Director: Marcus Nispel"
+      ],
+      "proposedAdditionalTags": [
+        "Director: Marcus Nispel"
+      ],
+      "reason": "Specific video director credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21913",
+      "priorCandidates": [
+        "Photographer: Scott Mutter",
+        "Photomontage",
+        "Visual inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Photographer: Scott Mutter",
+        "Visual inspiration"
+      ],
+      "reason": "Specific visual influence, not video production credit; existing plural Photomontages sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21914",
+      "priorCandidates": [
+        "Director: Howard Greenhalgh"
+      ],
+      "proposedAdditionalTags": [
+        "Director: Howard Greenhalgh"
+      ],
+      "reason": "Specific video direction credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21915",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "UK chart peak specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21916",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Number-two chart placing identifies single; existing chart precise.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21917",
+      "priorCandidates": [
+        "Producer: Greg Penny",
+        "Recording credits",
+        "Co-production"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Greg Penny",
+        "Recording credits",
+        "Co-production"
+      ],
+      "reason": "Specific shared production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21918",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "UK album peak tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21919",
+      "priorCandidates": [
+        "Elton John AIDS Foundation"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Typed charity already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21920",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Inductions"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Bernie Taupin",
+        "Inductions"
+      ],
+      "reason": "Joint songwriter induction; eligibility change not part of this descriptive pass.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21921",
+      "priorCandidates": [
+        "Award winners"
+      ],
+      "proposedAdditionalTags": [
+        "Award winners"
+      ],
+      "reason": "Specific prize recipient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21922",
+      "priorCandidates": [
+        "Award winners"
+      ],
+      "proposedAdditionalTags": [
+        "Award winners"
+      ],
+      "reason": "Winning year explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21923",
+      "priorCandidates": [
+        "Awards",
+        "Rock & Roll Hall of Fame",
+        "Inductions"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing Induction ceremonies and Rock and Roll Hall of Fame cover variants; broad award tag not necessary.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21924",
+      "priorCandidates": [
+        "Awards",
+        "Family"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing Family relationships and Award dedications more specific.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21925",
+      "priorCandidates": [
+        "Awards"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Existing award and nominations tags sufficient; retain contextual wording prerequisite.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21927",
+      "priorCandidates": [
+        "Producer: Chris Thomas",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Chris Thomas",
+        "Recording credits"
+      ],
+      "reason": "Specific album production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21928",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "UK album peak tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21929",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Billboard 200 peak tested; existing chart precise.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21930",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts"
+      ],
+      "proposedAdditionalTags": [
+        "Chart achievements"
+      ],
+      "reason": "Number-one single identifies chart achievement; existing Billboard chart precise.",
       "runtimeTest": "pending"
     }
   ]
