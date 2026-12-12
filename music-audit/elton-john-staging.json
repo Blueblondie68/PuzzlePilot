@@ -36901,6 +36901,223 @@
         "proposedOptionsUnique": true,
         "correctAnswersPreserved": true
       }
+    },
+    "preDeploymentReconciliation": {
+      "date": "2026-12-12",
+      "scope": "Current master reads of all 30 known legacy source packs, Pack 840 and bank loader; compare blob IDs to recorded audit references and 10 Dec archive. Eligibility overlays explicitly conditional. No edits to source records.",
+      "sourcePacks": [
+        {
+          "pack": 9,
+          "matchedBlobSha": "a783b90fa079a4ff2c7ff4b7984acd2443f72754"
+        },
+        {
+          "pack": 22,
+          "matchedBlobSha": "5705e54d0a1edbe7824e480c3898c4288254a114"
+        },
+        {
+          "pack": 23,
+          "matchedBlobSha": "d2d50d99f9faae1ab47773c18faa341ff27d4a98"
+        },
+        {
+          "pack": 57,
+          "matchedBlobSha": "422ccc5a3d66aaf667fe70521f3af2f874134f82"
+        },
+        {
+          "pack": 83,
+          "matchedBlobSha": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+        },
+        {
+          "pack": 85,
+          "matchedBlobSha": "d394e766c009b873239557b7deb289b6a48e427c"
+        },
+        {
+          "pack": 105,
+          "matchedBlobSha": "1c7d894c7fdafaab1dbc637b25d41e8d5d43587b"
+        },
+        {
+          "pack": 119,
+          "matchedBlobSha": "8ba62d7a3dbe83ce50a3745f3cee3607f5f3f7ec"
+        },
+        {
+          "pack": 133,
+          "matchedBlobSha": "2cc812bde0a07f2a0c4c2e635eea412aa4dc97e4"
+        },
+        {
+          "pack": 143,
+          "matchedBlobSha": "81e475d99cf10fcb167252c95fc1b8b644979dda"
+        },
+        {
+          "pack": 144,
+          "matchedBlobSha": "30aa6de8732abb729323f0cfa7c2d643bf140473"
+        },
+        {
+          "pack": 152,
+          "matchedBlobSha": "9479d733bb4e78b5a22052926c7e80f1723b0afe"
+        },
+        {
+          "pack": 158,
+          "matchedBlobSha": "0229aa6a23719cf26ce42176bd099798d928605d"
+        },
+        {
+          "pack": 160,
+          "matchedBlobSha": "73665e80b10b47fbb0857dbb84360e847e8ef944"
+        },
+        {
+          "pack": 373,
+          "matchedBlobSha": "42d429394be42a4b72cc10b3c4cebf0ecb5a3cce"
+        },
+        {
+          "pack": 433,
+          "matchedBlobSha": "9a2531a4eb07d3f2dd5505380829473f71556ede"
+        },
+        {
+          "pack": 708,
+          "matchedBlobSha": "1ab57e0c536b23da8d286b219c7af816d30f6b91"
+        },
+        {
+          "pack": 762,
+          "matchedBlobSha": "d3b2b1f05d6c2531932626ad99c5fe337d26b2c0"
+        },
+        {
+          "pack": 804,
+          "matchedBlobSha": "ddbdb54b8ec138c6844dde46fbaf8a6ea59daef6"
+        },
+        {
+          "pack": 814,
+          "matchedBlobSha": "2509d6a205673a416f36120f0cefdc9e889a3179"
+        },
+        {
+          "pack": 818,
+          "matchedBlobSha": "06f86815fda338764382e6df0f6d56257745e684"
+        },
+        {
+          "pack": 819,
+          "matchedBlobSha": "2425b509867f32f35b4e6ba48c09cdb741c051c4"
+        },
+        {
+          "pack": 822,
+          "matchedBlobSha": "8a8d59eb1f955e5024a952ae505f27a5d2097997"
+        },
+        {
+          "pack": 855,
+          "matchedBlobSha": "b5d8315a68482579004f74d0201966119269f027"
+        },
+        {
+          "pack": 859,
+          "matchedBlobSha": "1c359a9a1462f0573300ad7c687ffcc8feeb0a8b"
+        },
+        {
+          "pack": 880,
+          "matchedBlobSha": "9ceb0738822e91faeedf84d23ef38a1cdb09f504"
+        },
+        {
+          "pack": 73,
+          "matchedBlobSha": "f3c268d948271ae01a43e72c71ecfbaebd2e474b"
+        },
+        {
+          "pack": 432,
+          "matchedBlobSha": "4376a0a276c769d1ed5eac07b1fbaa73d0373a54"
+        },
+        {
+          "pack": 802,
+          "matchedBlobSha": "129646fe3ac1fb1f26e9fdccfa94ebff851a99ba"
+        },
+        {
+          "pack": 823,
+          "matchedBlobSha": "4f0adb395dd4c190993736bc11e4ed397488975d"
+        }
+      ],
+      "sourcePacksMatched": 30,
+      "masterBankBlobSha": "3e28c6a54347756d7d8b6851e209fb56aade313c",
+      "archiveBankBlobSha": "3e28c6a54347756d7d8b6851e209fb56aade313c",
+      "masterPack840BlobSha": "e24a77ae30328904f8a835472a76ef378b7370bf",
+      "archivePack840BlobSha": "e24a77ae30328904f8a835472a76ef378b7370bf",
+      "eligibility": {
+        "records": 733,
+        "baseline": {
+          "exclude_answer_giveaway": 38,
+          "hold_related_only": 15,
+          "eligible_on_content_review": 674,
+          "hold": 6
+        },
+        "conditionalFeaturedSamplePolicy": {
+          "exclude_answer_giveaway": 38,
+          "hold_related_only": 12,
+          "eligible_on_content_review": 677,
+          "hold": 6
+        },
+        "overrides": [
+          {
+            "id": "music_19731",
+            "original": "hold_related_only",
+            "proposed": "eligible_on_content_review",
+            "requiresApproval": true
+          },
+          {
+            "id": "music_19734",
+            "original": "hold_related_only",
+            "proposed": "eligible_on_content_review",
+            "requiresApproval": true
+          },
+          {
+            "id": "music_19735",
+            "original": "hold_related_only",
+            "proposed": "eligible_on_content_review",
+            "requiresApproval": true
+          },
+          {
+            "id": "music_19762",
+            "original": "hold_related_only",
+            "proposed": "eligible_on_content_review",
+            "requiresApproval": true
+          },
+          {
+            "id": "music_22203",
+            "original": "eligible_on_content_review",
+            "proposed": "hold_related_only",
+            "requiresApproval": true
+          }
+        ],
+        "unchangedSampleRecords": [
+          {
+            "id": "music_19729",
+            "original": "hold_related_only",
+            "proposed": "hold_related_only",
+            "requiresApproval": true
+          },
+          {
+            "id": "music_19730",
+            "original": "hold_related_only",
+            "proposed": "hold_related_only",
+            "requiresApproval": true
+          }
+        ],
+        "status": "proposal only; earlier records preserved; do not use conditional eligibility until policy approved and runtime tested"
+      },
+      "answerGiveawayCheck": {
+        "method": "Case-insensitive explicit Elton John or Reginald (Kenneth) Dwight match in correct answer for currently eligible written and legacy records.",
+        "eligibleCorrectAnswerAliasMatches": 0,
+        "distractorMatches": [
+          {
+            "id": "music_21595",
+            "reason": "Elton John is an actual eponymous album title, valid distractor."
+          },
+          {
+            "id": "music_21638",
+            "reason": "The Very Best of Elton John is a compilation title, valid distractor."
+          },
+          {
+            "id": "music_21653",
+            "reason": "Elton John is an actual eponymous album title, valid distractor."
+          }
+        ],
+        "limitation": "Alias test is not exhaustive co-subject, nickname or answer leakage validation."
+      },
+      "outstanding": [
+        "Matching bank loader and known source packs do not prove every unrelated pack is unchanged. Full post-archive repository delta and cross-staging checks remain open.",
+        "Retain all source-based holds and picture licence rechecks; consolidate effective proposed tags and review non-Elton co-subjects before integration.",
+        "Runtime subject filtering, repeated-answer control, rotation and picture tests after deployment recovery."
+      ]
     }
   }
 }
