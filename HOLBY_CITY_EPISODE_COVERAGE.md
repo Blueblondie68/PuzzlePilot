@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 23 questions · through 24 February |
+| 2011 | 3012 | 36 questions · through 29 March |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -660,6 +660,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 08 Feb | [S13E17 Anger Management](https://www.tvmaze.com/episodes/232513/holby-city-13x17-anger-management) | tv_70870, tv_70871, tv_70872 | Medical cases, Nursing, Patients | Confirm Aislinn's actor and final clinical outcome, Elizabeth’s patient. |
 | 15 Feb | [S13E18 Blue Valentine](https://www.tvmaze.com/episodes/232514/holby-city-13x18-blue-valentine) | tv_70873, tv_70874, tv_70875 | Career development, Cast, Music | Confirm precise cancer medication and other patient cases and guest actors. |
 | 24 Feb | [S13E19 Open Your Heart](https://www.tvmaze.com/episodes/232515/holby-city-13x19-open-your-heart) | tv_70876, tv_70877, tv_70878 | Cast, Military, Production | Confirm Kieran’s exact injury and other patient cases, guest billing. |
+| 01 Mar | [S13E20 No Credit, No Blame](https://www.tvmaze.com/episodes/232516/holby-city-13x20-no-credit-no-blame) | tv_70879, tv_70880, tv_70881 | Medical cases, Medical ethics, Production | Confirm Kieran’s precise treatment and hospital filming site, guest cast. |
+| 08 Mar | [S13E21 What You Mean by Home](https://www.tvmaze.com/episodes/232517/holby-city-13x21-what-you-mean-by-home) | tv_70882, tv_70883, tv_70884 | Departures, Medical cases, Production | Confirm Sahira’s son’s name, diagnosis and outcome, rehabilitation location. |
+| 15 Mar | [S13E22 Too Much Monkey Business](https://www.tvmaze.com/episodes/232518/holby-city-13x22-too-much-monkey-business) | tv_70885, tv_70886 | Production, Relationships | Confirm Oliver’s disclosure, patient cases and guest billing. |
+| 22 Mar | [S13E23 Clash of the Titans](https://www.tvmaze.com/episodes/232519/holby-city-13x23-clash-of-the-titans) | tv_70887, tv_70888 | Medical cases | Confirm young patient identity, clinical complication and guest performers. |
+| 29 Mar | [S13E24 Second Coming](https://www.tvmaze.com/episodes/232520/holby-city-13x24-second-coming) | tv_70889, tv_70890, tv_70891 | Births, Medical cases, Medical education | Ric operation successful; confirm Jess’s delivery details and additional patient cases. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -773,10 +778,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70867–tv_70878: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70879–tv_70891: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 13 Episode 20, No Credit, No Blame, first broadcast 1 March 2011. Next candidate ID is tv_70879.
+2011, Pack 3012. Continue with Series 13 Episode 25, Coming Second, first broadcast 5 April 2011. Next candidate ID is tv_70892.
