@@ -15,7 +15,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2003 | 3004 | 313 questions · through 30 December |
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
-| 2006 | 3007 | 136 questions · through 1 August |
+| 2006 | 3007 | 151 questions · through 22 August |
 | 2007 | 3008 | Reserved |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
@@ -391,6 +391,9 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 07 Mar | [S08E21 Into Your Own Hands](https://www.tvmaze.com/episodes/232253/holby-city-8x21-into-your-own-hands) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69967, tv_69968, tv_69969 | guest cast, staff storylines | Verify the Baker and Da Silver outcomes and the consequences of Mark’s involvement. |
 | 14 Mar | [S08E22 Let It Shine](https://www.tvmaze.com/episodes/232254/holby-city-8x22-let-it-shine) [Detailed recap](https://epguides.com/holbycity/guide.shtml) | tv_69970, tv_69971, tv_69972, tv_69973 | career, guest cast, investigation | Verify the outcome of Nick’s operation and Sam’s disciplinary consequences. |
 | 01 Aug | [S08E40 Conscience](https://www.tvmaze.com/episodes/232272/holby-city-8x40-conscience) [Detailed recap](https://www.holby.tv/s8-e40/) | tv_70060–tv_70064 | safeguarding, patient cases, guest cast, production | Verify Mik’s recovery, Leanne’s care arrangements and other patient cases. |
+| 08 Aug | [S08E41 Metamorphosis](https://www.tvmaze.com/episodes/232273/holby-city-8x41-metamorphosis) | tv_70065, tv_70066, tv_70067, tv_70068, tv_70069 | Career, Guest cast, Medical cases, Production, Relationships | Verify the dancer’s identity and surgical outcome, the father’s care arrangement and the appeal venue. |
+| 15 Aug | [S08E42 Team Holby](https://www.tvmaze.com/episodes/232274/holby-city-8x42-team-holby) | tv_70070, tv_70071, tv_70072, tv_70073 | Guest cast, Medical storylines, Production | Verify the individual cases, cancer treatment decisions and surgical outcomes. |
+| 22 Aug | [S08E43 Horses to Water](https://www.tvmaze.com/episodes/232275/holby-city-8x43-horses-to-water) | tv_70074, tv_70075, tv_70076, tv_70077, tv_70078, tv_70079 | Career, Guest cast, Medical cases, Relationships | Verify Bridie’s final post-mortem findings and Margaret’s exact treatment outcome. |
 
 [BAFTA Continuing Drama nomination](https://www.bafta.org/awards/television/?award-year=2006). The result is already tested in Casualty Pack 1178, which names Holby City among the nominees.
 
@@ -398,10 +401,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70060–tv_70064: individually reviewed primary programme, UK year, decade, series, episode, relevant people, roles and storyline or production classifications. Related people are distinguished from primary programme. No genuine cross-programme co-subjects, seasonal, picture or missing-word tags apply to these five questions. Each answer is distinct from the primary programme; character, actor and director answer tags are related only and must be excluded from subject selection where they reveal the answer. Selected episode title also reveals none of these answers. Runtime subject-filter testing remains pending deployment. Existing 1,379 questions require individual retrospective tag and eligibility review before programme sign-off.
 
+12 December 2026 · tv_70065–tv_70079: each question reviewed for primary programme, episode, year, decade, individually relevant people, medical or production detail, and incidental location where applicable. Related subjects are distinguished and answer-identifying tags must not be eligible quiz subjects. Neither the programme nor episode title reveals any answer. No applicable co-subjects, picture or missing-word classifications. Runtime eligibility testing remains pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2006, Pack 3007. Continue with Series 8 Episode 41, Metamorphosis, first broadcast 8 August 2006. Next candidate ID is tv_70065.
+2006, Pack 3007. Continue with Series 8 Episode 44, Bad Blood, first broadcast 29 August 2006. Next candidate ID is tv_70080.
