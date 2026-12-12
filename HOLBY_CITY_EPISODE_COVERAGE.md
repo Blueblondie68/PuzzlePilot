@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 131 questions · through 27 October |
+| 2009 | 3010 | 143 questions · through 24 November |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -579,6 +579,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 20 Oct | [S12E01 The Hands That Rock the Cradle (1)](https://www.tvmaze.com/episodes/232442/holby-city-12x01-the-hands-that-rock-the-cradle-1) | tv_70663, tv_70664, tv_70665 | Cast, Medical cases, Production | Confirm medication name, patient outcome in part two, and other guest credits. |
 | 21 Oct | [S12E02 The Hands That Rock the Cradle (2)](https://www.tvmaze.com/episodes/232443/holby-city-12x02-the-hands-that-rock-the-cradle-2) | tv_70666, tv_70667 | Hospital management, Patient deaths | Archie death confirmed; verify specific fatal clinical mechanism and full guest cast. |
 | 27 Oct | [S12E03 Myself, Coming Back](https://www.tvmaze.com/episodes/232444/holby-city-12x03-myself-coming-back) | tv_70668, tv_70669, tv_70670 | Family relationships, Production | Confirm Patti and Mia’s actors, additional clinical cases and physical garage filming location. |
+| 03 Nov | [S12E04 The Professionals](https://www.tvmaze.com/episodes/232445/holby-city-12x04-the-professionals) | tv_70671, tv_70672, tv_70673 | Hospital management, Production, Staff storylines | Patient and wife names, diagnosis and outcome, and guest cast unresolved. |
+| 10 Nov | [S12E05 Home Truths](https://www.tvmaze.com/episodes/232446/holby-city-12x05-home-truths) | tv_70674, tv_70675, tv_70676 | Bereavement, Family relationships | Confirm Holly and Julia’s performers and additional clinical cases. |
+| 17 Nov | [S12E06 To Have and to Hold](https://www.tvmaze.com/episodes/232447/holby-city-12x06-to-have-and-to-hold) | tv_70677, tv_70678, tv_70679 | Medical investigation, Production, Staff storylines | Confirm emergency patient identity and outcome, guest cast. |
+| 24 Nov | [S12E07 Break Away](https://www.tvmaze.com/episodes/232448/holby-city-12x07-break-away) | tv_70680, tv_70681, tv_70682 | Bereavement, Medical education, Staff storylines | Confirm Penny’s patient identity and medical outcome; additional credits and location evidence. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -660,10 +664,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70657–tv_70670: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70671–tv_70682: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 12 Episode 4, The Professionals, first broadcast 3 November 2009. Next candidate ID is tv_70671.
+2009, Pack 3010. Continue with Series 12 Episode 8, And That’s What Really Hurts, first broadcast 1 December 2009. Next candidate ID is tv_70683.
