@@ -5,12 +5,12 @@
     "stagingBlob": "f27b9869d78ccb4c3ac95b92b4ec3cfe4851f85b",
     "deltaBlob": "57e3b5f3e92fe9cb04f24e20a082b4d36686228c"
   },
-  "reviewedQuestions": 175,
+  "reviewedQuestions": 235,
   "totalQuestions": 552,
-  "reviewedEntries": 357,
+  "reviewedEntries": 464,
   "totalEntries": 1041,
-  "proposedAdditionalTagCount": 200,
-  "nextId": "music_21787",
+  "proposedAdditionalTagCount": 264,
+  "nextId": "music_21855",
   "policy": "Only retain relevant distinct tags; prefer typed entities and existing canonical terminology over bare duplicates. Do not infer named-subject eligibility from credit or descriptive tags. No original data changed.",
   "records": [
     {
@@ -2114,6 +2114,714 @@
         "Arranger: Bruce Johnston"
       ],
       "reason": "Specific vocal arrangement credit; band membership contextual.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21787",
+      "priorCandidates": [
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Opening tracks"
+      ],
+      "reason": "Opening album track specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21788",
+      "priorCandidates": [
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak chart position; Billboard Hot 100 already identifies US chart.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21789",
+      "priorCandidates": [
+        "Album tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Album tracks"
+      ],
+      "reason": "Track-to-album identification.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21790",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; Missing words: titles already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21791",
+      "priorCandidates": [
+        "Geffen Records",
+        "Record labels"
+      ],
+      "proposedAdditionalTags": [
+        "Record labels"
+      ],
+      "reason": "First release under specified US label; typed Geffen already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21792",
+      "priorCandidates": [
+        "Arranger: James Newton Howard"
+      ],
+      "proposedAdditionalTags": [
+        "Arranger: James Newton Howard"
+      ],
+      "reason": "Specific orchestral arrangement credit; film career remains contextual.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21793",
+      "priorCandidates": [
+        "Album tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Album tracks"
+      ],
+      "reason": "Track membership directly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21794",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; missing-word tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21795",
+      "priorCandidates": [
+        "Superbear Studios",
+        "Recording studios"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio identity tested; named studio already typed.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21796",
+      "priorCandidates": [
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Opening tracks"
+      ],
+      "reason": "Opening track specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21797",
+      "priorCandidates": [
+        "Montserrat",
+        "Recording locations"
+      ],
+      "proposedAdditionalTags": [
+        "Recording locations"
+      ],
+      "reason": "Recording island tested; typed Montserrat already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21799",
+      "priorCandidates": [
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Closing track specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21800",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts"
+      ],
+      "proposedAdditionalTags": [
+        "Chart achievements"
+      ],
+      "reason": "Number-one single is a chart achievement; specific US chart already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21801",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak album position specifically tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21802",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; missing-word tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21803",
+      "priorCandidates": [
+        "Songwriter: Tim Rice"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Tim Rice"
+      ],
+      "reason": "Explicit joint writing credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21804",
+      "priorCandidates": [
+        "Producer: Chris Thomas",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Chris Thomas",
+        "Recording credits"
+      ],
+      "reason": "Specific production credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21805",
+      "priorCandidates": [
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Final track of original edition tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21806",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Peak album chart position.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21808",
+      "priorCandidates": [
+        "Opening tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Opening tracks"
+      ],
+      "reason": "Album opening track; Christmas references retained without classifying as a Christmas release.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21809",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; missing-word tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21810",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific peak; Billboard Hot 100 already identifies chart.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21812",
+      "priorCandidates": [
+        "Recording credits",
+        "Restless"
+      ],
+      "proposedAdditionalTags": [
+        "Working title: Restless"
+      ],
+      "reason": "Specific proposed album title; no personnel credit tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21813",
+      "priorCandidates": [
+        "Recording credits",
+        "Sydney",
+        "Overdubbing",
+        "Recording locations"
+      ],
+      "proposedAdditionalTags": [
+        "Recording locations"
+      ],
+      "reason": "Overdub location tested; existing Overdubs and typed Sydney cover alternatives.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21814",
+      "priorCandidates": [
+        "Recording credits",
+        "Recording techniques"
+      ],
+      "proposedAdditionalTags": [
+        "Recording techniques"
+      ],
+      "reason": "Single-take technique tested, not a personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21815",
+      "priorCandidates": [
+        "Charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Charts",
+        "Chart positions"
+      ],
+      "reason": "Specific chart achievement used to identify song.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21816",
+      "priorCandidates": [
+        "Recording credits",
+        "Venue: Empire Pool, Wembley",
+        "B-sides",
+        "Motown"
+      ],
+      "proposedAdditionalTags": [
+        "B-sides"
+      ],
+      "reason": "B-side release directly tested; existing typed venue and label sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21818",
+      "priorCandidates": [
+        "Director: Bernie Taupin",
+        "Music videos"
+      ],
+      "proposedAdditionalTags": [
+        "Director: Bernie Taupin",
+        "Music videos"
+      ],
+      "reason": "Specific video direction credit, distinct from songwriting; no eligibility change.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21819",
+      "priorCandidates": [
+        "Song inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Song inspiration"
+      ],
+      "reason": "Geographical source of musical inspiration.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21820",
+      "priorCandidates": [
+        "Song inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Song inspiration"
+      ],
+      "reason": "Source recording and inspired song explicitly connected.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21821",
+      "priorCandidates": [
+        "Charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Charts",
+        "Chart positions"
+      ],
+      "reason": "Album chart peak tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21822",
+      "priorCandidates": [
+        "Charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Charts",
+        "Chart positions"
+      ],
+      "reason": "Single chart peak tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21823",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; missing-word tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21824",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; missing-word tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21825",
+      "priorCandidates": [
+        "Producer: Gus Dudgeon",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Producer: Gus Dudgeon",
+        "Recording credits"
+      ],
+      "reason": "Returning producer explicitly tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21826",
+      "priorCandidates": [
+        "Vocal credits"
+      ],
+      "proposedAdditionalTags": [
+        "Vocal credits"
+      ],
+      "reason": "Specific vocal contribution across two tracks; existing guest vocal tag retained.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21827",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific peak; existing Billboard chart sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21828",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Album chart rank tested.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21829",
+      "priorCandidates": [
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Closing track on original edition.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21830",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; missing-word tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21831",
+      "priorCandidates": [
+        "Producer: Gus Dudgeon"
+      ],
+      "proposedAdditionalTags": [
+        "Remixer: Gus Dudgeon"
+      ],
+      "reason": "Question specifically concerns remix credit, not original production.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21833",
+      "priorCandidates": [
+        "Joint songwriting"
+      ],
+      "proposedAdditionalTags": [
+        "Joint songwriting"
+      ],
+      "reason": "Shared writing credit distinct from performance.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21834",
+      "priorCandidates": [
+        "Wisseloord Studios",
+        "Recording studios"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio identity tested; existing typed studio sufficient.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21835",
+      "priorCandidates": [
+        "Chart achievements",
+        "Australian charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Country identified via chart peak; Australian chart already specific.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21836",
+      "priorCandidates": [
+        "Closing tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Closing tracks"
+      ],
+      "reason": "Original album closing track.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21837",
+      "priorCandidates": [
+        "Missing words",
+        "Song titles"
+      ],
+      "proposedAdditionalTags": [
+        "Song titles"
+      ],
+      "reason": "Title completion grouping; missing-word tag already present.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21839",
+      "priorCandidates": [
+        "Songwriter: Cher"
+      ],
+      "proposedAdditionalTags": [
+        "Songwriter: Cher"
+      ],
+      "reason": "Explicit co-writing credit; pseudonym already covered.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21840",
+      "priorCandidates": [
+        "Career"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Comeback albums more precise than generic Career.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21842",
+      "priorCandidates": [
+        "Chart achievements",
+        "US charts",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific Billboard peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21843",
+      "priorCandidates": [
+        "Chart achievements",
+        "Chart positions"
+      ],
+      "proposedAdditionalTags": [
+        "Chart positions"
+      ],
+      "reason": "Specific UK album peak.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21845",
+      "priorCandidates": [
+        "Song: Goodbye Marlon Brando"
+      ],
+      "proposedAdditionalTags": [
+        "Song: Goodbye Marlon Brando"
+      ],
+      "reason": "Specific song associated with actor named in title.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21846",
+      "priorCandidates": [
+        "Remixer: Shep Pettibone",
+        "Remixes"
+      ],
+      "proposedAdditionalTags": [
+        "Remixer: Shep Pettibone",
+        "Remixes"
+      ],
+      "reason": "Specific remix credit and release type.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21847",
+      "priorCandidates": [
+        "Non-album tracks"
+      ],
+      "proposedAdditionalTags": [
+        "Non-album tracks"
+      ],
+      "reason": "Bonus track explicitly described as non-album song.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21848",
+      "priorCandidates": [
+        "Career",
+        "Sotheby's"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Typed company and Auctions already cover tested detail; Career too broad.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21849",
+      "priorCandidates": [
+        "Recording credits",
+        "Recording locations"
+      ],
+      "proposedAdditionalTags": [
+        "Recording locations"
+      ],
+      "reason": "Recording country tested, not personnel.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21850",
+      "priorCandidates": [
+        "Recording credits",
+        "Puk Studios",
+        "Recording studios"
+      ],
+      "proposedAdditionalTags": [
+        "Recording studios"
+      ],
+      "reason": "Studio connection contextualises George Michael question; no new eligibility or personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21851",
+      "priorCandidates": [
+        "Songwriter: Bernie Taupin",
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [],
+      "reason": "Dedication is tested; adding songwriting credit could misrepresent the relationship in this question.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21852",
+      "priorCandidates": [
+        "Recording credits",
+        "Song inspiration"
+      ],
+      "proposedAdditionalTags": [
+        "Song inspiration"
+      ],
+      "reason": "Specific influence; not a recording personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21853",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Non-album tracks"
+      ],
+      "reason": "Non-album B-side status explicit; no personnel credit.",
+      "runtimeTest": "pending"
+    },
+    {
+      "id": "music_21854",
+      "priorCandidates": [
+        "Recording credits"
+      ],
+      "proposedAdditionalTags": [
+        "Non-album tracks"
+      ],
+      "reason": "Non-album B-side status explicit; no personnel credit.",
       "runtimeTest": "pending"
     }
   ]
