@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 92 questions · through 28 July |
+| 2009 | 3010 | 104 questions · through 25 August |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -565,6 +565,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Jul | [S11E39 Body Language](https://www.tvmaze.com/episodes/232428/holby-city-11x39-body-language) | tv_70623, tv_70624, tv_70625 | Medical cases, Patients, Production | Confirm Derek’s actor, precise cancer type and anxiety patient’s name and outcome. |
 | 21 Jul | [S11E40 A Glass Half Full](https://www.tvmaze.com/episodes/232429/holby-city-11x40-a-glass-half-full) | tv_70626, tv_70627, tv_70628 | Medical cases, Production | Confirm other clinical cases, guest credits and ongoing operative project. |
 | 28 Jul | [S11E41 Future Perfect](https://www.tvmaze.com/episodes/232430/holby-city-11x41-future-perfect) | tv_70629, tv_70630, tv_70631 | Medical history, Patients, Relationships | Confirm Lucy’s diagnosis, Rob and Marcie's actors and original operation outcome. |
+| 04 Aug | [S11E42 My Girl](https://www.tvmaze.com/episodes/232431/holby-city-11x42-my-girl) | tv_70632, tv_70633, tv_70634 | Nursing, Production, Staff storylines | Confirm Derek’s surgical details, chairman identity and guest credits. |
+| 11 Aug | [S11E43 These Arms of Mine](https://www.tvmaze.com/episodes/232432/holby-city-11x43-these-arms-of-mine) | tv_70635, tv_70636, tv_70637 | Medical cases, Patient deaths, Staff storylines | Confirm exact cardiac procedure and patient’s full name; guest credits outstanding. |
+| 18 Aug | [S11E44 The Blind Side](https://www.tvmaze.com/episodes/232433/holby-city-11x44-the-blind-side) | tv_70638, tv_70639, tv_70640 | Patients, Production, Relationships | Lucy discharged; identify fatal operation patient and specific complication, guest credits. |
+| 25 Aug | [S11E45 Reformation](https://www.tvmaze.com/episodes/232434/holby-city-11x45-reformation) | tv_70641, tv_70642, tv_70643 | Hospital management, Patients, Production | Confirm hearing-impaired patient’s identity and outcome, guest performers. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -640,10 +644,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70620–tv_70631: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70632–tv_70643: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 11 Episode 42, My Girl, first broadcast 4 August 2009. Next candidate ID is tv_70632.
+2009, Pack 3010. Continue with Series 11 Episode 46, Faithful, first broadcast 1 September 2009. Next candidate ID is tv_70644.
