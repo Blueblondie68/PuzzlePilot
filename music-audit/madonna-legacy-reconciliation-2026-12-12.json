@@ -1,0 +1,1035 @@
+{
+  "date": "2026-12-12",
+  "artist": "Madonna",
+  "status": "40 associated legacy records individually reviewed from parsed master archive. Wider semantic discovery and final QA pending. No live changes.",
+  "archive": {
+    "name": "PuzzlePilot-master (8).zip",
+    "revision": "6a686c6ca4220c37d07d873cb1a0d0e047b4f4ca",
+    "packFiles": 1063,
+    "questionRecords": 105011,
+    "parseFailures": 0,
+    "packPathBlobFingerprint": 769157274,
+    "literalMadonnaHitsOutside842": 115,
+    "retainedAssociations": 40,
+    "otherLiteralHits": 75,
+    "broaderTitleQuestionAnswerMatches": 568,
+    "limits": "Broad title screening includes false positives; full individual semantic review of those 568 candidates is pending. Earlier index count 31; exact earlier IDs unavailable for set comparison."
+  },
+  "previousIndexCount": 31,
+  "packs": [
+    20,
+    21,
+    22,
+    54,
+    83,
+    144,
+    145,
+    146,
+    147,
+    158,
+    159,
+    603,
+    710,
+    796,
+    800,
+    814,
+    821,
+    974
+  ],
+  "eligibilityTotals": {
+    "exclude_answer_giveaway": 31,
+    "eligible_on_content_review": 8,
+    "hold_cross_category": 1
+  },
+  "records": [
+    {
+      "pack": 20,
+      "id": "music_0160",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Album: Like a Prayer",
+        "Albums",
+        "1989",
+        "1980s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Like a Prayer; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack20.js",
+      "sourceBlob": "2cf6fd304f405c767589befe8b81e196d822348f"
+    },
+    {
+      "pack": 21,
+      "id": "music_0207",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Like a Virgin",
+        "Singles",
+        "1984",
+        "1980s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Like a Virgin; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack21.js",
+      "sourceBlob": "1a488db730c92170bf08c658c8b8713b65718e13"
+    },
+    {
+      "pack": 21,
+      "id": "music_0208",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Material Girl",
+        "Singles",
+        "1985",
+        "1980s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Material Girl; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack21.js",
+      "sourceBlob": "1a488db730c92170bf08c658c8b8713b65718e13"
+    },
+    {
+      "pack": 21,
+      "id": "music_0209",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Papa Don't Preach",
+        "Singles",
+        "1986",
+        "1980s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Papa Don't Preach; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack21.js",
+      "sourceBlob": "1a488db730c92170bf08c658c8b8713b65718e13"
+    },
+    {
+      "pack": 21,
+      "id": "music_0210",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: La Isla Bonita",
+        "Singles",
+        "1987",
+        "1980s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of La Isla Bonita; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack21.js",
+      "sourceBlob": "1a488db730c92170bf08c658c8b8713b65718e13"
+    },
+    {
+      "pack": 21,
+      "id": "music_0211",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Into the Groove",
+        "Singles",
+        "1985",
+        "1980s",
+        "Film: Desperately Seeking Susan",
+        "Film music"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Into the Groove; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack21.js",
+      "sourceBlob": "1a488db730c92170bf08c658c8b8713b65718e13"
+    },
+    {
+      "pack": 22,
+      "id": "music_0345",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Vogue",
+        "Singles",
+        "1990",
+        "1990s",
+        "Dance music"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Vogue; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack22.js",
+      "sourceBlob": "5705e54d0a1edbe7824e480c3898c4288254a114"
+    },
+    {
+      "pack": 22,
+      "id": "music_0346",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Frozen",
+        "Singles",
+        "1998",
+        "1990s",
+        "Album: Ray of Light"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Frozen; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack22.js",
+      "sourceBlob": "5705e54d0a1edbe7824e480c3898c4288254a114"
+    },
+    {
+      "pack": 22,
+      "id": "music_0347",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Ray of Light",
+        "Singles",
+        "1998",
+        "1990s",
+        "Album: Ray of Light"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Ray of Light; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack22.js",
+      "sourceBlob": "5705e54d0a1edbe7824e480c3898c4288254a114"
+    },
+    {
+      "pack": 54,
+      "id": "music_3467",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Open Your Heart",
+        "Singles",
+        "1986",
+        "1980s",
+        "Album: True Blue"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Open Your Heart; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack54.js",
+      "sourceBlob": "ee1c14a9d8a9432a70b1d8b6c481c8db65522140"
+    },
+    {
+      "pack": 54,
+      "id": "music_3468",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Cherish",
+        "Singles",
+        "1989",
+        "1980s",
+        "Album: Like a Prayer"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Cherish; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack54.js",
+      "sourceBlob": "ee1c14a9d8a9432a70b1d8b6c481c8db65522140"
+    },
+    {
+      "pack": 54,
+      "id": "music_3469",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Borderline",
+        "Singles",
+        "1984",
+        "1980s",
+        "Album: Madonna (1983)"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Borderline; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack54.js",
+      "sourceBlob": "ee1c14a9d8a9432a70b1d8b6c481c8db65522140"
+    },
+    {
+      "pack": 83,
+      "id": "music_6422",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Justify My Love",
+        "Singles",
+        "1990",
+        "1990s",
+        "Album: The Immaculate Collection"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Justify My Love; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6423",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Rescue Me",
+        "Singles",
+        "1991",
+        "1990s",
+        "Album: The Immaculate Collection"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Rescue Me; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6424",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: This Used to Be My Playground",
+        "Singles",
+        "1992",
+        "1990s",
+        "Film: A League of Their Own",
+        "Film music"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of This Used to Be My Playground; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6425",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Deeper and Deeper",
+        "Singles",
+        "1992",
+        "1990s",
+        "Album: Erotica"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Deeper and Deeper; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6426",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Rain",
+        "Singles",
+        "1993",
+        "1990s",
+        "Album: Erotica"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Rain; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6427",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: I'll Remember",
+        "Singles",
+        "1994",
+        "1990s",
+        "Film: With Honors",
+        "Film music"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of I'll Remember; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6428",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Secret",
+        "Singles",
+        "1994",
+        "1990s",
+        "Album: Bedtime Stories"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Secret; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6429",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Take a Bow",
+        "Singles",
+        "1994",
+        "1990s",
+        "Album: Bedtime Stories"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Take a Bow; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6430",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: You'll See",
+        "Singles",
+        "1995",
+        "1990s",
+        "Album: Something to Remember"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of You'll See; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6431",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: The Power of Good-Bye",
+        "Singles",
+        "1998",
+        "1990s",
+        "Album: Ray of Light"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of The Power of Good-Bye; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 83,
+      "id": "music_6432",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Song: Beautiful Stranger",
+        "Singles",
+        "1999",
+        "1990s",
+        "Film: Austin Powers: The Spy Who Shagged Me",
+        "Film music"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Beautiful Stranger; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack83.js",
+      "sourceBlob": "f1519bd4701c162e4d18d81d0f33ee7861d67202"
+    },
+    {
+      "pack": 145,
+      "id": "music_12510",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Album: I'm Breathless",
+        "Albums",
+        "1990",
+        "1990s",
+        "Film: Dick Tracy",
+        "Film music"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of I'm Breathless; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack145.js",
+      "sourceBlob": "74dbc9fe677a6fda399c706b666c07b9ab62ecdc"
+    },
+    {
+      "pack": 147,
+      "id": "music_12799",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Artist identification",
+        "Album: Madame X",
+        "Albums",
+        "2019",
+        "2010s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway"
+      },
+      "reason": "Identifies Madonna as the artist of Madame X; retain for general music selection, exclude named Madonna selection because the subject is the answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack147.js",
+      "sourceBlob": "fd98f6d41abe284514ff29577d5376a7d40841d5"
+    },
+    {
+      "pack": 144,
+      "id": "music_12461",
+      "correctAnswer": "True Blue",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Song: Papa Don't Preach",
+        "Album: True Blue",
+        "Album identification",
+        "1986",
+        "1980s"
+      ],
+      "eligibility": {
+        "Madonna": "eligible_on_content_review"
+      },
+      "reason": "Tests the album containing Madonna's recording.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack144.js",
+      "sourceBlob": "30aa6de8732abb729323f0cfa7c2d643bf140473"
+    },
+    {
+      "pack": 145,
+      "id": "music_12582",
+      "correctAnswer": "Ray of Light",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Song: Frozen",
+        "Album: Ray of Light",
+        "Album identification",
+        "1998",
+        "1990s"
+      ],
+      "eligibility": {
+        "Madonna": "eligible_on_content_review"
+      },
+      "reason": "Tests the album containing Frozen.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack145.js",
+      "sourceBlob": "74dbc9fe677a6fda399c706b666c07b9ab62ecdc"
+    },
+    {
+      "pack": 146,
+      "id": "music_12653",
+      "correctAnswer": "Confessions on a Dance Floor",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Song: Hung Up",
+        "Album: Confessions on a Dance Floor",
+        "Album identification",
+        "2005",
+        "2000s"
+      ],
+      "eligibility": {
+        "Madonna": "eligible_on_content_review"
+      },
+      "reason": "Tests the album containing Hung Up.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack146.js",
+      "sourceBlob": "d92fd902d1117ca64ede102d88ef34a60324ffb4"
+    },
+    {
+      "pack": 158,
+      "id": "music_13878",
+      "correctAnswer": "4 Minutes",
+      "primarySubject": "Madonna",
+      "proposedAddTags": [
+        "Primary subject: Madonna",
+        "Artist: Madonna",
+        "US music",
+        "Song: 4 Minutes",
+        "Co-subject artist: Justin Timberlake",
+        "Collaborations",
+        "2008",
+        "2000s"
+      ],
+      "eligibility": {
+        "Madonna": "eligible_on_content_review",
+        "Justin Timberlake": "eligible_on_content_review"
+      },
+      "reason": "Direct joint recording; song is answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack158.js",
+      "sourceBlob": "0229aa6a23719cf26ce42176bd099798d928605d"
+    },
+    {
+      "pack": 158,
+      "id": "music_13879",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Britney Spears",
+      "proposedAddTags": [
+        "Primary subject: Britney Spears",
+        "Song: Me Against the Music",
+        "Co-subject artist: Madonna",
+        "Featured artist: Madonna",
+        "Collaborations",
+        "2003",
+        "2000s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway",
+        "Britney Spears": "eligible_on_content_review"
+      },
+      "reason": "Madonna is answer; Spears is lead artist.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack158.js",
+      "sourceBlob": "0229aa6a23719cf26ce42176bd099798d928605d"
+    },
+    {
+      "pack": 159,
+      "id": "music_13957",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Ricky Martin",
+      "proposedAddTags": [
+        "Primary subject: Ricky Martin",
+        "Song: Be Careful (Cuidado con mi corazón)",
+        "Co-subject artist: Madonna",
+        "Duets",
+        "Latin pop",
+        "1999",
+        "1990s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway",
+        "Ricky Martin": "eligible_on_content_review"
+      },
+      "reason": "Madonna is answer; Martin is named collaborator.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack159.js",
+      "sourceBlob": "10733ecbcd29ca9a9d64f1246adaaed37a89e33c"
+    },
+    {
+      "pack": 603,
+      "id": "tv_50883",
+      "correctAnswer": "Madonna songs",
+      "primarySubject": "You Bet!",
+      "proposedAddTags": [
+        "Primary subject: You Bet!",
+        "Television",
+        "UK game shows",
+        "Music recognition challenges",
+        "Related artist: Madonna",
+        "Cross-category: Music"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway",
+        "You Bet!": "eligible_on_content_review"
+      },
+      "reason": "Television challenge question; answer explicitly identifies Madonna.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack603.js",
+      "sourceBlob": "7758743abf3edfa7d3efbeddb13511fbb113997d"
+    },
+    {
+      "pack": 710,
+      "id": "film_0890",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Die Another Day (film)",
+      "proposedAddTags": [
+        "Primary subject: Die Another Day (film)",
+        "Film: Die Another Day",
+        "James Bond",
+        "Song: Die Another Day",
+        "Film music",
+        "Actor: Madonna",
+        "Cross-category: Music",
+        "2002",
+        "2000s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway",
+        "Die Another Day (film)": "eligible_on_content_review"
+      },
+      "reason": "Direct music and acting contributions but Madonna is answer.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack710.js",
+      "sourceBlob": "397a8ba7d965e2fb6c1fb1a46b4646c10c93b765"
+    },
+    {
+      "pack": 710,
+      "id": "film_0892",
+      "correctAnswer": "Best Original Song",
+      "primarySubject": "Die Another Day (film)",
+      "proposedAddTags": [
+        "Primary subject: Die Another Day (film)",
+        "Film: Die Another Day",
+        "James Bond",
+        "Song: Die Another Day",
+        "Golden Globe Awards",
+        "Award nominations",
+        "Cross-category: Music",
+        "2002",
+        "2000s",
+        "Co-subject artist: Madonna"
+      ],
+      "eligibility": {
+        "Madonna": "eligible_on_content_review",
+        "Die Another Day (film)": "eligible_on_content_review"
+      },
+      "reason": "Tests nomination of Madonna's title song; both music and film substantive.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack710.js",
+      "sourceBlob": "397a8ba7d965e2fb6c1fb1a46b4646c10c93b765"
+    },
+    {
+      "pack": 796,
+      "id": "music_16184",
+      "correctAnswer": "Into the Groove",
+      "primarySubject": "Eurythmics",
+      "proposedAddTags": [
+        "Primary subject: Eurythmics",
+        "Song: Into the Groove",
+        "UK Singles Chart",
+        "Chart competition",
+        "Co-subject artist: Madonna",
+        "1985",
+        "1980s"
+      ],
+      "eligibility": {
+        "Madonna": "eligible_on_content_review",
+        "Eurythmics": "eligible_on_content_review"
+      },
+      "reason": "Direct chart competition, not collaboration; both named artists substantively relevant.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack796.js",
+      "sourceBlob": "ad43c34f0362f0484a7a02fda56df8a902682d87"
+    },
+    {
+      "pack": 800,
+      "id": "music_16378",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Annie Lennox",
+      "proposedAddTags": [
+        "Primary subject: Annie Lennox",
+        "Song: Sing",
+        "Co-subject artist: Madonna",
+        "Co-subject artist: Dido",
+        "Co-subject artist: Céline Dion",
+        "Charity recordings",
+        "Guest vocals",
+        "2007",
+        "2000s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway",
+        "Annie Lennox": "eligible_on_content_review",
+        "Dido": "eligible_on_content_review",
+        "Céline Dion": "eligible_on_content_review"
+      },
+      "reason": "Direct shared recording credit; Madonna is answer, others named contributors.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack800.js",
+      "sourceBlob": "2b2b05803a6c4ace12b3a48bd355619e5fc2bb59"
+    },
+    {
+      "pack": 814,
+      "id": "music_17155",
+      "correctAnswer": "Ray of Light",
+      "primarySubject": "All Saints",
+      "proposedAddTags": [
+        "Primary subject: All Saints",
+        "Album: Ray of Light",
+        "MTV Europe Music Awards",
+        "Album awards",
+        "Co-subject artist: Madonna",
+        "Award competition",
+        "1998",
+        "1990s"
+      ],
+      "eligibility": {
+        "Madonna": "eligible_on_content_review",
+        "All Saints": "eligible_on_content_review"
+      },
+      "reason": "Direct award competition, not collaboration.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack814.js",
+      "sourceBlob": "2509d6a205673a416f36120f0cefdc9e889a3179"
+    },
+    {
+      "pack": 821,
+      "id": "music_14371",
+      "correctAnswer": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "primarySubject": "ABBA",
+      "proposedAddTags": [
+        "Primary subject: ABBA",
+        "Song: Hung Up",
+        "Sampled artist: ABBA",
+        "Sampled song: Gimme! Gimme! Gimme! (A Man After Midnight)",
+        "Co-subject artist: Madonna",
+        "1979",
+        "1970s",
+        "2005",
+        "2000s",
+        "Sampling",
+        "Dance music"
+      ],
+      "eligibility": {
+        "Madonna": "eligible_on_content_review",
+        "ABBA": "eligible_on_content_review"
+      },
+      "reason": "Direct sample relationship; both artists substantive.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack821.js",
+      "sourceBlob": "9800dfa1aaf78182825abc2fd8ba8f4b39bf25c0"
+    },
+    {
+      "pack": 974,
+      "id": "film_13383",
+      "correctAnswer": "Madonna",
+      "primarySubject": "Bridget Jones: The Edge of Reason",
+      "proposedAddTags": [
+        "Primary subject: Bridget Jones: The Edge of Reason",
+        "Film: Bridget Jones: The Edge of Reason",
+        "Film franchise: Bridget Jones",
+        "Plot trivia",
+        "Related artist: Madonna",
+        "2004",
+        "2000s"
+      ],
+      "eligibility": {
+        "Madonna": "exclude_answer_giveaway",
+        "Bridget Jones: The Edge of Reason": "eligible_on_content_review"
+      },
+      "reason": "Film plot question; Madonna is answer and connection incidental.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack974.js",
+      "sourceBlob": "db69813c9ee465b6a4cf05704cc6213f72b36c2d"
+    },
+    {
+      "pack": 974,
+      "id": "film_13388",
+      "correctAnswer": "Like a Virgin",
+      "primarySubject": "Bridget Jones: The Edge of Reason",
+      "proposedAddTags": [
+        "Primary subject: Bridget Jones: The Edge of Reason",
+        "Film: Bridget Jones: The Edge of Reason",
+        "Film franchise: Bridget Jones",
+        "Song: Like a Virgin",
+        "Related artist: Madonna",
+        "Music in film",
+        "2004",
+        "2000s"
+      ],
+      "eligibility": {
+        "Madonna": "hold_cross_category",
+        "Bridget Jones: The Edge of Reason": "eligible_on_content_review"
+      },
+      "reason": "Tests film character's action, not Madonna's recorded performance.",
+      "runtimeTest": "pending",
+      "sourcePath": "quiz_pack974.js",
+      "sourceBlob": "db69813c9ee465b6a4cf05704cc6213f72b36c2d"
+    }
+  ],
+  "exclusionExamples": [
+    {
+      "pack": 40,
+      "id": "music_2078",
+      "reason": "Beatles song Lady Madonna"
+    },
+    {
+      "pack": 840,
+      "id": "music_22172",
+      "reason": "Elton John song Rock and Roll Madonna"
+    },
+    {
+      "pack": 840,
+      "id": "music_22173",
+      "reason": "Elton John song Rock and Roll Madonna"
+    },
+    {
+      "pack": 307,
+      "id": "tv_13377",
+      "reason": "Fictional Fallen Madonna painting"
+    }
+  ],
+  "outstanding": [
+    "Broader title and alias candidate review",
+    "Legacy versus Pack 842 fact and wording comparisons",
+    "Distractor review",
+    "Picture provenance",
+    "Gameplay testing"
+  ],
+  "signOff": "pending"
+}
