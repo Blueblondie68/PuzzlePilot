@@ -20,7 +20,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
-| 2011 | 3012 | 49 questions · through 26 April |
+| 2011 | 3012 | 63 questions · through 31 May |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
@@ -669,6 +669,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 12 Apr | [S13E26 Boy Valentine, Girl Valentine](https://www.tvmaze.com/episodes/232522/holby-city-13x26-boy-valentine-girl-valentine) | tv_70895, tv_70896, tv_70897, tv_70898 | Cast, Deaths, Medical education, Production | Train crash and Penny departure verified; local bank/Casualty search found no Penny Valentine overlap. Physical crash filming location unverified; death occurs off-screen. Confirm patient and guest credits. |
 | 19 Apr | [S13E27 Rebound](https://www.tvmaze.com/episodes/232523/holby-city-13x27-rebound) | tv_70899, tv_70900, tv_70901 | Cast, Medical ethics, Patients | Confirm protected witness name, clinical outcome and full guest billing. |
 | 26 Apr | [S13E28 Crossing the Line](https://www.tvmaze.com/episodes/232524/holby-city-13x28-crossing-the-line) | tv_70902, tv_70903, tv_70904 | Hospital management, Medical cases, Production | Confirm specific patient case, medical outcomes and guest performers. |
+| 03 May | [S13E29 Tunnel Vision](https://www.tvmaze.com/episodes/232525/holby-city-13x29-tunnel-vision) | tv_70905, tv_70906, tv_70907 | Medical cases, Patients | Confirm teenage patient and allergy patient names and outcomes; operative error details and cast. |
+| 10 May | [S13E30 My Bad](https://www.tvmaze.com/episodes/232526/holby-city-13x30-my-bad) | tv_70908, tv_70909, tv_70910 | Births, Music, Patient deaths | Confirm mother, baby and other patients’ identities, medical outcomes and guest performers. |
+| 17 May | [S13E31 Step on Up](https://www.tvmaze.com/episodes/232527/holby-city-13x31-step-on-up) | tv_70911, tv_70912, tv_70913 | Hospital management, Patients, Production | Confirm grandmother's identity and diagnosis, guest cast and outcome. |
+| 24 May | [S13E32 A Greater Good](https://www.tvmaze.com/episodes/232528/holby-city-13x32-a-greater-good) | tv_70914, tv_70915 | Hospital management, Production | Confirm representative identity and individual cases, outcomes and guest credits. |
+| 31 May | [S13E33 Damage Control](https://www.tvmaze.com/episodes/232529/holby-city-13x33-damage-control) | tv_70916, tv_70917, tv_70918 | Medical ethics, Patients, Production | Confirm friend’s full name, guest actor and treatment outcome. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -786,10 +791,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70892–tv_70904: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70905–tv_70918: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2011, Pack 3012. Continue with Series 13 Episode 29, Tunnel Vision, first broadcast 3 May 2011. Next candidate ID is tv_70905.
+2011, Pack 3012. Continue with Series 13 Episode 34, Rescue Me, first broadcast 7 June 2011. Next candidate ID is tv_70919.
