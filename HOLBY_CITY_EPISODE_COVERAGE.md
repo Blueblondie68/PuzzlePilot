@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 12 questions · through 27 January |
+| 2009 | 3010 | 24 questions · through 24 February |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -539,6 +539,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 13 Jan | [S11E13 A Clean Slate](https://www.tvmaze.com/episodes/232402/holby-city-11x13-a-clean-slate) | tv_70543, tv_70544, tv_70545 | Christenings, Medical cases, Medical education | Verify precise infection control response and guest patient identities. |
 | 20 Jan | [S11E14 Just](https://www.tvmaze.com/episodes/232403/holby-city-11x14-just) | tv_70546, tv_70547, tv_70548 | Medical ethics, Patients | Confirm security guard and attacker’s names and performers, other clinical outcomes. |
 | 27 Jan | [S11E15 Breaking News](https://www.tvmaze.com/episodes/232404/holby-city-11x15-breaking-news) | tv_70549, tv_70550, tv_70551 | Family relationships, Patients, Staff storylines | Confirm politician’s name, exact procedure, outcome, and guest credits; regional 26/27 January listing differs. |
+| 03 Feb | [S11E16 Tough Love](https://www.tvmaze.com/episodes/232405/holby-city-11x16-tough-love) | tv_70552, tv_70553, tv_70554, tv_70555 | Music, Patients, Relationships | Confirm exact clinical problem and guest actor for Jeffrey; memorial name outstanding. |
+| 10 Feb | [S11E17 Trust](https://www.tvmaze.com/episodes/232406/holby-city-11x17-trust) | tv_70556, tv_70557, tv_70558 | Birthdays, Hospital management, Music | Confirm patient and birthday guest credit. Opening song listing misspells Superstition; hold pending source. |
+| 17 Feb | [S11E18 Truth and Mercy](https://www.tvmaze.com/episodes/232407/holby-city-11x18-truth-and-mercy) | tv_70559, tv_70560 | Patients, Production | Frankie name corroborated by contemporary listing; one summary says Freddie. Confirm full guest credits and additional clinical cases. |
+| 24 Feb | [S11E19 Take Her Breath Away](https://www.tvmaze.com/episodes/232408/holby-city-11x19-take-her-breath-away) | tv_70561, tv_70562, tv_70563 | Medical cases, Medical research, Staff storylines | Confirm exact operative complication, patient outcome, guest performers and further filming details. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -602,10 +606,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70540–tv_70551: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70552–tv_70563: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 11 Episode 16, Tough Love, first broadcast 3 February 2009. Next candidate ID is tv_70552.
+2009, Pack 3010. Continue with Series 11 Episode 20, Exposures, first broadcast 3 March 2009. Next candidate ID is tv_70564.
