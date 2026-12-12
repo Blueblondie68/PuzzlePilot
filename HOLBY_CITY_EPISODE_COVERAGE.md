@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 154 questions · through 28 August |
+| 2012 | 3013 | 170 questions · through 25 September |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -744,6 +744,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Aug | [S14E44 You and Me](https://www.holby.tv/s14-e44-hc/) | tv_71156, tv_71157, tv_71158, tv_71159 | Patients, Nursing, Childbirth, Hospital management | Verify Emily’s injuries and guest cast. |
 | 21 Aug | [S14E45 The Devil Will Come](https://www.holby.tv/s14-e45-hc/) | tv_71160, tv_71161, tv_71162, tv_71163 | Hospital management, AAU, Nursing, Medical training | Verify complainant and outcome. |
 | 28 Aug | [S14E46 Taxi For Spence](https://www.holby.tv/s14-e46-hc/) | tv_71164, tv_71165, tv_71166, tv_71167, tv_71168 | Transplants, Friendship, Relationships, Obstetrics, Hospital management | Verify transplant decision and Mooney case. |
+| 04 Sep | [S14E47 I'm Sticking With You](https://www.holby.tv/s14-e47-hc/) | tv_71169, tv_71170, tv_71171, tv_71172 | Hospital management, Medical ethics, Patient safety, Production | Verify procedure outcome. |
+| 11 Sep | [S14E48 Devil's Dance](https://www.holby.tv/s14-e48-hc/) | tv_71173, tv_71174, tv_71175, tv_71176 | Medication, Medical cases, Medical education, Medical research | Verify student names and case outcome. |
+| 18 Sep | [S14E49 A Crack in the Ice](https://www.holby.tv/s14-e49-hc/) | tv_71177, tv_71178, tv_71179, tv_71180 | Returns, Relationships, Birthdays | Verify birthday plans and lab scene credits. |
+| 25 Sep | [S14E50 Hold on Me](https://www.holby.tv/s14-e50-hc/) | tv_71181, tv_71182, tv_71183, tv_71184 | Practical jokes, Conferences, Employment, Medication | Verify report findings and prank outcome. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -1134,10 +1138,33 @@ Holby City is the primary programme throughout. People, songs, places and linked
 | tv_71167 | Obstetrics | Mr Thompson, Mo Effanga, Jonny Maconie | Programme and episode safe |
 | tv_71168 | Hospital management | Henrik Hanssen, Michael Spence | Programme and episode safe |
 
+### September 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71169 | Hospital management | Henrik Hanssen, Mr Mooney | Programme and episode safe |
+| tv_71170 | Medical ethics | Mo Effanga, Jac Naylor | Programme and episode safe |
+| tv_71171 | Patient safety | Michael Spence, Henrik Hanssen, Mr Mooney | Keep answer-bearing names out of selection |
+| tv_71172 | Production | Mr Mooney, Dana Fainaru | Keep answer-bearing names out of selection |
+| tv_71173 | Medication | Max Schneider, Eddi McKee | Programme and episode safe |
+| tv_71174 | Medical cases |  | Programme and episode safe |
+| tv_71175 | Medical education | Antoine Malick | Programme and episode safe |
+| tv_71176 | Medical research | Jac Naylor, Tara Lo | Programme and episode safe |
+| tv_71177 | Returns | Luc Hemingway, Eddi McKee, Max Schneider | Programme and episode safe |
+| tv_71178 | Returns | Luc Hemingway, Sacha Levy | Programme and episode safe |
+| tv_71179 | Relationships | Jac Naylor, Jonny Maconie, Mo Effanga, Oliver Valentine | Programme and episode safe |
+| tv_71180 | Birthdays | Sacha Levy, Chrissie Williams | Keep answer-bearing names out of selection |
+| tv_71181 | Practical jokes | Jonny Maconie, Mo Effanga, Tara Lo, Oliver Valentine | Programme and episode safe |
+| tv_71182 | Conferences | Oliver Valentine, Jac Naylor | Programme and episode safe |
+| tv_71183 | Employment | Max Schneider, Michael Spence, Luc Hemingway | Keep answer-bearing names out of selection |
+| tv_71184 | Medication | Sacha Levy | Keep answer-bearing names out of selection |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S14E47 I’m Sticking With You, 4 September 2012. Next candidate ID is tv_71169.
+2012, Pack 3013. S14E51 Blood Money, 2 October 2012. Next candidate ID is tv_71185.
