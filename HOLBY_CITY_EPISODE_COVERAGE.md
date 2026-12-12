@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 190 questions · through 30 October |
+| 2012 | 3013 | 207 questions · through 27 November |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -753,6 +753,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 16 Oct | [S15E01 The Third Way](https://www.holby.tv/series-15-hc/) | tv_71193, tv_71194, tv_71195 | NHS, Patient choice, Weddings | Verify Darwin refusal outcome. |
 | 23 Oct | [S15E02 Chasing Demons](https://www.holby.tv/series-15-hc/) | tv_71196, tv_71197, tv_71198, tv_71199 | Cast, Medical research, Crossovers, Staff transfers | Verify interview panel credits and AAU patient. |
 | 30 Oct | [S15E03 Follow My Leader](https://www.holby.tv/series-15-hc/) | tv_71200, tv_71201, tv_71202, tv_71203, tv_71204 | Cast, Debuts, Medical training, Nursing | Verify board member and daughter credits. |
+| 06 Nov | [S15E04 If Not for You](https://www.holby.tv/series-15-hc/) | tv_71205, tv_71206, tv_71207, tv_71208 | Patients, Diagnosis, Career progression, Cast | Verify patient history and outcome. |
+| 13 Nov | [S15E05 To Absent Friends](https://www.holby.tv/series-15-hc/) | tv_71209, tv_71210, tv_71211, tv_71212, tv_71213 | Hospital management, Patients, Family, Cast, Guest cast | Verify transplant outcome. |
+| 20 Nov | [S15E06 Hail Caesar](https://www.holby.tv/series-15-hc/) | tv_71214, tv_71215, tv_71216, tv_71217 | Cast, Medical research, Clinical supervision, Production | Verify Lilah’s case outcome. |
+| 27 Nov | [S15E07 After the Party](https://www.holby.tv/series-15-hc/) | tv_71218, tv_71219, tv_71220, tv_71221 | Medical cases, Medical training, Staff transfers, Production | Verify teenager’s outcome. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -1193,10 +1197,34 @@ Holby City is the primary programme throughout. People, songs, places and linked
 | tv_71203 | Nursing | Chantelle Lane | Programme and episode safe |
 | tv_71204 | Cast | Rhys Hopkins, Gareth David-Lloyd | Keep answer-bearing names out of selection |
 
+### November 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71205 | Patients | Henrik Hanssen | Programme and episode safe |
+| tv_71206 | Diagnosis | Jonny Maconie, Mo Effanga, Jac Naylor | Keep answer-bearing names out of selection |
+| tv_71207 | Career progression | Sacha Levy | Programme and episode safe |
+| tv_71208 | Cast | Albie Cheshire, Andrew Greenough | Keep answer-bearing names out of selection |
+| tv_71209 | Hospital management | Serena Campbell, Ric Griffin | Keep answer-bearing names out of selection |
+| tv_71210 | Patients | Ric Griffin | Programme and episode safe |
+| tv_71211 | Family | Michael Spence | Programme and episode safe |
+| tv_71212 | Cast | Ramona Gomez, María Fernández-Ache | Keep answer-bearing names out of selection |
+| tv_71213 | Guest cast | Alexandra Dunblane, Jenny Howe | Keep answer-bearing names out of selection |
+| tv_71214 | Cast | Imelda Cousins, Tessa Peake-Jones | Keep answer-bearing names out of selection |
+| tv_71215 | Medical research | Imelda Cousins, Luc Hemingway | Programme and episode safe |
+| tv_71216 | Clinical supervision | Ric Griffin, Lilah Birdwood | Keep answer-bearing names out of selection |
+| tv_71217 | Production | Imelda Cousins, Dana Fainaru | Keep answer-bearing names out of selection |
+| tv_71218 | Medical cases | Jac Naylor, Imelda Cousins | Programme and episode safe |
+| tv_71219 | Medical training | Antoine Malick, Lilah Birdwood | Keep answer-bearing names out of selection |
+| tv_71220 | Staff transfers | Serena Campbell | Programme and episode safe |
+| tv_71221 | Production | Lilah Birdwood, Emer Kenny | Keep answer-bearing names out of selection |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S15E04 If Not for You, 6 November 2012. Next candidate ID is tv_71205.
+2012, Pack 3013. S15E08 How Lo Can You Go, 4 December 2012. Next candidate ID is tv_71222.
