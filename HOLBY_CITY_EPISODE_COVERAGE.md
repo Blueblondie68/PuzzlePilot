@@ -19,7 +19,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
-| 2010 | 3011 | 145 questions · through 30 November |
+| 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
@@ -643,6 +643,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 16 Nov | [S13E05 My No.1 Fan](https://www.tvmaze.com/episodes/232501/holby-city-13x05-my-no1-fan) | tv_70836, tv_70837, tv_70838 | Cast, Guest cast, Patients | Confirm boy and mother names, exact transplant organ and guest actors. |
 | 23 Nov | [S13E06 Betrayal](https://www.tvmaze.com/episodes/232502/holby-city-13x06-betrayal) | tv_70839, tv_70840 | Medical cases, Nursing | Confirm patient names, specific surgical complication and guest cast. |
 | 30 Nov | [S13E07 Future Shock](https://www.tvmaze.com/episodes/232503/holby-city-13x07-future-shock) | tv_70841, tv_70842, tv_70843 | Births, Production | Healthy boy delivered; confirm additional patient cases and Kieran’s son’s performer. |
+| 07 Dec | [S13E08 Losing Game](https://www.tvmaze.com/episodes/232504/holby-city-13x08-losing-game) | tv_70844, tv_70845, tv_70846 | Births, Family relationships, Patients | Confirm guest cast and precise clinical cases and outcomes. |
+| 14 Dec | [S13E09 The Lying Kind](https://www.tvmaze.com/episodes/232505/holby-city-13x09-the-lying-kind) | tv_70847, tv_70848, tv_70849 | Medical education, Production, Staff storylines | Confirm father’s diagnosis, obscure condition Elliot identifies and guest billing. |
+| 21 Dec | [S13E10 The Most Wonderful Time of the Year](https://www.tvmaze.com/episodes/232506/holby-city-13x10-the-most-wonderful-time-of-the-year) | tv_70850, tv_70851, tv_70852 | Christmas | Confirm other patients and original cast billing. |
+| 28 Dec | [S13E11 Snow Queens](https://www.tvmaze.com/episodes/232507/holby-city-13x11-snow-queens) | tv_70853, tv_70854, tv_70855 | Christmas | Confirm father’s actor, transplant patient's name and outcome, filming location and guest credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -750,10 +754,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70830–tv_70843: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70844–tv_70855: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2010, Pack 3011. Continue with Series 13 Episode 8, Losing Game, first broadcast 7 December 2010. Next candidate ID is tv_70844.
+2011, Pack 3012 (subject to allocation recheck). Continue with Series 13 Episode 12, Running the Gauntlet, first broadcast 4 January 2011. Next candidate ID is tv_70856.
