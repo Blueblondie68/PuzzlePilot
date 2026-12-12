@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | 22 questions · through 30 January |
+| 2007 | 3008 | 47 questions · through 27 March |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -427,6 +427,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 16 Jan | [S09E15 Face Value](https://www.tvmaze.com/episodes/232299/holby-city-9x15-face-value) | tv_70173, tv_70174, tv_70175, tv_70176 | Career, Medical cases, Travel | Verify the delivery outcome and Luke and Zoe’s recoveries. |
 | 23 Jan | [S09E16 Feast or Famine](https://www.tvmaze.com/episodes/232300/holby-city-9x16-feast-or-famine) | tv_70177, tv_70178, tv_70179, tv_70180, tv_70181, tv_70182 | Guest cast, Medical cases, Patient outcomes, Pregnancy | Verify other patient recoveries and original location of household explosion. |
 | 30 Jan | [S09E17 Into the Dark](https://www.tvmaze.com/episodes/232301/holby-city-9x17-into-the-dark) | tv_70183, tv_70184, tv_70185, tv_70186, tv_70187 | Guest cast, Medical cases, Relationships, Staff storylines | Verify Karen’s surgical outcome and Claire’s diagnosis spelling. |
+| 06 Feb | [S09E18 Blood Ties](https://www.tvmaze.com/episodes/232302/holby-city-9x18-blood-ties) | tv_70188, tv_70189, tv_70190, tv_70191 | Career, Family, Production, Staff storylines | Verify Nikki’s father’s clinical outcome and Paloma’s guest credit. |
+| 13 Feb | [S09E19 I Feel Pretty](https://www.tvmaze.com/episodes/232303/holby-city-9x19-i-feel-pretty) | tv_70192, tv_70193, tv_70194 | Family, Medical cases, Safeguarding | Verify further patient cases and Jade’s outcome. |
+| 20 Feb | [S09E20 Can't Buy Me Love](https://www.tvmaze.com/episodes/232304/holby-city-9x20-cant-buy-me-love) | tv_70195, tv_70196, tv_70197, tv_70198, tv_70199 | Family, Medical cases, Production, Sports | Verify Tom’s recovery and the charity match filming site. |
+| 06 Mar | [S09E21 The Borders of Sleep](https://www.tvmaze.com/episodes/232305/holby-city-9x21-the-borders-of-sleep) | tv_70200, tv_70201 | Production, Relationships | Verify elderly patient’s identity and recovery; detailed recap unavailable. |
+| 20 Mar | [S09E22 Stargazer](https://www.tvmaze.com/episodes/232306/holby-city-9x22-stargazer) | tv_70202, tv_70203, tv_70204, tv_70205, tv_70206 | Arrivals, Guest cast, Medical cases, Patient outcomes | Verify other clinical outcomes and original credits. |
+| 27 Mar | [S09E23 What Lies Beneath](https://www.tvmaze.com/episodes/232307/holby-city-9x23-what-lies-beneath) | tv_70207, tv_70208, tv_70209, tv_70210, tv_70211, tv_70212 | Guest cast, Medical cases, Medical storylines, Music, Relationships, Setting | Dubai filming confirmed by series synopsis; verify specific hospital and filming venues and Maddy’s father’s conflicting given name. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -442,10 +448,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70166–tv_70187: individual primary programme, year, decade, episode, medical storyline, guest cast, locations, seasonal and career tags reviewed. Related people and locations distinguished from primary subject. Programme and episode selection expose no correct answer. Answer-identifying related tags require filter exclusion; runtime testing remains pending. No pictures, missing words or genuine co-subjects apply.
 
+12 December 2026 · tv_70188–tv_70212: individual primary programme, episode, year, decade, people, medical, relationship, sport, soundtrack, location and production tags reviewed. Related people, cities and music distinguished from primary programme. Programme and episode selection expose no correct answer; answer-identifying related tags must be excluded from subject selection. No pictures or missing words apply. Runtime testing remains pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 9 Episode 18, Blood Ties, first broadcast 6 February 2007. Next candidate ID is tv_70188.
+2007, Pack 3008. Continue with Series 9 Episode 24, Bedlam, first broadcast 28 March 2007. Next candidate ID is tv_70213.
