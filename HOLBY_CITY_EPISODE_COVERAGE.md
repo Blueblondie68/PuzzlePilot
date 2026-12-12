@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 44 questions · through 28 February |
+| 2012 | 3013 | 61 questions · through 27 March |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -718,6 +718,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 14 Feb | [S14E18 Awarded](https://www.holby.tv/s14-e18-hc/) | tv_71044, tv_71045, tv_71046, tv_71047, tv_71048 | Medical research, Relationships, Music, Production | Verify award result and surgical outcome. |
 | 21 Feb | [S14E19 What You Wish For](https://www.holby.tv/s14-e19-hc/) | tv_71049, tv_71050, tv_71051, tv_71052, tv_71053, tv_71054 | Cast, Medical specialties, Medical cases, Staff disputes, Hospital management, Music | Verify teenager’s outcome and guest cast. |
 | 28 Feb | [S14E20 Fight the Good Fight](https://www.holby.tv/s14-e20-hc/) | tv_71055, tv_71056, tv_71057, tv_71058 | Medical education, Medical ethics, Private healthcare, Production | Verify patient identity and postoperative course. |
+| 05/06 Mar | [S14E21 Fresh Blood](https://www.holby.tv/s14-e21-hc/) | tv_71059, tv_71060, tv_71061, tv_71062, tv_71063 | Cast, Patient safety, Patients, Friendship, Production | Verify UK date (series guide 5 March, holby.tv and TVmaze 6 March), Roy’s diagnosis and outcome. |
+| 13 Mar | [S14E22 The Ties That Bind](https://www.holby.tv/s14-e22-hc/) | tv_71064, tv_71065, tv_71066, tv_71067 | Family, Medical education, Medical ethics, Relationships | Verify Liam’s guest credit and Keller outcome. |
+| 20 Mar | [S14E23 Eastern Promise](https://www.holby.tv/s14-e23-hc/) | tv_71068, tv_71069, tv_71070, tv_71071 | Hospital management, Medical training, Patient safety, Production | Verify Liam’s mentor and medication details. |
+| 27 Mar | [S14E24 Got No Strings](https://www.holby.tv/s14-e24-hc/) | tv_71072, tv_71073, tv_71074, tv_71075 | Medical cases, Relationships, Friendship, Production | Verify final diagnosis and patient outcome. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -952,10 +956,34 @@ Holby City is the primary programme throughout. People, songs, places and linked
 | tv_71057 | Private healthcare | Sacha Levy | Programme and episode safe |
 | tv_71058 | Production | Justin Young, Paul Matthew Thompson | Keep answer-bearing names out of selection |
 
+### March 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71059 | Cast | Tara Lo, Jing Lusi | Keep answer-bearing names out of selection |
+| tv_71060 | Patient safety | Oliver Valentine, Tara Lo | Keep answer-bearing names out of selection |
+| tv_71061 | Patients | Luc Hemingway, Roy | Programme and episode safe |
+| tv_71062 | Friendship | Chantelle Lane, Lleucu, Ibiza | Keep answer-bearing names out of selection |
+| tv_71063 | Production | Tara Lo, Rob Kinsman | Keep answer-bearing names out of selection |
+| tv_71064 | Family | Liam, Eddi McKee | Programme and episode safe |
+| tv_71065 | Medical education | Antoine Malick, Henrik Hanssen | Keep answer-bearing names out of selection |
+| tv_71066 | Medical ethics | Henrik Hanssen, Antoine Malick | Programme and episode safe |
+| tv_71067 | Relationships | Greg Douglas, Sahira Shah | Keep answer-bearing names out of selection |
+| tv_71068 | Hospital management | Elliot Hope, Ukraine | Programme and episode safe |
+| tv_71069 | Medical training | Tara Lo, Antoine Malick, Frieda Petrenko | Keep answer-bearing names out of selection |
+| tv_71070 | Patient safety | Tara Lo | Programme and episode safe |
+| tv_71071 | Production | Clare Holman, The Ties That Bind | Keep answer-bearing names out of selection |
+| tv_71072 | Medical cases | Michael Spence, Alex Broadhurst, The Gambia | Keep answer-bearing names out of selection |
+| tv_71073 | Relationships | Henrik Hanssen, Sahira Shah, Rafi Raza | Keep answer-bearing names out of selection |
+| tv_71074 | Friendship | Chantelle Lane, Lleucu, Ibiza | Programme and episode safe |
+| tv_71075 | Production | Nick Fisher | Keep answer-bearing names out of selection |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S14E21 Fresh Blood, 5 March 2012. Next candidate ID is tv_71059.
+2012, Pack 3013. S14E25 Throw In The Towel, 3 April 2012. Next candidate ID is tv_71076.
