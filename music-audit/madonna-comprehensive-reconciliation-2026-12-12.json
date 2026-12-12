@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 345 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 385 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 345,
-    "remaining": 184
+    "reviewed": 385,
+    "remaining": 144
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22605",
+  "nextId": "music_22645",
   "records": [
     {
       "id": "music_22260",
@@ -16757,7 +16757,37 @@
       "roleCandidates": [
         "Co-subject: Mirwais Ahmadzaï"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Die Another Day",
+          "Co-subject: Mirwais Ahmadzaï",
+          "Songwriting partnerships",
+          "Film songs",
+          "Source: https://www.mi6-hq.com/sections/movies/dad_music",
+          "Source: https://www.madonna.com/products/die-another-day",
+          "2002",
+          "2000s",
+          "Co-subject artist: Mirwais Ahmadzaï",
+          "Songwriter: Mirwais Ahmadzaï",
+          "Film: Die Another Day",
+          "James Bond",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mirwais Ahmadzaï": "exclude_answer_giveaway",
+          "Die Another Day (film)": "eligible_on_content_review"
+        },
+        "reason": "Direct co-writing credit on Madonna's Bond theme; Mirwais is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22606",
@@ -16781,7 +16811,36 @@
       "roleCandidates": [
         "Arranger: Michel Colombier"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Die Another Day",
+          "Arranger: Michel Colombier",
+          "String arrangements",
+          "Recording credits",
+          "Source: https://www.mad-eyes.net/news/2002/02_10.htm",
+          "Source: https://www.madonna.com/products/die-another-day",
+          "2002",
+          "2000s",
+          "Film: Die Another Day",
+          "James Bond",
+          "Cross-category: Film",
+          "Orchestral arrangements",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Michel Colombier": "exclude_answer_giveaway",
+          "Die Another Day (film)": "eligible_on_content_review"
+        },
+        "reason": "Direct string arrangement on the Bond theme recording; Colombier is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22607",
@@ -16802,7 +16861,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Die Another Day",
+          "UK singles chart",
+          "Chart positions",
+          "Film songs",
+          "Source: https://www.officialcharts.com/songs/madonna-die-another-day/",
+          "2002",
+          "2000s",
+          "UK Singles Chart",
+          "Film: Die Another Day",
+          "James Bond",
+          "Cross-category: Film",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Die Another Day (film)": "eligible_on_content_review"
+        },
+        "reason": "Tests the chart peak of the Madonna recording, not the film's box office.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22608",
@@ -16828,7 +16915,34 @@
       "roleCandidates": [
         "Director: Guy Ritchie"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Swept Away (2002 film)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Swept Away",
+          "Director: Guy Ritchie",
+          "Film remakes",
+          "Acting career",
+          "2002",
+          "2000s",
+          "Source: https://goldenglobes.com/person/madonna/",
+          "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Directing credits",
+          "Primary subject: Swept Away (2002 film)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Swept Away (2002 film)": "eligible_on_content_review",
+          "Guy Ritchie": "exclude_answer_giveaway"
+        },
+        "reason": "Asks feature-film direction rather than Madonna music; Ritchie is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22609",
@@ -16855,7 +16969,37 @@
       "roleCandidates": [
         "Related director: Lina Wertmüller"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Swept Away (1974 film)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Swept Away",
+          "Related director: Lina Wertmüller",
+          "Film remakes",
+          "Original films",
+          "1974",
+          "1970s",
+          "Source: https://goldenglobes.com/person/madonna/",
+          "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+          "Source: https://silver.afi.com/movies/detail/0100001489/",
+          "Cross-category: Film",
+          "Film: Swept Away (1974)",
+          "Director: Lina Wertmüller",
+          "Italian cinema",
+          "Primary subject: Swept Away (1974 film)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_related_only",
+          "Swept Away (1974 film)": "eligible_on_content_review",
+          "Swept Away (2002 film)": "eligible_on_content_review",
+          "Lina Wertmüller": "exclude_answer_giveaway"
+        },
+        "reason": "Original film direction is incidental to Madonna's music; preserve related-only hold. Director is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22610",
@@ -16881,7 +17025,35 @@
       "roleCandidates": [
         "Related actor: Adriano Giannini"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Swept Away (2002 film)",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Swept Away",
+          "Related actor: Adriano Giannini",
+          "Film casts",
+          "Acting career",
+          "2002",
+          "2000s",
+          "Source: https://www.mad-eyes.net/news/2002/02_09.htm",
+          "Source: https://catalog.afi.com/Film/62595-SWEPT-AWAY?cxt=filmography",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Actor: Adriano Giannini",
+          "Film co-stars",
+          "Primary subject: Swept Away (2002 film)"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Swept Away (2002 film)": "eligible_on_content_review",
+          "Adriano Giannini": "exclude_answer_giveaway"
+        },
+        "reason": "Feature-film casting rather than a musical performance; Giannini is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22611",
@@ -16906,7 +17078,35 @@
         "Songwriter: Guy Sigsworth",
         "Songwriter: Jem Griffiths"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Album: American Life",
+          "Song: Nothing Fails",
+          "Songwriter: Guy Sigsworth",
+          "Songwriter: Jem Griffiths",
+          "Writing credits",
+          "Source: https://www.madonna.com/products/american-life",
+          "2003",
+          "2000s",
+          "Co-subject artist: Guy Sigsworth",
+          "Co-subject artist: Jem Griffiths",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Guy Sigsworth": "exclude_answer_giveaway",
+          "Jem Griffiths": "exclude_answer_giveaway"
+        },
+        "reason": "Tests two credited writers of Madonna's recording; either writer's named quiz would expose part of answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22612",
@@ -16928,7 +17128,32 @@
       "roleCandidates": [
         "Co-subject: Stuart Price"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: X-Static Process",
+          "Co-subject: Stuart Price",
+          "Songwriting partnerships",
+          "Source: https://www.madonna.com/products/american-life",
+          "2003",
+          "2000s",
+          "Co-subject artist: Stuart Price",
+          "Songwriter: Stuart Price",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stuart Price": "exclude_answer_giveaway"
+        },
+        "reason": "Direct songwriting partnership; Price is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22613",
@@ -16951,7 +17176,33 @@
       "roleCandidates": [
         "Co-subject: Monte Pittman"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Easy Ride",
+          "Co-subject: Monte Pittman",
+          "Guitar",
+          "Songwriting partnerships",
+          "Source: https://www.madonna.com/products/american-life",
+          "2003",
+          "2000s",
+          "Co-subject artist: Monte Pittman",
+          "Songwriter: Monte Pittman",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Monte Pittman": "exclude_answer_giveaway"
+        },
+        "reason": "Direct co-writing credit; Pittman is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22614",
@@ -16971,7 +17222,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: American Life",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/songs/madonna-american-life/",
+          "2003",
+          "2000s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK peak of title single, not album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22615",
@@ -16991,7 +17265,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Hollywood",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/songs/madonna-hollywood/",
+          "2003",
+          "2000s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK chart peak of Hollywood.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22616",
@@ -17011,7 +17308,29 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Love Profusion",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/songs/madonna-love-profusion/",
+          "2000s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK chart peak of Love Profusion.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22617",
@@ -17033,7 +17352,30 @@
       "roleCandidates": [
         "Director: Jonas Åkerlund"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: American Life",
+          "Director: Jonas Åkerlund",
+          "Music video directors",
+          "Source: https://www.youtube.com/watch?v=LYduJw5LyFM",
+          "2003",
+          "2000s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jonas Åkerlund": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction; Åkerlund is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22618",
@@ -17054,7 +17396,32 @@
       "priorFlag": "Direct music or performance connection — retain subject eligibility (38)",
       "priorMadonnaEligibility": "eligible_on_content_review",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Hollywood",
+          "Photographer: Guy Bourdin",
+          "Music video inspiration",
+          "Photography",
+          "Source: https://drownedmadonna.com/videos/hollywood",
+          "2003",
+          "2000s",
+          "Cross-category: Art",
+          "Visual inspiration",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Guy Bourdin": "exclude_answer_giveaway"
+        },
+        "reason": "Photographic influence on Madonna's music video is substantive to her work, but Bourdin is answer rather than a recorded collaborator.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22619",
@@ -17077,7 +17444,31 @@
       "roleCandidates": [
         "Director: Luc Besson"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Love Profusion",
+          "Director: Luc Besson",
+          "Music video directors",
+          "Source: https://www.imdb.com/title/tt6674032/",
+          "Source: https://en.wikipedia.org/wiki/Love_Profusion",
+          "2000s",
+          "Directing credits",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Luc Besson": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction rather than Besson's feature films; Besson is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22620",
@@ -17099,7 +17490,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Rarities",
+          "EP: Remixed & Revisited",
+          "Album: Bedtime Stories",
+          "Song: Your Honesty",
+          "Previously unreleased songs",
+          "Recording sessions",
+          "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+          "2003",
+          "2000s",
+          "Archival recordings",
+          "EP releases",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests original recording sessions of a track later issued on an EP; distinguish recording era from release era.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22621",
@@ -17122,7 +17538,32 @@
       "roleCandidates": [
         "Remixer: Jason Nevins"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "EP: Remixed & Revisited",
+          "Song: Nothing Fails",
+          "Remixer: Jason Nevins",
+          "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+          "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+          "2003",
+          "2000s",
+          "Remix credits",
+          "EP releases",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jason Nevins": "exclude_answer_giveaway"
+        },
+        "reason": "Direct remix contribution on specified EP; Nevins is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22622",
@@ -17147,7 +17588,34 @@
       "roleCandidates": [
         "Remixer: Ray Carroll"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: American Life",
+          "Song: Love Profusion",
+          "Remixer: Ray Carroll",
+          "Alias: Headcleanr",
+          "Rock remixes",
+          "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+          "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+          "2000s",
+          "Remix credits",
+          "Rock music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Ray Carroll": "exclude_answer_giveaway",
+          "Headcleanr": "exclude_answer_giveaway"
+        },
+        "reason": "Tests remixer identity behind the Headcleanr alias; Carroll is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22623",
@@ -17172,7 +17640,38 @@
       "roleCandidates": [
         "Co-subject: Missy Elliott"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Advertising",
+          "Song: Into the Hollywood Groove",
+          "Co-subject: Missy Elliott",
+          "Related brand: Gap",
+          "Television adverts",
+          "Collaborations",
+          "Source: https://drownedmadonna.com/albums/remixed-and-revisited",
+          "Source: https://www.madonna.com/products/remixed-and-revisited-ep",
+          "2003",
+          "2000s",
+          "Co-subject artist: Missy Elliott",
+          "Brand: Gap",
+          "Cross-category: Advertising",
+          "Cross-category: Television",
+          "Hip hop",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Missy Elliott": "exclude_answer_giveaway",
+          "Gap": "eligible_on_content_review"
+        },
+        "reason": "Direct musical collaboration for advertising, not just a shared brand association; Elliott is answer and Gap is contextual.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22624",
@@ -17197,7 +17696,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Re-Invention World Tour",
+          "Venue: The Forum",
+          "Inglewood",
+          "California",
+          "Tour opening shows",
+          "2004",
+          "2000s",
+          "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour",
+          "Source: https://drownedmadonna.com/tours/re-invention-tour",
+          "United States",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests specific opening venue of the 2004 tour; retain location qualifier in answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22625",
@@ -17220,7 +17746,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Re-Invention World Tour",
+          "Lisbon",
+          "Portugal",
+          "Tour closing shows",
+          "Source: https://www.mad-eyes.net/tours/re-invention-tour/",
+          "Source: https://drownedmadonna.com/tours/re-invention-tour",
+          "Source: https://en.wikipedia.org/wiki/Re-Invention_World_Tour",
+          "2004",
+          "2000s",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests closing city rather than venue or country.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22626",
@@ -17245,7 +17797,33 @@
       "roleCandidates": [
         "Director: Jamie King"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Re-Invention World Tour",
+          "Director: Jamie King",
+          "Tour production",
+          "2004",
+          "2000s",
+          "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm",
+          "Source: https://drownedmadonna.com/tours/re-invention-tour",
+          "Tour direction",
+          "Tour personnel",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jamie King": "exclude_answer_giveaway"
+        },
+        "reason": "Direct tour direction credit; King is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22627",
@@ -17267,7 +17845,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Re-Invention World Tour",
+          "Song: The Beast Within",
+          "Opening sequences",
+          "Setlists",
+          "Source: https://www.mad-eyes.net/tours/re-invention-tour/diary-1-north-america.htm",
+          "Source: https://drownedmadonna.com/tours/re-invention-tour",
+          "2004",
+          "2000s",
+          "Concert visuals",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests track used for introductory video, distinct from first live-performed song.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22628",
@@ -17289,7 +17892,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Re-Invention World Tour",
+          "Song: Holiday",
+          "Closing songs",
+          "Setlists",
+          "Source: https://www.mad-eyes.net/tours/re-invention-tour/setlist.htm",
+          "Source: https://drownedmadonna.com/tours/re-invention-tour",
+          "2004",
+          "2000s",
+          "Live performances",
+          "Tour closing songs",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the performed finale of the named tour.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22629",
@@ -17314,7 +17942,35 @@
       "roleCandidates": [
         "Director: Jonas Åkerlund"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Documentaries",
+          "Film: I'm Going to Tell You a Secret",
+          "Tour: Re-Invention World Tour",
+          "Director: Jonas Åkerlund",
+          "Concert documentaries",
+          "2005",
+          "2000s",
+          "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret",
+          "2004",
+          "Cross-category: Film",
+          "Music documentaries",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jonas Åkerlund": "exclude_answer_giveaway",
+          "I'm Going to Tell You a Secret": "eligible_on_content_review"
+        },
+        "reason": "Direct documentary of Madonna's tour; director is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22630",
@@ -17338,7 +17994,33 @@
       "roleCandidates": [
         "Related artist: John Lennon"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live recordings",
+          "Album: I'm Going to Tell You a Secret",
+          "Song: Imagine",
+          "Related artist: John Lennon",
+          "Cover versions",
+          "Live albums",
+          "Source: https://drownedmadonna.com/home-videos/im-going-to-tell-you-a-secret",
+          "2000s",
+          "Original artist: John Lennon",
+          "Live covers",
+          "Concert recordings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "John Lennon": "eligible_on_content_review"
+        },
+        "reason": "Tests a Lennon composition actually covered by Madonna; both artists have direct subject relevance, not a joint performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22631",
@@ -17362,7 +18044,34 @@
       "roleCandidates": [
         "Producer: Stuart Price"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Hung Up",
+          "Song: Sorry",
+          "Producer: Stuart Price",
+          "Co-production",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+          "2005",
+          "2000s",
+          "Co-subject artist: Stuart Price",
+          "Production partnerships",
+          "Dance music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stuart Price": "exclude_answer_giveaway"
+        },
+        "reason": "Direct co-production of both recordings; Price is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22632",
@@ -17384,7 +18093,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Confessions on a Dance Floor",
+          "Song: Like It or Not",
+          "Track sequencing",
+          "Closing tracks",
+          "Source: https://www.madonna.com/products/confessions-on-a-dance-floor",
+          "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+          "2005",
+          "2000s",
+          "Original editions",
+          "Album closing tracks",
+          "Dance music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests original album closer, not later bonus editions.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22633",
@@ -17406,7 +18141,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Recording",
+          "Album: Confessions on a Dance Floor",
+          "London",
+          "Recording locations",
+          "Recording sessions",
+          "Source: https://www.madonna.com/products/confessions-on-a-dance-floor",
+          "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+          "2005",
+          "2000s",
+          "UK recording locations",
+          "Dance music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests recording city according to official discography; no unsupported studio inference.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22634",
@@ -17432,7 +18192,38 @@
         "Songwriter: Peer Åström",
         "Co-subject: Stuart Price"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Get Together",
+          "Songwriter: Anders Bagge",
+          "Songwriter: Peer Åström",
+          "Co-subject: Stuart Price",
+          "Writing credits",
+          "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+          "2005",
+          "2000s",
+          "Co-subject artist: Anders Bagge",
+          "Co-subject artist: Peer Åström",
+          "Co-subject artist: Stuart Price",
+          "Songwriter: Stuart Price",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stuart Price": "eligible_on_content_review",
+          "Anders Bagge": "exclude_answer_giveaway",
+          "Peer Åström": "exclude_answer_giveaway"
+        },
+        "reason": "Tests two credited Swedish co-writers; Price is named and directly involved, while either answer writer would give away the pair.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22635",
@@ -17454,7 +18245,32 @@
       "roleCandidates": [
         "Co-subject: Mirwais Ahmadzaï"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Future Lovers",
+          "Co-subject: Mirwais Ahmadzaï",
+          "Songwriting partnerships",
+          "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+          "2005",
+          "2000s",
+          "Co-subject artist: Mirwais Ahmadzaï",
+          "Songwriter: Mirwais Ahmadzaï",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Mirwais Ahmadzaï": "exclude_answer_giveaway"
+        },
+        "reason": "Direct songwriting credit; Mirwais is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22636",
@@ -17478,7 +18294,35 @@
         "Songwriter: Joe Henry",
         "Co-subject: Stuart Price"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Jump",
+          "Songwriter: Joe Henry",
+          "Co-subject: Stuart Price",
+          "Writing credits",
+          "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+          "2005",
+          "2000s",
+          "Co-subject artist: Joe Henry",
+          "Co-subject artist: Stuart Price",
+          "Songwriter: Stuart Price",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stuart Price": "eligible_on_content_review",
+          "Joe Henry": "exclude_answer_giveaway"
+        },
+        "reason": "Direct three-way writing credit; Price is substantive named writer and Henry is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22637",
@@ -17500,7 +18344,31 @@
       "roleCandidates": [
         "Guest vocalist: Yitzhak Sinwani"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: Isaac",
+          "Guest vocalist: Yitzhak Sinwani",
+          "Recording credits",
+          "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+          "2005",
+          "2000s",
+          "Co-subject artist: Yitzhak Sinwani",
+          "Guest vocals",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Yitzhak Sinwani": "exclude_answer_giveaway"
+        },
+        "reason": "Direct guest vocal on Madonna's recording; Sinwani is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22638",
@@ -17521,7 +18389,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Recording studios",
+          "Song: Hung Up",
+          "Recording studio: Shirland Road Studios",
+          "London",
+          "Recording sessions",
+          "Source: https://musicbrainz.org/release/9101319a-a27f-4020-84df-d3474722c53b",
+          "2005",
+          "2000s",
+          "UK recording studios",
+          "Dance music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the studio credited on Hung Up, rather than general London studio trivia.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22639",
@@ -17542,7 +18434,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Get Together",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+          "Source: https://www.officialcharts.com/songs/madonna-get-together/",
+          "2006",
+          "2000s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK peak of Get Together.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22640",
@@ -17563,7 +18479,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Jump",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+          "Source: https://www.officialcharts.com/songs/madonna-jump/",
+          "2006",
+          "2000s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK peak of Jump.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22641",
@@ -17587,7 +18527,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Album: Confessions on a Dance Floor",
+          "Grammy Awards",
+          "Best Electronic/Dance Album",
+          "Award winners",
+          "2007",
+          "2000s",
+          "Source: https://www.grammy.com/albums/confessions-on-a-dance-floor/",
+          "Source: https://www.grammy.com/awards/49th-annual-grammy-awards/",
+          "Electronic music",
+          "Dance music",
+          "Album awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests specific Grammy album category, not a single award.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22642",
@@ -17611,7 +18577,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Confessions Tour",
+          "Venue: The Forum",
+          "Inglewood",
+          "Tour opening shows",
+          "2006",
+          "2000s",
+          "Source: https://www.nme.com/news/music/madonna-484-1357018",
+          "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced",
+          "California",
+          "United States",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests opening concert venue of the specified tour, not the earlier Re-Invention tour.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22643",
@@ -17633,7 +18626,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Confessions Tour",
+          "Venue: Millennium Stadium",
+          "Wales",
+          "UK concerts",
+          "Source: https://www.nme.com/news/music/madonna-449-1363036",
+          "Source: https://www.madonna.com/blogs/news/madonna-tour-dates-announced",
+          "2006",
+          "2000s",
+          "Cardiff",
+          "Tour locations",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests venue for first UK date, distinct from tour opening.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22644",
@@ -17658,7 +18677,35 @@
       "roleCandidates": [
         "Related artist: Donna Summer"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Confessions Tour",
+          "Song: Future Lovers",
+          "Related song: I Feel Love",
+          "Related artist: Donna Summer",
+          "Opening songs",
+          "Medleys",
+          "Source: https://www.nme.com/news/music/madonna-449-1363036",
+          "2006",
+          "2000s",
+          "Co-subject artist: Donna Summer",
+          "Live medleys",
+          "Dance music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Donna Summer": "eligible_on_content_review"
+        },
+        "reason": "Direct use of Summer's song in Madonna's opening live medley; both artists are relevant, not a jointly performed concert.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22645",
