@@ -16,7 +16,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2004 | 3005 | 303 questions · through 28 December |
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
-| 2007 | 3008 | 196 questions · through 27 November |
+| 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | Reserved |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
@@ -469,6 +469,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 13 Nov | [S10E05 Dust Off Your Wings](https://www.tvmaze.com/episodes/232341/holby-city-10x05-dust-off-your-wings) | tv_70351, tv_70352, tv_70353 | Career, Medical storylines, Production | Verify clinical test result details and other patients’ outcomes. |
 | 20 Nov | [S10E06 Unfinished Symphony](https://www.tvmaze.com/episodes/232342/holby-city-10x06-unfinished-symphony) | tv_70354, tv_70355, tv_70356, tv_70357 | Acting credits, Arrivals, Production, Relationships | Verify guest patient cases and exact concert details. |
 | 27 Nov | [S10E07 Someone to Watch Over Me](https://www.tvmaze.com/episodes/232343/holby-city-10x07-someone-to-watch-over-me) | tv_70358, tv_70359, tv_70360, tv_70361 | Emergency incidents, Medical storylines, Production, Relationships | Verify railway filming location and named patient outcomes. |
+| 04 Dec | [S10E08 Mirror Man](https://www.tvmaze.com/episodes/232344/holby-city-10x08-mirror-man) | tv_70362, tv_70363, tv_70364 | Production, Staff storylines | Verify the clinical circumstances of Mark’s near-fatal error and guest credits. |
+| 11 Dec | [S10E09 The Reckoning](https://www.tvmaze.com/episodes/232345/holby-city-10x09-the-reckoning) | tv_70365, tv_70366, tv_70367 | Family, Medical storylines, Production | Verify individual clinical cases and original guest billing. |
+| 19 Dec | [S10E10 Into the Void](https://www.tvmaze.com/episodes/232346/holby-city-10x10-into-the-void) | tv_70368, tv_70369, tv_70370 | Medical cases, Medical storylines, Patient outcomes | Verify Izzy’s outcome in the next episode and further patient outcomes. |
+| 27 Dec | [S10E11 Elliot's Wonderful Life](https://www.tvmaze.com/episodes/232347/holby-city-10x11-elliots-wonderful-life) | tv_70371, tv_70372, tv_70373, tv_70374 | Film, Guest cast, Production, Seasonal | Verify exterior filming location and full alternative-reality guest cast. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -502,10 +506,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70347–tv_70361: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70362–tv_70374: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2007, Pack 3008. Continue with Series 10 Episode 8, Mirror Man, first broadcast 4 December 2007. Next candidate ID is tv_70362.
+2008, Pack 3009. Continue with Series 10 Episode 12, For Your Consideration, first broadcast 1 January 2008. Next candidate ID is tv_70375.
