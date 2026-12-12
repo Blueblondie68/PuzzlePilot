@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 265 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 305 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 265,
-    "remaining": 264
+    "reviewed": 305,
+    "remaining": 224
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22525",
+  "nextId": "music_22565",
   "records": [
     {
       "id": "music_22260",
@@ -12810,7 +12810,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Film: Evita",
+          "Film soundtracks",
+          "UK albums chart",
+          "Number-one albums",
+          "1996",
+          "1990s",
+          "Source: https://www.madonna.com/products/evita",
+          "UK Albums Chart",
+          "UK number ones",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Album: Evita (film soundtrack)",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests UK chart performance of soundtrack on which Madonna is a principal singer, not an acting credit.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22526",
@@ -12832,7 +12860,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: You Must Love Me",
+          "Film: Evita",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/evita",
+          "Source: https://www.officialcharts.com/songs/madonna-you-must-love-me/",
+          "1996",
+          "1990s",
+          "UK Singles Chart",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests UK chart peak of Madonna's performance of the film song.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22527",
@@ -12854,7 +12910,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: You Must Love Me",
+          "Film: Evita",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/evita",
+          "1996",
+          "1990s",
+          "US Singles Chart",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests US chart peak of the same soundtrack single, distinct from UK result.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22528",
@@ -12876,7 +12960,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Don't Cry for Me Argentina",
+          "Film: Evita",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/evita",
+          "Source: https://www.officialcharts.com/songs/madonna-dont-cry-for-me-argentina/",
+          "1990s",
+          "UK Singles Chart",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Direct UK chart peak of Madonna's recording of the musical number.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22529",
@@ -12898,7 +13009,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Don't Cry for Me Argentina",
+          "Film: Evita",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/evita",
+          "1990s",
+          "US Singles Chart",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests US Hot 100 peak of the film song, not the UK peak.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22530",
@@ -12920,7 +13058,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Another Suitcase in Another Hall",
+          "Film: Evita",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/evita",
+          "Source: https://www.officialcharts.com/songs/madonna-another-suitcase-in-another-hall/",
+          "1997",
+          "1990s",
+          "UK Singles Chart",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests UK chart performance of a Madonna soundtrack vocal.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22531",
@@ -12945,7 +13111,36 @@
         "Remixer: Pablo Flores",
         "Remixer: Javier Garza"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Don't Cry for Me Argentina",
+          "Remix: Miami Mix",
+          "Remixer: Pablo Flores",
+          "Remixer: Javier Garza",
+          "Source: https://www.madonna.com/products/another-suitcase-in-another-hall",
+          "Source: https://www.madonna.com/products/dont-cry-for-me-argentina",
+          "1990s",
+          "Co-subject artist: Pablo Flores",
+          "Co-subject artist: Javier Garza",
+          "Remixing credits",
+          "Cross-category: Musicals",
+          "Dance remixes",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Pablo Flores": "exclude_answer_giveaway",
+          "Javier Garza": "exclude_answer_giveaway"
+        },
+        "reason": "Direct remix collaboration; either remixer as named subject reveals part of paired answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22532",
@@ -12970,7 +13165,34 @@
       "roleCandidates": [
         "Director: Alan Parker"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Evita",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Evita",
+          "Director: Alan Parker",
+          "Film directors",
+          "Acting career",
+          "1996",
+          "1990s",
+          "Source: https://alanparker.com/film/evita/making",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Actor: Madonna",
+          "Directing credits",
+          "Primary subject: Evita"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Evita": "eligible_on_content_review",
+          "Alan Parker": "exclude_answer_giveaway"
+        },
+        "reason": "Tests feature-film direction rather than a specific musical performance; preserve prior film hold.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22533",
@@ -12994,7 +13216,36 @@
       "roleCandidates": [
         "Related actor: Antonio Banderas"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Evita",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Evita",
+          "Related actor: Antonio Banderas",
+          "Character: Che",
+          "Film casts",
+          "Source: https://mlvc.co.uk/evita-soundtrack-record/",
+          "Source: https://alanparker.com/film/evita/making",
+          "1996",
+          "1990s",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Actor: Madonna",
+          "Actor: Antonio Banderas",
+          "Actor-character identification",
+          "Primary subject: Evita"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Evita": "eligible_on_content_review",
+          "Antonio Banderas": "exclude_answer_giveaway"
+        },
+        "reason": "Asks for casting in musical film, not a recording credit; preserve film routing, Banderas is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22534",
@@ -13018,7 +13269,36 @@
       "roleCandidates": [
         "Related actor: Jonathan Pryce"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Evita",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Evita",
+          "Related actor: Jonathan Pryce",
+          "Character: Juan Perón",
+          "Film casts",
+          "Source: https://mlvc.co.uk/evita-soundtrack-record/",
+          "Source: https://alanparker.com/film/evita/making",
+          "1996",
+          "1990s",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Actor: Madonna",
+          "Actor: Jonathan Pryce",
+          "Actor-character identification",
+          "Primary subject: Evita"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Evita": "eligible_on_content_review",
+          "Jonathan Pryce": "exclude_answer_giveaway"
+        },
+        "reason": "Tests screen casting rather than joint vocals; Pryce is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22535",
@@ -13040,7 +13320,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Recording studios",
+          "Film: Evita",
+          "Recording studio: CTS Studios",
+          "Wembley",
+          "Film soundtracks",
+          "Recording sessions",
+          "Source: https://alanparker.com/film/evita/making",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "UK recording studios",
+          "Album: Evita (film soundtrack)",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests initial soundtrack recording venue; relevant to Madonna's recording work and the musical.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22536",
@@ -13062,7 +13368,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Recording studios",
+          "Film: Evita",
+          "Recording studio: Whitfield Street Studios",
+          "London",
+          "Vocal recordings",
+          "Recording sessions",
+          "Source: https://alanparker.com/film/evita/making",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "UK recording studios",
+          "Album: Evita (film soundtrack)",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Directly concerns subsequent Madonna vocal sessions, distinguishing the initial venue from the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22537",
@@ -13087,7 +13419,36 @@
         "Orchestrator: David Cullen",
         "Related composer: Andrew Lloyd Webber"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Film: Evita",
+          "Orchestrator: David Cullen",
+          "Related composer: Andrew Lloyd Webber",
+          "Orchestration",
+          "Film soundtracks",
+          "Source: https://catalog.freelibrary.org/Record/764493/Details",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Composer: Andrew Lloyd Webber",
+          "Co-subject artist: Andrew Lloyd Webber",
+          "Orchestral arrangements",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Andrew Lloyd Webber": "eligible_on_content_review",
+          "David Cullen": "exclude_answer_giveaway",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Direct orchestration credit on soundtrack; Lloyd Webber is substantively involved and Cullen is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22538",
@@ -13114,7 +13475,37 @@
         "Conductor: David Caddick",
         "Conductor: Mike Dixon"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Film: Evita",
+          "Conductor: John Mauceri",
+          "Conductor: David Caddick",
+          "Conductor: Mike Dixon",
+          "Orchestral conducting",
+          "Film soundtracks",
+          "Source: https://catalog.freelibrary.org/Record/764493/Details",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Conducting credits",
+          "Orchestral music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "David Caddick": "eligible_on_content_review",
+          "Mike Dixon": "eligible_on_content_review",
+          "John Mauceri": "exclude_answer_giveaway",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests one of three credited soundtrack conductors; Caddick and Dixon are substantive named credits, Mauceri is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22539",
@@ -13137,7 +13528,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Reissues",
+          "Film: Evita",
+          "Film soundtracks",
+          "Vinyl releases",
+          "November 2026",
+          "2026",
+          "2020s",
+          "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Album: Evita (film soundtrack)",
+          "Physical albums",
+          "Vinyl box sets",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests format of the complete soundtrack edition; preserve prior dated release evidence without new factual verification.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22540",
@@ -13161,7 +13580,36 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Reissues",
+          "Film: Evita",
+          "Record label: Rhino",
+          "Vinyl releases",
+          "Release dates",
+          "2026",
+          "2020s",
+          "Source: https://media.rhino.com/press-release/evita-complete-motion-picture-music-soundtrack",
+          "Source: https://www.madonna.com/blogs/news/evita-soundtrack-celebrates-30th-anniversary-with-vinyl-debut",
+          "Cross-category: Film",
+          "Cross-category: Musicals",
+          "Album: Evita (film soundtrack)",
+          "Label: Rhino",
+          "Release announcements",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Evita": "eligible_on_content_review"
+        },
+        "reason": "Tests announced month rather than treating announcement as proof of shipment; preserve existing 2026 evidence.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22541",
@@ -13185,7 +13633,37 @@
       "priorFlag": "Direct music or performance connection — retain subject eligibility (38)",
       "priorMadonnaEligibility": "eligible_on_content_review",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Album: Ray of Light",
+          "Film: Titanic",
+          "Film soundtracks",
+          "Billboard 200",
+          "US albums chart",
+          "Chart debuts",
+          "Source: https://www.madonna.com/products/ray-of-light",
+          "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+          "1998",
+          "1990s",
+          "US Albums Chart",
+          "Chart competition",
+          "Album: Titanic (soundtrack)",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Titanic": "exclude_answer_giveaway"
+        },
+        "reason": "Directly tests the chart rival of Madonna's debuting album, not a musical collaboration with Titanic performers; film title is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22542",
@@ -13210,7 +13688,33 @@
       "roleCandidates": [
         "Producer: William Orbit"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Ray of Light",
+          "Producer: William Orbit",
+          "Recording credits",
+          "1998",
+          "1990s",
+          "Source: https://www.madonna.com/products/ray-of-light",
+          "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+          "Co-subject artist: William Orbit",
+          "Production partnerships",
+          "Electronic music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "William Orbit": "exclude_answer_giveaway"
+        },
+        "reason": "Direct extensive album production contribution; Orbit is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22543",
@@ -13233,7 +13737,33 @@
       "roleCandidates": [
         "Related act: Curtiss Maldoon"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Ray of Light",
+          "Related act: Curtiss Maldoon",
+          "Related song: Sepheryn",
+          "Song adaptations",
+          "Source: https://www.independent.co.uk/independentpremium/ray-light-song-madonna-b2249399.html",
+          "1998",
+          "1990s",
+          "Original artist: Curtiss Maldoon",
+          "Original song: Sepheryn",
+          "Songwriting adaptations",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Curtiss Maldoon": "eligible_on_content_review"
+        },
+        "reason": "Tests earlier recording underlying the Madonna song; Curtiss Maldoon is a direct source artist rather than a jointly recorded performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22544",
@@ -13256,7 +13786,33 @@
       "roleCandidates": [
         "Co-subject: Patrick Leonard"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Frozen",
+          "Co-subject: Patrick Leonard",
+          "Songwriting partnerships",
+          "Source: https://www.rhino.com/article/march-1998-madonna-releases-ray-of-light",
+          "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+          "1998",
+          "1990s",
+          "Co-subject artist: Patrick Leonard",
+          "Songwriter: Patrick Leonard",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Patrick Leonard": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine writing collaboration; Leonard is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22545",
@@ -13279,7 +13835,32 @@
       "roleCandidates": [
         "Arranger: Craig Armstrong"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: Frozen",
+          "Arranger: Craig Armstrong",
+          "String arrangements",
+          "Recording credits",
+          "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+          "1998",
+          "1990s",
+          "Composer: Craig Armstrong",
+          "Orchestral arrangements",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Craig Armstrong": "exclude_answer_giveaway"
+        },
+        "reason": "Direct string arrangement credit on Madonna's recording; Armstrong is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22546",
@@ -13302,7 +13883,31 @@
       "roleCandidates": [
         "Director: Chris Cunningham"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Frozen",
+          "Director: Chris Cunningham",
+          "Music video directors",
+          "Source: https://www.youtube.com/watch?v=XS088Opj9o0",
+          "Source: https://www.madonna.com/products/frozen",
+          "1998",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Chris Cunningham": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction; Cunningham is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22547",
@@ -13326,7 +13931,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Frozen",
+          "Mojave Desert",
+          "United States",
+          "Filming locations",
+          "Source: https://mlvc.co.uk/tracks/frozen/",
+          "Source: https://www.madonna.com/products/frozen",
+          "Source: https://www.clipland.com/Summary/926778579/",
+          "Source: https://drownedmadonna.com/videos/frozen",
+          "1998",
+          "1990s",
+          "California and US filming locations",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests location of Madonna's music-video shoot rather than standalone geography.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22548",
@@ -13349,7 +13980,31 @@
       "roleCandidates": [
         "Director: Jonas Åkerlund"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Ray of Light",
+          "Director: Jonas Åkerlund",
+          "Music video directors",
+          "Source: https://www.youtube.com/watch?v=x3ov9USxVxY",
+          "Source: https://www.madonna.com/products/single-ray-of-light-single",
+          "1998",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jonas Åkerlund": "exclude_answer_giveaway"
+        },
+        "reason": "Direct Madonna music-video direction; Åkerlund is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22549",
@@ -13371,7 +14026,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Ray of Light",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/ray-of-light",
+          "Source: https://www.madonna.com/products/single-ray-of-light-single",
+          "Source: https://www.officialcharts.com/songs/madonna-ray-of-light/",
+          "1998",
+          "1990s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests UK chart peak of title track, not album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22550",
@@ -13392,7 +14072,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Ray of Light",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/single-ray-of-light-single",
+          "1998",
+          "1990s",
+          "US Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests US Hot 100 peak of single, not album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22551",
@@ -13414,7 +14118,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Ray of Light",
+          "MTV Video Music Awards",
+          "Award winners",
+          "1998",
+          "1990s",
+          "Source: https://www.madonna.com/products/single-ray-of-light-single",
+          "Music video awards",
+          "Awards: MTV VMAs",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests total awards won by specified music video at ceremony.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22552",
@@ -13438,7 +14165,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Album: Ray of Light",
+          "Grammy Awards",
+          "Best Pop Album",
+          "Award winners",
+          "1999",
+          "1990s",
+          "Source: https://www.grammy.com/albums/ray-of-light/",
+          "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+          "Album awards",
+          "Pop music",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Grammy album award category, rather than the separately awarded single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22553",
@@ -13462,7 +14214,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Ray of Light",
+          "Grammy Awards",
+          "Best Dance Recording",
+          "Award winners",
+          "1999",
+          "1990s",
+          "Source: https://www.madonna.com/products/ray-of-light",
+          "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+          "Dance music",
+          "Recording awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests recording awarded the specified dance Grammy.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22554",
@@ -13485,7 +14262,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Artwork",
+          "Album: Ray of Light",
+          "Designer: Kevin Reagan",
+          "Grammy Awards",
+          "Album packaging",
+          "Art direction",
+          "Source: https://www.madonna.com/products/ray-of-light",
+          "Source: https://www.grammy.com/awards/41st-annual-grammy-awards/",
+          "1999",
+          "1990s",
+          "Art director: Kevin Reagan",
+          "Packaging awards",
+          "Design credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Kevin Reagan": "exclude_answer_giveaway"
+        },
+        "reason": "Tests one credited packaging award recipient; preserve option-dependent question and flag named Reagan answer giveaway.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22555",
@@ -13506,7 +14311,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: Ray of Light",
+          "Song: Mer Girl",
+          "Closing tracks",
+          "Track sequencing",
+          "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+          "1998",
+          "1990s",
+          "Original editions",
+          "Album closing tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests original 13-track album closer, not Japanese bonus-track edition.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22556",
@@ -13532,7 +14361,33 @@
       "roleCandidates": [
         "Musician: Pablo Cook"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Album: Ray of Light",
+          "Song: Swim",
+          "Musician: Pablo Cook",
+          "Flute",
+          "Recording credits",
+          "1998",
+          "1990s",
+          "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+          "Flautist: Pablo Cook",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Pablo Cook": "exclude_answer_giveaway"
+        },
+        "reason": "Direct flute credit on specified track; Cook is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22557",
@@ -13556,7 +14411,33 @@
       "roleCandidates": [
         "Musician: Marc Moreau"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Album: Ray of Light",
+          "Song: Skin",
+          "Musician: Marc Moreau",
+          "Guitar",
+          "Recording credits",
+          "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+          "1998",
+          "1990s",
+          "Guitarist: Marc Moreau",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Marc Moreau": "exclude_answer_giveaway"
+        },
+        "reason": "Direct guitar credit on Skin; Moreau is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22558",
@@ -13578,7 +14459,31 @@
       "roleCandidates": [
         "Songwriter: Rick Nowels"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: The Power of Good-Bye",
+          "Songwriter: Rick Nowels",
+          "Songwriting partnerships",
+          "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+          "1998",
+          "1990s",
+          "Co-subject artist: Rick Nowels",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Rick Nowels": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine writing collaboration; Nowels is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22559",
@@ -13601,7 +14506,32 @@
       "roleCandidates": [
         "Musician: Fergus Gerrand"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Song: Mer Girl",
+          "Musician: Fergus Gerrand",
+          "Percussion",
+          "Recording credits",
+          "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+          "1998",
+          "1990s",
+          "Percussionist: Fergus Gerrand",
+          "Session musicians",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Fergus Gerrand": "exclude_answer_giveaway"
+        },
+        "reason": "Direct percussion credit; Gerrand is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22560",
@@ -13624,7 +14554,32 @@
       "roleCandidates": [
         "Engineer: Ted Jensen"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: Ray of Light",
+          "Engineer: Ted Jensen",
+          "Audio mastering",
+          "Recording credits",
+          "Source: https://www.qobuz.com/us-en/album/ray-of-light-madonna/0093624684763",
+          "1998",
+          "1990s",
+          "Mastering engineer: Ted Jensen",
+          "Original editions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Ted Jensen": "exclude_answer_giveaway"
+        },
+        "reason": "Direct mastering credit on original album, not remaster; Jensen is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22561",
@@ -13647,7 +14602,31 @@
       "roleCandidates": [
         "Director: Walter Stern"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Drowned World/Substitute for Love",
+          "Director: Walter Stern",
+          "Music video directors",
+          "Source: https://www.youtube.com/watch?v=6rsdGjNWiIw",
+          "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
+          "1998",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Walter Stern": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction; Stern is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22562",
@@ -13671,7 +14650,33 @@
       "roleCandidates": [
         "Related act: The San Sebastian Strings"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: Drowned World/Substitute for Love",
+          "Related act: The San Sebastian Strings",
+          "Related song: Why I Follow the Tigers",
+          "Sampling",
+          "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
+          "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493",
+          "1998",
+          "1990s",
+          "Sampled artist: The San Sebastian Strings",
+          "Sampled song: Why I Follow the Tigers",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "The San Sebastian Strings": "exclude_answer_giveaway"
+        },
+        "reason": "Direct sample relationship, but ensemble is answer and cannot be named quiz subject here.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22563",
@@ -13698,7 +14703,38 @@
         "Songwriter: Anita Kerr",
         "Related act: The San Sebastian Strings"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Drowned World/Substitute for Love",
+          "Songwriter: Rod McKuen",
+          "Songwriter: Anita Kerr",
+          "Related act: The San Sebastian Strings",
+          "Sampling",
+          "Source: https://mlvc.co.uk/tracks/drowned-world-substitute-for-love/",
+          "Source: https://musicbrainz.org/release/08dcbc7b-2cd6-3155-bd02-631124dfa493",
+          "1998",
+          "1990s",
+          "Co-subject artist: Rod McKuen",
+          "Co-subject artist: Anita Kerr",
+          "Sampled artist: The San Sebastian Strings",
+          "Sample-derived writing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Rod McKuen": "exclude_answer_giveaway",
+          "Anita Kerr": "exclude_answer_giveaway",
+          "The San Sebastian Strings": "eligible_on_content_review"
+        },
+        "reason": "Tests both co-writers whose source recording was sampled; distinguish sample-derived credit from joint sessions. Both writers are parts of answer; ensemble is substantive source.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22564",
@@ -13721,7 +14757,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Regional releases",
+          "Album: Ray of Light",
+          "Song: Has to Be",
+          "Japan",
+          "Bonus tracks",
+          "International editions",
+          "Source: https://en.wikipedia.org/wiki/Ray_of_Light",
+          "Source: https://store.warnermusic.com.au/ms/products/ray-of-light-cd-2026-japanese-edition",
+          "1998",
+          "1990s",
+          "Japanese releases",
+          "Original editions",
+          "Regional bonus tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests bonus track specific to original Japanese release, not standard album sequence.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22565",
