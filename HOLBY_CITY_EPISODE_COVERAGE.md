@@ -18,7 +18,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
-| 2009 | 3010 | 104 questions · through 25 August |
+| 2009 | 3010 | 117 questions · through 29 September |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
@@ -569,6 +569,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 11 Aug | [S11E43 These Arms of Mine](https://www.tvmaze.com/episodes/232432/holby-city-11x43-these-arms-of-mine) | tv_70635, tv_70636, tv_70637 | Medical cases, Patient deaths, Staff storylines | Confirm exact cardiac procedure and patient’s full name; guest credits outstanding. |
 | 18 Aug | [S11E44 The Blind Side](https://www.tvmaze.com/episodes/232433/holby-city-11x44-the-blind-side) | tv_70638, tv_70639, tv_70640 | Patients, Production, Relationships | Lucy discharged; identify fatal operation patient and specific complication, guest credits. |
 | 25 Aug | [S11E45 Reformation](https://www.tvmaze.com/episodes/232434/holby-city-11x45-reformation) | tv_70641, tv_70642, tv_70643 | Hospital management, Patients, Production | Confirm hearing-impaired patient’s identity and outcome, guest performers. |
+| 01 Sep | [S11E46 Faithful](https://www.tvmaze.com/episodes/232435/holby-city-11x46-faithful) | tv_70644, tv_70645, tv_70646 | Cast, Hospital management, Staff injuries | Jayne departure verified; confirm driver identity and actor, additional case details. |
+| 08 Sep | [S11E47 Long Day's Night](https://www.tvmaze.com/episodes/232436/holby-city-11x47-long-days-night) | tv_70647, tv_70648 | Hospital management, Production | Confirm driver’s name, guest performer, diagnosis and outcome. |
+| 15 Sep | [S11E48 Out of the Woods](https://www.tvmaze.com/episodes/232437/holby-city-11x48-out-of-the-woods) | tv_70649, tv_70650, tv_70651 | Medical cases, Patients, Pregnancy | Confirm precise fracture level and guest cast. |
+| 22 Sep | [S11E49 Spin](https://www.tvmaze.com/episodes/232438/holby-city-11x49-spin) | tv_70652, tv_70653 | Medical education, Medical technology | Confirm patient who befriends Maria and guest performer, additional clinical cases. |
+| 29 Sep | [S11E50 The Cost of Loving](https://www.tvmaze.com/episodes/232439/holby-city-11x50-the-cost-of-loving) | tv_70654, tv_70655, tv_70656 | Medical cases, Production | Confirm Archie’s procedure, high-profile patient’s identity and guest billing. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -646,10 +651,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70632–tv_70643: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70644–tv_70656: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2009, Pack 3010. Continue with Series 11 Episode 46, Faithful, first broadcast 1 September 2009. Next candidate ID is tv_70644.
+2009, Pack 3010. Continue with Series 11 Episode 51, The Uncertainty Principle, first broadcast 6 October 2009. Next candidate ID is tv_70657.
