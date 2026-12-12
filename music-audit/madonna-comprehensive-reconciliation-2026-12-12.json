@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 505 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "All 528 written and one picture metadata records individually reconciled against standard using 11 December audit. Wider legacy search, final QA, image validation and gameplay testing remain pending. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 505,
-    "remaining": 24
+    "reviewed": 529,
+    "remaining": 0
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22765",
+  "nextId": null,
   "records": [
     {
       "id": "music_22260",
@@ -24736,7 +24736,38 @@
       "roleCandidates": [
         "Co-subject: William Orbit"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Beautiful Stranger",
+          "Co-subject: William Orbit",
+          "Grammy Awards",
+          "Award winners",
+          "Film songs",
+          "2000",
+          "2000s",
+          "Source: https://www.madonna.com/products/beautiful-stranger",
+          "Source: https://www.grammy.com/awards/categories/best-song-written-for-a-motion-picture-television-or-other-visual-media/2000/",
+          "Co-subject artist: William Orbit",
+          "Songwriter: William Orbit",
+          "Cross-category: Film",
+          "Film: Austin Powers: The Spy Who Shagged Me",
+          "Songwriting awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "William Orbit": "eligible_on_content_review",
+          "Austin Powers: The Spy Who Shagged Me": "eligible_on_content_review"
+        },
+        "reason": "Tests a shared Grammy songwriting award; both named writers are substantive subjects.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22766",
@@ -24759,7 +24790,34 @@
       "roleCandidates": [
         "Co-subject: Britney Spears"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Me Against the Music",
+          "Co-subject: Britney Spears",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/chart-news/madonna-s-official-top-40-biggest-selling-singles__8266/",
+          "2003",
+          "2000s",
+          "Co-subject artist: Britney Spears",
+          "Featured artist: Madonna",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Britney Spears": "eligible_on_content_review"
+        },
+        "reason": "Direct credited collaboration on Britney Spears's single, not an incidental mention; both artists eligible on content.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22767",
@@ -24783,7 +24841,37 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Popular",
+          "UK singles chart",
+          "Top 10 singles",
+          "Chart records",
+          "2023",
+          "2024",
+          "2020s",
+          "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+          "Co-subject artist: The Weeknd",
+          "Co-subject artist: Playboi Carti",
+          "UK Singles Chart",
+          "Chart milestones",
+          "TV programme: The Idol",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "The Weeknd": "eligible_on_content_review",
+          "Playboi Carti": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's UK chart milestone with the credited three-artist collaboration; the other performers are directly involved.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22768",
@@ -24808,7 +24896,37 @@
         "Co-subject: The Weeknd",
         "Co-subject: Playboi Carti"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Song: Popular",
+          "TV programme: The Idol",
+          "Co-subject: The Weeknd",
+          "Co-subject: Playboi Carti",
+          "Television soundtracks",
+          "Source: https://www.officialcharts.com/chart-news/the-weeknd-madonna-playboi-carti-top-official-trending-chart-with-popular/",
+          "2023",
+          "2020s",
+          "Cross-category: Television",
+          "Co-subject artist: The Weeknd",
+          "Co-subject artist: Playboi Carti",
+          "Soundtrack singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "The Weeknd": "eligible_on_content_review",
+          "Playboi Carti": "eligible_on_content_review",
+          "The Idol": "exclude_answer_giveaway"
+        },
+        "reason": "Tests source television series of the directly credited collaboration; series title is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22769",
@@ -24834,7 +24952,36 @@
         "Co-subject: Dua Lipa",
         "Co-subject: Missy Elliott"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Levitating",
+          "Co-subject: Dua Lipa",
+          "Co-subject: Missy Elliott",
+          "Remixes",
+          "2020",
+          "2020s",
+          "Source: https://www.officialcharts.com/chart-news/dua-lipa-announces-levitating-remix-featuring-madonna-and-missy-elliott__30336/",
+          "Co-subject artist: Dua Lipa",
+          "Co-subject artist: Missy Elliott",
+          "Featured artists",
+          "Dance remixes",
+          "Hip hop",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Dua Lipa": "eligible_on_content_review",
+          "Missy Elliott": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine featured-vocal collaboration on a remix of Dua Lipa's recording; Lipa is directly relevant and Elliott is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22770",
@@ -24860,7 +25007,37 @@
         "Co-subject: Dua Lipa",
         "Co-subject: Missy Elliott"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Levitating",
+          "Album: Club Future Nostalgia",
+          "Co-subject: Dua Lipa",
+          "Co-subject: Missy Elliott",
+          "Remix albums",
+          "Source: https://www.thelineofbestfit.com/news/latest-news/dua-lipa-missy-elliott-madonna-the-blessed-madonna-remix-levitating",
+          "Source: https://store.warnermusic.com.au/products/future-nostalgia-2cd",
+          "2020",
+          "2020s",
+          "Co-subject artist: Dua Lipa",
+          "Co-subject artist: Missy Elliott",
+          "Dance music",
+          "Featured artists",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Dua Lipa": "eligible_on_content_review",
+          "Missy Elliott": "eligible_on_content_review"
+        },
+        "reason": "Tests remix album containing the direct collaboration; both other artists are named contributors.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22771",
@@ -24880,7 +25057,29 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Missing-word titles",
+          "Song: Love Don't Live Here Anymore",
+          "Missing words",
+          "Song titles",
+          "Source: https://www.madonna.com/products/something-to-remember",
+          "1980s",
+          "Cover versions",
+          "Original artist: Rose Royce",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Missing word from a song Madonna recorded; distinguish cover from original recording. Original artist tag is contextual, not automatic named eligibility.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22772",
@@ -24901,7 +25100,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Missing-word titles",
+          "Album: American Life",
+          "Song: Nobody Knows Me",
+          "Missing words",
+          "Song titles",
+          "Source: https://www.madonna.com/products/american-life",
+          "2003",
+          "2000s",
+          "Album tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Missing word from a Madonna album-track title; no lyric quotation involved.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22773",
@@ -24922,7 +25144,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Missing-word titles",
+          "Album: American Life",
+          "Song: Love Profusion",
+          "Missing words",
+          "Song titles",
+          "Source: https://www.madonna.com/products/american-life",
+          "2003",
+          "2000s",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Missing word from a Madonna single title; album context narrows the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22774",
@@ -24943,7 +25188,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Missing-word titles",
+          "Album: MDNA",
+          "Song: Beautiful Killer",
+          "Missing words",
+          "Song titles",
+          "Source: https://www.madonna.com/products/mdna",
+          "2012",
+          "2010s",
+          "Deluxe editions",
+          "Bonus tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Missing word from a bonus-track title, not a lyric.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22775",
@@ -24964,7 +25233,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Missing-word titles",
+          "Album: Rebel Heart",
+          "Song: Borrowed Time",
+          "Missing words",
+          "Song titles",
+          "Source: https://www.madonna.com/products/rebel-heart",
+          "2015",
+          "2010s",
+          "Deluxe editions",
+          "Bonus tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Missing word from a Rebel Heart bonus-track title.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22776",
@@ -24986,7 +25279,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Missing-word titles",
+          "Album: Rebel Heart",
+          "Song: Graffiti Heart",
+          "Deluxe editions",
+          "Missing words",
+          "Song titles",
+          "Source: https://www.madonna.com/products/rebel-heart",
+          "2015",
+          "2010s",
+          "Super deluxe editions",
+          "Bonus tracks",
+          "QA: Answer in question",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "hold_question_wording"
+        },
+        "reason": "The missing word Heart occurs in the album title in the stem; hold for a revised clue in all quiz modes.",
+        "runtimeTest": "pending",
+        "qaHold": "All quiz modes: missing word appears in the album title in the stem. Proposed rewrite: Complete the title of a bonus track on the super deluxe edition of Madonna's 2015 studio album: Graffiti ___ . Check alternatives before release."
+      }
     },
     {
       "id": "music_22777",
@@ -25011,7 +25331,35 @@
       "roleCandidates": [
         "Co-subject: LMFAO"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Album: MDNA",
+          "Song: Give Me All Your Luvin'",
+          "Remix: Party Rock Remix",
+          "Co-subject: LMFAO",
+          "Deluxe editions",
+          "Source: https://www.madonna.com/products/mdna",
+          "Source: https://open.spotify.com/album/10Yq0ZAIq7QWclNqD6ZV3m",
+          "2012",
+          "2010s",
+          "Co-subject artist: LMFAO",
+          "Dance music",
+          "Featured artists",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "LMFAO": "exclude_answer_giveaway"
+        },
+        "reason": "Direct remix feature on the specified deluxe edition; duo name is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22778",
@@ -25037,7 +25385,35 @@
       "roleCandidates": [
         "Remixer: Sickick"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Remixes",
+          "Song: Frozen",
+          "Remixer: Sickick",
+          "TikTok",
+          "Viral recordings",
+          "2021",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
+          "Source: https://www.thefader.com/2022/03/03/fireboy-dml-sickick-remix-madonna-frozen",
+          "Co-subject artist: Sickick",
+          "Remixing credits",
+          "Social media",
+          "Viral remixes",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Sickick": "exclude_answer_giveaway"
+        },
+        "reason": "Direct remix of Madonna's recording; Sickick is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22779",
@@ -25064,7 +25440,36 @@
         "Co-subject: Sickick",
         "Co-subject: Fireboy DML"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Frozen",
+          "Co-subject: Sickick",
+          "Co-subject: Fireboy DML",
+          "Remixes",
+          "2022",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
+          "Source: https://pitchfork.com/news/madonna-teams-with-sickick-and-fireboy-dml-for-new-frozen-remix/",
+          "Co-subject artist: Sickick",
+          "Co-subject artist: Fireboy DML",
+          "Featured artists",
+          "March",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Sickick": "eligible_on_content_review",
+          "Fireboy DML": "exclude_answer_giveaway"
+        },
+        "reason": "Direct three-artist remix version; Sickick is substantive named contributor and Fireboy DML is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22780",
@@ -25092,7 +25497,38 @@
         "Co-subject: Sickick",
         "Co-subject: 070 Shake"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Frozen",
+          "Co-subject: Sickick",
+          "Co-subject: 070 Shake",
+          "Remixes",
+          "2022",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/tagged/may_2022",
+          "Source: https://music.apple.com/us/song/1616198217",
+          "Source: https://musicbrainz.org/release/154ff325-e451-4f9c-b1c5-e05dc4a05184",
+          "Co-subject artist: Sickick",
+          "Co-subject artist: 070 Shake",
+          "Featured artists",
+          "March",
+          "Release dates",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Sickick": "eligible_on_content_review",
+          "070 Shake": "exclude_answer_giveaway"
+        },
+        "reason": "Direct contribution to the specifically dated version; Sickick is substantive and 070 Shake is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22781",
@@ -25116,7 +25552,34 @@
       "roleCandidates": [
         "Co-subject: Saucy Santana"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Material Gworrllllllll",
+          "Co-subject: Saucy Santana",
+          "2022",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news?page=5",
+          "Source: https://www.madonna.com/blogs/news/madonna-saucy-santana-release-material-gworrlllllll",
+          "Co-subject artist: Saucy Santana",
+          "Featured artists",
+          "Hip hop",
+          "August",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Saucy Santana": "exclude_answer_giveaway"
+        },
+        "reason": "Direct collaboration on the specified single; Santana is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22782",
@@ -25140,7 +25603,33 @@
       "roleCandidates": [
         "Co-subject: Tokischa"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Collaborations",
+          "Song: Hung Up",
+          "Co-subject: Tokischa",
+          "Remixes",
+          "2022",
+          "2020s",
+          "Source: https://www.madonna.com/blogs/news/madonna-releases-new-hung-up-remix-featuring-tokischa",
+          "Co-subject artist: Tokischa",
+          "Featured artists",
+          "Latin music",
+          "Remix versions",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Tokischa": "exclude_answer_giveaway"
+        },
+        "reason": "Direct remix collaboration; Tokischa is answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22783",
@@ -25164,7 +25653,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Album: Confessions II",
+          "Grammy Awards",
+          "Best Dance/Electronic Album",
+          "Award nominations",
+          "2027",
+          "2026",
+          "2020s",
+          "Source: https://www.grammy.com/albums/confessions-ii/",
+          "Dance music",
+          "Electronic music",
+          "Album awards",
+          "Award announcements",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests nomination announced in 2026 for the 2027 ceremony, not an award win; retain prior evidence without new factual verification.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22784",
@@ -25190,7 +25706,37 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Song: Bring Your Love",
+          "Grammy Awards",
+          "Best Pop Duo/Group Performance",
+          "Award nominations",
+          "2027",
+          "2026",
+          "2020s",
+          "Source: https://www.grammy.com/songs/bring-your-love/",
+          "Source: https://www.grammy.com/albums/confessions-ii/",
+          "Source: https://www.grammy.com/artists/madonna/5068/",
+          "Co-subject artist: Sabrina Carpenter",
+          "Duets",
+          "Pop music",
+          "Award announcements",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Sabrina Carpenter": "eligible_on_content_review"
+        },
+        "reason": "Tests category of the directly credited duet's nomination, not a win; both performers are substantive. Prior source evidence retained.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22785",
@@ -25217,7 +25763,37 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Album: Confessions II",
+          "Song: I Feel So Free",
+          "Grammy Awards",
+          "Best Dance/Electronic Recording",
+          "Award nominations",
+          "2027",
+          "2026",
+          "2020s",
+          "Source: https://www.grammy.com/songs/i-feel-so-free/",
+          "Source: https://www.grammy.com/albums/confessions-ii/",
+          "Source: https://www.grammy.com/artists/madonna/5068/",
+          "Dance music",
+          "Electronic music",
+          "Recording awards",
+          "Award announcements",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests nominated recording, distinguishing category and announcement year from future ceremony; prior source evidence retained.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22786",
@@ -25242,7 +25818,34 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Album: Confessions II",
+          "Song: Danceteria",
+          "Grammy Awards",
+          "Best Dance Pop Recording",
+          "Award nominations",
+          "2027",
+          "2026",
+          "2020s",
+          "Source: https://www.grammy.com/songs/danceteria/",
+          "Dance pop",
+          "Recording awards",
+          "Award announcements",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests nominated recording in the specified dance-pop category, not the separate dance/electronic category; prior source evidence retained.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22787",
@@ -25268,7 +25871,40 @@
         "Producer: Cirkut",
         "Producer: Andrew Watt"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Danceteria",
+          "Producer: Jacques Lu Cont",
+          "Producer: Cirkut",
+          "Producer: Andrew Watt",
+          "Recording credits",
+          "Source: https://www.grammy.com/songs/danceteria/",
+          "2026",
+          "2020s",
+          "Co-subject artist: Stuart Price",
+          "Alias: Jacques Lu Cont",
+          "Co-subject artist: Cirkut",
+          "Co-subject artist: Andrew Watt",
+          "Production partnerships",
+          "Album: Confessions II",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jacques Lu Cont": "eligible_on_content_review",
+          "Stuart Price": "eligible_on_content_review",
+          "Cirkut": "exclude_answer_giveaway",
+          "Andrew Watt": "exclude_answer_giveaway"
+        },
+        "reason": "Tests two production credits alongside Jacques Lu Cont (Stuart Price); Price is substantively named through alias and either answer producer would reveal part of the pair.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "musicpic_00370",
@@ -25293,7 +25929,58 @@
       "roleCandidates": [
         "Depicted person: Madonna"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Picture Identification",
+          "Picture Round",
+          "Depicted person: Madonna",
+          "Tour: Celebration Tour",
+          "Venue: The O2",
+          "London",
+          "Acoustic guitar",
+          "Concert photography",
+          "2023",
+          "2020s",
+          "Primary subject: Madonna",
+          "Live performances",
+          "UK concerts",
+          "Named subject exclusion: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "exclude_answer_giveaway",
+          "general_picture_round": "pending_image_and_runtime_validation"
+        },
+        "reason": "The pictured person is the correct answer; keep general music/picture identification eligibility provisional but exclude every named Madonna quiz, including aliases. Image rendering, visual identity and source/licence evidence not independently inspected in this tagging pass.",
+        "runtimeTest": "pending",
+        "imageValidation": "pending: underlying image and licence not inspected in this reconciliation"
+      }
     }
-  ]
+  ],
+  "finalPackReview": {
+    "eligibilityTotals": {
+      "eligible_on_content_review": 481,
+      "hold_cross_category": 34,
+      "hold_related_only": 9,
+      "hold_question_wording": 4,
+      "exclude_answer_giveaway": 1
+    },
+    "wordingHolds": [
+      "music_22354",
+      "music_22477",
+      "music_22681",
+      "music_22776"
+    ],
+    "wordingReviews": [
+      "music_22588",
+      "music_22700"
+    ],
+    "legacyReview": "pending",
+    "pictureVisualValidation": "pending",
+    "gameplayValidation": "pending",
+    "signOff": "pending",
+    "notes": "Eligibility is a content proposal, not a tested selector result. Prior tags are preserved as evidence; final implementation must distinguish roles and honour explicit exclusions."
+  }
 }
