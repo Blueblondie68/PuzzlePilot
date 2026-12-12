@@ -19,7 +19,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2007 | 3008 | 209 questions · through 27 December |
 | 2008 | 3009 | 165 questions · through 30 December |
 | 2009 | 3010 | 159 questions · through 29 December |
-| 2010 | 3011 | 90 questions · through 27 July |
+| 2010 | 3011 | 107 questions · through 31 August |
 | 2011 | 3012 | Reserved |
 | 2012 | 3013 | Reserved |
 | 2013 | 3014 | Reserved |
@@ -624,6 +624,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 13 Jul | [S12E41 Secrets You Keep](https://www.tvmaze.com/episodes/232482/holby-city-12x41-secrets-you-keep) | tv_70781, tv_70782, tv_70783 | Family relationships, Fraud, Medical funding | Confirm Ben's full credited identity, operation and guest cast. |
 | 20 Jul | [S12E42 All Cried Out](https://www.tvmaze.com/episodes/232483/holby-city-12x42-all-cried-out) | tv_70784, tv_70785, tv_70786 | Honours, Hospital funding, Staff storylines | Confirm Kate's surname and actor, patient identity and clinical outcome. |
 | 27 Jul | [S12E43 Two in Five Marriages](https://www.tvmaze.com/episodes/232484/holby-city-12x43-two-in-five-marriages) | tv_70787, tv_70788 | Relationships | Confirm detailed clinical cases, guest billing and production credits. |
+| 03 Aug | [S12E44 Dandelions](https://www.tvmaze.com/episodes/232485/holby-city-12x44-dandelions) | tv_70789, tv_70790, tv_70791 | Medical ethics, Production, Relationships | Confirm scan findings, clinical case and guest cast. |
+| 10 Aug | [S12E45 Man with No Name](https://www.tvmaze.com/episodes/232486/holby-city-12x45-man-with-no-name) | tv_70792, tv_70793, tv_70794 | Medical cases, Medical education, Production | Confirm transplant recipients and outcome, other patient identities and guest credits. |
+| 17 Aug | [S12E46 Skipping a Beat](https://www.tvmaze.com/episodes/232487/holby-city-12x46-skipping-a-beat) | tv_70795, tv_70796, tv_70797 | Guest characters, Production, Relationships | Confirm visiting surgeon’s identity and actor, patient cases. |
+| 24 Aug | [S12E47 Transgressions](https://www.tvmaze.com/episodes/232488/holby-city-12x47-transgressions) | tv_70798, tv_70799 | Patients, Relationships | Confirm date patient identity, clinical outcomes and guest billing. |
+| 25 Aug | [S12E48 'Til the Grave](https://www.tvmaze.com/episodes/232489/holby-city-12x48-til-the-grave) | tv_70800, tv_70801, tv_70802 | Medical cases, Medical education | Confirm child patient name, death circumstances and guest cast. |
+| 31 Aug | [S12E49 The Last Day of Summer](https://www.tvmaze.com/episodes/232490/holby-city-12x49-the-last-day-of-summer) | tv_70803, tv_70804, tv_70805 | Friendships, Medical cases, Production | Confirm Ric’s acute diagnosis and patient being operated on, guest credits. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -723,10 +729,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70775–tv_70788: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70789–tv_70805: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2010, Pack 3011. Continue with Series 12 Episode 44, Dandelions, first broadcast 3 August 2010. Next candidate ID is tv_70789.
+2010, Pack 3011. Continue with Series 12 Episode 50, Get Busy Living, first broadcast 7 September 2010. Next candidate ID is tv_70806.
