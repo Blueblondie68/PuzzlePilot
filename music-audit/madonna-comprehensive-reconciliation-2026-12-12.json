@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "status": "Reuse existing 11 December audit; first 145 written records individually reconciled against standard. No factual re-audit or live changes.",
+  "status": "Reuse existing 11 December audit; first 185 written records individually reconciled against standard. No factual re-audit or live changes.",
   "sources": {
     "masterPack": "5f217dc90a78d383d38a68004b8f797861e3ba34",
     "priorAuditPack": "e6b8d4cd36dcdeb9e9423a3817bc686c489fb5ac",
@@ -21,8 +21,8 @@
     "priorTagChanges": 529,
     "nonTagDifferences": 0,
     "stagingMismatches": 0,
-    "reviewed": 145,
-    "remaining": 384
+    "reviewed": 185,
+    "remaining": 344
   },
   "policy": "Preserve previous tags and flags as evidence. Normalize unambiguous tag prefixes only; individual roles and eligibility must be separately reviewed before release. No automatic eligibility for credit or related tags.",
   "knownLegacy": {
@@ -48,7 +48,7 @@
     ],
     "scope": "Earlier index only; wider current bank search pending."
   },
-  "nextId": "music_22405",
+  "nextId": "music_22445",
   "records": [
     {
       "id": "music_22260",
@@ -6921,7 +6921,33 @@
       "roleCandidates": [
         "Director: Herb Ritts"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Cherish",
+          "Director: Herb Ritts",
+          "Music video directors",
+          "Photography",
+          "Source: https://en.wikipedia.org/wiki/Madonna_videography",
+          "Source: https://au.rollingstone.com/music/music-news/the-making-of-madonnas-20-greatest-music-videos-597/",
+          "1989",
+          "1980s",
+          "Photographer: Herb Ritts",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Herb Ritts": "exclude_answer_giveaway"
+        },
+        "reason": "Direct music-video direction; photographer/director is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22406",
@@ -6944,7 +6970,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Live performances",
+          "Song: Express Yourself",
+          "MTV Video Music Awards",
+          "Opening songs",
+          "1989",
+          "1980s",
+          "Source: https://www.youtube.com/watch?v=pehMBaHgpWE",
+          "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
+          "Awards ceremony performances",
+          "Television performances",
+          "Cross-category: Television",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's opening musical performance at the specified awards ceremony.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22407",
@@ -6965,7 +7016,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Singles",
+          "Song: Vogue",
+          "Song: Keep It Together",
+          "B-sides",
+          "Release history",
+          "Source: https://www.madonna.com/products/im-breathless",
+          "1990",
+          "1990s",
+          "Single release planning",
+          "Physical singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the intended B-side pairing, not the eventual commercial configuration.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22408",
@@ -6985,7 +7060,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Hanky Panky",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/im-breathless",
+          "1990",
+          "1990s",
+          "UK Singles Chart",
+          "Soundtrack-related singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Specific UK chart peak of Madonna's single.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22409",
@@ -7006,7 +7104,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "US charts",
+          "Song: Hanky Panky",
+          "Billboard Hot 100",
+          "US singles chart",
+          "Chart positions",
+          "Source: https://www.madonna.com/products/im-breathless",
+          "1990",
+          "1990s",
+          "US Singles Chart",
+          "Soundtrack-related singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "US chart peak distinct from the UK result.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22410",
@@ -7027,7 +7149,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Album tracks",
+          "Album: I'm Breathless",
+          "Song: He's a Man",
+          "Track sequencing",
+          "Opening tracks",
+          "Source: https://www.madonna.com/products/im-breathless",
+          "1990",
+          "1990s",
+          "Album opening tracks",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Original album sequencing, with the opening song as the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22411",
@@ -7048,7 +7193,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Album: I'm Breathless",
+          "Film: Dick Tracy",
+          "Film songs",
+          "Soundtrack contributions",
+          "Source: https://www.madonna.com/products/im-breathless",
+          "1990",
+          "1990s",
+          "Film music",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Dick Tracy": "eligible_on_content_review"
+        },
+        "reason": "Directly tests the overlap between Madonna's album and the film's performed songs.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22412",
@@ -7069,7 +7239,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Album: I'm Breathless",
+          "Film: Dick Tracy",
+          "Song: More",
+          "Film songs",
+          "Source: https://www.madonna.com/products/im-breathless",
+          "1990",
+          "1990s",
+          "Film music",
+          "Cross-category: Film",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Dick Tracy": "eligible_on_content_review"
+        },
+        "reason": "Identifies a Madonna album song used in the film; both music and film are substantive contexts.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22413",
@@ -7092,7 +7287,32 @@
       "priorFlag": "Film production, cast and roles — route to film or dedicated Madonna screen-career coverage (30)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Dick Tracy",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Dick Tracy",
+          "Character: Breathless Mahoney",
+          "Acting career",
+          "Film roles",
+          "1990",
+          "1990s",
+          "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+          "Cross-category: Film",
+          "Actor: Madonna",
+          "Actor-character identification",
+          "Primary subject: Dick Tracy"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Dick Tracy": "eligible_on_content_review"
+        },
+        "reason": "Tests Madonna's feature-film role, not her music; preserve existing cross-category hold.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22414",
@@ -7117,7 +7337,35 @@
         "Related actor: Glenne Headly",
         "Related actor: Warren Beatty"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Dick Tracy",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Film",
+          "Film: Dick Tracy",
+          "Related actor: Glenne Headly",
+          "Related actor: Warren Beatty",
+          "Character: Tess Trueheart",
+          "Film casts",
+          "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+          "1990",
+          "1990s",
+          "Cross-category: Film",
+          "Actor: Warren Beatty",
+          "Actor-character identification",
+          "Primary subject: Dick Tracy"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Dick Tracy": "eligible_on_content_review",
+          "Glenne Headly": "exclude_answer_giveaway",
+          "Warren Beatty": "hold_related_only"
+        },
+        "reason": "Tests Headly's feature-film role; Beatty and Madonna are cast references rather than music collaborators.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22415",
@@ -7141,7 +7389,34 @@
       "roleCandidates": [
         "Related composer: Danny Elfman"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Dick Tracy",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Soundtracks",
+          "Film: Dick Tracy",
+          "Related composer: Danny Elfman",
+          "Film scores",
+          "Orchestral music",
+          "Source: https://moviemusicuk.us/2020/06/11/dick-tracy-danny-elfman/",
+          "Source: https://www.tcm.com/articles/66916/dick-tracy-1990-dick-tracy",
+          "1990",
+          "1990s",
+          "Cross-category: Film",
+          "Composer: Danny Elfman",
+          "Film composers",
+          "Primary subject: Dick Tracy"
+        ],
+        "eligibility": {
+          "Madonna": "hold_related_only",
+          "Dick Tracy": "eligible_on_content_review",
+          "Danny Elfman": "exclude_answer_giveaway"
+        },
+        "reason": "Elfman's orchestral score is distinct from Madonna's performed songs; retain related-only hold.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22416",
@@ -7164,7 +7439,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Film: Dick Tracy",
+          "Song: Sooner or Later (I Always Get My Man)",
+          "Academy Awards",
+          "Best Original Song",
+          "Award winners",
+          "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
+          "Source: https://www.oscars.org/oscars/ceremonies/1991",
+          "Film music",
+          "Cross-category: Film",
+          "1990",
+          "1990s",
+          "Songwriting awards",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Dick Tracy": "eligible_on_content_review"
+        },
+        "reason": "Directly tests a song performed by Madonna; distinguish song's award from personal Oscar credit.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22417",
@@ -7189,7 +7492,36 @@
       "roleCandidates": [
         "Songwriter: Stephen Sondheim"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Film: Dick Tracy",
+          "Song: Sooner or Later (I Always Get My Man)",
+          "Songwriter: Stephen Sondheim",
+          "Academy Awards",
+          "Best Original Song",
+          "Source: https://www.oscars.org/oscars/ceremonies/1991/R",
+          "Source: https://www.oscars.org/oscars/ceremonies/1991",
+          "Cross-category: Film",
+          "Co-subject artist: Stephen Sondheim",
+          "Film music",
+          "Songwriting awards",
+          "1990s",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Stephen Sondheim": "exclude_answer_giveaway",
+          "Dick Tracy": "eligible_on_content_review"
+        },
+        "reason": "Awarded songwriter of a song performed by Madonna; direct musical link, but Sondheim's name is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22418",
@@ -7211,7 +7543,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Recording studios",
+          "Album: I'm Breathless",
+          "Recording studio: Ocean Way Studios",
+          "Recording studio: Johnny Yuma Recording",
+          "Los Angeles",
+          "Recording credits",
+          "Source: https://catalog.rockhall.com/rrhof-ais/Details/fullCatalogue/200018847",
+          "1990",
+          "1990s",
+          "Studio recording",
+          "Album credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the second credited recording studio, not general Los Angeles geography.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22419",
@@ -7234,7 +7591,33 @@
       "roleCandidates": [
         "Co-subject: Patrick Leonard"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Hanky Panky",
+          "Co-subject: Patrick Leonard",
+          "Songwriting partnerships",
+          "Source: https://musicbrainz.org/release/8a842b28-28a4-4e5b-8fd7-7db736dd21d2",
+          "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963",
+          "1990",
+          "1990s",
+          "Co-subject artist: Patrick Leonard",
+          "Songwriter: Patrick Leonard",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Patrick Leonard": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine co-writing partnership; Leonard is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22420",
@@ -7258,7 +7641,35 @@
       "roleCandidates": [
         "Co-subject: Shep Pettibone"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Songwriting",
+          "Song: Vogue",
+          "Co-subject: Shep Pettibone",
+          "Songwriting partnerships",
+          "Co-production",
+          "Source: https://madonnaunderground.com/madonna-live/album-promo/im-breathless/",
+          "Source: https://www.qobuz.com/us-en/album/im-breathless-madonna/0075992620963",
+          "1990",
+          "1990s",
+          "Co-subject artist: Shep Pettibone",
+          "Songwriter: Shep Pettibone",
+          "Producer: Shep Pettibone",
+          "Co-writing",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Shep Pettibone": "exclude_answer_giveaway"
+        },
+        "reason": "Genuine co-writing and production partnership; Pettibone is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22421",
@@ -7279,7 +7690,31 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Blond Ambition World Tour",
+          "Working titles",
+          "Tour history",
+          "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
+          "Source: https://en.wikipedia.org/wiki/Like_a_Prayer_(album)",
+          "1990",
+          "1990s",
+          "Tour planning",
+          "Tour names",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests earlier proposed tour name rather than identifying the song or album.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22422",
@@ -7303,7 +7738,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Blond Ambition World Tour",
+          "Makuhari",
+          "Chiba",
+          "Japan",
+          "Tour opening shows",
+          "1990",
+          "1990s",
+          "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm",
+          "Live performances",
+          "Tour locations",
+          "International concerts",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests opening location of Madonna's specified tour.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22423",
@@ -7328,7 +7789,33 @@
       "roleCandidates": [
         "Related act: Technotronic"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Blond Ambition World Tour",
+          "Related act: Technotronic",
+          "Support acts",
+          "Dance music",
+          "1990",
+          "1990s",
+          "Source: https://mad-eyes.net/tours/blond-ambition-tour/schedule.htm",
+          "Related artist: Technotronic",
+          "Tour support: Technotronic",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Technotronic": "exclude_answer_giveaway"
+        },
+        "reason": "Direct support slot on Madonna's tour; Technotronic is the answer, not eligible for its own named quiz on this item.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22424",
@@ -7351,7 +7838,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Concert films",
+          "Tour: Blond Ambition World Tour",
+          "Nice",
+          "France",
+          "LaserDisc",
+          "Video releases",
+          "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/",
+          "Source: https://drownedmadonna.com/home-videos/blond-ambition-world-tour-live",
+          "1990",
+          "1990s",
+          "Cross-category: Film",
+          "Concert recordings",
+          "Home video",
+          "Filming locations",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct Madonna performance filmed for LaserDisc, not a general French geography question.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22425",
@@ -7375,7 +7890,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Awards",
+          "Grammy Awards",
+          "Best Music Video, Long Form",
+          "Award winners",
+          "Career milestones",
+          "1992",
+          "1990s",
+          "Source: https://www.grammy.com/news/grammy-rewind-watch-madonna-win-best-pop-album-ray-light-1999/",
+          "Source: https://www.grammy.com/awards/34th-annual-grammy-awards/",
+          "Music video awards",
+          "Long-form music videos",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests category of Madonna's first Grammy; distinguish award category from title of winning work.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22426",
@@ -7399,7 +7939,35 @@
       "roleCandidates": [
         "Director: Alek Keshishian"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Documentaries",
+          "Film: In Bed with Madonna",
+          "Director: Alek Keshishian",
+          "Documentary directors",
+          "Concert documentaries",
+          "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
+          "Source: https://catalog.afi.com/Catalog/MovieDetails/58912",
+          "1991",
+          "1990s",
+          "Cross-category: Film",
+          "Music documentaries",
+          "Film: Madonna: Truth or Dare",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Alek Keshishian": "exclude_answer_giveaway",
+          "In Bed with Madonna": "eligible_on_content_review"
+        },
+        "reason": "Direct documentary of Madonna's touring career; director is the answer. Preserve European title and add alternate title for routing.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22427",
@@ -7422,7 +7990,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Documentaries",
+          "Film: In Bed with Madonna",
+          "Cinema releases",
+          "Concert documentaries",
+          "1991",
+          "1990s",
+          "Source: https://en.wikipedia.org/wiki/Blond_Ambition_World_Tour",
+          "Source: https://catalog.afi.com/Catalog/MovieDetails/58912",
+          "Cross-category: Film",
+          "Music documentaries",
+          "Film: Madonna: Truth or Dare",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "In Bed with Madonna": "eligible_on_content_review"
+        },
+        "reason": "Cinema release year of Madonna's concert documentary; direct career coverage.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22428",
@@ -7445,7 +8039,32 @@
       "roleCandidates": [
         "Related person: Christopher Ciccone"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Blond Ambition World Tour",
+          "Related person: Christopher Ciccone",
+          "Artistic directors",
+          "Tour production",
+          "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+          "1990",
+          "1990s",
+          "Artistic director: Christopher Ciccone",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Christopher Ciccone": "exclude_answer_giveaway"
+        },
+        "reason": "Direct tour artistic-direction credit; Christopher Ciccone is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22429",
@@ -7468,7 +8087,33 @@
       "roleCandidates": [
         "Musician: Jai Winding"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Blond Ambition World Tour",
+          "Musician: Jai Winding",
+          "Musical directors",
+          "Keyboards",
+          "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+          "1990",
+          "1990s",
+          "Musical director: Jai Winding",
+          "Keyboardist: Jai Winding",
+          "Tour personnel",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jai Winding": "exclude_answer_giveaway"
+        },
+        "reason": "Tests credited musical director of the tour; Winding is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22430",
@@ -7494,7 +8139,36 @@
         "Musician: Darryl Jones",
         "Related act: The Rolling Stones"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Tour: Blond Ambition World Tour",
+          "Musician: Darryl Jones",
+          "Related act: The Rolling Stones",
+          "Bass guitar",
+          "Touring musicians",
+          "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+          "Source: https://darryljones.com/biography/",
+          "1990",
+          "1990s",
+          "Bassist: Darryl Jones",
+          "Related artist: The Rolling Stones",
+          "Tour personnel",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Darryl Jones": "exclude_answer_giveaway",
+          "The Rolling Stones": "hold_related_only"
+        },
+        "reason": "Jones's Madonna tour role is directly tested; later Rolling Stones association is an identifying clue, not a joint performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22431",
@@ -7517,7 +8191,32 @@
       "roleCandidates": [
         "Musician: Jonathan Moffett"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Tour: Blond Ambition World Tour",
+          "Musician: Jonathan Moffett",
+          "Drums",
+          "Touring musicians",
+          "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+          "1990",
+          "1990s",
+          "Drummer: Jonathan Moffett",
+          "Tour personnel",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jonathan Moffett": "exclude_answer_giveaway"
+        },
+        "reason": "Direct touring drum credit, with the musician as answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22432",
@@ -7540,7 +8239,32 @@
       "roleCandidates": [
         "Musician: Luis Conte"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Musicians",
+          "Tour: Blond Ambition World Tour",
+          "Musician: Luis Conte",
+          "Percussion",
+          "Touring musicians",
+          "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+          "1990",
+          "1990s",
+          "Percussionist: Luis Conte",
+          "Tour personnel",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Luis Conte": "exclude_answer_giveaway"
+        },
+        "reason": "Direct touring percussion credit; Conte is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22433",
@@ -7563,7 +8287,35 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Costumes",
+          "Tour: Blond Ambition World Tour",
+          "Costume designer: Jean Paul Gaultier",
+          "Stage costumes",
+          "Fashion",
+          "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
+          "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+          "Source: https://www.vogue.com/article/madonna-blonde-ambition-jean-paul-gaultier-cone-bra",
+          "1990",
+          "1990s",
+          "Cross-category: Fashion",
+          "Live performances",
+          "Stage wardrobe",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jean Paul Gaultier": "exclude_answer_giveaway"
+        },
+        "reason": "Stage costume design is part of Madonna's live show; designer's name is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22434",
@@ -7587,7 +8339,34 @@
       "roleCandidates": [
         "Director: Vincent Paterson"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Blond Ambition World Tour",
+          "Director: Vincent Paterson",
+          "Choreography",
+          "Tour production",
+          "Source: https://drownedmadonna.com/tours/blond-ambition-tour",
+          "Source: https://www.mad-eyes.net/tours/blond-ambition-tour/crew.htm",
+          "1990",
+          "1990s",
+          "Choreographer: Vincent Paterson",
+          "Tour direction",
+          "Live performances",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Vincent Paterson": "exclude_answer_giveaway"
+        },
+        "reason": "Direct staging and choreography credit; Paterson is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22435",
@@ -7609,7 +8388,34 @@
       "priorFlag": "Other cross-category material — review routing (9)",
       "priorMadonnaEligibility": "hold_cross_category",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Tours",
+          "Tour: Blond Ambition World Tour",
+          "Related brand: Pioneer",
+          "Tour sponsorship",
+          "Electronics",
+          "Source: https://www.classicpopmag.com/features/madonna-blond-ambition-tour/",
+          "Source: https://www.latimes.com/archives/la-xpm-1990-12-15-ca-5774-story.html",
+          "1990",
+          "1990s",
+          "Cross-category: Advertising",
+          "Brand: Pioneer",
+          "Commercial sponsorship",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "hold_cross_category",
+          "Pioneer": "exclude_answer_giveaway"
+        },
+        "reason": "Tests a tour's commercial sponsor, not a recording or performance. Hold named music eligibility for cross-category routing.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22436",
@@ -7631,7 +8437,32 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Compilations",
+          "Album: The Immaculate Collection",
+          "Song: Justify My Love",
+          "Song: Rescue Me",
+          "Compilation albums",
+          "New recordings",
+          "Source: https://www.madonna.com/products/the-immaculate-collection",
+          "1990",
+          "1990s",
+          "Greatest hits albums",
+          "Compilation track listings",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests both new recordings on the original compilation, with paired answer intact.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22437",
@@ -7653,7 +8484,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Album: The Immaculate Collection",
+          "UK albums chart",
+          "Number-one albums",
+          "Chart duration",
+          "Source: https://www.officialcharts.com/chart-news/madonnas-official-biggest-selling-albums__26462/",
+          "Source: https://www.madonna.com/products/the-immaculate-collection",
+          "1990",
+          "1990s",
+          "UK Albums Chart",
+          "UK number ones",
+          "Compilation albums",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Original UK number-one chart duration of Madonna's compilation.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22438",
@@ -7676,7 +8533,33 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: The Immaculate Collection",
+          "Audio technology: QSound",
+          "Audio mixing",
+          "Spatial audio",
+          "Remixes",
+          "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+          "Source: https://mlvc.co.uk/immaculate-story/",
+          "1990",
+          "1990s",
+          "Compilation albums",
+          "Recording technology",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Specific audio production technology applied to Madonna's compilation, not general technology trivia.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22439",
@@ -7700,7 +8583,33 @@
       "roleCandidates": [
         "Producer: Lenny Kravitz"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Justify My Love",
+          "Producer: Lenny Kravitz",
+          "Recording credits",
+          "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+          "Source: https://drownedmadonna.com/singles/justify-my-love",
+          "Source: https://www.madonna.com/products/justify-my-love",
+          "1990",
+          "1990s",
+          "Co-subject artist: Lenny Kravitz",
+          "Production credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Lenny Kravitz": "exclude_answer_giveaway"
+        },
+        "reason": "Direct production contribution by Kravitz, who is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22440",
@@ -7725,7 +8634,35 @@
       "roleCandidates": [
         "Related act: Public Enemy"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Samples",
+          "Song: Justify My Love",
+          "Related act: Public Enemy",
+          "Related song: Security of the First World",
+          "Sampling",
+          "Hip hop",
+          "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+          "Source: https://drownedmadonna.com/singles/justify-my-love",
+          "1990",
+          "1990s",
+          "Sampled artist: Public Enemy",
+          "Sampled song: Security of the First World",
+          "Cross-category: Hip hop",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Public Enemy": "eligible_on_content_review"
+        },
+        "reason": "Tests the specific Public Enemy recording sampled in Madonna's track. Direct sample relationship, not a live or studio collaboration; eligible for both named artists since song title is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22441",
@@ -7748,7 +8685,31 @@
       "roleCandidates": [
         "Director: Jean-Baptiste Mondino"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Music videos",
+          "Song: Justify My Love",
+          "Director: Jean-Baptiste Mondino",
+          "Music video directors",
+          "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+          "Source: https://drownedmadonna.com/singles/justify-my-love",
+          "1990",
+          "1990s",
+          "Directing credits",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Jean-Baptiste Mondino": "exclude_answer_giveaway"
+        },
+        "reason": "Direct Madonna music-video direction; director is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22442",
@@ -7771,7 +8732,32 @@
       "roleCandidates": [
         "Co-subject: Shep Pettibone"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Song: Rescue Me",
+          "Co-subject: Shep Pettibone",
+          "Co-production",
+          "Recording credits",
+          "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+          "1990s",
+          "Co-subject artist: Shep Pettibone",
+          "Producer: Shep Pettibone",
+          "Production partnerships",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Shep Pettibone": "exclude_answer_giveaway"
+        },
+        "reason": "Direct production partnership with Madonna; Pettibone is the answer.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22443",
@@ -7796,7 +8782,33 @@
       "roleCandidates": [
         "Engineer: Ted Jensen"
       ],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "Production",
+          "Album: The Immaculate Collection",
+          "Engineer: Ted Jensen",
+          "Recording studio: Sterling Sound",
+          "Audio mastering",
+          "1990",
+          "1990s",
+          "Source: https://drownedmadonna.com/albums/the-immaculate-collection",
+          "Mastering engineer: Ted Jensen",
+          "Original editions",
+          "Studio mastering",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review",
+          "Ted Jensen": "exclude_answer_giveaway"
+        },
+        "reason": "Tests mastering credit for the original 1990 edition, not a subsequent remaster.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22444",
@@ -7817,7 +8829,30 @@
       "priorFlag": null,
       "priorMadonnaEligibility": "not_explicitly_flagged",
       "roleCandidates": [],
-      "individualReconciliation": null
+      "individualReconciliation": {
+        "primarySubject": "Madonna",
+        "proposedTags": [
+          "Music",
+          "Madonna",
+          "Artist: Madonna",
+          "UK charts",
+          "Song: Justify My Love",
+          "UK singles chart",
+          "Chart positions",
+          "Source: https://www.officialcharts.com/chart-news/madonna-celebrates-landmark-64th-uk-top-10-single-and-first-in-15-years/",
+          "Source: https://www.officialcharts.com/songs/madonna-justify-my-love/",
+          "1990s",
+          "UK Singles Chart",
+          "Singles",
+          "Primary subject: Madonna",
+          "US music"
+        ],
+        "eligibility": {
+          "Madonna": "eligible_on_content_review"
+        },
+        "reason": "Tests the UK chart peak of Madonna's single, not US performance.",
+        "runtimeTest": "pending"
+      }
     },
     {
       "id": "music_22445",
