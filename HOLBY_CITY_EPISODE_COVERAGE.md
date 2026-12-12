@@ -17,7 +17,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2005 | 3006 | 241 questions · through 27 December |
 | 2006 | 3007 | 237 questions · through 28 December |
 | 2007 | 3008 | 209 questions · through 27 December |
-| 2008 | 3009 | 26 questions · through 26 February |
+| 2008 | 3009 | 42 questions · through 25 March |
 | 2009 | 3010 | Reserved |
 | 2010 | 3011 | Reserved |
 | 2011 | 3012 | Reserved |
@@ -486,6 +486,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 12 Feb | [S10E18 The Extra Mile](https://www.tvmaze.com/episodes/232354/holby-city-10x18-the-extra-mile) | tv_70393, tv_70394, tv_70395 | Investigation, Medical cases | Verify the lumpectomy patient’s identity and treatment outcome. |
 | 19 Feb | [S10E19 Complications Ensue](https://www.tvmaze.com/episodes/232355/holby-city-10x19-complications-ensue) | tv_70396, tv_70397, tv_70398 | Career, Staff storylines | Verify patient cases and precise employment terms for Jac and Kyla. |
 | 26 Feb | [S10E20 On a Mission](https://www.tvmaze.com/episodes/232356/holby-city-10x20-on-a-mission) | tv_70399, tv_70400 | Career, Production | Verify Jac’s individual surgical case, patient recovery and guest credits. |
+| 04 Mar | [S10E21 We Serve All Who Come to Us](https://www.tvmaze.com/episodes/232357/holby-city-10x21-we-serve-all-who-come-to-us) | tv_70401, tv_70402, tv_70403 | Production, Staff storylines | Verify individual clinical cases and cast. |
+| 11 Mar | [S10E22 No Cars Go](https://www.tvmaze.com/episodes/232358/holby-city-10x22-no-cars-go) | tv_70404, tv_70405, tv_70406, tv_70407 | Medical cases, Relationships, Staff storylines | Verify Chloe’s postoperative outcome and Grace’s exact clinical progression. |
+| 12 Mar | [S10E23 Long Dark Night](https://www.tvmaze.com/episodes/232359/holby-city-10x23-long-dark-night) | tv_70408, tv_70409 | Family, Production | Verify clinical outcome for Grace and other patients and original guest credits. |
+| 18 Mar | [S10E24 Hour Nightmare](https://www.tvmaze.com/episodes/232360/holby-city-10x24-hour-nightmare) | tv_70410, tv_70411, tv_70412, tv_70413 | Arrivals, Crossovers, Music, Patient outcomes | Verify HolbyBlue crossover cast names and original billing of new nurse’s name. |
+| 25 Mar | [S10E25 Love Will Tear Us Apart](https://www.tvmaze.com/episodes/232361/holby-city-10x25-love-will-tear-us-apart) | tv_70414, tv_70415, tv_70416 | Production, Relationships | Verify the patient involved in Maddy’s surgical mistake and clinical recovery. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -525,10 +530,12 @@ RTS nomination for graphic design of the titles: tv_68819.
 
 12 December 2026 · tv_70389–tv_70400: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
 
+12 December 2026 · tv_70401–tv_70416: individual primary programme, episode, year, decade, people, medical, relationship, location, music and production tags reviewed as applicable. Related people and locations distinguished from primary programme. Programme and episode selection expose no correct answer. Answer-identifying related tags must be excluded from subject selection; runtime testing pending.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2008, Pack 3009. Continue with Series 10 Episode 21, We Serve All Who Come to Us, first broadcast 4 March 2008. Next candidate ID is tv_70401.
+2008, Pack 3009. Continue with Series 10 Episode 26, All This Useless Beauty, first broadcast 1 April 2008. Next candidate ID is tv_70417.
