@@ -33563,7 +33563,7 @@
         "runtimeTest": "pending"
       }
     ],
-    "status": "Targeted semantic shortlist and legacy pair decisions staged; final sign-off withheld.",
+    "status": "All 110 shortlisted lexical pairs adjudicated at content level; final sign-off withheld.",
     "outstanding": [
       "Run wider title-only and related-person search and compare post-archive master additions.",
       "Independent factual/semantic, image/licence, integration and runtime checks pending.",
@@ -33572,7 +33572,7 @@
       "Continue targeted title-only searches, including other John/Taupin compositions, covers and cross-category records; reconcile semantic duplicates before integration.",
       "Official Charts credits Ghetto Gospel to 2Pac featuring Elton John; distinguish a credited sampled performance from a new duet. Reconcile eligibility across all six records and Pack 840 before deployment. Common-title cases remain unscreened in this batch.",
       "Complete semantic comparison of differently worded or reversed questions beyond same-answer shortlist; 236-candidate targeted title scan did not cover entire catalogue.",
-      "Adjudicate remaining lexical cross-pair candidates and expand semantic search beyond legacy vs written; resolve original Written in the Stars credit and Goodbye Yellow Brick Road album/song wording. Implement and test recording-group rotation only after deployment is available."
+      "101 cross-pair candidates adjudicated; expand semantic search beyond legacy vs written; resolve original Written in the Stars credit and Goodbye Yellow Brick Road album/song wording. Implement and test recording-group rotation only after deployment is available."
     ],
     "sourceReconciliation": {
       "date": "2026-12-12",
@@ -34422,7 +34422,824 @@
           "note": "Album, remix and chart peak distinct."
         }
       ],
-      "limitations": "Lexical shortlist can miss paraphrases, accents, aliases and one-word titles. Cross candidates are retained for further manual adjudication; not all independently fact-checked. Pack 840 picture records and unrelated bank records not part of this comparison. Rotation proposals not implemented or runtime tested."
+      "limitations": "Lexical shortlist can miss paraphrases, accents, aliases and one-word titles. Cross candidates are retained for further manual adjudication; not all independently fact-checked. Pack 840 picture records and unrelated bank records not part of this comparison. Rotation proposals not implemented or runtime tested.",
+      "crossPairAdjudication": {
+        "date": "2026-12-12",
+        "reviewedCount": 101,
+        "confirmedDuplicateFacts": 0,
+        "decisions": [
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21660",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests anniversary outtake.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21664",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests abandoned session country.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21665",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests working album title.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21666",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests replacement engineer.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21667",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests mixing studio.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21668",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests orchestral arranger.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21669",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests simulated crowd track.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21671",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests tambourine overdub track.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21672",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests US album chart duration.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21673",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests closing track.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_21782",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests later French recording milestone.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_22073",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests 2018 cover band.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_22085",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests farewell tour opening city.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_22129",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests farewell tour final venue.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_22135",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests tour wardrobe designer.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0068",
+            "pack840Id": "music_22136",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer released the 1973 album \"Goodbye Yellow Brick Road\"? [Elton John]; Pack 840 tests tour book foreword.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0293",
+            "pack840Id": "music_21652",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Rocket Man? [Elton John]; Pack 840 tests US single B-side.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0293",
+            "pack840Id": "music_22230",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Rocket Man? [Elton John]; Pack 840 tests original UK chart peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21660",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests anniversary outtake.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21664",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests abandoned album session country.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21665",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests working album title.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21666",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests replacement engineer.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21667",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests mixing studio.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21668",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests orchestral arranger.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21669",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests simulated crowd track.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21671",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests tambourine overdub track.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21672",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests album chart duration.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21673",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests album closing track.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_21782",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests later French recording milestone.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_22073",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests 2018 cover band.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_22085",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests farewell tour opening city.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_22129",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests farewell tour final venue.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_22135",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests tour wardrobe designer.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0294",
+            "pack840Id": "music_22136",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Goodbye Yellow Brick Road? [Elton John]; Pack 840 tests tour book foreword.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0386",
+            "pack840Id": "music_21964",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Saturday Night's Alright for Fighting? [Elton John]; Pack 840 tests 2000 live duet partner.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0425",
+            "pack840Id": "music_21869",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded I'm Still Standing? [Elton John]; Pack 840 tests 1985 Live Aid opening track.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_0425",
+            "pack840Id": "music_22233",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded I'm Still Standing? [Elton John]; Pack 840 tests 1983 UK chart peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3782",
+            "pack840Id": "music_21788",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Little Jeannie'? [Elton John]; Pack 840 tests US Hot 100 peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3782",
+            "pack840Id": "music_22158",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Little Jeannie'? [Elton John]; Pack 840 tests B-side identification.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3783",
+            "pack840Id": "music_21800",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Blue Eyes'? [Elton John]; Pack 840 tests Adult Contemporary number-one single.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3783",
+            "pack840Id": "music_22050",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Blue Eyes'? [Elton John]; Pack 840 tests Elizabeth Taylor tribute performance.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3783",
+            "pack840Id": "music_22051",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Blue Eyes'? [Elton John]; Pack 840 tests replacement residency song.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3783",
+            "pack840Id": "music_22208",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Blue Eyes'? [Elton John]; Pack 840 tests UK chart peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3784",
+            "pack840Id": "music_21810",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'I Guess That's Why They Call It the Blues'? [Elton John]; Pack 840 tests US Hot 100 peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3784",
+            "pack840Id": "music_21811",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'I Guess That's Why They Call It the Blues'? [Elton John]; Pack 840 tests harmonica player.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3784",
+            "pack840Id": "music_21965",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'I Guess That's Why They Call It the Blues'? [Elton John]; Pack 840 tests 2000 live duet partner.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3784",
+            "pack840Id": "music_22069",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'I Guess That's Why They Call It the Blues'? [Elton John]; Pack 840 tests 2018 cover artist.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3785",
+            "pack840Id": "music_21817",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Sad Songs (Say So Much)'? [Elton John]; Pack 840 tests advertising brand.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3785",
+            "pack840Id": "music_21966",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Sad Songs (Say So Much)'? [Elton John]; Pack 840 tests 2000 live duet partner.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3785",
+            "pack840Id": "music_22207",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Sad Songs (Say So Much)'? [Elton John]; Pack 840 tests UK chart peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3788",
+            "pack840Id": "music_21853",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Healing Hands'? [Elton John]; Pack 840 tests original B-side.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_3788",
+            "pack840Id": "music_21874",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded 'Healing Hands'? [Elton John]; Pack 840 tests double A-side charity beneficiary.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_6452",
+            "pack840Id": "music_21890",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer recorded 'Simple Life'? [Elton John]; Pack 840 tests US chart longevity milestone.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_6453",
+            "pack840Id": "music_21761",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer recorded 'Can You Feel the Love Tonight'? [Elton John]; Pack 840 tests unrelated 1979 song chart peak.",
+            "sharedContextRotation": false,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_6453",
+            "pack840Id": "music_22187",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer recorded 'Can You Feel the Love Tonight'? [Elton John]; Pack 840 tests unrelated song Grammy nomination.",
+            "sharedContextRotation": false,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_6456",
+            "pack840Id": "music_21930",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer recorded 'Something About the Way You Look Tonight'? [Elton John]; Pack 840 tests 1997 Adult Contemporary chart achievement.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_6656",
+            "pack840Id": "music_21944",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which singer recorded 'Written in the Stars'? [Elton John]; Pack 840 tests duet Adult Contemporary peak; legacy artist-credit wording still held.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_8648",
+            "pack840Id": "music_21736",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Sorry Seems to Be the Hardest Word? [Blue feat. Elton John]; Pack 840 tests original solo single from Blue Moves.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_8648",
+            "pack840Id": "music_21743",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Sorry Seems to Be the Hardest Word? [Blue feat. Elton John]; Pack 840 tests original solo recording bassist.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_8648",
+            "pack840Id": "music_22074",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Sorry Seems to Be the Hardest Word? [Blue feat. Elton John]; Pack 840 tests 2018 cover artist.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_8648",
+            "pack840Id": "music_22196",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Sorry Seems to Be the Hardest Word? [Blue feat. Elton John]; Pack 840 tests Ray Charles duet partner.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_8648",
+            "pack840Id": "music_22205",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Sorry Seems to Be the Hardest Word? [Blue feat. Elton John]; Pack 840 tests 2002 duet production team.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_8648",
+            "pack840Id": "music_22245",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist recorded Sorry Seems to Be the Hardest Word? [Blue feat. Elton John]; Pack 840 tests original solo US chart peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12330",
+            "pack840Id": "music_21648",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which album features \"Rocket Man\" by Elton John? [Honky Château]; Pack 840 tests different album track mandolin contribution.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12360",
+            "pack840Id": "music_21687",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Captain Fantastic and the Brown Dirt Cowboy\"? [Elton John]; Pack 840 tests original booklets.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12360",
+            "pack840Id": "music_21688",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Captain Fantastic and the Brown Dirt Cowboy\"? [Elton John]; Pack 840 tests UK album peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12360",
+            "pack840Id": "music_21690",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Captain Fantastic and the Brown Dirt Cowboy\"? [Elton John]; Pack 840 tests full album performance venue.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12360",
+            "pack840Id": "music_21718",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Captain Fantastic and the Brown Dirt Cowboy\"? [Elton John]; Pack 840 tests first composition for album.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12360",
+            "pack840Id": "music_21988",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Captain Fantastic and the Brown Dirt Cowboy\"? [Elton John]; Pack 840 tests 2006 sequel album relationship.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12360",
+            "pack840Id": "music_22186",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Captain Fantastic and the Brown Dirt Cowboy\"? [Elton John]; Pack 840 tests Grammy nomination.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12360",
+            "pack840Id": "music_22241",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Captain Fantastic and the Brown Dirt Cowboy\"? [Elton John]; Pack 840 tests US number-one debut milestone.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12360",
+            "pack840Id": "music_22242",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Captain Fantastic and the Brown Dirt Cowboy\"? [Elton John]; Pack 840 tests orchestral arranger.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_21734",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests first Rocket label studio album.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_21735",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests UK and US album peaks.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_21736",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests first single.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_21737",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests penultimate instrumental.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_21739",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests basic recording city.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_21740",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests opening instrumental composer.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_21741",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests horn arrangers.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_21742",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests studio jam track.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_22223",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests 2021 sample source track.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_12370",
+            "pack840Id": "music_22246",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Which artist released the album \"Blue Moves\"? [Elton John]; Pack 840 tests Toronto recording studio.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13811",
+            "pack840Id": "music_21744",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with Elton John on \"Don't Go Breaking My Heart\" (1976)? [Kiki Dee]; Pack 840 tests original UK number-one duration.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13811",
+            "pack840Id": "music_21745",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with Elton John on \"Don't Go Breaking My Heart\" (1976)? [Kiki Dee]; Pack 840 tests original recording instrument.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13811",
+            "pack840Id": "music_21746",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with Elton John on \"Don't Go Breaking My Heart\" (1976)? [Kiki Dee]; Pack 840 tests Ivor Novello award category.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13811",
+            "pack840Id": "music_21747",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with Elton John on \"Don't Go Breaking My Heart\" (1976)? [Kiki Dee]; Pack 840 tests 1988 animated performance partner.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13811",
+            "pack840Id": "music_21748",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with Elton John on \"Don't Go Breaking My Heart\" (1976)? [Kiki Dee]; Pack 840 tests Taupin pen name.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13811",
+            "pack840Id": "music_22072",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with Elton John on \"Don't Go Breaking My Heart\" (1976)? [Kiki Dee]; Pack 840 tests 2018 cover performers.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13811",
+            "pack840Id": "music_22127",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with Elton John on \"Don't Go Breaking My Heart\" (1976)? [Kiki Dee]; Pack 840 tests 2023 Glastonbury partner.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13811",
+            "pack840Id": "music_22154",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with Elton John on \"Don't Go Breaking My Heart\" (1976)? [Kiki Dee]; Pack 840 tests original duet B-side.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13811",
+            "pack840Id": "music_22237",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with Elton John on \"Don't Go Breaking My Heart\" (1976)? [Kiki Dee]; Pack 840 tests 1994 RuPaul version UK peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13851",
+            "pack840Id": "music_21677",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with George Michael on \"Don't Let the Sun Go Down on Me\" (1991)? [Elton John]; Pack 840 tests original 1974 B-side.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13851",
+            "pack840Id": "music_21678",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with George Michael on \"Don't Let the Sun Go Down on Me\" (1991)? [Elton John]; Pack 840 tests original backing vocal arranger.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13851",
+            "pack840Id": "music_21685",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with George Michael on \"Don't Let the Sun Go Down on Me\" (1991)? [Elton John]; Pack 840 tests original UK chart peak.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13851",
+            "pack840Id": "music_21868",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with George Michael on \"Don't Let the Sun Go Down on Me\" (1991)? [Elton John]; Pack 840 tests 1985 Live Aid performance, not 1991 recording.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_13851",
+            "pack840Id": "music_22133",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Who collaborated with George Michael on \"Don't Let the Sun Go Down on Me\" (1991)? [Elton John]; Pack 840 tests 2023 Dolly Parton duet album.",
+            "sharedContextRotation": true,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_17186",
+            "pack840Id": "music_22248",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests Complete the All Saints title from Testament: Don't Look Over Your ___. [Shoulder]; Pack 840 tests unrelated song title completion.",
+            "sharedContextRotation": false,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_19735",
+            "pack840Id": "music_21672",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests How many weeks did Ghetto Gospel spend at UK number one? [Three]; Pack 840 tests unrelated US album chart duration.",
+            "sharedContextRotation": false,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_19735",
+            "pack840Id": "music_21744",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests How many weeks did Ghetto Gospel spend at UK number one? [Three]; Pack 840 tests unrelated 1976 single UK duration.",
+            "sharedContextRotation": false,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_19735",
+            "pack840Id": "music_21859",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests How many weeks did Ghetto Gospel spend at UK number one? [Three]; Pack 840 tests unrelated album UK chart duration.",
+            "sharedContextRotation": false,
+            "factualVerification": "not_performed_in_this_pair_review"
+          },
+          {
+            "legacyId": "music_19735",
+            "pack840Id": "music_22239",
+            "decision": "distinct_tested_fact",
+            "reason": "Legacy tests How many weeks did Ghetto Gospel spend at UK number one? [Three]; Pack 840 tests unrelated US album chart duration.",
+            "sharedContextRotation": false,
+            "factualVerification": "not_performed_in_this_pair_review"
+          }
+        ],
+        "scope": "Manual grouped comparison of all 101 lexical cross-pack candidate prompts and correct answers. No claim of exhaustive semantic equivalence detection or factual verification.",
+        "remaining": "Original 9 legacy pair decisions remain open where marked, wider-bank and picture semantic comparisons not included; factual verification and runtime rotation outstanding."
+      }
     }
   }
 }
