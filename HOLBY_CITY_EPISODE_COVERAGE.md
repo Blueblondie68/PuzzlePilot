@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 79 questions · through 24 April |
+| 2012 | 3013 | 103 questions · through 29 May |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -726,6 +726,11 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 10 Apr | [S14E26 Equilibrium](https://www.holby.tv/s14-e26-hc/) | tv_71081, tv_71082, tv_71083, tv_71084 | Mentoring, Patient deaths, Relationships, Production | Verify Tara’s patient identity and hearing outcome. |
 | 17 Apr | [S14E27 Ribbons](https://www.holby.tv/s14-e27-hc/) | tv_71085, tv_71086, tv_71087, tv_71088 | Cast, Departures, Medical cases, Staff relationships | Verify Keller case outcome and AAU scene details. |
 | 24 Apr | [S14E28 Half A Person](https://www.holby.tv/s14-e28-hc/) | tv_71089, tv_71090, tv_71091, tv_71092, tv_71093 | Guest cast, Family, Medical ethics, Medical education, Production | Verify Annalese’s news and young patient credits. |
+| 01 May | [S14E29 Coercion](https://www.holby.tv/s14-e29-hc/) | tv_71094, tv_71095, tv_71096, tv_71097, tv_71098 | Departures, Complaints, Family | Verify patient outcome and complaint details. |
+| 08 May | [S14E30 A Woman's Work](https://www.holby.tv/s14-e30-hc/) | tv_71099, tv_71100, tv_71101, tv_71102 | Cast, Staff relationships, Medical training, Relationships | Verify Tara’s intervention and patient identity. |
+| 15 May | [S14E31 Wolf's Clothing](https://www.holby.tv/s14-e31-hc/) | tv_71103, tv_71104, tv_71105, tv_71106, tv_71107 | Medical education, Technology, Hospital management, Departures, AAU | Verify Ella’s response and Sacha’s treatment. |
+| 22 May | [S14E32 Double Bubble](https://www.holby.tv/s14-e32-hc/) | tv_71108, tv_71109, tv_71110, tv_71111, tv_71112 | Cast, Nursing, Friendship, Relationships | Verify transplant procedure and recipient. |
+| 29 May | [S14E33 Kids' Stuff](https://www.holby.tv/s14-e33-hc/) | tv_71113, tv_71114, tv_71115, tv_71116, tv_71117 | Family, Medical cases, Medical research, Staff relationships, Clinical responsibility | Verify Rachel’s diagnosis and research institution. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -1009,10 +1014,41 @@ Holby City is the primary programme throughout. People, songs, places and linked
 | tv_71092 | Medical education | Antoine Malick | Programme and episode safe |
 | tv_71093 | Production | Annalese, Michael Spence, Matthew Broughton | Keep answer-bearing names out of selection |
 
+### May 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71094 | Departures | Greg Douglas, Henrik Hanssen | Keep answer-bearing names out of selection |
+| tv_71095 | Departures | Greg Douglas | Programme and episode safe |
+| tv_71096 | Complaints | Antoine Malick | Programme and episode safe |
+| tv_71097 | Family | Michael Spence, Jasmine, United States | Keep answer-bearing names out of selection |
+| tv_71098 | Complaints | Antoine Malick, Serena Campbell | Keep answer-bearing names out of selection |
+| tv_71099 | Cast | Serena Campbell, Ric Griffin, Catherine Russell | Keep answer-bearing names out of selection |
+| tv_71100 | Staff relationships | Ric Griffin, Serena Campbell, Antoine Malick | Keep answer-bearing names out of selection |
+| tv_71101 | Medical training | Tara Lo, Jac Naylor | Keep answer-bearing names out of selection |
+| tv_71102 | Relationships | Eddi McKee, Luc Hemingway | Programme and episode safe |
+| tv_71103 | Medical education | Ella Barnes, Sacha Levy | Keep answer-bearing names out of selection |
+| tv_71104 | Technology | Elliot Hope | Programme and episode safe |
+| tv_71105 | Hospital management | Ric Griffin, Serena Campbell, Frieda Petrenko | Programme and episode safe |
+| tv_71106 | Departures | Frieda Petrenko | Programme and episode safe |
+| tv_71107 | AAU | Sacha Levy | Keep answer-bearing names out of selection |
+| tv_71108 | Cast | Mo Effanga, Chizzy Akudolu | Keep answer-bearing names out of selection |
+| tv_71109 | Cast | Jonny Maconie, Michael Thomson | Keep answer-bearing names out of selection |
+| tv_71110 | Nursing | Jonny Maconie | Programme and episode safe |
+| tv_71111 | Friendship | Dan Hamilton, Simon | Programme and episode safe |
+| tv_71112 | Relationships | Chrissie Williams, Michael Spence, Sacha Levy | Keep answer-bearing names out of selection |
+| tv_71113 | Family | Rachel Levy, Sacha Levy, Chrissie Williams | Programme and episode safe |
+| tv_71114 | Medical cases | Rachel Levy, Sacha Levy | Programme and episode safe |
+| tv_71115 | Medical research | Jac Naylor, United States | Keep answer-bearing names out of selection |
+| tv_71116 | Staff relationships | Jonny Maconie, Jac Naylor | Keep answer-bearing names out of selection |
+| tv_71117 | Clinical responsibility | Serena Campbell, Antoine Malick | Programme and episode safe |
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S14E29 Coercion, 1 May 2012. Next candidate ID is tv_71094.
+2012, Pack 3013. S14E34 Last Day on Earth, 5 June 2012. Next candidate ID is tv_71118.
