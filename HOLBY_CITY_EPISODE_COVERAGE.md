@@ -21,7 +21,7 @@ The allocation register and GitHub master plus all 16 staging branches were chec
 | 2009 | 3010 | 159 questions · through 29 December |
 | 2010 | 3011 | 157 questions · through 28 December |
 | 2011 | 3012 | 159 questions · through 27 December |
-| 2012 | 3013 | 103 questions · through 29 May |
+| 2012 | 3013 | 119 questions · through 26 June |
 | 2013 | 3014 | Reserved |
 | 2014 | 3015 | Reserved |
 | 2015 | 3016 | Reserved |
@@ -731,6 +731,10 @@ RTS nomination for graphic design of the titles: tv_68819.
 | 15 May | [S14E31 Wolf's Clothing](https://www.holby.tv/s14-e31-hc/) | tv_71103, tv_71104, tv_71105, tv_71106, tv_71107 | Medical education, Technology, Hospital management, Departures, AAU | Verify Ella’s response and Sacha’s treatment. |
 | 22 May | [S14E32 Double Bubble](https://www.holby.tv/s14-e32-hc/) | tv_71108, tv_71109, tv_71110, tv_71111, tv_71112 | Cast, Nursing, Friendship, Relationships | Verify transplant procedure and recipient. |
 | 29 May | [S14E33 Kids' Stuff](https://www.holby.tv/s14-e33-hc/) | tv_71113, tv_71114, tv_71115, tv_71116, tv_71117 | Family, Medical cases, Medical research, Staff relationships, Clinical responsibility | Verify Rachel’s diagnosis and research institution. |
+| 05 Jun | [S14E34 Last Day on Earth](https://www.holby.tv/s14-e34-hc/) | tv_71118, tv_71119, tv_71120, tv_71121 | Medical cases, Medical ethics, Family, Production | Verify patient outcome. |
+| 12 Jun | [S14E35 Unsafe Haven (Part 1 of 2)](https://www.holby.tv/s14-e35-hc/) | tv_71122, tv_71123, tv_71124 | Medical ethics, Nursing, Production | Verify index case. |
+| 19 Jun | [S14E36 Unsafe Haven (Part 2 of 2)](https://www.holby.tv/s14-e36-hc/) | tv_71125, tv_71126, tv_71127, tv_71128, tv_71129 | Medical cases, Family, Crossovers, Medical education | Verify outbreak resolution. |
+| 26 Jun | [S14E37 Long Way Down](https://www.holby.tv/s14-e37-hc/) | tv_71130, tv_71131, tv_71132, tv_71133 | Employment, Relationships, Medical training, Production | Verify departure details. |
 
 ## Comprehensive tagging and subject eligibility
 
@@ -1045,10 +1049,37 @@ Holby City is the primary programme throughout. People, songs, places and linked
 | tv_71116 | Staff relationships | Jonny Maconie, Jac Naylor | Keep answer-bearing names out of selection |
 | tv_71117 | Clinical responsibility | Serena Campbell, Antoine Malick | Programme and episode safe |
 
+### June 2012 eligibility review
+
+Holby City is the primary programme throughout. People, songs, places and linked titles are related only. No named secondary quiz is approved. Runtime filtering and further source checks remain open.
+
+| ID | Focus | Related only | Eligibility check |
+| --- | --- | --- | --- |
+| tv_71118 | Medical cases | Jenny | Programme and episode safe |
+| tv_71119 | Medical ethics | Tara Lo, Jenny, Oliver Valentine | Keep answer-bearing names out of selection |
+| tv_71120 | Family | Serena Campbell | Programme and episode safe |
+| tv_71121 | Production | Tara Lo, Jenny, Tahsin Güner | Keep answer-bearing names out of selection |
+| tv_71122 | Medical ethics | Tara Lo, Oliver Valentine | Keep answer-bearing names out of selection |
+| tv_71123 | Nursing | Luc Hemingway, Eddi McKee | Keep answer-bearing names out of selection |
+| tv_71124 | Production | Simon Meyers | Keep answer-bearing names out of selection |
+| tv_71125 | Medical cases | Luc Hemingway | Programme and episode safe |
+| tv_71126 | Family | Dan Hamilton | Programme and episode safe |
+| tv_71127 | Crossovers | Big Mac, Dylan Keogh, Casualty, Charles Dale | Keep answer-bearing names out of selection |
+| tv_71128 | Crossovers | Dylan Keogh, Casualty, William Beck | Keep answer-bearing names out of selection |
+| tv_71129 | Medical education | Elliot Hope | Keep answer-bearing names out of selection |
+| tv_71130 | Employment | Henrik Hanssen, Luc Hemingway, Eddi McKee | Programme and episode safe |
+| tv_71131 | Relationships | Dan Hamilton, Simon | Keep answer-bearing names out of selection |
+| tv_71132 | Medical training | Tara Lo, Henrik Hanssen | Programme and episode safe |
+| tv_71133 | Production | Henrik Hanssen, Luc Hemingway, Stephen Brady | Keep answer-bearing names out of selection |
+
+### Unsafe Haven crossover check
+
+Compared the 2012 Casualty Pack 1190 question text for Unsafe Haven, Holby City and Legionnaires references. No matches. Casualty is related only for both guest appearances. Wider semantic reconciliation remains open.
+
 ## Research depth
 
 Question counts follow the source material for each episode. Add distinct, verifiable facts wherever the evidence supports them, including guest credits, individual clinical stories and outcomes, relationships, production and locations. Revisit earlier broadcasts when additional evidence becomes available.
 
 ## Resume point
 
-2012, Pack 3013. S14E34 Last Day on Earth, 5 June 2012. Next candidate ID is tv_71118.
+2012, Pack 3013. S14E38 Stepping Up To The Plate, 3 July 2012. Next candidate ID is tv_71134.
